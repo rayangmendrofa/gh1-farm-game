@@ -37,7 +37,7 @@ def test_prg01_new_farm_starts_simple():
     assert sorted(GROUPS["water"] + GROUPS["beds"] + GROUPS["feed"] + GROUPS["climate"]) == sorted(WEB_FAULTS)
     assert sorted(FIX) == sorted(WEB_FAULTS), "every fault has a repair"
     m = json.loads(meta())
-    assert len(m["achievements"]) == 20 and len(m["upgrades"]) == 7 and len(m["cosmetics"]) == 14
+    assert len(m["achievements"]) == 34 and len(m["upgrades"]) == 7 and len(m["cosmetics"]) == 22
 
 
 def test_prg02_harvest_pays_and_unlocks():
@@ -47,7 +47,7 @@ def test_prg02_harvest_pays_and_unlocks():
     assert r["kg"] > 0 and r["coins"] == round(r["kg"] * 0.6)
     s = json.loads(f.state())["farm"]
     assert s["harvests"] == 1 and "first_harvest" in s["ach"]
-    assert {"type": "unlock", "crops": ["chili"]} in s["events"], "the first harvest opens the next crop"
+    assert {"type": "unlock", "crops": ["amaranth", "chili"]} in s["events"], "the first harvest opens the next crops"
     assert json.loads(f.state())["farm"]["events"] == [], "events are sent once"
     f.xp = 1199
     cmd(f, cmd="plant", house=0, zone=0, crop="kangkung")
@@ -91,6 +91,7 @@ def test_prg03_builds_need_parts_and_a_roadblock_needs_a_repair():
 def test_prg04_second_greenhouse_runs_the_same_program():
     f = Farm("10:30", seed=1)
     f.coins, f.xp, f.cleared = 10000, 5000, ["house:1"]
+    f.land.append("gh2")                                 # GH-2 stands on its own plot
     assert "Ladder" in cmd(f, cmd="build", item="house:1")["error"]
     stock_up(f)
     assert cmd(f, cmd="build", item="house:1")["built"] == "house:1"
@@ -101,8 +102,8 @@ def test_prg04_second_greenhouse_runs_the_same_program():
     s = json.loads(f.state())
     assert s["houses"][1]["zones"][0]["crop"] == "kangkung" and s["houses"][0]["zones"][0]["crop"] == "kangkung"
     assert f.houses[0].ticks == f.houses[1].ticks
-    cmd(f, cmd="weather", scenario="storm")
-    assert all(h.b.plant.weather.scenario == "cloudy" for h in f.houses)
+    assert not cmd(f, cmd="weather", scenario="storm")["ok"], "the weather follows the seasons"
+    assert len({h.b.plant.weather.scenario for h in f.houses}) == 1, "one sky over the farm"
 
 
 def test_prg05_upgrades_unpark_the_plc_functions():
@@ -209,7 +210,7 @@ def test_prg10_crop_tree_and_upgrade_tree():
     f.coins, f.xp, f.crops_done = 50000, 25000, ["kangkung", "chili"]
     f._check_unlocks()
     f.state()                                            # send the events so far
-    assert f.crops_open() == ["kangkung", "chili", "tomato"], "level alone is not enough"
+    assert f.crops_open() == ["kangkung", "amaranth", "chili", "tomato", "longbean"], "level alone is not enough"
     assert f.crop_lock("cucumber") == "needs light-sum watering" and f.crop_lock("melon") == "harvest cucumber first"
     stock_up(f)
     r = cmd(f, cmd="build", item="up:fog")
@@ -229,6 +230,7 @@ def test_prg11_dynamic_days_market_orders_pests_and_birds():
     f = Farm("17:30", seed=2)
     f.harvests, f.coins = 1, 1000
     f.rng.random = lambda: 0.0                           # every chance comes up
+    f.forecast[0] = {"weather": "clear", "heat": True}   # tomorrow: a dry-season heatwave
     cmd(f, cmd="skip_night")
     f.run(20)                                            # the farm notices the new day
     ev = [e for e in json.loads(f.state())["farm"]["events"] if e["type"] == "new_day"][0]

@@ -16,7 +16,7 @@ def test_web01_boot_recipe_and_state():
     assert [z["crop"] for z in s["zones"]] == ["tomato", "cucumber", "lettuce", "chili"]
     assert s["sp"]["SP_SHOT_Z3"] == 25 and s["sp"]["SP_ZONE_EN"] == 15
     assert 2.0 < s["sp"]["SP_EC"] < 2.5, "house EC is the mean of the four crops"
-    assert len(json.loads(meta())["crops"]) == 7
+    assert len(json.loads(meta())["crops"]) == 13
 
 
 def test_web02_crops_grow_and_harvest():
