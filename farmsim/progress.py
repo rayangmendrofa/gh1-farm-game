@@ -15,12 +15,14 @@ import random
 from . import tags
 from .crops import CROPS, ZONE_M2
 from .plant import PlantConfig
+from .mushroom import BUILD_COST as SHROOM_COST, BUILD_LEVEL as SHROOM_LEVEL, SPECIES, UPGRADES as SHROOM_UPS, Kumbung
 from .ranch import ANIMALS, FISH_GROW_H, MANURE_PER_TEA, PENS, Ranch
 from .webdemo import TICKS_PER_MIN, WEB_FAULTS, Demo
 
 PRICE = {"kangkung": 0.6, "lettuce": 0.8, "tomato": 1.5, "chili": 4.0, "cucumber": 1.0, "strawberry": 4.0,
          "melon": 2.5, "amaranth": 0.7, "pakchoi": 1.0, "longbean": 1.4, "eggplant": 1.3, "shallot": 3.0,
-         "paprika": 5.0}                                # coins per kg
+         "paprika": 5.0, "rice": 10.0, "corn": 4.5, "ginger": 6.0, "cassava": 5.0, "sugarcane": 3.0,
+         "okra": 2.0, "bittergourd": 2.0, "pumpkin": 1.6, "watermelon": 1.2, "sweetpotato": 4.0, "patchouli": 20.0, "pineapple": 4.5}   # coins per kg
 # heat-tolerant crops first: lettuce and strawberry need a cool house, which a tropical one is not
 # crop tree: crop -> (level, parent crop to harvest first, upgrade it needs, row, column in the tree view)
 CROP_TREE = {
@@ -30,8 +32,28 @@ CROP_TREE = {
     "pakchoi": (2, "amaranth", None, 2, 0), "tomato": (2, "chili", None, 2, 1), "longbean": (2, "chili", None, 2, 2),
     "melon": (3, "cucumber", None, 2, 3), "strawberry": (4, "lettuce", "fog", 2, 4),
     "shallot": (3, "pakchoi", None, 3, 0), "eggplant": (3, "tomato", None, 3, 1), "paprika": (4, "tomato", "cool", 3, 2),
+    "rice": (4, "shallot", None, 4, 0), "corn": (3, "eggplant", None, 4, 1), "ginger": (5, "paprika", None, 4, 2),
+    "cassava": (4, "melon", None, 3, 3), "sugarcane": (5, "strawberry", None, 3, 4),
+    "sweetpotato": (4, "cassava", None, 4, 3), "pineapple": (6, "sugarcane", "fog", 4, 4),
+    "patchouli": (6, "rice", None, 5, 0), "okra": (5, "corn", None, 5, 1), "bittergourd": (5, "ginger", None, 5, 2),
+    "watermelon": (5, "sweetpotato", "solar", 5, 3), "pumpkin": (7, "pineapple", None, 5, 4),
 }
-LEVELS = (0, 1200, 4000, 10000, 20000)                  # xp (= kg harvested) to reach level 1, 2, ...
+LEVELS = (0, 1200, 4000, 10000, 20000, 35000, 55000, 80000, 115000, 160000)   # xp (= kg harvested) for level 1..10
+# the farmhouse grows with every level (title, what changes)
+HOUSE_STAGES = (
+    ("Bamboo hut", "A gubuk of bamboo walls under a palm-thatch roof."),
+    ("Hut with a porch", "A front porch on posts, and a bench to sit on."),
+    ("Wooden house", "Plank walls, a clay-tile roof, two windows and flower pots."),
+    ("Limasan house", "A hipped tile roof, a veranda and a water tower."),
+    ("Brick house", "White plastered walls, shuttered windows and a picket fence."),
+    ("House with a kitchen wing", "A side wing for the kitchen and a solar water heater on the roof."),
+    ("Two-storey house", "An upper floor with a balcony over the garden."),
+    ("House and pendopo", "An open pavilion for guests beside the house, and stone paving."),
+    ("Estate house", "Solar panels on the roof and a garage for the farm truck."),
+    ("Grand joglo homestead", "A tiered joglo roof with carved gold trim, lanterns and the farm banner."),
+)
+LEVEL_REWARDS = {2: "decor:flowers", 3: "path:brick", 4: "paint:green", 5: "decor:flag", 6: "decor:lanterns",
+                 7: "decor:bunting", 8: "outfit:mechanic", 9: "decor:fountain", 10: "decor:windmill"}
 HOUSE_NAMES = ("GH-1", "GH-2", "GH-3")
 START_BEDS = 2
 BED_COST = {2: 800, 3: 2000}                            # bed 3 and bed 4, times the greenhouse number
@@ -88,7 +110,9 @@ PROBLEMS = {1: ("p201_trip", "burst_pipe", "stock_a_empty", "acid_empty", "z3_cl
 PROBLEM_BED = {"z2_partly_clogged": 1, "z3_clogged": 2, "z4_leak": 3}
 PROBLEM_CHANCE = 0.3                                    # per simulated daylight hour, once the tutorial is past
 PROBLEM_REWARD = 150                                    # paid when you repair it yourself
+PET_HEALTH = 10.0                                       # a scratch from the farmer, once a day per pen
 CALLOUT_FEE = 100                                       # a wrong diagnosis: the technician comes and fixes it
+CLEAN_FIX_XP = 20                                       # a repair mini-game won cleanly (no slips, quick)
 TECH_FEE = 250                                          # or hire the technician to repair a fault you found
 
 # market: tools are bought once, parts are used up by a repair or a build
@@ -159,10 +183,10 @@ CO = {c[0]: c for c in COSMETICS}
 SEASON_DAYS = 7
 SEASONS = (
     # id, title, weather odds (clear, cloudy, rain, storm), heatwave chance on a clear day, crops that grow faster
-    ("dry", "Dry season (kemarau)", (0.65, 0.25, 0.07, 0.03), 0.35, ("chili", "tomato", "melon", "shallot", "eggplant", "paprika")),
-    ("to_wet", "Pancaroba: rains coming", (0.30, 0.30, 0.22, 0.18), 0.15, ("longbean", "lettuce", "strawberry")),
-    ("wet", "Wet season (hujan)", (0.15, 0.30, 0.40, 0.15), 0.0, ("kangkung", "amaranth", "pakchoi", "cucumber", "longbean")),
-    ("to_dry", "Pancaroba: rains ending", (0.35, 0.30, 0.20, 0.15), 0.10, ("lettuce", "strawberry", "amaranth")),
+    ("dry", "Dry season (kemarau)", (0.65, 0.25, 0.07, 0.03), 0.35, ("chili", "tomato", "melon", "shallot", "eggplant", "paprika", "corn", "cassava", "watermelon", "pineapple")),
+    ("to_wet", "Pancaroba: rains coming", (0.30, 0.30, 0.22, 0.18), 0.15, ("longbean", "lettuce", "strawberry", "ginger", "okra", "sweetpotato")),
+    ("wet", "Wet season (hujan)", (0.15, 0.30, 0.40, 0.15), 0.0, ("kangkung", "amaranth", "pakchoi", "cucumber", "longbean", "rice", "bittergourd", "patchouli")),
+    ("to_dry", "Pancaroba: rains ending", (0.35, 0.30, 0.20, 0.15), 0.10, ("lettuce", "strawberry", "amaranth", "sugarcane", "pumpkin")),
 )
 YEAR_DAYS = SEASON_DAYS * len(SEASONS)
 HEATWAVE_C = 4.0                                         # degC added outside on a heatwave day
@@ -184,6 +208,70 @@ PEST_CHANCE, BIRD_CHANCE = 0.12, 0.35                   # per simulated daylight
 BIRD_BITE = 15.0                                        # health a flock takes from a ripe fruit bed
 FRUIT = ("tomato", "chili", "cucumber", "melon", "strawberry")
 ACH_BONUS = 100
+# neighbour farmers: id, name, who they are, basket products they love, and what they build for a friend
+#   project: (hearts, id, title, what it is, gift (kind, id, n) or ("coins", n))
+NEIGHBOURS = (
+    ("sari", "Bu Sari", "Rice farmer from the paddies east of the road.", ("egg", "fish"), (
+        (2, "bench", "Bamboo bench", "A bamboo bench by the gate, for a rest in the shade.", ("part", "neem", 2)),
+        (5, "ditch", "Ditch and footbridge", "A ditch beside the road takes the rain away, with a plank bridge over it.", ("part", "drippers", 2)),
+        (8, "lumbung", "Rice barn", "The village raises a rice barn on stilts beside your homestead.", ("coins", 800)))),
+    ("darto", "Pak Darto", "Beekeeper with a mango grove up the hill.", ("mango", "milk"), (
+        (2, "wildflowers", "Wildflower strip", "Wildflowers along the yard for his bees, and yours.", ("item", "bees", 1)),
+        (5, "hives", "Bee boxes", "Three bee boxes at the edge of the yard.", ("part", "fertilizer", 3)),
+        (8, "shade_trees", "Shade trees", "A row of young trees along the road.", ("part", "lumber", 4)))),
+    ("yuni", "Mbak Yuni", "Electrician from town who wires half the village.", ("truffle", "wool"), (
+        (2, "lamp", "Street lamp", "A lamp post at the gate that lights up at dusk.", ("part", "cable", 2)),
+        (5, "solar_pole", "Solar light", "A little solar panel and light on the yard.", ("part", "cal_kit", 1)),
+        (8, "weather_mast", "Weather mast", "A village weather mast with a wind vane, on your land.", ("coins", 800)))),
+)
+# the people of the village (Lotu, Lahewa harbour, Tuhemberua): same layout, but their milestones are presents, not buildings
+TOWNSFOLK = (
+    ("faogoli", "Ama Faogöli", "The salawa, Lotu's village elder. He keeps the old stories and the stone-jumping tower.", ("truffle", "mango"), (
+        (3, "welcome", "Village welcome", "The elder welcomes you to the village with a purse of coins.", ("coins", 300)),
+        (6, "blessing", "Market blessing", "A blessing for your next market day.", ("item", "market", 1)))),
+    ("yasokhi", "Ama & Ina Yasokhi", "An old couple in the cottage by the river. Their grandkids Rozi and Lina are visiting.", ("egg", "mango"), (
+        (3, "ginger_tea", "Grandma's ginger tea", "Two jars of Ina Yasokhi's tea, good for tired crops.", ("item", "tea", 2)),
+        (6, "compost", "Grandpa's compost", "Three sacks of the compost Ama Yasokhi swears by.", ("part", "fertilizer", 3)))),
+    ("dodo", "Ama Dodo", "Fisherman at Lahewa harbour. His son Dodo wants to be a captain.", ("egg", "mango"), (
+        (3, "driftwood", "Driftwood planks", "Planks he pulled from the sea after a storm.", ("part", "lumber", 2)),
+        (6, "good_catch", "A share of a good catch", "A record catch, and your share of the money.", ("coins", 500)))),
+    ("zebua", "The Zebua family", "Ranchers south of Lotu with pigs, cows and hens. Ita, their daughter, does the milking.", ("fish", "mango"), (
+        (3, "hay_bales", "Hay bales", "Three bales from their barn.", ("part", "hay", 3)),
+        (6, "vet_box", "Ranch medicine box", "Two vet kits from their own cupboard.", ("part", "vet_kit", 2)))),
+    ("hendra", "Koh Hendra", "Merchant from the city with a trading post in Lotu. Buys low, sells high, smiles always.", ("truffle", "wool"), (
+        (3, "discount", "Regular's purse", "A thank-you for a good customer.", ("coins", 300)),
+        (6, "stall_pass", "Market stall pass", "A pass for a busy market day.", ("item", "market", 1)))),
+    ("mawar", "Ina Mawar", "Runs the busiest stall at Pasar Lotu, the local market. Knows every price and every rumour.", ("egg", "milk"), (
+        (3, "market_day", "Market day", "She saves you a spot for a busy market day.", ("item", "market", 1)),
+        (6, "grain_sacks", "Sacks of grain", "Three sacks of chicken grain from her stall.", ("part", "grain", 3)))),
+    ("jeremy", "Pak Jeremy", "A tall, loud Englishman who used to present a car show on TV, bought the hill farm and a tractor far too big for it.", ("milk", "truffle"), (
+        (3, "spare_cable", "A cable he swears he doesn't need", "Spare cable from his shed. He bought far too much.", ("part", "cable", 1)),
+        (6, "farm_shop_cut", "Farm-shop takings", "He insists you take a cut of his farm shop. It's the best farm shop in the world, he says.", ("coins", 600)))),
+    ("halawa", "Pak Halawa", "Drives the village bus from the Lotu terminal round the north coast.", ("fish", "egg"), (
+        (3, "free_bus", "Free bus pass", "Friends ride free on his bus.", ("perk", "free_bus")),
+        (6, "bus_tip", "Shortcut gossip", "He shares the market gossip he hears on his route, and a tip.", ("coins", 300)))),
+)
+NPCS = NEIGHBOURS + TOWNSFOLK
+NB = {n[0]: n for n in NPCS}
+VISITORS = BUILDERS = ("sari", "darto", "yuni")       # the neighbours who drop by the farm, and build there
+ACTIVITY = {                                            # something to do with each of them, once a day: (id, label, reward)
+    "sari": ("rice", "Help plant rice", ("pts", 2)),
+    "darto": ("honey", "Taste the honey", ("item", "tea", 1)),
+    "yuni": ("ladder", "Hold the ladder for Yuni", ("pts", 2)),
+    "faogoli": ("story", "Listen to a story", ("pts", 2)),
+    "yasokhi": ("kite", "Fly the kite with Rozi and Lina", ("pts", 2)),
+    "dodo": ("fishing", "Go fishing with Ama Dodo", ("produce", "fish", 2)),
+    "zebua": ("milking", "Help Ita with the milking", ("produce", "milk", 2)),
+    "jeremy": ("tractor", "Help start the giant tractor", ("pts", 2)),
+    "hendra": ("stock", "Sort the new stock with Koh Hendra", ("coins", 80)),
+    "mawar": ("stall", "Serve customers at Ina Mawar's stall", ("pts", 2)),
+    "halawa": ("route", "Ride along and call the stops", ("pts", 2)),
+}
+BUS_FARE = 15
+FRIEND_PTS = 3                                          # friendship points per heart; 10 hearts at most
+TALK_PTS, GIFT_PTS, LIKED_PTS, FAVOUR_PTS = 1, 1, 2, 3
+VISIT_CHANCE = 0.7                                      # a neighbour drops by most mornings
+FAVOUR_DAYS = 2
 ACHIEVEMENTS = (
     ("first_harvest", "First harvest", "Harvest a ripe bed."),
     ("regular", "Market regular", "Harvest 10 times."),
@@ -213,12 +301,15 @@ ACHIEVEMENTS = (
     ("festival_goer", "Festival goer", "Be on the farm for a village festival."),
     ("bargain", "Bargain hunter", "Buy from the travelling merchant."),
     ("good_dog", "Good dog", "Your guard dog chases off a monitor lizard."),
+    ("mycelium", "Mycelium", "Build the mushroom house."),
+    ("forager", "Forager", "Pick 100 packs of mushrooms."),
     ("dry_spell", "Dry spell", "Harvest on a drought day."),
     ("shepherd", "Shepherd", "Collect 20 bundles of wool."),
     ("dairy", "Dairy farmer", "Collect 100 L of milk."),
     ("angler", "Angler", "Harvest the fish pond three times."),
     ("fashionable", "Fashionable", "Own ten cosmetics."),
     ("rich", "Well off", "Have 50,000 coins at once."),
+    ("grand_home", "Grand homestead", "Reach level 10: the joglo homestead."),
 )
 ACH_IDS = [a[0] for a in ACHIEVEMENTS]
 
@@ -260,8 +351,14 @@ class Farm:
         self.order = None                                # a buyer's order: crop, kg, got, due day, bonus
         self.ranch = Ranch(self.rng)
         self.produce = {a["product"]: 0 for a in ANIMALS.values()}   # the basket: what the animals made, to sell
+        self.produce.update({sp: 0 for sp in SPECIES})              # and packs of mushrooms
+        self.shroom = Kumbung(random.Random(None if seed is None else seed + 29))
         self.land: list[str] = list(START_LAND)
         self.events: list[dict] = []
+        self.nrng = random.Random(None if seed is None else seed + 17)   # its own dice, so the rest of the farm rolls as before
+        self.friends = {n: 0 for n in NB}                # friendship points
+        self.world: list[str] = []                       # what neighbours built on the farm
+        self.favour = None                               # a neighbour's request: crop kg or basket items, by a day
         if save:
             self._load(save)
         else:
@@ -276,6 +373,8 @@ class Farm:
         self.forecast = [self._roll(self._day + k) for k in (1, 2, 3)]
         self._apply_day()
         self._hour = self.houses[0].b.plant.clock_min // 60
+        if "visitor" not in self.today:
+            self._neighbour_day(first=not save)
 
     # ------------------------------------------------------------------ hardware
     def _hardware(self, house: Demo):
@@ -312,9 +411,18 @@ class Farm:
             self._award("lesson")
         if t // TICKS_PER_MIN != (t - n) // TICKS_PER_MIN:          # once per simulated minute
             for _ in range(t // TICKS_PER_MIN - (t - n) // TICKS_PER_MIN):   # every minute this call crossed
-                self.ranch.minute(self.houses[0].b.plant.wx.t_out)
+                wx = self.houses[0].b.plant.wx
+                self.ranch.minute(wx.t_out)
+                self.shroom.minute(wx.t_out, wx.rh_out)
             self.events += self.ranch.events
             self.ranch.events = []
+            seen = set()                                                # one toast per kind of mushroom news
+            for e in self.shroom.events:
+                k = e["type"] + e.get("sp", "")
+                if k not in seen:
+                    seen.add(k)
+                    self.events.append(e)
+            self.shroom.events = []
             if "robot" in self.upgrades:
                 for hi, h in enumerate(self.houses):
                     for z, bed in enumerate(h.beds):
@@ -381,6 +489,8 @@ class Farm:
         self._apply_day()
         for h in self.houses:
             h.b.plant.weather.override.clear()
+        for p in self.ranch.pens.values():
+            p.petted = False
         if self.today["flood"]:
             for p in self.ranch.pens.values():
                 p.clean = max(0.0, p.clean - FLOOD_DIRT)
@@ -409,6 +519,10 @@ class Farm:
                 new_order = {"crop": crop, "kg": kg, "got": 0, "due": self._day + ORDER_DAYS,
                              "bonus": round(kg * PRICE[crop] * 0.6 + 200, -1)}
             self.order = new_order
+        if self.favour and self._day > self.favour["due"]:
+            self.events.append({"type": "favour_failed", **self.favour})
+            self.favour = None
+        self._neighbour_day()
         self.events.append({"type": "new_day", **self.calendar(), **self.today, "order": new_order,
                             "season_title": self.season_of(self._day)[1],
                             "festival_title": fest[1] if fest else None, "festival_desc": fest[2] if fest else None})
@@ -519,6 +633,11 @@ class Farm:
                 self.order = None
                 self.events.append({"type": "order_done", **o})
                 self._award("trader")
+        fv = self.favour
+        if fv and fv.get("crop") == crop:                 # a neighbour's request counts harvests too
+            fv["got"] = round(fv["got"] + kg)
+            if fv["got"] >= fv["n"]:
+                self._favour_done()
         return {"kg": round(kg), "coins": round(coins), "crop": crop}
 
     def _gain(self, kg, coins, crop, health, look):
@@ -535,9 +654,21 @@ class Farm:
                      (look in ("rain", "storm"), "weathered")):
             if n:
                 self._award(a)
-        if self.level > before:
-            self.events.append({"type": "level", "level": self.level})
+        self._levelled(before)
         self._check_unlocks()
+
+    def _levelled(self, before: int):
+        """Every level gained: the farmhouse grows a stage, and a cosmetic arrives as a gift."""
+        for lv in range(before + 1, self.level + 1):
+            gift = LEVEL_REWARDS.get(lv)
+            if gift in self.owned:
+                gift = None
+            elif gift:
+                self.owned.append(gift)
+            self.events.append({"type": "level", "level": lv, "house": HOUSE_STAGES[lv - 1][0],
+                                "house_desc": HOUSE_STAGES[lv - 1][1], "gift": gift})
+            if lv == len(LEVELS):
+                self._award("grand_home")
 
     # ------------------------------------------------------------------ the crop tree
     def crop_lock(self, crop: str) -> str:
@@ -726,7 +857,7 @@ class Farm:
         else:
             self.style[slot] = cid.split(":")[1]
 
-    def repair(self, hi: int, fault: str, hire: bool):
+    def repair(self, hi: int, fault: str, hire: bool, clean: bool = False):
         rep = next((r for r in self.repairs if r["house"] == hi and r["fault"] == fault), None)
         if rep is None:
             raise ValueError("nothing to repair there")
@@ -743,6 +874,8 @@ class Farm:
             self._award("handy")
             if rep["kind"] == "problem":
                 self.coins += PROBLEM_REWARD
+            if clean:
+                self.xp += CLEAN_FIX_XP
         self.repairs.remove(rep)
         self.houses[hi].b.fault(fault, False)
         self.events.append({"type": "repaired", "house": hi, "fault": fault, "hired": hire, "kind": rep["kind"]})
@@ -751,6 +884,7 @@ class Farm:
             it = next((i for i in self.shop() if i["id"] == rep["item"]), None)
             if it and it["ok"]:
                 self._finish(it)
+        return {"xp": CLEAN_FIX_XP if clean and not hire else 0}
 
     def animals(self, action: str, pid: str, n: int = 1):
         """Look after a pen: buy animals, feed, clean, treat, collect what they made."""
@@ -780,6 +914,13 @@ class Farm:
             p.feed = 100.0
         elif action == "clean":
             p.clean = 100.0
+        elif action == "pet":                            # once a day: happier animals heal a little
+            if not p.n or pid == "pond":
+                raise ValueError("nobody to pet here")
+            if p.petted:
+                raise ValueError("they have had their scratch today")
+            p.petted, p.health = True, min(100.0, p.health + PET_HEALTH)
+            return {"pen": pid}
         elif action == "treat":
             if not p.sick:
                 raise ValueError("nobody is sick")
@@ -814,7 +955,7 @@ class Farm:
             if self.ranch.collected["egg"] >= 50:
                 self._award("egg_basket")
             if self.level > before:
-                self.events.append({"type": "level", "level": self.level})
+                self._levelled(before)
                 self._check_unlocks()
             return {"units": units, "product": a["product"], "value": round(units * self.unit_price(a["product"])),
                     "tea": tea}
@@ -822,8 +963,187 @@ class Farm:
             raise ValueError(f"unknown action {action!r}")
         return None
 
+    # ------------------------------------------------------------------ neighbours
+    def _neighbour_day(self, first=False):
+        """Who drops by today, and maybe what they'd like you to do for them."""
+        r = self.nrng
+        who = "sari" if first else (r.choice(VISITORS) if r.random() < VISIT_CHANCE else None)
+        self.today.update({"visitor": who, "talked": [], "gifted": [], "did": []})
+        if who and not self.favour and not first:
+            stocked = [ANIMALS[PENS[pid][1]]["product"] for pid, p in self.ranch.pens.items() if p.n]
+            if stocked and r.random() < 0.5:
+                prod = r.choice(stocked)
+                n = r.choice((2, 3, 4))
+                self.favour = {"who": who, "product": prod, "n": n, "got": 0, "due": self._day + FAVOUR_DAYS,
+                               "coins": round(n * self.unit_price(prod) * 1.5 + 60, -1)}
+            elif self.harvests:
+                crop = r.choice(self.crops_open())
+                kg = max(5, round(CROPS[crop]["variants"][0][2] * ZONE_M2 * 0.3 / 5) * 5)
+                self.favour = {"who": who, "crop": crop, "n": kg, "got": 0, "due": self._day + FAVOUR_DAYS,
+                               "coins": round(kg * PRICE[crop] * 0.8 + 60, -1)}
+
+    def hearts(self, who: str) -> int:
+        return min(10, self.friends[who] // FRIEND_PTS)
+
+    def _befriend(self, who: str, pts: int):
+        before = self.hearts(who)
+        self.friends[who] = min(10 * FRIEND_PTS, self.friends[who] + pts)
+        for need, pid, title, desc, gift in NB[who][4]:
+            if before < need <= self.hearts(who) and pid not in self.world:
+                self.world.append(pid)                   # buildings, presents and perks, each once
+                kind, *rest = gift
+                if kind == "coins":
+                    self.coins += rest[0]
+                elif kind == "part":
+                    self.parts[rest[0]] += rest[1]
+                elif kind == "item":
+                    self.items[rest[0]] += rest[1]
+                self.events.append({"type": "neighbour_built" if who in BUILDERS else "npc_gift",
+                                    "who": who, "id": pid, "title": title, "desc": desc, "gift": gift})
+        if self.hearts(who) > before:
+            self.events.append({"type": "friendship", "who": who, "hearts": self.hearts(who)})
+
+    def _favour_done(self):
+        f = self.favour
+        self.coins += f["coins"]
+        self.favour = None
+        self.events.append({"type": "favour_done", **f})
+        self._befriend(f["who"], FAVOUR_PTS)
+
+    def neighbour(self, action: str, who: str, product=None):
+        if who not in NB:
+            raise ValueError(f"no neighbour {who!r}")
+        if action == "favour":                           # hand over basket items for their request
+            f = self.favour
+            if not f or f["who"] != who or "product" not in f:
+                raise ValueError("they have not asked for anything from the basket")
+            n = min(self.produce[f["product"]], f["n"] - f["got"])
+            if n < 1:
+                raise ValueError("nothing in the basket for this")
+            self.produce[f["product"]] -= n
+            f["got"] += n
+            if f["got"] >= f["n"]:
+                self._favour_done()
+            return {"gave": n}
+        t = self.today
+        if action == "talk":                             # the page only offers these when you stand next to them
+            pts = 0 if who in t["talked"] else TALK_PTS
+            if pts:
+                t["talked"].append(who)
+                self._befriend(who, pts)
+            return {"pts": pts}
+        if action == "gift":
+            if who in t["gifted"]:
+                raise ValueError("one present a day is plenty")
+            if self.produce.get(product, 0) < 1:
+                raise ValueError("none of that in the basket")
+            self.produce[product] -= 1
+            t["gifted"].append(who)
+            pts = LIKED_PTS if product in NB[who][3] else GIFT_PTS
+            self._befriend(who, pts)
+            return {"pts": pts, "liked": product in NB[who][3]}
+        if action == "activity":
+            if who not in ACTIVITY:
+                raise ValueError("nothing to do together")
+            if who in t["did"]:
+                raise ValueError("once a day is enough")
+            aid, _label, (kind, *rest) = ACTIVITY[who]
+            t["did"].append(who)
+            if kind == "pts":
+                self._befriend(who, rest[0])
+            elif kind == "produce":
+                self.produce[rest[0]] += rest[1]
+            elif kind == "coins":
+                self.coins += rest[0]
+            else:
+                self.items[rest[0]] += rest[1]
+            return {"activity": aid, "reward": [kind, *rest]}
+        if action == "ride":                             # the village bus
+            if who != "halawa":
+                raise ValueError("only Pak Halawa drives the bus")
+            fare = 0 if "free_bus" in self.world else BUS_FARE
+            if self.coins < fare:
+                raise ValueError(f"the fare is {BUS_FARE} coins")
+            self.coins -= fare
+            return {"fare": fare}
+        raise ValueError(f"unknown action {action!r}")
+
+    # ------------------------------------------------------------------ the mushroom house
+    def shroom_lock(self, sp: str):
+        """None when this species can be grown, else what it still needs."""
+        kind, need = SPECIES[sp]["unlock"]
+        if not self.shroom.built:
+            return "build the mushroom house first"
+        if kind == "level" and self.level < need:
+            return f"reach level {need}"
+        if kind == "crop" and need not in self.crops_done:
+            return f"harvest {CROPS[need]['name'].lower()} once (for the straw)"
+        if kind == "upgrade" and need not in self.shroom.upgrades:
+            return f"needs the {SHROOM_UPS[need][0].lower()}"
+        return None
+
+    def mushrooms(self, action: str, sp=None, n=1, uid=None):
+        k = self.shroom
+        if action == "build":
+            if self.level < SHROOM_LEVEL:
+                raise ValueError(f"reach level {SHROOM_LEVEL} first")
+            self._pay(SHROOM_COST)
+            k.build()
+            self._award("mycelium")
+            return {"built": True}
+        if not k.built:
+            raise ValueError("build the mushroom house first")
+        if action == "upgrade":
+            if uid not in SHROOM_UPS or uid in k.upgrades:
+                raise ValueError("no such upgrade to buy")
+            title, _d, cost, lv = SHROOM_UPS[uid]
+            if self.level < lv:
+                raise ValueError(f"reach level {lv} first")
+            if uid == "rack3" and "rack2" not in k.upgrades:
+                raise ValueError("put in the second rack first")
+            self._pay(cost)
+            k.upgrades.append(uid)
+            return {"upgrade": uid}
+        if action == "buy":
+            if sp not in SPECIES or self.shroom_lock(sp):
+                raise ValueError(self.shroom_lock(sp) if sp in SPECIES else "no such mushroom")
+            room = k.capacity() - len(k.bags)
+            if n < 1 or n > room:
+                raise ValueError(f"room for {room} more baglogs")
+            self._pay(SPECIES[sp]["bag"] * n)
+            k.buy(sp, n)
+            return {"bought": n, "sp": sp}
+        if action == "mist":
+            k.mist()
+            return {"rh": round(k.rh)}
+        if action == "air":
+            k.air()
+            return {}
+        if action == "sweep":
+            k.sweep()
+            return {}
+        if action == "harvest":
+            got = k.harvest()
+            for s2, packs in got.items():
+                self.produce[s2] += packs
+            if k.picked >= 100:
+                self._award("forager")
+            return {"got": got}
+        if action == "clear":
+            r = k.clear()
+            self.parts["fertilizer"] = self.parts.get("fertilizer", 0) + r["sacks"]
+            return r
+        raise ValueError(f"unknown action {action!r}")
+
+    def _pay(self, cost: float):
+        if self.coins < cost:
+            raise ValueError(f"needs {round(cost)} coins")
+        self.coins -= cost
+
     def unit_price(self, product: str) -> float:
-        """Today's price for one egg, litre, bundle, truffle, fish or mango."""
+        """Today's price for one egg, litre, bundle, truffle, fish, mango or pack of mushrooms."""
+        if product in SPECIES:
+            return SPECIES[product]["sell"] * self.price_mult()
         a = next(x for x in ANIMALS.values() if x["product"] == product)
         return a["sell"] * (a["kg"] if product == "fish" else 1) * self.price_mult()
 
@@ -899,10 +1219,12 @@ class Farm:
             return self.cosmetic(m["id"])
         if c == "animals":
             return self.animals(m["action"], m["pen"], int(m.get("n", 1)))
+        if c == "shroom":
+            return self.mushrooms(m["action"], m.get("sp"), int(m.get("n", 1)), m.get("id"))
         if c == "spray":
             return self.spray(int(m["house"]), int(m["zone"]))
         if c == "repair":
-            return self.repair(int(m["house"]), m["fault"], bool(m.get("hire")))
+            return self.repair(int(m["house"]), m["fault"], bool(m.get("hire")), bool(m.get("clean")))
         if c == "problems":
             self.problems_on = bool(m["on"])
             return None
@@ -914,6 +1236,8 @@ class Farm:
             return self.sell(m["product"], m.get("n", 1))
         if c == "deliver":
             return self.deliver()
+        if c == "neighbour":
+            return self.neighbour(m["action"], m["who"], m.get("product"))
         if c in ("skip_night",):                         # one clock over the whole farm
             for h in self.houses:
                 r = self._call(h, m)
@@ -935,6 +1259,15 @@ class Farm:
                 raise ValueError(f"{CROPS[crop]['name']} is locked: {why}")
         if c == "harvest":
             return self._harvest(hi, int(m["zone"]))
+        if c == "water" and int(m["zone"]) >= self.open_beds[hi]:
+            raise ValueError("this bed is not built yet")
+        if c == "refill":
+            part = "acid" if m["tank"] == "acid" else "fertilizer"
+            if self.parts[part] < 1:
+                raise ValueError("needs " + self._name(part))
+            r = self._call(house, m)
+            self.parts[part] -= 1
+            return r
         if c == "setpoint" and m["name"] not in house.park:
             self._award("tuner")
         if c == "challenge":
@@ -996,8 +1329,10 @@ class Farm:
                 "calendar": self.calendar(), "forecast": self.forecast, "produce": self.produce,
                 "produce_price": {k: round(self.unit_price(k), 1) for k in self.produce},
                 "ranch": self.ranch.state(), "collected": self.ranch.collected, "land": self.land,
+                "shroom": {**self.shroom.state(), "locks": {s2: self.shroom_lock(s2) for s2 in SPECIES}},
                 "prices_now": {c: round(PRICE[c] * self.price_mult(c), 2) for c in CROP_TREE},
                 "ach": self.ach, "trouble": self.trouble, "problems_on": self.problems_on,
+                "friends": self.friends, "hearts": {n: self.hearts(n) for n in NB}, "world": self.world, "favour": self.favour,
                 "tools": self.tools, "parts": self.parts, "owned": self.owned, "style": self.style,
                 "repairs": [{**r, "tools": FIX[r["fault"]][0], "parts": FIX[r["fault"]][1],
                              "missing": self.missing(FIX[r["fault"]])} for r in self.repairs],
@@ -1013,10 +1348,11 @@ class Farm:
             "v": 2, "coins": self.coins, "xp": self.xp, "kg": self.kg, "harvests": self.harvests,
             "lost": self.lost, "ach": self.ach, "cleared": self.cleared, "crops_done": self.crops_done,
             "upgrades": self.upgrades, "items": self.items, "problems_on": self.problems_on,
-            "ranch": self.ranch.save(), "land": self.land,
+            "ranch": self.ranch.save(), "land": self.land, "shroom": self.shroom.save(),
             "tools": self.tools, "parts": self.parts, "owned": self.owned, "style": self.style,
             "repairs": self.repairs, "order": self.order, "today": self.today, "day": self._day,
             "ponds": getattr(self.ranch, "ponds", 0), "produce": self.produce,
+            "friends": self.friends, "world": self.world, "favour": self.favour,
             "clock": self.houses[0].b.plant.clock_min, "open_beds": self.open_beds,
             "beds": [[{"crop": b.crop, "variant": b.variant, "days": b.days, "health": b.health, "pest": b.pest}
                       for b in h.beds] for h in self.houses],
@@ -1034,6 +1370,7 @@ class Farm:
         self.items.update({k: max(0, int(v)) for k, v in d.get("items", {}).items() if k in IT})
         self.problems_on = bool(d.get("problems_on", True))
         self.ranch.load(d.get("ranch", {}))
+        self.shroom.load(d.get("shroom", {}))
         land = [pl for pl in d.get("land", []) if pl in PLOTS]
         land += [HOUSE_PLOT[i] for i in (1, 2) if len(d["beds"]) > i]               # older saves: land under what was built
         land += [PENS[pid][7] for pid in self.ranch.pens]
@@ -1051,7 +1388,17 @@ class Farm:
                                "festival": t.get("festival") if t.get("festival") in [f[0] for f in FESTIVALS.values()] else None,
                                "drought": bool(t.get("drought")), "flood": bool(t.get("flood")),
                                "merchant": m if isinstance(m, dict) and m.get("id") in CO else None})
+            if t.get("visitor") in VISITORS:
+                ls = lambda k: [x for x in t.get(k, []) if x in NB] if isinstance(t.get(k), list) else []   # older saves kept booleans
+                self.today.update({"visitor": t["visitor"], "talked": ls("talked"), "gifted": ls("gifted"), "did": ls("did")})
         self.ranch.ponds = int(d.get("ponds", 0))
+        self.friends.update({k: max(0, min(10 * FRIEND_PTS, int(v))) for k, v in d.get("friends", {}).items() if k in NB})
+        built = {pr[1] for n in NPCS for pr in n[4]}
+        self.world = [w for w in d.get("world", []) if w in built]
+        fv = d.get("favour")
+        if isinstance(fv, dict) and fv.get("who") in NB and (fv.get("crop") in CROPS or fv.get("product") in self.produce):
+            self.favour = {k: fv[k] for k in ("who", "crop", "product") if k in fv}
+            self.favour.update({k: int(fv[k]) for k in ("n", "got", "due", "coins")})
         self.produce.update({k: max(0, int(v)) for k, v in d.get("produce", {}).items() if k in self.produce})
         if "tools" in d:
             self.tools = [t for t in d["tools"] if t in TL]
@@ -1062,6 +1409,9 @@ class Farm:
                 if f"{slot}:{st.get(slot)}" in self.owned:
                     self.style[slot] = st[slot]
             self.style["decor"] = [c for c in st.get("decor", []) if c in self.owned and c.startswith("decor:")]
+        for lv in range(2, level_of(self.xp) + 1):                    # gifts for levels reached before they existed
+            if LEVEL_REWARDS.get(lv) and LEVEL_REWARDS[lv] not in self.owned:
+                self.owned.append(LEVEL_REWARDS[lv])
         n = max(1, min(len(HOUSE_NAMES), len(d["beds"])))
         self.open_beds = [max(START_BEDS, min(4, int(x))) for x in d["open_beds"][:n]]
         clock = int(d["clock"]) % 1440
@@ -1088,6 +1438,7 @@ def meta() -> str:
     from .webdemo import meta as demo_meta
     m = json.loads(demo_meta())
     m.update({"prices": PRICE, "levels": LEVELS, "house_names": HOUSE_NAMES,
+              "house_stages": [{"title": t, "desc": d} for t, d in HOUSE_STAGES], "level_rewards": LEVEL_REWARDS,
               "crop_tree": [{"id": c, "level": v[0], "after": v[1], "up": v[2], "row": v[3], "col": v[4]}
                             for c, v in CROP_TREE.items()],
               "up_tree": [{"id": k, "row": r, "col": c, "after": UP_AFTER.get(k, ()), "tool": k in TL}
@@ -1097,15 +1448,23 @@ def meta() -> str:
                             "parks": sorted(u[5])} for u in UPGRADES],
               "items": [{"id": i[0], "title": i[1], "desc": i[2], "cost": i[3], "minutes": i[4]} for i in ITEMS],
               "groups": GROUPS, "ach_bonus": ACH_BONUS, "problem_reward": PROBLEM_REWARD,
-              "callout_fee": CALLOUT_FEE, "tech_fee": TECH_FEE, "fix": FIX,
+              "callout_fee": CALLOUT_FEE, "tech_fee": TECH_FEE, "clean_fix_xp": CLEAN_FIX_XP, "fix": FIX,
               "tools": [{"id": t[0], "title": t[1], "desc": t[2], "cost": t[3]} for t in TOOLS],
               "parts": [{"id": t[0], "title": t[1], "desc": t[2], "cost": t[3]} for t in PARTS],
               "cosmetics": [{"id": c[0], "slot": c[1], "title": c[2], "cost": c[3]} for c in COSMETICS],
               "pens": {k: {"title": v[0], "animal": v[1], "cap": v[2], "cost": v[3], "level": v[4]} for k, v in PENS.items()},
+              "shrooms": {k: {kk: v[kk] for kk in ("name", "local", "bag", "sell", "flushes", "spawn_h", "fruit_h", "t", "rh")} for k, v in SPECIES.items()},
+              "shroom_ups": {k: {"title": v[0], "desc": v[1], "cost": v[2], "level": v[3]} for k, v in SHROOM_UPS.items()},
+              "shroom_build": {"cost": SHROOM_COST, "level": SHROOM_LEVEL},
               "animals": ANIMALS, "fish_grow_h": FISH_GROW_H,
               "seasons": [{"id": s[0], "title": s[1], "odds": s[2], "heat": s[3], "crops": s[4]} for s in SEASONS],
               "season_days": SEASON_DAYS, "year_days": YEAR_DAYS,
               "festivals": {d: {"id": f[0], "title": f[1], "desc": f[2]} for d, f in FESTIVALS.items()},
               "plots": {k: {"col": v[0], "row": v[1], "title": v[2], "cost": v[3], "level": v[4]} for k, v in PLOTS.items()}, "bed_costs": BED_COST, "house_costs": HOUSE_COST,
-              "house_levels": HOUSE_LEVEL})
+              "house_levels": HOUSE_LEVEL, "friend_pts": FRIEND_PTS,
+              "bus_fare": BUS_FARE,
+              "neighbours": [{"id": n[0], "name": n[1], "role": n[2], "likes": n[3], "builds": n[0] in BUILDERS, "visits": n[0] in VISITORS,
+                              "activity": dict(zip(("id", "label", "reward"), ACTIVITY[n[0]])) if n[0] in ACTIVITY else None,
+                              "projects": [{"hearts": h, "id": i, "title": t, "desc": d, "gift": g} for h, i, t, d, g in n[4]]}
+                             for n in NPCS]})
     return json.dumps(m)

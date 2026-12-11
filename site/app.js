@@ -8,6 +8,7 @@ const num = v => Math.round(v).toLocaleString("en");
 const cv = $("farm");
 let g = cv.getContext("2d");
 let mtab = "sell", ttab = "crops";
+let scene = "farm";                    // "farm" or "village": where the farmer is
 let S = null, META = null, speed = 20, armed = null, dragging = null, VW = 320, VH = 200, zoomStep = 0;
 let sel = {h: 0, z: 0}, hoverSpot = null, pop = null;
 const cam = {x: 0, y: 0, tx: 0, ty: 0};
@@ -30,16 +31,22 @@ const mix = (a, b, t) => {
   return "#" + x.map((v, i) => Math.round(v + (y[i] - v) * t).toString(16).padStart(2, "0")).join("");
 };
 const hash = n => { n = Math.sin(n * 12.9898) * 43758.5453; return n - Math.floor(n); };
-const text = (s, x, y, c = "#e8ecef", size = 6) => { g.fillStyle = c; g.font = `${size}px monospace`; g.fillText(s, x, y); };
+let textLater = null;                    // inside a GelasTinta layer, words wait and are written on top, crisp, after the outline pass
+const text = (s, x, y, c = "#e8ecef", size = 6) => { if (textLater) { const m = g.getTransform(); textLater.push([s, x + m.e, y + m.f, c, size]); return; } g.fillStyle = c; g.font = `${size}px monospace`; g.fillText(s, x, y); };
 const BED_Y = [56, 86, 116, 146], BED_X0 = 86, BED_X1 = 292, PATH_Y = 172;
 const LEAF = {tomato: "#3e8f3a", chili: "#2f7a34", cucumber: "#3a9a42", melon: "#5aa54a", strawberry: "#3d8f45",
               lettuce: "#93d354", kangkung: "#3fae5a", amaranth: "#8a3a5a", pakchoi: "#7cc84a", longbean: "#3e9a3a",
-              eggplant: "#3a7a3a", shallot: "#5aa84a", paprika: "#357a34"};
+              eggplant: "#3a7a3a", shallot: "#5aa84a", paprika: "#357a34",
+              rice: "#6ab84a", corn: "#4f9a3a", ginger: "#4a9a42", cassava: "#3e8a3a", sugarcane: "#5a9a4a",
+              okra: "#4f9a3a", bittergourd: "#3e8f3a", pumpkin: "#4a9a3e", watermelon: "#3f8a3a", sweetpotato: "#5a8a3a", patchouli: "#2f6a32", pineapple: "#5a8a5a"};
 const FLOWER = {tomato: "#f5d442", chili: "#f4f4f0", cucumber: "#f5d442", melon: "#f5d442", strawberry: "#f4f4f0",
-                longbean: "#c8a8e8", eggplant: "#b088d8", paprika: "#f4f4f0"};
+                longbean: "#c8a8e8", eggplant: "#b088d8", paprika: "#f4f4f0",
+                okra: "#f6e7a0", bittergourd: "#f5d442", pumpkin: "#f5c442", watermelon: "#f5d442", sweetpotato: "#d8b8f0", patchouli: "#e8d8f0", pineapple: "#c87ab8"};
 const SEASON_SHORT = {dry: "Dry", to_wet: "Rains coming", wet: "Wet", to_dry: "Rains ending"};
 const PRODUCT = {egg: ["Eggs", "eggs"], truffle: ["Truffles", "truffles"], milk: ["Milk", "L"], wool: ["Wool", "bundles"],
-                 fish: ["Catfish", "fish"], mango: ["Mangoes", "mangoes"]};
+                 fish: ["Catfish", "fish"], mango: ["Mangoes", "mangoes"],
+                 oyster: ["Oyster mushrooms", "packs"], woodear: ["Wood ear", "packs"], straw: ["Straw mushrooms", "packs"],
+                 shiitake: ["Shiitake", "packs"], lionsmane: ["Lion's mane", "packs"]};
 const orderName = o => o.crop ? shortName(o.crop) : PRODUCT[o.product][0];
 const orderUnit = o => o.crop ? "kg" : PRODUCT[o.product][1];
 const has = u => S.farm.upgrades.includes(u);
@@ -53,41 +60,249 @@ function daylight() {                  // 0 at night, 1 in full day; twilight ra
 const SEASON_GREEN = {dry: ["#6f8a3c", "#62803a", "#7f9a48", "#9ab05a"], to_wet: ["#5a8240", "#4f7838", "#6a9248", "#86ac5a"],
                       wet: ["#3f7a3a", "#356e32", "#4f8a42", "#6aa858"], to_dry: ["#56803c", "#4b7636", "#669046", "#82a858"]};
 const green = () => { const c = SEASON_GREEN[S.farm.calendar.season]; return S.farm.today.drought ? c.map(x => mix(x, "#b8a060", 0.3)) : c; };
-function ground(t, cx, cy) {
-  const G = green();
-  R(0, 0, VW, VH, mix(G[1], "#1b3a1a", 0.35));                     // forest floor beyond the farm
-  const x0 = Math.max(0, -cx), y0 = Math.max(0, -cy), x1 = Math.min(VW, WORLD_W - cx), y1 = Math.min(VH, WORLD_H - cy);
-  if (x1 > x0 && y1 > y0) R(x0, y0, x1 - x0, y1 - y0, G[0]);
-  for (let k = 0; k < 4; k++) {                                     // dirt roads between the plots
-    const ry = k * (PH + ROAD) - cy, rx = k * (PW + ROAD) - cx;
-    R(-cx, ry, WORLD_W, ROAD, "#8a7350"); R(-cx, ry + 2, WORLD_W, 1, "#a8916a"); R(-cx, ry + ROAD - 3, WORLD_W, 1, "#6b5a3e");
-    R(rx, -cy, ROAD, WORLD_H, "#8a7350"); R(rx + 2, -cy, 1, WORLD_H, "#a8916a"); R(rx + ROAD - 3, -cy, 1, WORLD_H, "#6b5a3e");
+// ---------------------------------------------------------------- textures and the ground, drawn once and cached
+const canvas2 = (w, h) => { const c = document.createElement("canvas"); c.width = w; c.height = h; const x = c.getContext("2d"); x.imageSmoothingEnabled = false; return c; };
+// the GelasTinta finish, as on the farmer: a 1-pixel dark outline round every solid shape, a lit top-left edge, a shaded bottom-right
+function gelasPass(c) {
+  const x = c.getContext("2d", {willReadFrequently: true}), W = c.width, H = c.height, d = x.getImageData(0, 0, W, H), a = d.data;
+  const s = new Uint8Array(W * H);
+  for (let i = 0; i < W * H; i++) s[i] = a[i * 4 + 3] > 200;
+  for (let y = 1; y < H - 1; y++) for (let i = y * W + 1, e = y * W + W - 1; i < e; i++) {
+    const p = i * 4;
+    if (s[i]) {
+      if (!s[i + W] || !s[i + 1]) { a[p] *= 0.7; a[p + 1] *= 0.7; a[p + 2] *= 0.76; }
+      else if (!s[i - W] || !s[i - 1]) { a[p] += (255 - a[p]) * 0.2; a[p + 1] += (255 - a[p + 1]) * 0.2; a[p + 2] += (255 - a[p + 2]) * 0.16; }
+    } else if (s[i - 1] || s[i + 1] || s[i - W] || s[i + W]) { a[p] = 26; a[p + 1] = 20; a[p + 2] = 30; a[p + 3] = 255; }
   }
-  for (let i = 0; i < 160; i++) {                                    // pebbles and wheel ruts on the roads
-    const k = i % 4, along = hash(i + 3) * WORLD_W;
-    R(along - cx, k * (PH + ROAD) + 6 + hash(i + 9) * 12 - cy, 2, 1, "#6b5a3e");
-    R(k * (PW + ROAD) + 6 + hash(i + 11) * 12 - cx, hash(i + 13) * WORLD_H - cy, 1, 2, "#6b5a3e");
+  x.putImageData(d, 0, 0);
+  return c;
+}
+const LAYERS = {};
+function gelasDraw(key, w, h, mx, my, fn) {   // draw fn into its own layer (local pixels), finish it, and stamp it where we are
+  let c = LAYERS[key];
+  if (!c || c.width !== w + 2 * mx || c.height !== h + 2 * my) {
+    c = LAYERS[key] = document.createElement("canvas"); c.width = w + 2 * mx; c.height = h + 2 * my;
+    c.getContext("2d", {willReadFrequently: true}).imageSmoothingEnabled = false;
   }
-  const T = 22;                                                     // a ring of forest round the farm
-  for (let gx = Math.floor((cx - EDGE) / T) * T; gx < cx + VW + T; gx += T)
-    for (let gy = Math.floor((cy - EDGE) / T) * T; gy < cy + VH + T; gy += T) {
-      if (gx > -4 && gx < WORLD_W - T + 4 && gy > -4 && gy < WORLD_H - T + 4) continue;
-      tree(gx + hash(gx * 3 + gy) * 8 - cx, gy + hash(gx + gy * 7) * 8 - cy, 9 + hash(gx + gy) * 4, t, true);
+  c.getContext("2d").clearRect(0, 0, c.width, c.height);
+  const words = textLater = [];
+  try { paintOn(c, () => { g.save(); g.translate(mx, my); try { fn(); } finally { g.restore(); } }); } finally { textLater = null; }
+  g.drawImage(gelasPass(c), -mx, -my);
+  for (const [s, x, y, col, size] of words) text(s, x - mx, y - my, col, size);
+}
+function paintOn(c, fn) { const old = g; g = c.getContext("2d"); g.imageSmoothingEnabled = false; try { fn(); } finally { g = old; } return c; }
+function tile(size, base, layers) {    // a seamless texture: base colour plus layers of speckles that wrap at the edges
+  return paintOn(canvas2(size, size), () => {
+    R(0, 0, size, size, base);
+    for (const [n, w, h, col, seed] of layers) for (let i = 0; i < n; i++) {
+      const x = Math.floor(hash(i * 1.7 + seed) * size), y = Math.floor(hash(i * 2.3 + seed + 7) * size), c = Array.isArray(col) ? col[i % col.length] : col;
+      for (const [dx, dy] of [[0, 0], [-size, 0], [0, -size], [-size, -size]]) R(x + dx, y + dy, w, h, c);
     }
-  const look = S.weather.look, n = {clear: 2, cloudy: 7, rain: 9, storm: 11}[look] || 2;   // cloud shadows drift over the fields
-  g.globalAlpha = look === "clear" ? 0.08 : 0.16;
+  });
+}
+const TEX = {};
+function textures() {                  // grass for this season, dirt, forest canopy; rebuilt when the season changes
+  const G = green(), key = G.join();
+  if (TEX.key === key) return TEX;
+  TEX.key = key;
+  TEX.grass = tile(32, G[0], [[30, 3, 2, G[1], 1], [26, 2, 3, mix(G[0], G[1], 0.5), 2], [60, 1, 2, G[2], 3], [40, 1, 1, G[3], 4], [6, 1, 1, mix(G[3], "#ffffff", 0.3), 5]]);
+  TEX.dirt = tile(32, "#8a7350", [[50, 1, 1, ["#9a8360", "#7a6448"], 11], [24, 2, 1, "#a8916a", 12], [8, 2, 2, "#8a8a80", 13], [8, 1, 1, "#c8c8c0", 14], [10, 2, 1, "#6b5a3e", 15]]);
+  const F = 128, forest = canvas2(F, F);                            // a big tile of mixed trees, so the forest doesn't read as a grid
+  paintOn(forest, () => {
+    R(0, 0, F, F, mix(G[1], "#14301a", 0.62));
+    for (let i = 0; i < 70; i++) { const x = hash(i + 301) * F, y = hash(i + 302) * F; R(x, y, 3, 1, mix(G[1], "#14301a", 0.4)); R(x + 1, y - 1, 1, 1, mix(G[2], "#14301a", 0.3)); }   // ferns on the floor
+    const all = [];
+    for (let gy = 0; gy < 6; gy++) for (let gx = 0; gx < 6; gx++) {
+      const i = gy * 6 + gx, x = (gx + 0.5 + (hash(i + 21) - 0.5) * 0.8) * F / 6, y = (gy + 0.5 + (hash(i + 22) - 0.5) * 0.8) * F / 6;
+      for (const dx of [-F, 0, F]) for (const dy of [-F, 0, F]) all.push([x + dx, y + dy, 9 + hash(i + 23) * 7, treeKind(i)]);
+    }
+    all.sort((p, q) => p[1] - q[1]);                                 // back to front, so lower crowns overlap the ones behind them
+    for (const [x, y, r, v] of all) if (x > -24 && x < F + 24 && y > -24 && y < F + 24) treeSprite(x, y, r, v);
+  });
+  TEX.forest = forest;
+  TEX.water = tile(32, "#3d84c4", [[14, 6, 1, "#5aa0d8", 31], [10, 4, 1, "#2f6aa8", 32], [6, 2, 1, "#bfe3ff", 33]]);
+  return TEX;
+}
+const pat = c => g.createPattern(c, "repeat");
+const scr = () => typeof Screens !== "undefined" ? Screens :   // a page cached from before screens.js still boots: plain loading text, no pictures
+  {card() {}, travel() {}, status(m) { const e = $("loadmsg"); if (e) e.textContent = m; }, done() { $("loading").hidden = true; }};
+const TREES = {};
+const TREE_PAL = [                     // rim, body, mid, light, fleck; some trees flower
+  {c: ["#1e3f20", "#2f5a2a", "#3f7a36", "#5f9e48", "#86c862"]},                                // broadleaf
+  {c: ["#14301f", "#21462c", "#2d5c38", "#457a46", "#6aa060"]},                                // dark evergreen
+  {c: ["#284a1c", "#40702a", "#588a34", "#78a848", "#a2c866"]},                                // young lime-green
+  {c: ["#1e3f20", "#2f5a2a", "#3f7a36", "#5f9e48", "#86c862"], bloom: ["#e86aa0", "#ffc4dc"]},  // pink blossom
+  {c: ["#21462c", "#2f5a2a", "#3f7a36", "#5f9e48", "#86c862"], bloom: ["#e8782a", "#ffc26a"]},  // orange flame tree
+  {palm: true},
+];
+const treeKind = i => { const h = hash(i * 3.7 + 11); return h < 0.34 ? 0 : h < 0.62 ? 1 : h < 0.77 ? 2 : h < 0.84 ? 3 : h < 0.9 ? 4 : 5; };
+function treeSprite(x, y, r, v = 0) {  // a canopy seen from above: a soft shadow, then lobes each shaded from the top-left, so it reads as leaves, not a ball
+  const k = Math.round(r), key = k + ":" + v;
+  if (!TREES[key]) {
+    const s2 = 2 * k + 12, c = canvas2(s2, s2), o = k + 4, pal = TREE_PAL[v] || TREE_PAL[0];
+    paintOn(c, () => {
+      g.globalAlpha = 0.3; disc(o + 3, o + 4, k, "#0b1a10"); g.globalAlpha = 1;
+      if (pal.palm) {                                                 // a palm from above: fronds with leaflets round a brown heart
+        for (let f = 0; f < 8; f++) {
+          const a = f / 8 * 6.283 + hash(k + 5) * 6, len = k * (0.85 + hash(f + k) * 0.2);
+          for (let s = 1; s < len; s++) {
+            const px = o + Math.cos(a) * s, py = o + Math.sin(a) * s, q = s / len;
+            R(px, py, 2, 2, q < 0.55 ? "#3e8f3a" : "#5aa84a");
+            if (s % 2 === 0 && q > 0.2) { R(px - Math.sin(a) * 2, py + Math.cos(a) * 2, 1, 1, "#2f6b2a"); R(px + Math.sin(a) * 2, py - Math.cos(a) * 2, 1, 1, "#7cc95a"); }
+          }
+        }
+        disc(o, o, 2, "#6b4f2a"); R(o - 1, o - 1, 1, 1, "#a8864a");
+        return;
+      }
+      const [rim, body, mid, light, fleck] = pal.c, n = k > 11 ? 6 : 5, turn = hash(k * 7 + v) * 6.283, lobes = [];
+      for (let i = 0; i < n; i++) { const a = turn + i / n * 6.283; lobes.push([o + Math.cos(a) * k * 0.46, o + Math.sin(a) * k * 0.42, k * (0.5 + hash(i + k + v * 3) * 0.14)]); }
+      lobes.push([o - 1, o - 1, k * 0.58]);
+      lobes.sort((p, q) => p[1] - q[1]);
+      for (const [lx, ly, lr] of lobes) disc(Math.round(lx) + 1, Math.round(ly) + 1, Math.round(lr) + 1, rim);   // the outer rim, one shade darker
+      for (const [lx, ly, lr] of lobes) {                             // each lobe: a dark crease, its body, a lighter middle, a lit top-left
+        const X = Math.round(lx), Y = Math.round(ly), L = Math.round(lr);
+        disc(X + 1, Y + 1, L, rim); disc(X, Y, L, body); disc(X - 1, Y - 1, Math.round(L * 0.7), mid);
+        disc(X - Math.round(L * 0.35), Y - Math.round(L * 0.4), Math.max(1, Math.round(L * 0.3)), light);
+      }
+      for (let i = 0; i < k * 2; i++) {                              // light flecks up top, dark specks underneath
+        const a = hash(i + k + v * 13) * 6.283, d = hash(i + k * 3 + v) * (k - 2), px = o + Math.cos(a) * d, py = o + Math.sin(a) * d;
+        R(px, py, 1, 1, px + py < 2 * o - 2 ? fleck : rim);
+      }
+      if (pal.bloom) for (let i = 0; i < k * 2; i++) {               // blossom
+        const a = hash(i * 5 + k) * 6.283, d = hash(i * 7 + k) * (k - 2), px = o + Math.cos(a) * d, py = o + Math.sin(a) * d;
+        R(px, py, 2, 1, pal.bloom[0]); if (px + py < 2 * o) R(px, py - 1, 1, 1, pal.bloom[1]);
+      }
+    });
+    TREES[key] = c;
+  }
+  g.drawImage(TREES[key], Math.round(x - k - 4), Math.round(y - k - 4));
+}
+function tree(x, y, r, t) {            // a tree that sways in the wind (orchard)
+  const sway = Math.round(Math.sin(t / 900 + x * 0.05) * Math.min(1, S.weather.wind / 8));
+  treeSprite(x + sway, y, r);
+}
+const BGP = 220;                       // the cached ground reaches this far beyond the farm
+let bgCanvas = null, bgKey = "";
+function background() {                // roads, grass, the forest ring and the wild plots, drawn only when they change
+  const key = [green().join(), S.farm.land.join()].join("|");
+  if (bgCanvas && key === bgKey) return bgCanvas;
+  bgKey = key;
+  const W = WORLD_W + 2 * BGP, H = WORLD_H + 2 * BGP, T = textures();
+  bgCanvas = bgCanvas || canvas2(W, H);
+  paintOn(bgCanvas, () => {
+    g.save(); g.translate(BGP, BGP);
+    g.fillStyle = pat(T.forest); g.fillRect(-BGP, -BGP, W, H);
+    const wood = [];                                                 // loose trees over the tiled canopy, so the forest never repeats
+    for (let i = 0; i < 420; i++) {
+      const x = -BGP + hash(i + 1201) * W, y = -BGP + hash(i + 1202) * H;
+      if (x > -14 && x < WORLD_W + 14 && y > -14 && y < WORLD_H + 14) continue;
+      if (x < -BGP + 20 || y < -BGP + 20 || x > W - BGP - 20 || y > H - BGP - 20) continue;   // none cut by the canvas edge, where the tiled forest carries on
+      wood.push([x, y, 9 + hash(i + 1203) * 8, treeKind(i + 400)]);
+    }
+    for (const [x, y, r, v] of wood.sort((p, q) => p[1] - q[1])) treeSprite(x, y, r, v);
+    g.fillStyle = pat(T.grass); g.fillRect(-6, -6, WORLD_W + 12, WORLD_H + 12);
+    const edgeAt = (i, out) => { const along = hash(i * 1.3 + 50), side = i % 4;      // a point just outside one of the farm's four sides
+      return side === 0 ? [along * WORLD_W, -out] : side === 1 ? [along * WORLD_W, WORLD_H + out] : side === 2 ? [-out, along * WORLD_H] : [WORLD_W + out, along * WORLD_H]; };
+    for (let i = 0; i < 300; i++) { const out = 3 + hash(i + 701) * 12, [x, y] = edgeAt(i + 700, out); disc(x, y, Math.round(out * 0.7 + hash(i + 702) * 5), pat(T.grass)); }   // a ragged grass verge bites into the trees
+    g.fillStyle = pat(T.dirt);
+    for (let k = 0; k < 4; k++) {                                    // dirt roads with worn edges and wheel ruts
+      const ry = k * (PH + ROAD), rx = k * (PW + ROAD);
+      g.fillRect(0, ry, WORLD_W, ROAD); g.fillRect(rx, 0, ROAD, WORLD_H);
+    }
+    for (let k = 0; k < 4; k++) {
+      const ry = k * (PH + ROAD), rx = k * (PW + ROAD);
+      R(0, ry + 7, WORLD_W, 1, "#7a6448"); R(0, ry + ROAD - 8, WORLD_W, 1, "#7a6448");
+      R(rx + 7, 0, 1, WORLD_H, "#7a6448"); R(rx + ROAD - 8, 0, 1, WORLD_H, "#7a6448");
+      for (let x = 0; x < WORLD_W; x += 3) { R(x, ry - 1 + (hash(x + k) > 0.5 ? 1 : 0), 2, 1, green()[1]); R(x, ry + ROAD - (hash(x + k + 9) > 0.5 ? 1 : 0), 2, 1, green()[1]); }
+      for (let y = 0; y < WORLD_H; y += 3) { R(rx - 1 + (hash(y + k) > 0.5 ? 1 : 0), y, 1, 2, green()[1]); R(rx + ROAD - (hash(y + k + 5) > 0.5 ? 1 : 0), y, 1, 2, green()[1]); }
+    }
+    const edge = [];                                                 // the forest's edge: crowns lean over the verge, bushes and ferns at their feet
+    for (let i = 0; i < 230; i++) { const [x, y] = edgeAt(i + 90, 8 + hash(i + 51) * 14); edge.push([x, y, 9 + hash(i + 52) * 7, treeKind(i + 90)]); }
+    for (const [x, y, r, v] of edge.sort((p, q) => p[1] - q[1])) treeSprite(x, y, r, v);
+    for (let i = 0; i < 160; i++) {
+      const [x, y] = edgeAt(i + 1500, 1 + hash(i + 1501) * 5), w = 2 + Math.round(hash(i + 1502) * 2);
+      if (i % 3) { disc(x, y, w, "#2a5226"); disc(x - 1, y - 1, w - 1, "#3f7a36"); R(x - w + 1, y - w + 1, 2, 1, "#6aa850"); }                     // a bush
+      else for (let k = -2; k <= 2; k++) R(x + k * 2, y - Math.abs(k) + 1, 1, 3 - Math.abs(k), k % 2 ? "#4a8a3e" : "#6aa850");                  // a fern
+    }
+    for (const pid of Object.keys(META.plots)) {
+      const [ox, oy] = plotXY(pid), own = S.farm.land.includes(pid);
+      g.save(); g.translate(ox, oy);
+      if (!own) {                                                     // wild land: bush, trees, rocks, ferns
+        g.globalAlpha = 0.5; R(0, 0, PW, PH, mix(green()[1], "#14301a", 0.4)); g.globalAlpha = 1;
+        for (let i = 0; i < 14; i++) { const x = hash(i + 60 + pid.length) * PW, y = hash(i + 61 + pid.length) * PH; R(x, y, 10, 6, "#3e6a34"); R(x + 2, y - 2, 6, 2, "#5a8a48"); }
+        const wild = [];
+        for (let i = 0; i < 28; i++) wild.push([8 + hash(i + pid.length * 9) * (PW - 16), 8 + hash(i + 5 + pid.length * 9) * (PH - 16), 8 + hash(i + 2) * 7, treeKind(i + pid.length * 5)]);
+        for (const [x, y, r, v] of wild.sort((p, q) => p[1] - q[1])) treeSprite(x, y, r, v);
+        for (let i = 0; i < 10; i++) { const x = hash(i + 40 + pid.length) * PW, y = hash(i + 41) * PH; R(x, y + 1, 7, 4, "#5a5a54"); R(x, y, 7, 4, "#8a8a80"); R(x + 1, y, 4, 1, "#b8b8b0"); }
+      } else for (let i = 0; i < 24; i++) {                            // clover and wildflowers on our own land
+        const x = hash(i + pid.length * 31) * PW, y = hash(i + 9 + pid.length * 31) * PH;
+        R(x, y, 1, 1, ["#f2c14e", "#f1ecd8", "#e88fb0", "#b8d8ff"][i % 4]); if (i % 3 === 0) R(x + 2, y + 1, 1, 1, green()[3]);
+      }
+      g.restore();
+    }
+    g.restore();
+  });
+  return bgCanvas;
+}
+function ground(t, cx, cy) {
+  const bgc = background();
+  blitMirrored(bgc, cx + BGP, cy + BGP, () => {                    // past the cached ground the forest tile simply carries on, lined up with it
+    g.save(); g.translate(-Math.round(cx), -Math.round(cy)); g.fillStyle = pat(textures().forest); g.fillRect(Math.round(cx), Math.round(cy), VW, VH); g.restore(); });
+}
+function blitMirrored(c, sx, sy, beyond) {   // draw a cached map from (sx, sy); past its edges it carries on (as its mirror image, or as beyond() paints it), so a big window never finds a border
+  sx = Math.round(sx); sy = Math.round(sy);
+  const W = c.width, H = c.height;
+  if (sx >= 0 && sy >= 0 && sx + VW <= W && sy + VH <= H) { g.drawImage(c, sx, sy, VW, VH, 0, 0, VW, VH); return; }
+  if (beyond) { beyond(); g.drawImage(c, -sx, -sy); return; }
+  for (const fx of [-1, 0, 1]) for (const fy of [-1, 0, 1]) {
+    const ox = fx * W - sx, oy = fy * H - sy;
+    if (ox >= VW || oy >= VH || ox + W <= 0 || oy + H <= 0) continue;
+    g.save(); g.translate(ox + (fx ? W : 0), oy + (fy ? H : 0)); g.scale(fx ? -1 : 1, fy ? -1 : 1); g.drawImage(c, 0, 0); g.restore();
+  }
+}
+
+// ---------------------------------------------------------------- moving cloud shadows
+const CLOUDS = [];
+function cloudShapes() {               // four soft cloud shadows: a puffy union of discs with a dithered rim
+  for (let k = 0; k < 4; k++) {
+    const W = 150 + k * 30, H = 90 + k * 14, c = canvas2(W, H);
+    paintOn(c, () => {
+      const puffs = 7 + k * 2;
+      for (let i = 0; i < puffs; i++) {
+        const x = W * (0.2 + 0.6 * hash(i + k * 13)), y = H * (0.3 + 0.4 * hash(i + k * 17)), r = H * (0.18 + 0.16 * hash(i + k * 19));
+        disc(x, y, Math.round(r + 4), "#0a1a14");
+      }
+      const id = g.getImageData(0, 0, W, H), d = id.data;            // dither the rim so the edge is soft but still pixel art
+      for (let y = 1; y < H - 1; y++) for (let x = 1; x < W - 1; x++) {
+        const i = (y * W + x) * 4;
+        if (!d[i + 3]) continue;
+        const edge = !d[i + 3 - 4] || !d[i + 3 + 4] || !d[i + 3 - W * 4] || !d[i + 3 + W * 4];
+        const near = !d[i + 3 - 8] || !d[i + 3 + 8] || !d[i + 3 - W * 8] || !d[i + 3 + W * 8];
+        if (edge || (near && (x + y) % 2)) d[i + 3] = 0;
+      }
+      g.putImageData(id, 0, 0);
+    });
+    CLOUDS.push(c);
+  }
+}
+function cloudShadows(t, cx, cy) {
+  const look = S.weather.look, dl = daylight();
+  if (dl < 0.05) return;
+  if (!CLOUDS.length) cloudShapes();
+  if (look === "storm" && hash(Math.floor(t / 90)) > 0.975 && flash <= 0) { flash = 1; sfx.thunder(); }
+  const n = {clear: 3, cloudy: 9, rain: 12, storm: 15}[look] || 3, alpha = ({clear: 0.08, cloudy: 0.16, rain: 0.2, storm: 0.26}[look] || 0.1) * dl;
+  const day = S.farm.calendar.day, ang = hash(day * 7.1) * 6.283 + Math.sin(t / 90000) * 0.5;       // the day's wind, veering slowly
+  const speed = (4 + S.weather.wind * 1.8) / 1000, vx = Math.cos(ang) * speed, vy = Math.sin(ang) * speed;
+  const spanX = WORLD_W + 2 * BGP + 300, spanY = WORLD_H + 2 * BGP + 300;
   for (let i = 0; i < n; i++) {
-    const w = 60 + hash(i) * 90, h = 30 + hash(i + 1) * 40, span = WORLD_W + 400;
-    const x = ((hash(i + 2) * span + t * (4 + S.weather.wind) / 900) % span) - 200 - cx, y = hash(i + 3) * WORLD_H - cy;
-    R(x, y, w, h, "#0b1a10"); R(x + w * 0.2, y - h * 0.25, w * 0.6, h * 1.5, "#0b1a10");
+    const c = CLOUDS[i % 4], sc = 0.8 + 0.25 * Math.sin(t / 9000 + i * 1.7) + 0.4 * hash(i + 3);   // clouds swell and shrink
+    const w = c.width * sc, h = c.height * sc;
+    const x = ((hash(i) * spanX + t * vx) % spanX + spanX) % spanX - BGP - 150 - cx, y = ((hash(i + 1) * spanY + t * vy) % spanY + spanY) % spanY - BGP - 150 - cy;
+    if (x > VW || y > VH || x + w < 0 || y + h < 0) continue;
+    g.globalAlpha = alpha * (0.75 + 0.25 * Math.sin(t / 5000 + i));
+    g.drawImage(c, Math.round(x), Math.round(y), Math.round(w), Math.round(h));
   }
   g.globalAlpha = 1;
-}
-function tree(x, y, r, t, cull = false) {   // a round canopy seen from above
-  if (cull && (x < -30 || y < -30 || x > VW + 30 || y > VH + 30)) return;
-  const sway = Math.round(Math.sin(t / 900 + x * 0.05) * Math.min(1, S.weather.wind / 8));
-  g.globalAlpha = 0.3; disc(x + 3, y + 4, r, "#0b1a10"); g.globalAlpha = 1;
-  disc(x + sway, y, r, "#2f5a2a"); disc(x + sway - 2, y - 2, r - 3, "#3e7a36"); disc(x + sway - 3, y - 4, Math.max(2, r - 7), "#5a9a4a");
 }
 function disc(x, y, r, c) {
   for (let dy = -r; dy <= r; dy++) { const w = Math.round(Math.sqrt(r * r - dy * dy)); R(x - w, y + dy, 2 * w + 1, 1, c); }
@@ -106,15 +321,12 @@ function rain(t, cx, cy) {
     parts.push({x: cx + Math.random() * VW, y: cy + Math.random() * VH, vx: 0, vy: -0.25, life: 10, max: 10, c: "#d8e8f6", gr: 0.05, w: 2});
 }
 
-function grass(seed, t) {              // mottled turf, tufts that bend with the wind, wildflowers (plot coordinates)
+function grass(seed, t) {              // a few tufts on our land that bend with the wind (the rest is in the cached ground)
   const wind = Math.min(2, S.weather.wind / 6), G = green();
-  R(0, 0, PW, PH, G[0]);
-  for (let i = 0; i < 26; i++) { const x = hash(i + seed * 77) * PW, y = hash(i + 3 + seed * 77) * PH; R(x, y, 14 + hash(i) * 20, 6 + hash(i + 1) * 8, G[1]); }
-  for (let i = 0; i < 170; i++) {
+  for (let i = 0; i < 40; i++) {
     const x = hash(i + 3 + seed * 500) * PW, y = hash(i + 7 + seed * 500) * PH, bend = Math.round(Math.sin(t / 500 + x / 13) * wind);
     R(x, y, 1, 2, G[2]); R(x + bend, y - 1, 1, 1, G[3]);
   }
-  for (let i = 0; i < 20; i++) R(hash(i + seed * 31) * PW, hash(i + 9 + seed * 31) * PH, 1, 1, ["#f2c14e", "#f1ecd8", "#e88fb0"][i % 3]);
 }
 
 function windsock(t, h) {
@@ -140,6 +352,73 @@ function plantSprite(x, cy, z, i) {
   const dark = mix(leaf, "#0f2a12", 0.35);
   const s = Math.max(1, Math.round(1 + m * 5 + (seed - 0.5)));
   if (z.stage === "seedling") { R(x, cy - 1, 1, 3, leaf); R(x - 1, cy - 1, 1, 1, leaf); R(x + 1, cy - 2, 1, 1, leaf); return; }
+  if (crop === "rice") {                                     // tufts of blades; golden drooping panicles when ripe
+    const gold = z.stage === "ripe" ? 1 : z.stage === "flowering" ? 0.35 : 0, blade = mix(leaf, "#d8b84a", gold);
+    for (let k = -2; k <= 2; k++) R(x + k, cy - s - 1 + Math.abs(k), 1, s + 3 - Math.abs(k), k % 2 ? blade : mix(blade, "#0f2a12", 0.2));
+    if (gold) for (let k = -2; k <= 2; k += 2) { R(x + k, cy - s - 2, 1, 2, "#e8c35a"); R(x + k + 1, cy - s - 1, 1, 1, "#c8a03a"); }
+    return;
+  }
+  if (crop === "corn" || crop === "sugarcane") {             // a tall stalk with long leaves; a cob, or banded canes
+    const tall = s + 4, col = crop === "corn" ? leaf : "#8a6a8a";
+    R(x, cy - tall, 1, tall + 3, mix(col, "#0f2a12", 0.2));
+    if (crop === "sugarcane") { R(x + 2, cy - tall + 2, 1, tall + 1, col); for (let k = cy - tall; k < cy + 3; k += 3) { R(x, k, 1, 1, "#d8c8a8"); R(x + 2, k + 1, 1, 1, "#d8c8a8"); } }
+    for (let k = 0; k < 3; k++) { const ly = cy - tall + 3 + k * 3, dir = k % 2 ? 1 : -1; R(x + dir, ly, 3 * dir > 0 ? 3 : 1, 1, leaf); R(x + dir * 3, ly + 1, 1, 1, leaf); if (dir < 0) R(x - 3, ly, 3, 1, leaf); }
+    if (crop === "corn" && z.stage !== "growing") R(x, cy - tall - 2, 1, 2, "#d8c060");                      // tassel
+    if (crop === "corn" && z.stage === "ripe") { R(x + 1, cy - 2, 2, 4, "#f2d04a"); R(x + 1, cy - 3, 2, 1, "#6aa04a"); }
+    return;
+  }
+  if (crop === "ginger" || crop === "cassava") {             // a leafy clump; brown roots show at the base when ripe
+    if (crop === "ginger") for (let k = -2; k <= 2; k++) R(x + k, cy - s - 2 + Math.abs(k), 1, s + 2, k % 2 ? leaf : dark);
+    else { R(x, cy - s, 1, s + 2, "#8a5a3a"); for (const [dx, dy] of [[-2, -1], [2, -1], [0, -3], [-3, 1], [3, 1]]) { R(x + dx * 1.4 - 1, cy - s + dy + 2, 3, 2, leaf); R(x + dx * 1.4, cy - s + dy + 2, 1, 1, dark); } }
+    if (z.stage === "ripe") { R(x - 3, cy + 2, 3, 2, crop === "ginger" ? "#d8a860" : "#a8784a"); R(x + 1, cy + 2, 3, 2, crop === "ginger" ? "#c89850" : "#8a6038"); }
+    return;
+  }
+  if (crop === "okra") {                                     // a stiff stalk with hand-shaped leaves; pods point up when ripe
+    const tall = s + 3, red = z.variant && /Red/.test(z.variant);
+    R(x, cy - tall, 1, tall + 3, red ? "#8a3a3a" : dark);
+    for (let k = 0; k < 3; k++) { const ly = cy - tall + 2 + k * 3, d = k % 2 ? 1 : -1; R(x + (d > 0 ? 1 : -3), ly, 3, 2, leaf); R(x + (d > 0 ? 3 : -3), ly - 1, 1, 1, leaf); R(x + (d > 0 ? 1 : -2), ly + 1, 1, 1, dark); }
+    if (z.stage === "flowering") { R(x + 1, cy - tall - 1, 2, 2, FLOWER.okra); R(x + 1, cy - tall, 1, 1, "#8a2a4a"); }
+    if (z.stage === "ripe") for (const dx of [-2, 2]) { R(x + dx, cy - tall + 3, 1, 4, red ? "#b5402f" : "#7cc242"); R(x + dx, cy - tall + 3, 1, 1, mix(red ? "#b5402f" : "#7cc242", "#ffffff", 0.4)); }
+    return;
+  }
+  if (crop === "bittergourd") {                              // a vine on a stake; warty fruit hangs when ripe
+    R(x, cy - s - 3, 1, 2 * s + 5, "#8a6a3a"); R(x - 3, cy - s - 3, 7, 1, "#8a6a3a");
+    for (let k = 0; k < s + 3; k++) { const vx = x - 3 + (k * 5) % 7, vy = cy - s - 2 + k * 2; R(vx, vy, 2, 2, k % 2 ? leaf : dark); R(vx, vy, 1, 1, mix(leaf, "#e9f7c4", 0.3)); }
+    if (z.stage === "flowering") R(x + 2, cy - 2, 1, 1, FLOWER.bittergourd);
+    if (z.stage === "ripe") for (const dx of [-3, 2]) { R(x + dx, cy - 2, 2, 5, "#5aa83a"); R(x + dx, cy - 1, 1, 1, "#8ad85a"); R(x + dx + 1, cy + 1, 1, 1, "#8ad85a"); }
+    return;
+  }
+  if (crop === "pumpkin" || crop === "watermelon") {         // a sprawling vine of big leaves; a pumpkin or a striped melon
+    const rw = s + 2;
+    for (let k = 0; k < 6 + rw; k++) {
+      const lx = x + (hash(seed * 11 + k) - 0.5) * 2 * rw, ly = cy + (hash(seed * 19 + k) - 0.5) * s;
+      R(lx - 2, ly - 1, 4, 3, dark); R(lx - 2, ly - 1, 3, 2, leaf); R(lx - 1, ly - 1, 1, 1, mix(leaf, "#e9f7c4", 0.35));
+    }
+    if (z.stage === "flowering") for (let k = 0; k < 2; k++) R(x - 2 + k * 4, cy - 1, 2, 1, FLOWER[crop]);
+    if (z.stage === "ripe") {
+      if (crop === "pumpkin") { R(x - 3, cy - 1, 6, 4, "#e8862c"); R(x - 3, cy - 1, 6, 1, "#f2a85a"); R(x - 1, cy - 1, 1, 4, "#c86a1c"); R(x + 1, cy - 1, 1, 4, "#c86a1c"); R(x, cy - 2, 1, 1, "#5a8a2a"); }
+      else { R(x - 4, cy - 1, 7, 4, "#2f7a2f"); for (let k = -3; k < 3; k += 2) R(x + k, cy - 1, 1, 4, "#5aa84a"); R(x - 3, cy - 1, 4, 1, "#7cc86a"); }
+    }
+    return;
+  }
+  if (crop === "sweetpotato") {                              // a low carpet of heart-shaped leaves; purple roots when ripe
+    for (let k = 0; k < 5 + s; k++) { const lx = x + (hash(seed * 7 + k) - 0.5) * 2 * (s + 1), ly = cy + (hash(seed * 5 + k) - 0.5) * s; R(lx - 1, ly, 3, 2, k % 3 ? leaf : "#7a5a8a"); R(lx, ly + 2, 1, 1, dark); }
+    if (z.stage === "flowering") R(x, cy - 1, 1, 1, FLOWER.sweetpotato);
+    if (z.stage === "ripe") { R(x - 3, cy + 2, 3, 2, "#9a4a8a"); R(x + 1, cy + 2, 3, 2, "#7a3a6a"); R(x - 3, cy + 2, 1, 1, "#c88ab8"); }
+    return;
+  }
+  if (crop === "patchouli") {                                // a dense, dark, fragrant bush with soft fuzzy leaves
+    for (let k = 0; k < 6 + 2 * s; k++) { const lx = x + (hash(seed * 23 + k) - 0.5) * 2 * s, ly = cy - s / 2 + (hash(seed * 29 + k) - 0.5) * 1.6 * s; R(lx - 1, ly - 1, 3, 3, dark); R(lx - 1, ly - 1, 2, 2, leaf); R(lx, ly - 1, 1, 1, "#7aa87a"); }
+    if (z.stage === "flowering" || z.stage === "ripe") for (let k = 0; k < 2; k++) R(x - 1 + k * 2, cy - s - 1, 1, 2, FLOWER.patchouli);
+    return;
+  }
+  if (crop === "pineapple") {                                // a rosette of spiky leaves; the fruit rises from the middle
+    for (const [dx, h2] of [[-4, 2], [-3, 4], [-1, 5], [1, 5], [3, 4], [4, 2]]) { const hh = Math.max(1, Math.round(h2 * (0.5 + m * 0.6))); R(x + dx, cy - hh + 1, 1, hh + 1, dx % 2 ? leaf : dark); }
+    R(x - 4, cy + 1, 9, 1, dark);
+    if (z.stage === "flowering") { R(x - 1, cy - 4, 3, 3, FLOWER.pineapple); }
+    if (z.stage === "ripe") { R(x - 1, cy - 6, 3, 5, "#e8b83a"); R(x - 1, cy - 6, 1, 5, "#f2d06a"); R(x, cy - 4, 1, 1, "#a8761b"); R(x + 1, cy - 2, 1, 1, "#a8761b"); R(x - 1, cy - 8, 3, 2, "#4a8a3a"); R(x, cy - 9, 1, 1, "#4a8a3a"); }
+    return;
+  }
   if (crop === "shallot") {                                  // upright green shoots; bulbs show when ripe
     for (let k = -1; k <= 1; k++) R(x + k * 2, cy - s - 1 + Math.abs(k), 1, s + 2, k ? leaf : dark);
     if (z.stage === "ripe") { R(x - 2, cy + 1, 5, 3, "#b0506a"); R(x - 1, cy + 1, 3, 1, "#d88aa0"); }
@@ -361,21 +640,80 @@ const RANCH_PARTS = ["lumber", "grain", "hay", "pellets", "vet_kit", "fertilizer
 const penCenter = pid => { const [pl, x, y, w, h] = PEN_RECT[pid], [ox, oy] = plotXY(pl); return [ox + x + w / 2, oy + y + h / 2]; };
 const SPRITE = {};
 for (const n of ["hen", "cow", "sheep", "pig"]) { const im = new Image(); im.onload = () => { im.ok = true; }; im.src = `img/sprites/${n}.png`; SPRITE[n] = im; }
-function beast(n, x, y, t, i, dir, hop = 0) {   // one of the farm's animals; the sprites face right
+const DARK = {};
+function darkSprite(n) {               // a dimmed copy of an animal for sleeping
   const im = SPRITE[n];
+  if (!DARK[n] && im.ok) DARK[n] = paintOn(canvas2(im.width, im.height), () => {
+    g.drawImage(im, 0, 0); g.globalCompositeOperation = "source-atop"; g.globalAlpha = 0.35; R(0, 0, im.width, im.height, "#101830");
+  });
+  return DARK[n];
+}
+function pose(n, x, y, dir, {sy = 1, dy = 0, dark = false} = {}) {   // draw an animal squashed or lowered: eating, resting, asleep
+  const im = (dark && darkSprite(n)) || SPRITE[n];
   g.globalAlpha = 0.3; R(x - im.width * 0.35, y - 2, im.width * 0.7, 3, "#0b1a10"); g.globalAlpha = 1;
-  if (!im.ok) { R(x - 4, y - 6, 8, 6, "#f1ecd8"); return; }
-  g.save(); g.translate(Math.round(x), Math.round(y - hop)); if (dir < 0) g.scale(-1, 1);
+  if (!im || !SPRITE[n].ok) { R(x - 4, y - 6, 8, 6, "#f1ecd8"); return; }
+  g.save(); g.translate(Math.round(x), Math.round(y + dy)); if (dir < 0) g.scale(-1, 1); g.scale(1, sy);
   g.drawImage(im, -Math.round(im.width / 2), -im.height); g.restore();
 }
-function wander(i, x0, y0, w, h, t, speed2 = 1) {   // slow wandering inside a pen: position and facing
-  const a = t / (2600 / speed2) + i * 2.1, px = x0 + w * (0.5 + 0.38 * Math.sin(a + hash(i) * 6)), py = y0 + h * (0.5 + 0.34 * Math.sin(a * 0.7 + hash(i + 3) * 6));
-  return [px, py, Math.cos(a + hash(i) * 6) >= 0 ? 1 : -1];
+const SPEED = {hen: 22, pig: 9, cow: 7, sheep: 9};
+const AG = {};
+function herd(t, pid, pen, kind, x0, y0, w, h) {   // each animal walks, eats, grazes, rests, wallows, and sleeps in the shelter at night
+  const list = AG[pid] || (AG[pid] = []);
+  while (list.length < pen.n) list.push({x: x0 + w * (0.25 + 0.5 * Math.random()), y: y0 + h * (0.45 + 0.4 * Math.random()), tx: null, act: "idle", until: 0, dir: 1, i: list.length});
+  list.length = pen.n;
+  const m = S.clock_min, night = m >= 19 * 60 || m < 5 * 60 + 30, hungry = pen.feed <= 15;
+  const feeder = [x0 + w - 27, y0 + 32], shelter = [x0 + 34, y0 + 66], mud = [x0 + w * 0.65, y0 + h * 0.62];
+  const lo = [x0 + 14, y0 + 54], hi = [x0 + w - 14, y0 + h - 14];
+  const go = (a, x, y, act, dur) => { a.tx = Math.max(lo[0], Math.min(hi[0], x)); a.ty = Math.max(lo[1] - 20, Math.min(hi[1], y)); a.next = act; a.dur = dur; a.act = "walk"; };
+  for (const a of list) {
+    if (night) { if (a.next !== "sleep" && a.act !== "sleep") go(a, shelter[0] + (a.i % 4) * 9 - 12, shelter[1] + Math.floor(a.i / 4) * 8, "sleep", 1e9); }
+    else if (a.act === "sleep") { a.act = "idle"; a.until = 0; a.next = null; }
+    if (pen.sick && a.i === 0 && a.act !== "walk") { a.act = "sick"; a.until = t + 4000; }
+    if (a.act !== "walk" && t > a.until && !night) {
+      const r = Math.random();
+      if (hungry) go(a, feeder[0] + (a.i % 3) * 8 - 8, feeder[1] + 14, "beg", 4000 + Math.random() * 3000);
+      else if (kind === "pig" && S.weather.t_out > 29 && r < 0.35) go(a, mud[0] + (Math.random() - 0.5) * 20, mud[1] + (Math.random() - 0.5) * 12, "wallow", 6000 + Math.random() * 6000);
+      else if (r < 0.25) go(a, feeder[0] + (a.i % 3) * 8 - 8, feeder[1] + 14, "eat", 3000 + Math.random() * 3000);
+      else if (r < 0.5) { a.act = kind === "hen" ? "peck" : "graze"; a.until = t + 3000 + Math.random() * 4000; }
+      else if (r < 0.65) { a.act = "rest"; a.until = t + 4000 + Math.random() * 5000; }
+      else go(a, lo[0] + Math.random() * (hi[0] - lo[0]), lo[1] + Math.random() * (hi[1] - lo[1]), "idle", 800 + Math.random() * 1500);
+    }
+    if (a.act === "walk") {
+      const dx = a.tx - a.x, dy = a.ty - a.y, d = Math.hypot(dx, dy), step = SPEED[kind] * frameDt;
+      if (Math.abs(dx) > 0.5) a.dir = Math.sign(dx);
+      if (d <= step) { a.x = a.tx; a.y = a.ty; a.act = a.next || "idle"; a.until = t + (a.dur || 1000); if (a.act === "eat") a.dir = 1; }
+      else { a.x += dx / d * step; a.y += dy / d * step; }
+    }
+  }
+  list.slice().sort((a, b) => a.y - b.y).forEach(a => {
+    const beat = Math.floor(t / 280 + a.i * 2) % 2;
+    if (a.act === "walk") pose(kind, a.x, a.y, a.dir, {dy: Math.floor(t / 120 + a.i) % 2 ? -1 : 0});
+    else if (a.act === "eat" || a.act === "graze" || a.act === "peck") {
+      pose(kind, a.x, a.y, a.dir, {sy: beat ? 0.92 : 1, dy: beat ? 1 : 0});
+      if (beat && hash(a.i + Math.floor(t / 280)) > 0.6) R(a.x + a.dir * 6, a.y - 2, 1, 1, a.act === "eat" ? "#e8c35a" : "#6fa652");
+    } else if (a.act === "rest") pose(kind, a.x, a.y, a.dir, {sy: 0.84});
+    else if (a.act === "sleep") {
+      pose(kind, a.x, a.y, a.dir, {sy: 0.76, dark: true});
+      if (a.i % 2 === 0) { const q = ((t / 1600) + a.i * 0.3) % 1; g.globalAlpha = 1 - q; text("z", a.x + 4 + q * 6, a.y - 16 - q * 10, "#e8ecff", 6 + Math.round(q * 3)); g.globalAlpha = 1; }
+    } else if (a.act === "wallow") {
+      pose(kind, a.x, a.y, a.dir, {sy: 0.8});
+      g.globalAlpha = 0.85; R(a.x - 14, a.y - 6, 28, 6, "#5b4026"); g.globalAlpha = 1;
+    } else if (a.act === "beg") {
+      pose(kind, a.x, a.y, a.dir, {dy: beat ? -1 : 0});
+      if (a.i === 0 && Math.floor(t / 500) % 2) { R(a.x - 3, a.y - 30, 7, 9, "#f1ecd8"); text("?", a.x - 1, a.y - 23, "#8a2a22", 7); }
+    } else if (a.act === "sick") {
+      pose(kind, a.x, a.y, a.dir, {sy: 0.78, dark: true}); text("~", a.x - 2, a.y - 20, "#8ad84a", 8);
+    } else pose(kind, a.x, a.y, a.dir);
+  });
+  if (pen.n && !night && Math.random() < frameDt / 9) call(kind, pid);   // now and then an animal calls
+  if (kind === "hen" && pen.n && m >= 5 * 60 + 30 && m < 6 * 60 && Math.random() < frameDt / 6) call("rooster", pid);
 }
 function dirt(x0, y0, w, h, pen, k) { for (let i = 0; i < (100 - pen.clean) / 4; i++) R(x0 + 6 + hash(i + k) * (w - 12), y0 + 30 + hash(i + k + 9) * (h - 40), 2, 1, "#6b4f2a"); }
 function fenceBox(x0, y0, w, h) {
-  for (let x = x0; x < x0 + w; x += 6) { R(x, y0, 1, 6, "#a8865a"); R(x, y0 + h - 6, 1, 6, "#a8865a"); }
-  R(x0, y0 + 2, w, 1, "#c9a36a"); R(x0, y0 + h - 4, w, 1, "#c9a36a");
+  const g0 = x0 + w / 2 - 8, g1 = x0 + w / 2 + 8;              // a gate in the middle of the bottom side
+  for (let x = x0; x < x0 + w; x += 6) { R(x, y0, 1, 6, "#a8865a"); if (x < g0 - 1 || x > g1) R(x, y0 + h - 6, 1, 6, "#a8865a"); }
+  R(x0, y0 + 2, w, 1, "#c9a36a"); R(x0, y0 + h - 4, g0 - x0, 1, "#c9a36a"); R(g1, y0 + h - 4, x0 + w - g1, 1, "#c9a36a");
+  R(g0 - 2, y0 + h - 8, 2, 8, "#7a5530"); R(g1, y0 + h - 8, 2, 8, "#7a5530");
   for (let y = y0; y < y0 + h; y += 6) { R(x0, y, 2, 1, "#a8865a"); R(x0 + w - 2, y, 2, 1, "#a8865a"); }
 }
 function stakes(x0, y0, w, h, label, cost, level, hov) {   // owned ground, nothing built yet
@@ -385,11 +723,25 @@ function stakes(x0, y0, w, h, label, cost, level, hov) {   // owned ground, noth
   R(cx - 1, cy + 8, 2, 18, "#7a5530"); R(cx - 32, cy - 12, 64, 24, hov ? "#c9a36a" : "#a8865a"); R(cx - 30, cy - 10, 60, 20, "#e8d9a8");
   text(label, cx - 27, cy - 2, "#5b3b26", 7); text(`${num(cost)} LV${level}`, cx - 27, cy + 7, "#8a2a22", 6);
 }
-function shed(x, y, w, h, roof, wall) {  // a small building seen from above: roof, ridge, front wall
-  g.globalAlpha = 0.3; R(x + 4, y + 4, w, h, "#0b1a10"); g.globalAlpha = 1;
-  R(x, y + h - 8, w, 8, wall); R(x, y, w, h - 8, roof);
-  for (let k = 3; k < h - 8; k += 4) R(x, y + k, w, 1, mix(roof, "#000000", 0.18));
-  R(x, y + (h - 8) / 2 - 1, w, 2, mix(roof, "#ffffff", 0.25));
+const ROOFS = {};
+function shingles(roof) {              // a roof-tile texture for one colour: staggered tiles, lit edges, shadowed seams
+  if (!ROOFS[roof]) ROOFS[roof] = paintOn(canvas2(8, 8), () => {
+    R(0, 0, 8, 8, roof); R(0, 3, 8, 1, mix(roof, "#000000", 0.3)); R(0, 7, 8, 1, mix(roof, "#000000", 0.3));
+    R(0, 0, 8, 1, mix(roof, "#ffffff", 0.18)); R(0, 4, 8, 1, mix(roof, "#ffffff", 0.18));
+    R(3, 0, 1, 3, mix(roof, "#000000", 0.22)); R(7, 4, 1, 3, mix(roof, "#000000", 0.22));
+  });
+  return ROOFS[roof];
+}
+function shed(x, y, w, h, roof, wall) {  // a building seen from above: tiled roof with a ridge, eaves, front wall with planks
+  g.globalAlpha = 0.3; R(x + 4, y + 5, w, h, "#0b1a10"); g.globalAlpha = 1;
+  R(x, y + h - 8, w, 8, wall);
+  for (let k = x + 3; k < x + w; k += 5) R(k, y + h - 8, 1, 8, mix(wall, "#000000", 0.15));
+  R(x, y + h - 8, w, 1, mix(wall, "#000000", 0.3));
+  g.save(); g.translate(x, y); g.fillStyle = g.createPattern(shingles(roof), "repeat"); g.fillRect(0, 0, w, h - 8); g.restore();
+  const ridge = y + Math.round((h - 8) / 2) - 1;
+  R(x, ridge, w, 2, mix(roof, "#ffffff", 0.3)); R(x, ridge + 2, w, 1, mix(roof, "#000000", 0.35));
+  R(x, y + h - 9, w, 1, mix(roof, "#000000", 0.45)); R(x, y, w, 1, mix(roof, "#ffffff", 0.2));
+  R(x, y, 1, h - 8, mix(roof, "#ffffff", 0.15)); R(x + w - 1, y, 1, h - 8, mix(roof, "#000000", 0.3));
 }
 function penArea(t, pid) {
   const [plot, x0, y0, w, h] = PEN_RECT[pid], pen = S.farm.ranch[pid], P = META.pens[pid];
@@ -414,15 +766,7 @@ function penArea(t, pid) {
     if (pid === "barn") dl(Math.floor(pen.stock), i => { R(x0 + 112 + i * 8, y0 + 18, 6, 8, "#c3c9ce"); R(x0 + 113 + i * 8, y0 + 17, 4, 1, "#9aa5af"); });
     if (pid === "pasture") dl(Math.floor(pen.stock), i => disc(x0 + 70 + i * 9, y0 + 24, 3, "#f4f1e8"));
     if (pid === "pigs") dl(Math.floor(pen.stock), i => disc(x0 + 14 + i * 8, y0 + 60, 2, "#5b3f2a"));
-    const kind = {coop: "hen", pigs: "pig", barn: "cow", pasture: "sheep"}[pid];
-    const order = [];
-    for (let i = 0; i < pen.n; i++) { const [ax, ay, dir] = wander(i, x0 + 16, y0 + 56, w - 32, h - 70, t, kind === "hen" ? 1.8 : 0.7); order.push([ay, ax, dir, i]); }
-    order.sort((a, b) => a[0] - b[0]);                             // nearer animals drawn last
-    for (const [ay, ax, dir, i] of order) {
-      const peck = kind === "hen" && pen.feed > 15 && Math.floor(t / 380 + i * 3) % 4 === 0;
-      beast(kind, ax, ay, t, i, dir, peck ? 0 : Math.floor(t / 260 + i) % 2 === 0 && kind === "hen" ? 1 : 0);
-      if (pen.sick && i === 0) text("~", ax - 2, ay - 22, "#8ad84a", 8);
-    }
+    herd(t, pid, pen, {coop: "hen", pigs: "pig", barn: "cow", pasture: "sheep"}[pid], x0, y0, w, h);
     fenceBox(x0, y0, w, h);
   }
   if (hov) { R(x0, y0 - 2, w, 1, "#f2c14e"); R(x0, y0 + h + 1, w, 1, "#f2c14e"); }
@@ -430,7 +774,11 @@ function penArea(t, pid) {
 }
 function pond(t, x0, y0, w, h, pen) {
   const water = mix("#3d84c4", "#5a8a3a", (100 - pen.clean) / 100);
-  R(x0 + 10, y0 + 16, w - 20, h - 30, "#8a7350"); R(x0 + 16, y0 + 22, w - 32, h - 42, water);                 // bank and water
+  R(x0 + 10, y0 + 16, w - 20, h - 30, "#8a7350"); R(x0 + 12, y0 + 18, w - 24, h - 34, "#a8916a");          // bank and water
+  g.save(); g.translate(Math.round(t / 400) % 32, 0); g.fillStyle = pat(textures().water);
+  g.fillRect(x0 + 16 - Math.round(t / 400) % 32, y0 + 22, w - 32, h - 42); g.restore();
+  g.globalAlpha = (100 - pen.clean) / 140; R(x0 + 16, y0 + 22, w - 32, h - 42, "#5a8a3a"); g.globalAlpha = 1;
+  R(x0 + 16, y0 + 22, w - 32, 2, "#2a5a8a");
   for (let k = 0; k < 9; k++) { const rx = x0 + 24 + ((k * 37 + t * 0.01) % (w - 60)); R(rx, y0 + 34 + k * 14, 10, 1, mix(water, "#ffffff", 0.35)); }
   const grown = Math.min(1, pen.stock / META.fish_grow_h), size = 2 + Math.round(grown * 4);
   for (let i = 0; i < Math.min(16, Math.ceil(pen.n / 2)); i++) {
@@ -465,12 +813,188 @@ function penBubble(t, x, y, pen) {
   else { g.globalAlpha = 0.7; R(x - 4, y - 4, 9, 9, "#1c2140"); gear(x, y, "#9aa0c4"); g.globalAlpha = 1; }
 }
 
+// ---------------------------------------------------------------- the farmhouse: ten stages, one per level
+let HOUSE_WIN = [];                    // window positions of the current house, for the night glow
+function thatch(x, y, w, h) {          // palm thatch seen from above: straw strokes, a dark ridge, a ragged fringe
+  R(x, y, w, h, "#c8a860");
+  for (let j = 0; j < h; j += 2) for (let i = (j % 4) ? 0 : 2; i < w; i += 4) R(x + i, y + j, 2, 1, (i + j) % 8 ? "#b08848" : "#dcc078");
+  R(x, y + Math.floor(h / 2) - 1, w, 2, "#8a6a38");
+  for (let i = 0; i < w; i += 2) R(x + i, y + h, 1, 1 + (i % 4 ? 1 : 0), "#a88040");
+  R(x - 1, y, 1, h, "#8a6a38"); R(x + w, y, 1, h, "#8a6a38");
+}
+function bamboo(x, y, w, h) {          // a wall of bamboo poles with their nodes
+  R(x, y, w, h, "#c8b070");
+  for (let i = 0; i < w; i += 3) { R(x + i, y, 1, h, "#9a8048"); for (let j = (i % 6) ? 2 : 5; j < h; j += 6) R(x + i + 1, y + j, 2, 1, "#a88a50"); }
+}
+function planks(x, y, w, h, c) { R(x, y, w, h, c); for (let j = 2; j < h; j += 3) R(x, y + j, w, 1, mix(c, "#000000", 0.2)); for (let i = 7; i < w; i += 13) R(x + i, y, 1, h, mix(c, "#000000", 0.12)); }
+function plaster(x, y, w, h) {
+  R(x, y, w, h, "#f0ead8"); for (let i = 0; i < w * h / 30; i++) R(x + hash(i + x) * w, y + hash(i + y) * h, 1, 1, "#ddd6c2");
+  R(x, y + h - 3, w, 3, "#9a7a5a"); R(x, y, w, 1, "#c8c0a8");
+}
+function windowAt(x, y, shutters = false) {
+  if (shutters) { R(x - 4, y, 3, 9, "#2f6b8a"); R(x + 11, y, 3, 9, "#2f6b8a"); }
+  R(x - 1, y - 1, 12, 11, "#8a6a4a"); R(x, y, 10, 9, "#7fb8e0"); R(x + 1, y + 1, 3, 3, "#cfeaff"); R(x + 4, y, 1, 9, "#8a6a4a"); R(x, y + 4, 10, 1, "#8a6a4a");
+  HOUSE_WIN.push([x + 5, y + 4]);
+}
+function door(x, y, h = 14, c = "#5b3b26") { R(x - 1, y - 1, 12, h + 1, "#3a2418"); R(x, y, 10, h, c); R(x + 7, y + h / 2, 1, 2, "#f2c14e"); }
+function hipRoof(x, y, w, h, roof) {    // a limasan roof from above: front and back slopes, triangular hips, a short ridge
+  g.save(); g.translate(x, y); g.fillStyle = g.createPattern(shingles(roof), "repeat"); g.fillRect(0, 0, w, h); g.restore();
+  for (let j = 0; j < h; j++) { const tw = Math.min(j, h - j) * 0.9; R(x, y + j, tw, 1, mix(roof, "#000000", 0.25)); R(x + w - tw, y + j, tw, 1, mix(roof, "#000000", 0.32)); }
+  R(x + h / 2, y + Math.floor(h / 2) - 1, w - h, 2, mix(roof, "#ffffff", 0.3));
+  R(x, y, w, 1, mix(roof, "#ffffff", 0.2)); R(x, y + h - 1, w, 1, mix(roof, "#000000", 0.45));
+}
+function joglo(x, y, w, h, roof, gold) { // a joglo roof: a wide lower roof and a steep raised centre, with carved trim
+  hipRoof(x, y, w, h, roof);
+  const ix = x + w * 0.28, iy = y + h * 0.18, iw = w * 0.44, ih = h * 0.64;
+  g.globalAlpha = 0.35; R(ix + 3, iy + 3, iw, ih, "#000000"); g.globalAlpha = 1;
+  hipRoof(ix, iy, iw, ih, mix(roof, "#000000", 0.15));
+  if (gold) { R(x, y + h - 2, w, 1, "#f2c14e"); R(ix, iy + ih - 1, iw, 1, "#f2c14e"); R(ix + ih / 2 - 2, iy + ih / 2 - 3, 3, 5, "#f2c14e"); R(ix + iw - ih / 2 - 1, iy + ih / 2 - 3, 3, 5, "#f2c14e"); }
+}
+function farmhouse(t, L) {             // the house for level L (1..10); the door is always at x 199..209, at the path
+  HOUSE_WIN = [];
+  const shadow = (x, y, w, h) => { g.globalAlpha = 0.3; R(x + 4, y + 5, w, h, "#0b1a10"); g.globalAlpha = 1; };
+  const smoke = (x, y) => { if (Math.floor(t / 400) % 3 === 0) { g.globalAlpha = 0.4; disc(x, y - (t / 400 % 3), 3, "#c3c9ce"); g.globalAlpha = 1; } };
+  if (L <= 2) {                                                     // bamboo hut, then a porch and a bench
+    const x = L === 1 ? 182 : 178, w = L === 1 ? 44 : 52;
+    shadow(x, 34, w, 42); bamboo(x, 62, w, 14); thatch(x - 2, 32, w + 4, 30);
+    door(199, 64, 12, "#7a5530"); HOUSE_WIN.push([214, 68]);
+    if (L === 2) { R(x + 2, 76, w - 4, 8, "#a88a50"); for (const px of [x + 2, x + w - 4]) R(px, 74, 2, 12, "#7a5530"); thatch(x, 74, w, 4);
+      R(x + w - 18, 80, 12, 3, "#8a6a3a"); R(x + w - 18, 83, 1, 2, "#5a4020"); R(x + w - 7, 83, 1, 2, "#5a4020"); }
+    return;
+  }
+  if (L === 3) {                                                    // wooden house with a tile roof
+    shadow(166, 22, 76, 54); planks(166, 58, 76, 18, "#a87a4a"); shed(166, 22, 76, 44, "#b0563a", "#a87a4a");
+    door(199, 62); windowAt(174, 64); windowAt(224, 64);
+    for (const px of [170, 236]) { R(px, 76, 5, 4, "#a8503a"); R(px + 1, 74, 3, 2, "#e0574b"); }
+    return;
+  }
+  if (L === 4) {                                                    // limasan house, veranda, water tower
+    shadow(160, 16, 88, 62); plaster(160, 56, 88, 20); hipRoof(158, 14, 92, 44, "#a8462e");
+    door(199, 60, 16); windowAt(170, 62); windowAt(228, 62);
+    R(158, 76, 92, 8, "#c8b890"); for (let px = 158; px <= 246; px += 22) R(px, 74, 2, 10, "#7a5530");
+    R(262, 40, 2, 40, "#7a7a7a"); R(276, 40, 2, 40, "#7a7a7a"); R(262, 60, 16, 1, "#7a7a7a"); R(260, 26, 20, 16, "#5aa0c8"); R(262, 28, 4, 12, "#8ac8e8"); R(260, 26, 20, 2, "#3a7aa8");
+    return;
+  }
+  // level 5 and up: the brick house, growing
+  const two = L >= 7;
+  shadow(150, 8, 112, 72);
+  if (L >= 6) { shadow(262, 26, 22, 54); plaster(262, 58, 22, 20); shed(262, 26, 22, 40, "#9a3a2a", "#f0ead8"); R(272, 22, 5, 8, "#7a7a7a"); smoke(274, 20); windowAt(267, 62); }
+  plaster(150, 54, 112, 26);
+  if (two) {                                                        // the lower roof as an eave band, then the upper floor
+    shed(150, 44, 112, 18, L >= 10 ? "#5a2a20" : "#9a3a2a", "#f0ead8");
+    plaster(160, 28, 92, 18); windowAt(170, 32, true); windowAt(232, 32, true); windowAt(200, 32);
+    R(174, 44, 64, 2, "#5b3b26"); for (let px = 174; px <= 238; px += 4) R(px, 42, 1, 4, "#5b3b26");   // the balcony rail
+    if (L >= 10) joglo(150, 0, 112, 34, "#4a2418", true); else shed(158, 4, 96, 28, "#9a3a2a", "#f0ead8");
+  } else shed(150, 8, 112, 50, "#9a3a2a", "#f0ead8");
+  door(199, 64, 16); windowAt(160, 64, true); windowAt(178, 64, true); windowAt(226, 64, true); windowAt(244, 64, true);
+  if (L >= 6 && L < 9) { R(228, 12, 22, 12, "#2a4a7a"); for (let i = 0; i < 22; i += 4) R(228 + i, 12, 1, 12, "#5a8ac8"); R(228, 8, 22, 4, "#e8ecef"); }   // solar water heater
+  if (L === 9) for (let k = 0; k < 3; k++) {                         // solar panels (at level 10 they move to the garage)
+    const px = 156 + k * 30; R(px, two ? 10 : 14, 26, 14, "#1d2a5a");
+    for (let i = 0; i < 26; i += 6) R(px + i, two ? 10 : 14, 1, 14, "#4a6aa8"); R(px, (two ? 10 : 14) + 7, 26, 1, "#4a6aa8"); R(px + 1, (two ? 10 : 14) + 1, 4, 2, "#8ab0e8");
+  }
+  if (L < 10) { R(246, two ? 2 : 6, 8, 10, "#7a7a7a"); smoke(250, two ? 0 : 4); }
+  for (const px of [140, 282]) for (let y = 40; y < 86; y += 5) { R(px, y, 3, 4, "#f1ecd8"); R(px, y + 4, 3, 1, "#c8c0a8"); }   // picket fences
+  if (L >= 8) {                                                     // the pendopo and stone paving
+    for (let y = 86; y < 116; y += 6) for (const px of [190, 212]) { R(px, y, 6, 4, "#a8a49a"); R(px, y, 6, 1, "#c8c4ba"); }
+    g.globalAlpha = 0.3; R(92, 12, 44, 40, "#0b1a10"); g.globalAlpha = 1;
+    R(88, 10, 44, 40, "#c8b890"); for (let i = 0; i < 44; i += 8) for (let j = 0; j < 40; j += 8) R(88 + i, 10 + j, 7, 7, "#d8c8a0");
+    for (const [px, py] of [[90, 12], [126, 12], [90, 44], [126, 44]]) R(px, py, 4, 4, "#5b3b26");
+    joglo(84, 6, 52, 30, "#5a2a20", L >= 10);
+  }
+  if (L >= 9) {                                                     // the garage
+    shadow(286, 6, 30, 54); plaster(286, 38, 30, 22); shed(286, 6, 30, 40, "#9a3a2a", "#f0ead8");
+    R(290, 44, 22, 16, "#9aa5af"); for (let j = 46; j < 60; j += 2) R(290, j, 22, 1, "#7a838c");
+    if (L >= 10) { R(289, 9, 24, 12, "#1d2a5a"); for (let i = 0; i < 24; i += 6) R(289 + i, 9, 1, 12, "#4a6aa8"); R(290, 10, 4, 2, "#8ab0e8"); }
+  }
+  if (L >= 10) {                                                    // lanterns along the path and the farm banner
+    for (const py of [92, 116, 140]) for (const px of [192, 214]) { R(px, py, 1, 8, "#5b3b26"); R(px - 1, py - 3, 3, 3, "#f2c14e"); }
+    R(144, 2, 2, 40, "#c3c9ce"); for (let i = 0; i < 8; i++) R(146 + i * 2, 4 + Math.round(Math.sin(t / 200 + i) * S.weather.wind / 12), 2, 8, i < 4 ? "#f2c14e" : "#3ab0a5");
+  }
+}
+// ---------------------------------------------------------------- the mushroom house (kumbung), top left of the homestead
+const KB = [10, 6, 64, 46];
+const SHROOM_COL = {oyster: ["#ece6d4", "#b8ae98"], woodear: ["#7a4a32", "#4a2a1c"], straw: ["#8a7a68", "#5e5040"],
+                    shiitake: ["#9a5a32", "#5a3020"], lionsmane: ["#f6f2e8", "#d4ccb6"]};
+function kumbung(t) {
+  const k = S.farm.shroom, [x, y, w, h] = KB;
+  if (!k || !k.built) {                                              // a marked-out plot and a sign, once it can be built
+    if (S.farm.level < META.shroom_build.level) return;
+    for (const [sx, sy] of [[x, y + 14], [x + w, y + 14], [x, y + h], [x + w, y + h]]) { R(sx, sy - 6, 2, 7, "#a8865a"); R(sx, sy - 6, 2, 2, "#e0574b"); }
+    for (let k2 = x; k2 < x + w; k2 += 6) { R(k2, y + 14, 3, 1, "#f1ecd8"); R(k2, y + h, 3, 1, "#f1ecd8"); }
+    R(x + 14, y + 22, 38, 16, "#3a2418"); R(x + 15, y + 23, 36, 14, "#c9a55a"); text("MUSHROOM", x + 17, y + 29, "#3a2418", 5); text("HOUSE", x + 22, y + 35, "#3a2418", 5);
+    R(x + 32, y + 38, 2, 8, "#7a5530");
+    return;
+  }
+  g.globalAlpha = 0.3; R(x + 4, y + 10, w, h - 6, "#0b1a10"); g.globalAlpha = 1;
+  for (let bx = x + 2; bx < x + w - 2; bx += 3) {                    // bamboo walls, a node every few pixels
+    R(bx, y + 20, 3, h - 20, (bx / 3) % 2 ? "#c9a55a" : "#b8944a"); R(bx, y + 20, 1, h - 20, "#e0c47a");
+    for (let ny = y + 24 + (bx % 5); ny < y + h; ny += 7) R(bx, ny, 3, 1, "#8a6a3a");
+  }
+  R(x + 2, y + h - 2, w - 4, 2, "#6b4f2a");
+  R(x + 26, y + 30, 12, h - 30, "#1d232a"); R(x + 26, y + 30, 12, 2, "#3a4466");    // the door: black sheeting keeps it humid
+  for (let k2 = 0; k2 < 3; k2++) R(x + 28 + k2 * 4, y + 32, 1, h - 34, "#2f3848");
+  R(x + 8, y + 26, 10, 6, "#2a1c10"); R(x + 46, y + 26, 10, 6, "#2a1c10");                // vents
+  for (let k2 = 0; k2 < 3; k2++) { R(x + 8, y + 27 + k2 * 2, 10, 1, "#8a6a3a"); R(x + 46, y + 27 + k2 * 2, 10, 1, "#8a6a3a"); }
+  for (let i = 0; i < 22; i++) {                                    // a thick thatch of sago palm leaves
+    const q = i / 22, half = w / 2 + 6 - (1 - q) * 18, cx = x + w / 2;
+    R(cx - half, y + i, half * 2, 1, i % 3 === 0 ? "#6e5630" : i % 3 === 1 ? "#8a7040" : "#7a6238");
+    if (i % 4 === 2) for (let k2 = cx - half + 2; k2 < cx + half - 2; k2 += 5) R(k2, y + i, 2, 1, "#a8884a");
+  }
+  for (let k2 = x - 4; k2 < x + w + 4; k2 += 2) R(k2, y + 22, 1, 2 + (k2 % 3), "#5a4426");   // the fringe
+  R(x + w / 2 - 2, y - 2, 4, 3, "#5a4426");
+  R(x + w - 10, y + h - 12, 9, 12, "#3f78b8"); R(x + w - 10, y + h - 12, 9, 2, "#5a9ad8"); R(x + w - 6, y + h - 5, 3, 1, "#9aa5af");   // the water drum
+  R(x - 8, y + h - 8, 12, 8, "#6b4a2e"); for (let k2 = 0; k2 < 5; k2++) R(x - 7 + k2 * 2, y + h - 9 - (k2 % 2), 2, 2, "#8a6a3a");   // the compost heap
+  const c = k.count || {}, bad = (c.mould || 0), old = (c.spent || 0);
+  if (old + bad) for (let k2 = 0; k2 < Math.min(4, old + bad); k2++) R(x - 6 + k2 * 3, y + h - 12, 2, 4, k2 < bad ? "#4f8a3a" : "#a89070");
+  if (k.ready) {                                                   // a crate of picked-ready mushrooms by the door
+    R(x + 12, y + h - 6, 12, 6, "#a8865a"); R(x + 12, y + h - 6, 12, 1, "#c9a55a");
+    const sps = [...new Set(k.bags.filter(b => b[1] === "ready").map(b => b[0]))];
+    for (let k2 = 0; k2 < 5; k2++) { const col = SHROOM_COL[sps[k2 % sps.length]] || SHROOM_COL.oyster; R(x + 13 + k2 * 2, y + h - 8 - (k2 % 2), 3, 2, col[0]); R(x + 13 + k2 * 2, y + h - 7 - (k2 % 2), 3, 1, col[1]); }
+  }
+  if (k.rh > 88) for (let k2 = 0; k2 < 3; k2++) {                    // damp air breathing out of the vents
+    const q = (t / 2200 + k2 / 3) % 1; g.globalAlpha = 0.35 * (1 - q); disc(x + 12 + k2 * 18 + Math.sin(t / 600 + k2) * 3, y + 24 - q * 16, 2 + q * 3, "#e8f0f4"); g.globalAlpha = 1;
+  }
+  if ((k.ready || bad) && Math.floor(t / 500) % 2) { R(x + w / 2 - 3, y - 12, 7, 9, "#070914"); R(x + w / 2 - 2, y - 11, 5, 7, bad ? "#e0574b" : "#f2c14e"); R(x + w / 2, y - 10, 1, 3, "#070914"); R(x + w / 2, y - 6, 1, 1, "#070914"); }
+}
+function rackPic(k) {                   // the racks seen through the door: every baglog and what it is doing
+  const n = k.cap, rows = n / 12, c = canvas2(212, 22 + rows * 34);
+  paintOn(c, () => {
+    R(0, 0, c.width, c.height, "#1a140e"); for (let i = 0; i < c.width; i += 5) R(i, 0, 2, c.height, "#221a12");
+    for (let r = 0; r < rows; r++) {
+      const sy = 12 + r * 34;
+      R(4, sy + 26, 204, 3, "#8a6a3a"); R(4, sy + 26, 204, 1, "#b08a52"); R(6, sy, 2, 30, "#6b4f2a"); R(204, sy, 2, 30, "#6b4f2a");
+      for (let i = 0; i < 12; i++) {
+        const b = k.bags[r * 12 + i], bx = 10 + i * 16, by = sy + 6;
+        if (!b) { g.globalAlpha = 0.25; R(bx + 2, by + 6, 10, 14, "#5a4a3a"); g.globalAlpha = 1; continue; }
+        const [sp, stage, p] = b, col = SHROOM_COL[sp];
+        R(bx + 2, by + 4, 10, 16, "#d8d4c8"); R(bx + 4, by + 2, 6, 3, "#c8c0a8"); R(bx + 5, by, 4, 2, "#e0574b");      // bag, neck, cap ring
+        const fill = stage === "spawn" ? p : 1;
+        R(bx + 3, by + 20 - 15 * fill, 8, 15 * fill, stage === "spent" ? "#8a7050" : stage === "mould" ? "#5a9a4a" : "#f4f2ec");
+        R(bx + 3, by + 5, 8, 15 - 15 * fill, "#9a7a52");                                                                    // sawdust still uncolonised
+        if (stage === "mould") for (let m = 0; m < 5; m++) R(bx + 3 + hash(i + m) * 7, by + 6 + hash(i * 3 + m) * 12, 2, 2, "#2f7a2f");
+        if (stage === "fruit") for (let m = 0; m < 3; m++) R(bx + 11 + (m % 2), by + 8 + m * 4, 1 + Math.round(p * 2), 1 + Math.round(p), col[0]);
+        if (stage === "ready") { for (let m = 0; m < 3; m++) { R(bx + 10, by + 6 + m * 5, 6, 3, col[0]); R(bx + 10, by + 8 + m * 5, 6, 1, col[1]); R(bx + 10, by + 6 + m * 5, 2, 1, "#ffffff"); } }
+        if (stage === "rest") R(bx + 11, by + 10, 2, 4, "#c9c0a8");
+        R(bx + 2, by + 4, 1, 16, "#ffffff"); g.globalAlpha = 0.25; R(bx + 11, by + 4, 1, 16, "#000000"); g.globalAlpha = 1;
+      }
+    }
+    text(`${k.bags.length}/${n} BAGLOGS`, 6, 8, "#f2c14e", 6);
+  });
+  return c.toDataURL();
+}
 function home(t) {                     // the homestead: farmhouse, market stall, the buyer's truck
-  shed(150, 8, 112, 70, "#9a3a2a", "#e8d9a8");                          // farmhouse
-  R(196, 66, 16, 12, "#5b3b26"); R(160, 68, 12, 8, "#bfe3ff"); R(232, 68, 12, 8, "#bfe3ff"); R(250, 10, 8, 10, "#7a7a7a");   // door, windows, chimney
-  if (Math.floor(t / 400) % 3 === 0) { g.globalAlpha = 0.4; disc(254, 4 - (t / 400 % 3), 3, "#c3c9ce"); g.globalAlpha = 1; }
-  R(198, 78, 12, PH - 78, "#a89a7a"); for (let y = 82; y < PH; y += 7) R(199, y, 10, 1, "#8a7a5a");   // garden path to the road
-  for (let i = 0; i < 8; i++) { R(232 + (i % 4) * 18, 112 + Math.floor(i / 4) * 22, 14, 14, "#5b3b26"); R(234 + (i % 4) * 18, 115 + Math.floor(i / 4) * 22, 10, 8, ["#6cc37a", "#e0574b", "#f2c14e", "#3e8f3a"][i % 4]); }   // kitchen garden
+  farmhouse(t, S.farm.level);
+  kumbung(t);
+  const hb = anims.find(a => a.kind === "home");                    // a level up: scaffolding and sparkles round the house
+  if (hb) { const q = prog(hb, t);
+    g.globalAlpha = 1 - Math.max(0, q - 0.75) / 0.25;
+    for (let x = 138; x < 286; x += 6) { R(x, 2, 3, 1, "#f2c14e"); R(x, 86, 3, 1, "#f2c14e"); }
+    for (let y = 2; y < 86; y += 6) { R(138, y, 1, 3, "#f2c14e"); R(286, y, 1, 3, "#f2c14e"); }
+    sparkle(t, 140 + q * 144, 44, 3); g.globalAlpha = 1; if (q > 0.7) sparkle(t, 204, 40, 6); }
+  for (let i = 0; i < 8; i++) { R(232 + (i % 4) * 18, 106 + Math.floor(i / 4) * 22, 14, 14, "#5b3b26"); R(234 + (i % 4) * 18, 109 + Math.floor(i / 4) * 22, 10, 8, ["#6cc37a", "#e0574b", "#f2c14e", "#3e8f3a"][i % 4]); }   // kitchen garden
+  for (let x = 228; x < 304; x += 5) { R(x, 101, 2, 5, "#e8d9a8"); R(x, 144, 2, 5, "#e8d9a8"); }             // its picket fence, the gate facing the path
+  for (let y = 101; y < 149; y += 5) { if (y < 114 || y > 128) R(227, y, 2, 5, "#e8d9a8"); R(302, y, 2, 5, "#e8d9a8"); }
+  R(228, 103, 76, 1, "#c9b88a"); R(228, 146, 76, 1, "#c9b88a");
   R(268, 86, 18, 14, "#7a7a7a"); disc(277, 93, 5, "#2a5a8a");                                       // the well
   R(14, 96, 3, 50, "#7a5530"); R(66, 96, 3, 50, "#7a5530");                                         // market stall
   for (let x = 0; x < 64; x += 8) R(10 + x, 88, 8, 10, (x / 8) % 2 ? "#f1ecd8" : "#c8403a");
@@ -479,7 +1003,7 @@ function home(t) {                     // the homestead: farmhouse, market stall
   for (let k = 0; k < 7; k++) { R(16 + k * 8, 120, 6, 6, "#8a5a2b"); R(17 + k * 8, 119, 4, 2, ["#d8432f", "#7cc242", "#e6b43c", "#4fb06a", "#e0405e", "#b5201c", "#3f8f3a"][k]); }
   text("MARKET", 23, 112, "#f2c14e", 7);
   homeDecor(t);
-  R(0, 160, 140, 26, "#8a7350"); for (let x = 0; x < 140; x += 6) R(x, 172, 3, 1, "#a8916a");   // the lane where the truck parks
+  worldBuilt(t);
   const o = S.farm.order, tr = truck.t0 ? (t - truck.t0) / 2500 : 1;
   let x = null;
   if (o) x = truck.mode === "in" ? -60 + Math.min(1, tr) * 82 : 22;
@@ -498,12 +1022,66 @@ function home(t) {                     // the homestead: farmhouse, market stall
   }
 }
 const truck = {mode: "in", t0: 0};
+function yard() {                       // the homestead's ground: a stone path from the door to the road, a lane in from the west road, the truck's bay
+  const rut = "#7a6446", edge = "#6f5c3f", fleck = "#a8916a";
+  g.fillStyle = pat(textures().dirt);                                                         // the same dirt as the farm roads
+  g.fillRect(-14, 150, 136, 32); g.fillRect(122, 158, 76, 14); g.fillRect(211, 118, 17, 8); g.fillRect(196, 84, 16, PH - 84);   // bay, lane, spur to the garden gate, path
+  R(-14, 150, 136, 1, edge); R(-14, 181, 136, 1, edge); R(121, 150, 1, 8, edge); R(121, 172, 1, 10, edge);
+  R(122, 158, 75, 1, edge); R(122, 171, 75, 1, edge); R(211, 118, 17, 1, edge); R(211, 125, 17, 1, edge);
+  R(4, 160, 110, 2, rut); R(4, 171, 110, 2, rut);                                                // where the truck's wheels have been
+  for (let k = 0; k < 60; k++) { const x = hash(k * 3.1) * 196, y = 152 + hash(k * 7.7) * 28; if (x < 121 || (y > 159 && y < 170)) R(x, y, 2, 1, fleck); }
+  R(196, 84, 1, PH - 84, edge); R(211, 84, 1, PH - 84, edge);
+  for (let y = 88, k = 0; y < PH - 4; y += 9, k++) { const o = k % 2 ? 1 : -1;                  // stepping stones down the path
+    R(199 + o, y, 10, 6, "#b8ab8a"); R(199 + o, y, 10, 1, "#d0c4a4"); R(199 + o, y + 5, 10, 1, "#8f8466"); }
+}
+function worldBuilt(t) {               // what the neighbours built, in home-plot pixels
+  const w = S.farm.world || [], night = S.clock_min < 6 * 60 || S.clock_min >= 18 * 60;
+  const sh = (x, y, ww, hh) => { g.globalAlpha = 0.3; R(x, y, ww, hh, "#0b1a10"); g.globalAlpha = 1; };
+  if (w.includes("ditch")) {                                         // a drain along the road with a plank bridge at the path
+    R(140, 194, 180, 7, "#4a3a28"); R(140, 195, 180, 5, "#3d84c4");
+    for (let x = 140; x < 320; x += 9) R(x + ((t / 200 + x) % 9), 196, 3, 1, "#8fc4ec");
+    R(194, 192, 20, 11, "#8a6a3a"); for (let x = 196; x < 212; x += 4) R(x, 192, 1, 11, "#6b4f2a");
+  }
+  if (w.includes("shade_trees")) for (const x of [16, 40, 64, 88, 112]) {
+    sh(x - 6, 202, 16, 3); R(x, 192, 4, 11, "#7a5530"); disc(x + 2, 188, 9, "#3e8f3a"); disc(x, 185, 6, "#4fa84a"); disc(x + 5, 184, 4, "#6cc37a");
+  }
+  if (w.includes("wildflowers")) for (let y = 120; y < 150; y += 3) for (const x of [190, 214]) {   // flower borders along the path
+    if (x === 214 && y > 114 && y < 128) continue;
+    const c = ["#f2c14e", "#e0574b", "#c58be0", "#f1ecd8"][((y + x) / 3) % 4 | 0];
+    R(x + (y % 2) * 2, y + 1, 1, 3, "#3e8f3a"); R(x + (y % 2) * 2, y, 2, 2, c);
+  }
+  if (w.includes("hives")) for (let k = 0; k < 3; k++) {
+    const y = 114 + k * 13; sh(307, y + 9, 12, 3); R(306, y, 12, 10, "#e6b43c"); R(306, y, 12, 2, "#f1ecd8"); R(306, y + 5, 12, 1, "#a8761b"); R(310, y + 7, 4, 2, "#3a2418");
+    if (Math.floor(t / 180 + k) % 3 === 0) R(303 + ((t / 30 + k * 7) % 16), y - 2 + Math.sin(t / 90 + k) * 2, 1, 1, "#1d232a");
+  }
+  if (w.includes("bench")) { sh(177, 152, 18, 3); R(176, 146, 18, 2, "#c9a55a"); R(176, 148, 18, 1, "#a8865a"); R(177, 149, 2, 4, "#8a6a3a"); R(191, 149, 2, 4, "#8a6a3a"); R(176, 142, 18, 2, "#c9a55a"); }
+  if (w.includes("lumbung")) {                                       // a rice barn on stilts
+    sh(240, 190, 40, 3); for (const x of [240, 252, 264, 274]) R(x, 180, 3, 12, "#6b4f2a");
+    R(238, 166, 40, 16, "#a8753a"); for (let x = 240; x < 278; x += 4) R(x, 166, 1, 16, "#8a5a2b");
+    R(234, 162, 48, 4, "#6b4f2a"); R(238, 158, 40, 4, "#7a5a30"); R(246, 154, 24, 4, "#8a6a3a"); R(254, 150, 8, 4, "#9a7a40");
+    R(254, 172, 8, 10, "#5b3b26");
+  }
+  if (w.includes("lamp")) {
+    R(215, 172, 2, 20, "#3a4466"); R(213, 170, 6, 3, "#1d232a"); R(214, 173, 4, 3, night ? "#ffe9a0" : "#c9c6b8");
+    if (night) { g.globalAlpha = 0.25; disc(216, 176, 10, "#ffe9a0"); g.globalAlpha = 1; }
+  }
+  if (w.includes("solar_pole")) {
+    R(92, 94, 2, 16, "#9aa5af"); R(86, 90, 14, 5, "#2a3a6a"); for (let x = 88; x < 100; x += 3) R(x, 90, 1, 5, "#5a7ab0"); R(86, 90, 14, 1, "#9ab4e0");
+    R(91, 104, 4, 3, night ? "#ffe9a0" : "#c9c6b8"); if (night) { g.globalAlpha = 0.22; disc(93, 107, 9, "#ffe9a0"); g.globalAlpha = 1; }
+  }
+  if (w.includes("weather_mast")) {
+    R(124, 14, 2, 68, "#9aa5af"); for (let y = 18; y < 80; y += 8) R(122, y, 6, 1, "#7a8590");   // beside the house, clear of the mushroom house
+    const a = (S.weather.wind_dir || 0) * Math.PI / 180 + Math.sin(t / 900) * 0.2;
+    R(125 + Math.cos(a) * 5, 12 + Math.sin(a) * 2, 2, 2, "#e0574b"); R(125 - Math.cos(a) * 4, 12 - Math.sin(a) * 2, 3, 1, "#f1ecd8");
+    for (let k = 0; k < 3; k++) { const b = t / (300 / Math.max(0.3, (S.weather.wind || 1) / 3)) + k * 2.1; R(125 + Math.cos(b) * 4, 22 + Math.sin(b), 2, 2, "#f2c14e"); }
+  }
+}
 function homeDecor(t) {                // cosmetics at the homestead
   const d = S.farm.style.decor;
   if (d.includes("decor:windmill")) {                               // a little windmill by the house
-    R(294, 48, 4, 30, "#a8865a"); disc(296, 46, 3, "#7a5530");
+    R(96, 64, 4, 22, "#a8865a"); disc(98, 62, 3, "#7a5530");
     const a = t / (400 / Math.max(0.3, S.weather.wind / 3));
-    for (let k = 0; k < 4; k++) { const ang = a + k * Math.PI / 2; for (let r = 2; r < 13; r++) R(296 + Math.cos(ang) * r, 46 + Math.sin(ang) * r, 2, 2, "#f1ecd8"); }
+    for (let k = 0; k < 4; k++) { const ang = a + k * Math.PI / 2; for (let r = 2; r < 12; r++) R(98 + Math.cos(ang) * r, 62 + Math.sin(ang) * r, 2, 2, "#f1ecd8"); }
   }
   if (d.includes("decor:fountain")) {                               // a fountain on the garden path
     disc(180, 108, 9, "#9a9a90"); disc(180, 108, 7, "#3d84c4");
@@ -522,12 +1100,14 @@ function homeDecor(t) {                // cosmetics at the homestead
   const m = S.farm.today.merchant;
   if (m) {                                                          // the travelling merchant's cart
     const hov = hoverSpot && hoverSpot.type === "merchant";
-    g.globalAlpha = 0.3; R(90, 62, 48, 6, "#0b1a10"); g.globalAlpha = 1;
-    R(88, 40, 46, 22, hov ? "#a86ad8" : "#8a4ac8"); for (let x = 88; x < 134; x += 6) R(x, 34, 6, 6, (x / 6) % 2 ? "#f2c14e" : "#8a4ac8");
-    R(92, 46, 38, 12, "#5a2a8a"); text("SALE", 98, 55, "#f2c14e", 7); disc(94, 64, 3, "#3a2418"); disc(128, 64, 3, "#3a2418");
-    if (Math.floor(t / 500) % 2) R(112, 28, 3, 3, "#ffffff");
+    const mx = 124, my = 118;
+    g.globalAlpha = 0.3; R(mx + 2, my + 22, 48, 6, "#0b1a10"); g.globalAlpha = 1;
+    R(mx, my, 46, 22, hov ? "#a86ad8" : "#8a4ac8"); for (let x = mx; x < mx + 46; x += 6) R(x, my - 6, 6, 6, ((x - mx) / 6) % 2 ? "#f2c14e" : "#8a4ac8");
+    R(mx + 4, my + 6, 38, 12, "#5a2a8a"); text("SALE", mx + 10, my + 15, "#f2c14e", 7); disc(mx + 6, my + 24, 3, "#3a2418"); disc(mx + 40, my + 24, 3, "#3a2418");
+    if (Math.floor(t / 500) % 2) R(mx + 24, my - 12, 3, 3, "#ffffff");
   }
 }
+const shroomNag = {};
 const raids = [];
 function raidDraw(t, x0, y0, w, h) {   // a monitor lizard dashes for the coop at night; the dog sends it off
   for (let i = raids.length - 1; i >= 0; i--) {
@@ -540,14 +1120,13 @@ function raidDraw(t, x0, y0, w, h) {   // a monitor lizard dashes for the coop a
   }
 }
 
-function wild(t, pid) {               // land not bought yet: bush, trees, rocks; a sign if it is for sale
-  R(0, 0, PW, PH, "#41683a");
-  for (let i = 0; i < 26; i++) tree(8 + hash(i + pid.length * 9) * (PW - 16), 8 + hash(i + 5 + pid.length * 9) * (PH - 16), 8 + hash(i + 2) * 7, t);
-  for (let i = 0; i < 10; i++) { const x = hash(i + 40) * PW, y = hash(i + 41) * PH; R(x, y, 6, 4, "#8a8a80"); R(x + 1, y, 4, 1, "#b0b0a8"); }
+function wild(t, pid) {               // land not bought yet (the trees are in the cached ground); a sign if it is for sale
   const sale = S.farm.shop.find(it => it.id === `land:${pid}`), P = META.plots[pid];
   const hov = hoverSpot && hoverSpot.type === "land" && hoverSpot.z === pid, cx = PW / 2, cy = PH / 2;
   if (!sale) { g.globalAlpha = 0.25; R(0, 0, PW, PH, "#0b1a10"); g.globalAlpha = 1; return; }
+  g.globalAlpha = 0.3; R(cx - 38, cy - 12, 82, 26, "#0b1a10"); g.globalAlpha = 1;
   R(cx - 1, cy + 6, 3, 24, "#7a5530"); R(cx - 40, cy - 16, 80, 26, hov ? "#c9a36a" : "#a8865a"); R(cx - 38, cy - 14, 76, 22, "#e8d9a8");
+  R(cx - 38, cy - 14, 76, 1, "#fff4d0"); R(cx - 38, cy + 7, 76, 1, "#c8b080");
   text("FOR SALE", cx - 34, cy - 6, "#5b3b26", 7); text(`${num(P.cost)} · LV${P.level}`, cx - 34, cy + 4, "#8a2a22", 7);
 }
 
@@ -564,6 +1143,7 @@ function lighting(t, cx, cy) {             // night falls over the farm; lamps, 
   if (dl > 0.7) return;
   g.globalCompositeOperation = "lighter";
   const glow = (x, y, r, c, a) => { g.globalAlpha = a; disc(x, y, r, c); g.globalAlpha = a * 0.6; disc(x, y, Math.round(r * 0.5), c); };
+  if (scene === "village") { Village.lights(glow, cx, cy); g.globalAlpha = 1; g.globalCompositeOperation = "source-over"; return; }
   for (let i = 0; i < S.houses.length; i++) {
     const [gx, gy] = ghXY(i), ox = gx - cx, oy0 = gy - cy;
     if (ox > VW || ox + LOT < 0 || oy0 > VH || oy0 + 220 < 0) continue;
@@ -577,7 +1157,7 @@ function lighting(t, cx, cy) {             // night falls over the farm; lamps, 
     }
   }
   const [hx, hy] = plotXY("home");
-  glow(hx + 168 - cx, hy + 70 - cy, 14, "#ffd88a", 0.2); glow(hx + 238 - cx, hy + 70 - cy, 10, "#ffd88a", 0.2);   // lit windows
+  for (const [wx, wy] of HOUSE_WIN) glow(hx + wx - cx, hy + wy - cy, 8, "#ffd88a", 0.22);   // lit windows
   g.globalAlpha = 1; g.globalCompositeOperation = "source-over";
 }
 
@@ -758,16 +1338,28 @@ function floatersDraw(t, cx, cy) {
   }
 }
 
-const clampX = x => VW >= WORLD_W + 2 * EDGE ? (WORLD_W - VW) / 2 : Math.max(-EDGE, Math.min(WORLD_W + EDGE - VW, Number.isFinite(x) ? x : 0));
-const clampY = y => VH >= WORLD_H + 2 * EDGE ? (WORLD_H - VH) / 2 : Math.max(-EDGE, Math.min(WORLD_H + EDGE - VH, Number.isFinite(y) ? y : 0));
-function camAt(wx, wy, now = false) { cam.tx = clampX(wx - VW / 2); cam.ty = clampY(wy - VH / 2 + 20); if (now) { cam.x = cam.tx; cam.y = cam.ty; } }
+const sceneW = () => scene === "village" ? Village.W : WORLD_W, sceneH = () => scene === "village" ? Village.H : WORLD_H;
+const sceneEdge = () => scene === "village" ? Village.pad : EDGE;
+const clampX = x => { const W = sceneW(), E = sceneEdge(); return VW >= W + 2 * E ? (W - VW) / 2 : Math.max(-E, Math.min(W + E - VW, Number.isFinite(x) ? x : 0)); };
+const clampY = y => { const H = sceneH(), E = sceneEdge(); return VH >= H + 2 * E ? (H - VH) / 2 : Math.max(-E, Math.min(H + E - VH, Number.isFinite(y) ? y : 0)); };
+function camAt(wx, wy, now = false) {
+  if (scene !== "farm") return;          // farm "go and look" buttons do nothing while he is in the village
+  cam.tx = clampX(wx - VW / 2); cam.ty = clampY(wy - VH / 2 + 20); if (now) { cam.x = cam.tx; cam.y = cam.ty; } }
 function camPlot(id, now) { const [x, y] = plotXY(id); camAt(x + PW / 2, y + PH / 2, now); }
 function camTo(h) { camPlot(HOUSE_PLOTS[h]); }
+let lastT = 0, frameDt = 0.016;
 function frame(t) {
+  frameDt = Math.min(0.1, (t - lastT) / 1000 || 0.016); lastT = t;
   if (S && META) {
+    Farmer.update();
     if (!drag) { cam.x += (cam.tx - cam.x) * 0.12; cam.y += (cam.ty - cam.y) * 0.12; }
     const shake = S.weather.look === "storm" && S.weather.wind > 15 && hash(Math.floor(t / 60)) > 0.8 ? 1 : 0;
     const cx = Math.round(cam.x) + shake, cy = Math.round(cam.y);
+    if (scene === "village") {
+      Village.draw(t, cx, cy); Farmer.draw(t, cx, cy); Village.front(t, cx, cy);
+      cloudShadows(t, cx, cy); rain(t, cx, cy); lighting(t, cx, cy); floatersDraw(t, cx, cy); Farmer.overlay(t, cx, cy);
+      ambience(t);
+    } else {
     ground(t, cx, cy);
     for (const pid of Object.keys(META.plots)) {
       const [ox, oy] = plotXY(pid);
@@ -777,7 +1369,10 @@ function frame(t) {
       drawPlot(t, pid);
       g.restore();
     }
-    birdsDraw(t, cx, cy); partsDraw(cx, cy); rain(t, cx, cy); lighting(t, cx, cy); floatersDraw(t, cx, cy);
+    Farmer.draw(t, cx, cy);
+    birdsDraw(t, cx, cy); partsDraw(cx, cy); cloudShadows(t, cx, cy); rain(t, cx, cy); lighting(t, cx, cy); floatersDraw(t, cx, cy); Farmer.overlay(t, cx, cy);
+    ambience(t);
+    }
     for (let i = anims.length - 1; i >= 0; i--) if (prog(anims[i], t) >= 1) anims.splice(i, 1);
   }
   guideFrame(t);
@@ -787,9 +1382,10 @@ function drawPlot(t, pid) {
   if (!S.farm.land.includes(pid)) { wild(t, pid); return; }
   grass(pid.length * 3 + pid.charCodeAt(0), t);
   const hi = HOUSE_PLOTS.indexOf(pid);
-  if (hi >= 0) { g.translate(0, -DY); drawLot(t, hi); return; }
-  if (pid === "home") { home(t); return; }
-  for (const pen of Object.keys(PEN_RECT)) if (PEN_RECT[pen][0] === pid) penArea(t, pen);
+  if (hi >= 0) { g.translate(0, -DY); gelasDraw("gh" + hi, PW, PH + DY, 24, 24, () => drawLot(t, hi)); return; }
+  if (pid === "home") { yard(); gelasDraw("home", PW, PH, 64, 20, () => home(t)); return; }
+  const pens = Object.keys(PEN_RECT).filter(pen => PEN_RECT[pen][0] === pid);
+  if (pens.length) gelasDraw("pen:" + pid, PW, PH, 8, 20, () => pens.forEach(pen => penArea(t, pen)));
 }
 requestAnimationFrame(frame);
 
@@ -812,7 +1408,7 @@ function toWorld(e) {
   return {x: (e.clientX - r.left) * VW / r.width + Math.round(cam.x), y: (e.clientY - r.top) * VH / r.height + Math.round(cam.y)};
 }
 function spotAt({x, y}) {
-  if (!S) return null;
+  if (!S || scene !== "farm") return null;
   const pid = Object.keys(META.plots).find(id => { const [ox, oy] = plotXY(id); return x >= ox && x < ox + PW && y >= oy && y < oy + PH; });
   if (!pid) return null;
   const [ox, oy] = plotXY(pid), lx = x - ox, ly = y - oy;
@@ -821,9 +1417,9 @@ function spotAt({x, y}) {
   if (i >= 0) return ghSpot(i, lx, ly + DY);
   if (pid === "home") {
     if (lx >= 8 && lx < 76 && ly >= 84 && ly < 146) return {type: "market", h: 0};
-    if (S.farm.today.merchant && lx >= 84 && lx < 140 && ly >= 28 && ly < 70) return {type: "merchant", h: 0};
+    if (S.farm.today.merchant && lx >= 120 && lx < 174 && ly >= 108 && ly < 146) return {type: "merchant", h: 0};
     if (S.farm.order && lx < 140 && ly >= 116) return {type: "order", h: 0};
-    if (lx >= 150 && lx < 262 && ly < 80) return {type: "farm", h: 0};
+    if (lx >= 138 && lx < 286 && ly < 86) return {type: "farm", h: 0};
     return null;
   }
   for (const [pen, [pl, x0, y0, w, h]] of Object.entries(PEN_RECT))
@@ -862,38 +1458,126 @@ cv.addEventListener("pointermove", e => {
   }
   const r = cv.getBoundingClientRect(), dx = (e.clientX - drag.x) * VW / r.width, dy = (e.clientY - drag.y) * VH / r.height;
   if (Math.hypot(dx, dy) > 4 && !drag.moved) { drag.moved = true; cv.setPointerCapture(e.pointerId); }
-  if (drag.moved) { cam.x = cam.tx = clampX(drag.cx - dx); cam.y = cam.ty = clampY(drag.cy - dy); }
+  if (drag.moved) { Farmer.look(); cam.x = cam.tx = clampX(drag.cx - dx); cam.y = cam.ty = clampY(drag.cy - dy); }
 });
 cv.addEventListener("pointerup", e => {
   touches.delete(e.pointerId);
-  if (drag && !drag.moved) clickAt(spotAt(toWorld(e)));
+  if (drag && !drag.moved) Farmer.tap(toWorld(e));            // walk there, and use what was tapped
   if (!touches.size) drag = null;
 });
 cv.addEventListener("pointercancel", e => { touches.delete(e.pointerId); drag = null; });
 cv.addEventListener("pointerleave", () => { hoverSpot = null; });
 cv.addEventListener("wheel", e => { e.preventDefault(); if (e.ctrlKey || Math.abs(e.deltaY) > Math.abs(e.deltaX) * 2 && e.deltaMode === 0 && Math.abs(e.deltaY) >= 50) zoom(e.deltaY < 0 ? 1 : -1);
-  else { cam.tx = clampX(cam.tx + e.deltaX / 2); cam.ty = clampY(cam.ty + e.deltaY / 2); } }, {passive: false});
+  else { Farmer.look(); cam.tx = clampX(cam.tx + e.deltaX / 2); cam.ty = clampY(cam.ty + e.deltaY / 2); } }, {passive: false});
 cv.addEventListener("keydown", e => {
-  const step = {ArrowLeft: [-80, 0], ArrowRight: [80, 0], ArrowUp: [0, -60], ArrowDown: [0, 60]}[e.key];
-  if (step) { cam.tx = clampX(cam.tx + step[0]); cam.ty = clampY(cam.ty + step[1]); e.preventDefault(); }
   if (e.key === "+" || e.key === "=") zoom(1);
   if (e.key === "-") zoom(-1);
 });
 
-function clickAt(s) {
-  if (!s) return;
-  if (s.type === "bed") {
-    sel = {h: s.h, z: s.z};
-    const z = S.houses[s.h].zones[s.z];
-    if (!z.locked && z.stage === "ripe") { send({cmd: "harvest", house: s.h, zone: s.z}); return; }
-    if (!z.locked && armed && (!z.crop || z.stage === "dead")) { plantArmed(s.h, s.z); return; }
-  }
-  openPop(s.type, s.h, s.z);
-}
 function plantArmed(h, z) { send({cmd: "plant", house: h, zone: z, crop: armed.crop, variant: armed.variant}); }
 
+// ---------------------------------------------------------------- sound, made with the Web Audio API (no audio files)
+const SND = {on: (() => { try { return localStorage.getItem("gh1-sound") !== "off"; } catch { return true; } })(), ctx: null, out: null, amb: null, last: {}};
+function audio() {
+  if (!SND.ctx) {
+    const C = window.AudioContext || window.webkitAudioContext;
+    if (!C) return null;
+    SND.ctx = new C(); SND.out = SND.ctx.createGain(); SND.out.gain.value = SND.on ? 0.55 : 0; SND.out.connect(SND.ctx.destination);
+  }
+  if (SND.ctx.state === "suspended") SND.ctx.resume();
+  return SND.ctx;
+}
+addEventListener("pointerdown", () => audio(), {capture: true});
+addEventListener("keydown", () => audio(), {capture: true});
+let noiseBuf = null;
+function noise() {
+  if (!noiseBuf) { const c = SND.ctx, b = c.createBuffer(1, c.sampleRate * 2, c.sampleRate), d = b.getChannelData(0); let last = 0;
+    for (let i = 0; i < d.length; i++) { const w = Math.random() * 2 - 1; last = (last + 0.04 * w) / 1.04; d[i] = i % 2 ? w : last * 3.5; } noiseBuf = b; }
+  return noiseBuf;
+}
+function tone({f = 440, f2 = null, type = "sine", dur = 0.15, vol = 0.1, at = 0, pan = 0, filter = null, q = 1, vib = 0, trem = 0, attack = 0.01}) {
+  const c = SND.ctx; if (!c || !SND.on || c.state !== "running") return;
+  const t0 = c.currentTime + at, o = c.createOscillator(), gn = c.createGain(), p = c.createStereoPanner ? c.createStereoPanner() : null;
+  o.type = type; o.frequency.setValueAtTime(f, t0); if (f2) o.frequency.exponentialRampToValueAtTime(f2, t0 + dur);
+  gn.gain.setValueAtTime(0.0001, t0); gn.gain.exponentialRampToValueAtTime(vol, t0 + attack); gn.gain.exponentialRampToValueAtTime(0.0001, t0 + dur);
+  let node = o;
+  if (filter) { const fl = c.createBiquadFilter(); fl.type = filter[0]; fl.frequency.value = filter[1]; fl.Q.value = q; node.connect(fl); node = fl; }
+  if (vib) { const l = c.createOscillator(), lg = c.createGain(); l.frequency.value = vib; lg.gain.value = f * 0.04; l.connect(lg); lg.connect(o.frequency); l.start(t0); l.stop(t0 + dur); }
+  if (trem) { const l = c.createOscillator(), lg = c.createGain(), tg = c.createGain(); l.frequency.value = trem; lg.gain.value = 0.5; tg.gain.value = 0.5; l.connect(lg); lg.connect(tg.gain); node.connect(tg); node = tg; l.start(t0); l.stop(t0 + dur); }
+  node.connect(gn); if (p) { p.pan.value = Math.max(-1, Math.min(1, pan)); gn.connect(p); p.connect(SND.out); } else gn.connect(SND.out);
+  o.start(t0); o.stop(t0 + dur + 0.05);
+}
+function hiss({dur = 0.2, vol = 0.1, at = 0, filter = ["bandpass", 1200], q = 1, pan = 0}) {
+  const c = SND.ctx; if (!c || !SND.on || c.state !== "running") return;
+  const t0 = c.currentTime + at, src = c.createBufferSource(), fl = c.createBiquadFilter(), gn = c.createGain();
+  src.buffer = noise(); fl.type = filter[0]; fl.frequency.value = filter[1]; fl.Q.value = q;
+  gn.gain.setValueAtTime(vol, t0); gn.gain.exponentialRampToValueAtTime(0.0001, t0 + dur);
+  src.connect(fl); fl.connect(gn);
+  if (c.createStereoPanner) { const p = c.createStereoPanner(); p.pan.value = pan; gn.connect(p); p.connect(SND.out); } else gn.connect(SND.out);
+  src.start(t0, Math.random()); src.stop(t0 + dur + 0.05);
+}
+const sfx = {
+  click: () => tone({f: 900, f2: 620, type: "square", dur: 0.04, vol: 0.05}),
+  coin: () => { tone({f: 988, type: "square", dur: 0.07, vol: 0.06}); tone({f: 1319, type: "square", dur: 0.14, vol: 0.06, at: 0.07}); },
+  harvest: () => { hiss({dur: 0.12, vol: 0.12, filter: ["bandpass", 1600]}); tone({f: 380, f2: 900, dur: 0.12, vol: 0.12, type: "triangle"}); },
+  plant: () => { tone({f: 200, f2: 90, dur: 0.14, vol: 0.18, type: "sine"}); hiss({dur: 0.06, vol: 0.06, filter: ["lowpass", 900]}); },
+  honk: () => { for (let k = 0; k < 2; k++) tone({f: 392, f2: 370, type: "square", dur: 0.16, vol: 0.05, at: k * 0.22, filter: ["lowpass", 1200]}); },
+  collect: () => { tone({f: 660, f2: 990, dur: 0.1, vol: 0.08, type: "triangle"}); },
+  build: () => { for (let k = 0; k < 3; k++) { hiss({dur: 0.05, vol: 0.18, at: k * 0.16, filter: ["highpass", 1800]}); tone({f: 240, f2: 160, dur: 0.06, vol: 0.12, at: k * 0.16, type: "square"}); } },
+  fanfare: () => [523, 659, 784, 1047].forEach((f, k) => tone({f, type: "square", dur: k === 3 ? 0.3 : 0.1, vol: 0.06, at: k * 0.09})),
+  alarm: () => { for (let k = 0; k < 4; k++) tone({f: k % 2 ? 660 : 880, type: "square", dur: 0.12, vol: 0.05, at: k * 0.14}); },
+  thunder: () => hiss({dur: 2.2, vol: 0.45, at: 0.35 + Math.random() * 0.5, filter: ["lowpass", 180], q: 0.5}),
+  buzz: () => tone({f: 180, type: "sawtooth", dur: 0.5, vol: 0.04, vib: 30, filter: ["bandpass", 600], q: 3}),
+};
+const CALLS = {
+  cow: pan => tone({f: 140, f2: 105, type: "sawtooth", dur: 1.0, vol: 0.16, pan, filter: ["lowpass", 700], q: 2, vib: 5, attack: 0.15}),
+  sheep: pan => tone({f: 390, f2: 340, type: "sawtooth", dur: 0.6, vol: 0.1, pan, filter: ["bandpass", 1300], q: 2, trem: 13, attack: 0.05}),
+  hen: pan => { for (let k = 0; k < 3; k++) tone({f: 760 - k * 60, f2: 520, type: "square", dur: 0.06, vol: 0.05, pan, at: k * 0.1, filter: ["bandpass", 1400], q: 3}); },
+  pig: pan => { for (let k = 0; k < 2; k++) tone({f: 190, f2: 120, type: "square", dur: 0.16, vol: 0.09, pan, at: k * 0.22, filter: ["bandpass", 700], q: 4}); },
+  rooster: pan => { tone({f: 520, f2: 880, type: "sawtooth", dur: 0.35, vol: 0.08, pan, filter: ["bandpass", 1500], q: 3});
+                    tone({f: 880, f2: 600, type: "sawtooth", dur: 0.6, vol: 0.08, pan, at: 0.35, filter: ["bandpass", 1500], q: 3, vib: 7}); },
+};
+function call(kind, pid) {             // an animal on screen makes its sound, panned to where it is
+  const now = performance.now();
+  if (now - (SND.last[pid + kind] || 0) < 2500) return;
+  SND.last[pid + kind] = now;
+  const [px, py] = PEN_RECT[pid] ? penCenter(pid) : Village.penCentre(pid), sx = px - cam.x, sy = py - cam.y;
+  if (sx < -40 || sx > VW + 40 || sy < -40 || sy > VH + 40) return;
+  CALLS[kind] && CALLS[kind]((sx / VW) * 2 - 1);
+}
+function ambience(t) {                 // rain, wind, birds by day and crickets at night, following the weather and the clock
+  const c = SND.ctx; if (!c || c.state !== "running") return;
+  if (!SND.amb) {
+    const mk = (type, freq) => { const src = c.createBufferSource(), fl = c.createBiquadFilter(), gn = c.createGain();
+      src.buffer = noise(); src.loop = true; fl.type = type; fl.frequency.value = freq; gn.gain.value = 0; src.connect(fl); fl.connect(gn); gn.connect(SND.out); src.start(); return gn; };
+    SND.amb = {rain: mk("lowpass", 1800), wind: mk("lowpass", 380), surf: mk("lowpass", 520)};
+  }
+  const now = c.currentTime, w = S.weather;
+  SND.amb.rain.gain.setTargetAtTime(w.rain ? (w.look === "storm" ? 0.22 : 0.13) : 0, now, 0.8);
+  SND.amb.wind.gain.setTargetAtTime(Math.min(0.12, w.wind / 160), now, 1.2);
+  const surf = scene === "village" ? Village.surf() : 0;                                   // the sea, louder near the beach and in waves
+  SND.amb.surf.gain.setTargetAtTime(surf * (0.05 + 0.04 * Math.sin(t / 1300) ** 2) * (1 + Math.min(1, w.wind / 12)), now, 0.6);
+  if (!SND.on) return;
+  const dl = daylight();
+  if (dl > 0.5 && !w.rain && Math.random() < frameDt / 3) {        // a bird somewhere
+    const f = 2400 + Math.random() * 1400, pan = Math.random() * 2 - 1;
+    for (let k = 0; k < 2 + Math.floor(Math.random() * 3); k++) tone({f, f2: f * (1.2 + Math.random() * 0.3), dur: 0.07, vol: 0.025, at: k * 0.11, pan});
+  }
+  if (dl < 0.2 && !w.rain && Math.random() < frameDt / 1.2) {      // crickets
+    const pan = Math.random() * 2 - 1;
+    for (let k = 0; k < 3; k++) tone({f: 4300, type: "square", dur: 0.025, vol: 0.012, at: k * 0.05, pan, filter: ["bandpass", 4300], q: 8});
+  }
+}
+function setSound(on) {
+  SND.on = on;
+  try { localStorage.setItem("gh1-sound", on ? "on" : "off"); } catch { /* private window */ }
+  audio(); if (SND.out) SND.out.gain.value = on ? 0.55 : 0;
+  $("soundBtn").innerHTML = ico(on ? "sound" : "mute"); $("soundBtn").title = on ? "Sound on: tap to mute" : "Sound off: tap to turn on";
+}
+document.addEventListener("click", e => { if (e.target.closest(".btn, .slot")) sfx.click(); }, true);
+
 // ---------------------------------------------------------------- pixel icons (8x8, drawn here)
-const PAL = {y: "#ffd94a", o: "#f39c2c", w: "#f1ecd8", g: "#9aa5af", d: "#5d6672", b: "#5aa9e6", r: "#e0574b", n: "#8a5a2b",
+const PAL0 = {y: "#ffd94a", o: "#f39c2c", w: "#f1ecd8", g: "#9aa5af", d: "#5d6672", b: "#5aa9e6", r: "#e0574b", n: "#8a5a2b",
              l: "#6cc37a", k: "#1d232a", p: "#c58be0"};
 const ICON = {
   sun: ["y..y..y.", ".yyyyy..", ".yoooy..", "yyoooyyy", ".yoooy..", ".yyyyy..", "y..y..y.", "........"],
@@ -931,6 +1615,11 @@ const ICON = {
   wool_i: ["........", ".ww.ww..", "wwwwwww.", "wwwwwwww", ".wwwwwww", "wwwwwww.", "..ww.ww.", "........"],
   truffle_i: ["........", "...nn...", "..nnkn..", ".nknnnn.", ".nnnnkn.", "..nnnn..", "........", "........"],
   fish_i: ["........", "......d.", ".ddddddd", "dwdddddd", "dddddddd", ".ddddddd", "......d.", "........"],
+  oyster_i: ["........", ".AAAA...", "AAAAAA..", ".BBAAAA.", "..BAAAAA", "..C.BBB.", "..CC....", "........"],
+  woodear_i: ["........", "..AAA...", ".AABAA..", "AABBBAA.", "AABBBBA.", ".AABBA..", "..AAA...", "........"],
+  straw_i: ["........", "..AA....", ".ABBA.AA", ".ABBAABB", ".ABBAABB", "..CC..CC", "..CC..CC", "........"],
+  shiitake_i: ["........", "..AAAA..", ".AABAAA.", "AAAAABAA", "CCCCCCCC", "...DD...", "...DD...", "..DDDD.."],
+  lionsmane_i: ["........", "..AAAA..", ".ABAABA.", "AABAABAA", "ABAABAAB", "BABAABAB", ".B.BB.B.", "........"],
   mango_i: ["....l...", "...l....", "..oooo..", ".oooooo.", ".ooyooo.", ".oooooo.", "..oooo..", "........"],
   calendar: ["rrrrrrrr", "wwwwwwww", "wkwkwkww", "wwwwwwww", "wkwkwkww", "wwwwwwww", "wkwkwwww", "wwwwwwww"],
   map: ["llllbbbb", "llllbbbb", "llnnnnbb", "llnwwnll", "bbnwwnll", "bbnnnnll", "bbbbllll", "bbbbllll"],
@@ -943,12 +1632,61 @@ const ICON = {
   pellets: ["...gg...", "..gwwg..", ".gwwwwg.", ".gbbbbg.", ".gbobob.", ".gbbbbg.", ".gggggg.", "........"],
   vet_kit: ["..gggg..", ".g....g.", "wwwwwwww", "wwwrrwww", "wwrrrrww", "wwwrrwww", "wwwwwwww", "........"],
   tree: ["...ll...", "..llll..", ".llllll.", "..llll..", ".llllll.", "...nn...", "...nn...", "........"],
+  sound: ["...w....", "..ww..w.", "wwww.w..", "wwww..w.", "wwww.w..", "..ww..w.", "...w....", "........"],
+  mute: ["...w....", "..ww....", "wwww.r.r", "wwww..r.", "wwww.r.r", "..ww....", "...w....", "........"],
   check: ["........", ".......l", "......ll", "l....ll.", "ll..ll..", ".llll...", "..ll....", "........"],
+  pipe_kit: ["........", "gggggg..", "gwwwwg..", "ggggggg.", "....ggg.", "....gwg.", "....gwg.", "....ggg."],
+  drippers: ["........", "kkkkkkkk", "kkkkkkkk", ".k..k..k", ".b..b..b", "........", ".b..b..b", "........"],
+  fertilizer: ["..n..n..", "..nnnn..", ".wwwwww.", ".wwlwww.", ".wllllw.", ".wwlwww.", ".wwwwww.", "........"],
+  acid: ["...dd...", "...dd...", "..wwww..", ".wwwwww.", ".wwooww.", ".wwooww.", ".wwwwww.", "........"],
+  cal_kit: ["........", "..gggg..", ".gwwwwg.", "gwwwwrwg", "gwwkrwwg", "gwwkwwwg", ".gggggg.", "........"],
+  cable: ["..kkkk..", ".k....k.", "k..kk..k", "k.k..k.k", "k..kk..k", ".k....ko", "..kkkk.o", "........"],
+  neem: ["...l....", "..lll.l.", ".lllllll", "..llll..", "...n....", "..wwww..", "..wbbw..", "..wwww.."],
+  flowers: ["........", ".r....p.", "ryr..pyp", ".r.o..p.", ".loyo.l.", ".l.o..l.", "lllllll.", "........"],
+  scarecrow: ["..yyyy..", ".yyyyyy.", "...ww...", "nrrrrrrn", "...rr...", "...nn...", "...n.n..", "...n...."],
+  lanterns: ["nnnnnnnn", ".k....k.", ".o....o.", "oyo..oyo", "oyo..oyo", ".o....o.", "........", "........"],
+  flag: [".nrrrr..", ".nrrrrr.", ".nwwww..", ".nwwwww.", ".n......", ".n......", ".n......", "nnn....."],
+  dog: ["........", "......n.", ".....nnk", "n.nnnnnn", ".nnnnnn.", ".nnnnn..", ".n.n.n..", "........"],
+  windmill: ["w.....w.", ".w...w..", "..wnw...", "..nnn...", "..wnw...", ".w.n.w..", "w..n..w.", "..nnn..."],
+  fountain: ["...b....", "..b.b...", ".b.g.b..", "...g....", "gggggggg", "gbbbbbbg", ".gggggg.", "........"],
+  ducks: ["........", "....ww..", "...wwko.", "w..www..", "wwwwww..", ".wwwww..", "bbbbbbbb", ".b.b.b.b"],
+  bunting: ["kkkkkkkk", "rr.yy.ll", ".r..y..l", "........", "kkkkkkkk", "bb.rr.yy", ".b..r..y", "........"],
+  heart: [".rr.rr..", "rrrrrrr.", "rwrrrrr.", "rrrrrrr.", ".rrrrr..", "..rrr...", "...r....", "........"],
+  bus: ["........", "oooooooo", "obwbwbwo", "obwbwbwo", "oooooooo", "llllllll", ".kk..kk.", "........"],
+  heart0: [".gg.gg..", "gddgddg.", "gdddddg.", "gdddddg.", ".gdddg..", "..gdg...", "...g....", "........"],
+  pig: ["........", "........", ".PPPPP..", "PPPPPPkP", "PPPPPPPr", ".PPPPPP.", ".P.P.P..", "........"],
+  greenhouse: ["...PP...", "..PbbP..", ".PbbbbP.", "PbPbbPbP", "PbPbbPbP", "PbPbbPbP", "PPPPPPPP", "........"],
+  "path:gravel": ["dgddgddg", "gddgdgdd", "ddgddddg", "dgdgdgdd", "ddddgddg", "gdgdddgd", "ddgdgddd", "dgddddgd"],
+  "path:brick": ["rrrnrrrn", "nnnnnnnn", "rnrrrnrr", "nnnnnnnn", "rrrnrrrn", "nnnnnnnn", "rnrrrnrr", "nnnnnnnn"],
+  "path:planks": ["nnnknnnk", "nnnknnnk", "nnnknnnk", "kkkknnnk", "nnnknnnk", "nnnkkkkk", "nnnknnnk", "nnnknnnk"],
+  "path:stone": ["llllllll", "lggglggl", "lggglggl", "llllllll", "ggllgggl", "ggllgggl", "llllllll", "lgglgggl"],
 };
-function iconURL(name) {
-  const c = document.createElement("canvas"); c.width = c.height = 8;
-  const x = c.getContext("2d");
-  ICON[name].forEach((row, j) => [...row].forEach((ch, i) => { if (PAL[ch]) { x.fillStyle = PAL[ch]; x.fillRect(i, j, 1, 1); } }));
+const ICON_PAL = {};                     // per-icon extra colours, e.g. the greenhouse paint swatches
+Object.assign(ICON_PAL, {oyster_i: {A: "#ece6d4", B: "#b8ae98", C: "#d8d0bc"}, woodear_i: {A: "#7a4a32", B: "#4a2a1c"},
+  straw_i: {A: "#8a7a68", B: "#5e5040", C: "#ece4d4"}, shiitake_i: {A: "#9a5a32", B: "#e8c8a0", C: "#5a3020", D: "#f1ecd8"},
+  lionsmane_i: {A: "#f6f2e8", B: "#d4ccb6"}});
+ICON_PAL.pig = {P: "#f2a7b4"};
+for (const [k, c] of Object.entries(PAINT)) { ICON["paint:" + k] = ICON.greenhouse; ICON_PAL["paint:" + k] = {P: c}; }
+function iconURL(name) {                // 8x8 art scaled to 16x16 with Scale2x, then shaded and outlined for a 16-bit look
+  const PAL = {...PAL0, ...(ICON_PAL[name] || {})};
+  const px = (i, j) => (i < 0 || j < 0 || i > 7 || j > 7) ? "." : ICON[name][j][i];
+  const big = Array.from({length: 16}, () => Array(16).fill("."));
+  for (let j = 0; j < 8; j++) for (let i = 0; i < 8; i++) {
+    const E = px(i, j), A = px(i, j - 1), B = px(i + 1, j), C = px(i - 1, j), D = px(i, j + 1);
+    const e = C === A && C !== D && A !== B, f = A === B && A !== C && B !== D, g2 = D === C && D !== B && C !== A, h = B === D && B !== A && D !== C;
+    big[2 * j][2 * i] = e ? A : E; big[2 * j][2 * i + 1] = f ? B : E; big[2 * j + 1][2 * i] = g2 ? C : E; big[2 * j + 1][2 * i + 1] = h ? B : E;
+  }
+  const c = document.createElement("canvas"); c.width = c.height = 16;
+  const x = c.getContext("2d"), on = (i, j) => i >= 0 && j >= 0 && i < 16 && j < 16 && PAL[big[j][i]];
+  for (let j = 0; j < 16; j++) for (let i = 0; i < 16; i++) {
+    const ch = big[j][i];
+    if (PAL[ch]) {
+      let col = PAL[ch];
+      if (!on(i, j - 1) || !on(i - 1, j)) col = mix(col, "#ffffff", 0.22);        // lit from the top left
+      else if (!on(i, j + 1) || !on(i + 1, j)) col = mix(col, "#000000", 0.28);   // shade at the bottom right
+      x.fillStyle = col; x.fillRect(i, j, 1, 1);
+    } else if (on(i - 1, j) || on(i + 1, j) || on(i, j - 1) || on(i, j + 1)) { x.fillStyle = "#141626d8"; x.fillRect(i, j, 1, 1); }
+  }
   return c.toDataURL();
 }
 const ICO = {};
@@ -977,21 +1715,134 @@ const fctx = $("farmer").getContext("2d");
 const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
 const say = {queue: [], cur: null, t0: 0, shown: -1};
 let mood = "wave_hat";
-function guide(textLine, m = "happy", urgent = false) {
-  if (urgent) { say.queue.unshift({text: textLine, m}); nextLine(); $("guide").classList.remove("min"); $("sayHide").textContent = "Hide"; return; }
+// who is talking in the guide box: a neighbour (their id), or someone of their family / a kid by face
+const FAMILY = {yasokhi: ["ina_yasokhi", "rozi", "lina"], dodo: ["dodo_kid"], zebua: ["ita"]};   // who lives with whom in the village
+function family(id) {                  // the rest of a household, as little portraits
+  const fam = (FAMILY[id] || []).filter(o => Portrait.has(o));
+  return fam.length ? `<div class="fam">${fam.map(o => `<figure><img src="${Portrait.url(o)}" alt="">${esc(FACE_NAME[o])}</figure>`).join("")}</div>` : "";
+}
+const FACE_NAME = {ina_yasokhi: "Ina Yasokhi", ita: "Ita", rozi: "Rozi", lina: "Lina", dodo_kid: "Little Dodo"};
+const KID_SAYS = {
+  rozi: ["I'm going to drive a tractor when I'm ten. I practise on the goat.", "Did you know chillies are hotter when it's dry? Bu Sari told me.", "Race you to the bridge! ...Tomorrow."],
+  lina: ["Look at my kite! It's a hornbill. Mostly.", "Bapak says the wind comes from the sea in the afternoon. That's when kites go highest!", "Can I paint a kite with your farm on it?"],
+  dodo_kid: ["Bapak caught a fish THIS big. Well... this big.", "The boats go out before the sun. I'm allowed when I'm bigger.", "Do greenhouses have fish? They should."],
+};
+// things to ask a neighbour about when you're with them: three topics, three answers each; asking again gets the next one
+const TOPICS = {
+  sari: {
+    you: ["My mother planted these same paddies. I still hum her planting song, badly.", "Up at five, water in by six, gossip by seven. That's a rice farmer's morning.", "One day I'll have a tractor. Not like Pak Jeremy's. A sensible one."],
+    news: ["Pak Darto's bees got into Ina Mawar's sugar sacks. She's still chasing them.", "The bus was late again. Pak Halawa says a buffalo had right of way.", "Ama Faogöli says the stone tower will be jumped at the festival. I'm watching, not jumping."],
+    tip: ["Kangkung grows fast and forgives a lot. Good for your first beds.", "Watch the seasons: crops in their season grow faster. The calendar shows which.", "Birds love ripe beds. A scarecrow from the market keeps them off."]},
+  darto: {
+    you: ["Bees are honest. They work hard, they don't gossip, and they tell you when you're wrong.", "My mangoes and my bees help each other. I just carry the jars.", "I wear the peci to the hives. The bees respect a well-dressed man."],
+    news: ["Mbak Yuni rewired my honey shed. Now the lights hum louder than the bees.", "Someone left the paddy gate open; Bu Sari's ducks went on a tour.", "Koh Hendra wants to sell my honey in the city. In tiny jars. With ribbons."],
+    tip: ["Flowers near the farm feed the bees, and bees help your fruit set. Everyone wins.", "Don't pick in the midday heat. The plants are tired, and so are you.", "Too hot inside? Lower the cooling set point on the climate panel before the crops wilt."]},
+  yuni: {
+    you: ["I wired my first lamp at twelve. The whole street went dark. Then it came back brighter.", "Half the village calls me when the lights flicker. The other half calls me when they don't.", "The hard hat stays on. Lesson learned from a falling coconut."],
+    news: ["The street lamps by the terminal are new. I picked the warm bulbs; it's cosier.", "Pak Halawa's bus radio only plays one station now. He says it's the best one.", "Lotu is getting a proper fuse box. You're welcome, Lotu."],
+    tip: ["If a pump stops, check the panel before you blame the pipe. The PLC tells you what it saw.", "An alarm is a friend shouting early. Read it, don't just silence it.", "Solar power is free after you buy it. Then it's just sunshine and maths."]},
+  faogoli: {
+    you: ["As salawa, I listen more than I speak. That is the trick of being wise.", "I jumped the stone tower once, long ago. My knees still remember it.", "My father's father kept the old stories. Now I keep them, and now you hear them."],
+    news: ["The village meeting decided the market moves nowhere. It was a short meeting.", "Ama Dodo's boy wants to be a captain. A captain of what, we will see.", "The young ones want a football field. The elders want shade. We'll plant trees round it."],
+    tip: ["A farm is like a village: look after it a little every day, not a lot once.", "Rain in the wet season saves water. Dry season, watch the tanks.", "Friends help in ways money doesn't. Visit people, bring presents, keep promises."]},
+  yasokhi: {
+    you: ["Fifty years in this cottage. The river has moved more than we have.", "Ina cooks, I taste. It is a fair division of labour, I think.", "Rozi and Lina keep us young. And tired. Mostly tired."],
+    news: ["Lina's kite reached the clouds yesterday. Well, the coconut trees.", "Ina made ginger tea for the whole street when it rained. Nobody caught a cold.", "Rozi wants to drive Pak Jeremy's tractor. Pak Jeremy said yes. I said no."],
+    tip: ["Old wisdom: compost everything. Yesterday's peel is tomorrow's tomato.", "Animals need feed, a clean pen and a vet when they're sick. Like grandchildren.", "Plant something that likes the season. Don't argue with the weather; you'll lose."]},
+  dodo: {
+    you: ["The sea pays, but only on its own days. A fisherman learns patience or goes hungry.", "My boat is older than me and in better shape.", "Little Dodo says he'll be a captain. I say first be a good deckhand."],
+    news: ["The catfish are biting near the river mouth. Don't tell anyone. Except you.", "There's a new sail out on the water: yellow. Very fancy, very slow.", "The harbour lamp blinked all night. Mbak Yuni is coming tomorrow."],
+    tip: ["Fish from the harbour sell well when the buyer wants protein. Keep an eye on orders.", "A storm closes the vents and keeps the boats home. Don't fight it; wait it out.", "Early is everything: boats out before the sun, crops watered before the heat."]},
+  zebua: {
+    you: ["Pigs, cows, hens and Ita. Only one of them does the milking without complaining.", "My father ranched here, and his father. The cows think they own it.", "We rise with the rooster. Some days I'd like to have words with that rooster."],
+    news: ["A monitor lizard has been sniffing round the coops. Keep your hens shut in.", "Ita won the village milk-carrying race. Didn't spill a drop.", "The new calf is called Jeremy. Pak Jeremy was very moved."],
+    tip: ["A guard dog keeps lizards off the coop. Worth every coin.", "Clean pens mean healthy animals. Dirty pens mean vet bills.", "Animals don't like the heat. Shade and water, or they'll make half as much."]},
+  hendra: {
+    you: ["I came from the city with one cart. Now I have two carts and a shop. Expansion!", "Buy low, sell high, smile always. That's the whole secret. Free advice.", "I keep a ledger for everything. Even this conversation. Zero cost, good value."],
+    news: ["Chilli prices are up in the city. Very interesting. Very, very interesting.", "Ina Mawar and I are friendly rivals. She's friendlier, I'm more rival.", "A travelling merchant came through. Overpriced. I'd never."],
+    tip: ["Watch the prices: the arrows at the top tell you what's up and what's down.", "Don't sell everything at once when prices are low. Patience pays.", "Fill a buyer's order and they pay a bonus. Bonuses are the best kind of money."]},
+  mawar: {
+    you: ["I've sold at Pasar Lotu since I was this tall. I knew every price before I knew my letters.", "My scarf is red so customers can find me. And so I can find them.", "The best part of the market is the talking. The selling is a bonus."],
+    news: ["Bu Sari's rice is the best this year. Don't tell the others I said so.", "Koh Hendra lowered his prices. I lowered mine more. He smiled. I smiled more.", "Ama Faogöli's grandson is sweet on somebody. I'm not saying who. I know who."],
+    tip: ["People buy with their eyes first. Fresh greens sell faster than tired ones.", "Variety brings customers. Don't grow only one thing.", "Harvest when it's ripe. A day late and the price drops, or the birds come."]},
+  jeremy: {
+    you: ["I used to talk about cars on the telly. Now I talk to vegetables. They argue less.", "This tractor is the most sensible purchase I've ever made. Please don't check.", "I came for a quiet life. Then I bought the loudest tractor in the hemisphere."],
+    news: ["The tractor did a wheelie. Tractors are not meant to do wheelies. I'm thrilled.", "Ama Zebua named a calf after me. Finest honour of my career.", "I tried to plant potatoes. In the wrong season. The potatoes have opinions."],
+    tip: ["Speed is fine on a road. On a farm, the crops set the pace. Learn that before I did.", "Upgrades are lovely, but buy the one that fixes your biggest problem first.", "If the engine sounds wrong, it is wrong. Same with pumps. Diagnose before you fix."]},
+  halawa: {
+    you: ["Twenty years driving this route. I know every pothole by name.", "The cap was my father's. He drove the boats; I drive the bus.", "My passengers are my village. Some days they're also my choir."],
+    news: ["Terminal Lotu got a fresh coat of paint. The bus is jealous.", "Someone brought a goat on the bus. It paid the fare. In goat.", "The north road is smoother now. Tuhemberua folk can sleep on the way."],
+    tip: ["The bus saves your legs: ride it between Lotu, Lahewa and Tuhemberua for a few coins.", "Busy morning? Plan your route. Market first, then visits, then home before dark.", "Night falls fast. The moon button skips to morning if you're done for the day."]},
+};
+const TOPIC_NAME = {you: ["About you", "happy"], news: ["Village news", "laugh"], tip: ["Farm advice", "thinking"]};
+const topicAsked = {};
+let topicNow = null;                    // the last answer, shown in their window: {id, text, mood}
+function askTopic(id, k) {
+  const list = (TOPICS[id] || {})[k];
+  if (!list) return;
+  const n = topicAsked[id + k] = (topicAsked[id + k] || 0) + 1;
+  topicNow = {id, text: list[(S.farm.calendar.doy + n - 1) % list.length], mood: TOPIC_NAME[k][1], day: S.farm.calendar.doy};
+  renderPop();
+}
+function npcSays(id, face) {          // what someone says when you walk up and talk to them
+  const f = S.farm, T = NB_TALK[id];
+  if (KID_SAYS[face]) return KID_SAYS[face][(f.calendar.doy + face.length) % KID_SAYS[face].length];
+  if (!T) return "Hello!";
+  const fv = f.favour, hv = f.hearts[id] || 0, tier = hv >= 6 ? 2 : hv >= 2 ? 1 : 0;
+  if (fv && fv.who === id && fv.got < fv.n)
+    return T.ask.replace("{what}", fv.crop ? `${num(fv.n)} kg of ${cropName(fv.crop).toLowerCase()}` : `${fv.n} ${PRODUCT[fv.product][1]} of ${PRODUCT[fv.product][0].toLowerCase()}`).replace("{day}", fv.due + 1);
+  return `${T.greet[tier]} ${T.chat[(f.calendar.doy + hv) % T.chat.length]}`;
+}
+function say2(id, line, m = "happy", face) {                       // a neighbour speaks in the guide box; it closes when you walk away
+  const P = Farmer.pos();
+  guide(line, m, true, {id, face: face || id, name: FACE_NAME[face] || npcName(id), at: {scene, x: P.x, y: P.y}});
+}
+// done: optional check that is true once the problem is sorted; the line then closes by itself (and a queued one is dropped)
+function guide(textLine, m = "happy", urgent = false, who = null, done = null) {
+  if (!textLine) return;                // a missing line must never stop the frame loop
+  if (urgent) { say.queue.unshift({text: textLine, m, who, done}); nextLine(); $("guide").classList.remove("min"); $("sayHide").textContent = "Hide"; return; }
   if (say.queue.length > 3) say.queue.splice(0, say.queue.length - 3);      // tips go stale; keep the newest
-  say.queue.push({text: textLine, m});
+  say.queue.push({text: textLine, m, who, done});
   if (!say.cur) nextLine();
   else $("sayNext").hidden = false;
 }
 function nextLine() {
   const n = say.queue.shift();
-  if (n) { say.cur = n; mood = n.m; say.t0 = performance.now(); say.shown = -1; }
+  if (n) { say.cur = n; mood = n.m; say.t0 = performance.now(); say.shown = -1;
+    $("guide").querySelector(".who").textContent = n.who ? n.who.name.toUpperCase() : "FARMER";
+    $("guide").classList.toggle("npc", !!n.who);
+    $("sayMore").hidden = !(n.who && META.neighbours.some(x => x.id === n.who.id)); }
   $("sayNext").hidden = !say.queue.length;
 }
+function stale(n) {                    // a line nobody needs any more: its problem is solved, or its speaker is out of earshot
+  try { if (n.done && n.done()) return true; } catch { return true; }
+  const a = n.who && n.who.at;
+  if (!a) return false;
+  const P = Farmer.pos();
+  return scene !== a.scene || Math.hypot(P.x - a.x, P.y - a.y) > 110;
+}
 function guideFrame(t) {
-  const sheet = farmerSheet(mood);
-  if (sheet.complete && sheet.naturalWidth) {
+  if (say.queue.some(stale)) { say.queue = say.queue.filter(n => !stale(n)); $("sayNext").hidden = !say.queue.length; }
+  if (say.cur && t - say.t0 > 600 && stale(say.cur)) {
+    if (say.queue.length) nextLine();
+    else { say.cur = null; $("guide").classList.add("min"); $("guide").classList.remove("npc"); $("sayHide").textContent = "Show farmer"; }
+  }
+  const sheet = farmerSheet(mood), w = say.cur && say.cur.who;
+  if (w && Portrait.has(w.face)) {      // a neighbour's portrait, drawn like the farmer's: they blink, and their mouth moves while the words type out
+    const talking = say.shown < say.cur.text.length && Math.floor(t / 110) % 2, blink = t % 3400 < 130, bob = Math.floor(t / 600) % 2;
+    fctx.clearRect(0, 0, 56, 54);
+    fctx.drawImage(Portrait.frame(w.face, say.cur.m, talking, blink), 12, 0, 56, 54 - bob, 0, bob, 56, 54 - bob);
+  } else if (w) {                       // anyone without a portrait yet: their walking sprite, twice size
+    const spr = Farmer.sprite(w.face, "down", "idle", 0, ""), talking = say.shown < say.cur.text.length && Math.floor(t / 110) % 2;
+    fctx.imageSmoothingEnabled = false;
+    fctx.clearRect(0, 0, 56, 54); fctx.fillStyle = "#f1ecd8"; fctx.fillRect(0, 0, 56, 54);
+    fctx.fillStyle = "#e3dcc4"; for (let y = 0; y < 54; y += 4) fctx.fillRect(0, y, 56, 1);
+    const bob = Math.floor(t / 600) % 2;
+    fctx.drawImage(spr, 3, 3, 26, 27, 2, 2 + bob, 52, 54);
+    const px = (sx, sy, sw, sh, c) => { fctx.fillStyle = c; fctx.fillRect(2 + (sx - 3) * 2, 2 + bob + (sy - 3) * 2, sw * 2, sh * 2); };
+    if (talking) px(15, 20, 2, 1, "#5a2a22");
+    if (t % 3400 < 130) { const sk = spr.getContext("2d").getImageData(15, 18, 1, 1).data; px(13, 17, 1, 2, `rgb(${sk[0]},${sk[1]},${sk[2]})`); px(18, 17, 1, 2, `rgb(${sk[0]},${sk[1]},${sk[2]})`); }
+  } else if (sheet.complete && sheet.naturalWidth) {
     const f = still ? 0 : Math.floor(t / 150) % Math.max(1, Math.floor(sheet.naturalWidth / 76));
     fctx.clearRect(0, 0, 56, 54);
     fctx.drawImage(sheet, f * 76 + 12, 0, 56, 54, 0, 0, 56, 54);
@@ -1001,6 +1852,31 @@ function guideFrame(t) {
     if (n !== say.shown) { say.shown = n; $("sayText").textContent = say.cur.text.slice(0, n); }
   }
 }
+// sliding strips (seeds, menu tabs, the road of levels): drag them with a mouse, roll the wheel sideways, and fade the edges that hide more
+function slider(el) {
+  if (!el || el.dataset.slider) return;
+  el.dataset.slider = 1;
+  const edges = () => { el.classList.toggle("fadeL", el.scrollLeft > 2); el.classList.toggle("fadeR", el.scrollLeft + el.clientWidth < el.scrollWidth - 2); };
+  let d = null;
+  el.addEventListener("pointerdown", e => { if (e.pointerType === "mouse" && e.button === 0) d = {x: e.clientX, s: el.scrollLeft, moved: false}; });
+  addEventListener("pointermove", e => {
+    if (!d) return;
+    if (!d.moved && Math.abs(e.clientX - d.x) > 6) { d.moved = true; el.classList.add("dragging"); }
+    if (d.moved) el.scrollLeft = d.s - (e.clientX - d.x);
+  });
+  addEventListener("pointerup", () => { if (d && d.moved) setTimeout(() => el.classList.remove("dragging"), 0); d = null; });
+  el.addEventListener("wheel", e => { if (el.scrollWidth > el.clientWidth && Math.abs(e.deltaY) > Math.abs(e.deltaX)) { el.scrollLeft += e.deltaY; e.preventDefault(); } }, {passive: false});
+  el.addEventListener("scroll", edges, {passive: true});
+  new ResizeObserver(edges).observe(el); new MutationObserver(edges).observe(el, {childList: true});
+  edges();
+}
+[$("hotbar"), $("popNav"), document.querySelector(".lots")].forEach(slider);
+new MutationObserver(() => document.querySelectorAll("#popBody .road").forEach(slider)).observe($("popBody"), {childList: true, subtree: true});
+$("landBtn").onclick = async () => {
+  try { await document.documentElement.requestFullscreen({navigationUI: "hide"}); await screen.orientation.lock("landscape"); }
+  catch { toast("Turn your phone on its side: the farm fills the screen in landscape."); }
+};
+$("sayMore").onclick = () => { const w = say.cur && say.cur.who; if (w) openPop("neighbours", 0, w.id); };
 $("sayNext").onclick = () => {
   if (say.cur && say.shown < say.cur.text.length) say.t0 = -1e9;           // finish typing first
   else nextLine();
@@ -1017,7 +1893,8 @@ const store = {
 let tut = +(store.get("gh1-tut2") || 0);
 const tipsSeen = new Set(), alarmsSeen = new Set();
 const cropName = c => META.crops[c].name;
-const shortName = c => c === "kangkung" ? "Kangkung" : cropName(c).split(" ")[0];
+const SHORT = {kangkung: "Kangkung", sweetpotato: "Ubi"};
+const shortName = c => SHORT[c] || cropName(c).split(" ")[0];
 const upTitle = id => META.upgrades.find(u => u.id === id).title;
 function tutorial(s) {
   const f = s.farm, h0 = s.houses[0];
@@ -1030,7 +1907,7 @@ function tutorial(s) {
   else if (tut === 5) step(f.upgrades.length > 0 || f.beds[0] > 2, "Every upgrade switches on a function the PLC already has. Things will break now and then: look for a red ! or anything odd and diagnose it on that equipment's panel. Fixing it takes the right tools and parts, so keep the market in mind.", "laugh");
 }
 function tips(s) {
-  const once = (key, cond, line, m) => { if (cond && !tipsSeen.has(key)) { tipsSeen.add(key); guide(line, m); } };
+  const once = (key, cond, line, m, done) => { if (cond && !tipsSeen.has(key)) { tipsSeen.add(key); guide(line, m, false, null, done); } };
   const m = s.clock_min, night = m >= 19 * 60 || m < 5 * 60 + 30;
   once("night", night && speed !== 0, "It's dark, and nothing grows at night. The moon button skips to the next morning, or grow lamps keep the crops going.", "sleepy");
   once("storm", s.weather.look === "storm", "Storm! In high wind the PLC closes the vents to protect the roof. Watch how hot it gets inside.", "nervous");
@@ -1038,14 +1915,17 @@ function tips(s) {
     h.zones.forEach((z, i) => {
       if (z.stress.heat !== undefined && z.stress.heat < 0.5)
         once("heat" + z.crop, true, `Too hot for the ${cropName(z.crop).toLowerCase()} in ${META.house_names[hi]} bed ${i + 1}! ` +
-          (has("cool") ? "Lower the cooling set point on the climate panel." : "Pad-and-fan cooling would help, or grow something that likes heat."), "wipe_sweat");
+          (has("cool") ? "Lower the cooling set point on the climate panel." : "Pad-and-fan cooling would help, or grow something that likes heat."), "wipe_sweat",
+          () => !(S.houses[hi].zones[i].stress.heat < 0.5));
       if (z.stress.water !== undefined && z.stress.water < 0.5)
         once("water", true, `The crops in ${META.house_names[hi]} are thirsty. ` +
-          (has("solar") ? "Check the pump panel: is water getting through?" : "A timer can't follow the sun: light-sum watering would."), "wipe_sweat");
+          (has("solar") ? "Check the pump panel: is water getting through?" : "A timer can't follow the sun: light-sum watering would."), "wipe_sweat",
+          () => !S.houses[hi].zones.some(q => q.stress.water < 0.5));
     });
     for (const a of h.plc.alarms) {
       const key = hi + a.tag;
-      if (a.active && !alarmsSeen.has(key)) { alarmsSeen.add(key); guide(`${META.house_names[hi]} alarm ${a.tag}: ${a.text}. The PLC cabinet panel has the details.`, "shocked"); }
+      if (a.active && !alarmsSeen.has(key)) { alarmsSeen.add(key); sfx.alarm(); guide(`${META.house_names[hi]} alarm ${a.tag}: ${a.text}. The PLC cabinet panel has the details.`, "shocked", false, null,
+        () => !S.houses[hi].plc.alarms.some(x => x.tag === a.tag && x.active)); }
       if (!a.active) alarmsSeen.delete(key);
     }
   });
@@ -1054,24 +1934,31 @@ function onEvent(ev) {
   const hn = i => META.house_names[i];
   if (ev.type === "achievement") {
     const a = META.achievements.find(x => x.id === ev.id);
-    toast(`Achievement: ${a.title} · +${META.ach_bonus} coins`);
+    toast(`Achievement: ${a.title} · +${META.ach_bonus} coins`); sfx.fanfare();
     guide(`Achievement unlocked: ${a.title}! ${a.desc} Here's ${META.ach_bonus} coins.`, "proud");
   } else if (ev.type === "level") {
-    guide(`Level ${ev.level}! New branches of the crop and upgrade trees may be open now.` +
+    anims.push({kind: "home", t0: performance.now(), dur: 3000}); sfx.fanfare(); sfx.build();
+    scr().card("level", `LEVEL ${ev.level}`, `The farmhouse is now a ${esc(ev.house.toLowerCase())}`, 3200);
+    if (ev.gift) toast(`Gift: ${META.cosmetics.find(c => c.id === ev.gift).title}`);
+    guide(`Level ${ev.level}! The farmhouse is now a ${ev.house.toLowerCase()}: ${ev.house_desc}` +
+      (ev.gift ? ` The village sends a gift: ${META.cosmetics.find(c => c.id === ev.gift).title.toLowerCase()} (in the market's Cosmetics).` : "") +
+      (ev.level === 10 ? " This is the top level: the grand joglo homestead!" : ""), "starstruck", true);
+    guide(`New branches of the crop and upgrade trees may be open now.` +
       (ev.level === 2 ? " The west field is for sale now: a chicken coop and a pig sty go there. Open the Map." : ""), "starstruck");
   } else if (ev.type === "unlock") {
     toast(`New seed: ${ev.crops.map(cropName).join(", ")}`);
     guide(`New seed unlocked: ${ev.crops.map(cropName).join(" and ")}! The tree button at the top shows what comes after it.`, "starstruck");
   } else if (ev.type === "roadblock") {
-    guide(`Wait! ${ev.why} Look around ${hn(ev.house)}, open the equipment that looks wrong and diagnose it. ${ev.title} gets built when you find it.`, "nervous", true);
+    guide(`Wait! ${ev.why} Look around ${hn(ev.house)}, open the equipment that looks wrong and diagnose it. ${ev.title} gets built when you find it.`, "nervous", true, null, () => !S.farm.trouble);
     camTo(ev.house); closePop();
   } else if (ev.type === "problem") {
-    guide(`Something's not right in ${hn(ev.house)}. Look around: anything odd? Open the equipment and diagnose it. +${META.problem_reward} coins if you're right.`, "nervous", true);
+    guide(`Something's not right in ${hn(ev.house)}. Look around: anything odd? Open the equipment and diagnose it. +${META.problem_reward} coins if you're right.`, "nervous", true, null, () => !S.farm.trouble);
     camTo(ev.house);
   } else if (ev.type === "practice") guide(`Practice: I've hidden a fault in ${hn(ev.house)}. Find it.`, "determined");
   else if (ev.type.endsWith("_solved")) {
     guide(`Right, it's ${ev.fault}! Now it needs fixing` + (ev.needs.length ? `: we still need ${ev.needs.map(nameOf).join(" and ")} from the market. ` : `, and we have what it takes. `) +
-      `Repair it on the same panel${ev.type === "problem_solved" ? ` for +${META.problem_reward} coins` : ""}, or hire the technician.`, ev.needs.length ? "thinking" : "determined", true);
+      `Repair it on the same panel${ev.type === "problem_solved" ? ` for +${META.problem_reward} coins` : ""}, or hire the technician.`, ev.needs.length ? "thinking" : "determined", true, null,
+      () => !S.farm.repairs.some(r => r.house === ev.house && r.item === ev.item));
   } else if (ev.type === "repaired") {
     guide(ev.hired ? "The technician fixed it. Next time, have the tools ready!" :
       `Fixed it with our own tools!${ev.kind === "problem" ? ` +${META.problem_reward} coins.` : ""}${ev.kind === "roadblock" ? " Now we can build." : ""}`, ev.hired ? "happy" : "proud_basket", true);
@@ -1080,6 +1967,7 @@ function onEvent(ev) {
       (ev.type === "roadblock_failed" ? ` Try building ${ev.title} again.` : ""), "confused", true);
   } else if (ev.type === "built") {
     const t0 = performance.now();
+    sfx.build();
     if (ev.item.startsWith("house")) {
       anims.push({kind: "house", h: ev.house, t0, dur: 6000}); camTo(ev.house); closePop();
       guide(`${ev.title} is going up! It runs its own copy of the same PLC program: not one line changed. That's how a farm scales.`, "starstruck", true);
@@ -1102,6 +1990,10 @@ function onEvent(ev) {
     toast(`Built: ${ev.title}`);
   } else if (ev.type === "new_day") {
     const wxText = {clear: "clear skies", cloudy: "a cloudy day", rain: "showers this afternoon", storm: "a storm this afternoon"}[ev.weather];
+    const seasonIcon = {dry: "dry", wet: "wet"}[ev.season] || "turn";
+    if (ev.festival) scr().card("festival", esc(ev.festival_title.toUpperCase()), "A festival day in the village", 3200);
+    else if (ev.season_day === 1) scr().card(seasonIcon, esc(ev.season_title.split(" (")[0].split(":")[0].toUpperCase()), "A new season begins", 3200);
+    else scr().card("day", `DAY ${ev.season_day}`, esc(ev.season_title.split(" (")[0].split(":")[0]), 1800);
     if (ev.season_day === 1) {
       const se = META.seasons.find(x => x.id === ev.season);
       guide(`A new season: ${se.title}! ${se.crops.map(c => cropName(c).toLowerCase()).join(", ")} grow faster now.`, "starstruck");
@@ -1111,11 +2003,28 @@ function onEvent(ev) {
       `Market: ${cropName(ev.hot)} sells high today${ev.glut ? `, ${cropName(ev.glut).toLowerCase()} is cheap` : ""}.` +
       (ev.drought ? " Drought: the well refills slowly, so watch the tank." : "") +
       (ev.flood ? " The storm flooded the pens: give them a clean." : "") +
+      (ev.visitor ? ` ${npcName(ev.visitor)} is coming over to the yard today.` : "") +
       (ev.merchant ? ` A travelling merchant is at the house with a ${ev.merchant.title.toLowerCase()} on sale.` : "") +
       (ev.order ? ` A buyer's truck is in the yard: ${num(ev.order.kg)} ${orderUnit(ev.order)} of ${orderName(ev.order).toLowerCase()} in ${ev.order.due - ev.day + 2} days for a ${num(ev.order.bonus)}-coin bonus.` : ""),
       ev.heat ? "wipe_sweat" : ev.weather === "storm" ? "nervous" : "wave_hat");
     if (ev.order) { truck.mode = "in"; truck.t0 = performance.now(); }
-  } else if (ev.type === "order_done") {
+  } else if (ev.type === "neighbour_built") {
+    const g2 = ev.gift, what = g2[0] === "coins" ? `${num(g2[1])} coins` : `${g2[2]} × ${g2[0] === "item" ? META.items.find(i => i.id === g2[1]).title : nameOf(g2[1])}`;
+    sfx.build(); toast(`${npcName(ev.who)} built: ${ev.title}`);
+    guide(`${npcName(ev.who)} built us a ${ev.title.toLowerCase()}! ${ev.desc} And brought ${what} as a present.`, "starstruck");
+  } else if (ev.type === "shroom_ready") toast(`${META.shrooms[ev.sp].name} ready to pick in the mushroom house`);
+  else if (ev.type === "shroom_mould") { if (performance.now() - (shroomNag.mould || -1e9) > 60000) { shroomNag.mould = performance.now(); guide("Green mould in a baglog! Take the bad ones out before it spreads along the rack, and sweep the mushroom house.", "nervous", false, null, () => !(S.farm.shroom.count || {}).mould); } }
+  else if (ev.type === "shroom_dry") { if (performance.now() - (shroomNag.dry || -1e9) > 90000) { shroomNag.dry = performance.now(); toast("The mushroom house is too dry: the pins are shrinking. Mist it!"); } }
+  else if (ev.type === "npc_gift") {
+    const g2 = ev.gift, what = g2[0] === "coins" ? `${num(g2[1])} coins` : g2[0] === "perk" ? "" : `${g2[2]} × ${g2[0] === "item" ? META.items.find(i => i.id === g2[1]).title : nameOf(g2[1])}`;
+    sfx.coin(); toast(`${npcName(ev.who)}: ${ev.title}`);
+    guide(`${npcName(ev.who)} gave us something: ${ev.title.toLowerCase()}! ${ev.desc}${what ? ` That's ${what}.` : ""}`, "starstruck");
+  } else if (ev.type === "friendship") toast(`${"♥".repeat(Math.min(ev.hearts, 10))} ${npcName(ev.who)}: ${ev.hearts} heart${ev.hearts > 1 ? "s" : ""}`);
+  else if (ev.type === "favour_done") {
+    sfx.coin(); toast(`${npcName(ev.who)} is delighted · +${num(ev.coins)} coins`);
+    say2(ev.who, NB_TALK[ev.who].thanks, "laugh");
+  } else if (ev.type === "favour_failed") guide(`${npcName(ev.who)} managed without the ${ev.crop ? cropName(ev.crop).toLowerCase() : PRODUCT[ev.product][0].toLowerCase()} in the end. No hard feelings.`, "sad");
+  else if (ev.type === "order_done") {
     truck.mode = "out"; truck.t0 = performance.now();
     toast(`Order delivered · +${num(ev.bonus)} coins`); guide(`Order filled: ${num(ev.kg)} ${orderUnit(ev)} of ${orderName(ev).toLowerCase()}! The buyer paid a ${num(ev.bonus)}-coin bonus.`, "laugh");
   } else if (ev.type === "order_failed") {
@@ -1128,11 +2037,13 @@ function onEvent(ev) {
     raids.push({t0: performance.now(), scared: true});
     once1("dog", "Woof! The guard dog chased a monitor lizard away from the coop.", "laugh");
   } else if (ev.type === "animal_sick") {
-    guide(`The animals in the ${META.pens[ev.pen].title.toLowerCase()} are sick! Treat them with a vet kit and keep the pen clean.`, "shocked");
+    guide(`The animals in the ${META.pens[ev.pen].title.toLowerCase()} are sick! Treat them with a vet kit and keep the pen clean.`, "shocked", false, null, () => !(S.farm.ranch[ev.pen] || {}).sick);
   } else if (ev.type === "animal_lost") {
     guide(`We lost a ${ev.animal.toLowerCase()}. Animals need feed, a clean pen and a vet when they're sick.`, "crying");
   } else if (ev.type === "pest") {
-    guide(`Bugs on the ${cropName(ev.crop).toLowerCase()} in ${hn(ev.house)} bed ${ev.zone + 1}! They eat health until you spray neem oil from the bed's panel.`, "shocked");
+    sfx.buzz();
+    guide(`Bugs on the ${cropName(ev.crop).toLowerCase()} in ${hn(ev.house)} bed ${ev.zone + 1}! They eat health until you spray neem oil from the bed's panel.`, "shocked", false, null,
+      () => !((S.houses[ev.house] || {}).zones || [])[ev.zone]?.pest);
     camTo(ev.house);
   } else if (ev.type === "sprayed") toast("Sprayed: the bugs are gone");
   else if (ev.type === "birds") {
@@ -1159,8 +2070,16 @@ function toast(msg) {
   const d = document.createElement("div"); d.textContent = msg; $("toast").appendChild(d);
   setTimeout(() => d.remove(), 2600);
 }
-function openPop(type, h = 0, z = 0) { pop = {type, h, z}; $("pop").hidden = false; $("pop").dataset.key = ""; renderPop(); }
-function closePop() { pop = null; $("pop").hidden = true; }
+const BIG = {farm: ["book", "Farm book"], market: ["bag", "Market"], trees: ["tree", "Trees"], shroom: ["oyster_i", "Mushrooms"], map: ["map", "Map"],
+             neighbours: ["heart", "Neighbours"], bus: ["bus", "Village bus"], calendar: ["calendar", "Calendar"], order: ["basket", "Orders"], more: ["gear", "More"]};   // menus that fill the window
+function openPop(type, h = 0, z = 0) {
+  pop = {type, h, z}; const big = type in BIG;
+  $("pop").classList.toggle("big", big); $("popShade").hidden = !big; $("pop").hidden = false; $("pop").dataset.key = "";
+  if (big) $("pop").scrollTop = 0;
+  renderPop();
+}
+function closePop() { pop = null; $("pop").hidden = true; $("popShade").hidden = true; }
+$("popShade").onclick = () => closePop();
 
 function spRow(h, name, label) {
   const house = S.houses[h], m = META.setpoints.find(s => s.name === name);
@@ -1181,11 +2100,12 @@ function diag(h, group) {
     <div class="row"><button class="btn sm" data-act="inspect" ${c.hints ? "disabled" : ""}>Inspect on site</button></div>`;
   if (c.truth) html += `<div class="result small">Reference meters: ${fx(c.truth.t_in)} °C · EC ${fx(c.truth.ec, 2)} · pH ${fx(c.truth.ph, 2)} · ${fx(c.truth.flow, 0)} L/h · vent ${fx(c.truth.vent, 0)} %
       ${Object.entries(c.field).map(([k, ok]) => `<div>${ok ? "✔" : "<b style='color:var(--red)'>✘</b>"} ${esc(k)}</div>`).join("")}</div>`;
+  html += Farmer.notes(h);
   const opts = (group ? META.groups[group] : META.faults.map(f => f.id)).map(id => `<option value="${id}">${esc(FT[id].title)}</option>`).join("");
   html += `<div class="row"><select id="dpick" aria-label="Your diagnosis"><option value="">What's wrong?</option>${opts}</select>
     <button class="btn sm go" data-act="answer">Diagnose</button></div>
     <div class="row"><button class="btn sm bad" data-act="quit">${tr.kind === "problem" ? `Call the technician (−${META.callout_fee})` : "Give up"}</button></div></div>`;
-  return {html, key: JSON.stringify([tr, c.hints])};
+  return {html, key: JSON.stringify([tr, c.hints, Farmer.notesKey(h)])};
 }
 let FT = {};
 const need = (id, have) => `<span class="badge ${have ? "ok" : "bad"}">${have ? "✔" : "✘"} ${esc(nameOf(id))}</span>`;
@@ -1203,6 +2123,122 @@ function repairs(h, group) {
   return {html, key: JSON.stringify([list, S.farm.coins >= META.tech_fee])};
 }
 
+// ---------------------------------------------------------------- picture cards for the big menus
+const pic = src => `<img src="${src}" alt="">`;
+const charPic = (outfit, m = "happy") => `<span class="char" style="background-image:url(img/${outfit}/${m}.png)"></span>`;
+function card({pic: pc = "", title, desc = "", price = null, tag = "", tagc = "", cls = "", why = "", acts = ""}) {
+  return `<div class="card ${cls}">${tag ? `<span class="tag ${tagc}">${tag}</span>` : ""}<div class="pic">${pc}</div><b>${esc(title)}</b>
+    ${desc ? `<span class="desc">${desc}</span>` : ""}${price != null ? `<span class="price">${ico("coin")} ${num(price)}</span>` : ""}
+    ${why ? `<span class="why">${why}</span>` : ""}${acts ? `<div class="acts">${acts}</div>` : ""}</div>`;
+}
+const shopIcon = id => id.startsWith("up:") ? icoSrc({solar: "sun", fog: "cloud"}[id.slice(3)] || id.slice(3))
+  : id.startsWith("land:") ? icoSrc(PLOT_ICON[id.slice(5)] || "map") : id.startsWith("house:") ? icoSrc("paint:" + (S.farm.style.paint || "white"))
+  : id.startsWith("pen:") ? icoSrc({coop: "hen", pigs: "pig", barn: "cow", pasture: "sheep"}[id.slice(4)] || "house")
+  : id.startsWith("bed:") ? cropIconURL(S.farm.crops[0] || "kangkung") : icoSrc("house");
+const PLOT_ICON = {home: "house", gh1: "paint:white", gh2: "paint:green", gh3: "paint:blue", coop: "hen", barn: "cow", pasture: "sheep", pond: "fish_i", orchard: "mango_i"};
+function shopCard(it, desc = "") {
+  const f = S.farm, blocked = (it.locked_by || []).length || it.level > f.level;
+  const why = (it.locked_by || []).length ? `Build ${it.locked_by.map(upTitle).join(" and ")} first` :
+    it.level > f.level ? `Needs level ${it.level}` : it.cost > f.coins ? `Needs ${num(it.cost - f.coins)} more coins` :
+    it.missing.length ? "Get the missing tools or parts at the market" : f.trouble ? "Sort out the problem first" : "";
+  const needs = needsList(it.tools, it.parts);
+  return card({pic: pic(shopIcon(it.id)), title: it.title, desc: esc(desc) + (needs ? `<span class="needs">${needs}</span>` : ""), price: it.cost,
+    tag: `LV${it.level}`, tagc: it.level > f.level ? "lock" : "lv", cls: blocked ? "locked" : it.ok ? "ready" : "", why,
+    acts: `<button class="btn sm ${it.ok ? "go" : ""}" data-act="build" data-v="${it.id}" ${it.ok ? "" : "disabled"}>${it.roadblock ? "Clear" : "Build"}</button>`});
+}
+const HOUSE_PIC = {};
+function housePic(L) {                  // the farmhouse of level L, drawn with the farm's own sprite code
+  if (!HOUSE_PIC[L]) {
+    const c = canvas2(124, 86), hw = HOUSE_WIN;
+    drawInto(c, () => { R(0, 0, 124, 60, "#8fd0f0"); R(0, 60, 124, 26, "#5f9e48"); R(0, 60, 124, 2, "#4c8a3a"); g.translate(-146, -2); farmhouse(0, L); });
+    HOUSE_WIN = hw; HOUSE_PIC[L] = c.toDataURL();
+  }
+  return HOUSE_PIC[L];
+}
+const npcName = id => (META.neighbours.find(n => n.id === id) || {}).name || id;
+const NB_TALK = {
+  sari: {greet: ["Oh, the new farmer with the computer greenhouse! I'm Sari, I grow rice past the road.", "Good morning! Your kangkung looks greener than mine this week.",
+                 "There you are, my friend! I came for coffee and brought advice."],
+         chat: ["Water early, before the sun gets proud. Plants drink better in the cool.", "When the wet season comes, keep the drains clear or the beds go sour.",
+                "My grandmother read the rain from the ants. You have a PLC. Both work, mostly.", "Pests love tired plants. Keep them fed and they fight back."],
+         ask: "Could you help me? I need {what} by day {day}. I'll pay you fairly.", thanks: "You saved my week! Come by the paddies for rice any time."},
+  darto: {greet: ["Pak Darto, from the grove up the hill. Mind the bees, they're friendlier than they look.", "Ah, good. Your flowers kept my bees busy all morning.",
+                  "My favourite neighbour! The bees say hello too."],
+          chat: ["Bees work harder when something flowers in every season.", "A strong colony sets more fruit. Your tomatoes will thank them.",
+                 "Mangoes like a dry spell before they flower. Patience pays.", "Never open a hive in a storm. Or a fuse box, Yuni says."],
+          ask: "My customers want more than I have. Could you find {what} for me by day {day}?", thanks: "Wonderful! The bees and I are in your debt."},
+  yuni: {greet: ["Yuni, electrician. I heard your greenhouse runs on a real PLC. Can I peek in the cabinet?", "Hi again! Any trips on that pump today?",
+                 "My favourite control panel and my favourite farmer, in one place."],
+         chat: ["If a motor trips, measure all three phases. One loose terminal cooks the rest.", "Calibrate against a reference, never against a guess.",
+                "Interlocks are there to say no. Listen to them before you blame them.", "A clean cabinet is a happy cabinet. Dust and damp are the real enemies."],
+         ask: "Quick favour? A client of mine wants {what} by day {day}. I'll pass on what they pay.", thanks: "Perfect, they'll be thrilled. You're a lifesaver!",
+         act: "You hold the ladder while Yuni rewires the street lamp. \"Phase, neutral, earth. Done. Thanks, partner!\""},
+  faogoli: {greet: ["Ya'ahowu! Welcome to Lotu, young farmer. I am Faogöli, the salawa here. Sit, the stones are warm.", "Ya'ahowu! You walk the road more often now. Good. A village is its people.",
+                    "Ya'ahowu, child of the village. You are one of us now."],
+            chat: ["Our grandfathers jumped the stone tower to show they were ready for life. Your tower is that greenhouse.", "The omo sebua stands on posts and braces, so the earth can shake and the house dances. Build like that.",
+                   "The stones in the square remember every feast. Each was raised by someone who gave more than he took.", "Listen to the sea in the morning. If it is loud, the rain is two days away."],
+            ask: "The feast needs {what} by day {day}. Can the new farmer help the village?", thanks: "The village will remember this. Ya'ahowu!",
+            act: "Ama Faogöli tells the story of the first stone raised in Lotu, and of the man who carried it up from the river. It takes all afternoon. It is worth it."},
+  yasokhi: {greet: ["Ya'ahowu! Come, come, sit on the porch. Ina is making ginger tea. The grandchildren are here from Gunungsitoli!", "Ah, our farmer friend! Rozi won't stop asking about your tractor. We told him you don't have one.",
+                    "Our favourite visitor! Ina saved you the biggest piece of cake."],
+            chat: ["Rozi wants to be a pilot. Lina wants to be a farmer like you. We said both are fine, as long as they visit.", "In my day we read the river: brown water, rain up the hill. Still true.",
+                   "Ina says compost is love you can dig. Forty years married, she's never been wrong.", "The kite string is mine from 1978. The kite is new. Well, newer."],
+            ask: "Ina wants to cook for the grandchildren: could you bring {what} by day {day}?", thanks: "Bless you! Rozi, Lina, say thank you to the farmer!",
+            act: "Rozi holds the string, Lina runs, and the kite climbs on the sea breeze until it's a red dot over the river. Ina claps from the porch."},
+  dodo: {greet: ["Ya'ahowu! Ama Dodo, from the harbour. My boy here is Dodo. Yes, named after me. I'm Dodo's father, so I'm Ama Dodo.", "Ah, the farmer! The fish are biting today. Well, they were. Then Dodo sang.",
+                 "My friend! Sit on the jetty, the evening is the best part."],
+         chat: ["Lahewa bay is calm, but past the point it's the open ocean. Respect it.", "Little Dodo can tie six knots already. Captain one day, he says. I believe him.",
+                "Fish keep best with ice and shade. Like farmers.", "When the swell comes from the south-west, stay home and mend the nets."],
+         ask: "A boat from the city wants {what} by day {day}. Can you help a fisherman out?", thanks: "Thank you! There's always a fish for you at my stall.",
+         act: "You sit on the jetty with Ama Dodo and little Dodo. Two catfish later, Dodo declares himself captain of the jetty."},
+  zebua: {greet: ["Ya'ahowu! Pak Zebua. Cows, pigs, hens, and Ita, who runs all of them really.", "Back again! Ita says your hens look healthier than ours. She's competitive.",
+                  "Our friend from up the road! The pigs know your footsteps now."],
+          chat: ["A pig is wealth on Nias. A feast without pork is just a meeting.", "Cows like a routine: same time, same place, same song. Ita sings to them.",
+                 "Clean water every day. Sick animals cost more than clean buckets.", "Hay in the dry season, fresh grass in the wet. Don't let them get fat and lazy. Like me."],
+          ask: "We're short for the market: could you bring {what} by day {day}?", thanks: "Ita says you're officially part of the ranch now.",
+          act: "Ita shows you how to milk without getting kicked. You only get kicked once. Two litres of fresh milk go in your basket."},
+  hendra: {greet: ["Welcome, welcome! Koh Hendra, from the city. Anything you want, I can get. For a price, of course.", "My best customer! I have new paint in, very modern, very city.",
+                   "Ah, my friend and partner! For you, the friends' price. Almost."],
+           chat: ["In the city they pay double for anything that says 'organic'. You should put a label on everything.", "Buy when everyone is selling, sell when everyone is buying. That's the whole secret.",
+                  "The bus brings customers, the boat brings stock. Lotu is the middle of the world, if you think about it.", "I tell Ina Mawar my prices are fair. She laughs. We're good friends."],
+           ask: "A buyer in the city wants {what} by day {day}. I take a small cut, you take the rest. Deal?", thanks: "Pleasure doing business! Come back soon."},
+  mawar: {greet: ["Ya'ahowu! Ina Mawar, best stall at Pasar Lotu. Don't tell the others.", "There's my farmer! Your chilies sold out before ten yesterday.",
+                  "Sit down, have a coffee. I've got news, and some of it's even true."],
+          chat: ["Koh Hendra buys at my price and sells at his. I let him think I don't notice.", "Market day is gossip day. I heard Pak Jeremy drove his tractor into the river. Again.",
+                 "Fresh in the morning, cheaper by afternoon. Come early or come late, never at noon.", "Rice up, chili down, fish steady. That's this week. Ask me again tomorrow."],
+          ask: "My regulars want {what} by day {day}. Can you bring it to my stall?", thanks: "You're a treasure! Your spot at the market is always free."},
+  jeremy: {greet: ["Hello! Jeremy. I used to drive cars on television, now I farm. How hard can it be? Very, it turns out.", "Ah, the farmer with the computer! I've ordered a bigger tractor. Don't tell anyone.",
+                   "My friend! Come and look at the tractor. It's MAGNIFICENT. It doesn't fit anywhere."],
+           chat: ["Sheep are like small, woolly, suicidal cars. Every single one is trying to die.", "I put a V8 in the water pump. It's not more efficient, but it's FASTER.",
+                  "My farm shop sells the best potatoes in the world. They're imported, but that's a detail.", "The man at the bank says farming loses money. The man at the bank has never felt this POWERFUL."],
+           ask: "The farm shop needs {what} by day {day}, and I've run out. Again. Help?", thanks: "Brilliant! You're the best neighbour in the world. Possibly the universe."},
+  halawa: {greet: ["Ya'ahowu! Pak Halawa, bus driver. Lotu, Lahewa, Tuhemberua and your farm road. Hop on!", "Morning! Bus is on time today. Don't get used to it.",
+                   "My friend! Front seat's yours. Best view on the island."],
+           chat: ["Twenty years on this road. I know every pothole by name.", "The bus waits for no one. Except Ina Yasokhi. Everyone waits for Ina Yasokhi.",
+                  "Best stretch? Lahewa harbour at sunset. Worst? Behind Pak Jeremy's tractor.", "If you hear a horn three times, it's me saying hello."],
+           ask: "My wife wants {what} by day {day}. Could you help me keep the peace?", thanks: "You've saved my marriage. Ride free any time. Well, almost."},
+};
+Object.assign(NB_TALK.hendra, {act: "You sort the new stock with Koh Hendra: city crates to the left, local to the right. He counts the till twice and pays you anyway."});
+Object.assign(NB_TALK.mawar, {act: "You serve the lunchtime rush at Ina Mawar's stall. \"Not bad! Come back tomorrow, I'll teach you to haggle.\""});
+Object.assign(NB_TALK.halawa, {act: "You ride up front and call every stop. Pak Halawa honks twice at the bridge, for luck."});
+NB_TALK.sari.act = "You wade into the paddy behind Bu Sari, pushing seedlings into the mud in neat rows. Your back aches. Your rows are crooked. She says they're perfect.";
+NB_TALK.darto.act = "Pak Darto lifts a frame of honeycomb in the sun. You taste it straight from the comb. He sends you home with a jar for your tea.";
+NB_TALK.jeremy.act = "You hold the choke while Pak Jeremy turns the key. The giant tractor coughs, roars, and drives straight through his own hedge. He calls it a triumph.";
+const WHO_NEAR = () => scene === "village" ? (Village.people().find(p => p.shown && Math.hypot(Farmer.pos().x - p.x, Farmer.pos().y - p.y) < 60) || {}).id : Farmer.visitor();
+function island() {                     // the village on the north coast, drawn from the village map itself
+  const V = Village, at = ([x, y]) => `left:${(x + V.pad) / (V.W + 2 * V.pad) * 100}%;top:${(y + V.pad) / (V.H + 2 * V.pad) * 100}%`;
+  const seen = new Set(), faces = V.people().filter(p => !seen.has(p.id) && seen.add(p.id) && V.HOME[p.id]);
+  const me = scene === "village" ? Farmer.pos() : [V.W - 20, 830];
+  return `<h3>${ico("map")} THE NORTH COAST</h3>
+    <div class="small">Your farm sits east of the village, at the end of the main road. The bus runs between Lotu, Lahewa harbour, Tuhemberua and the farm road.</div>
+    <div class="island"><img src="${V.mapURL()}" alt="Map of the village and the north coast">
+      ${V.PLACES.map(([x, y, l, kind]) => `<span class="pin ${kind}" style="${at([x, y])}">${esc(l)}</span>`).join("")}
+      ${faces.map(p => `<img class="face" src="${Farmer.portrait(p.o)}" style="${at(p.day)}" title="${esc(npcName(p.id))}" alt="">`).join("")}
+      <span class="pin farm" style="${at([V.W - 30, 800])}">Your farm ›</span>
+      <span class="you" style="${at(Array.isArray(me) ? me : [me.x, me.y])}"></span></div>
+    <div class="row">${scene === "village" ? `<button class="btn sm go" data-act="travel" data-v="farm">${ico("house")} Walk home to the farm</button>`
+      : `<button class="btn sm go" data-act="travel" data-v="village">${ico("map")} Walk to the village</button>`}</div>`;
+}
 const POPS = {
   bed(h, z) {
     const hs = S.houses[h], zo = hs.zones[z], f = S.farm;
@@ -1289,6 +2325,8 @@ const POPS = {
     html += d.html + rp.html; d.key += rp.key;
     html += `<h3>PRACTICE</h3><div class="row"><button class="btn sm" data-act="practice" data-h="${h}" ${tr ? "disabled" : ""}>Hide a random fault here</button>
       <button class="btn sm" data-act="problems" data-v="${S.farm.problems_on ? "off" : "on"}">Random problems: ${S.farm.problems_on ? "on" : "off"}</button></div>
+      <h3>REPAIR JOBS</h3><div class="chips">${Games.kinds.map(([k, t]) => `<button class="btn sm" data-act="game" data-v="${k}">${esc(t)}</button>`).join("")}</div>
+      <div class="note" style="margin-top:4px">Practise the jobs a found fault is fixed with. Nothing is used up.</div>
       <h3>BREAK SOMETHING <button class="btn sm" data-act="clearf" data-h="${h}" style="float:right" ${tr ? "disabled" : ""}>Fix all</button></h3>
       <div class="chips">${META.faults.map(f => `<button class="btn sm ${hs.faults.includes(f.id) ? "warn" : ""}" data-act="fault" data-v="${f.id}" data-h="${h}" ${tr ? "disabled" : ""}>${esc(f.title)}${f.level === 3 ? " ·" : ""}</button>`).join("")}</div>
       <div class="note" style="margin-top:4px">· = raises no alarm: find it from the numbers.</div>`;
@@ -1296,50 +2334,76 @@ const POPS = {
       key: JSON.stringify([hs.plc.alarms, r && r.title, hs.faults, tr, S.farm.problems_on, d.key])};
   },
   farm() {
-    const f = S.farm, ups = META.upgrades;
+    const f = S.farm, ups = META.upgrades, hs = META.house_stages, lv = f.level;
     const expand = f.shop.filter(i => !i.id.startsWith("up:"));
-    const html = `<div class="small">Level ${f.level} · <span data-k="xp"></span></div>
-      <h3>UPGRADES</h3><div class="shop">${ups.map(u => f.upgrades.includes(u.id)
-        ? `<div><span class="what"><b>${ico("check")} ${esc(u.title)}</b><span class="small">${esc(u.desc)}</span></span></div>`
-        : shopRow(f.shop.find(i => i.id === "up:" + u.id), u.desc)).join("")}</div>
-      <h3>EXPAND</h3><div class="shop">${expand.map(i => shopRow(i)).join("") || '<div class="small">Every bed and greenhouse is built.</div>'}</div>
-      <h3>ACHIEVEMENTS ${f.ach.length} / ${META.achievements.length}</h3>
+    const next = hs[lv];
+    const html = `<div class="hero">
+        <img class="housepic" src="${housePic(lv)}" alt="">
+        <div class="herotext"><span class="lvbadge">LEVEL ${lv}</span><h2>${esc(hs[lv - 1].title)}</h2>
+          <div class="desc">${esc(hs[lv - 1].desc)}</div>
+          <div class="bar xp"><i data-w="xp"></i></div><div class="small" data-k="xp"></div>
+          ${next ? `<div class="nexthouse"><img src="${housePic(lv + 1)}" alt=""><span>Next at level ${lv + 1}<b>${esc(next.title)}</b>${META.level_rewards[lv + 1] ? `Gift: ${esc(META.cosmetics.find(c => c.id === META.level_rewards[lv + 1]).title)}` : ""}</span></div>` : '<div class="nexthouse"><span><b>The farm is fully grown.</b></span></div>'}
+        </div></div>
+      <h3>${ico("house")} THE FARMHOUSE ROAD</h3>
+      <div class="road">${hs.map((h, k) => { const L = k + 1, gift = META.level_rewards[L];
+        return `<div class="stop ${lv >= L ? "got" : ""} ${lv === L ? "cur" : ""}"><img src="${housePic(L)}" alt=""><b>${lv >= L ? "✔ " : ""}LV${L}</b><span>${esc(h.title)}</span>
+          <span class="small">${L === 1 ? "start" : num(META.levels[k]) + " xp"}${gift ? " · gift" : ""}</span></div>`; }).join("")}</div>
+      <h3>${ico("gear")} UPGRADES <span class="count">${f.upgrades.length} / ${ups.length}</span></h3>
+      <div class="cards">${ups.map(u => f.upgrades.includes(u.id)
+        ? card({pic: pic(shopIcon("up:" + u.id)), title: u.title, desc: esc(u.desc), tag: "✔ Installed", cls: "owned"})
+        : shopCard(f.shop.find(i => i.id === "up:" + u.id), u.desc)).join("")}</div>
+      <h3>${ico("map")} EXPAND</h3>
+      <div class="cards">${expand.map(i => shopCard(i)).join("") || '<div class="small">Every bed and greenhouse is built.</div>'}</div>
+      <h3>${ico("cup")} ACHIEVEMENTS <span class="count">${f.ach.length} / ${META.achievements.length}</span></h3>
       <div class="ach">${META.achievements.map(a => `<div class="${f.ach.includes(a.id) ? "" : "no"}">${ico(f.ach.includes(a.id) ? "cup" : "lock")}<span><b>${esc(a.title)}</b>${esc(a.desc)}</span></div>`).join("")}</div>
       <div class="row small"><span>Saved in this browser.</span><span class="spacer"></span><button class="btn sm bad" data-act="newfarm">New farm</button></div>`;
-    return {title: "FARM BOOK", html, vals: {xp: f.level_to ? `${num(f.xp)} / ${num(f.level_to)} xp` : `${num(f.xp)} xp · max level`},
-      key: JSON.stringify([f.shop.map(i => [i.id, i.ok, i.missing]), f.upgrades, f.ach, f.coins >= 0 && f.parts])};
+    return {title: "FARM BOOK", html, vals: {xp: f.level_to ? `${num(f.xp)} / ${num(f.level_to)} xp to level ${lv + 1}` : `${num(f.xp)} xp · max level`,
+        "w:xp": f.level_to ? Math.min(100, 100 * (f.xp - META.levels[lv - 1]) / Math.max(1, f.level_to - META.levels[lv - 1])) : 100},
+      key: JSON.stringify([f.shop.map(i => [i.id, i.ok, i.missing]), f.upgrades, f.ach, f.coins >= 0 && f.parts, f.level, f.style.paint])};
   },
   market() {
     const f = S.farm, tab = mtab;
-    const tabs = [["sell", "Sell"], ["boosts", "Boosts"], ["tools", "Tools & parts"], ["ranch", "Ranch"], ["style", "Cosmetics"]].map(([k, l]) =>
-      `<button class="btn sm ${k === tab ? "on" : ""}" data-act="mtab" data-v="${k}">${l}</button>`).join("");
-    let body = "";
+    const tabs = [["sell", "basket", "Sell"], ["boosts", "tea", "Boosts"], ["tools", "wrench", "Tools & parts"], ["ranch", "cow", "Ranch"], ["style", "paint:red", "Cosmetics"]].map(([k, i, l]) =>
+      `<button class="btn ${k === tab ? "on" : ""}" data-act="mtab" data-v="${k}">${ico(i)}${l}</button>`).join("");
+    const partCard = x => card({pic: ICON[x.id] ? ico(x.id) : "", title: x.title, desc: esc(x.desc), price: x.cost,
+      tag: `${f.parts[x.id]} in stock`, tagc: f.parts[x.id] ? "n" : "none",
+      acts: `<button class="btn sm go" data-act="buy" data-v="${x.id}" ${f.coins < x.cost ? "disabled" : ""}>Buy</button>`});
+    let lead = "", body = "";
     if (tab === "sell") {
       const have = Object.entries(f.produce).filter(([, n]) => n > 0);
-      body = '<div class="small">What your animals made. Prices change with the market: everything sells for double at the village fair.</div>' +
-        (have.length ? have.map(([k, n]) => `<div>${ico(k + "_i")}<span class="what"><b>${PRODUCT[k][0]} · ${n} ${PRODUCT[k][1]}</b>
-          <span class="small">${ico("coin")} ${f.produce_price[k]} each · ${num(n * f.produce_price[k])} for all</span></span>
-          <button class="btn sm" data-act="sell" data-v="${k}" data-n="1">Sell 1</button><button class="btn sm go" data-act="sell" data-v="${k}" data-n="all">Sell all</button></div>`).join("")
-          : '<div class="note">The basket is empty. Collect eggs, milk, wool, truffles, fish or mangoes from your pens first.</div>');
-    } else if (tab === "boosts") body = META.items.map(i => `<div>${ico(i.id)}<span class="what"><b>${esc(i.title)} · ${f.items[i.id]} owned</b>
-        <span class="small">${esc(i.desc)} ${ico("coin")} ${i.cost}${f.boosts[i.id] != null ? ` · active, ${Math.ceil(f.boosts[i.id] / 60)} h left` : ""}</span></span>
-        <button class="btn sm" data-act="buy" data-v="${i.id}" ${f.coins >= i.cost ? "" : "disabled"}>Buy</button>
-        <button class="btn sm go" data-act="use" data-v="${i.id}" ${f.items[i.id] ? "" : "disabled"}>Use</button></div>`).join("");
-    else if (tab === "tools") body = '<div class="small">Tools are yours for good. Parts are used up by a repair or a build.</div>' +
-      META.tools.map(t => { const own = f.tools.includes(t.id);
-        return `<div><span class="what"><b>${esc(t.title)}${own ? " ✔" : ""}</b><span class="small">${esc(t.desc)} ${ico("coin")} ${t.cost}</span></span>
-          <button class="btn sm" data-act="buy" data-v="${t.id}" ${own || f.coins < t.cost ? "disabled" : ""}>${own ? "Owned" : "Buy"}</button></div>`; }).join("") +
-      META.parts.filter(x => !RANCH_PARTS.includes(x.id)).map(partRow).join("");
-    else if (tab === "ranch") body = '<div class="small">Feed, medicine and timber for the pens west of the yard.</div>' +
-      META.parts.filter(x => RANCH_PARTS.includes(x.id)).map(partRow).join("");
-    else body = ["outfit", "paint", "path", "decor"].map(slot => `<h3>${{outfit: "FARMER OUTFIT", paint: "GREENHOUSE PAINT", path: "PATH", decor: "DECORATIONS"}[slot]}</h3>` +
-      META.cosmetics.filter(c => c.slot === slot).map(c => {
-        const own = f.owned.includes(c.id), on = slot === "decor" ? f.style.decor.includes(c.id) : f.style[slot] === c.id.split(":")[1];
-        const label = !own ? `${ico("coin")} ${c.cost}` : slot === "decor" ? (on ? "Remove" : "Place") : on ? "Wearing" : "Use";
-        return `<div><span class="what"><b>${esc(c.title)}${on ? " ✔" : ""}</b></span>
-          <button class="btn sm ${own && !on ? "go" : ""}" data-act="cosmetic" data-v="${c.id}" ${(!own && f.coins < c.cost) || (on && slot !== "decor") ? "disabled" : ""}>${label}</button></div>`;
-      }).join("")).join("");
-    return {title: "MARKET", html: `<div class="row" style="margin-top:0">${tabs}</div><div class="shop" style="margin-top:8px">${body}</div>`, vals: {},
+      lead = "What your animals made. Prices change with the market: everything sells for double at the village fair.";
+      body = have.length ? have.map(([k, n]) => card({pic: ico(k + "_i"), title: PRODUCT[k][0], desc: `${n} ${PRODUCT[k][1]} in the basket · ${num(n * f.produce_price[k])} for all`,
+          price: f.produce_price[k], tag: `×${n}`, tagc: "n",
+          acts: `<button class="btn sm" data-act="sell" data-v="${k}" data-n="1">Sell 1</button><button class="btn sm go" data-act="sell" data-v="${k}" data-n="all">Sell all</button>`})).join("")
+        : '<div class="empty">The basket is empty. Collect eggs, milk, wool, truffles, fish or mangoes from your pens first.</div>';
+    } else if (tab === "boosts") {
+      lead = "One-day helpers for the whole farm. Buy them now, use them when you need them.";
+      body = META.items.map(i => card({pic: ico(i.id), title: i.title, desc: esc(i.desc), price: i.cost,
+        tag: f.boosts[i.id] != null ? `active · ${Math.ceil(f.boosts[i.id] / 60)} h` : f.items[i.id] ? `${f.items[i.id]} owned` : "", tagc: f.boosts[i.id] != null ? "" : "n",
+        cls: f.boosts[i.id] != null ? "owned" : "",
+        acts: `<button class="btn sm" data-act="buy" data-v="${i.id}" ${f.coins >= i.cost ? "" : "disabled"}>Buy</button>
+          <button class="btn sm go" data-act="use" data-v="${i.id}" ${f.items[i.id] ? "" : "disabled"}>Use</button>`})).join("");
+    } else if (tab === "tools") {
+      lead = "Tools are yours for good. Parts are used up by a repair or a build.";
+      body = META.tools.map(t => { const own = f.tools.includes(t.id);
+          return card({pic: ico(t.id), title: t.title, desc: esc(t.desc), price: own ? null : t.cost, tag: own ? "✔ Owned" : "tool", tagc: own ? "" : "lv", cls: own ? "owned" : "",
+            acts: own ? "" : `<button class="btn sm go" data-act="buy" data-v="${t.id}" ${f.coins < t.cost ? "disabled" : ""}>Buy</button>`}); }).join("") +
+        META.parts.filter(x => !RANCH_PARTS.includes(x.id)).map(partCard).join("");
+    } else if (tab === "ranch") {
+      lead = "Feed, medicine and timber for the pens west of the yard.";
+      body = META.parts.filter(x => RANCH_PARTS.includes(x.id)).map(partCard).join("");
+    } else {
+      lead = "Make the farm yours. Bought looks stay bought; swap them any time.";
+      body = ["outfit", "paint", "path", "decor"].map(slot => `<h3 class="wide">${{outfit: "FARMER OUTFIT", paint: "GREENHOUSE PAINT", path: "PATH", decor: "DECORATIONS"}[slot]}</h3>` +
+        META.cosmetics.filter(c => c.slot === slot).map(c => {
+          const own = f.owned.includes(c.id), on = slot === "decor" ? f.style.decor.includes(c.id) : f.style[slot] === c.id.split(":")[1];
+          const label = !own ? "Buy" : slot === "decor" ? (on ? "Remove" : "Place") : on ? "Wearing" : "Use";
+          const id = c.id.split(":")[1], pc = slot === "outfit" ? charPic(id) : ico(slot === "decor" ? id : c.id);
+          return card({pic: pc, title: c.title, price: own ? null : c.cost, tag: on ? "✔ On the farm" : own ? "Owned" : "", tagc: on ? "" : "n", cls: on ? "owned" : "",
+            acts: `<button class="btn sm ${own && !on ? "go" : ""}" data-act="cosmetic" data-v="${c.id}" ${(!own && f.coins < c.cost) || (on && slot !== "decor") ? "disabled" : ""}>${label}</button>`});
+        }).join("")).join("");
+    }
+    return {title: "MARKET", html: `<div class="tabs">${tabs}</div><div class="lead">${lead}</div><div class="cards">${body}</div>`, vals: {},
       key: JSON.stringify([tab, f.items, Object.keys(f.boosts), f.tools, f.parts, f.owned, f.style, Math.floor(f.coins / 10), f.produce, f.produce_price])};
   },
   pen(h, pid) {
@@ -1375,24 +2439,135 @@ const POPS = {
              stock: prod, status},
       key: JSON.stringify([pen.n, pen.sick, pen.ready, feedHave, f.parts.vet_kit, f.coins >= price])};
   },
+  neighbours(h, z) {
+    const f = S.farm, here = WHO_NEAR(), fv = f.favour, focus = z || here;
+    const isNear = id => scene === "village" ? Village.near(id) : Farmer.visitor() === id;
+    const whereIs = id => Farmer.visitor() === id ? "is over at your farm today" : !Village.HOME[id] ? "" : scene === "village" && Village.near(id) ? "is right here" : `is at ${Village.WHERE[id]}`;
+    const hearts = id => `<span class="hearts">${Array.from({length: 10}, (_, k) => ico(k < f.hearts[id] ? "heart" : "heart0")).join("")}</span>`;
+    const ask = n => !fv || fv.who !== n.id ? "" : `<div class="favour"><b>${ico("basket")} Request · by day ${fv.due + 1}</b>
+      ${fv.crop ? `Harvest ${num(fv.n)} kg of ${esc(cropName(fv.crop).toLowerCase())} (harvests count on their own): ${num(fv.got)} / ${num(fv.n)} kg`
+                : `${fv.n} ${PRODUCT[fv.product][1]} of ${esc(PRODUCT[fv.product][0].toLowerCase())} from the basket: ${fv.got} / ${fv.n} (you have ${f.produce[fv.product]})`}
+      <div class="bar"><i style="width:calc(${Math.min(100, 100 * fv.got / fv.n)}% - 4px)"></i></div>
+      <span class="small">Pays ${ico("coin")} ${num(fv.coins)} and ${META.friend_pts === 3 ? "a heart" : "friendship"}.</span>
+      ${fv.product ? `<button class="btn sm go" data-act="nb" data-a="favour" data-v="${n.id}" ${f.produce[fv.product] ? "" : "disabled"}>Give from the basket</button>` : ""}</div>`;
+    let lead = "";
+    const n = META.neighbours.find(x => x.id === focus);
+    if (n) {
+      const T = NB_TALK[n.id], hv = f.hearts[n.id], tier = hv >= 6 ? 2 : hv >= 2 ? 1 : 0, isHere = isNear(n.id), gave = f.today.gifted.includes(n.id);
+      const did = f.today.did.includes(n.id), a = n.activity, rw = a && a.reward;
+      const line = !isHere ? `${n.name} ${whereIs(n.id)}. Go and find them for a chat.` : fv && fv.who === n.id && fv.got < fv.n
+        ? T.ask.replace("{what}", fv.crop ? `${num(fv.n)} kg of ${cropName(fv.crop).toLowerCase()}` : `${fv.n} ${PRODUCT[fv.product][1]} of ${PRODUCT[fv.product][0].toLowerCase()}`).replace("{day}", fv.due + 1)
+        : `${T.greet[tier]} ${T.chat[(f.calendar.doy + f.hearts[n.id]) % T.chat.length]}`;
+      const have = Object.entries(f.produce).filter(([, k]) => k > 0);
+      const tp = isHere && topicNow && topicNow.id === n.id && topicNow.day === f.calendar.doy ? topicNow : null;
+      const face = tp ? tp.mood : fv && fv.who === n.id && fv.got < fv.n ? "thinking" : !isHere ? "happy" : hv >= 6 ? "laugh" : "happy";   // they look how they feel about you
+      lead = `<div class="talk"><div class="talkside"><img class="portrait" src="${Portrait.has(n.id) ? Portrait.url(n.id, face) : Farmer.portrait(n.id)}" alt="">${family(n.id)}</div>
+        <div class="talkbody"><div class="who">${esc(n.name.toUpperCase())} ${hearts(n.id)}</div>
+          <div class="speech">${isHere ? "“" + esc(tp ? tp.text : line) + "”" : esc(line)}</div>
+          ${isHere && TOPICS[n.id] ? `<div class="row topics"><span class="small">Ask about:</span>${Object.entries(TOPIC_NAME).map(([k, [label]]) =>
+            `<button class="btn sm" data-act="topic" data-v="${n.id}" data-a="${k}">${label}</button>`).join("")}</div>` : ""}
+          ${isHere ? `<div class="small">Give a present from the basket (one a day; they love ${n.likes.map(k => PRODUCT[k][0].toLowerCase()).join(" and ")}):</div>
+          <div class="row">${have.length ? have.map(([k, c]) => `<button class="btn sm ${n.likes.includes(k) ? "go" : ""}" data-act="nb" data-a="gift" data-v="${n.id}" data-p="${k}" ${gave ? "disabled" : ""}>
+            ${ico(k + "_i")} ${PRODUCT[k][0]} ×${c}${n.likes.includes(k) ? " ♥" : ""}</button>`).join("") : '<span class="small">The basket is empty.</span>'}
+            ${gave ? '<span class="small">Present given today ✔</span>' : ""}</div>
+          ${a ? `<div class="row"><button class="btn sm go" data-act="nb" data-a="activity" data-v="${n.id}" ${did ? "disabled" : ""}>${ico("heart")} ${esc(a.label)}</button>
+            <span class="small">${did ? "Done today ✔" : `once a day · ${rw[0] === "pts" ? `+${rw[1]} friendship` : rw[0] === "coins" ? `+${num(rw[1])} coins` : rw[0] === "produce" ? `+${rw[2]} ${PRODUCT[rw[1]][1]} of ${PRODUCT[rw[1]][0].toLowerCase()}` : `+${rw[2]} ${META.items.find(i => i.id === rw[1]).title}`}`}</span></div>` : ""}` : ""}
+          ${ask(n)}</div></div>`;
+    }
+    const group = (title, lead2, list) => `<h3>${ico("heart")} ${title}</h3><div class="lead">${lead2}</div>
+      <div class="cards nbcards">${list.map(x => card({pic: `<img src="${Farmer.portrait(x.id)}" alt="">`, title: x.name,
+        desc: `${family(x.id)}${esc(x.role)}<br>${hearts(x.id)}<span class="projects">${x.projects.map(pr => `<span class="${f.world.includes(pr.id) ? "built" : ""}">${f.world.includes(pr.id) ? "✔" : pr.hearts + "♥"} ${esc(pr.title)}</span>`).join("")}</span>`,
+        tag: Farmer.visitor() === x.id ? "At your farm today" : isNear(x.id) ? "Right here" : "", cls: x.id === focus ? "owned" : "",
+        acts: `<button class="btn sm" data-act="open" data-v="neighbours" data-z="${x.id}">${isNear(x.id) ? "Talk" : "About"}</button>`})).join("")}</div>`;
+    const html = lead + group("NEIGHBOURS ON THE FARM ROAD", "They drop by the farm most mornings. Chat once a day, bring presents and help with their requests. Every 3 points is a heart, and at 2, 5 and 8 hearts they build something for the farm.",
+                              META.neighbours.filter(x => x.builds))
+      + group("THE VILLAGE", "Walk east along the farm road to reach the village. Everyone has a favourite spot; find them there to chat, give presents and spend time together. At 3 and 6 hearts they give you something special.",
+              META.neighbours.filter(x => !x.builds));
+    return {title: "NEIGHBOURS", html, vals: {}, key: JSON.stringify([focus, here, scene, topicNow, f.friends, f.world, fv, f.today, f.produce])};
+  },
+  shroom() {                            // the kumbung: racks of baglogs, the air inside, what to buy
+    const f = S.farm, k = f.shroom, M = META, lv = f.level, b = M.shroom_build;
+    const how = `<h3>${ico("book")} HOW MUSHROOMS GROW</h3><div class="lead">A <b>baglog</b> is a bag of sawdust and rice bran, sterilised and seeded with spawn.
+      First the white mycelium <b>runs</b> through the bag in the dark, faster when the air suits the species. Then <b>pins</b> form and swell into mushrooms,
+      but only in <b>humid</b> air: below the species' humidity they dry and shrink back. Pick them when <b>ready</b>, or they drop spores (half the packs) and then rot.
+      After a short <b>rest</b> the bag fruits again, for a few flushes, and then it's <b>spent</b>: take it out for the compost (four bags make a sack of fertilizer).
+      Stale air full of CO₂ grows leggy, light mushrooms, so <b>air the house</b> now and then. Hygiene slips a little every hour; a dirty or soaking-wet house
+      lets <b>green mould</b> in, and a mouldy bag spreads it to its neighbours: take it out fast and <b>sweep</b>.</div>`;
+    if (!k.built) {
+      const ok = lv >= b.level, can = ok && f.coins >= b.cost;
+      const html = `<div class="hero"><div class="heropic">${pic(icoSrc("oyster_i"))}</div><div><h3>A KUMBUNG FOR MUSHROOMS</h3>
+          <div class="lead">A bamboo mushroom house with a thick thatch roof, in the shady top corner of the homestead. One rack holds 12 baglogs.
+          Mushrooms grow in hours, not weeks, and sell well at the market.</div>
+          <div class="row"><button class="btn go" data-act="sh" data-a="build" ${can ? "" : "disabled"}>${ico("coin")} Build it · ${num(b.cost)}</button>
+          ${ok ? "" : `<span class="small">Reach level ${b.level} first.</span>`}</div></div></div>
+        <h3>${ico("oyster_i")} WHAT YOU CAN GROW</h3><div class="cards">${Object.entries(M.shrooms).map(([id, sp]) => card({pic: pic(icoSrc(id + "_i")), title: sp.name,
+          desc: `${esc(sp.local)} · ${sp.flushes} flushes · ${sp.t[0]}–${sp.t[1]} °C, humidity ${sp.rh} %+`, price: sp.bag})).join("")}</div>` + how;
+      return {title: "MUSHROOM HOUSE", html, vals: {}, key: JSON.stringify([lv >= b.level, f.coins >= b.cost])};
+    }
+    const c = k.count || {}, room = k.cap - k.bags.length, spIn = [...new Set(k.bags.map(x => x[0]))];
+    const band = spIn.length ? spIn.map(id => M.shrooms[id]) : [M.shrooms.oyster];
+    const tOk = band.every(sp => k.t >= sp.t[0] && k.t <= sp.t[1]), rhOk = band.every(sp => k.rh >= sp.rh);
+    const stageNames = [["spawn", "running"], ["fruit", "pinning"], ["ready", "ready"], ["rest", "resting"], ["spent", "spent"], ["mould", "mouldy"]];
+    const html = `<div class="shroomtop"><img class="rack" src="${rackPic(k)}" alt="The racks of baglogs">
+      <div class="gauges">
+        <div class="small">Temperature <b data-k="kt"></b> <span class="${tOk ? "okc" : "badc"}">${tOk ? "✔ suits them" : "✘ outside their band"}</span></div><div class="bar"><i data-w="kt"></i></div>
+        <div class="small">Humidity <b data-k="krh"></b> <span class="${rhOk ? "okc" : "badc"}">${rhOk ? "✔ pins can grow" : "✘ too dry for pins"}</span></div><div class="bar rh"><i data-w="krh"></i></div>
+        <div class="small">Stale air (CO₂) <b data-k="kco2"></b> ${k.co2 > 60 ? '<span class="badc">✘ leggy mushrooms</span>' : ""}</div><div class="bar co2"><i data-w="kco2"></i></div>
+        <div class="small">Hygiene <b data-k="kclean"></b> ${k.clean < 50 ? '<span class="badc">✘ mould risk</span>' : ""}</div><div class="bar hp ok"><i data-w="kclean"></i></div>
+        <div class="small">${stageNames.filter(([s2]) => c[s2]).map(([s2, l]) => `${c[s2]} ${l}`).join(" · ") || "No baglogs yet: buy some below."}</div>
+      </div></div>
+      <div class="row shroomacts">
+        <button class="btn go" data-act="sh" data-a="harvest" ${k.ready ? "" : "disabled"}>${ico("basket")} Pick ${k.ready || ""} ${k.ready === 1 ? "pack" : "packs"}</button>
+        <button class="btn" data-act="sh" data-a="mist" ${k.upgrades.includes("humidistat") ? "" : ""}>${ico("rain")} Mist</button>
+        <button class="btn" data-act="sh" data-a="air">${ico("cloud")} Air it out</button>
+        <button class="btn" data-act="sh" data-a="sweep">${ico("check")} Sweep and lime</button>
+        <button class="btn" data-act="sh" data-a="clear" ${(c.spent || 0) + (c.mould || 0) ? "" : "disabled"}>${ico("fertilizer")} Take out ${(c.spent || 0) + (c.mould || 0)} old bags</button>
+      </div>
+      ${k.upgrades.includes("humidistat") ? '<div class="small">The humidistat mists by itself below 86 %.</div>' : ""}
+      <h3>${ico("oyster_i")} BUY BAGLOGS <span class="small">room for ${room}</span></h3>
+      <div class="cards">${Object.entries(M.shrooms).map(([id, sp]) => { const lock = k.locks[id], n1 = Math.min(room, 6);
+        return card({pic: pic(icoSrc(id + "_i")), title: sp.name, cls: lock ? "locked" : "",
+          desc: `${esc(sp.local)} · runs in ${sp.spawn_h} h, fruits in ${sp.fruit_h} h · ${sp.flushes} flushes · ${sp.t[0]}–${sp.t[1]} °C · humidity ${sp.rh} %+ · sells ${ico("coin")} ${sp.sell} a pack`,
+          price: sp.bag, tag: lock ? esc(lock) : "", tagc: "bad",
+          acts: lock ? "" : `<button class="btn sm" data-act="sh" data-a="buy" data-v="${id}" data-n="1" ${room && f.coins >= sp.bag ? "" : "disabled"}>Buy 1</button>
+            ${n1 > 1 ? `<button class="btn sm go" data-act="sh" data-a="buy" data-v="${id}" data-n="${n1}" ${f.coins >= sp.bag * n1 ? "" : "disabled"}>Buy ${n1} · ${num(sp.bag * n1)}</button>` : ""}`}); }).join("")}</div>
+      <h3>${ico("wrench")} UPGRADES</h3>
+      <div class="cards">${Object.entries(M.shroom_ups).map(([id, u]) => { const own = k.upgrades.includes(id), lock = lv < u.level ? `Level ${u.level}` : id === "rack3" && !k.upgrades.includes("rack2") ? "Second rack first" : "";
+        return card({pic: pic(icoSrc({rack2: "lumber", rack3: "lumber", humidistat: "rain", fan: "cool", cooler: "cold"}[id])), title: u.title, desc: esc(u.desc), cls: own ? "owned" : lock ? "locked" : "",
+          price: own ? null : u.cost, tag: own ? "Installed" : lock, tagc: own ? "" : "bad",
+          acts: own || lock ? "" : `<button class="btn sm go" data-act="sh" data-a="upgrade" data-id="${id}" ${f.coins >= u.cost ? "" : "disabled"}>Install</button>`}); }).join("")}</div>` + how;
+    const vals = {kt: `${k.t.toFixed(1)} °C`, krh: `${Math.round(k.rh)} %`, kco2: `${k.co2} %`, kclean: `${k.clean} %`,
+                  "w:kt": Math.max(0, Math.min(100, (k.t - 10) * 3.3)), "w:krh": k.rh, "w:kco2": k.co2, "w:kclean": k.clean};
+    return {title: "MUSHROOM HOUSE", html, vals, key: JSON.stringify([k.bags.map(x => x[0] + x[1] + Math.round(x[2] * 4)), k.ready, k.upgrades, k.locks, room, f.coins >= 25, f.coins >= 4000, tOk, rhOk, k.co2 > 60, k.clean < 50])};
+  },
+  bus(h, at) {                          // the village bus: Pak Halawa drives you round the north coast
+    const f = S.farm, free = f.world.includes("free_bus"), fare = free ? 0 : META.bus_fare, stops = Village.STOPS;
+    const where = {lotu: "Lotu: the market, Toko Hendra, Bengkel Yuni and the stone square.", lahewa: "Lahewa harbour: Ama Dodo's jetty and boats, and the lighthouse.",
+                   tuhemberua: "Tuhemberua: Bu Sari's rice paddies on the north-east coast.", farmroad: "The farm road: a short walk east to your own gate."};
+    const html = `<div class="talk"><img class="portrait" src="${Farmer.portrait("halawa")}" alt=""><div class="talkbody"><div class="who">PAK HALAWA</div>
+        <div class="speech">“${free ? "Friends ride free! Where to?" : `Where to? It's ${fare} coins anywhere on the line.`}”</div></div></div>
+      <div class="cards">${Object.entries(stops).filter(([id]) => id !== at).map(([id, st]) => card({pic: pic(icoSrc("bus")), title: st.title, desc: where[id],
+        price: free ? "Free pass" : `${ico("coin")} ${fare}`, acts: `<button class="btn sm go" data-act="ride" data-v="${id}" ${f.coins < fare ? "disabled" : ""}>Ride</button>`})).join("")}</div>`;
+    return {title: "VILLAGE BUS", html, vals: {}, key: JSON.stringify([at, free, f.coins >= fare])};
+  },
   calendar() {
     const f = S.farm, cal = f.calendar, wx = {clear: "sun", cloudy: "cloud", rain: "rain", storm: "storm"};
     const se = META.seasons.find(x => x.id === cal.season);
     const fore = [f.today, ...f.forecast];
-    const grid = META.seasons.map((sz, si) => `<div class="small" style="margin-top:6px"><b style="color:var(--gold)">${esc(sz.title)}</b></div>
+    const grid = META.seasons.map((sz, si) => `<div class="season"><div class="small"><b style="color:var(--gold)">${esc(sz.title)}</b></div>
       <div class="cal">${Array.from({length: META.season_days}, (_, k) => {
         const doy = si * META.season_days + k, fest = META.festivals[doy], ahead = (doy - cal.doy + META.year_days) % META.year_days;
         const w = ahead < fore.length ? fore[ahead] : null;
         return `<div class="${doy === cal.doy ? "today" : doy < cal.doy ? "past" : ""}" title="${fest ? esc(fest.title + ": " + fest.desc) : ""}">
           <b>${k + 1}</b>${w ? ico(wx[w.weather]) : ""}${fest ? '<span class="fest">★</span>' : ""}</div>`;
-      }).join("")}</div>`).join("");
+      }).join("")}</div></div>`).join("");
     const td = f.today, notes = [td.festival && `★ ${META.festivals[cal.doy].title}: ${META.festivals[cal.doy].desc}`, td.heat && "Heatwave: 4 °C hotter outside.",
       td.drought && "Drought: the well refills slowly.", td.flood && "Flood: the storm muddied the pens.", td.merchant && `The travelling merchant is at the house.`].filter(Boolean);
     const html = `<div class="small">Year ${cal.year}, day ${cal.doy + 1} of ${META.year_days}. <b style="color:var(--ink)">${esc(se.title)}</b>, day ${cal.season_day} of ${META.season_days}.</div>
       <div class="note">Growing faster this season: ${se.crops.map(c => esc(cropName(c))).join(", ")}.</div>
       ${notes.length ? `<div class="result small">${notes.map(esc).join("<br>")}</div>` : ""}
       <h3>FORECAST</h3><div class="row" style="margin-top:0">${fore.map((w, k) => `<span class="chip">${["Today", "Tomorrow", "In 2 days", "In 3 days"][k]} ${ico(wx[w.weather])}${w.heat ? " hot" : ""}</span>`).join("")}</div>
-      <h3>THE FARM YEAR</h3>${grid}
+      <h3>THE FARM YEAR</h3><div class="seasons">${grid}</div>
       <div class="note" style="margin-top:6px">★ festivals: ${Object.values(META.festivals).map(x => esc(x.title)).join(", ")}. The weather comes from each season's odds; you can't change it.</div>`;
     return {title: "CALENDAR", html, vals: {}, key: JSON.stringify([cal, f.today, f.forecast])};
   },
@@ -1428,11 +2603,11 @@ const POPS = {
       <div class="map" style="margin-top:8px">${cells.map(([id, P]) => {
         const own = f.land.includes(id), it = f.shop.find(i => i.id === "land:" + id);
         return `<button class="btn ${own ? "own" : sale.has(id) ? "sale" : "wild"}" data-act="plot" data-v="${id}">
-          <b>${esc(what[id])}</b><span>${own ? "owned" : sale.has(id) ? `${ico("coin")} ${num(P.cost)} · LV${P.level}` : "beyond reach"}</span>
+          ${ico(PLOT_ICON[id])}<b>${esc(what[id])}</b><span>${own ? "owned" : sale.has(id) ? `${ico("coin")} ${num(P.cost)} · LV${P.level}` : "beyond reach"}</span>
           ${!own && it && it.ok ? "<span>tap to buy</span>" : ""}</button>`;
       }).join("")}</div>
-      <div class="row"><button class="btn sm" data-act="zoom" data-v="1">Zoom in</button><button class="btn sm" data-act="zoom" data-v="-1">Zoom out</button></div>`;
-    return {title: "MAP", html, vals: {}, key: JSON.stringify([f.land, [...sale], f.shop.filter(i => i.id.startsWith("land:")).map(i => i.ok)])};
+      <div class="row"><button class="btn sm" data-act="zoom" data-v="1">Zoom in</button><button class="btn sm" data-act="zoom" data-v="-1">Zoom out</button></div>` + island();
+    return {title: "MAP", html, vals: {}, key: JSON.stringify([scene, f.land, [...sale], f.shop.filter(i => i.id.startsWith("land:")).map(i => i.ok)])};
   },
   land(h, pid) {
     const f = S.farm, P = META.plots[pid], it = f.shop.find(i => i.id === "land:" + pid);
@@ -1451,12 +2626,13 @@ const POPS = {
       <h3>FARM</h3><div class="sheet-grid">
         <button class="btn" data-act="open" data-v="trees">${ico("tree")} Trees</button>
         <button class="btn" data-act="open" data-v="order">${ico("basket")} Orders</button>
-        <button class="btn" data-act="guide">${$("guide").classList.contains("min") ? "Show" : "Hide"} farmer</button>
-        <button class="btn" data-act="problems" data-v="${S.farm.problems_on ? "off" : "on"}">Problems: ${S.farm.problems_on ? "on" : "off"}</button>
-        <button class="btn ${installEvt ? "go" : ""}" data-act="open" data-v="install">Install app</button>
-        <button class="btn" data-act="open" data-v="about">About</button>
-        <button class="btn" data-act="zoom" data-v="1">Zoom in</button><button class="btn" data-act="zoom" data-v="-1">Zoom out</button>
-        <button class="btn bad" data-act="newfarm">New farm</button></div>
+        <button class="btn" data-act="guide">${ico("tea")} ${$("guide").classList.contains("min") ? "Show" : "Hide"} farmer</button>
+        <button class="btn" data-act="problems" data-v="${S.farm.problems_on ? "off" : "on"}">${ico("wrench")} Problems: ${S.farm.problems_on ? "on" : "off"}</button>
+        <button class="btn ${installEvt ? "go" : ""}" data-act="open" data-v="install">${ico("house")} Install app</button>
+        <button class="btn" data-act="open" data-v="about">${ico("book")} About</button>
+        <button class="btn" data-act="zoom" data-v="1">${ico("map")} Zoom in</button><button class="btn" data-act="zoom" data-v="-1">${ico("map")} Zoom out</button>
+        <button class="btn" data-act="sound">${ico(SND.on ? "sound" : "mute")} ${SND.on ? "Sound: on" : "Sound: off"}</button>
+        <button class="btn bad" data-act="newfarm">${ico("tree")} New farm</button></div>
       <div class="note" style="margin-top:8px">${standalone() ? "Running as an app." : "Install it to play full screen from your home screen."}
         The PLC program is real; the farm around it is a game. <a href="https://github.com/rayangmendrofa/horticulture-farm-plc" target="_blank" rel="noopener">How it works</a></div>`;
     return {title: "MORE", html, vals: {}, key: JSON.stringify([speed, S.weather.look, S.farm.problems_on, !!installEvt, $("guide").classList.contains("min")])};
@@ -1464,7 +2640,7 @@ const POPS = {
   order() {
     const f = S.farm, o = f.order;
     const rows = Object.entries(f.prices_now).filter(([c]) => f.crops.includes(c)).map(([c, v]) =>
-      `<div><span>${esc(cropName(c))}${c === f.today.hot ? " ▲" : c === f.today.glut ? " ▼" : ""}</span><b>${v} /kg</b></div>`).join("");
+      `<div><span><img src="${cropIconURL(c)}" alt=""> ${esc(cropName(c))}${c === f.today.hot ? " ▲" : c === f.today.glut ? " ▼" : ""}</span><b>${v} /kg</b></div>`).join("");
     const html = (o ? `<div class="small">The buyer wants <b style="color:var(--ink)">${num(o.kg)} ${orderUnit(o)} of ${esc(orderName(o).toLowerCase())}</b> by day ${o.due + 1}.
         ${o.crop ? "Harvests of it count automatically." : `Collect it from your animals, then deliver it from the basket (you have ${f.produce[o.product]}).`}
         Bonus when it's full: ${ico("coin")} ${num(o.bonus)}.</div>
@@ -1475,10 +2651,12 @@ const POPS = {
     return {title: "BUYER'S ORDER", html, vals: {}, key: JSON.stringify([o, f.prices_now, f.today, f.produce])};
   },
   trees() {
-    const tabs = [["crops", "Crop tree"], ["ups", "Upgrade tree"]].map(([k, l]) =>
-      `<button class="btn sm ${k === ttab ? "on" : ""}" data-act="ttab" data-v="${k}">${l}</button>`).join("");
+    const tabs = [["crops", "tree", "Crop tree"], ["ups", "gear", "Upgrade tree"]].map(([k, i, l]) =>
+      `<button class="btn ${k === ttab ? "on" : ""}" data-act="ttab" data-v="${k}">${ico(i)}${l}</button>`).join("");
     const f = S.farm;
-    return {title: "TREES", html: `<div class="row" style="margin-top:0">${tabs}</div>${ttab === "crops" ? cropTree() : upTree()}
+    return {title: "TREES", html: `<div class="tabs">${tabs}</div>
+      <div class="legend"><span class="lg done">harvested / owned</span><span class="lg open">ready to plant or buy</span><span class="lg locked">locked</span></div>
+      ${ttab === "crops" ? cropTree() : upTree()}
       <div class="note">${ttab === "crops" ? "Harvest a crop to open the ones below it. Some need an upgrade or a level too."
         : "Tools are the roots. Each upgrade needs the one above it. Click a node to buy or build it."}</div>`,
       vals: {}, key: JSON.stringify([ttab, f.crops, f.crops_done, f.crop_locks, f.upgrades, f.tools, f.shop.map(i => [i.id, i.ok]), f.level])};
@@ -1493,7 +2671,7 @@ const POPS = {
 // ---------------------------------------------------------------- crop tree and upgrade tree (SVG)
 let CT = {};
 const lockWhy = k => (S && S.farm.crop_locks[k]) || "";
-const NODE_W = 90, NODE_H = 46, COL_W = 100, ROW_H = 66;
+const NODE_W = 132, NODE_H = 74, COL_W = 148, ROW_H = 100;
 function wrap(t, n = 17) {
   const out = [""];
   for (const w of t.split(" ")) {
@@ -1510,19 +2688,26 @@ function treeSVG(nodes, edges) {
   const lines = edges.map(([a, b]) => {
     const [x1, y1] = pos(by[a]), [x2, y2] = pos(by[b]), cx1 = x1 + NODE_W / 2, cx2 = x2 + NODE_W / 2, my = y1 + NODE_H + (ROW_H - NODE_H) / 2;
     const st = by[a].state === "done" ? (by[b].state === "locked" ? "open" : "done") : "locked";
-    return `<path d="M${cx1} ${y1 + NODE_H}V${my}H${cx2}V${y2}" fill="none" stroke="${col[st]}" stroke-width="3" stroke-dasharray="${st === "locked" ? "4 3" : "none"}"/>`;
+    return `<path d="M${cx1} ${y1 + NODE_H}V${my}H${cx2}V${y2}" fill="none" stroke="${col[st]}" stroke-width="4" stroke-dasharray="${st === "locked" ? "4 3" : "none"}"/>`;
   }).join("");
   const boxes = nodes.map(n => {
-    const [x, y] = pos(n), c = col[n.state], [l1, l2 = ""] = wrap(n.sub);
-    return `<g class="node" data-act="node" data-v="${n.id}" style="cursor:pointer" role="button" tabindex="0" aria-label="${esc(n.title)}: ${esc(n.sub)}">
-      <rect x="${x}" y="${y}" width="${NODE_W}" height="${NODE_H}" fill="${n.state === "locked" ? "#161a33" : "#262c52"}" stroke="${c}" stroke-width="3"/>
-      <image href="${n.icon}" x="${x + 5}" y="${y + 5}" width="16" height="16" style="image-rendering:pixelated" opacity="${n.state === "locked" ? 0.45 : 1}"/>
-      <text x="${x + 25}" y="${y + 16}" fill="${n.state === "locked" ? "#9aa0c4" : "#f1ecd8"}" font-size="10" font-family="Pixelify Sans, monospace">${esc(n.title)}</text>
-      <text x="${x + 6}" y="${y + 32}" fill="${c}" font-size="8" font-family="Pixelify Sans, monospace">${esc(l1)}</text>
-      <text x="${x + 6}" y="${y + 41}" fill="${c}" font-size="8" font-family="Pixelify Sans, monospace">${esc(l2)}</text></g>`;
+    const [x, y] = pos(n), c = col[n.state], [l1, l2 = ""] = wrap(n.sub, 22), [t1, t2 = ""] = wrap(n.title, 10), lk = n.state === "locked";
+    const font = 'font-family="Pixelify Sans, monospace"';
+    return `<g class="node ${n.state}" data-act="node" data-v="${n.id}" style="cursor:pointer" role="button" tabindex="0" aria-label="${esc(n.title)}: ${esc(n.sub)}">
+      <rect x="${x + 2}" y="${y + 4}" width="${NODE_W}" height="${NODE_H}" fill="#070914"/>
+      <rect class="frame" x="${x}" y="${y}" width="${NODE_W}" height="${NODE_H}" fill="${lk ? "#161a33" : "#262c52"}" stroke="${c}" stroke-width="3"/>
+      <rect x="${x + 5}" y="${y + 5}" width="38" height="38" fill="${lk ? "#0f1222" : "#1a1f3d"}" stroke="#070914" stroke-width="2"/>
+      <image href="${n.icon}" x="${x + 8}" y="${y + 8}" width="32" height="32" style="image-rendering:pixelated" opacity="${lk ? 0.4 : 1}"/>
+      ${lk ? `<image href="${icoSrc("lock")}" x="${x + 30}" y="${y + 30}" width="16" height="16" style="image-rendering:pixelated"/>` : ""}
+      ${n.state === "done" ? `<image href="${icoSrc("check")}" x="${x + NODE_W - 20}" y="${y + 4}" width="16" height="16" style="image-rendering:pixelated"/>` : ""}
+      <text x="${x + 49}" y="${y + 20}" fill="${lk ? "#9aa0c4" : "#f1ecd8"}" font-size="13" ${font}>${esc(t1)}</text>
+      <text x="${x + 49}" y="${y + 35}" fill="${lk ? "#9aa0c4" : "#f1ecd8"}" font-size="13" ${font}>${esc(t2)}</text>
+      <rect x="${x + 3}" y="${y + 48}" width="${NODE_W - 6}" height="${NODE_H - 51}" fill="${lk ? "#12152a" : "#1c2140"}"/>
+      <text x="${x + 7}" y="${y + 59}" fill="${c}" font-size="9.5" ${font}>${esc(l1)}</text>
+      <text x="${x + 7}" y="${y + 69}" fill="${c}" font-size="9.5" ${font}>${esc(l2)}</text></g>`;
   }).join("");
   const cols = Math.max(...nodes.map(n => n.col)) + 1;
-  return `<div style="overflow-x:auto"><svg viewBox="0 0 ${COL_W * cols + 2} ${rows * ROW_H + 4}" width="${Math.max(100, cols * 22)}%" style="margin-top:8px;display:block;min-width:${cols * 92}px">${lines}${boxes}</svg></div>`;
+  return `<div class="treewrap"><svg viewBox="0 0 ${COL_W * cols + 6} ${rows * ROW_H + 8}" style="display:block;width:${COL_W * cols + 6}px;max-width:none">${lines}${boxes}</svg></div>`;
 }
 const CROP_ICONS = {};
 function cropIconURL(c) {
@@ -1571,9 +2756,6 @@ function treeClick(id) {
   }
 }
 
-const partRow = x => `<div>${ICON[x.id] ? ico(x.id) : ""}<span class="what"><b>${esc(x.title)} · ${S.farm.parts[x.id]} in stock</b><span class="small">${esc(x.desc)} ${ico("coin")} ${x.cost}</span></span>
-  <button class="btn sm" data-act="buy" data-v="${x.id}" ${S.farm.coins < x.cost ? "disabled" : ""}>Buy</button></div>`;
-
 function shopRow(it, desc = "") {
   const f = S.farm;
   const why = (it.locked_by || []).length ? `Build ${it.locked_by.map(upTitle).join(" and ")} first` :
@@ -1588,19 +2770,25 @@ function shopRow(it, desc = "") {
 
 function renderPop() {
   if (!pop || !S) return;
-  if (!["farm", "market", "lot", "trees", "order", "pen", "more", "map", "land", "install", "about", "calendar", "merchant"].includes(pop.type) && pop.h >= S.houses.length) { closePop(); return; }
+  if (!["farm", "market", "lot", "trees", "order", "neighbours", "pen", "more", "map", "land", "install", "about", "calendar", "merchant", "seeds"].includes(pop.type) && pop.h >= S.houses.length) { closePop(); return; }
   const o = POPS[pop.type](pop.h, pop.z), body = $("popBody"), key = pop.type + pop.h + pop.z + o.key;
   if ($("pop").dataset.key !== key) {
     const keep = $("dpick") && $("dpick").value, top = $("pop").scrollTop;
-    $("popTitle").textContent = o.title; body.innerHTML = o.html; $("pop").dataset.key = key;
+    const big = BIG[pop.type];
+    $("popTitle").innerHTML = (big ? ico(big[0]) : "") + esc(o.title); body.innerHTML = o.html; $("pop").dataset.key = key;
+    $("popNav").innerHTML = big ? Object.entries(BIG).filter(([k]) => k !== "bus").map(([k, [i, l]]) =>
+      `<button class="btn ${k === pop.type ? "on" : ""}" data-act="open" data-v="${k}">${ico(i)}<span>${l}</span></button>`).join("") : "";
     if (keep && $("dpick")) $("dpick").value = keep;
     $("pop").scrollTop = top;
+    const road = body.querySelector(".road"), cur = road && road.querySelector(".cur");
+    if (cur) road.scrollLeft = cur.offsetLeft - road.offsetLeft - road.clientWidth / 2 + cur.offsetWidth / 2;
   }
   for (const el of body.querySelectorAll("[data-k]")) {
     const k = el.dataset.k;
     if (k.startsWith("sp:")) el.textContent = +S.houses[pop.h].sp[k.slice(3)].toFixed(2);
     else if (k in o.vals) el.textContent = o.vals[k];
   }
+  if (BIG[pop.type]) $("popCoins").innerHTML = `${ico("coin")} ${num(S.farm.coins)}`;
   for (const el of body.querySelectorAll("[data-w]")) el.style.width = `calc(${o.vals["w:" + el.dataset.w]}% - 4px)`;
   for (const r of body.querySelectorAll("[data-sp]")) if (dragging !== r) r.value = S.houses[+r.dataset.h].sp[r.dataset.sp];
 }
@@ -1628,18 +2816,29 @@ $("pop").addEventListener("click", e => {
     guide: () => { $("sayHide").click(); renderPop(); },
     install: () => installApp(),
     zoom: () => zoom(+d.v),
+    sound: () => { setSound(!SND.on); renderPop(); },
     plot: () => {
       const id = d.v, it = S.farm.shop.find(i => i.id === "land:" + id);
       if (S.farm.land.includes(id)) { closePop(); camPlot(id); }
       else if (it) openPop("land", 0, id);
       else toast("Buy the land next to it first");
     },
-    repair: () => send({cmd: "repair", house: h, fault: d.v}),
+    repair: () => Games.play(d.v, h),             // the repair is a mini-game; winning it sends the repair
+    game: () => Games.practice(d.v),
     hire: () => send({cmd: "repair", house: h, fault: d.v, hire: true}),
     mtab: () => { mtab = d.v; renderPop(); },
     ttab: () => { ttab = d.v; renderPop(); },
     node: () => treeClick(d.v),
-    open: () => { if (d.tab) mtab = d.tab; openPop(d.v); },
+    open: () => { if (d.tab) mtab = d.tab; openPop(d.v, 0, d.z || 0); },
+    topic: () => askTopic(d.v, d.a),
+    nb: () => {                         // an outing is a mini-game when one is made for them; winning it counts as the outing
+      const kind = d.a === "activity" && window.Games && Games.helpKind && Games.helpKind[d.v];
+      if (kind && Games.has(kind)) { closePop(); Games.help(d.v, kind); }
+      else send({cmd: "neighbour", action: d.a, who: d.v, product: d.p});
+    },
+    sh: () => send({cmd: "shroom", action: d.a, sp: d.v, n: +d.n || 1, id: d.id}),
+    ride: () => { closePop(); send({cmd: "neighbour", action: "ride", who: "halawa", stop: d.v}); },
+    travel: () => { closePop(); Farmer.travel(d.v); },
     inspect: () => send({cmd: "challenge", action: "hint"}),
     answer: () => $("dpick").value ? send({cmd: "challenge", action: "answer", fault: $("dpick").value}) : toast("Pick what you think is wrong"),
     quit: () => send({cmd: "challenge", action: "quit"}),
@@ -1650,7 +2849,7 @@ $("pop").addEventListener("click", e => {
     newfarm: () => {
       if (!confirm("Start a new farm? Coins, buildings, upgrades and achievements in this browser are reset.")) return;
       store.set("gh1-farm", null); store.set("gh1-tut2", null); tut = 0; tipsSeen.clear();
-      sel = {h: 0, z: 0}; armed = null; closePop(); camPlot("gh1"); send({cmd: "new_farm"});
+      sel = {h: 0, z: 0}; armed = null; closePop(); camPlot("gh1"); Farmer.reset(); send({cmd: "new_farm"});
     },
   }[d.act];
   if (act) act();
@@ -1704,34 +2903,82 @@ function renderTop() {
   }
 }
 
+// ---------------------------------------------------------------- the seed bar: eight boxes, and a window that holds everything
+const BAR_N = 8;
+let barSet = null;                     // what the player put on the bar, newest first; the rest fills with unlocked seeds, then items
+function barList() {
+  if (!barSet) try { barSet = JSON.parse(localStorage.getItem("gh1-bar")) || []; } catch (e) { barSet = []; }
+  const open = S ? S.farm.crops : ["kangkung"], ok = id => id.startsWith("item:") ? META.items.some(i => "item:" + i.id === id) : id in META.crops;
+  const list = barSet.filter(ok).slice(0, BAR_N);
+  for (const k of open) if (list.length < BAR_N && !list.includes(k)) list.push(k);
+  for (const i of META.items) if (list.length < BAR_N && !list.includes("item:" + i.id)) list.push("item:" + i.id);
+  return list;
+}
+function barPut(id) {                  // something picked from the window goes in the first box, unless it is on the bar already
+  const l = barList();
+  if (l.includes(id)) return;
+  barSet = [id, ...l].slice(0, BAR_N);
+  try { localStorage.setItem("gh1-bar", JSON.stringify(barSet)); } catch (e) {}
+}
+function slotHtml(id, attr) {          // one box: a seed or an item
+  const open = S ? S.farm.crops : ["kangkung"], items = S ? S.farm.items : {};
+  if (id.startsWith("item:")) {
+    const i = META.items.find(x => "item:" + x.id === id);
+    return `<button class="slot" ${attr}="${id}" title="${esc(i.title)}: ${esc(i.desc)}"><img src="${icoSrc(i.id)}" alt="" style="width:32px;height:32px;image-rendering:pixelated">
+      <span class="count">${items[i.id] || 0}</span><span>${esc(i.title.split(" ").pop())}</span></button>`;
+  }
+  const c = META.crops[id], locked = !open.includes(id), label = esc(id === "kangkung" ? "Kangkung" : c.name.split(" ")[0]);
+  return `<button class="slot ${armed && armed.crop === id ? "on" : ""} ${locked ? "locked" : ""}" ${attr}="${id}" data-seed="${id}"
+    title="${esc(c.name)}${locked ? " · locked: " + lockWhy(id) : ""}" ${locked ? 'aria-disabled="true"' : ""}>
+    ${locked ? `<span class="lock">T${CT[id].row + 1}</span>` : ""}<canvas width="16" height="16"></canvas><span>${label}</span></button>`;
+}
+function pickThing(id, fromWindow) {   // a box was clicked, on the bar or in the window
+  if (id.startsWith("item:")) {
+    const it = id.slice(5);
+    if (fromWindow) { barPut(id); closePop(); }
+    if (S.farm.items[it]) send({cmd: "use", item: it}); else { mtab = "boosts"; openPop("market"); }
+    renderBar(); return;
+  }
+  if (!S.farm.crops.includes(id)) { toast(`${cropName(id)} is locked: ${lockWhy(id)}`); return; }
+  if (fromWindow) { barPut(id); closePop(); armed = {crop: id, variant: 0}; toast(`${cropName(id)} seed ready: click an empty bed`); }
+  else armed = armed && armed.crop === id ? null : {crop: id, variant: 0};
+  renderBar(); renderSeedInfo();
+}
 function renderBar() {
   const open = S ? S.farm.crops : ["kangkung"], items = S ? S.farm.items : {};
   if (armed && !open.includes(armed.crop)) armed = null;
-  if (!changed($("hotbar"), JSON.stringify([open, items, armed, S && S.farm.crop_locks, S && S.farm.produce]))) return;
-  $("hotbar").innerHTML = Object.entries(META.crops).map(([k, c]) => {
-    const locked = !open.includes(k), label = esc(k === "kangkung" ? "Kangkung" : c.name.split(" ")[0]);
-    return `<button class="slot ${armed && armed.crop === k ? "on" : ""} ${locked ? "locked" : ""}" data-seed="${k}"
-      title="${esc(c.name)}${locked ? " · locked: " + lockWhy(k) : ""}" ${locked ? 'aria-disabled="true"' : ""}>
-      ${locked ? `<span class="lock">T${CT[k].row + 1}</span>` : ""}<canvas width="16" height="16"></canvas><span>${label}</span></button>`;
-  }).join("") + '<span class="sep"></span>' + META.items.map(i =>
-    `<button class="slot" data-item="${i.id}" title="${esc(i.title)}: ${esc(i.desc)}"><img src="${icoSrc(i.id)}" alt="" style="width:32px;height:32px;image-rendering:pixelated">
-      <span class="count">${items[i.id] || 0}</span><span>${esc(i.title.split(" ").pop())}</span></button>`).join("") +
-    (S && Object.values(S.farm.produce).some(n => n) ? '<span class="sep"></span>' + Object.entries(S.farm.produce).filter(([, n]) => n).map(([k, n]) =>
-      `<button class="slot" data-basket="${k}" title="${PRODUCT[k][0]}: ${n} in the basket. Tap to sell."><img src="${icoSrc(k + "_i")}" alt="" style="width:32px;height:32px;image-rendering:pixelated">
-       <span class="count">${n}</span><span>${PRODUCT[k][0]}</span></button>`).join("") : "");
-  document.querySelectorAll("[data-seed]").forEach(b => {
-    cropIcon(b.querySelector("canvas"), b.dataset.seed);
-    b.onclick = () => {
-      const k = b.dataset.seed;
-      if (!open.includes(k)) { toast(`${cropName(k)} is locked: ${lockWhy(k)}`); return; }
-      armed = armed && armed.crop === k ? null : {crop: k, variant: 0}; renderBar(); renderSeedInfo();
-    };
-  });
-  document.querySelectorAll("[data-basket]").forEach(b => b.onclick = () => { mtab = "sell"; openPop("market"); });
-  document.querySelectorAll("[data-item]").forEach(b => b.onclick = () =>
-    S.farm.items[b.dataset.item] ? send({cmd: "use", item: b.dataset.item}) : (mtab = "boosts", openPop("market")));
+  const basket = S ? Object.values(S.farm.produce).reduce((a, n) => a + n, 0) : 0, list = barList();
+  if (!changed($("hotbar"), JSON.stringify([open, items, armed, S && S.farm.crop_locks, basket, list]))) return;
+  $("hotbar").innerHTML = list.map((id, n) => slotHtml(id, "data-bar").replace("<button ", `<button data-key="${n + 1}" `)).join("") +
+    `<button class="slot all" data-allseeds title="Every seed, item and the basket"><img src="${icoSrc("bag")}" alt="" style="width:32px;height:32px;image-rendering:pixelated">
+     ${basket ? `<span class="count">${basket}</span>` : ""}<span>All ▸</span></button>`;
+  $("hotbar").querySelectorAll("canvas").forEach(cv => cropIcon(cv, cv.closest("[data-seed]").dataset.seed));
+  $("hotbar").querySelectorAll("[data-bar]").forEach(b => b.onclick = () => pickThing(b.dataset.bar, false));
+  $("hotbar").querySelector("[data-allseeds]").onclick = () => openPop("seeds");
   renderSeedInfo();
 }
+POPS.seeds = () => {
+  const open = S.farm.crops, items = S.farm.items, list = barList(), produce = Object.entries(S.farm.produce).filter(([, n]) => n);
+  const html = `<div class="note">Pick a seed or an item: it goes on your bar and is ready to use. The bar holds ${BAR_N}; keys 1 to ${BAR_N} pick them.</div>
+    <h3>Seeds</h3><div class="pickgrid">${Object.keys(META.crops).map(k => slotHtml(k, "data-pick").replace('class="slot', `class="slot${list.includes(k) ? " onbar" : ""}`)).join("")}</div>
+    <h3>Items</h3><div class="pickgrid">${META.items.map(i => slotHtml("item:" + i.id, "data-pick")).join("")}</div>
+    <h3>Basket</h3>${produce.length ? `<div class="pickgrid">${produce.map(([k, n]) =>
+      `<button class="slot" data-basket="${k}" title="${PRODUCT[k][0]}: ${n} in the basket. Tap to sell."><img src="${icoSrc(k + "_i")}" alt="" style="width:32px;height:32px;image-rendering:pixelated">
+       <span class="count">${n}</span><span>${PRODUCT[k][0]}</span></button>`).join("")}</div>` : `<div class="note">Empty. Harvest a bed and the crop lands here, ready to sell.</div>`}`;
+  return {title: "SEEDS & ITEMS", html, vals: {}, key: JSON.stringify([open, items, armed, list, S.farm.produce])};
+};
+$("popBody").addEventListener("click", e => {
+  const b = e.target.closest("[data-pick], [data-basket]");
+  if (!b || !pop || pop.type !== "seeds") return;
+  if (b.dataset.basket) { mtab = "sell"; openPop("market"); return; }
+  pickThing(b.dataset.pick, true);
+});
+new MutationObserver(() => { if (pop && pop.type === "seeds") $("popBody").querySelectorAll(".pickgrid canvas").forEach(cv => { if (!cv.dataset.done) { cropIcon(cv, cv.closest("[data-seed]").dataset.seed); cv.dataset.done = 1; } }); })
+  .observe($("popBody"), {childList: true});
+addEventListener("keydown", e => {     // 1 to 8 pick the boxes on the bar
+  if (!/^[1-8]$/.test(e.key) || e.ctrlKey || e.metaKey || e.altKey || !S || (e.target.closest && e.target.closest("input, textarea, select"))) return;
+  const b = $("hotbar").querySelector(`[data-key="${e.key}"]`); if (b) b.click();
+});
 function renderSeedInfo() {
   if (!armed) { $("seedinfo").textContent = "Pick a seed, then click an empty bed. Click a ripe bed to harvest. Drag the farm to look around."; return; }
   const c = META.crops[armed.crop], r = c.recipe;
@@ -1759,6 +3006,7 @@ function buildStatic() {
     if (pop && pop.type === k) closePop(); else openPop(k);
   });
   $("quickSpeed").hidden = false;
+  $("soundBtn").onclick = () => setSound(!SND.on); setSound(SND.on);
   $("quickSpeed").onclick = () => setSpeed(speed === 0 ? 20 : speed === 20 ? "max" : 0);
   $("skip").onclick = () => send({cmd: "skip_night"});
   renderBar();
@@ -1796,32 +3044,46 @@ send({cmd: "init", save: store.get("gh1-farm")});
 farmerSheet("wave_hat");
 worker.onmessage = e => {
   const m = e.data;
-  if (m.status) $("loadmsg").textContent = m.status;
+  if (m.status) scr().status(m.status);
   if (m.error) $("loadmsg").textContent = "Could not start: " + m.error;
   if (m.meta) { META = m.meta; buildStatic(); }
   if (m.save) store.set("gh1-farm", m.save);
   if (m.state) {
     const first = !S; S = m.state;
-    if (first) { $("loading").hidden = true; fit(); camPlot("gh1", true); }
+    if (first) { scr().done(); fit(); camPlot("gh1", true); }
     renderTop(); renderBar();
     S.farm.events.forEach(onEvent);
     tutorial(S); tips(S); renderPop();
   }
   if (m.reply) {
     const c = m.cmd;
+    Farmer.reply(c, m.reply);
     if (!m.reply.ok) toast(m.reply.error);
     else if (c.cmd === "harvest" && m.reply.kg > 0) {
+      sfx.harvest(); setTimeout(sfx.coin, 150);
       const [bx, by] = bedXY(c.house, c.zone);
       floaters.push({text: `+${m.reply.coins}`, x: bx - 30, y: by - 2, t0: performance.now()});
       burst(bx, by, [META.crops[m.reply.crop].colour, LEAF[m.reply.crop], "#f2c14e"]);
       toast(`Harvested ${num(m.reply.kg)} kg · +${num(m.reply.coins)} coins`);
-    } else if (c.cmd === "plant") toast(`Planted ${cropName(c.crop)} in ${META.house_names[c.house]} bed ${c.zone + 1}`);
+    } else if (c.cmd === "plant") sfx.plant(), toast(`Planted ${cropName(c.crop)} in ${META.house_names[c.house]} bed ${c.zone + 1}`);
     else if (c.cmd === "buy") toast(`Bought ${(META.items.find(i => i.id === c.item) || {title: nameOf(c.item)}).title}`);
     else if (c.cmd === "cosmetic") toast(META.cosmetics.find(x => x.id === c.id).title);
-    else if (c.cmd === "sell") { toast(`Sold ${m.reply.sold} ${PRODUCT[m.reply.product][1]} · +${num(m.reply.coins)} coins`); }
+    else if (c.cmd === "sell") { sfx.coin(); toast(`Sold ${m.reply.sold} ${PRODUCT[m.reply.product][1]} · +${num(m.reply.coins)} coins`); }
+    else if (c.cmd === "shroom") {
+      const r = m.reply, sh = META.shrooms;
+      if (c.action === "build") { sfx.build(); guide("Our kumbung is up! Buy a few oyster baglogs to start: they're forgiving. Keep the air humid (mist it), air it out now and then, and keep it clean, or green mould moves in.", "proud"); }
+      else if (c.action === "buy") { sfx.plant(); toast(`${r.bought} ${sh[r.sp].name.toLowerCase()} baglog${r.bought > 1 ? "s" : ""} on the rack`); }
+      else if (c.action === "harvest") { sfx.collect(); toast(`Picked ${Object.entries(r.got).map(([k2, n]) => `${n} ${PRODUCT[k2][0].toLowerCase()}`).join(", ")} · into the basket`); }
+      else if (c.action === "mist") toast(`Misted · humidity ${r.rh} %`);
+      else if (c.action === "air") toast("Doors open, fresh air in");
+      else if (c.action === "sweep") toast("Swept and limed: spotless");
+      else if (c.action === "clear") toast(`Took out ${r.spent + r.mould} bags${r.sacks ? ` · +${r.sacks} fertilizer` : ""}`);
+      else if (c.action === "upgrade") { sfx.build(); toast(`Installed: ${META.shroom_ups[c.id].title}`); }
+    }
     else if (c.cmd === "deliver") toast(`Delivered ${m.reply.delivered} to the buyer`);
     else if (c.cmd === "merchant") toast("Bought from the merchant: find it in the market's Cosmetics tab");
     else if (c.cmd === "animals" && c.action === "collect") {
+      sfx.collect();
       const r = m.reply, [px, py] = penCenter(c.pen);
       floaters.push({text: `+${r.units} ${PRODUCT[r.product][1]}`, x: px - 16, y: py - 20, t0: performance.now()});
       toast(`${r.units} ${PRODUCT[r.product][1]} of ${PRODUCT[r.product][0].toLowerCase()} into the basket (worth ${num(r.value)})${r.tea ? ` · +${r.tea} compost tea` : ""}`);

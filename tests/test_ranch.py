@@ -131,3 +131,18 @@ def test_ran07_the_farm_grows_in_every_direction():
     cmd(f, cmd="animals", action="buy", pen="orchard", n=2)
     p.sick, f.parts["neem"] = True, 1
     assert cmd(f, cmd="animals", action="treat", pen="orchard")["ok"] and f.parts["neem"] == 0, "trees are sprayed"
+
+
+def test_ran08_a_scratch_a_day():
+    f = farm()
+    cmd(f, cmd="build", item="land:coop")
+    f.ranch.build("coop")
+    assert not cmd(f, cmd="animals", action="pet", pen="coop")["ok"], "no hens yet"
+    cmd(f, cmd="animals", action="buy", pen="coop", n=2)
+    f.ranch.pens["coop"].health = 50.0
+    assert cmd(f, cmd="animals", action="pet", pen="coop")["ok"] and f.ranch.pens["coop"].health == 60.0
+    assert not cmd(f, cmd="animals", action="pet", pen="coop")["ok"], "once a day"
+    f._new_day()
+    assert cmd(f, cmd="animals", action="pet", pen="coop")["ok"]
+    g = Farm("10:00", save=json.loads(f.save()), seed=1)
+    assert g.ranch.pens["coop"].petted, "kept in the save"

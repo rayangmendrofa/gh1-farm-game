@@ -16,7 +16,7 @@ def test_web01_boot_recipe_and_state():
     assert [z["crop"] for z in s["zones"]] == ["tomato", "cucumber", "lettuce", "chili"]
     assert s["sp"]["SP_SHOT_Z3"] == 25 and s["sp"]["SP_ZONE_EN"] == 15
     assert 2.0 < s["sp"]["SP_EC"] < 2.5, "house EC is the mean of the four crops"
-    assert len(json.loads(meta())["crops"]) == 13
+    assert len(json.loads(meta())["crops"]) == 25
 
 
 def test_web02_crops_grow_and_harvest():
@@ -70,3 +70,29 @@ def test_web05_skip_night_rolls_the_day():
     assert cmd(d, cmd="skip_night")["ok"]
     s = json.loads(d.state())
     assert s["day"] == 2 and s["clock"].startswith("05:5")
+
+
+def test_web09_the_farmer_by_hand_manual_outputs_watering_and_refills():
+    d = Demo("10:30", seed=1)
+    assert not cmd(d, cmd="manual", devices=["P201"])["ok"], "AUTO ignores the farmer's switches"
+    cmd(d, cmd="hmi", name="irr_manual")
+    d.run(40)
+    assert not d.b.status["irr_flags"]["manual"], "MAN only from IDLE or FAULT: the PLC finishes its cycle"
+    for c in ("stop", "abort", "irr_manual"):           # pause, drop the cycle, then take it over
+        cmd(d, cmd="hmi", name=c)
+        d.run(40)
+    assert d.b.status["irr_flags"]["manual"]
+    assert not cmd(d, cmd="manual", devices=["P999"])["ok"]
+    assert cmd(d, cmd="manual", devices=["XV301", "P201"])["ok"]
+    d.run(200)                                      # 10 s: the return opens, then the pump runs
+    s = json.loads(d.state())
+    assert "p201" in s["plc"]["running"] and s["field"]["pump"] and s["plc"]["inputs"]["P201_FB"]
+    assert s["field"]["meter"]["flow"] > 0 and len(s["field"]["checks"]) == 13 and all(s["field"]["checks"])
+    cmd(d, cmd="manual", devices=[])
+    d.b.plant.deficit[0] = 100.0
+    assert cmd(d, cmd="water", zone=0)["deficit"] == 60.0
+    d.beds[1].crop = None
+    assert not cmd(d, cmd="water", zone=1)["ok"], "nothing to water"
+    assert not cmd(d, cmd="refill", tank="a")["ok"], "still full"
+    d.b.plant.stock["acid"] = 3.0
+    assert cmd(d, cmd="refill", tank="acid")["ok"] and d.b.plant.stock["acid"] == d.b.plant.cfg.acid_l

@@ -49,6 +49,7 @@ class Pen:
     sick: bool = False
     stock: float = 0.0           # eggs or litres waiting; for the pond: hours grown
     manure: float = 0.0
+    petted: bool = False         # the farmer gave them a scratch today
 
 
 class Ranch:

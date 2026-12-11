@@ -1,7 +1,7 @@
 """Browser demo progress layer: coins, levels, building, upgrades, market, problems and repairs, save (PRG)."""
 import json
 
-from farmsim.progress import FIX, GROUPS, Farm, meta
+from farmsim.progress import CLEAN_FIX_XP, FIX, GROUPS, Farm, meta
 from farmsim.webdemo import TICKS_PER_MIN, WEB_FAULTS
 
 
@@ -37,7 +37,7 @@ def test_prg01_new_farm_starts_simple():
     assert sorted(GROUPS["water"] + GROUPS["beds"] + GROUPS["feed"] + GROUPS["climate"]) == sorted(WEB_FAULTS)
     assert sorted(FIX) == sorted(WEB_FAULTS), "every fault has a repair"
     m = json.loads(meta())
-    assert len(m["achievements"]) == 34 and len(m["upgrades"]) == 7 and len(m["cosmetics"]) == 22
+    assert len(m["achievements"]) == 37 and len(m["upgrades"]) == 7 and len(m["cosmetics"]) == 22
 
 
 def test_prg02_harvest_pays_and_unlocks():
@@ -54,7 +54,7 @@ def test_prg02_harvest_pays_and_unlocks():
     ripen(f, 0, 0)
     cmd(f, cmd="harvest", house=0, zone=0)
     ev = json.loads(f.state())["farm"]["events"]
-    assert {"type": "level", "level": 2} in ev
+    assert any(e["type"] == "level" and e["level"] == 2 and e["house"] == "Hut with a porch" for e in ev)
 
 
 def test_prg03_builds_need_parts_and_a_roadblock_needs_a_repair():
@@ -205,6 +205,43 @@ def test_prg09_save_and_load():
     assert g.houses[0].b.vm["SP_ZONE_EN"] == 0b11 and g.houses[0].b.vm["SP_SCREEN_RAD"] == 650
 
 
+def test_prg13_ten_levels_grow_the_farmhouse_and_bring_gifts():
+    from farmsim.progress import HOUSE_STAGES, LEVEL_REWARDS, LEVELS
+    assert len(LEVELS) == len(HOUSE_STAGES) == 10 and list(LEVELS) == sorted(LEVELS)
+    f = Farm("10:30", seed=1)
+    f.owned.append("decor:flag")                         # already bought: the level 5 gift is skipped, not doubled
+    f.xp = 159500
+    ripen(f, 0, 0)
+    cmd(f, cmd="harvest", house=0, zone=0)               # 625 kg: from level 9 to 10 in one go
+    assert f.level == 10 and "grand_home" in f.ach
+    f2 = Farm("10:30", seed=1)
+    f2.owned.append("decor:flag")
+    f2.xp = 160000
+    f2._levelled(1)
+    ev = [e for e in json.loads(f2.state())["farm"]["events"] if e["type"] == "level"]
+    assert [e["level"] for e in ev] == list(range(2, 11)) and ev[-1]["house"] == "Grand joglo homestead"
+    assert [e["gift"] for e in ev if e["level"] == 5] == [None], "no second flag"
+    assert set(LEVEL_REWARDS.values()) - {"decor:flag"} <= set(f2.owned) and f2.owned.count("decor:flag") == 1
+    s = json.loads(f2.state())["farm"]
+    assert s["level"] == 10 and s["level_to"] is None
+    old = json.loads(Farm("10:30", seed=1).save())
+    old["xp"] = 4000                                     # an older save at level 3, from before the gifts
+    g = Farm(save=old)
+    assert {"decor:flowers", "path:brick"} <= set(g.owned) and "paint:green" not in g.owned
+
+
+def test_prg12_long_crops_pay_more_per_day():
+    from farmsim.crops import CROPS
+    from farmsim.progress import PRICE
+    per_day = lambda c: CROPS[c]["variants"][0][2] * PRICE[c] / CROPS[c]["variants"][0][1]   # noqa: E731
+    assert all(CROPS[c]["variants"][0][1] >= 85 for c in ("rice", "corn", "ginger", "cassava", "sugarcane"))
+    assert per_day("sugarcane") > per_day("ginger") > per_day("tomato"), "patience pays"
+    f = Farm("10:30", seed=1)
+    f.xp, f.crops_done = 25000, ["kangkung", "amaranth", "pakchoi", "shallot"]
+    f._check_unlocks()
+    assert "rice" in f.crops_open() and f.crop_lock("sugarcane") == "harvest strawberry first"
+
+
 def test_prg10_crop_tree_and_upgrade_tree():
     f = Farm("10:30", seed=1)
     f.coins, f.xp, f.crops_done = 50000, 25000, ["kangkung", "chili"]
@@ -248,6 +285,7 @@ def test_prg11_dynamic_days_market_orders_pests_and_birds():
     cmd(f, cmd="buy", item="neem")
     assert cmd(f, cmd="spray", house=0, zone=1)["ok"] and not f.houses[0].beds[1].pest and "pest_control" in f.ach
     o["kg"], coins, n_ach = 100, f.coins, len(f.ach)
+    f.favour = None                                      # a neighbour's request would pay for this harvest too
     r = cmd(f, cmd="harvest", house=0, zone=0)
     assert f.order is None and "trader" in f.ach
     assert f.coins == coins + r["coins"] + o["bonus"] + 100 * (len(f.ach) - n_ach), "harvest, bonus and awards"
@@ -260,3 +298,154 @@ def test_prg11_dynamic_days_market_orders_pests_and_birds():
     f.houses[0].b.plant.set_clock("12:59")
     f.run(2 * TICKS_PER_MIN)
     assert f.houses[0].beds[0].health == 85, "the scarecrow keeps them off"
+
+
+def test_prg14_refills_take_a_sack_and_watering_needs_a_built_bed():
+    f = Farm("10:30", seed=1)
+    f.parts["fertilizer"] = 0
+    f.houses[0].b.plant.stock["a"] = 20.0
+    assert "Fertilizer" in cmd(f, cmd="refill", house=0, tank="a")["error"]
+    f.parts["fertilizer"] = 1
+    assert cmd(f, cmd="refill", house=0, tank="a")["ok"] and f.parts["fertilizer"] == 0
+    assert f.houses[0].b.plant.stock["a"] == f.houses[0].b.plant.cfg.stock_l
+    assert not cmd(f, cmd="water", house=0, zone=2)["ok"], "bed 3 is not built"
+    assert cmd(f, cmd="water", house=0, zone=0)["ok"]
+
+
+def test_prg15_a_clean_fix_in_the_repair_game_earns_xp():
+    f = Farm("10:30", seed=2)
+    stock_up(f)
+    for fault, clean, hire, gain in (("burst_pipe", True, False, CLEAN_FIX_XP), ("p201_trip", False, False, 0),
+                                     ("acid_empty", True, True, 0)):
+        f.start_trouble(0, fault, "practice")
+        assert cmd(f, cmd="challenge", action="answer", fault=fault)["result"]["correct"]
+        f.coins, xp = 1000, f.xp
+        r = cmd(f, cmd="repair", house=0, fault=fault, clean=clean, hire=hire)
+        assert r["ok"] and r["xp"] == gain and f.xp == xp + gain, fault
+        assert fault not in f.houses[0].b.plant.faults and not f.repairs
+
+
+def test_prg16_neighbours_visit_befriend_and_build():
+    f = Farm("10:30", seed=3)
+    s = json.loads(f.state())["farm"]
+    assert s["today"]["visitor"] == "sari" and set(s["hearts"].values()) == {0} and len(s["hearts"]) == 11, "Bu Sari says hello on day one"
+    assert cmd(f, cmd="neighbour", action="talk", who="sari")["pts"] == 1
+    assert cmd(f, cmd="neighbour", action="talk", who="sari")["pts"] == 0, "one chat a day counts"
+    assert not cmd(f, cmd="neighbour", action="talk", who="nobody")["ok"]
+    assert not cmd(f, cmd="neighbour", action="gift", who="sari", product="egg")["ok"], "the basket is empty"
+    f.produce["egg"] = 2
+    r = cmd(f, cmd="neighbour", action="gift", who="sari", product="egg")
+    assert r["ok"] and r["liked"] and r["pts"] == 2 and f.produce["egg"] == 1
+    assert not cmd(f, cmd="neighbour", action="gift", who="sari", product="egg")["ok"], "one gift a day"
+    assert f.hearts("sari") == 1 and not f.world
+    neem = f.parts["neem"]
+    f.today["talked"] = []
+    f.friends["sari"] = 5
+    cmd(f, cmd="neighbour", action="talk", who="sari")
+    assert f.world == ["bench"] and f.parts["neem"] == neem + 2, "two hearts: she builds a bench and brings neem oil"
+    ev = json.loads(f.state())["farm"]["events"]
+    assert any(e["type"] == "neighbour_built" and e["id"] == "bench" for e in ev)
+
+
+def test_prg17_a_favour_pays_and_counts_harvests_or_the_basket():
+    f = Farm("10:30", seed=3)
+    f.favour = {"who": "darto", "product": "milk", "n": 3, "got": 0, "due": 5, "coins": 200}
+    f.produce["milk"] = 2
+    coins = f.coins
+    assert cmd(f, cmd="neighbour", action="favour", who="darto")["gave"] == 2 and f.favour["got"] == 2
+    f.produce["milk"] = 4
+    cmd(f, cmd="neighbour", action="favour", who="darto")
+    assert f.favour is None and f.coins == coins + 200 and f.friends["darto"] == 3 and f.produce["milk"] == 3
+    f.favour = {"who": "yuni", "crop": "kangkung", "n": 1, "got": 0, "due": 5, "coins": 90}
+    ripen(f, 0, 0)
+    assert cmd(f, cmd="harvest", house=0, zone=0)["kg"] > 0
+    assert f.favour is None and f.friends["yuni"] == 3, "the harvest filled her request"
+    f.friends["yuni"] = 14
+    f.favour = {"who": "yuni", "crop": "kangkung", "n": 9, "got": 0, "due": 5, "coins": 90}
+    g = Farm(save=json.loads(f.save()))
+    assert g.friends["yuni"] == 14 and g.favour == f.favour and g.today["visitor"] == f.today["visitor"]
+    assert sum(n["builds"] for n in json.loads(meta())["neighbours"]) == 3
+
+
+def test_prg18_villagers_activities_presents_and_the_bus():
+    f = Farm("10:30", seed=4)
+    stock_up(f, 0)
+    r = cmd(f, cmd="neighbour", action="activity", who="dodo")
+    assert r["ok"] and r["reward"] == ["produce", "fish", 2] and f.produce["fish"] == 2, "fishing with Ama Dodo"
+    assert not cmd(f, cmd="neighbour", action="activity", who="dodo")["ok"], "once a day"
+    c0 = f.coins
+    assert cmd(f, cmd="neighbour", action="activity", who="hendra")["ok"] and f.coins == c0 + 80, "sorting stock pays"
+    assert not cmd(f, cmd="neighbour", action="activity", who="sari_nobody")["ok"]
+    cmd(f, cmd="neighbour", action="activity", who="yasokhi")
+    assert f.friends["yasokhi"] == 2
+    f.friends["zebua"] = 8
+    assert cmd(f, cmd="neighbour", action="talk", who="zebua")["pts"] == 1
+    assert "hay_bales" in f.world and f.parts["hay"] == 3, "three hearts: the Zebuas give hay"
+    ev = json.loads(f.state())["farm"]["events"]
+    assert any(e["type"] == "npc_gift" and e["id"] == "hay_bales" for e in ev)
+    f.coins = 20
+    assert cmd(f, cmd="neighbour", action="ride", who="halawa")["fare"] == 15 and f.coins == 5
+    assert not cmd(f, cmd="neighbour", action="ride", who="halawa")["ok"], "can't pay the fare"
+    f.friends["halawa"] = 8
+    cmd(f, cmd="neighbour", action="talk", who="halawa")
+    assert cmd(f, cmd="neighbour", action="ride", who="halawa")["fare"] == 0 and f.coins == 5, "friends ride free"
+    g = Farm(save=json.loads(f.save()))
+    assert g.today["did"] == ["dodo", "hendra", "yasokhi"] and "free_bus" in g.world
+    m = json.loads(meta())
+    assert len(m["neighbours"]) == 11 and sum(n["visits"] for n in m["neighbours"]) == 3
+
+
+def test_prg19_the_mushroom_house_grows_flushes_and_moulds():
+    import random
+    from farmsim.mushroom import Kumbung
+    f = Farm("09:00", seed=6)
+    assert not cmd(f, cmd="shroom", action="build")["ok"], "level 2 first"
+    f.xp, f.coins = 5000, 10000
+    assert cmd(f, cmd="shroom", action="build")["ok"] and "mycelium" in f.ach
+    assert not cmd(f, cmd="shroom", action="buy", sp="shiitake", n=2)["ok"], "shiitake needs the cooler"
+    assert not cmd(f, cmd="shroom", action="buy", sp="oyster", n=13)["ok"], "one rack holds 12"
+    c0 = f.coins
+    assert cmd(f, cmd="shroom", action="buy", sp="oyster", n=12)["ok"] and f.coins == c0 - 12 * 25
+    assert not cmd(f, cmd="shroom", action="harvest")["ok"], "nothing ready yet"
+    g = Farm(save=json.loads(f.save()))
+    assert g.shroom.built and len(g.shroom.bags) == 12 and json.loads(g.state())["farm"]["shroom"]["cap"] == 12
+    k = Kumbung(random.Random(1))                       # the cycle itself, hour by hour in humid, aired, clean air
+    k.build(); k.buy("oyster", 12)
+    picked = 0
+    for hr in range(40):
+        if hr % 3 == 0:
+            k.mist()
+        k.air(); k.sweep()
+        for _ in range(60):
+            k.minute(29.0, 78.0)
+        if any(b.stage == "ready" for b in k.bags):
+            picked += sum(k.harvest().values())
+    assert picked >= 40 and all(b.stage in ("spent", "mould") for b in k.bags), "four flushes, then spent"
+    r = k.clear()
+    assert r["spent"] + r["mould"] == 12 and r["sacks"] == r["spent"] // 4
+    dry = Kumbung(random.Random(2))                     # in dry air the pins never make it
+    dry.build(); dry.buy("oyster", 6)
+    for _ in range(20 * 60):
+        dry.minute(32.0, 60.0)
+    assert not any(b.stage == "ready" for b in dry.bags) and any(b.stage == "fruit" for b in dry.bags)
+    dirty = Kumbung(random.Random(3))                   # a filthy, soaking house goes green
+    dirty.build(); dirty.buy("oyster", 12); dirty.clean = 0.0
+    for _ in range(30 * 60):
+        dirty.boost = 40.0
+        dirty.minute(28.0, 95.0)
+        dirty.clean = 0.0
+    assert sum(b.stage == "mould" for b in dirty.bags) >= 3
+    m = json.loads(meta())
+    assert set(m["shrooms"]) == {"oyster", "woodear", "straw", "shiitake", "lionsmane"} and "humidistat" in m["shroom_ups"]
+
+
+def test_prg20_the_second_wave_of_crops_sits_in_the_tree():
+    from farmsim.crops import CROPS
+    from farmsim.progress import CROP_TREE, PRICE
+    new = ("okra", "bittergourd", "pumpkin", "watermelon", "sweetpotato", "patchouli", "pineapple")
+    assert all(c in CROPS and c in CROP_TREE and c in PRICE for c in new)
+    spots = [(v[3], v[4]) for v in CROP_TREE.values()]
+    assert len(spots) == len(set(spots)), "one crop per spot in the tree"
+    assert all(CROP_TREE[c][1] in CROP_TREE for c in new), "each grows from a crop you already know"
+    f = Farm("09:00", seed=2)
+    assert f.crop_lock("pineapple") and f.crop_lock("okra")

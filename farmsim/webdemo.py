@@ -24,6 +24,7 @@ WEB_FAULTS = ("p201_trip", "z3_clogged", "z4_leak", "burst_pipe", "blocked_line"
               "stock_a_weak", "xv301_passing")
 DEFAULT_BEDS = (("tomato", 0), ("cucumber", 0), ("lettuce", 0), ("chili", 0))
 TICKS_PER_MIN = 1200          # 50 ms scans
+HAND_WATER_L = 40.0           # one watering can over a bed takes this much off its water deficit
 
 
 class Demo:
@@ -106,6 +107,27 @@ class Demo:
             b.setpoint(m["name"], float(m["value"]))
         elif c == "recipe":
             self.apply_recipe()
+        elif c == "manual":
+            # the farmer at the cabinet: the PLC only takes these outputs in MAN, and its interlocks still apply
+            if not b.status["irr_flags"]["manual"]:
+                raise ValueError("switch irrigation to MAN first")
+            devs = list(m["devices"])
+            for d in devs:
+                tags.MAN_IRR_BITS[d]                 # KeyError for an unknown output
+            b.manual_irr(*devs)
+        elif c == "water":                           # a watering can, by hand
+            z = int(m["zone"])
+            if not self.beds[z].crop:
+                raise ValueError("nothing growing in that bed")
+            p = b.plant
+            p.deficit[z] = max(0.0, p.deficit[z] - HAND_WATER_L)
+            return {"deficit": round(p.deficit[z], 1)}
+        elif c == "refill":                          # a fresh sack or can into a stock jug
+            k, cfg = m["tank"], b.plant.cfg
+            full = {"a": cfg.stock_l, "b": cfg.stock_l, "acid": cfg.acid_l}[k]
+            if b.plant.stock[k] > 0.9 * full:
+                raise ValueError("that jug is still full")
+            b.plant.stock[k] = full
         elif c == "weather":
             # the model's rain and storm come only in the afternoon; a visitor gets them now
             look = m["scenario"]
@@ -188,7 +210,9 @@ class Demo:
                     "ec": st["ec"], "ph": st["ph"], "t_in": st["t_in"], "rh": st["rh_in"], "vpd": st["vpd"],
                     "co2": st["co2"], "vent": st["vent_pos"], "fan_stage": st["fan_stage"], "level": st["level"],
                     "flow": st["flow"], "press": st["press"], "dose": [st["dose_a"], st["dose_b"], st["dose_acid"]],
-                    "outputs": {k: v for k, v in st["outputs"].items() if v},
+                    "outputs": st["outputs"],
+                    "inputs": st["inputs"],
+                    "interlocks": {k: v for k, v in st["interlocks"].items() if v},
                     "running": [k for k, d in dv.items() if d.get("running")],
                     "net": "deployed" if dv["m521"]["at_closed"] else "retracted" if dv["m521"]["at_open"] else "moving",
                     "alarms": [{"tag": a["tag"], "text": a["text"], "cls": a["class"], "active": a["active"]}
@@ -232,6 +256,11 @@ class Demo:
             "fog": run["p541"], "net": round(p.net_pos, 1),
             "wires": [w for w, flt in (("wind", "st101_break"), ("temp", "tt501_break"), ("rain", "rain_wire_break"))
                       if flt in f],
+            # what a multimeter, a sight glass or a hand on the pipe tells you, next to what the PLC reads
+            "meter": {"level": round(100.0 * p.tank_v / c.tank_l, 1), "press": round(p.press, 2),
+                      "flow": round(p.q_pump * 1000.0), "ec": round(p.ec_true, 2), "ph": round(p.ph_true, 2),
+                      "t_in": round(p.t_in, 1)},
+            "checks": [bool(p.field_checks() >> i & 1) for i in range(len(FIELD_CHECKS))],
         }
 
 
