@@ -30,9 +30,11 @@
   };
   const css = `#mg{position:fixed;inset:0;z-index:20;display:grid;place-items:center;background:#05060dcc}#mg[hidden]{display:none}
     #mg .mgwin{width:min(620px,96vw);max-height:96vh;overflow:auto}#mg .mghead{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:18px;color:var(--gold)}
-    #mg canvas{display:block;width:100%;aspect-ratio:${W}/${H};image-rendering:pixelated;margin:8px 0;touch-action:none;background:#0b0d18;box-shadow:0 0 0 3px var(--edge)}
+    #mg canvas{display:block;width:100%;aspect-ratio:${W}/${H};image-rendering:pixelated;margin:8px auto;touch-action:none;background:#0b0d18;box-shadow:0 0 0 3px var(--edge)}
     #mg .mgbar{height:10px;background:var(--win2);box-shadow:inset 0 0 0 2px var(--edge);margin-top:6px}#mg .mgbar i{display:block;height:100%;background:var(--gold)}
-    #mg #mgMsg{font-size:16px;min-height:22px}#mg .ok{color:#a7e8b0}#mg .bad{color:#ff9f93}#mg #mgHow{font-size:14px}`;
+    #mg #mgMsg{font-size:16px;min-height:22px}#mg .ok{color:#a7e8b0}#mg .bad{color:#ff9f93}#mg #mgHow{font-size:14px}
+    @media (max-width:520px){#mg .mgwin{width:100vw;padding-left:6px;padding-right:6px}}
+    @media (max-height:500px){#mg .mgwin{max-height:100dvh;padding-top:6px;padding-bottom:6px}#mg #mgHow{font-size:12px;line-height:1.25}#mg canvas{margin:4px auto}#mg .mghead{font-size:15px}}`;
   document.head.insertAdjacentHTML("beforeend", `<style>${css}</style>`);
   document.body.insertAdjacentHTML("beforeend", `<div id="mg" hidden role="dialog" aria-labelledby="mgTitle"><div class="win mgwin">
     <div class="mghead"><b id="mgTitle"></b><span id="mgClock"></span></div><div class="mgbar"><i id="mgTime"></i></div>
@@ -598,6 +600,7 @@
   function btns(list, fn) {
     $("mgBtns").innerHTML = list.map(([label, v], i) => `<button class="btn sm ${i === 0 ? "go" : ""}" data-v="${v}">${esc(label)}</button>`).join("");
     $("mgBtns").onclick = e => { const b = e.target.closest("button"); if (b) fn(b.dataset.v); };
+    fit();
   }
   function win() {
     if (!run || !run.live) return;
@@ -636,9 +639,18 @@
     $("mgHow").textContent = INFO[kind][1];
     $("mgBtns").innerHTML = ""; $("mgBtns").onclick = null;
     if (G.buttons) G.buttons(run.s);
-    mgBox.hidden = false; closePop();
+    mgBox.hidden = false; closePop(); fit();
     cancelAnimationFrame(raf); raf = requestAnimationFrame(loop);
   }
+  function fit() {                              // the picture as big as fits both ways: phones in landscape are short
+    if (mgBox.hidden) return;
+    const win = mgBox.querySelector(".mgwin"), cs = getComputedStyle(win);
+    mcv.style.width = "";
+    const inner = win.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
+    const room = (window.visualViewport ? visualViewport.height : innerHeight) * 0.96 - (win.scrollHeight - mcv.offsetHeight) - 22;   // 22: a status line that wraps
+    mcv.style.width = Math.floor(Math.max(W, Math.min(inner, room * W / H))) + "px";
+  }
+  addEventListener("resize", fit);
   function loop(t) {
     if (!run) return;
     const dt = Math.min(0.05, (t - run.last) / 1000); run.last = t;

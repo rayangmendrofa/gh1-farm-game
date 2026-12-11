@@ -1522,7 +1522,7 @@
       const lv = Math.abs(s.ang) < 0.05; r(px - 2, py - 7, 5, 3, lv ? "#7fe08a" : "#e0574b");
       bar(100, 104, 70, 3, s.left / 13, "#7fe08a"); bar(20, 104, 60, 3, s.still, "#f2c14e");
       spr("rina", 176, 100, "left", s.dir ? "use" : "idle", 0);
-      if (s.done === 0 && s.left > 9) hint("HOLD LEFT / RIGHT TO SLIDE", 96, 60);
+      if (s.done === 0 && s.left > 9) hint("HOLD LEFT / RIGHT TO SLIDE", 52, 90);
     },
   };
 
