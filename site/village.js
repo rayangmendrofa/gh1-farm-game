@@ -383,7 +383,10 @@
     }
     sign(x + w / 2 - 22, y - 9, "PASAR LOTU", "#2a1c00", "#f2c14e", 44);
   }
-  function sign(x, y, s, fg, bg, w) { R(x, y, w, 9, "#3a2418"); R(x + 1, y + 1, w - 2, 7, bg); text(s, x + 3, y + 7, fg, 6); }
+  function sign(x, y, s, fg, bg, w) {      // a shop board; it grows about its middle if the name is longer than the board
+    const need = s.length * 4 + 5; if (need > w) { x -= Math.ceil((need - w) / 2); w = need; }
+    R(x, y, w, 9, "#3a2418"); R(x + 1, y + 1, w - 2, 7, bg); text(s, x + Math.floor((w - s.length * 4 + 1) / 2), y + 7, fg, 6);
+  }
   function toko([x, y, w, h]) {
     shadow(x, y, w, h);
     R(x, y + 8, w, h - 8, "#efe4c8"); R(x, y + 8, w, 2, "#fff4dc");
@@ -501,7 +504,7 @@
   function mango(x, y) { treeSprite(x, y - 4, 12); for (let k = 0; k < 6; k++) R(x - 6 + hash(x + k) * 12, y - 9 + hash(y + k) * 10, 2, 2, "#f39c2c"); }
   function lamp(x, y) { R(x, y - 18, 2, 18, "#3a4466"); R(x - 2, y - 20, 6, 3, "#1d232a"); R(x - 1, y - 17, 4, 2, "#c9c6b8"); }
   function stopSign(x, y) { R(x, y - 16, 2, 16, "#9aa5af"); R(x - 5, y - 20, 12, 8, "#2c6a42"); R(x - 4, y - 19, 10, 6, "#3e8f5a"); text("BUS", x - 4, y - 14, "#f1ecd8", 5); }
-  function signPost(x, y, lines) { R(x, y - 14, 2, 14, "#7a5530"); R(x - 12, y - 22, 26, 12, "#a8865a"); R(x - 11, y - 21, 24, 10, "#c9a55a"); lines.forEach((l, i) => text(l, x - 10, y - 15 + i * 5, "#3a2418", 5)); }
+  function signPost(x, y, lines) { R(x, y - 14, 2, 14, "#7a5530"); R(x - 13, y - 25, 28, 15, "#a8865a"); R(x - 12, y - 24, 26, 13, "#c9a55a"); lines.forEach((l, i) => text(l, x - 11, y - 18 + i * 6, "#3a2418", 5)); }
   function stall2([x, y, w, h]) {                   // Ama Dodo's fish stall
     shadow(x, y, w, h);
     R(x + 2, y + 10, 2, h - 10, "#7a5530"); R(x + w - 4, y + 10, 2, h - 10, "#7a5530"); R(x, y + h - 10, w, 6, "#8a5a2b");

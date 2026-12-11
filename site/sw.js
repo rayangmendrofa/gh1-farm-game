@@ -1,6 +1,6 @@
 // Offline support: the game's own files are fetched fresh when online and served from the cache when not;
 // Pyodide and the font come from versioned CDN URLs, so they are cached on first use and reused.
-const CACHE = "gh1-farm-v4";
+const CACHE = "gh1-farm-v5";
 const SHELL = ["./", "index.html", "app.js", "village.js", "interiors.js", "player.js", "portraits.js", "scenes.js", "screens.js", "games.js", "helpgames.js", "worker.js", "manifest.webmanifest", "img/icon-192.png", "img/logo.png"];
 
 self.addEventListener("install", e => {

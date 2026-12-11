@@ -517,8 +517,8 @@
       add(`land:${pid}`, [ox + PW / 2 - 40, oy + PH / 2 - 16, 80, 26], {verb: `Land for sale: ${num(Pl.cost)}`, run: () => openPop("land", 0, pid)});
     }
     if (NPC.who) add("npc", [NPC.x - 7, NPC.y - 26, 14, 28], {verb: `Talk to ${npcName(NPC.who)}`, run: () => talkTo(NPC.who)});
-    add("sign:village", [EXIT[0] - 4, EXIT[1] - 46, 28, 24], {verb: "Walk to the village", run: () => travel("village")});
-    add("sign:city", [CITY[0] - 34, EXIT[1] - 46, 40, 24], {verb: "Read the signpost", run: () => toast(CITY_SAY)});
+    add("sign:village", [4, MAIN_Y - 14, 12, 28], {verb: "Walk to the village", run: () => travel("village")});
+    add("sign:city", [WORLD_W - 16, MAIN_Y - 14, 12, 28], {verb: "Read the signpost", run: () => toast(CITY_SAY)});
     thingCache = out; thingT = now();
     return out;
   }
@@ -760,17 +760,16 @@
     if (NPC.who && !npcBehind) npcDraw(t, cx, cy);
   }
   function signpost(cx, cy) {             // green road signs where the main road leaves the farm: Lotu to the west, Gunungsitoli to the east
-    const board = (x, y, lines, arrow) => {
-      if (x < -50 || x > VW + 50 || y < -40 || y > VH + 30) return;
-      const w = Math.max(...lines.map(l => l.length)) * 4 + 12;
+    const board = (bx, y, lines, arrow) => {                    // bx: the board's left edge
+      const w = Math.max(...lines.map(l => l.length)) * 4 + 12, x = arrow < 0 ? bx + 4 : bx + w - 4;
+      if (bx > VW + 10 || bx + w < -10 || y < -40 || y > VH + 30) return;
       R(x - 1, y - 14, 2, 16, "#9aa5af"); R(x - 1, y + 1, 2, 1, "#5d6672");
-      const bx = arrow < 0 ? x - 4 : x - w + 4;
       R(bx, y - 14 - lines.length * 7, w, lines.length * 7 + 4, "#f4f4f0"); R(bx + 1, y - 13 - lines.length * 7, w - 2, lines.length * 7 + 2, "#2a7a4a");
       lines.forEach((l, i) => text(l, bx + 4 + (arrow < 0 ? 5 : 0), y - 7 - (lines.length - 1 - i) * 7 - 5, "#f4f4f0", 5));
       text(arrow < 0 ? "<" : ">", arrow < 0 ? bx + 2 : bx + w - 7, y - 12 - (lines.length - 1) * 3.5, "#f4f4f0", 5);
     };
-    board(EXIT[0] + 6 - cx, EXIT[1] - 14 - cy, ["LOTU", "1 km"], -1);
-    board(CITY[0] - 6 - cx, EXIT[1] - 14 - cy, ["GUNUNGSITOLI", "34 km"], 1);
+    board(-34 - cx, MAIN_Y - 14 - cy, ["LOTU", "1 km"], -1);                         // just outside the farm, on the north verge
+    board(WORLD_W + 6 - cx, MAIN_Y - 14 - cy, ["GUNUNGSITOLI", "34 km"], 1);
   }
   function overlay(t, cx, cy) {
     if (!S || !P.ready) return;

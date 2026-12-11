@@ -32,7 +32,41 @@ const mix = (a, b, t) => {
 };
 const hash = n => { n = Math.sin(n * 12.9898) * 43758.5453; return n - Math.floor(n); };
 let textLater = null;                    // inside a GelasTinta layer, words wait and are written on top, crisp, after the outline pass
-const text = (s, x, y, c = "#e8ecef", size = 6) => { if (textLater) { const m = g.getTransform(); textLater.push([s, x + m.e, y + m.f, c, size]); return; } g.fillStyle = c; g.font = `${size}px monospace`; g.fillText(s, x, y); };
+// words in the world are pixel letters, drawn like the rest of the art, so they stay sharp at every zoom.
+// size 7 and up: 5x7 letters; smaller: 3x5. Each row is one digit (base 32), the bits read left to right.
+const FONT5 = {A: "ehhvhhh", B: "uhhuhhu", C: "ehggghe", D: "uhhhhhu", E: "vgguggv", F: "vgguggg", G: "ehgnhhf", H: "hhhvhhh", I: "e44444e", J: "72222ic",
+  K: "hikokih", L: "ggggggv", M: "hrllhhh", N: "hhpljhh", O: "ehhhhhe", P: "uhhuggg", Q: "ehhhlid", R: "uhhukih", S: "fgge11u", T: "v444444", U: "hhhhhhe",
+  V: "hhhhha4", W: "hhhllla", X: "hha4ahh", Y: "hha4444", Z: "v12348v", 0: "ehjlphe", 1: "4c4444e", 2: "eh1248v", 3: "v2421he", 4: "26aiv22", 5: "vgu11he",
+  6: "68guhhe", 7: "v124888", 8: "ehhehhe", 9: "ehhf12c", " ": "0000000", ".": "00000cc", ",": "0000c48", "·": "000cc00", ":": "0cc0cc0", "/": "11248gg",
+  "%": "op248j3", "+": "044v440", "-": "000v000", "=": "00v0v00", "!": "4444404", "?": "eh12404", "~": "008l200", "<": "248g842", ">": "8421248",
+  "'": "4480000", "(": "2488842", "♪": "6544cso", ")": "8422248", "#": "aavavaa"};
+const FONT3 = {A: "25755", B: "65656", C: "34443", D: "65556", E: "74647", F: "74644", G: "34553", H: "55755", I: "72227", J: "11152", K: "55655",
+  L: "44447", M: "57755", N: "65555", O: "25552", P: "65644", Q: "25563", R: "65655", S: "34216", T: "72222", U: "55557", V: "55552", W: "55775",
+  X: "55255", Y: "55222", Z: "71247", 0: "75557", 1: "26227", 2: "61247", 3: "61216", 4: "55711", 5: "74616", 6: "34757", 7: "71222", 8: "75757",
+  9: "75716", " ": "00000", ".": "00002", ",": "00024", "·": "00200", ":": "02020", "/": "11244", "%": "51245", "+": "02720", "-": "00700", "=": "07070",
+  "!": "22202", "?": "61202", "~": "00360", "<": "12421", ">": "42124", "'": "22000", "(": "12221", "♪": "32266", ")": "42224", "#": "57575"};
+const WORDS = new Map();
+function wordImage(s, c, big) {           // one string in one colour, as a little picture (kept, so a sign costs one drawImage)
+  const key = s + "|" + c + "|" + big;
+  let im = WORDS.get(key);
+  if (im) return im;
+  const F = big ? FONT5 : FONT3, gw = big ? 5 : 3, gh = big ? 7 : 5, chars = [...String(s).toUpperCase()];
+  im = canvas2(Math.max(1, chars.length * (gw + 1) - 1), gh);
+  const x = im.getContext("2d"); x.fillStyle = c;
+  chars.forEach((ch, i) => {
+    const rows = F[ch];
+    if (!rows) { x.font = `${gh + 2}px monospace`; x.fillText(ch, i * (gw + 1), gh); return; }   // a symbol the font has no letter for
+    for (let r = 0; r < gh; r++) { const v = parseInt(rows[r], 32); for (let b = 0; b < gw; b++) if (v >> (gw - 1 - b) & 1) x.fillRect(i * (gw + 1) + b, r, 1, 1); }
+  });
+  if (WORDS.size > 600) WORDS.clear();
+  WORDS.set(key, im);
+  return im;
+}
+const text = (s, x, y, c = "#e8ecef", size = 6) => {
+  if (textLater) { const m = g.getTransform(); textLater.push([s, x + m.e, y + m.f, c, size]); return; }
+  const im = wordImage(s, c, size >= 7);
+  g.drawImage(im, Math.round(x), Math.round(y) - im.height + 1);          // y is the baseline, as it was for fillText
+};
 const BED_Y = [56, 86, 116, 146], BED_X0 = 86, BED_X1 = 292, PATH_Y = 172;
 const LEAF = {tomato: "#3e8f3a", chili: "#2f7a34", cucumber: "#3a9a42", melon: "#5aa54a", strawberry: "#3d8f45",
               lettuce: "#93d354", kangkung: "#3fae5a", amaranth: "#8a3a5a", pakchoi: "#7cc84a", longbean: "#3e9a3a",
@@ -802,6 +836,7 @@ function beast(kind, a, st) {           // one animal, facing a.dir, its feet at
   DRAW[kind](P, st, a);
   g.restore();
 }
+let FROZEN = false;                    // set while the map paints the farm: animals and fish are drawn as they are, not moved
 const SPEED = {hen: 22, pig: 9, cow: 7, sheep: 9}, STRIDE = {hen: 3, pig: 4, sheep: 4.5, cow: 6}, ROOM = {hen: 8, pig: 20, sheep: 16, cow: 24};
 const AG = {};
 function herd(t, pid, pen, kind, x0, y0, w, h) {   // each animal walks, eats, grazes, rests, wallows, and sleeps in the shelter at night
@@ -816,15 +851,15 @@ function herd(t, pid, pen, kind, x0, y0, w, h) {   // each animal walks, eats, g
   const go = (a, x, y, act, dur, run) => { a.tx = Math.max(lo[0], Math.min(hi[0], x)); a.ty = Math.max(lo[1] - 20, Math.min(hi[1], y)); a.next = act; a.dur = dur; a.act = "walk"; a.run = !!run; };
   const home = PEN_RECT[pid] ? plotXY(PEN_RECT[pid][0]) : [0, 0], here = PEN_RECT[pid] ? scene === "farm" : scene === "village", F = here && Farmer.pos();
   const lead = list[0];
-  for (const a of list) {
+  if (!FROZEN) for (const a of list) {
     if (night) { if (a.next !== "sleep" && a.act !== "sleep") go(a, shelter[0] + (a.i % 4) * 9 - 12, shelter[1] + Math.floor(a.i / 4) * 8, "sleep", 1e9); }
     else if (a.act === "sleep") { a.act = "idle"; a.until = 0; a.next = null; }
     if (pen.sick && a.i === 0 && a.act !== "walk") { a.act = "sick"; a.until = t + 4000; }
     if (a.act !== "walk" && t > a.until && !night) {
       const r = Math.random();
-      if (hungry) go(a, feeder[0] + (a.i % 3) * 8 - 8, feeder[1] + 14, "beg", 4000 + Math.random() * 3000, true);
+      if (hungry) go(a, feeder[0] + (a.i % 3) * 8 - 8, feeder[1] + 14 + Math.floor(a.i / 3) * 6, "beg", 4000 + Math.random() * 3000, true);
       else if (kind === "pig" && S.weather.t_out > 29 && r < 0.35) go(a, mud[0] + (Math.random() - 0.5) * 20, mud[1] + (Math.random() - 0.5) * 12, "wallow", 6000 + Math.random() * 6000);
-      else if (r < 0.22) go(a, feeder[0] + (a.i % 3) * 8 - 8, feeder[1] + 14, "eat", 3000 + Math.random() * 3000);
+      else if (r < 0.22) go(a, feeder[0] + (a.i % 3) * 8 - 8, feeder[1] + 14 + Math.floor(a.i / 3) * 6, "eat", 3000 + Math.random() * 3000);
       else if (r < 0.5) { a.act = kind === "hen" ? (r < 0.36 ? "scratch" : "peck") : kind === "pig" ? "root" : "graze"; a.until = t + 3000 + Math.random() * 4000; }
       else if (r < 0.64) { a.act = kind === "hen" && r < 0.54 ? "dust" : "rest"; a.until = t + 4000 + Math.random() * 5000; }
       else if (kind === "sheep" && a !== lead && r < 0.9) go(a, lead.x + (Math.random() - 0.5) * 40, lead.y + (Math.random() - 0.5) * 24, "graze", 2000 + Math.random() * 2000);   // a flock keeps together
@@ -849,10 +884,12 @@ function herd(t, pid, pen, kind, x0, y0, w, h) {   // each animal walks, eats, g
     a.head += (headT - a.head) * Math.min(1, dt * (kind === "hen" ? 18 : 5));
     if (kind === "pig") a.mud = a.act === "wallow" ? Math.min(1.2, a.mud + dt * 0.4) : Math.max(0, a.mud - dt * 0.006);
   }
-  if (!night) for (let p = 0; p < list.length; p++) for (let q = p + 1; q < list.length; q++) {   // they keep a little room between them
+  const STILL = ["eat", "beg", "rest", "sleep", "wallow", "sick", "dust", "walk"];
+  if (!night && !FROZEN) for (let p = 0; p < list.length; p++) for (let q = p + 1; q < list.length; q++) {   // they keep a little room between them, stepping aside
     const A = list[p], Bq = list[q], dx = Bq.x - A.x, dy = (Bq.y - A.y) * 1.6, d = Math.hypot(dx, dy), room = ROOM[kind];
     if (d > 0.01 && d < room) { const push = (room - d) * 0.5 * Math.min(1, dt * 4), ux = dx / d, uy = dy / d / 1.6;
-      for (const [o, sg] of [[A, -1], [Bq, 1]]) if (o.act !== "walk") { o.x = Math.max(lo[0], Math.min(hi[0], o.x + ux * push * sg)); o.y = Math.max(lo[1] - 20, Math.min(hi[1], o.y + uy * push * sg)); } }
+      for (const [o, sg] of [[A, -1], [Bq, 1]]) if (!STILL.includes(o.act)) { o.x = Math.max(lo[0], Math.min(hi[0], o.x + ux * push * sg)); o.y = Math.max(lo[1] - 20, Math.min(hi[1], o.y + uy * push * sg));
+        o.ph += push / STRIDE[kind] * Math.PI; o.sp = Math.max(o.sp, push / Math.max(dt, 1e-3)); if (Math.abs(ux) > 0.3) o.dir = Math.sign(ux * sg); } }
   }
   list.slice().sort((a, b) => a.y - b.y).forEach(a => {
     const sleep = a.act === "sleep", mv = a.sp > 0.5 ? 1 : 0, i = a.i;
@@ -873,6 +910,7 @@ function herd(t, pid, pen, kind, x0, y0, w, h) {   // each animal walks, eats, g
     if (a.act === "beg" && i === 0 && Math.floor(t / 500) % 2) { R(a.x - 3, a.y - 30, 7, 9, "#f1ecd8"); text("?", a.x - 1, a.y - 23, "#8a2a22", 7); }
     if (a.act === "sick") text("~", a.x - 2, a.y - 20, "#8ad84a", 8);
   });
+  if (FROZEN) return;
   if (pen.n && !night && Math.random() < frameDt / 9) call(kind, pid);   // now and then an animal calls
   if (kind === "hen" && pen.n && m >= 5 * 60 + 30 && m < 6 * 60 && Math.random() < frameDt / 6) call("rooster", pid);
 }
@@ -966,8 +1004,9 @@ function fishSchool(t, X, Y, W, H, pen, feeder) {
   while (F.length < want) { const i = F.length; F.push({x: X + 20 + hash(i * 3.3) * (W - 40), y: Y + 10 + hash(i * 5.1) * (H - 20), a: hash(i) * 6.28, want: hash(i + 1) * 6.28, sp: 10, ph: hash(i + 2) * 6, d: hash(i + 9), c: FISH_COL[i % 7 < 3 ? 0 : i % 7 < 5 ? 1 : i % 7 < 6 ? 2 : 3], next: 0, dart: 0}); }
   F.length = want;
   const m = S.clock_min, night = m >= 19 * 60 || m < 5 * 60 + 30, feeding = pen.feed > 0 && !night && (m % 600 < 45), hungry = pen.feed <= 15;   // a feed every ten game hours
-  if (feeding && FISH.pellets.length < 10 && Math.random() < dt * 4) FISH.pellets.push({x: feeder[0] - 14 + Math.random() * 20, y: feeder[1] + 4 + Math.random() * 16, t});
-  for (const f of F) {
+  if (!feeding || !F.length) FISH.pellets.length = 0;
+  if (feeding && F.length && !FROZEN && FISH.pellets.length < 10 && Math.random() < dt * 4) FISH.pellets.push({x: feeder[0] - 14 + Math.random() * 20, y: feeder[1] + 4 + Math.random() * 16, t});
+  if (!FROZEN) for (const f of F) {
     const cx = X + W / 2, cy = Y + H / 2, now = performance.now();
     if (now > f.next) { f.want = f.a + (Math.random() - 0.5) * 2.4; f.next = now + 1200 + Math.random() * 2500; if (Math.random() < 0.08) f.dart = 1; if (Math.random() < 0.04 && !night) FISH.rings.push({x: f.x, y: f.y, t}); }
     let ax = Math.cos(f.want), ay = Math.sin(f.want), n = 0, hx = 0, hy = 0, sx = 0, sy = 0;
@@ -1479,8 +1518,8 @@ function forSale(t, i) {               // a lot you can buy: survey stakes and a
   const next = i === S.houses.length, it = S.farm.shop.find(x => x.id === `house:${i}`);
   const hov = hoverSpot && hoverSpot.type === "lot" && hoverSpot.h === i;
   R(160, 100, 3, 40, "#7a5530"); R(176, 100, 3, 40, "#7a5530");
-  R(140, 84, 60, 34, hov ? "#c9a36a" : "#a8865a"); R(142, 86, 56, 30, "#e8d9a8");
-  text(next ? "BUILD HERE" : "LATER", 146, 95, "#5b3b26", 7);
+  R(134, 84, 72, 34, hov ? "#c9a36a" : "#a8865a"); R(136, 86, 68, 30, "#e8d9a8");
+  text(next ? "BUILD HERE" : "LATER", 141, 95, "#5b3b26", 7);
   text(META.house_names[i], 155, 104, "#2a1c00", 7);
   if (next && it) text(`${num(it.cost)} LV${it.level}`, 145, 113, "#8a2a22", 6);
   else text(`build ${META.house_names[i - 1]}`, 146, 113, "#5b3b26", 6);
@@ -1501,7 +1540,7 @@ function construction(t, i, p) {       // a new greenhouse: slab, posts, ridge, 
   for (let k = 0; k < 8; k++) { const s = (t / 700 + k / 8) % 1; g.globalAlpha = 0.6 * (1 - s); R(80 + hash(k) * 220, 188 - s * 20, 4, 3, "#c9b48a"); }
   g.globalAlpha = 1;
   sparkle(t, 70 + 238 * Math.max(k1, k3), 120, 2);
-  R(120, 172, 80, 12, "#1d232a"); text("BUILDING " + Math.round(p * 100) + "%", 126, 181, "#f2c14e", 7);
+  R(120, 172, 80, 12, "#1d232a"); text("BUILDING " + Math.round(p * 100) + "%", 121, 181, "#f2c14e", 7);
 }
 
 const UP_SPOT = {solar: [56, 20, 14, 24], net: [70, 38, 238, 10], film: [70, 38, 238, 154], cool: [70, 50, 240, 135],
@@ -2130,8 +2169,8 @@ $("landBtn").onclick = async () => { if (!(await goLandscape()) && matchMedia("(
   const canFull = !!document.documentElement.requestFullscreen, app = matchMedia("(display-mode: standalone), (display-mode: fullscreen)");
   const showLand = () => { $("landBtn").hidden = !canFull || app.matches || !!document.fullscreenElement; };
   document.addEventListener("fullscreenchange", showLand); app.addEventListener("change", showLand); showLand();
-  const upright = matchMedia("(orientation: portrait) and (pointer: coarse)");
-  const stay = () => { try { return localStorage.getItem("gh1-upright") === "1"; } catch { return false; } };
+  const upright = matchMedia("(orientation: portrait) and (pointer: coarse)"), phoneQ = matchMedia("(max-width: 600px)");
+  const stay = () => { try { return !phoneQ.matches && localStorage.getItem("gh1-upright") === "1"; } catch { return false; } };
   const rot = $("rotate"), art = $("rotArt").getContext("2d");
   let spin = null;
   const phone = (side) => {               // a little pixel phone, upright or turned, with an arrow round it
@@ -2143,19 +2182,26 @@ $("landBtn").onclick = async () => { if (!(await goLandscape()) && matchMedia("(
     art.fillStyle = side ? "#6cc37a" : "#5aa9e6"; art.fillRect(x + 2, y + 2, w - 4, h - 4);
   };
   const show = () => {
-    const on = upright.matches && !stay() && !app.matches;
+    const on = upright.matches && !stay();                            // phones play sideways only; tablets may stay upright
+    $("rotStay").hidden = phoneQ.matches;
     rot.hidden = !on;
     if (on && !spin) { let k = 0; phone(0); spin = setInterval(() => phone(++k % 2), 800); }
     if (!on && spin) { clearInterval(spin); spin = null; }
   };
   $("rotGo").onclick = async () => { if (!(await goLandscape())) toast("Turn your phone on its side to play."); };
   $("rotStay").onclick = () => { try { localStorage.setItem("gh1-upright", "1"); } catch {} show(); };
-  upright.addEventListener("change", show); show();
+  upright.addEventListener("change", show); phoneQ.addEventListener("change", show); show();
 }
 $("sayMore").onclick = () => { const w = say.cur && say.cur.who; if (w) openPop("neighbours", 0, w.id); };
 $("sayNext").onclick = () => {
   if (say.cur && say.shown < say.cur.text.length) say.t0 = -1e9;           // finish typing first
   else nextLine();
+};
+$("guide").onclick = e => {               // tap the box itself: finish the words, then the next line, then close
+  if (e.target.closest("button") || $("guide").classList.contains("min")) return;
+  if (say.cur && say.shown < say.cur.text.length) say.t0 = -1e9;
+  else if (say.queue.length) nextLine();
+  else { $("guide").classList.add("min"); $("sayHide").textContent = "Show farmer"; }
 };
 $("sayHide").onclick = () => {
   const min = $("guide").classList.toggle("min");
@@ -2343,7 +2389,9 @@ function once1(key, line, m) { if (!tipsSeen.has(key)) { tipsSeen.add(key); guid
 // ---------------------------------------------------------------- panels (open by clicking the equipment)
 const kv = (l, k, cls = "") => `<div class="${cls}"><span>${l}</span><b data-k="${k}"></b></div>`;
 function toast(msg) {
-  const d = document.createElement("div"); d.textContent = msg; $("toast").appendChild(d);
+  const d = document.createElement("div"), T = $("toast"), G = $("guide"); d.textContent = msg; d.onclick = () => d.remove(); T.appendChild(d);
+  const gb = G.getBoundingClientRect();     // phones: when the speech card is up in the middle, the notice goes just under it
+  T.style.top = !G.classList.contains("min") && getComputedStyle(G).position === "fixed" && gb.top < innerHeight / 2 ? `${Math.round(gb.bottom + 4)}px` : "";
   setTimeout(() => d.remove(), 2600);
 }
 const BIG = {farm: ["book", "Farm book"], market: ["bag", "Market"], trees: ["tree", "Trees"], shroom: ["oyster_i", "Mushrooms"], map: ["map", "Map"],
@@ -2508,13 +2556,13 @@ const farmOnMap = (x, y) => [FARM_MAP.fx + x * FARM_MAP.fs, FARM_MAP.fy + y * FA
 let coastCache = null, coastKey = "";
 function farmPicture(m) {                  // the farm as the game draws it, by daylight, with m pixels of its verge round it, the outer edge fading out
   const c = canvas2(WORLD_W + 2 * m, WORLD_H + 2 * m), vw = VW, vh = VH, t = performance.now();
-  VW = c.width; VH = c.height;
+  VW = c.width; VH = c.height; FROZEN = true;
   try {
     paintOn(c, () => {
       ground(t, -m, -m);
       for (const pid of Object.keys(META.plots)) { const [ox, oy] = plotXY(pid); g.save(); g.translate(ox + m, oy + m); g.beginPath(); g.rect(-4, -4, PW + 8, PH + 8); g.clip(); drawPlot(t, pid); g.restore(); }
     });
-  } finally { VW = vw; VH = vh; }
+  } finally { VW = vw; VH = vh; FROZEN = false; }
   const x = c.getContext("2d"); x.globalCompositeOperation = "destination-out";
   for (const [x0, y0, x1, y1] of [[0, 0, m, 0], [c.width, 0, c.width - m, 0], [0, 0, 0, m], [0, c.height, 0, c.height - m]]) {
     const gr = x.createLinearGradient(x0, y0, x1, y1); gr.addColorStop(0, "#000"); gr.addColorStop(1, "rgba(0,0,0,0)"); x.fillStyle = gr; x.fillRect(0, 0, c.width, c.height);
@@ -2522,7 +2570,7 @@ function farmPicture(m) {                  // the farm as the game draws it, by 
   return c;
 }
 function coastURL() {
-  const V = Village, key = [S.farm.land.join(), S.houses.length, green().join(), S.day].join("|");
+  const V = Village, f = S.farm, key = JSON.stringify([f.land, S.houses.length, green(), S.day, f.level, Object.keys(f.ranch), f.style, f.world, f.shroom && f.shroom.built]);
   if (coastCache && key === coastKey) return coastCache;
   coastKey = key;
   const k = 0.42, pad = V.pad, TW = FARM_MAP.right + pad, TH = V.H + 2 * pad, m = canvas2(Math.round(TW * k), Math.round(TH * k)), E = canvas2(m.width, m.height);
@@ -3309,6 +3357,7 @@ addEventListener("keydown", e => {     // 1 to 8 pick the boxes on the bar
   const b = $("hotbar").querySelector(`[data-key="${e.key}"]`); if (b) b.click();
 });
 function renderSeedInfo() {
+  $("seedinfo").classList.toggle("hint", !armed);
   if (!armed) { $("seedinfo").textContent = "Pick a seed, then click an empty bed. Click a ripe bed to harvest. Drag the farm to look around."; return; }
   const c = META.crops[armed.crop], r = c.recipe;
   $("seedinfo").innerHTML = `<b style="color:var(--ink)">${esc(c.name)}</b> · ${META.prices[armed.crop]} coins/kg · likes ${c.comfort[1]}–${c.comfort[2]} °C · EC ${r[0]}<br>` +

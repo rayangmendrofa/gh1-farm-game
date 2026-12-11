@@ -32,7 +32,7 @@
     honey: [2, 1, "floor", 28], frames: [2, 1, "floor", 10], fireplace: [2, 1, "floor", 28], armchair: [1, 1, "floor", 14, 1], kettle: [2, 1, "floor", 16],
     rods: [1, 1, "floor", 28], basket: [1, 1, "floor", 8], sirih: [1, 1, "floor", 6],
     carving: [2, 1, "wall"], net: [2, 1, "wall"], blackboard: [3, 1, "wall"], cross: [2, 1, "wall"], flag: [1, 1, "wall"], fusebox: [1, 1, "wall"],
-    toolwall: [3, 1, "wall"], nyiru: [1, 1, "wall"], timer: [1, 1, "wall"], stained: [2, 1, "wall"], mapposter: [2, 1, "wall"], sign: [2, 1, "wall"],
+    toolwall: [3, 1, "wall"], nyiru: [1, 1, "wall"], timer: [1, 1, "wall"], stained: [2, 1, "wall"], mapposter: [2, 1, "wall"], sign: [2, 1, "wall"], sign3: [3, 1, "wall"],
     galon: [1, 1, "floor", 26], lpg: [1, 1, "floor", 8], dapur: [3, 1, "floor", 16], shoerack: [2, 1, "floor", 10], netbed: [2, 3, "floor", 30],
     vitrine: [2, 1, "floor", 30], toys: [1, 1, "floor", 6], bucket: [1, 1, "floor", 8], broom: [1, 1, "floor", 26], bag: [1, 1, "floor", 8],
     birdcage: [1, 1, "floor", 32], sewing: [2, 1, "floor", 16], laundry: [2, 1, "floor", 20], photos: [2, 1, "wall"], caping: [1, 1, "wall"], bunting: [3, 1, "wall"],
@@ -154,7 +154,8 @@
       for (let y = 6; y < 32; y += 4) for (let x = 3; x < w - 3; x += 4) R(x, y, 3, 3, cs[Math.floor(hash(x * 7 + y) * 5)]); R(w / 2 - 1, 5, 2, 28, "#4a4a42"); disc(w / 2, 7, 5, "#7a7a70"); disc(w / 2, 8, 3, "#f2c14e"); },
     mapposter(w) { R(1, 8, w - 2, 22, "#f1ecd8"); R(1, 8, w - 2, 2, "#3a78b8"); R(2, 10, w - 4, 19, "#a6d6f2");
       for (const [x, y, ww] of [[10, 12, 6], [8, 14, 10], [7, 17, 12], [9, 20, 10], [11, 23, 7], [13, 26, 3]]) R(x, y, ww, 3, "#7cc242"); R(14, 18, 2, 2, "#e0574b"); text("NIAS", 3, 17, "#3a2418", 5); },
-    sign(w, h, v) { R(0, 10, w, 12, "#3a2418"); R(1, 11, w - 2, 10, v === "PUSKESMAS" ? "#f4f4f0" : "#f2c14e"); text(String(v || "").slice(0, 7), 2, 19, v === "PUSKESMAS" ? "#2c6a42" : "#3a2418", 5); },
+    sign(w, h, v) { R(0, 10, w, 12, "#3a2418"); R(1, 11, w - 2, 10, v === "PUSKESMAS" ? "#f4f4f0" : "#f2c14e"); const s = String(v || "").slice(0, Math.floor((w - 2) / 4)); text(s, Math.floor((w - s.length * 4 + 1) / 2), 19, v === "PUSKESMAS" ? "#2c6a42" : "#3a2418", 5); },
+    sign3(w, h, v) { ART.sign(w, h, v); },                                // a wider board, for a longer name
     kite() { for (let k = 0; k < 6; k++) { R(8 - k, 10 + k, 1 + k * 2, 1, "#e0574b"); R(8 - k, 21 - k, 1 + k * 2, 1, "#e0574b"); } R(8, 10, 1, 12, "#f2c14e"); R(3, 15, 11, 1, "#f2c14e"); for (let k = 0; k < 4; k++) R(8 + (k % 2), 22 + k * 3, 2, 1, ["#5aa9e6", "#f2c14e"][k % 2]); },
     // ---- the village's pieces
     counter(w) { box(0, 4, w, 8, 10, "#c9955a", "#8a5a2b"); for (let k = 4; k < w; k += 10) R(k, 6, 1, 8, "#7a4a22");
@@ -434,7 +435,7 @@
         P_("walker_a", 3, 4, "A fisherman", ["Resting before the night catch. Shh, the fish might hear."], "day"),
         P_("walker_c", 2, 3, "A neighbour", ["Jumat mubarak!"], "friday"), P_("walker_a", 5, 3, "A neighbour", ["Good to see you here."], "friday"), P_("walker_d", 11, 3, "A neighbour", ["The sermon was about patience. My wife says I should listen twice."], "friday")]},
     clinic: {title: "Puskesmas Lotu, the clinic", w: 12, h: 6, wall: "white", floor: "terrazzo", items: [
-      ["window", 1, -1, {v: 1}], ["poster", 4, -1, {v: 2, say: "WASH YOUR HANDS. Drink clean water. Sleep under a net."}], ["clock", 6, -1], ["sign", 9, -1, {v: "PUSKESMAS"}],
+      ["window", 1, -1, {v: 1}], ["poster", 4, -1, {v: 2, say: "WASH YOUR HANDS. Drink clean water. Sleep under a net."}], ["clock", 6, -1], ["sign3", 9, -1, {v: "PUSKESMAS"}],
       ["clinicbed", 0, 0], ["clinicbed", 2, 0], ["cabinet", 4, 0, {say: "Bandages, ORS sachets, antimalarials. Everything labelled, everything in date."}], ["tdesk", 7, 1], ["chair", 7, 2], ["scale", 10, 0, {verb: "Weigh yourself", run: () => toast("The nurse writes it down. 'Eat more vegetables.' I grow vegetables!")}],
       ["bench", 8, 4], ["bench", 0, 4], ["plant", 11, 5]],
       extras: [P_("walker_d", 8, 0, "Suster Rina, the nurse", ["Sunburn, a cut from a sickle, a cough: that's a normal Tuesday.", "Drink water out there. Your PLC can't do that for you."], "day"),
@@ -518,7 +519,7 @@
     const words = textLater = [];
     try { paintOn(c, () => { g.translate(5, (layer === "wall" ? 0 : up) + 5); (ART[kind] || ART.chest)(w, h, v == null ? 0 : v, stage); }); } finally { textLater = null; }
     gelasPass(c);
-    paintOn(c, () => { for (const [s, x, y, col, size] of words) text(s, x, y, col, size); });
+    paintOn(c, () => { g.setTransform(1, 0, 0, 1, 0, 0); for (const [s, x, y, col, size] of words) text(s, x, y, col, size); });   // the words already carry the shift
     return SPR[key] = c;
   }
   const stageOf = it => it.kind === "croprow" ? (S.farm.calendar.season_day + it.idx * 2) % 7 > 5 ? 5 : (S.farm.calendar.season_day + it.idx * 2) % 7 : null;
@@ -769,7 +770,7 @@
     return out;
   }
   const SAY = {
-    bed: "Neatly made, with a batik blanket. Not mine to nap on.", bed2: "A big bed, a mosquito net tied up above it.", mat: "A tikar, a woven sleeping mat. Rolled out at night, rolled up by day.",
+    bed: "Neatly made, with a batik blanket. Not mine to nap on.", bed2: "A big bed, a mosquito net tied up above it.", netbed: "A bed under a white mosquito net, tucked in all round. Nobody sleeps without one here.", mat: "A tikar, a woven sleeping mat. Rolled out at night, rolled up by day.",
     chest: "A carved chest. Family things, not mine to open.", cupboard: "Plates, glasses for guests, and the good tablecloth.", shelf: "Books, papers and a photo album.",
     jar: "A clay water jar. The water inside stays cool all day.", plant: "Somebody waters this every morning. It shows.", palm: "A potted palm. Inside, out of the wind, it looks almost smug.",
     sacks: "Rice sacks, 25 kilos each.", crates: "Crates of produce, waiting for the market.", tires: "A stack of tyres.", drum: "A drum of oil. Do not stand downwind.",
@@ -777,7 +778,7 @@
     clinicbed: "A clean bed with fresh sheets.", pew: "A long wooden pew, worn smooth.", organ: "An old organ.", pulpit: "The pulpit, with the Bible open.", tdesk: "Papers to mark, and a mangosteen for later.",
     sdesk: "Somebody carved 'ROZI' into this desk.", picture_sea: "Lahewa bay at sunset, painted by somebody who loves it.", picture_farm: "A painting of a farm. Not as good as mine.",
     fish: "A mounted fish. It looks surprised.", poster: "A poster: a ladder diagram, rung by rung. Somebody has been studying.", carving: "Carved timber: lozenges and zigzags, the old Nias patterns.",
-    net: "A fishing net with orange floats.", nyiru: "A nyiru, a woven winnowing tray.", sign: "A painted sign.", flag: "Merah putih, red and white.", stained: "Coloured glass: the light comes through like a fruit stall.",
+    net: "A fishing net with orange floats.", nyiru: "A nyiru, a woven winnowing tray.", sign: "A painted sign.", sign3: "A painted sign.", flag: "Merah putih, red and white.", stained: "Coloured glass: the light comes through like a fruit stall.",
     mapposter: "A map of Nias.", toolwall: "Tools on a pegboard.", kite: "A kite on the wall.", window: "The view outside.", hosereel: "A hose, coiled neatly. Unlike mine.",
     frames: "Honeycomb frames.", honey: "Jars of honey.", scale: "A weighing scale.", thresher: "A pedal rice thresher.", lesung: "A rice mortar and pestle.", rods: "Fishing rods.",
     motorbike: "A motorbike.", counter: "The shop counter.", goods: "Shelves of goods.", rack: "A rail of clothes.", stall: "A market stall.", workbench: "A workbench.",
