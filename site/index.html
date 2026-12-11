@@ -8,6 +8,7 @@
 <meta name="theme-color" content="#1c2140">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="img/icon-192.png">
+<link rel="icon" type="image/png" sizes="40x40" href="img/logo.png">
 <link rel="apple-touch-icon" href="img/icon-180.png">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -47,7 +48,7 @@
   /* HUD */
   .hud { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; }
   .hud .grp, .grp { display: flex; align-items: center; gap: 4px; }
-  .logo { width: 28px; height: 28px; image-rendering: pixelated; }
+  .logo { width: 40px; height: 40px; image-rendering: pixelated; }
   .clock { font-size: 24px; font-weight: 700; letter-spacing: 1px; color: var(--gold); text-shadow: 2px 2px 0 var(--edge); }
   .chip { background: var(--win2); padding: 3px 8px; box-shadow: inset 0 0 0 2px var(--edge); font-size: 14px; display: inline-flex; gap: 6px; align-items: center; }
   .chip img { width: 16px; height: 16px; image-rendering: pixelated; }
@@ -457,7 +458,7 @@
 
   <header class="top">
     <div class="hud">
-      <canvas class="logo" id="logo" width="16" height="16" aria-hidden="true"></canvas>
+      <img class="logo" id="logo" src="img/logo.png" width="40" height="40" alt="" aria-hidden="true">
       <span class="clock" id="clock">--:--</span>
       <span class="chip" id="day">DAY 1</span>
       <span class="chip" title="Coins"><img id="ico-coin" alt="">&nbsp;<b id="coins">0</b></span>

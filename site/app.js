@@ -1699,12 +1699,7 @@ function drawInto(canvas, fn) {     // reuse the farm sprites on a small canvas
 function cropIcon(canvas, crop) {
   drawInto(canvas, () => { R(0, 0, 16, 16, "#5b3b26"); plantSprite(8, 8, {crop, maturity: 100, health: 100, stage: "ripe"}, 3); });
 }
-function drawLogo() {
-  drawInto($("logo"), () => {
-    R(0, 0, 16, 16, "#0f1222"); R(1, 5, 14, 10, "#d7dde2"); R(2, 6, 12, 8, "#36414a");
-    R(3, 3, 10, 2, "#d7dde2"); R(5, 1, 6, 2, "#d7dde2");
-    R(3, 11, 10, 2, "#5b3b26"); R(5, 8, 3, 3, "#6cc37a"); R(9, 8, 3, 3, "#3e8f3a"); R(6, 9, 1, 1, "#e0574b");
-  });
+function drawLogo() {     // the game's mark is the GelasTinta farmer, img/logo.png (also the app icons)
 }
 
 // ---------------------------------------------------------------- the farmer guide (GelasTinta character pack)
