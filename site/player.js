@@ -6,6 +6,7 @@
   const P = {x: 0, y: 0, dir: "down", dist: 0, moving: false, run: false, path: null, pathRun: false, goal: null,
              act: null, free: false, stuck: 0, saved: "", ready: false, steps: 0, fade: 0};
   const keys = new Set(), stick = {x: 0, y: 0, on: false};
+  let floating = null;
   const cards = [], hearts = [], drops = [];
   const touch = matchMedia("(pointer: coarse)").matches;
   const REACH = 10, WALK = 54, RUN = 94;
@@ -203,6 +204,7 @@
   // ------------------------------------------------------------------ what is in the way
   const CELL = 4;
   const village = () => scene === "village";
+  const indoor = () => scene.startsWith("in:");
   let GW = Math.ceil(WORLD_W / CELL), GHT = Math.ceil(WORLD_H / CELL);
   let rects = [], grid = new Uint8Array(GW * GHT), solidKey = "";
   function houseBox(L) {                 // the farmhouse footprint for level L, in the home plot
@@ -250,6 +252,13 @@
   }
   function rebuild() {
     const f = S.farm;
+    if (indoor()) {                      // a room: its walls and its furniture
+      const key = "in:" + Interior.key();
+      if (solidKey === key) return;
+      solidKey = key; rects = Interior.solids(); GW = Math.ceil(Interior.W() / CELL); GHT = Math.ceil(Interior.H() / CELL); grid = new Uint8Array(GW * GHT);
+      stamp();
+      return;
+    }
     if (village()) {                     // the village: its land, rivers and forest, plus its buildings
       if (solidKey === "village") return;
       solidKey = "village"; rects = Village.solids(); GW = Village.W / CELL; GHT = Village.H / CELL; grid = new Uint8Array(GW * GHT);
@@ -404,6 +413,7 @@
   function things() {
     if (thingCache && now() - thingT < 120) return thingCache;
     if (village()) { thingCache = Village.things(); thingT = now(); return thingCache; }
+    if (indoor()) { thingCache = Interior.things(); thingT = now(); return thingCache; }
     const out = [], f = S.farm, add = (key, r, o) => out.push({key, r, ...o});
     S.houses.forEach((hs, i) => {
       if (animOf("house", i)) return;
@@ -449,7 +459,7 @@
     }
     // the homestead
     const [hx, hy] = plotXY("home"), m = S.clock_min, late = m >= 18 * 60 || m < 5 * 60, H = (x, y, w, h) => [hx + x, hy + y, w, h];
-    add("door", H(196, doorY(f.level) - 2, 16, 6), late ? {verb: "Sleep till morning", run: sleep} : {verb: "Open the farm book", run: () => openPop("farm")});
+    add("door", H(196, doorY(f.level) - 2, 16, 6), {verb: late ? "Go inside (time for bed)" : "Go inside", run: () => travel("in:home")});
     add("market", H(10, 88, 64, 58), {verb: "Market stall", run: () => openPop("market")});
     if (f.shroom && (f.shroom.built || f.level >= META.shroom_build.level))
       add("shroom", H(10, 6, 64, 46), {verb: f.shroom.built ? (f.shroom.ready ? "Pick the mushrooms" : "Mushroom house") : "Build a mushroom house", pose: "use", ms: 300, run: () => openPop("shroom")});
@@ -507,7 +517,8 @@
       add(`land:${pid}`, [ox + PW / 2 - 40, oy + PH / 2 - 16, 80, 26], {verb: `Land for sale: ${num(Pl.cost)}`, run: () => openPop("land", 0, pid)});
     }
     if (NPC.who) add("npc", [NPC.x - 7, NPC.y - 26, 14, 28], {verb: `Talk to ${npcName(NPC.who)}`, run: () => talkTo(NPC.who)});
-    add("sign:village", [EXIT[0] - 12, EXIT[1] - 34, 24, 22], {verb: "Walk to the village", run: () => travel("village")});
+    add("sign:village", [EXIT[0] - 4, EXIT[1] - 46, 28, 24], {verb: "Walk to the village", run: () => travel("village")});
+    add("sign:city", [CITY[0] - 34, EXIT[1] - 46, 40, 24], {verb: "Read the signpost", run: () => toast(CITY_SAY)});
     thingCache = out; thingT = now();
     return out;
   }
@@ -574,6 +585,7 @@
     if (!S || !META) return;
     if (!P.ready) init();
     rebuild();
+    if (P.act && P.act.back && now() >= P.act.until) { [P.x, P.y] = P.act.back; P.act.back = null; P.dir = "down"; }   // stand up again
     const dt = frameDt, busy = P.act && now() < P.act.until;
     let vx = (keys.has("right") ? 1 : 0) - (keys.has("left") ? 1 : 0), vy = (keys.has("down") ? 1 : 0) - (keys.has("up") ? 1 : 0);
     if (stick.on) { vx += stick.x; vy += stick.y; }
@@ -584,6 +596,7 @@
       P.path = null; P.goal = null; P.free = false;
       const sp = (P.run || (stick.on && len > 0.92) ? RUN : WALK) * dt / Math.max(1, len);
       step(vx * sp, vy * sp);
+    } else if (P.path && !P.path.length) { P.path = null; arrive();     // a path that was empty from the start (already standing at the goal)
     } else if (P.path) {
       const sp = (P.pathRun || P.run ? RUN : WALK) * dt, wp = P.path[0], dx = wp[0] - P.x, dy = wp[1] - P.y, d = Math.hypot(dx, dy);
       if (d < 1.2) { P.path.shift(); if (!P.path.length) { P.path = null; arrive(); } }
@@ -592,7 +605,9 @@
       } else P.stuck = 0;
     }
     if (P.moving && Math.floor(P.dist / 9) !== P.steps) { P.steps = Math.floor(P.dist / 9); sfx2.step(); }
-    if (!P.trip && P.moving && (village() ? Village.exitAt(P.x, P.y) : P.x > WORLD_W - 10 && Math.abs(P.y - EXIT[1]) < 14)) travel(village() ? "farm" : "village");
+    if (!P.trip && P.moving && indoor()) { if (Interior.exitAt(P.x, P.y) && P.dir === "down") { const [sc, at] = Interior.exitTo(); travel(sc, at); } }
+    else if (!P.trip && P.moving && (village() ? Village.exitAt(P.x, P.y) : P.x < 10 && Math.abs(P.y - EXIT[1]) < 14)) travel(village() ? "farm" : "village");
+    else if (!P.trip && P.moving && scene === "farm" && P.x > WORLD_W - 10 && Math.abs(P.y - CITY[1]) < 14) { P.x = WORLD_W - 22; P.path = null; P.goal = null; keys.clear(); toast(CITY_SAY); }
     if (!P.free) {                       // the camera keeps him in the middle of the farm you can see
       const r = cv.getBoundingClientRect(), k = r.height ? VH / r.height : 1;
       const top = ($("app").querySelector(".top").offsetHeight || 0) * k, bot = ($("app").querySelector(".bottom").offsetHeight || 0) * k;
@@ -605,7 +620,7 @@
       if (s !== P.saved) { P.saved = s; store.set("gh1-player", s); }
     }
     const th = busy ? null : target(), label = th ? th.verb : "";
-    if (touch && $("actBtn").dataset.v !== label) { $("actBtn").dataset.v = label; $("actBtn").textContent = label || "·"; $("actBtn").disabled = !th; }
+    if (touch && $("actBtn").dataset.v !== label) { $("actBtn").dataset.v = label; $("actLbl").textContent = label; $("actLbl").hidden = !label; $("actBtn").disabled = !th; }
   }
   function spawn() { const [hx, hy] = plotXY("home"); P.x = hx + 204; P.y = hy + doorY(S.farm.level) + 14; P.dir = "down"; }
   function init() {
@@ -614,7 +629,7 @@
     let s = null;
     try { s = JSON.parse(store.get("gh1-player")); } catch { s = null; }
     if (Array.isArray(s) && Number.isFinite(s[0]) && Number.isFinite(s[1])) {
-      if (s[3] === "village") { scene = "village"; rebuild(); }
+      if (s[3] === "village" || (typeof s[3] === "string" && s[3].startsWith("in:") && (s[3] === "in:home" || Village.B[s[3].slice(3)]))) { scene = s[3]; rebuild(); fit(); Interior.sync(); }
       [P.x, P.y] = s; P.dir = FACE[s[2]] ? s[2] : "down";
     } else spawn();
     if (hit(P.x, P.y)) unstick();
@@ -625,20 +640,27 @@
                   : "That's me on the farm! Walk with WASD or the arrow keys (hold Shift to run), or click where you want me to go. Press E or Space to use what's in front of me. Clicking a thing walks me over and uses it.", "wave_hat");
     }
   }
-  function sleep() {
-    P.fade = now(); sfx2.yawn();
-    setTimeout(() => { send({cmd: "skip_night"}); spawn(); P.dir = "down"; }, 700);
+  function sleep(at) {                  // in your own bed you wake up in the house; anywhere else, at the front door
+    P.fade = now(); sfx2.yawn(); P.path = null; P.goal = null;
+    setTimeout(() => { send({cmd: "skip_night"}); if (at && indoor()) { [P.x, P.y] = at; if (hit(P.x, P.y)) unstick(); } else spawn(); P.dir = "down"; }, 700);
   }
-  // ------------------------------------------------------------------ going out: the farm road east to the village, and back
-  const EXIT = [WORLD_W - 14, ROAD + PH + ROAD / 2];   // the east end of the road between the top and middle rows
+  // ------------------------------------------------------------------ going out: the main road in front of the house, west to the village and east to the city
+  const EXIT = [14, MAIN_Y], CITY = [WORLD_W - 14, MAIN_Y];
+  const CITY_SAY = "Gunungsitoli, 34 km. The city's a long way on foot: the bus from Lotu goes there, and the buyers' trucks come from there.";
   function travel(to, at) {
     if (P.trip || !S) return;
+    const door = to.startsWith("in:") || indoor();   // through a door: just the iris, no painted splash
     P.trip = now(); P.path = null; P.goal = null; P.act = null; keys.clear();
-    scr().travel(to);                   // the place you're walking into, painted, while the scene changes underneath
+    if (!door) scr().travel(to);        // the place you're walking into, painted, while the scene changes underneath
+    if (door) sfx2.door();
     setTimeout(() => {
+      const from = scene;
       scene = to; solidKey = ""; thingCache = null; rebuild();
-      [P.x, P.y] = at || (to === "village" ? Village.spawn : [EXIT[0] - 6, EXIT[1]]);
-      P.dir = to === "village" ? "left" : at ? "down" : "left";
+      if (to.startsWith("in:")) { [P.x, P.y] = Interior.entry(); P.dir = "up"; }
+      else if (to === "farm" && from === "in:home" && !at) { spawn(); }
+      else [P.x, P.y] = at || (to === "village" ? Village.spawn : [EXIT[0] + 8, EXIT[1]]);
+      if (!to.startsWith("in:")) P.dir = to === "village" && !at ? "left" : at || from.startsWith("in:") ? "down" : "right";
+      fit(); Interior.sync();
       if (hit(P.x, P.y)) unstick();
       P.free = false; cam.x = cam.tx = clampX(P.x - VW / 2); cam.y = cam.ty = clampY(P.y - VH / 2);
       if (to === "village" && !store.get("gh1-village-tip")) {
@@ -670,6 +692,7 @@
     heart: () => { tone({f: 880, type: "triangle", dur: 0.08, vol: 0.05}); tone({f: 1175, type: "triangle", dur: 0.12, vol: 0.05, at: 0.08}); },
     bark: () => { for (let k = 0; k < 2; k++) tone({f: 420, f2: 260, type: "sawtooth", dur: 0.09, vol: 0.08, at: k * 0.18, filter: ["bandpass", 900], q: 2}); },
     yawn: () => tone({f: 330, f2: 180, type: "triangle", dur: 0.8, vol: 0.06, attack: 0.2}),
+    door: () => { tone({f: 220, f2: 170, type: "square", dur: 0.09, vol: 0.04, filter: ["lowpass", 700]}); hiss({dur: 0.12, vol: 0.03, at: 0.08, filter: ["lowpass", 900]}); },
   };
   // ------------------------------------------------------------------ the neighbour who drops by
   const NPC = {who: null, x: 0, y: 0, dir: "down", home: 0, dist: 0, moving: false, tx: 0, next: 0};
@@ -711,7 +734,7 @@
 
   function draw(t, cx, cy) {
     if (!S || !P.ready) return;
-    if (village()) NPC.who = null; else { npcUpdate(frameDt); signpost(cx, cy); }
+    if (scene !== "farm") NPC.who = null; else { npcUpdate(frameDt); signpost(cx, cy); }
     const npcBehind = NPC.who && NPC.y <= P.y;
     if (npcBehind) npcDraw(t, cx, cy);
     const n = now(), busy = P.act && n < P.act.until;
@@ -736,14 +759,18 @@
     }
     if (NPC.who && !npcBehind) npcDraw(t, cx, cy);
   }
-  function signpost(cx, cy) {             // the way to the village, at the farm's east edge
-    const x = EXIT[0] - cx, y = EXIT[1] - 12 - cy;
-    if (x < -30 || x > VW + 30 || y < -30 || y > VH + 30) return;
-    const rx = WORLD_W - cx, ry = EXIT[1] - ROAD / 2 - cy;             // the road runs on out of the farm
-    R(rx, ry, EDGE + 40, ROAD, "#8a7350"); R(rx, ry + 7, EDGE + 40, 1, "#7a6448"); R(rx, ry + ROAD - 8, EDGE + 40, 1, "#7a6448");
-    for (let k = 0; k < EDGE + 40; k += 5) R(rx + k, ry + 3 + (k * 7) % 17, 1, 1, "#a8916a");
-    R(x, y - 14, 2, 14, "#7a5530"); R(x - 11, y - 24, 24, 12, "#a8865a"); R(x - 10, y - 23, 22, 10, "#c9a55a");
-    text("VILLAGE", x - 9, y - 17, "#3a2418", 5); text(">", x + 6, y - 13, "#3a2418", 5);
+  function signpost(cx, cy) {             // green road signs where the main road leaves the farm: Lotu to the west, Gunungsitoli to the east
+    const board = (x, y, lines, arrow) => {
+      if (x < -50 || x > VW + 50 || y < -40 || y > VH + 30) return;
+      const w = Math.max(...lines.map(l => l.length)) * 4 + 12;
+      R(x - 1, y - 14, 2, 16, "#9aa5af"); R(x - 1, y + 1, 2, 1, "#5d6672");
+      const bx = arrow < 0 ? x - 4 : x - w + 4;
+      R(bx, y - 14 - lines.length * 7, w, lines.length * 7 + 4, "#f4f4f0"); R(bx + 1, y - 13 - lines.length * 7, w - 2, lines.length * 7 + 2, "#2a7a4a");
+      lines.forEach((l, i) => text(l, bx + 4 + (arrow < 0 ? 5 : 0), y - 7 - (lines.length - 1 - i) * 7 - 5, "#f4f4f0", 5));
+      text(arrow < 0 ? "<" : ">", arrow < 0 ? bx + 2 : bx + w - 7, y - 12 - (lines.length - 1) * 3.5, "#f4f4f0", 5);
+    };
+    board(EXIT[0] + 6 - cx, EXIT[1] - 14 - cy, ["LOTU", "1 km"], -1);
+    board(CITY[0] - 6 - cx, EXIT[1] - 14 - cy, ["GUNUNGSITOLI", "34 km"], 1);
   }
   function overlay(t, cx, cy) {
     if (!S || !P.ready) return;
@@ -812,17 +839,26 @@
   addEventListener("blur", () => { keys.clear(); P.run = false; });
   {
     const st = $("stick"), knob = st.querySelector("i");
+    let origin = null;                    // the floating stick's centre: wherever the thumb came down
     const move = e => {
-      const r = st.getBoundingClientRect(), dx = e.clientX - (r.left + r.width / 2), dy = e.clientY - (r.top + r.height / 2), m = r.width * 0.36, l = Math.hypot(dx, dy);
+      const r = st.getBoundingClientRect(), cx = origin ? origin.x : r.left + r.width / 2, cy = origin ? origin.y : r.top + r.height / 2;
+      const dx = e.clientX - cx, dy = e.clientY - cy, m = r.width * 0.36, l = Math.hypot(dx, dy);
       const k = l > m ? m / l : 1;
       stick.x = dx * k / m; stick.y = dy * k / m;
       knob.style.transform = `translate(${dx * k}px, ${dy * k}px)`;
+      st.classList.toggle("run", l > m * 0.92);
     };
+    const buzz = ms => { try { navigator.vibrate && navigator.vibrate(ms); } catch (e) {} };
     st.addEventListener("pointerdown", e => { st.setPointerCapture(e.pointerId); stick.on = true; P.free = false; move(e); });
     st.addEventListener("pointermove", e => { if (stick.on) move(e); });
-    const end = () => { stick.on = false; stick.x = stick.y = 0; knob.style.transform = ""; };
+    const end = () => { stick.on = false; stick.x = stick.y = 0; knob.style.transform = ""; st.classList.remove("run"); };
     st.addEventListener("pointerup", end); st.addEventListener("pointercancel", end);
-    $("actBtn").addEventListener("click", () => use(target()));
+    floating = {                         // a thumb on the left of the farm: the stick comes to it (app.js decides when)
+      begin(x, y) { origin = {x, y}; st.classList.add("float"); st.style.left = x - st.offsetWidth / 2 + "px"; st.style.top = y - st.offsetHeight / 2 + "px"; stick.on = true; P.free = false; P.path = null; P.goal = null; buzz(8); },
+      move(e) { if (origin) move(e); },
+      end() { origin = null; end(); st.classList.remove("float"); st.style.left = st.style.top = ""; },
+    };
+    $("actBtn").addEventListener("click", () => { buzz(12); use(target()); });
     $("pad").hidden = !touch;
     const foot = () => document.documentElement.style.setProperty("--foot", $("app").querySelector(".bottom").offsetHeight + "px");
     new ResizeObserver(foot).observe($("app").querySelector(".bottom")); foot();
@@ -831,8 +867,9 @@
   }
   function tap(w) {                      // a click or tap on the farm: walk there, and use what was tapped
     if (!S || !P.ready) return;
+    if (Interior.decorating()) { Interior.tapDecor(w); return; }
     let th = things().filter(x => rd(x.r, w.x, w.y) < 3).sort((a, b) => rd(a.r, w.x, w.y) - rd(b.r, w.x, w.y) || a.r[2] * a.r[3] - b.r[2] * b.r[3])[0];
-    if (!th && !village()) {
+    if (!th && scene === "farm") {
       const s = spotAt(w), key = s && {bed: `bed:${s.h}:${s.z}`, feed: `tank:${s.h}`, water: `pump:${s.h}`, plc: `cab:${s.h}`, climate: `thermo:${s.h}`,
                                        market: "market", merchant: "merchant", order: "order", farm: "door", lot: `lot:${s.h}`, land: `land:${s.z}`, pen: `pen:${s.z}`}[s.type];
       th = key && things().find(x => x.key === key);
@@ -910,7 +947,12 @@
   const camPlot0 = camPlot;                // "go and look" buttons and events let the camera leave him until he moves
   camPlot = (id, nowFlag) => { P.free = true; camPlot0(id, nowFlag); };
   window.Farmer = {
-    update, draw, overlay, tap, portrait, travel, sprite, outfit: id => OUTFITS[id],
+    update, draw, overlay, tap, portrait, travel, sprite, outfit: id => OUTFITS[id], stick: () => touch && !Interior.decorating() && floating,
+    sleep, act(pose, ms, tool = "", at = null) {          // a pose for a moment; at: sit there, then stand back up where he was
+      P.path = null; P.goal = null;
+      P.act = {pose, tool, until: now() + ms, t0: now(), back: at ? [P.x, P.y] : null};
+      if (at) { [P.x, P.y] = at; P.dir = "down"; }
+    },
     talk: talkTo, pos: () => ({x: P.x, y: P.y}),
     hop: () => { P.hop = now(); }, heart: () => heart(P.x, P.y - 34),
     look: () => { P.free = true; },

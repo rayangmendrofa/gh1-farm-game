@@ -7,7 +7,7 @@ const Screens = (() => {
     "Crops in their season grow faster. The calendar shows which.",
     "An alarm is the PLC shouting early. Read it before you silence it.",
     "Neem oil sends the bugs packing. A scarecrow keeps the birds off.",
-    "Walk east along the farm road to reach Lotu village.",
+    "Walk west along the main road in front of your house to reach Lotu village.",
     "Bring the neighbours presents: at 3, 5 and 8 hearts they build for the farm.",
     "Mist the mushroom house and keep it clean, or green mould moves in.",
     "The moon button skips to morning when you're done for the day.",

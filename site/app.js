@@ -197,6 +197,7 @@ function background() {                // roads, grass, the forest ring and the 
       const x = -BGP + hash(i + 1201) * W, y = -BGP + hash(i + 1202) * H;
       if (x > -14 && x < WORLD_W + 14 && y > -14 && y < WORLD_H + 14) continue;
       if (x < -BGP + 20 || y < -BGP + 20 || x > W - BGP - 20 || y > H - BGP - 20) continue;   // none cut by the canvas edge, where the tiled forest carries on
+      if (Math.abs(y - MAIN_Y) < 26) continue;                                                // nor on the main road
       wood.push([x, y, 9 + hash(i + 1203) * 8, treeKind(i + 400)]);
     }
     for (const [x, y, r, v] of wood.sort((p, q) => p[1] - q[1])) treeSprite(x, y, r, v);
@@ -217,13 +218,15 @@ function background() {                // roads, grass, the forest ring and the 
       for (let y = 0; y < WORLD_H; y += 3) { R(rx - 1 + (hash(y + k) > 0.5 ? 1 : 0), y, 1, 2, green()[1]); R(rx + ROAD - (hash(y + k + 5) > 0.5 ? 1 : 0), y, 1, 2, green()[1]); }
     }
     const edge = [];                                                 // the forest's edge: crowns lean over the verge, bushes and ferns at their feet
-    for (let i = 0; i < 230; i++) { const [x, y] = edgeAt(i + 90, 8 + hash(i + 51) * 14); edge.push([x, y, 9 + hash(i + 52) * 7, treeKind(i + 90)]); }
+    for (let i = 0; i < 230; i++) { const [x, y] = edgeAt(i + 90, 8 + hash(i + 51) * 14); if ((x < 0 || x > WORLD_W) && Math.abs(y - MAIN_Y) < 26) continue; edge.push([x, y, 9 + hash(i + 52) * 7, treeKind(i + 90)]); }
     for (const [x, y, r, v] of edge.sort((p, q) => p[1] - q[1])) treeSprite(x, y, r, v);
     for (let i = 0; i < 160; i++) {
       const [x, y] = edgeAt(i + 1500, 1 + hash(i + 1501) * 5), w = 2 + Math.round(hash(i + 1502) * 2);
+      if ((x < 0 || x > WORLD_W) && Math.abs(y - MAIN_Y) < 18) continue;
       if (i % 3) { disc(x, y, w, "#2a5226"); disc(x - 1, y - 1, w - 1, "#3f7a36"); R(x - w + 1, y - w + 1, 2, 1, "#6aa850"); }                     // a bush
       else for (let k = -2; k <= 2; k++) R(x + k * 2, y - Math.abs(k) + 1, 1, 3 - Math.abs(k), k % 2 ? "#4a8a3e" : "#6aa850");                  // a fern
     }
+    mainRoad(-BGP, WORLD_W + BGP);
     for (const pid of Object.keys(META.plots)) {
       const [ox, oy] = plotXY(pid), own = S.farm.land.includes(pid);
       g.save(); g.translate(ox, oy);
@@ -248,6 +251,47 @@ function ground(t, cx, cy) {
   const bgc = background();
   blitMirrored(bgc, cx + BGP, cy + BGP, () => {                    // past the cached ground the forest tile simply carries on, lined up with it
     g.save(); g.translate(-Math.round(cx), -Math.round(cy)); g.fillStyle = pat(textures().forest); g.fillRect(Math.round(cx), Math.round(cy), VW, VH); g.restore(); });
+}
+// the main road: the lane in front of the house, tarmac, west to Lotu and east to Gunungsitoli
+const MAIN_Y = 2 * (PH + ROAD) + ROAD / 2;          // the lane between the middle and bottom rows
+function mainRoad(x0, x1) {
+  const y = MAIN_Y, w = x1 - x0;
+  R(x0, y - 12, w, 24, "#b8a878"); R(x0, y - 11, w, 22, "#8a8a80"); R(x0, y - 10, w, 20, "#3a3d42"); R(x0, y - 9, w, 18, "#5d6064");
+  R(x0, y - 8, w, 1, "#d8d4c4"); R(x0, y + 7, w, 1, "#d8d4c4");                                   // white edge lines
+  for (let x = x0; x < x1; x += 2) { const h = hash(x * 0.37); R(x, y - 6 + Math.floor(h * 12), 1, 1, h > 0.5 ? "#666a6e" : "#54575b"); if (hash(x * 1.7) > 0.985) { g.globalAlpha = 0.5; disc(x, y + (hash(x) - 0.5) * 8, 3, "#4a4d52"); g.globalAlpha = 1; } }
+  for (let x = Math.ceil(x0 / 20) * 20; x < x1; x += 20) R(x, y - 1, 10, 2, "#e8e4d0");          // centre dashes
+  for (let k = 0; k < 4; k++) { const rx = k * (PW + ROAD); if (rx + ROAD > x0 && rx < x1) { R(rx, y - 12, ROAD, 3, "#8a7350"); R(rx, y + 9, ROAD, 3, "#8a7350"); } }   // where the farm lanes meet it
+}
+// passing traffic on the main road: motorbikes, an angkot, a pickup with bananas; they keep left, so eastbound on the north lane
+const TRAFFIC = [{p: 23, o: 0, v: 70, d: 1, k: "bike"}, {p: 31, o: 9, v: 60, d: -1, k: "bike2"}, {p: 47, o: 20, v: 45, d: -1, k: "angkot"}, {p: 61, o: 37, v: 40, d: 1, k: "pickup"}];
+function traffic(t, cx, cy) {
+  const m = S.clock_min; if (m < 5 * 60 + 30 || m > 21 * 60 + 30) return;
+  const s = t / 1000, span = WORLD_W + 2 * EDGE + 120;
+  for (const c of TRAFFIC) {
+    const q = ((s + c.o) % c.p) * c.v; if (q > span) continue;
+    const x = c.d > 0 ? -EDGE - 60 + q : WORLD_W + EDGE + 60 - q, y = MAIN_Y + (c.d > 0 ? -4 : 6), X = Math.round(x - cx), Y = Math.round(y - cy);
+    if (X < -40 || X > VW + 40 || Y < -30 || Y > VH + 30) continue;
+    g.save(); g.translate(X, Y); if (c.d < 0) g.scale(-1, 1);
+    g.globalAlpha = 0.25; R(-12, 0, 24, 2, "#000000"); g.globalAlpha = 1;
+    const bob = Math.floor(t / 90) % 2;
+    if (c.k.startsWith("bike")) {
+      const col = c.k === "bike" ? "#c8302a" : "#2a5aa8";
+      disc(-6, -2, 3, "#1d232a"); disc(6, -2, 3, "#1d232a"); R(-6, -3, 1, 1, "#9aa5af"); R(6, -3, 1, 1, "#9aa5af");
+      R(-5, -7, 12, 4, col); R(4, -9, 4, 3, col); R(7, -10, 2, 2, "#f2e6a0"); R(-7, -6, 3, 2, "#3a3d42");
+      R(-3, -14 - bob, 5, 7, c.k === "bike" ? "#3a78b8" : "#e8963c"); R(-2, -19 - bob, 5, 5, "#e8e4d8"); R(0, -18 - bob, 3, 2, "#1d232a");   // rider and helmet
+      R(1, -12 - bob, 5, 2, "#c89a6a");
+      if (c.k === "bike2") { R(-8, -16 - bob, 4, 6, "#c8403a"); R(-8, -20 - bob, 4, 4, "#1d232a"); }                             // a passenger
+    } else if (c.k === "angkot") {
+      disc(-9, -2, 3, "#1d232a"); disc(9, -2, 3, "#1d232a");
+      R(-14, -16, 28, 13, "#2f9a8a"); R(-14, -16, 28, 2, "#4fc8b8"); R(-12, -13, 7, 5, "#a8d4f0"); R(-3, -13, 7, 5, "#a8d4f0"); R(6, -13, 6, 5, "#a8d4f0");
+      R(-14, -6, 28, 1, "#f2c14e"); R(12, -8, 2, 2, "#f2e6a0"); R(-14, -18, 10, 2, "#c9c6b8");
+    } else {
+      disc(-8, -2, 3, "#1d232a"); disc(8, -2, 3, "#1d232a");
+      R(2, -15, 12, 12, "#e8e4d8"); R(6, -13, 7, 5, "#a8d4f0"); R(-14, -9, 16, 6, "#d8d4c8"); R(-14, -9, 16, 1, "#f4f1e8"); R(13, -6, 1, 2, "#f2e6a0");
+      for (let k = 0; k < 5; k++) { R(-13 + k * 3, -13, 3, 4, k % 2 ? "#f2c14e" : "#c8b83a"); R(-12 + k * 3, -14, 1, 1, "#5aa84a"); }   // a load of bananas
+    }
+    g.restore();
+  }
 }
 function blitMirrored(c, sx, sy, beyond) {   // draw a cached map from (sx, sy); past its edges it carries on (as its mirror image, or as beyond() paints it), so a big window never finds a border
   sx = Math.round(sx); sy = Math.round(sy);
@@ -638,72 +682,196 @@ const PEN_RECT = {coop: ["coop", 8, 10, 148, 188], pigs: ["coop", 164, 10, 148, 
                   pasture: ["pasture", 8, 10, 304, 188], pond: ["pond", 8, 10, 304, 188], orchard: ["orchard", 8, 10, 304, 188]};
 const RANCH_PARTS = ["lumber", "grain", "hay", "pellets", "vet_kit", "fertilizer"];
 const penCenter = pid => { const [pl, x, y, w, h] = PEN_RECT[pid], [ox, oy] = plotXY(pl); return [ox + x + w / 2, oy + y + h / 2]; };
-const SPRITE = {};
-for (const n of ["hen", "cow", "sheep", "pig"]) { const im = new Image(); im.onload = () => { im.ok = true; }; im.src = `img/sprites/${n}.png`; SPRITE[n] = im; }
-const DARK = {};
-function darkSprite(n) {               // a dimmed copy of an animal for sleeping
-  const im = SPRITE[n];
-  if (!DARK[n] && im.ok) DARK[n] = paintOn(canvas2(im.width, im.height), () => {
-    g.drawImage(im, 0, 0); g.globalCompositeOperation = "source-atop"; g.globalAlpha = 0.35; R(0, 0, im.width, im.height, "#101830");
-  });
-  return DARK[n];
+// ---------------------------------------------------------------- farm animals, drawn from parts so they can step, graze, lie down, blink and swish
+const DIMC = "#101830";
+const BEAST = {
+  cow: [{b: "#b8743a", l: "#d08a4a", d: "#8a5228", rump: "#f1ecd8", sock: "#f1ecd8", head: "#a8662e", muz: "#3a2a20", horn: "#e8dcc0", ear: "#a8662e"},   // Bali cattle: red-brown, white rump and socks
+        {b: "#f4f1e8", l: "#ffffff", d: "#c8c4b8", spot: "#26282c", head: "#26282c", muz: "#e8a8a0", horn: "#d8ccb0", ear: "#26282c"},                         // black and white
+        {b: "#f4f1e8", l: "#ffffff", d: "#c8c4b8", spot: "#a8622e", head: "#a8622e", muz: "#e8a8a0", horn: "#d8ccb0", ear: "#a8622e"}],                        // brown and white
+  pig: [{b: "#3a3438", l: "#5a5258", d: "#26222a", snout: "#5a4a50", ear: "#2a2428"},                                                                           // the black pigs of Nias
+        {b: "#f2b0a8", l: "#ffd0c8", d: "#d08880", snout: "#e89890", ear: "#e09088"},
+        {b: "#f2b0a8", l: "#ffd0c8", d: "#d08880", snout: "#e89890", ear: "#3a3438", spot: "#3a3438"}],
+  sheep: [{w: "#f1ecdf", l: "#ffffff", d: "#c8c2b0", face: "#e8d8c0", leg: "#3a3438", eye: "#14141a"},
+          {w: "#f1ecdf", l: "#ffffff", d: "#c8c2b0", face: "#2a2628", leg: "#2a2628", eye: "#e8d8a0"},
+          {w: "#e0d0b0", l: "#f0e4c8", d: "#b8a888", face: "#c8a888", leg: "#5a4a40", eye: "#14141a"}],
+  hen: [{b: "#b8642e", l: "#d88a4a", d: "#8a4420", tail: "#3a2a20"},                                                                                           // ayam kampung
+        {b: "#f6f2ea", l: "#ffffff", d: "#d0c8b8", tail: "#e8e0d0"},
+        {b: "#2a2a30", l: "#4a4a58", d: "#1a1a20", tail: "#1e3a34", neck: "#d8a040"}],
+  rooster: [{b: "#c85a28", l: "#e8963c", d: "#8a3a1a", tail: "#1e4a3a", tail2: "#2a6a8a", neck: "#f2b04a"}],
+};
+const PAL = {};
+function palOf(kind, v, dim) {
+  const key = kind + v + dim;
+  if (!PAL[key]) { const src = BEAST[kind][v % BEAST[kind].length], out = {eye: "#14141a"}; for (const [k, c] of Object.entries({eye: "#14141a", ...src})) out[k] = dim ? mix(c, DIMC, 0.4) : c; PAL[key] = out; }
+  return PAL[key];
 }
-function pose(n, x, y, dir, {sy = 1, dy = 0, dark = false} = {}) {   // draw an animal squashed or lowered: eating, resting, asleep
-  const im = (dark && darkSprite(n)) || SPRITE[n];
-  g.globalAlpha = 0.3; R(x - im.width * 0.35, y - 2, im.width * 0.7, 3, "#0b1a10"); g.globalAlpha = 1;
-  if (!im || !SPRITE[n].ok) { R(x - 4, y - 6, 8, 6, "#f1ecd8"); return; }
-  g.save(); g.translate(Math.round(x), Math.round(y + dy)); if (dir < 0) g.scale(-1, 1); g.scale(1, sy);
-  g.drawImage(im, -Math.round(im.width / 2), -im.height); g.restore();
+function ell(cx, cy, rx, ry, c, clip) {      // a pixel ellipse, row by row; clip [cx, cy, rx, ry] keeps it inside another one
+  for (let y = -Math.ceil(ry); y <= Math.ceil(ry); y++) {
+    const q = 1 - (y / (ry + 0.5)) ** 2; if (q <= 0) continue;
+    let a = cx - rx * Math.sqrt(q), b = cx + rx * Math.sqrt(q);
+    if (clip) { const [px, py, prx, pry] = clip, qq = 1 - ((cy + y - py) / (pry + 0.5)) ** 2; if (qq <= 0) continue; a = Math.max(a, px - prx * Math.sqrt(qq)); b = Math.min(b, px + prx * Math.sqrt(qq)); }
+    const A = Math.round(a), Bx = Math.round(b); if (Bx > A) R(A, Math.round(cy + y), Bx - A, 1, c);
+  }
 }
-const SPEED = {hen: 22, pig: 9, cow: 7, sheep: 9};
+function legAt(x, y, len, sw, c, foot, w = 2) {   // a leg from the body to the ground, its foot swung forward or back
+  for (let j = 0; j < len; j++) R(x + sw * j / Math.max(1, len - 1), y + j, w, 1, j === len - 1 && foot ? foot : c);
+}
+const COW_SPOTS = [[[-7, -2, 4, 3], [4, -3, 4, 2.5], [-1, 3, 3, 2]], [[-9, 1, 3, 4], [2, -4, 5, 2.5], [8, 2, 2.5, 2]], [[-3, -3, 6, 3], [7, 0, 3, 3]]];
+const DRAW = {
+  cow(P, s, a) {
+    const by = Math.round(-17 + s.lie * 7 - s.bob), B = [0, by, 15, 7], sA = Math.sin(s.ph) * 3 * s.mv, folded = s.lie > 0.6, len = Math.round(-by - 5);
+    const leg = (x, sw, far) => folded ? R(x - 1, by + 4, 5, 2, P.d) : legAt(x, by + 5, len, sw, far ? P.d : P.sock || P.b, "#2a2420");
+    leg(-8, sA, 1); leg(9, -sA, 1);
+    for (let j = 0; j < (folded ? 6 : 10); j++) R(-15 - j * 0.15 + Math.sin(s.tail + j * 0.45) * j * 0.22 * s.swish, by - 4 + j, 1, 1, j > 7 ? "#3a2a20" : P.d);
+    ell(0, by, 15, 7, P.b); ell(-1, by - 4, 12, 2.2, P.l, B); ell(0, by + 6, 13, 2, P.d, B);
+    if (P.rump) ell(-12, by + 1, 4, 5, P.rump, B);
+    if (P.spot) for (const [x, y, rx, ry] of COW_SPOTS[s.i % 3]) ell(x, by + y, rx, ry, P.spot, B);
+    if (!folded) { ell(-4, by + 7, 2.5, 1.5, "#e8a8a0"); R(-5, by + 8, 1, 1, "#d08880"); R(-3, by + 8, 1, 1, "#d08880"); }
+    const hd = s.head, hx = 17 + hd * 3 + s.nod, hy = Math.round((by - 6) * (1 - hd) - 5 * hd);
+    ell((12 + hx) / 2, (by - 2 + hy) / 2, 4.5, 4.5, P.b);
+    ell(hx, hy, 4.5, 4, P.head); ell(hx - 1, hy - 2, 3, 1.2, mix(P.head, "#ffffff", 0.15));
+    ell(hx + 4, hy + 2 + s.chew, 2.5, 2, P.muz); R(hx + 6, hy + 1 + s.chew, 1, 1, mix(P.muz, "#000000", 0.4));
+    if (s.blink) R(hx + 1, hy - 1, 2, 1, mix(P.head, "#000000", 0.4)); else { R(hx + 1, hy - 2, 1, 2, P.eye); R(hx + 2, hy - 2, 1, 1, "#ffffff"); }
+    R(hx - 5, hy - 3 - s.ear, 3, 2, P.ear); R(hx - 6, hy - 3 - s.ear * 2, 1, 1, P.ear);
+    R(hx - 1, hy - 6, 1, 2, P.horn); R(hx + 1, hy - 6, 1, 2, P.horn); R(hx - 1, hy - 7, 1, 1, "#ffffff");
+    leg(-12, -sA, 0); leg(6, sA, 0);
+  },
+  pig(P, s, a) {
+    const by = Math.round(-11 + s.lie * 5 - s.bob), B = [0, by, 14, 7], sA = Math.sin(s.ph) * 2 * s.mv, folded = s.lie > 0.6, len = Math.round(-by - 5);
+    const leg = (x, sw, far) => folded ? R(x - 1, by + 4, 4, 2, P.d) : legAt(x, by + 5, len, sw, far ? P.d : P.b, "#2a2024");
+    leg(-7, sA, 1); leg(8, -sA, 1);
+    const w = Math.sin(s.tail) * 1.2;                                     // a curly tail, wagging
+    for (const [x, y] of [[0, 0], [-1, -1], [-2, -1], [-3, 0], [-3, 1], [-2, 2]]) R(-14 + x + w * (y + 1) * 0.3, by - 3 + y, 1, 1, P.d);
+    ell(0, by, 14, 7, P.b); ell(-1, by - 4, 11, 2, P.l, B); ell(0, by + 5, 12, 2, P.d, B);
+    if (P.spot) { ell(-4, by - 1, 5, 4, P.spot, B); ell(7, by + 1, 3, 3, P.spot, B); }
+    if (s.mud > 0) { g.globalAlpha = Math.min(1, s.mud) * 0.9; ell(0, by + 4, 14, 3.5, "#5b4026", B); for (let k = 0; k < 6; k++) ell(-10 + k * 4, by + 1 + (k % 2), 1.5, 1.5, "#6b4a2e", B); g.globalAlpha = 1; }
+    const hd = s.head, hx = 14 + hd * 2 + s.nod, hy = Math.round((by - 1) * (1 - hd) - 4 * hd);
+    ell(hx, hy, 6.5, 5.5, P.b); ell(hx - 1, hy - 3, 4, 1.2, P.l); ell(hx + 1, hy + 4, 4, 1.5, P.d, [hx, hy, 6.5, 5.5]);
+    const sn = hd > 0.6 ? Math.round(Math.sin(s.t / 70) * 0.8) : 0;      // rooting: the snout digs
+    R(hx + 5, hy - 1 + sn, 3, 4, P.snout); R(hx + 7, hy + sn, 1, 1, P.d); R(hx + 7, hy + 2 + sn, 1, 1, P.d); R(hx + 5, hy + 3 + sn, 2, 1, P.d);
+    if (s.blink) R(hx + 1, hy - 2, 2, 1, P.d); else R(hx + 2, hy - 2, 1, 1, P.eye);
+    R(hx - 2, hy - 5 - s.ear, 4, 2, P.ear); R(hx, hy - 3 - s.ear, 3, 1, P.ear); R(hx + 2, hy - 2 - s.ear, 1, 1, P.ear);
+    leg(-10, -sA, 0); leg(5, sA, 0);
+    if (s.mud > 0.3 && !folded) { g.globalAlpha = 0.8; R(-11, -2, 3, 1, "#5b4026"); R(4, -2, 3, 1, "#5b4026"); g.globalAlpha = 1; }
+  },
+  sheep(P, s, a) {
+    const by = Math.round(-12 + s.lie * 5 - s.bob), sA = Math.sin(s.ph) * 2.5 * s.mv, folded = s.lie > 0.6, len = Math.round(-by - 5);
+    const leg = (x, sw, far) => folded ? R(x, by + 5, 2, 2, P.leg) : legAt(x, by + 5, len, sw, far ? mix(P.leg, "#000000", 0.3) : P.leg, "#14141a");
+    leg(-6, sA, 1); leg(7, -sA, 1);
+    ell(-12, by - 1 + Math.sin(s.tail) * 0.8, 2, 2, P.d);
+    const fluff = 1 + s.wool * 0.15, B = [0, by, 12.5 * fluff, 7.5 * fluff];
+    ell(0, by, 12 * fluff, 7 * fluff, P.w);
+    for (let k = 0; k < 14; k++) { const q = k / 14 * Math.PI * 2; ell(Math.cos(q) * 11 * fluff, by + Math.sin(q) * 6 * fluff, 2.5, 2.5, P.w); }
+    ell(0, by + 5, 10, 1.6, P.d, B);
+    for (let k = 0; k < 6; k++) ell(-9 + k * 3.6, by - 4 - (k % 2), 1.6, 1.2, P.l);
+    for (let k = 0; k < 5; k++) R(-7 + k * 3.5, by + (k % 2) * 2, 1, 1, P.d);                              // curls in the fleece
+    const hd = s.head, hx = 13 + hd * 2 + s.nod, hy = Math.round((by - 3) * (1 - hd) - 4 * hd);
+    ell(hx, hy, 3.5, 3.5, P.face); ell(hx + 2, hy + 1 + s.chew * 0.5, 2, 2, P.face);
+    ell(hx - 1, hy - 3, 3, 2, P.w);
+    R(hx - 4, hy - 1 + s.ear, 3, 1, P.face); R(hx - 5, hy + s.ear, 1, 1, P.face);
+    if (s.blink) R(hx, hy - 1, 2, 1, mix(P.face, "#000000", 0.3)); else R(hx + 1, hy - 1, 1, 1, P.eye);
+    R(hx + 4, hy + 1 + s.chew, 1, 1, mix(P.face, "#000000", 0.5));
+    leg(-9, -sA, 0); leg(4, sA, 0);
+  },
+  hen(P, s, a) {
+    const by = Math.round(-7 + s.lie * 3 - s.bob), rooster = !!P.tail2, sA = Math.sin(s.ph) * 1.5 * s.mv, kick = s.scratch ? Math.sin(s.t / 70) * 3 : 0;
+    if (s.lie < 0.5) { const len = Math.round(-by - 4);                  // yellow legs and toes
+      legAt(-1, by + 4, len, sA + Math.min(0, kick), "#d8962a", null, 1); legAt(2, by + 4, len, -sA, "#e8a83a", null, 1);
+      R(-2 + sA + Math.min(0, kick), -1, 3, 1, "#d8962a"); R(1 - sA, -1, 3, 1, "#e8a83a"); }
+    const tw = Math.sin(s.tail) * 0.6;
+    if (rooster) for (let f = 0; f < 3; f++) for (let j = 0; j < 8; j++) R(-5 - j + tw * j * 0.2, by - 3 - f * 2 - Math.sin(j / 7 * Math.PI) * 4 + j * 0.6, 1, 1, f % 2 ? P.tail2 : P.tail);
+    else { R(-7 + tw, by - 6, 3, 5, P.tail); R(-8 + tw, by - 8, 2, 4, P.tail); R(-6 + tw, by - 7, 1, 1, mix(P.tail, "#ffffff", 0.2)); }
+    ell(0, by, 6, 4.5, P.b); ell(1, by - 3, 4, 1.4, P.l, [0, by, 6, 4.5]);
+    if (s.flap) { R(-4, by - 6, 6, 3, P.d); R(-6, by - 8, 4, 2, P.d); R(-5, by - 9, 2, 1, mix(P.d, "#ffffff", 0.2)); }
+    else { ell(-1, by, 4, 2.6, P.d, [0, by, 6, 4.5]); R(-4, by + 1, 5, 1, mix(P.d, "#000000", 0.2)); }
+    const hd = s.head, hx = 5 + hd * 2 + s.nod, hy = Math.round((by - 5) * (1 - hd) - 3 * hd);
+    ell((3 + hx) / 2, (by - 2 + hy) / 2, 2, 2.5, P.neck || P.b);
+    ell(hx, hy, 2.6, 2.6, P.neck || P.b);
+    if (rooster) { R(hx - 2, hy - 5, 5, 3, "#e0302a"); R(hx - 1, hy - 6, 1, 1, "#e0302a"); R(hx + 1, hy - 6, 1, 1, "#e0302a"); }
+    else R(hx - 1, hy - 4, 3, 2, "#e0302a");
+    R(hx + 2, hy, 2, 1, "#e8a83a"); R(hx + 1, hy + 2, 1, rooster ? 3 : 2, "#e0302a");
+    if (s.blink) R(hx, hy - 1, 1, 1, P.d); else R(hx, hy - 1, 1, 1, P.eye);
+  },
+};
+const BODY_W = {cow: 14, pig: 13, sheep: 12, hen: 5};
+function beast(kind, a, st) {           // one animal, facing a.dir, its feet at (a.x, a.y)
+  const pk = kind === "hen" && a.rooster ? "rooster" : kind, P = palOf(pk, a.v, st.dim ? 1 : 0);
+  g.save(); g.translate(Math.round(a.x), Math.round(a.y));
+  g.globalAlpha = 0.25; ell(0, 0, BODY_W[kind] * (1 + st.lie * 0.15), 1.6, "#0b1a10"); g.globalAlpha = 1;
+  if (a.dir < 0) g.scale(-1, 1);
+  DRAW[kind](P, st, a);
+  g.restore();
+}
+const SPEED = {hen: 22, pig: 9, cow: 7, sheep: 9}, STRIDE = {hen: 3, pig: 4, sheep: 4.5, cow: 6}, ROOM = {hen: 8, pig: 20, sheep: 16, cow: 24};
 const AG = {};
 function herd(t, pid, pen, kind, x0, y0, w, h) {   // each animal walks, eats, grazes, rests, wallows, and sleeps in the shelter at night
   const list = AG[pid] || (AG[pid] = []);
-  while (list.length < pen.n) list.push({x: x0 + w * (0.25 + 0.5 * Math.random()), y: y0 + h * (0.45 + 0.4 * Math.random()), tx: null, act: "idle", until: 0, dir: 1, i: list.length});
+  while (list.length < pen.n) { const i = list.length;
+    list.push({x: x0 + w * (0.25 + 0.5 * Math.random()), y: y0 + h * (0.45 + 0.4 * Math.random()), tx: null, act: "idle", until: 0, dir: Math.random() < 0.5 ? 1 : -1, i,
+               v: Math.floor(hash(pid.length * 7 + i * 3.1) * 3), rooster: kind === "hen" && i === 0 && pen.n >= 4, ph: 0, head: 0, lie: 0, mud: 0, sp: 0}); }
   list.length = pen.n;
-  const m = S.clock_min, night = m >= 19 * 60 || m < 5 * 60 + 30, hungry = pen.feed <= 15;
+  const m = S.clock_min, night = m >= 19 * 60 || m < 5 * 60 + 30, hungry = pen.feed <= 15, dt = frameDt;
   const feeder = [x0 + w - 27, y0 + 32], shelter = [x0 + 34, y0 + 66], mud = [x0 + w * 0.65, y0 + h * 0.62];
   const lo = [x0 + 14, y0 + 54], hi = [x0 + w - 14, y0 + h - 14];
-  const go = (a, x, y, act, dur) => { a.tx = Math.max(lo[0], Math.min(hi[0], x)); a.ty = Math.max(lo[1] - 20, Math.min(hi[1], y)); a.next = act; a.dur = dur; a.act = "walk"; };
+  const go = (a, x, y, act, dur, run) => { a.tx = Math.max(lo[0], Math.min(hi[0], x)); a.ty = Math.max(lo[1] - 20, Math.min(hi[1], y)); a.next = act; a.dur = dur; a.act = "walk"; a.run = !!run; };
+  const home = PEN_RECT[pid] ? plotXY(PEN_RECT[pid][0]) : [0, 0], here = PEN_RECT[pid] ? scene === "farm" : scene === "village", F = here && Farmer.pos();
+  const lead = list[0];
   for (const a of list) {
     if (night) { if (a.next !== "sleep" && a.act !== "sleep") go(a, shelter[0] + (a.i % 4) * 9 - 12, shelter[1] + Math.floor(a.i / 4) * 8, "sleep", 1e9); }
     else if (a.act === "sleep") { a.act = "idle"; a.until = 0; a.next = null; }
     if (pen.sick && a.i === 0 && a.act !== "walk") { a.act = "sick"; a.until = t + 4000; }
     if (a.act !== "walk" && t > a.until && !night) {
       const r = Math.random();
-      if (hungry) go(a, feeder[0] + (a.i % 3) * 8 - 8, feeder[1] + 14, "beg", 4000 + Math.random() * 3000);
+      if (hungry) go(a, feeder[0] + (a.i % 3) * 8 - 8, feeder[1] + 14, "beg", 4000 + Math.random() * 3000, true);
       else if (kind === "pig" && S.weather.t_out > 29 && r < 0.35) go(a, mud[0] + (Math.random() - 0.5) * 20, mud[1] + (Math.random() - 0.5) * 12, "wallow", 6000 + Math.random() * 6000);
-      else if (r < 0.25) go(a, feeder[0] + (a.i % 3) * 8 - 8, feeder[1] + 14, "eat", 3000 + Math.random() * 3000);
-      else if (r < 0.5) { a.act = kind === "hen" ? "peck" : "graze"; a.until = t + 3000 + Math.random() * 4000; }
-      else if (r < 0.65) { a.act = "rest"; a.until = t + 4000 + Math.random() * 5000; }
+      else if (r < 0.22) go(a, feeder[0] + (a.i % 3) * 8 - 8, feeder[1] + 14, "eat", 3000 + Math.random() * 3000);
+      else if (r < 0.5) { a.act = kind === "hen" ? (r < 0.36 ? "scratch" : "peck") : kind === "pig" ? "root" : "graze"; a.until = t + 3000 + Math.random() * 4000; }
+      else if (r < 0.64) { a.act = kind === "hen" && r < 0.54 ? "dust" : "rest"; a.until = t + 4000 + Math.random() * 5000; }
+      else if (kind === "sheep" && a !== lead && r < 0.9) go(a, lead.x + (Math.random() - 0.5) * 40, lead.y + (Math.random() - 0.5) * 24, "graze", 2000 + Math.random() * 2000);   // a flock keeps together
       else go(a, lo[0] + Math.random() * (hi[0] - lo[0]), lo[1] + Math.random() * (hi[1] - lo[1]), "idle", 800 + Math.random() * 1500);
+      if (a.act !== "walk" && Math.random() < 0.3) a.dir = -a.dir;                       // look the other way now and then
     }
+    let moved = 0;
     if (a.act === "walk") {
-      const dx = a.tx - a.x, dy = a.ty - a.y, d = Math.hypot(dx, dy), step = SPEED[kind] * frameDt;
+      const dx = a.tx - a.x, dy = a.ty - a.y, d = Math.hypot(dx, dy), step = SPEED[kind] * (a.run ? (kind === "hen" ? 2 : 1.5) : 1) * dt;
       if (Math.abs(dx) > 0.5) a.dir = Math.sign(dx);
-      if (d <= step) { a.x = a.tx; a.y = a.ty; a.act = a.next || "idle"; a.until = t + (a.dur || 1000); if (a.act === "eat") a.dir = 1; }
-      else { a.x += dx / d * step; a.y += dy / d * step; }
+      if (d <= step) { a.x = a.tx; a.y = a.ty; a.act = a.next || "idle"; a.until = t + (a.dur || 1000); a.run = false; if (a.act === "eat" || a.act === "beg") a.dir = 1; moved = d; }
+      else { a.x += dx / d * step; a.y += dy / d * step; moved = step; }
+    } else if (a.act === "graze" || a.act === "root") {                                  // grazing creeps forward a step at a time
+      const step = (Math.floor(t / 900 + a.i) % 3 === 0 ? SPEED[kind] * 0.3 : 0) * dt;
+      if (step) { a.x = Math.max(lo[0], Math.min(hi[0], a.x + a.dir * step)); moved = step; if (a.x <= lo[0] || a.x >= hi[0]) a.dir = -a.dir; }
     }
+    a.ph += moved / STRIDE[kind] * Math.PI; a.sp = moved / Math.max(dt, 1e-3);
+    if (F && a.act === "idle" && Math.hypot(F.x - home[0] - a.x, F.y - home[1] - a.y) < 70) a.dir = F.x - home[0] > a.x ? 1 : -1;   // turns to watch you
+    const lieT = ["rest", "sleep", "wallow", "sick", "dust"].includes(a.act) ? 1 : 0;
+    a.lie += (lieT - a.lie) * Math.min(1, dt * 2.5);
+    const headT = a.act === "eat" || a.act === "graze" || a.act === "root" ? 1 : a.act === "peck" ? (Math.floor(t / 110 + a.i * 3) % 5 < 2 ? 1 : 0.2) : a.act === "scratch" ? 0.7 : a.act === "beg" ? -0.25 : a.act === "sick" ? 0.5 : 0;
+    a.head += (headT - a.head) * Math.min(1, dt * (kind === "hen" ? 18 : 5));
+    if (kind === "pig") a.mud = a.act === "wallow" ? Math.min(1.2, a.mud + dt * 0.4) : Math.max(0, a.mud - dt * 0.006);
+  }
+  if (!night) for (let p = 0; p < list.length; p++) for (let q = p + 1; q < list.length; q++) {   // they keep a little room between them
+    const A = list[p], Bq = list[q], dx = Bq.x - A.x, dy = (Bq.y - A.y) * 1.6, d = Math.hypot(dx, dy), room = ROOM[kind];
+    if (d > 0.01 && d < room) { const push = (room - d) * 0.5 * Math.min(1, dt * 4), ux = dx / d, uy = dy / d / 1.6;
+      for (const [o, sg] of [[A, -1], [Bq, 1]]) if (o.act !== "walk") { o.x = Math.max(lo[0], Math.min(hi[0], o.x + ux * push * sg)); o.y = Math.max(lo[1] - 20, Math.min(hi[1], o.y + uy * push * sg)); } }
   }
   list.slice().sort((a, b) => a.y - b.y).forEach(a => {
-    const beat = Math.floor(t / 280 + a.i * 2) % 2;
-    if (a.act === "walk") pose(kind, a.x, a.y, a.dir, {dy: Math.floor(t / 120 + a.i) % 2 ? -1 : 0});
-    else if (a.act === "eat" || a.act === "graze" || a.act === "peck") {
-      pose(kind, a.x, a.y, a.dir, {sy: beat ? 0.92 : 1, dy: beat ? 1 : 0});
-      if (beat && hash(a.i + Math.floor(t / 280)) > 0.6) R(a.x + a.dir * 6, a.y - 2, 1, 1, a.act === "eat" ? "#e8c35a" : "#6fa652");
-    } else if (a.act === "rest") pose(kind, a.x, a.y, a.dir, {sy: 0.84});
-    else if (a.act === "sleep") {
-      pose(kind, a.x, a.y, a.dir, {sy: 0.76, dark: true});
-      if (a.i % 2 === 0) { const q = ((t / 1600) + a.i * 0.3) % 1; g.globalAlpha = 1 - q; text("z", a.x + 4 + q * 6, a.y - 16 - q * 10, "#e8ecff", 6 + Math.round(q * 3)); g.globalAlpha = 1; }
-    } else if (a.act === "wallow") {
-      pose(kind, a.x, a.y, a.dir, {sy: 0.8});
-      g.globalAlpha = 0.85; R(a.x - 14, a.y - 6, 28, 6, "#5b4026"); g.globalAlpha = 1;
-    } else if (a.act === "beg") {
-      pose(kind, a.x, a.y, a.dir, {dy: beat ? -1 : 0});
-      if (a.i === 0 && Math.floor(t / 500) % 2) { R(a.x - 3, a.y - 30, 7, 9, "#f1ecd8"); text("?", a.x - 1, a.y - 23, "#8a2a22", 7); }
-    } else if (a.act === "sick") {
-      pose(kind, a.x, a.y, a.dir, {sy: 0.78, dark: true}); text("~", a.x - 2, a.y - 20, "#8ad84a", 8);
-    } else pose(kind, a.x, a.y, a.dir);
+    const sleep = a.act === "sleep", mv = a.sp > 0.5 ? 1 : 0, i = a.i;
+    const st = {t, i, ph: a.ph, mv, head: a.head, lie: a.lie, mud: a.mud, dim: sleep || a.act === "sick", wool: kind === "sheep" ? Math.min(1, pen.stock || 0) : 0,
+                bob: mv ? Math.round(Math.abs(Math.sin(a.ph)) * (kind === "hen" ? 1 : 0.8)) : 0,
+                nod: kind === "hen" && mv ? Math.round(Math.sin(a.ph * 2)) : 0,
+                blink: sleep || ((t + i * 977) % 3400) < 130, ear: hash(Math.floor(t / 700) + i * 13) > 0.86 ? 1 : 0,
+                tail: t / (kind === "pig" ? 90 : 300) + i * 2, swish: hash(Math.floor(t / 2200) + i * 7) > 0.55 ? 2.5 : 1,
+                chew: (kind === "cow" || kind === "sheep") && !sleep && (a.act === "rest" || a.act === "eat") ? Math.floor(t / 210) % 2 : 0,
+                flap: kind === "hen" && (a.run || a.act === "dust" || hash(Math.floor(t / 400) + i * 5) > 0.97) ? Math.floor(t / 90) % 2 : 0,
+                scratch: kind === "hen" && a.act === "scratch" && Math.floor(t / 600 + i) % 2 === 0};
+    beast(kind, a, st);
+    const beat = Math.floor(t / 280 + i * 2) % 2;
+    if ((a.act === "eat" || a.act === "graze" || a.act === "peck") && beat && hash(i + Math.floor(t / 280)) > 0.6) R(a.x + a.dir * (BODY_W[kind] + 4), a.y - 2, 1, 1, a.act === "eat" ? "#e8c35a" : "#6fa652");
+    if (st.scratch || a.act === "root") for (let k = 0; k < 3; k++) { const q = ((t / 300 + k / 3 + i) % 1); R(a.x - a.dir * (st.scratch ? 4 + q * 6 : -(BODY_W[kind] + 6) - q * 4), a.y - 1 - Math.sin(q * Math.PI) * 4, 1, 1, "#6b4f2a"); }
+    if (a.act === "dust") { g.globalAlpha = 0.35; for (let k = 0; k < 5; k++) { const q = ((t / 700 + k / 5) % 1); disc(a.x + (hash(k + i) - 0.5) * 12, a.y - 2 - q * 6, 1 + q * 2, "#c8b088"); } g.globalAlpha = 1; }
+    if (sleep && i % 2 === 0) { const q = ((t / 1600) + i * 0.3) % 1; g.globalAlpha = 1 - q; text("z", a.x + 4 + q * 6, a.y - 16 - q * 10, "#e8ecff", 6 + Math.round(q * 3)); g.globalAlpha = 1; }
+    if (a.act === "beg" && i === 0 && Math.floor(t / 500) % 2) { R(a.x - 3, a.y - 30, 7, 9, "#f1ecd8"); text("?", a.x - 1, a.y - 23, "#8a2a22", 7); }
+    if (a.act === "sick") text("~", a.x - 2, a.y - 20, "#8ad84a", 8);
   });
   if (pen.n && !night && Math.random() < frameDt / 9) call(kind, pid);   // now and then an animal calls
   if (kind === "hen" && pen.n && m >= 5 * 60 + 30 && m < 6 * 60 && Math.random() < frameDt / 6) call("rooster", pid);
@@ -780,11 +948,7 @@ function pond(t, x0, y0, w, h, pen) {
   g.globalAlpha = (100 - pen.clean) / 140; R(x0 + 16, y0 + 22, w - 32, h - 42, "#5a8a3a"); g.globalAlpha = 1;
   R(x0 + 16, y0 + 22, w - 32, 2, "#2a5a8a");
   for (let k = 0; k < 9; k++) { const rx = x0 + 24 + ((k * 37 + t * 0.01) % (w - 60)); R(rx, y0 + 34 + k * 14, 10, 1, mix(water, "#ffffff", 0.35)); }
-  const grown = Math.min(1, pen.stock / META.fish_grow_h), size = 2 + Math.round(grown * 4);
-  for (let i = 0; i < Math.min(16, Math.ceil(pen.n / 2)); i++) {
-    const fx2 = x0 + 24 + ((hash(i + 21) * (w - 60) + t * 0.008 * (i % 2 ? 1 : -1)) % (w - 60) + (w - 60)) % (w - 60), fy = y0 + 30 + hash(i + 25) * (h - 70);
-    g.globalAlpha = 0.55; R(fx2, fy, size + 3, size > 4 ? 2 : 1, "#1d3a4a"); g.globalAlpha = 1;
-  }
+  fishSchool(t, x0 + 16, y0 + 22, w - 32, h - 42, pen, [x0 + w - 30, y0 + 26]);
   if (pen.ready && Math.floor(t / 900) % 3 === 0) { const q = (t % 900) / 900; R(x0 + 90 + q * 18, y0 + 90 - Math.sin(q * Math.PI) * 12, 3, 2, "#9aa5af"); }
   for (let k = 0; k < 12; k++) R(x0 + 14 + k * 3, y0 + h - 30 + (k % 2) * 3, 1, 12, "#4f9a3a");                    // reeds
   R(x0 + w - 30, y0 + 8, 2, 14, "#7a5530"); R(x0 + w - 34, y0 + 6, 10, 4, "#c3c9ce"); R(x0 + w - 33, y0 + 7, 8 * pen.feed / 100, 2, "#c89a5a");
@@ -793,6 +957,72 @@ function pond(t, x0, y0, w, h, pen) {
     const a = t / 3000 + k * 2.1, dx = x0 + w / 2 + Math.cos(a) * (w * 0.3), dy = y0 + h / 2 + Math.sin(a) * (h * 0.25);
     R(dx - 3, dy - 2, 6, 4, "#f1ecd8"); R(dx + (Math.sin(a) > 0 ? -4 : 2), dy - 4, 3, 3, "#3e8a4a"); R(dx + (Math.sin(a) > 0 ? -5 : 4), dy - 3, 2, 1, "#f2a03a");
   }
+}
+// the pond's fish, seen from above: carp and tilapia that school, wander, dart, rise, and crowd the feeder at feeding time
+const FISH_COL = [["#d8782a", "#f2a04a", "#f8d08a"], ["#5a6a70", "#7a8a90", "#a8b8b8"], ["#f1ecd8", "#ffffff", "#e8963c"], ["#c8642a", "#e88a3a", "#f8c070"]];
+const FISH = {list: [], rings: [], pellets: []};
+function fishSchool(t, X, Y, W, H, pen, feeder) {
+  const want = Math.min(18, Math.ceil(pen.n / 2)), L0 = 4 + Math.round(Math.min(1, pen.stock / META.fish_grow_h) * 6), F = FISH.list, dt = frameDt;
+  while (F.length < want) { const i = F.length; F.push({x: X + 20 + hash(i * 3.3) * (W - 40), y: Y + 10 + hash(i * 5.1) * (H - 20), a: hash(i) * 6.28, want: hash(i + 1) * 6.28, sp: 10, ph: hash(i + 2) * 6, d: hash(i + 9), c: FISH_COL[i % 7 < 3 ? 0 : i % 7 < 5 ? 1 : i % 7 < 6 ? 2 : 3], next: 0, dart: 0}); }
+  F.length = want;
+  const m = S.clock_min, night = m >= 19 * 60 || m < 5 * 60 + 30, feeding = pen.feed > 0 && !night && (m % 600 < 45), hungry = pen.feed <= 15;   // a feed every ten game hours
+  if (feeding && FISH.pellets.length < 10 && Math.random() < dt * 4) FISH.pellets.push({x: feeder[0] - 14 + Math.random() * 20, y: feeder[1] + 4 + Math.random() * 16, t});
+  for (const f of F) {
+    const cx = X + W / 2, cy = Y + H / 2, now = performance.now();
+    if (now > f.next) { f.want = f.a + (Math.random() - 0.5) * 2.4; f.next = now + 1200 + Math.random() * 2500; if (Math.random() < 0.08) f.dart = 1; if (Math.random() < 0.04 && !night) FISH.rings.push({x: f.x, y: f.y, t}); }
+    let ax = Math.cos(f.want), ay = Math.sin(f.want), n = 0, hx = 0, hy = 0, sx = 0, sy = 0;
+    for (const o of F) { if (o === f) continue; const dx = o.x - f.x, dy = o.y - f.y, d = Math.hypot(dx, dy);
+      if (d < 26) { hx += Math.cos(o.a); hy += Math.sin(o.a); n++; } if (d < 7 && d > 0.01) { sx -= dx / d; sy -= dy / d; } }
+    if (n) { ax += hx / n * 0.8; ay += hy / n * 0.8; }                                          // swim with the others...
+    ax += sx * 1.5; ay += sy * 1.5;                                                              // ...without bumping
+    const edge = 14; if (f.x < X + edge || f.x > X + W - edge || f.y < Y + edge * 0.7 || f.y > Y + H - edge * 0.7) { ax += (cx - f.x) / 30; ay += (cy - f.y) / 20; }   // turn back from the banks
+    const food = feeding ? FISH.pellets[0] : hungry ? {x: feeder[0] - 6, y: feeder[1] + 12} : null;
+    if (food) { const dx = food.x - f.x, dy = food.y - f.y, d = Math.hypot(dx, dy) || 1; ax += dx / d * (feeding ? 2.2 : 0.6); ay += dy / d * (feeding ? 2.2 : 0.6);
+      if (feeding && d < 3) { FISH.pellets.shift(); FISH.rings.push({x: f.x, y: f.y, t}); tone && Math.random() < 0.3 && tone({f: 300, f2: 120, type: "sine", dur: 0.05, vol: 0.02}); } }
+    const goal = Math.atan2(ay, ax); let da = ((goal - f.a + Math.PI * 3) % (Math.PI * 2)) - Math.PI;
+    f.a += Math.max(-3 * dt, Math.min(3 * dt, da)) * (f.dart ? 2 : 1);
+    const base = night ? 4 : pen.sick ? 3 : feeding ? 22 : 9, tgt = base * (f.dart ? 3 : 1) * (0.8 + f.d * 0.4);
+    f.sp += (tgt - f.sp) * Math.min(1, dt * 3); if (f.dart) f.dart = Math.max(0, f.dart - dt * 1.5);
+    f.x = Math.max(X + 4, Math.min(X + W - 4, f.x + Math.cos(f.a) * f.sp * dt)); f.y = Math.max(Y + 4, Math.min(Y + H - 4, f.y + Math.sin(f.a) * f.sp * dt));
+    f.ph += dt * (4 + f.sp * 0.6);
+  }
+  g.save(); g.beginPath(); g.rect(X, Y, W, H); g.clip();
+  const murky = 0.45 + pen.clean / 180;
+  for (const pass of [0, 1]) for (const f of F) {                       // first the shadows on the bottom, then the fish
+    const L = L0 + (f.d > 0.7 ? 1 : 0), ux = Math.cos(f.a), uy = Math.sin(f.a), nx = -uy, ny = ux, deep = night ? 0.6 : pen.sick ? 0 : f.d * 0.7;
+    const sh = pass === 0, off = sh ? 2 + deep * 3 : 0;
+    g.globalAlpha = sh ? 0.18 * murky : (1 - deep * 0.55) * murky;
+    for (let s = 0; s <= L; s++) {
+      const q = s / L, wig = Math.sin(f.ph - s * 0.75) * q * q * (1.2 + f.sp / 20), px = f.x - ux * s + nx * wig + off, py = f.y - uy * s + ny * wig + off;
+      const half = Math.max(0.5, L * 0.2 * Math.sin(Math.PI * Math.min(1, (s + 1.2) / (L * 0.85))));
+      if (s < L) R(px - half, py - half, Math.max(1, half * 2), Math.max(1, half * 2), sh ? "#0b2a3a" : f.c[0]);
+      else for (const side of [-1, 1]) { R(px + nx * side * 1.5 - ux, py + ny * side * 1.5 - uy, 1, 1, sh ? "#0b2a3a" : f.c[1]); R(px + nx * side * 2.2 - ux * 2, py + ny * side * 2.2 - uy * 2, 1, 1, sh ? "#0b2a3a" : f.c[1]); }
+    }
+    if (!sh) {
+      for (let s = 1; s < L - 2; s++) { const wig = Math.sin(f.ph - s * 0.75) * (s / L) ** 2 * (1.2 + f.sp / 20); R(f.x - ux * s + nx * wig, f.y - uy * s + ny * wig, 1, 1, f.c[1]); }   // the light along its back
+      if (L >= 6) for (const side of [-1, 1]) R(f.x - ux * 3 + nx * side * (L * 0.2 + 0.8) + Math.sin(f.ph * 1.5) * nx * side * 0.6, f.y - uy * 3 + ny * side * (L * 0.2 + 0.8), 1, 1, f.c[2]);   // pectoral fins
+      if (L >= 7) for (const side of [-1, 1]) R(f.x - ux + nx * side, f.y - uy + ny * side, 1, 1, "#14141a");
+    }
+  }
+  g.globalAlpha = 1;
+  for (const p of FISH.pellets) { R(p.x, p.y, 1, 1, "#c89a5a"); R(p.x + 1, p.y, 1, 1, "#a87a3a"); }
+  FISH.rings = FISH.rings.filter(r => t - r.t < 1400);
+  for (const r of FISH.rings) { const q = (t - r.t) / 1400, rad = 2 + q * 9; g.globalAlpha = 0.7 * (1 - q);
+    for (let k = 0; k < 14; k++) { const a = k / 14 * Math.PI * 2; R(r.x + Math.cos(a) * rad, r.y + Math.sin(a) * rad * 0.6, 1, 1, "#d8f0ff"); } }
+  g.globalAlpha = 1;
+  if (pen.sick && Math.floor(t / 1500) % 2) for (const f of F.slice(0, 3)) FISH.rings.length < 30 && Math.random() < 0.02 && FISH.rings.push({x: f.x, y: f.y, t});   // gasping at the surface
+  for (let k = 0; k < 4; k++) {                                         // lily pads drifting a little, one in flower
+    const lx = X + [0.12, 0.8, 0.3, 0.9][k] * W + Math.sin(t / 4000 + k) * 2, ly = Y + [0.75, 0.2, 0.15, 0.8][k] * H + Math.cos(t / 5000 + k) * 1.5;
+    disc(lx, ly, 4, "#3e8a3a"); disc(lx - 1, ly - 1, 3, "#4fa84a"); R(lx, ly - 4, 1, 4, "#2f6e2c"); R(lx - 1, ly - 2, 2, 1, "#7cc86a");
+    if (k === 1) { R(lx + 1, ly - 1, 3, 2, "#ff9fb0"); R(lx + 2, ly - 2, 1, 1, "#ffd0dc"); R(lx + 2, ly, 1, 1, "#f2c14e"); }
+  }
+  if (!night && !S.weather.rain) {                                      // a dragonfly patrols the pond
+    const q = t / 2600, dx = X + W / 2 + Math.sin(q) * W * 0.38 + Math.sin(q * 3.1) * 8, dy = Y + H / 2 + Math.sin(q * 1.7) * H * 0.35 - 10, hover = Math.floor(t / 40) % 2;
+    g.globalAlpha = 0.2; R(dx + 3, dy + 12, 5, 1, "#000000"); g.globalAlpha = 1;
+    R(dx, dy, 6, 1, "#2a6aa8"); R(dx + 6, dy - 1, 2, 2, "#3a8ac8");
+    g.globalAlpha = 0.7; R(dx + 2, dy - 2 - hover, 2, 2, "#e8f4ff"); R(dx + 2, dy + 1 + hover, 2, 2, "#e8f4ff"); R(dx + 4, dy - 2 - hover, 2, 2, "#e8f4ff"); R(dx + 4, dy + 1 + hover, 2, 2, "#e8f4ff"); g.globalAlpha = 1;
+  }
+  g.restore();
 }
 function orchard(t, x0, y0, w, h, pen) {
   R(x0 + 2, y0 + 2, w - 4, h - 4, "#567a3a");
@@ -1132,7 +1362,7 @@ function wild(t, pid) {               // land not bought yet (the trees are in t
 
 function lighting(t, cx, cy) {             // night falls over the farm; lamps, lanterns and fireflies glow
   const dl = daylight(), look = S.weather.look;
-  const dark = (1 - dl) * 0.58 + (look === "storm" ? 0.16 : look === "rain" ? 0.08 : 0) * dl;
+  const dark = ((1 - dl) * 0.58 + (look === "storm" ? 0.16 : look === "rain" ? 0.08 : 0) * dl) * (scene.startsWith("in:") ? 0.55 : 1);   // indoors the lamps are on
   if (dark > 0.02) { g.fillStyle = `rgba(6,10,36,${dark})`; g.fillRect(0, 0, VW, VH); }
   if (flash > 0) {                                                  // lightning: a bolt and a white flash
     g.fillStyle = `rgba(235,240,255,${flash * 0.55})`; g.fillRect(0, 0, VW, VH);
@@ -1143,6 +1373,7 @@ function lighting(t, cx, cy) {             // night falls over the farm; lamps, 
   if (dl > 0.7) return;
   g.globalCompositeOperation = "lighter";
   const glow = (x, y, r, c, a) => { g.globalAlpha = a; disc(x, y, r, c); g.globalAlpha = a * 0.6; disc(x, y, Math.round(r * 0.5), c); };
+  if (scene.startsWith("in:")) { Interior.lights(glow, cx, cy); g.globalAlpha = 1; g.globalCompositeOperation = "source-over"; return; }
   if (scene === "village") { Village.lights(glow, cx, cy); g.globalAlpha = 1; g.globalCompositeOperation = "source-over"; return; }
   for (let i = 0; i < S.houses.length; i++) {
     const [gx, gy] = ghXY(i), ox = gx - cx, oy0 = gy - cy;
@@ -1338,8 +1569,8 @@ function floatersDraw(t, cx, cy) {
   }
 }
 
-const sceneW = () => scene === "village" ? Village.W : WORLD_W, sceneH = () => scene === "village" ? Village.H : WORLD_H;
-const sceneEdge = () => scene === "village" ? Village.pad : EDGE;
+const sceneW = () => scene.startsWith("in:") ? Interior.W() : scene === "village" ? Village.W : WORLD_W, sceneH = () => scene.startsWith("in:") ? Interior.H() : scene === "village" ? Village.H : WORLD_H;
+const sceneEdge = () => scene.startsWith("in:") ? Interior.pad : scene === "village" ? Village.pad : EDGE;
 const clampX = x => { const W = sceneW(), E = sceneEdge(); return VW >= W + 2 * E ? (W - VW) / 2 : Math.max(-E, Math.min(W + E - VW, Number.isFinite(x) ? x : 0)); };
 const clampY = y => { const H = sceneH(), E = sceneEdge(); return VH >= H + 2 * E ? (H - VH) / 2 : Math.max(-E, Math.min(H + E - VH, Number.isFinite(y) ? y : 0)); };
 function camAt(wx, wy, now = false) {
@@ -1355,7 +1586,11 @@ function frame(t) {
     if (!drag) { cam.x += (cam.tx - cam.x) * 0.12; cam.y += (cam.ty - cam.y) * 0.12; }
     const shake = S.weather.look === "storm" && S.weather.wind > 15 && hash(Math.floor(t / 60)) > 0.8 ? 1 : 0;
     const cx = Math.round(cam.x) + shake, cy = Math.round(cam.y);
-    if (scene === "village") {
+    if (scene.startsWith("in:")) {
+      Interior.draw(t, cx, cy); Farmer.draw(t, cx, cy); Interior.front(t, cx, cy);
+      lighting(t, cx, cy); floatersDraw(t, cx, cy); Farmer.overlay(t, cx, cy);
+      ambience(t);
+    } else if (scene === "village") {
       Village.draw(t, cx, cy); Farmer.draw(t, cx, cy); Village.front(t, cx, cy);
       cloudShadows(t, cx, cy); rain(t, cx, cy); lighting(t, cx, cy); floatersDraw(t, cx, cy); Farmer.overlay(t, cx, cy);
       ambience(t);
@@ -1369,6 +1604,7 @@ function frame(t) {
       drawPlot(t, pid);
       g.restore();
     }
+    traffic(t, cx, cy);
     Farmer.draw(t, cx, cy);
     birdsDraw(t, cx, cy); partsDraw(cx, cy); cloudShadows(t, cx, cy); rain(t, cx, cy); lighting(t, cx, cy); floatersDraw(t, cx, cy); Farmer.overlay(t, cx, cy);
     ambience(t);
@@ -1393,7 +1629,8 @@ requestAnimationFrame(frame);
 function fit() {
   const W = innerWidth, H = innerHeight;
   if (!(W > 0 && H > 0)) return;
-  const k = Math.max(1, Math.min(6, Math.floor(Math.min(W / 400, H / 300)) + zoomStep));
+  const k = scene.startsWith("in:") ? Math.max(1, Math.min(6, Math.floor(Math.min(W / (Interior.W() + 40), H / (Interior.H() + 44))) + zoomStep))   // a room fills the screen
+                          : Math.max(1, Math.min(6, Math.floor(Math.min(W / 400, H / 300)) + zoomStep));
   VW = Math.ceil(W / k); VH = Math.ceil(H / k);
   if (cv.width !== VW || cv.height !== VH) { cv.width = VW; cv.height = VH; g.imageSmoothingEnabled = false; }
   cv.style.width = VW * k + "px"; cv.style.height = VH * k + "px";
@@ -1443,13 +1680,25 @@ let drag = null;
 const touches = new Map();
 cv.addEventListener("pointerdown", e => {
   touches.set(e.pointerId, {x: e.clientX, y: e.clientY});
+  const fs = Farmer.stick && Farmer.stick();
+  if (fs && e.pointerType === "touch" && touches.size === 1 && e.clientX < innerWidth * 0.42) {   // the left of the screen is the thumb stick
+    drag = {stick: fs, x: e.clientX, y: e.clientY, live: false, id: e.pointerId}; try { cv.setPointerCapture(e.pointerId); } catch (err) {} return;
+  }
+  if (drag && drag.stick) return;                                    // a second finger while walking: leave it be
   drag = {x: e.clientX, y: e.clientY, cx: cam.x, cy: cam.y, moved: false, pinch: touches.size === 2 ? null : undefined};
 });
 cv.addEventListener("pointermove", e => {
   if (touches.has(e.pointerId)) touches.set(e.pointerId, {x: e.clientX, y: e.clientY});
   hoverSpot = spotAt(toWorld(e));
+  if (Interior.decorating()) Interior.hover(toWorld(e));
   cv.style.cursor = hoverSpot ? "pointer" : drag ? "grabbing" : "grab";
   if (!drag) return;
+  if (drag.stick) {
+    if (e.pointerId !== drag.id) return;
+    if (!drag.live && Math.hypot(e.clientX - drag.x, e.clientY - drag.y) > 10) { drag.live = true; drag.stick.begin(drag.x, drag.y); }
+    if (drag.live) drag.stick.move(e);
+    return;
+  }
   if (touches.size === 2) {                                          // two fingers: pinch to zoom
     const [a, b] = [...touches.values()], d = Math.hypot(a.x - b.x, a.y - b.y);
     if (drag.pinch == null) drag.pinch = d;
@@ -1462,10 +1711,15 @@ cv.addEventListener("pointermove", e => {
 });
 cv.addEventListener("pointerup", e => {
   touches.delete(e.pointerId);
+  if (drag && drag.stick) {
+    if (e.pointerId !== drag.id) return;
+    if (drag.live) drag.stick.end(); else Farmer.tap(toWorld(e));   // a quick tap, not a push: walk there as before
+    drag = null; return;
+  }
   if (drag && !drag.moved) Farmer.tap(toWorld(e));            // walk there, and use what was tapped
   if (!touches.size) drag = null;
 });
-cv.addEventListener("pointercancel", e => { touches.delete(e.pointerId); drag = null; });
+cv.addEventListener("pointercancel", e => { touches.delete(e.pointerId); if (drag && drag.stick && drag.live) drag.stick.end(); drag = null; });
 cv.addEventListener("pointerleave", () => { hoverSpot = null; });
 cv.addEventListener("wheel", e => { e.preventDefault(); if (e.ctrlKey || Math.abs(e.deltaY) > Math.abs(e.deltaX) * 2 && e.deltaMode === 0 && Math.abs(e.deltaY) >= 50) zoom(e.deltaY < 0 ? 1 : -1);
   else { Farmer.look(); cam.tx = clampX(cam.tx + e.deltaX / 2); cam.ty = clampY(cam.ty + e.deltaY / 2); } }, {passive: false});
@@ -1867,10 +2121,37 @@ function slider(el) {
 }
 [$("hotbar"), $("popNav"), document.querySelector(".lots")].forEach(slider);
 new MutationObserver(() => document.querySelectorAll("#popBody .road").forEach(slider)).observe($("popBody"), {childList: true, subtree: true});
-$("landBtn").onclick = async () => {
-  try { await document.documentElement.requestFullscreen({navigationUI: "hide"}); await screen.orientation.lock("landscape"); }
-  catch { toast("Turn your phone on its side: the farm fills the screen in landscape."); }
-};
+async function goLandscape() {          // full screen and locked sideways where the phone allows it (Android); iPhones are turned by hand
+  try { if (!document.fullscreenElement) await document.documentElement.requestFullscreen({navigationUI: "hide"}); await screen.orientation.lock("landscape"); return true; }
+  catch { return false; }
+}
+$("landBtn").onclick = async () => { if (!(await goLandscape()) && matchMedia("(orientation: portrait)").matches) toast("Turn your phone on its side: the farm fills the screen in landscape."); };
+{
+  const canFull = !!document.documentElement.requestFullscreen, app = matchMedia("(display-mode: standalone), (display-mode: fullscreen)");
+  const showLand = () => { $("landBtn").hidden = !canFull || app.matches || !!document.fullscreenElement; };
+  document.addEventListener("fullscreenchange", showLand); app.addEventListener("change", showLand); showLand();
+  const upright = matchMedia("(orientation: portrait) and (pointer: coarse)");
+  const stay = () => { try { return localStorage.getItem("gh1-upright") === "1"; } catch { return false; } };
+  const rot = $("rotate"), art = $("rotArt").getContext("2d");
+  let spin = null;
+  const phone = (side) => {               // a little pixel phone, upright or turned, with an arrow round it
+    art.clearRect(0, 0, 64, 48); art.fillStyle = "#f2c14e";
+    for (let a = 0.6; a < 2.7; a += 0.12) art.fillRect(32 + Math.cos(a) * 26 - 1, 24 - Math.sin(a) * 20 - 1, 2, 2);
+    art.fillRect(5, 12, 4, 2); art.fillRect(7, 10, 2, 6);
+    const [w, h] = side ? [30, 18] : [18, 30], x = 32 - w / 2, y = 26 - h / 2;
+    art.fillStyle = "#070914"; art.fillRect(x - 1, y - 1, w + 2, h + 2); art.fillStyle = "#d7dde2"; art.fillRect(x, y, w, h);
+    art.fillStyle = side ? "#6cc37a" : "#5aa9e6"; art.fillRect(x + 2, y + 2, w - 4, h - 4);
+  };
+  const show = () => {
+    const on = upright.matches && !stay() && !app.matches;
+    rot.hidden = !on;
+    if (on && !spin) { let k = 0; phone(0); spin = setInterval(() => phone(++k % 2), 800); }
+    if (!on && spin) { clearInterval(spin); spin = null; }
+  };
+  $("rotGo").onclick = async () => { if (!(await goLandscape())) toast("Turn your phone on its side to play."); };
+  $("rotStay").onclick = () => { try { localStorage.setItem("gh1-upright", "1"); } catch {} show(); };
+  upright.addEventListener("change", show); show();
+}
 $("sayMore").onclick = () => { const w = say.cur && say.cur.who; if (w) openPop("neighbours", 0, w.id); };
 $("sayNext").onclick = () => {
   if (say.cur && say.shown < say.cur.text.length) say.t0 = -1e9;           // finish typing first
@@ -2219,18 +2500,70 @@ Object.assign(NB_TALK.halawa, {act: "You ride up front and call every stop. Pak 
 NB_TALK.sari.act = "You wade into the paddy behind Bu Sari, pushing seedlings into the mud in neat rows. Your back aches. Your rows are crooked. She says they're perfect.";
 NB_TALK.darto.act = "Pak Darto lifts a frame of honeycomb in the sun. You taste it straight from the comb. He sends you home with a jar for your tea.";
 NB_TALK.jeremy.act = "You hold the choke while Pak Jeremy turns the key. The giant tractor coughs, roars, and drives straight through his own hedge. He calls it a triumph.";
-const WHO_NEAR = () => scene === "village" ? (Village.people().find(p => p.shown && Math.hypot(Farmer.pos().x - p.x, Farmer.pos().y - p.y) < 60) || {}).id : Farmer.visitor();
-function island() {                     // the village on the north coast, drawn from the village map itself
-  const V = Village, at = ([x, y]) => `left:${(x + V.pad) / (V.W + 2 * V.pad) * 100}%;top:${(y + V.pad) / (V.H + 2 * V.pad) * 100}%`;
+const WHO_NEAR = () => scene.startsWith("in:") ? Interior.who() : scene === "village" ? (Village.people().find(p => p.shown && Math.hypot(Farmer.pos().x - p.x, Farmer.pos().y - p.y) < 60) || {}).id : Farmer.visitor();
+// the coast map: the village, and east of it along the farm road your own farm, at the same scale, drawn from the farm itself like the village is.
+// The village road at y 830 runs on into the farm's own lane between its middle and bottom rows.
+const FARM_MAP = {fx: 1690, fy: 830 - (2 * (PH + ROAD) + ROAD / 2), fs: 1, get right() { return this.fx + WORLD_W + 120; }};
+const farmOnMap = (x, y) => [FARM_MAP.fx + x * FARM_MAP.fs, FARM_MAP.fy + y * FARM_MAP.fs];
+let coastCache = null, coastKey = "";
+function farmPicture(m) {                  // the farm as the game draws it, by daylight, with m pixels of its verge round it, the outer edge fading out
+  const c = canvas2(WORLD_W + 2 * m, WORLD_H + 2 * m), vw = VW, vh = VH, t = performance.now();
+  VW = c.width; VH = c.height;
+  try {
+    paintOn(c, () => {
+      ground(t, -m, -m);
+      for (const pid of Object.keys(META.plots)) { const [ox, oy] = plotXY(pid); g.save(); g.translate(ox + m, oy + m); g.beginPath(); g.rect(-4, -4, PW + 8, PH + 8); g.clip(); drawPlot(t, pid); g.restore(); }
+    });
+  } finally { VW = vw; VH = vh; }
+  const x = c.getContext("2d"); x.globalCompositeOperation = "destination-out";
+  for (const [x0, y0, x1, y1] of [[0, 0, m, 0], [c.width, 0, c.width - m, 0], [0, 0, 0, m], [0, c.height, 0, c.height - m]]) {
+    const gr = x.createLinearGradient(x0, y0, x1, y1); gr.addColorStop(0, "#000"); gr.addColorStop(1, "rgba(0,0,0,0)"); x.fillStyle = gr; x.fillRect(0, 0, c.width, c.height);
+  }
+  return c;
+}
+function coastURL() {
+  const V = Village, key = [S.farm.land.join(), S.houses.length, green().join(), S.day].join("|");
+  if (coastCache && key === coastKey) return coastCache;
+  coastKey = key;
+  const k = 0.42, pad = V.pad, TW = FARM_MAP.right + pad, TH = V.H + 2 * pad, m = canvas2(Math.round(TW * k), Math.round(TH * k)), E = canvas2(m.width, m.height);
+  const vm = V.mapCanvas(), vx = vm.getContext("2d").getImageData(vm.width - 3, 0, 1, vm.height).data;
+  let coastY = 150; for (let y = 0; y < vm.height; y++) { if (vx[y * 4] > vx[y * 4 + 2]) { coastY = y / k - pad; break; } }   // where the village's east edge leaves the sea
+  const [ox, oy] = farmOnMap(0, 0), ry = 830, x0 = V.W - 60;
+  const W2 = V.wilds(x0, TW - pad, coastY, [[ox - 30, oy - 30, WORLD_W + 60, WORLD_H + 60], [V.W - 30, ry - 16, ox - V.W, 32], [ox + WORLD_W, ry - 16, TW, 32]]);
+  const ex = E.getContext("2d"); ex.imageSmoothingEnabled = true; ex.imageSmoothingQuality = "high";
+  ex.drawImage(W2, (x0 + pad) * k, 0, W2.width * k, W2.height * k);
+  ex.globalCompositeOperation = "destination-in";                                      // fade it in over the village map's own edge
+  const gr = ex.createLinearGradient((V.W - 50 + pad) * k, 0, (V.W + 10 + pad) * k, 0); gr.addColorStop(0, "rgba(0,0,0,0)"); gr.addColorStop(1, "#000"); ex.fillStyle = gr; ex.fillRect(0, 0, E.width, E.height);
+  const F = farmPicture(24);
+  paintOn(m, () => {
+    g.imageSmoothingEnabled = true; g.imageSmoothingQuality = "high";
+    g.drawImage(vm, 0, 0); g.drawImage(E, 0, 0);
+    g.save(); g.scale(k, k); g.translate(pad, pad);
+    g.drawImage(F, ox - 24, oy - 24);
+    for (const road of [[[V.W - 20, ry], [ox + 2, ry]], [[ox + WORLD_W - 2, ry], [TW, ry]]]) {     // the main road: out of the village, past your house, on east to the city
+      const st = (w, c) => { g.beginPath(); g.moveTo(...road[0]); g.lineTo(...road[1]); g.lineWidth = w; g.strokeStyle = c; g.lineCap = "butt"; g.stroke(); };
+      st(22, "#b8a878"); st(19, "#8a8a80"); st(17, "#3a3d42"); st(16, "#5d6064"); st(13, "#d8d4c4"); st(11, "#5d6064");
+      g.setLineDash([8, 10]); st(1.5, "#e8e4d0"); g.setLineDash([]);
+    }
+    g.restore();
+  });
+  return coastCache = m.toDataURL();
+}
+function island() {                     // the north coast: the village and, east along the farm road, your farm
+  const V = Village, TW = FARM_MAP.right + V.pad, at = ([x, y]) => `left:${(x + V.pad) / TW * 100}%;top:${(y + V.pad) / (V.H + 2 * V.pad) * 100}%`;
   const seen = new Set(), faces = V.people().filter(p => !seen.has(p.id) && seen.add(p.id) && V.HOME[p.id]);
-  const me = scene === "village" ? Farmer.pos() : [V.W - 20, 830];
+  const P = Farmer.pos(), inRoom = scene.startsWith("in:"), room = scene.slice(3), door = inRoom && room !== "home" && V.B[room];
+  const me = scene === "village" ? [P.x, P.y] : scene === "farm" ? farmOnMap(P.x, P.y) : door ? [door[0] + door[2] / 2, door[1] + door[3]] : farmOnMap(...plotXY("home").map((v, i) => v + (i ? 60 : 160)));
+  const plots = Object.keys(META.plots).map(pid => { const [px, py] = plotXY(pid); return [farmOnMap(px + PW / 2, py + 14), S.farm.land.includes(pid) ? META.plots[pid].title : "For sale"]; });
   return `<h3>${ico("map")} THE NORTH COAST</h3>
-    <div class="small">Your farm sits east of the village, at the end of the main road. The bus runs between Lotu, Lahewa harbour, Tuhemberua and the farm road.</div>
-    <div class="island"><img src="${V.mapURL()}" alt="Map of the village and the north coast">
+    <div class="small">Your farm sits east of Lotu: the main road runs out of the village, past your front path, and on east to Gunungsitoli. The bus runs between Lotu, Lahewa harbour, Tuhemberua and the farm road.</div>
+    <div class="island"><img src="${coastURL()}" alt="Map of the north coast: the village, and your farm to the east">
       ${V.PLACES.map(([x, y, l, kind]) => `<span class="pin ${kind}" style="${at([x, y])}">${esc(l)}</span>`).join("")}
+      ${plots.map(([p, l]) => `<span class="pin ${l === "For sale" ? "wild" : "home"}" style="${at(p)};font-size:9px">${esc(l)}</span>`).join("")}
       ${faces.map(p => `<img class="face" src="${Farmer.portrait(p.o)}" style="${at(p.day)}" title="${esc(npcName(p.id))}" alt="">`).join("")}
-      <span class="pin farm" style="${at([V.W - 30, 800])}">Your farm ›</span>
-      <span class="you" style="${at(Array.isArray(me) ? me : [me.x, me.y])}"></span></div>
+      <span class="pin farm" style="${at(farmOnMap(WORLD_W / 2, -40))}">Your farm</span>
+      <span class="pin wild" style="${at([FARM_MAP.right - 130, 800])}">Gunungsitoli ›</span>
+      <span class="you" style="${at(me)}"></span></div>
     <div class="row">${scene === "village" ? `<button class="btn sm go" data-act="travel" data-v="farm">${ico("house")} Walk home to the farm</button>`
       : `<button class="btn sm go" data-act="travel" data-v="village">${ico("map")} Walk to the village</button>`}</div>`;
 }
@@ -2436,7 +2769,7 @@ const POPS = {
   },
   neighbours(h, z) {
     const f = S.farm, here = WHO_NEAR(), fv = f.favour, focus = z || here;
-    const isNear = id => scene === "village" ? Village.near(id) : Farmer.visitor() === id;
+    const isNear = id => scene.startsWith("in:") ? Interior.near(id) : scene === "village" ? Village.near(id) : Farmer.visitor() === id;
     const whereIs = id => Farmer.visitor() === id ? "is over at your farm today" : !Village.HOME[id] ? "" : scene === "village" && Village.near(id) ? "is right here" : `is at ${Village.WHERE[id]}`;
     const hearts = id => `<span class="hearts">${Array.from({length: 10}, (_, k) => ico(k < f.hearts[id] ? "heart" : "heart0")).join("")}</span>`;
     const ask = n => !fv || fv.who !== n.id ? "" : `<div class="favour"><b>${ico("basket")} Request · by day ${fv.due + 1}</b>
@@ -2476,7 +2809,7 @@ const POPS = {
         acts: `<button class="btn sm" data-act="open" data-v="neighbours" data-z="${x.id}">${isNear(x.id) ? "Talk" : "About"}</button>`})).join("")}</div>`;
     const html = lead + group("NEIGHBOURS ON THE FARM ROAD", "They drop by the farm most mornings. Chat once a day, bring presents and help with their requests. Every 3 points is a heart, and at 2, 5 and 8 hearts they build something for the farm.",
                               META.neighbours.filter(x => x.builds))
-      + group("THE VILLAGE", "Walk east along the farm road to reach the village. Everyone has a favourite spot; find them there to chat, give presents and spend time together. At 3 and 6 hearts they give you something special.",
+      + group("THE VILLAGE", "Walk west along the main road in front of your house to reach the village. Everyone has a favourite spot; find them there to chat, give presents and spend time together. At 3 and 6 hearts they give you something special.",
               META.neighbours.filter(x => !x.builds));
     return {title: "NEIGHBOURS", html, vals: {}, key: JSON.stringify([focus, here, scene, topicNow, f.friends, f.world, fv, f.today, f.produce])};
   },
@@ -2765,7 +3098,7 @@ function shopRow(it, desc = "") {
 
 function renderPop() {
   if (!pop || !S) return;
-  if (!["farm", "market", "lot", "trees", "order", "neighbours", "pen", "more", "map", "land", "install", "about", "calendar", "merchant", "seeds"].includes(pop.type) && pop.h >= S.houses.length) { closePop(); return; }
+  if (!["farm", "market", "lot", "trees", "order", "neighbours", "pen", "more", "map", "land", "install", "about", "calendar", "merchant", "seeds", "home"].includes(pop.type) && pop.h >= S.houses.length) { closePop(); return; }
   const o = POPS[pop.type](pop.h, pop.z), body = $("popBody"), key = pop.type + pop.h + pop.z + o.key;
   if ($("pop").dataset.key !== key) {
     const keep = $("dpick") && $("dpick").value, top = $("pop").scrollTop;

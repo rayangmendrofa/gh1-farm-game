@@ -37,6 +37,10 @@
     {w: 10, kind: "dirt", pts: [[560, 704], [560, 800], [560, 880]]},                                             // down to Pak Jeremy's
     {w: 9, kind: "dirt", pts: [[1266, 480], [1232, 478], [1216, 470]]},                                           // Bu Sari's gate
     {w: 9, kind: "dirt", pts: [[1288, 262], [1252, 252], [1240, 244]]},                                           // Tuhemberua lane
+    {w: 8, kind: "dirt", pts: [[1120, 644], [1118, 560], [1090, 486], [1068, 472]]},                              // up to the church
+    {w: 9, kind: "dirt", pts: [[872, 712], [872, 600], [880, 536]]},                                              // to the school and the pitch
+    {w: 8, kind: "dirt", pts: [[372, 706], [352, 790], [340, 880], [340, 960]]},                                  // the new Lahewa houses
+    {w: 8, kind: "dirt", pts: [[560, 880], [548, 940], [404, 944]]},                                              // round to Pak Jeremy's greenhouse
   ];
   const FOREST = [
     [[640, 800], [760, 795], [880, 845], [905, 940], [870, 1060], [740, 1100], [660, 1060], [648, 960]],
@@ -56,10 +60,19 @@
     sari: [1190, 430, 52, 40], hut: [470, 360, 48, 40], jeremy: [456, 878, 72, 48], shop: [598, 852, 42, 32], tractor: [570, 902, 40, 34],
     ranch: [1084, 846, 48, 40], barn: [1140, 856, 80, 58], sty: [1228, 852, 80, 56], tuhe1: [1196, 178, 40, 32], tuhe2: [1210, 222, 36, 28],
     lighthouse: [206, 296, 14, 20], hombo: [1102, 650, 32, 24], stones: [960, 650, 28, 16],
+    // the newer village: church, school, warung, clinic, more houses, Pak Jeremy's greenhouse, Bu Sari's rice barn, a gazebo by the lighthouse
+    church: [1036, 396, 64, 70], school: [836, 404, 80, 42], warung: [1296, 728, 50, 34], clinic: [1496, 870, 60, 40],
+    lahewa3: [232, 858, 40, 32], lahewa4: [284, 900, 40, 32], lahewa5: [236, 952, 44, 34], tuhe3: [1150, 214, 38, 30], tuhe4: [1196, 290, 40, 30],
+    mosque: [486, 566, 52, 52],                     // Masjid Lahewa, above the harbour
+    minaret: [540, 604, 9, 10],
+    lotu4: [1496, 930, 40, 32], lotu5: [1360, 1010, 40, 32], jgreen: [368, 884, 72, 44], lumbung: [1146, 432, 34, 34], gazebo: [236, 320, 26, 20],
+    // Taman Lotu, the park: the monument, the fountain, swings, a slide, the banyan and the bakso cart
+    tugu: [1392, 884, 16, 26], fountain: [1340, 934, 30, 18], swings: [1438, 870, 30, 16], slide: [1438, 940, 24, 14], banyan: [1454, 958, 12, 10], cart: [1328, 880, 24, 16],
   };
+  const PARK = [1320, 856, 160, 128], PITCH = [840, 468, 112, 66];
   const HIVES = [[540, 300], [558, 294], [576, 302], [594, 296]];
   const GROVE = [[436, 284], [604, 270], [448, 330], [620, 330], [530, 262], [580, 350]];
-  const LAMPS = [[956, 712], [1146, 712], [856, 742], [1274, 748], [430, 696], [1300, 270], [1076, 744], [586, 696]];
+  const LAMPS = [[956, 712], [1146, 712], [856, 742], [1274, 748], [430, 696], [1300, 270], [1076, 744], [586, 696], [1334, 902], [1426, 962], [1376, 872]];
   const STOPS = {                                   // bus stops: where you stand, and where the bus drops you
     lotu: {title: "Lotu terminal", sign: [1150, 733], at: [1200, 752]},
     lahewa: {title: "Lahewa harbour", sign: [432, 684], at: [440, 712]},
@@ -118,12 +131,13 @@
   const lineDist = (pts, x, y) => { let d = Infinity; for (let i = 0; i < pts.length - 1; i++) d = Math.min(d, segDist(x, y, pts[i], pts[i + 1])); return d; };
   const inR = ([rx, ry, rw, rh], x, y, m = 0) => x >= rx - m && x <= rx + rw + m && y >= ry - m && y <= ry + rh + m;
   const night = () => S.clock_min < 7 * 60 || S.clock_min >= 18 * 60;
+  const stage = () => Math.min(5, Math.floor(((S.farm.calendar.season_day - 1) % 24) / 4));   // seedling, young, growing, flowering, fruiting, ripe
 
   // ------------------------------------------------------------------ the little things: palms on the coast, bushes, flowers, rocks
   const DECOR = (() => {
     const out = [], free = (x, y, m) => inPoly(LAND, x, y) && !FOREST.some(f => inPoly(f, x, y))
       && !ROADS.some(r => lineDist(r.pts, x, y) < r.w / 2 + m) && lineDist(RIVER, x, y) > 12 + m
-      && !Object.values(B).some(r => inR(r, x, y, 10 + m)) && ![PADDY, FIELD, PASTURE, PLAZA, QUAY, JETTY, BRIDGE].some(r => inR(r, x, y, 6 + m))
+      && !Object.values(B).some(r => inR(r, x, y, 10 + m)) && ![PADDY, FIELD, PASTURE, PLAZA, QUAY, JETTY, BRIDGE, PARK, PITCH].some(r => inR(r, x, y, 6 + m))
       && ![...GROVE, ...HIVES, ...LAMPS].some(([px, py]) => Math.hypot(px - x, py - y) < 16 + m)
       && !Object.values(STOPS).some(s => Math.hypot(s.sign[0] - x, s.sign[1] - y) < 18) && !SIGNS.some(s => Math.hypot(s.at[0] - x, s.at[1] - y) < 18);
     const sea = (x, y, r) => [[r, 0], [-r, 0], [0, r], [0, -r]].some(([dx, dy]) => !inPoly(LAND, x + dx, y + dy));
@@ -157,8 +171,9 @@
     });
     return CROWNS[v] = gelasPass(c);
   }
-  function decor() {
-    for (const [kind, x, y, i] of DECOR) {
+  function decor() { for (const [kind, x, y, i] of DECOR) decorAt(kind, x, y, i); }
+  function decorAt(kind, x, y, i) {
+    {
       if (kind === "palm") palm(x, y, i);
       else if (kind === "bush") { shadow(x - 7, y + 2, 15, 3); disc(x, y - 2, 6, "#2f6e2c"); disc(x - 3, y - 3, 4, "#3e8f3a"); disc(x + 3, y - 4, 3, "#4fa84a"); R(x - 2, y - 6, 2, 1, "#7cc86a"); if (hash(i) > 0.6) for (let k = 0; k < 3; k++) R(x - 4 + k * 3, y - 3 + (k % 2) * 2, 1, 1, ["#e0574b", "#f2c14e", "#f1ecd8"][k]); }
       else if (kind === "flowers") for (let k = 0; k < 5; k++) { const fx = x + (hash(i + k) - 0.5) * 12, fy = y + (hash(i + k + 7) - 0.5) * 8; R(fx, fy, 1, 2, "#3e8f3a"); R(fx - 1, fy - 1, 2, 2, ["#f2c14e", "#e0574b", "#c58be0", "#f1ecd8", "#ff9fb0"][(i + k) % 5]); }
@@ -200,7 +215,7 @@
   const poly = pts => { g.beginPath(); pts.forEach(([x, y], i) => i ? g.lineTo(x, y) : g.moveTo(x, y)); };
   const stroke = (pts, w, c, dash) => { poly(pts); g.lineWidth = w; g.strokeStyle = c; g.lineJoin = g.lineCap = "round"; g.setLineDash(dash || []); g.stroke(); g.setLineDash([]); };
   function ground() {
-    const key = green().join();
+    const key = green().join() + stage();
     if (cache && key === cacheKey) return cache;
     cacheKey = key;
     const T = textures(), G = green();
@@ -227,14 +242,32 @@
         g.globalAlpha = 0.1; disc(x, y, 10 + Math.round(hash(i) * 18), G[1]); g.globalAlpha = 1;
       }
       // rice paddies at Tuhemberua, Pak Jeremy's field, the Zebua pasture, the paved squares
+      const st = stage();                                              // the neighbours' crops grow through the season, like yours
       { const [x, y, w, h] = PADDY; R(x, y, w, h, "#8a7a4a");
+        const rice = ["#7cc242", "#6ab83a", "#5aa83a", "#8ab83a", "#c9b84a", "#e6c45a"][st], hi = ["#9ad862", "#86c862", "#7cc242", "#a8c84a", "#e6d06a", "#f2dc7a"][st];
         for (let py = y + 3; py < y + h - 3; py += 29) for (let px = x + 3; px < x + w - 3; px += 38) {
-          R(px, py, 35, 26, "#6aa0b8"); R(px, py, 35, 1, "#4a7a90");
-          for (let k = 0; k < 40; k++) R(px + 2 + (k % 8) * 4, py + 3 + Math.floor(k / 8) * 5, 1, 2, k % 3 ? "#7cc242" : "#5aa83a");
+          R(px, py, 35, 26, st >= 4 ? "#7a8a5a" : "#6aa0b8"); R(px, py, 35, 1, "#4a7a90");
+          if (st >= 2) { R(px + 1, py + 2, 33, 23, mix(rice, "#000000", 0.15)); }
+          for (let k = 0; k < 40; k++) { const rx = px + 2 + (k % 8) * 4, ry = py + 3 + Math.floor(k / 8) * 5, tall = 1 + Math.min(3, st);
+            R(rx, ry + 2 - tall, 1, tall, k % 3 ? rice : hi); if (st >= 2) R(rx + 1, ry + 3 - tall, 1, tall - 1, rice); if (st >= 4 && k % 2) R(rx, ry + 1 - tall, 2, 1, "#f2dc7a"); }
         } }
       { const [x, y, w, h] = FIELD; R(x, y, w, h, "#6b4a2e");
-        for (let py = y + 4; py < y + h; py += 8) { R(x + 2, py, w - 4, 2, "#5a3c24"); for (let px = x + 6; px < x + w - 6; px += 7) R(px, py - 3, 3, 3, hash(px + py) > 0.3 ? "#5aa83a" : "#86c862"); } }
+        for (let py = y + 4; py < y + h; py += 8) { R(x + 2, py, w - 4, 2, "#5a3c24"); for (let px = x + 6; px < x + w - 6; px += 7) {
+          const s = 1 + Math.min(st, 3), leaf = hash(px + py) > 0.3 ? "#5aa83a" : "#86c862";
+          R(px + 1 - (s > 2), py - s, 1 + 2 * (s > 2), s, leaf); if (st >= 1) R(px, py - s, 3, 1, leaf);
+          if (st === 3 && hash(px * py) > 0.5) R(px + 1, py - s - 1, 1, 1, "#f2c14e");
+          if (st >= 4 && hash(px * py) > 0.45) R(px + (hash(px) > 0.5 ? 2 : 0), py - s + 1, 2, 2, st === 5 ? "#d8432f" : "#e8963c"); } } }
       { const [x, y, w, h] = PASTURE; g.globalAlpha = 0.5; R(x, y, w, h, G[3]); g.globalAlpha = 1; }
+      { const [x, y, w, h] = PITCH; R(x, y, w, h, "#5aa83a"); for (let k = 0; k < w; k += 14) R(x + k, y, 7, h, "#62b242");    // the school pitch: mown stripes, chalk lines, goals
+        g.globalAlpha = 0.85; R(x + 3, y + 3, w - 6, 1, "#f1ecd8"); R(x + 3, y + h - 4, w - 6, 1, "#f1ecd8"); R(x + 3, y + 3, 1, h - 6, "#f1ecd8"); R(x + w - 4, y + 3, 1, h - 6, "#f1ecd8"); R(x + w / 2, y + 3, 1, h - 6, "#f1ecd8");
+        g.lineWidth = 1; g.strokeStyle = "#f1ecd8"; g.beginPath(); g.arc(x + w / 2 + 0.5, y + h / 2, 9, 0, 7); g.stroke(); g.globalAlpha = 1;
+        for (const gx of [x + 1, x + w - 4]) { R(gx, y + h / 2 - 9, 3, 1, "#f1ecd8"); R(gx, y + h / 2 + 8, 3, 1, "#f1ecd8"); R(gx + (gx === x + 1 ? 0 : 2), y + h / 2 - 9, 1, 18, "#f1ecd8"); } }
+      { const [x, y, w, h] = PARK; g.globalAlpha = 0.55; R(x, y, w, h, G[2]); g.globalAlpha = 1;                     // Taman Lotu: lawns, paved paths, flower beds
+        const path = (pts, ww) => { stroke(pts, ww + 2, "#8a7e68"); stroke(pts, ww, "#c9bc9a"); };
+        path([[x + w / 2, y - 26], [x + 80, y + 40], [x + 80, y + h]], 8); path([[x, y + 70], [x + w, y + 70]], 7); path([[x + 20, y + 20], [x + 80, y + 40], [x + 140, y + 20]], 5);
+        disc(x + 80, y + 40, 18, "#8a7e68"); disc(x + 80, y + 40, 17, "#c9bc9a"); for (let k = 0; k < 12; k++) R(x + 80 + Math.cos(k / 6 * Math.PI) * 13, y + 40 + Math.sin(k / 6 * Math.PI) * 13, 2, 2, "#b0a284");
+        for (const [bx, by, bw, bh] of [[x + 6, y + 100, 26, 10], [x + 104, y + 98, 22, 8], [x + 52, y + 12, 18, 7], [x + 96, y + 12, 18, 7]]) {
+          R(bx, by, bw, bh, "#6b4a2e"); R(bx, by, bw, 1, "#4a3420"); for (let k = 0; k < bw * bh / 9; k++) R(bx + 1 + hash(bx + k) * (bw - 3), by + 1 + hash(by + k * 3) * (bh - 3), 2, 2, ["#e0574b", "#f2c14e", "#ff9fb0", "#f1ecd8", "#c58be0"][k % 5]); } }
       for (const [x, y, w, h] of [PLAZA, QUAY]) {
         R(x, y, w, h, "#a89a82");
         for (let py = y; py < y + h; py += 6) for (let px = x + (py / 6 % 2) * 4; px < x + w; px += 8) R(px, py, 7, 5, hash(px * 3 + py) > 0.5 ? "#b8aa90" : "#a0927a");
@@ -245,10 +278,57 @@
         f.forEach((a, i) => { const b = f[(i + 1) % f.length], n = Math.round(Math.hypot(b[0] - a[0], b[1] - a[1]) / 12);
           for (let k = 0; k < n; k++) treeSprite(a[0] + (b[0] - a[0]) * k / n + (hash(i * 7 + k) - 0.5) * 6, a[1] + (b[1] - a[1]) * k / n + (hash(i * 9 + k) - 0.5) * 6, 8 + hash(i + k) * 6, treeKind(i * 13 + k)); });
       }
-      stroke(RIVER, 16, "#5a6a3a"); stroke(RIVER, 11, "#3d84c4"); stroke(RIVER, 3, "#6ab0e4");   // the river to the north coast
-      for (const r of ROADS) {
-        if (r.kind === "tar") { stroke(r.pts, r.w + 3, "#3a3d42"); stroke(r.pts, r.w, "#5d6064"); stroke(r.pts, 1, "#e8e4d0", [6, 7]); }
-        else { stroke(r.pts, r.w + 2, "#6b5a3e"); g.save(); g.lineWidth = r.w; poly(r.pts); g.strokeStyle = pat(T.dirt); g.lineCap = g.lineJoin = "round"; g.stroke(); g.restore(); }
+      // the river: grassy banks, a muddy edge, pale shallows over a deep channel, then reeds, stones and lily pads
+      const nearRoad = (x, y, m) => ROADS.some(r => lineDist(r.pts, x, y) < r.w / 2 + m) || inR(BRIDGE, x, y, 6);
+      stroke(RIVER, 24, "#4f8a3a"); stroke(RIVER, 19, "#8a7450"); stroke(RIVER, 16, "#a08a60");
+      stroke(RIVER, 13, "#6aaee0"); stroke(RIVER, 10, "#4a92d0"); stroke(RIVER, 5, "#3577b8"); stroke(RIVER, 2, "#2f6aa8");
+      sampleAlong(RIVER, 3, (x, y, ux, uy, s, k) => {
+        const nx = -uy, ny = ux;
+        for (const side of [-1, 1]) {
+          const bx = x + nx * side * 9.5, by = y + ny * side * 9.5;
+          if (nearRoad(bx, by, 3)) continue;
+          const h = hash(k * 7.3 + side * 3.1);
+          if (h < 0.3) { R(bx, by - 3, 1, 4, "#3e8f3a"); R(bx + 1, by - 2, 1, 3, "#5aa84a"); }                         // reeds
+          else if (h < 0.38) { R(bx, by - 4, 1, 5, "#5a7a3a"); R(bx, by - 5, 1, 2, "#7a5530"); }                         // a bulrush
+          else if (h < 0.5) R(x + nx * side * 7.5, y + ny * side * 7.5, 2, 1, "#c9bc9a");                                // pebbles at the edge
+        }
+        if (nearRoad(x, y, 4)) return;
+        if (k % 4 === 0) R(x + nx * (hash(k) - 0.5) * 6, y + ny * (hash(k) - 0.5) * 6, 2, 1, "#8cc4ec");                 // ripples
+        if (hash(k * 1.9) > 0.985) { R(x + nx * 3, y + ny * 3, 3, 2, "#8a8a80"); R(x + nx * 3, y + ny * 3, 3, 1, "#b8b8b0"); }   // a stone in the stream
+        if (hash(k * 2.7) > 0.975) { const lx = x + nx * 4 * (hash(k) > 0.5 ? 1 : -1), ly = y + ny * 4; disc(lx, ly, 2, "#4f9a3e"); R(lx, ly, 1, 1, "#3e8f3a"); if (hash(k * 5) > 0.5) R(lx - 1, ly - 1, 1, 1, "#ff9fb0"); }
+      });
+      // the roads, in passes so junctions stay clean: dirt lanes first, then the tar roads on top
+      const dirt = ROADS.filter(r => r.kind === "dirt"), tar = ROADS.filter(r => r.kind === "tar");
+      for (const r of dirt) stroke(r.pts, r.w + 3, "#5f8a3a");                                       // a worn grass verge
+      for (const r of dirt) stroke(r.pts, r.w + 1, "#6b5a3e");
+      for (const r of dirt) { g.save(); g.lineWidth = r.w; poly(r.pts); g.strokeStyle = pat(T.dirt); g.lineCap = g.lineJoin = "round"; g.stroke(); g.restore(); }
+      for (const r of dirt) sampleAlong(r.pts, 2, (x, y, ux, uy, s, k) => {
+        const nx = -uy, ny = ux, q = r.w / 4;
+        if (tar.some(t => lineDist(t.pts, x, y) < t.w / 2 + 3)) return;
+        for (const side of [-1, 1]) R(x + nx * side * q, y + ny * side * q, 1, 1, "#7a6444");                         // two wheel ruts
+        if (r.w >= 9 && k % 2 === 0 && hash(k * 3.3) > 0.45) R(x, y, 1, 1, hash(k) > 0.5 ? "#6a9a3a" : "#7cae4a");      // grass up the middle
+        if (hash(k * 4.1) > 0.93) R(x + nx * (hash(k * 2) - 0.5) * r.w * 0.8, y + ny * (hash(k * 2) - 0.5) * r.w * 0.8, 1, 1, "#c9bc9a");
+        for (const side of [-1, 1]) if (hash(k * 6.7 + side) > 0.82) R(x + nx * side * (r.w / 2 + 1), y + ny * side * (r.w / 2 + 1) - 1, 1, 2, "#4f9a3e");   // tufts at the edge
+      });
+      for (const r of tar) stroke(r.pts, r.w + 6, "#b8a878");                                          // gravel shoulders
+      for (const r of tar) stroke(r.pts, r.w + 3, "#8a8a80");                                          // the kerb
+      for (const r of tar) stroke(r.pts, r.w + 1, "#3a3d42");
+      for (const r of tar) stroke(r.pts, r.w, "#5d6064");                                               // asphalt
+      for (const r of tar) stroke(r.pts, r.w - 3, "#d8d4c4");                                           // white edge lines...
+      for (const r of tar) stroke(r.pts, r.w - 5, "#5d6064");                                           // ...cut back at every junction
+      for (const r of tar) sampleAlong(r.pts, 2, (x, y, ux, uy, s, k) => {
+        const nx = -uy, ny = ux;
+        for (let m = 0; m < 2; m++) { const o = (hash(k * 3.1 + m * 7) - 0.5) * (r.w - 6); R(x + nx * o, y + ny * o, 1, 1, hash(k + m) > 0.5 ? "#666a6e" : "#54575b"); }   // grit
+        if (hash(k * 0.37) > 0.992) { g.globalAlpha = 0.5; disc(x + nx * 3, y + ny * 3, 3, "#4a4d52"); g.globalAlpha = 1; }                     // a patched pothole
+      });
+      for (const r of tar) stroke(r.pts, 1, "#e8e4d0", [6, 7]);                                         // the centre line
+      for (const [ri, X] of [[0, 1004], [0, 880], [0, 1478], [1, null]]) {                              // zebra crossings: the market, the school lane, the park, the terminal
+        const pts = ROADS[ri].pts; let best = null;
+        sampleAlong(pts, 2, (x, y, ux, uy) => { const d = X == null ? Math.abs(y - 704) : Math.abs(x - X); if (!best || d < best[0]) best = [d, x, y, ux, uy]; });
+        const [, x, y, ux, uy] = best, w = ROADS[ri].w;
+        g.save(); g.translate(x, y); g.rotate(Math.atan2(uy, ux));
+        R(-5, -w / 2 + 2, 10, w - 4, "#5d6064"); for (let k = -w / 2 + 2; k < w / 2 - 2; k += 3) R(-4, k, 8, 2, "#ece8d8");
+        g.restore();
       }
       { const [x, y, w, h] = BRIDGE; R(x, y + 2, w, h - 4, "#9a9a90"); R(x, y, w, 2, "#7a7a70"); R(x, y + h - 2, w, 2, "#7a7a70"); for (let k = x + 3; k < x + w; k += 6) R(k, y + h / 2, 3, 1, "#e8e4d0"); }
       { const [x, y, w, h] = JETTY; R(x, y + 2, w, h, "#4a3420"); R(x, y, w, h, "#a8865a"); for (let k = x; k < x + w; k += 4) R(k, y, 1, h, "#7a5530"); for (let k = x + 4; k < x + w; k += 18) R(k, y + h, 2, 4, "#5b3b26"); }
@@ -338,6 +418,16 @@
     R(x + 60, y + 3, 5, 7, "#8fc4ec"); text("NIAS UTARA", x + 10, y + 17, "#2a1c00", 5);
     for (const k of [x + 8, x + 50]) { R(k, y + 16, 8, 5, "#1d232a"); R(k + 3, y + 18, 2, 1, "#9aa5af"); }
   }
+  function busEnd(x, y, front) {                   // the bus seen end-on, heading down the screen (front) or up it (back): its roof, then that end
+    shadow(x, y + 30, 22, 14);
+    R(x, y, 22, 34, "#e8963c"); R(x + 1, y + 1, 20, 2, "#f2c14e"); R(x + 2, y + 6, 18, 22, "#d8862c"); for (let k = y + 8; k < y + 26; k += 6) R(x + 5, k, 12, 2, "#c8762a");   // roof, with its vents
+    R(x + 9, y + 2, 4, 3, "#9aa5af");
+    R(x, y + 34, 22, 12, "#e8963c"); R(x, y + 34, 22, 1, "#f2c14e");
+    if (front) { R(x + 2, y + 35, 18, 5, "#8fc4ec"); R(x + 3, y + 35, 6, 1, "#e8f4ff"); R(x + 10, y + 36, 1, 4, "#3a3d42");                         // windscreen, wiper
+      R(x + 2, y + 41, 4, 2, "#fff4c0"); R(x + 16, y + 41, 4, 2, "#fff4c0"); R(x + 7, y + 41, 8, 2, "#3e8f5a"); }
+    else { R(x + 4, y + 36, 14, 4, "#3a5a7a"); R(x + 2, y + 41, 3, 2, "#e0302a"); R(x + 17, y + 41, 3, 2, "#e0302a"); R(x + 7, y + 41, 8, 2, "#f1ecd8"); }
+    R(x, y + 44, 22, 2, "#3a3d42"); R(x + 1, y + 46, 4, 2, "#1d232a"); R(x + 17, y + 46, 4, 2, "#1d232a");
+  }
   function barn([x, y, w, h]) {
     shadow(x, y, w, h);
     R(x, y + 14, w, h - 14, "#b5402f"); for (let k = x + 4; k < x + w; k += 6) R(k, y + 14, 1, h - 14, "#8a2a22");
@@ -418,6 +508,97 @@
     for (let k = 0; k < 6; k++) { R(x + 4 + k * 6, y + h - 13, 5, 2, "#c0c8d0"); R(x + 4 + k * 6, y + h - 13, 1, 2, "#8a9aa8"); }
     for (let i = 0; i < w; i += 5) R(x + i, y, 5, 10, (i / 5) % 2 ? "#5aa9e6" : "#f1ecd8");
   }
+  // ---- the newer buildings
+  function church([x, y, w, h]) {                  // Gereja Lotu: white walls, a red roof, a bell tower with a cross
+    const by = y + 30; shadow(x, by, w, h - 30);
+    R(x, by + 10, w, h - 40, "#f4f1e8"); R(x, by + 10, w, 2, "#ffffff"); R(x, y + h - 4, w, 4, "#c9c4b8");
+    for (let i = 0; i < 16; i++) R(x - 4 + i * 0.5, by - 6 + i, w + 8 - i, 1, i % 2 ? "#b5402f" : "#c8553d");                    // the roof
+    for (const wx of [x + 6, x + 16, x + w - 22, x + w - 12]) { R(wx, by + 16, 6, 12, "#3a5a7a"); R(wx, by + 16, 6, 2, "#f2c14e"); R(wx + 1, by + 19, 2, 3, "#e0574b"); R(wx + 3, by + 22, 2, 3, "#5aa9e6"); }
+    const tx = x + w / 2 - 9; R(tx, y + 6, 18, by - y + 4, "#f4f1e8"); R(tx, y + 6, 18, 1, "#ffffff");                       // the bell tower
+    for (let i = 0; i < 9; i++) R(tx - 2 + i, y - 3 + i, 22 - 2 * i, 1, "#b5402f");
+    R(tx + 6, y + 12, 6, 7, "#3a2418"); disc(tx + 9, y + 16, 2, "#c9a55a");                                                  // the bell
+    R(tx + 8, y - 13, 2, 11, "#f1ecd8"); R(tx + 5, y - 10, 8, 2, "#f1ecd8");                                                 // the cross
+    R(x + w / 2 - 6, y + h - 22, 12, 18, "#6b4a2e"); disc(x + w / 2, y + h - 22, 6, "#6b4a2e"); R(x + w / 2, y + h - 26, 1, 22, "#4a2e18");
+    R(x + w / 2 - 9, y + h - 4, 18, 4, "#b8b4a8");
+  }
+  function school([x, y, w, h]) {                  // SD Lotu: a long classroom block, green doors, the flag in front
+    shadow(x, y + 8, w, h - 8);
+    R(x, y + 14, w, h - 14, "#f4f1e8"); R(x, y + h - 10, w, 10, "#6aa858"); R(x, y + h - 10, w, 1, "#4a8a3a");
+    for (let i = 0; i < 12; i++) R(x - 3 + i * 0.4, y + i + 2, w + 6 - i * 0.8, 1, i % 2 ? "#b5402f" : "#c8553d");
+    for (let k = 0; k < 3; k++) { const cx = x + 6 + k * 26; R(cx, y + 20, 10, 8, "#3a5a7a"); R(cx, y + 20, 10, 1, "#bfe3ff"); R(cx + 12, y + h - 20, 7, 16, "#3e8f5a"); R(cx + 17, y + h - 13, 1, 2, "#f2c14e"); }
+    sign(x + w / 2 - 18, y + 4, "SD LOTU", "#f1ecd8", "#2c6a42", 36);
+    R(x + w + 6, y - 12, 1, h + 10, "#9aa5af"); R(x + w + 7, y - 11, 9, 3, "#d8302a"); R(x + w + 7, y - 8, 9, 3, "#f4f4f0"); R(x + w + 4, y + h - 2, 5, 2, "#9aa5af");
+  }
+  function warung([x, y, w, h]) {                  // Warung Kopi: a timber front, a striped awning, a bench and a coffee sign
+    shadow(x, y, w, h);
+    R(x, y + 8, w, h - 8, "#a8753a"); for (let k = y + 10; k < y + h; k += 3) R(x, k, w, 1, "#8a5a2b");
+    R(x + 4, y + 16, w - 18, h - 22, "#2a2238"); for (let k = 0; k < 5; k++) R(x + 6 + k * 6, y + 19, 4, 5, ["#f2c14e", "#e8963c", "#f1ecd8", "#c8603f", "#7cc242"][k]);
+    R(x + w - 12, y + h - 16, 8, 16, "#5b3b26");
+    for (let i = 0; i < w + 4; i += 5) R(x - 2 + i, y + 10, 5, 5, (i / 5) % 2 ? "#e0574b" : "#f1ecd8");
+    R(x + 2, y + h + 1, w - 16, 3, "#7a5530"); R(x + 3, y + h + 4, 2, 3, "#5b3b26"); R(x + w - 17, y + h + 4, 2, 3, "#5b3b26");
+    sign(x + 2, y, "KOPI", "#f1ecd8", "#5b3b26", 24); R(x + 28, y + 2, 4, 5, "#f1ecd8"); R(x + 29, y + 1, 2, 2, "#e8ecef");
+  }
+  function clinic([x, y, w, h]) {                  // Puskesmas: white walls, a green band and a green cross
+    shadow(x, y, w, h);
+    R(x, y + 10, w, h - 10, "#f4f4f0"); R(x, y + h - 12, w, 3, "#2c8a5a");
+    for (let i = 0; i < 9; i++) R(x - 2, y + i, w + 4, 1, i % 2 ? "#5d6672" : "#7a8590");
+    for (const wx of [x + 6, x + w - 18]) { R(wx, y + 18, 12, 9, "#5aa9e6"); R(wx, y + 18, 12, 1, "#bfe3ff"); R(wx + 5, y + 18, 1, 9, "#f4f4f0"); }
+    R(x + w / 2 - 5, y + h - 16, 10, 16, "#bfe3ff"); R(x + w / 2, y + h - 16, 1, 16, "#7a8590");
+    R(x + w / 2 - 2, y + 12, 4, 10, "#2c8a5a"); R(x + w / 2 - 5, y + 15, 10, 4, "#2c8a5a");
+    sign(x + w / 2 - 22, y - 9, "PUSKESMAS", "#2c6a42", "#f4f4f0", 44);
+  }
+  function jgreen([x, y, w, h]) {                  // Pak Jeremy's greenhouse: glass panes on a white frame, his plants inside
+    shadow(x, y, w, h);
+    R(x, y + 8, w, h - 8, "#bfe3ff"); g.globalAlpha = 0.6; R(x, y + 8, w, h - 8, "#8ad0a8"); g.globalAlpha = 1;
+    const st = stage();
+    for (let r = 0; r < 3; r++) for (let k = 0; k < 9; k++) { const px = x + 4 + k * 8, py = y + 18 + r * 9, s = 2 + st;
+      R(px, py, 5, 2, "#6b4a2e"); R(px + 2, py - s, 1, s, "#3e8f3a"); R(px, py - s + 1, 5, 2, "#5aa84a"); if (st >= 4) R(px + 3, py - s + 2, 2, 2, ["#d8432f", "#f2c14e", "#2f7a34"][r]); }
+    for (let k = x; k <= x + w; k += 12) R(k, y + 8, 1, h - 8, "#f4f4f0"); R(x, y + 8, w, 1, "#f4f4f0"); R(x, y + h - 1, w, 1, "#f4f4f0");
+    for (let i = 0; i < 9; i++) R(x - 1 + i * 0.4, y + i, w + 2 - i * 0.8, 1, i % 3 ? "#d8ecf4" : "#f4f4f0");
+    R(x + w / 2 - 5, y + h - 14, 10, 14, "#a8d4f0"); R(x + w / 2, y + h - 14, 1, 14, "#f4f4f0");
+  }
+  function lumbung([x, y, w, h]) {                 // Bu Sari's rice barn: up on posts with rat guards, under a tall saddle roof
+    shadow(x, y + h - 10, w, 10);
+    for (const px of [x + 3, x + w / 2 - 1, x + w - 5]) { R(px, y + h - 12, 3, 12, "#5b3b26"); R(px - 2, y + h - 11, 7, 2, "#9aa5af"); }
+    R(x, y + 14, w, h - 26, "#8a5a2b"); for (let k = y + 16; k < y + h - 12; k += 3) R(x, k, w, 1, "#6b4220");
+    for (let i = 0; i < 16; i++) { const half = w / 2 + 4 - Math.abs(i - 3) * 0.3; R(x + w / 2 - half, y + i, half * 2, 1, i % 3 ? "#c9a55a" : "#a8853a"); }
+    R(x - 6, y + 14, 6, 2, "#a8853a"); R(x + w, y + 14, 6, 2, "#a8853a"); R(x + w / 2 - 4, y + 20, 8, 6, "#3a2418");
+    R(x + w / 2 - 3, y + h - 12, 6, 12, "#7a5530"); for (let k = 0; k < 12; k += 3) R(x + w / 2 - 3, y + h - 12 + k, 6, 1, "#a8865a");
+  }
+  function gazebo([x, y, w, h]) {
+    shadow(x, y, w, h); R(x, y + h - 6, w, 6, "#a8753a"); R(x, y + h - 6, w, 1, "#c9955a");
+    for (const px of [x + 1, x + w - 3]) R(px, y + 6, 2, h - 10, "#5b3b26");
+    for (let i = 0; i < 9; i++) R(x - 3 + i * 1.6, y + i - 2, w + 6 - i * 3.2, 1, i % 2 ? "#8a7048" : "#6b5434");
+  }
+  function tugu([x, y, w, h]) {                    // the monument: a stone jumper caught mid-leap over a little stone tower
+    shadow(x, y + h - 6, w, 6);
+    R(x, y + h - 8, w, 8, "#8a8a80"); R(x, y + h - 8, w, 1, "#b8b8b0"); R(x + 2, y + h - 12, w - 4, 4, "#9a9a90");
+    text("1959", x + 1, y + h - 2, "#3a3a32", 5);
+    for (let r = 0; r < 3; r++) R(x + 3 + r, y + h - 16 - r * 3, w - 6 - r * 2, 3, r % 2 ? "#a8a89e" : "#9a9a90");
+    const c = "#b88a3a"; R(x + 4, y + 2, 4, 4, c); R(x + 6, y + 6, 4, 5, c); R(x + 2, y + 7, 4, 2, c); R(x + 10, y + 5, 3, 2, c); R(x + 9, y + 11, 4, 2, c); R(x + 3, y + 10, 3, 3, c); R(x + 5, y + 2, 2, 1, "#e0b860");
+  }
+  function fountain([x, y, w, h]) { shadow(x, y, w, h); R(x, y + 4, w, h - 4, "#9a9a90"); R(x, y + 4, w, 2, "#c0c0b8"); R(x + 3, y + 6, w - 6, h - 9, "#4a8ac0"); R(x + w / 2 - 2, y - 2, 4, 10, "#9a9a90"); R(x + w / 2 - 4, y - 3, 8, 2, "#c0c0b8"); }
+  function swings([x, y, w, h]) { R(x, y, 2, h, "#c8403a"); R(x + w - 2, y, 2, h, "#c8403a"); R(x, y, w, 2, "#e0574b"); for (const sx of [x + 7, x + 19]) { R(sx, y + 2, 1, 9, "#9aa5af"); R(sx + 4, y + 2, 1, 9, "#9aa5af"); } }
+  function slide([x, y, w, h]) { R(x, y, 2, h, "#3a78b8"); R(x + 5, y, 2, h, "#3a78b8"); for (let k = 2; k < h; k += 3) R(x, y + k, 7, 1, "#5aa9e6"); for (let i = 0; i < w - 6; i++) R(x + 6 + i, y + 1 + i * (h - 2) / (w - 6), 3, 3, "#f2c14e"); }
+  function cart([x, y, w, h]) {                    // the bakso cart: glass case, a pot of broth, two wheels
+    shadow(x, y, w, h); R(x, y + 4, w, h - 8, "#3a78b8"); R(x + 2, y + 1, w - 10, 6, "#bfe3ff"); R(x + 3, y + 3, 3, 2, "#f2c14e"); R(x + 8, y + 3, 3, 2, "#f1ecd8");
+    R(x + w - 8, y - 2, 7, 6, "#9aa5af"); R(x + w - 8, y - 3, 7, 1, "#c9c6b8"); disc(x + 5, y + h - 3, 3, "#1d232a"); disc(x + w - 6, y + h - 3, 3, "#1d232a"); R(x - 4, y + 6, 4, 1, "#7a5530");
+    text("BAKSO", x + 2, y + h - 6, "#f1ecd8", 4);
+  }
+  function mosque([x, y, w, h]) {                  // Masjid Lahewa: white walls, arched windows, a green dome and a slim minaret
+    shadow(x, y + 16, w, h - 16);
+    R(x, y + 20, w, h - 20, "#f4f1e8"); R(x, y + 20, w, 2, "#ffffff"); R(x, y + h - 5, w, 5, "#c9c4b8"); R(x, y + h - 14, w, 2, "#3e8f5a");
+    for (let i = 0; i < 6; i++) R(x - 3 + i, y + 14 + i, w + 6 - 2 * i, 1, i % 2 ? "#2c6a42" : "#3e8f5a");                     // the eaves
+    for (const wx of [x + 4, x + 14, x + w - 22, x + w - 12]) { R(wx, y + 26, 7, 12, "#3a5a7a"); disc(wx + 3.5, y + 26, 3.5, "#3a5a7a"); R(wx + 3, y + 22, 1, 4, "#f4f1e8"); R(wx, y + 37, 7, 1, "#c9a55a"); }
+    R(x + w / 2 - 6, y + h - 22, 12, 17, "#5b3b26"); disc(x + w / 2, y + h - 22, 6, "#5b3b26"); R(x + w / 2, y + h - 27, 1, 22, "#3a2418");   // the arched door
+    for (let k = 0; k < 6; k++) R(x + w / 2 - 12 + k * 4, y + h - 3, 2, 2, ["#3a2418", "#c8403a", "#3a78b8"][k % 3]);                 // sandals left at the step
+    const dx = x + w / 2 - 1; R(dx - 12, y + 6, 26, 9, "#3e8f5a");
+    for (let r = 0; r < 12; r++) { const half = Math.round(Math.sqrt(144 - r * r) * 1.05); R(dx + 1 - half, y + 6 - r, half * 2, 1, r % 3 ? "#3e8f5a" : "#4fa86a"); }   // the dome
+    R(dx - 6, y - 4, 3, 4, "#6cc37a"); R(dx, y - 16, 2, 4, "#c9a55a"); disc(dx + 1, y - 18, 2, "#c9a55a"); R(dx + 1, y - 19, 2, 2, "#f4f1e8");
+    const mx = x + w + 3; R(mx, y - 18, 7, h + 14, "#f4f1e8"); R(mx, y - 18, 2, h + 14, "#ffffff"); for (const my of [y - 2, y + 18]) R(mx - 1, my, 9, 2, "#3e8f5a");   // the minaret
+    R(mx + 2, y - 12, 3, 5, "#3a5a7a"); for (let i = 0; i < 6; i++) R(mx + i * 0.5, y - 24 + i, 7 - i, 1, "#3e8f5a"); R(mx + 3, y - 30, 1, 6, "#c9a55a");
+  }
+  function parkBench(x, y) { R(x, y, 14, 2, "#a8753a"); R(x, y - 3, 14, 2, "#8a5a2b"); R(x + 1, y + 2, 1, 3, "#3a3d42"); R(x + 12, y + 2, 1, 3, "#3a3d42"); }
   function drawStatic() {
     decor();
     omoHada(B.elder, true); omoHada(B.lotu1, false); omoHada(B.tuhe1, false);
@@ -425,6 +606,11 @@
     house(B.tuhe2, "#f0e0b0", "#7a8590"); house(B.dodo, "#9ad0d8", "#5d6672"); house(B.sari, "#e8d9a8", "#8a5a3a"); house(B.ranch, "#f1ecd8", "#b5402f");
     stalls(B.market); toko(B.toko); bengkel(B.bengkel); terminal(B.terminal); barn(B.barn); sty(B.sty); hut(B.hut); cottage(B.cottage);
     stoneHouse(B.jeremy); farmShop(B.shop); tractor(B.tractor); lighthouse(B.lighthouse); hombo(B.hombo); stones(B.stones); stall2(B.stall);
+    mosque(B.mosque); church(B.church); school(B.school); warung(B.warung); clinic(B.clinic); jgreen(B.jgreen); lumbung(B.lumbung); gazebo(B.gazebo);
+    house(B.lahewa3, "#f0c8a0", "#5d6672"); house(B.lahewa4, "#c8e0f0", "#8a5a3a"); omoHada(B.lahewa5, false); house(B.tuhe3, "#e8e0b0", "#6a7480"); omoHada(B.tuhe4, false);
+    house(B.lotu4, "#f0d0e0", "#7a8590"); house(B.lotu5, "#d0e8d0", "#b5402f");
+    tugu(B.tugu); fountain(B.fountain); swings(B.swings); slide(B.slide); cart(B.cart); treeSprite(B.banyan[0] + 6, B.banyan[1] - 6, 22);
+    for (const [bx, by] of [[1346, 906], [1408, 920], [1350, 968], [1418, 966]]) parkBench(bx, by);
     for (const [x, y] of GROVE) mango(x, y);
     for (const [x, y] of HIVES) hive(x, y);
     mango(690, 444);
@@ -467,7 +653,7 @@
     const dt = frameDt, n = night() || raining();                     // rain sends everyone indoors (or under the terminal roof)
     for (const p of st) {
       const spot = n ? p.night : p.day;
-      p.shown = !!spot && !visiting(p.id);
+      p.shown = !!spot && !visiting(p.id) && !Interior.holds(p);
       if (!p.shown) continue;
       if (p.spot !== spot) { p.spot = spot; p.x = p.tx = spot[0]; p.y = p.ty = spot[1]; }
       const P = Farmer.pos(), near = Math.hypot(P.x - p.x, P.y - p.y) < 36;
@@ -501,13 +687,39 @@
   }
   function draw(t, cx, cy) {
     blitMirrored(ground(), cx + BGM, cy + BGM);                  // the island and the sea carry on past the map's edge
-    foam(t, cx, cy); boats(t, cx, cy); sails(t, cx, cy); animals(t, cx, cy); traffic(t, cx, cy); palms(t, cx, cy); critters(t, cx, cy); smoke(t, cx, cy);
+    foam(t, cx, cy); flow(t, cx, cy); boats(t, cx, cy); sails(t, cx, cy); animals(t, cx, cy); traffic(t, cx, cy); palms(t, cx, cy); critters(t, cx, cy); smoke(t, cx, cy);
     for (const [x, y] of HIVES) if (!night()) for (let k = 0; k < 2; k++) R(x + 5 - cx + Math.sin(t / 200 + x + k * 3) * 7, y - 4 - cy + Math.cos(t / 260 + k) * 4, 1, 1, "#1d232a");
     if (Math.floor(t / 500) % 3 === 0) for (const [x, y] of [[B.cottage[0] + 46, B.cottage[1] - 6], [B.jeremy[0] + 10, B.jeremy[1] - 8]]) { g.globalAlpha = 0.35; disc(x - cx, y - cy - (t / 500 % 3), 3, "#c3c9ce"); g.globalAlpha = 1; }
+    life(t, cx, cy);
     people(t); walkers(t);
     const py = Farmer.pos().y;
     for (const p of st.filter(q => q.shown && q.y <= py).sort((a, b) => a.y - b.y)) drawPerson(p, t, cx, cy);
     for (const w of WALK) if (w.on && w.y <= py) drawWalker(w, t, cx, cy);
+  }
+  function life(t, cx, cy) {
+    const dry = !raining(), day = !night();
+    { const [x, y] = B.fountain, ph = t / 120; R(x + 14 - cx, y - 8 - cy, 2, 6, "#bfe3ff");                    // the fountain plays
+      for (let k = 0; k < 4; k++) { const q = (ph / 6 + k / 4) % 1, dx = (k % 2 ? 1 : -1) * q * 9; R(x + 15 + dx - cx, y - 8 + q * q * 12 - q * 4 - cy, 1, 2, "#d8ecf4"); }
+      if (Math.sin(t / 300) > 0) R(x + 8 - cx, y + 9 - cy, 3, 1, "#bfe3ff"); }
+    { const [x, y] = B.swings; for (const [k, sx] of [[0, 7], [1, 19]]) { const a = Math.sin(t / 500 + k * 2) * (day && dry && k === 0 ? 4 : 0.5);
+      R(x + sx + Math.round(a) - cx, y + 11 - cy, 6, 2, "#7a5530"); } }
+    if (day && dry && hour() >= 15 && hour() < 18) {                     // after school: a kid on the swing, a game on the pitch
+      const [x, y] = B.swings, a = Math.sin(t / 500) * 4;
+      g.drawImage(Farmer.sprite("walker_d", "down", "idle", 0, ""), Math.round(x + 10 + a - cx - 12), Math.round(y + 14 - cy - 24), 24, 27);
+    }
+    if (day && dry && hour() >= 7 && hour() < 18) {
+      const [x, y, w, h] = PITCH, bx = x + w / 2 + Math.sin(t / 1900) * (w / 2 - 10), by = y + h / 2 + Math.sin(t / 1300) * (h / 2 - 10);
+      for (let k = 0; k < 4; k++) {
+        const px = bx + Math.cos(t / 900 + k * 1.6) * (12 + k * 3), py = by + Math.sin(t / 1100 + k * 2) * (8 + k * 2), dir = Math.cos(t / 1900) > 0 ? "right" : "left";
+        g.drawImage(Farmer.sprite(["walker_a", "walker_b", "walker_c", "walker_d"][k], dir, "walk", Math.floor(t / 140 + k) % 4, ""), Math.round(px - cx - 12), Math.round(py - cy - 24), 24, 27);
+      }
+      const hop = Math.abs(Math.sin(t / 180)) * 3; R(bx - cx, by - cy - hop, 3, 3, "#f1ecd8"); R(bx - cx + 1, by - cy - hop, 1, 1, "#1d232a");
+    }
+    if (day) { const [x, y] = B.cart; g.globalAlpha = 0.35; disc(x + 20 - cx, y - 6 - cy - (t / 400 % 4), 2, "#e8ecef"); g.globalAlpha = 1; }
+    if (day && stage() < 4) for (let k = 0; k < 5; k++) {                // Bu Sari's ducks, weeding the paddies in a line
+      const [x, y, w] = PADDY, q = ((t / 60000) + k * 0.012) % 1, dx = x + 10 + q * (w - 20), dy = y + 60 + Math.sin(q * 9) * 4 + (Math.floor((t / 60000) % 2) ? 90 : 0);
+      R(dx - cx, dy - cy, 5, 3, "#f1ecd8"); R(dx + 4 - cx, dy - 2 - cy, 2, 2, "#f1ecd8"); R(dx + 6 - cx, dy - 1 - cy, 1, 1, "#e8963c"); R(dx - cx, dy + 3 - cy, 5, 1, "#4a7a90");
+    }
   }
   function front(t, cx, cy) {                       // people standing in front of the farmer
     const py = Farmer.pos().y;
@@ -527,6 +739,10 @@
     }
     return [...pts[0], 1, 0];
   }
+  function sampleAlong(pts, step, fn) {             // walk a polyline every few pixels: point, unit direction, distance, count
+    const L = lenOf(pts); let k = 0;
+    for (let d = 0; d <= L; d += step, k++) { const [x, y, dx, dy] = along(pts, d), n = Math.hypot(dx, dy) || 1; fn(x, y, dx / n, dy / n, d, k); }
+  }
   const lenOf = pts => pts.slice(1).reduce((L, p, i) => L + Math.hypot(p[0] - pts[i][0], p[1] - pts[i][1]), 0);
   const sprites = {};
   function sprite(key, w, h, paint, flip) {         // small live sprites, painted once, outlined like everything else
@@ -540,33 +756,54 @@
   const BAY = [1203, 724], TSTOP = [1200, 757];
   const LEG = {
     west: [BAY, TSTOP, [1150, 745], [1060, 728], [960, 722], [860, 712], [760, 712], [640, 706], [520, 702], [446, 702]],
-    north: [BAY, TSTOP, [1250, 770], [1252, 660], [1260, 560], [1268, 460], [1278, 360], [1287, 272]],
+    north: [BAY, TSTOP, [1236, 766], [1248, 769], [1251, 756], [1252, 660], [1260, 560], [1268, 460], [1278, 360], [1287, 272]],
     east: [BAY, TSTOP, [1250, 770], [1360, 800], [1470, 830], [1536, 830]],
   };
+  const smooth = pts => {                          // round the corners (Chaikin), so it turns like a vehicle instead of snapping
+    let p = pts;
+    for (let r = 0; r < 3; r++) { const q = [p[0]]; for (let i = 0; i < p.length - 1; i++) { const [ax, ay] = p[i], [bx, by] = p[i + 1];
+      q.push([ax * 0.75 + bx * 0.25, ay * 0.75 + by * 0.25], [ax * 0.25 + bx * 0.75, ay * 0.25 + by * 0.75]); } q.push(p[p.length - 1]); p = q; }
+    return p;
+  };
+  for (const k of Object.keys(LEG)) LEG[k] = smooth(LEG[k]);
+  const LEG_L = Object.fromEntries(Object.entries(LEG).map(([k, p]) => [k, lenOf(p)]));
+  const LANE = 4;                                   // Indonesia drives on the left: keep to the left of the centre line
   const PLAN = [["bay", 20], ["west", 26], ["end", 12], ["-west", 26], ["bay", 18], ["north", 16], ["end", 10], ["-north", 16], ["bay", 14], ["east", 10], ["end", 8], ["-east", 10]];
   const PLAN_T = PLAN.reduce((a, p) => a + p[1], 0);
   let honked = "";
   function busAt(t) {
-    if (hour() < 5.5 || hour() >= 21.5) return {x: BAY[0], y: BAY[1], dir: 1, still: true, leg: "bay"};
+    if (hour() < 5.5 || hour() >= 21.5) return {x: BAY[0], y: BAY[1], dir: 1, hx: 0, hy: 1, still: true, leg: "bay"};
     let s = (t / 1000) % PLAN_T, i = 0;
     while (s > PLAN[i][1]) s -= PLAN[i++][1];
     const [leg, dur] = PLAN[i], q = s / dur;
-    if (leg === "bay") return {x: BAY[0], y: BAY[1], dir: 1, still: true, leg, q};
-    if (leg === "end") { const pts = LEG[PLAN[i - 1][0]], e = pts[pts.length - 1], b = pts[pts.length - 2]; return {x: e[0], y: e[1], dir: Math.sign(e[0] - b[0]) || 1, still: true, leg}; }
-    const back = leg[0] === "-", pts = LEG[back ? leg.slice(1) : leg], L = lenOf(pts), ease = q < 0.15 ? q * q / 0.3 : q > 0.85 ? 1 - (1 - q) * (1 - q) / 0.3 : q - 0.075;
-    const d = Math.max(0, Math.min(1, ease / 0.85)) * L, [x, y, dx] = along(pts, back ? L - d : d);
-    return {x, y, dir: (back ? -dx : dx) >= 0 ? 1 : -1, leg};
+    if (leg === "bay") return {x: BAY[0], y: BAY[1], dir: 1, hx: 0, hy: 1, still: true, leg, q};            // parked nose-out under the terminal roof
+    const back = leg[0] === "-" || leg === "end", key = leg === "end" ? PLAN[i - 1][0] : back ? leg.slice(1) : leg, pts = LEG[key], L = LEG_L[key];
+    const ease = leg === "end" ? 0.85 : q < 0.15 ? q * q / 0.3 : q > 0.85 ? 0.85 - (1 - q) * (1 - q) / 0.3 : q - 0.075;   // speed up, cruise, slow down: no jumps
+    const d = Math.max(0, Math.min(1, ease / 0.85)) * L, s0 = leg === "end" || !back ? d : L - d;
+    const ahead = !back || leg === "end" ? 1 : -1, [px, py] = along(pts, s0);
+    let [ax, ay] = along(pts, Math.max(0, Math.min(L, s0 + 12 * ahead))), hx = ax - px, hy = ay - py;   // which way the bus points, looking a little ahead
+    if (Math.hypot(hx, hy) < 1) { [ax, ay] = along(pts, Math.max(0, Math.min(L, s0 - 12 * ahead))); hx = px - ax; hy = py - ay; }   // at the very end of a leg: look back instead
+    const n = Math.hypot(hx, hy) || 1; hx /= n; hy /= n;
+    const lane = back && leg !== "end" ? LANE * Math.min(1, -1 + 2 * q / 0.15) : LANE;          // a U-turn: drift across to the other lane
+    return {x: px + hy * lane, y: py - hx * lane, dir: hx >= 0 ? 1 : -1, hx, hy, still: leg === "end", leg};
   }
   function traffic(t, cx, cy) {
     const b = busAt(t), P = Farmer.pos();
     if (!b.still && honked !== b.leg && Math.hypot(P.x - b.x, P.y - b.y) < 160) { honked = b.leg; sfx.honk(); }
     if (b.still) honked = "";
     if (inView(b.x, b.y, cx, cy, 80)) {
-      const spr = sprite("bus", 70, 24, () => bus(2, 3), b.dir < 0), x = Math.round(b.x - cx - 35), y = Math.round(b.y - cy - 20 + (b.still ? 0 : Math.round(Math.sin(t / 90)) * 0.5));
-      g.drawImage(spr, x, y);
-      if (!b.still && Math.floor(t / 120) % 2) { g.globalAlpha = 0.35; disc(b.x - cx - 34 * b.dir, b.y - cy - 4, 2, "#9aa5af"); g.globalAlpha = 1; }
+      const end = Math.abs(b.hy) > Math.abs(b.hx) * 1.2, bob = b.still ? 0 : Math.round(Math.sin(t / 90)) * 0.5;
+      if (end) {                                                                       // up or down the north road: seen end-on
+        const spr = sprite(b.hy > 0 ? "busF" : "busB", 26, 52, () => busEnd(2, 2, b.hy > 0));
+        g.drawImage(spr, Math.round(b.x - cx - 13), Math.round(b.y - cy - 28 + bob));
+        if (!b.still && Math.floor(t / 120) % 2) { g.globalAlpha = 0.35; disc(b.x - cx + 6, b.y - cy + (b.hy > 0 ? -26 : 22), 2, "#9aa5af"); g.globalAlpha = 1; }
+      } else {
+        const spr = sprite("bus", 70, 24, () => bus(2, 3), b.dir < 0);
+        g.drawImage(spr, Math.round(b.x - cx - 35), Math.round(b.y - cy - 15 + bob));
+        if (!b.still && Math.floor(t / 120) % 2) { g.globalAlpha = 0.35; disc(b.x - cx - 34 * b.dir, b.y - cy + 1, 2, "#9aa5af"); g.globalAlpha = 1; }
+      }
       if (b.still && b.leg !== "bay") for (let k = 0; k < 2; k++) {                      // someone getting on or off
-        const sx = b.x - cx + (k ? 10 : -6) * b.dir, sy = b.y - cy + 10;
+        const sx = b.x - cx + (k ? 10 : -6) * b.dir, sy = b.y - cy + 14;
         g.drawImage(Farmer.sprite(k ? "walker_b" : "walker_a", "up", "walk", Math.floor(t / 160 + k) % 4), Math.round(sx - 16), Math.round(sy - 32));
       }
     }
@@ -648,6 +885,16 @@
     const l = Math.hypot(nx, ny) || 1;
     return [x, y, nx / l, ny / l, i];
   });
+  const RIVER_L = lenOf(RIVER);
+  function flow(t, cx, cy) {                        // glints drifting downstream, faster after rain
+    const v = S.weather.rain ? 26 : 14;
+    for (let i = 0; i < 40; i++) {
+      const d = (t / 1000 * v + i * RIVER_L / 40 + hash(i) * 20) % RIVER_L, [x, y, dx, dy] = along(RIVER, d), n = Math.hypot(dx, dy) || 1, o = (hash(i * 3) - 0.5) * 6;
+      const px = x - dy / n * o, py = y + dx / n * o;
+      if (!inView(px, py, cx, cy, 4) || inR(BRIDGE, px, py, 2)) continue;
+      R(Math.round(px - cx), Math.round(py - cy), 2, 1, Math.sin(t / 300 + i) > 0 ? "#bfe3ff" : "#8cc4ec");
+    }
+  }
   function foam(t, cx, cy) {
     const rough = 1 + Math.min(2, (S.weather.wind || 0) / 8);
     for (const [x, y, nx, ny, i] of FOAM) {
@@ -684,7 +931,7 @@
     }
   }
   // cooking smoke from the kitchens at breakfast, lunch and supper (and the lamps' warm windows do the rest)
-  const KITCHENS = ["elder", "lotu1", "lotu2", "lotu3", "cottage", "dodo", "lahewa1", "lahewa2", "sari", "hut", "jeremy", "ranch", "tuhe1", "tuhe2"];
+  const KITCHENS = ["elder", "lotu1", "lotu2", "lotu3", "cottage", "dodo", "lahewa1", "lahewa2", "sari", "hut", "jeremy", "ranch", "tuhe1", "tuhe2", "lahewa3", "lahewa4", "lahewa5", "tuhe3", "tuhe4", "lotu4", "lotu5", "warung"];
   function smoke(t, cx, cy) {
     const h = hour(), meal = (h >= 5.5 && h < 7.5) || (h >= 11 && h < 12.5) || (h >= 17 && h < 19), wind = (S.weather.wind || 2) / 4;
     for (const [k, key] of KITCHENS.entries()) {
@@ -708,10 +955,10 @@
   }
   function lights(glow, cx, cy) {
     for (const [x, y] of LAMPS) glow(x - cx, y - 16 - cy, 10, "#ffe9a0", 0.3);
-    for (const k of ["elder", "lotu1", "lotu2", "lotu3", "cottage", "dodo", "lahewa1", "lahewa2", "sari", "hut", "jeremy", "ranch", "tuhe1", "tuhe2", "toko"]) {
+    for (const k of ["elder", "lotu1", "lotu2", "lotu3", "cottage", "dodo", "lahewa1", "lahewa2", "sari", "hut", "jeremy", "ranch", "tuhe1", "tuhe2", "toko", "lahewa3", "lahewa4", "lahewa5", "tuhe3", "tuhe4", "lotu4", "lotu5", "warung", "church", "clinic", "mosque"]) {
       const [x, y, w, h] = B[k]; glow(x + w / 2 - cx, y + h * 0.7 - cy, 8, "#ffd88a", 0.22);
     }
-    const b = busAt(performance.now()); if (!b.still) glow(b.x + 34 * b.dir - cx, b.y - 10 - cy, 9, "#fff4c0", 0.35);
+    const b = busAt(performance.now()); if (!b.still) glow(b.x + b.hx * 34 - cx, b.y + b.hy * 20 - 5 - cy, 9, "#fff4c0", 0.35);   // the headlights
     const [lx, ly] = [B.lighthouse[0] + 7, B.lighthouse[1] - 15], a = performance.now() / 900;
     glow(lx - cx, ly - cy, 6, "#fff4c0", 0.5);
     for (let r = 8; r < 90; r += 6) glow(lx + Math.cos(a) * r - cx, ly + Math.sin(a) * r * 0.5 - cy, 3 + r / 20, "#fff4c0", 0.12);
@@ -721,33 +968,51 @@
   const talk = (id, face) => () => Farmer.talk(id, face);
   const shop = (tab, why) => () => { if (why) toast(why); mtab = tab; openPop("market"); };
   const lore = s => () => guide(s, "thinking");
+  const pick2 = a => a[Math.floor(Math.random() * a.length)];
   function things() {
     const out = [], add = (key, r, o) => out.push({key, r, ...o});
     for (const p of st) if (p.shown) add(`npc:${p.o}`, [p.x - 7 * (p.kid ? 0.75 : 1), p.y - (p.kid ? 22 : 28), p.kid ? 11 : 14, p.kid ? 22 : 28],
       {verb: p.kid ? `Say hi to ${({rozi: "Rozi", lina: "Lina", dodo_kid: "little Dodo"})[p.o]}` : p.o === "ina_yasokhi" ? "Talk to Ina Yasokhi" : p.o === "ita" ? "Talk to Ita" : `Talk to ${npcName(p.id)}`, run: talk(p.id, p.o)});
-    add("b:elder", B.elder, {verb: "Visit the elder's house", run: talk("faogoli")});
+    const go = k => () => Interior.enter(k), knock = k => () => Interior.knock(k);
+    add("b:elder", B.elder, {verb: "Go into the elder's house", run: go("elder")});
     add("b:hombo", B.hombo, {verb: "Try the stone jump", pose: "lift", ms: 900, run: () => { Farmer.hop(); guide("Hombo batu: young men of Nias leap this two-metre stone tower to show they are ready. I cleared... most of it.", "laugh"); }});
     add("b:stones", B.stones, {verb: "Look at the old stones", run: lore("Megaliths: standing stones and a stone seat, raised for feasts of merit long ago. Ama Faogöli knows whose each one is.")});
-    add("b:market", B.market, {verb: "Shop at Pasar Lotu", run: shop("sell")});
-    add("b:toko", B.toko, {verb: "Visit Toko Hendra", run: () => S.farm.today.merchant ? openPop("merchant") : shop("style", "Koh Hendra: \"Looks for the farm, straight from the city!\"")()});
-    add("b:bengkel", B.bengkel, {verb: "Visit Bengkel Yuni", run: shop("tools", "Yuni's workshop: tools and parts")});
-    add("b:barn", B.barn, {verb: "Buy feed at the Zebua ranch", run: shop("ranch")});
-    add("b:ranch", B.ranch, {verb: "Knock at the Zebua house", run: talk("zebua")});
+    add("b:market", B.market, {verb: "Go into Pasar Lotu", run: go("market")});
+    add("b:toko", B.toko, {verb: "Go into Toko Hendra", run: go("toko")});
+    add("b:bengkel", B.bengkel, {verb: "Go into Bengkel Yuni", run: go("bengkel")});
+    add("b:barn", B.barn, {verb: "Go into the Zebua barn", run: go("barn")});
+    add("b:ranch", B.ranch, {verb: "Knock at the Zebua house", run: knock("ranch")});
     add("b:sty", B.sty, {verb: "Look at the pigs", run: lore("The Zebuas' pigs. On Nias a feast isn't a feast without pork: pigs are wealth here.")});
     add("b:stall", B.stall, {verb: "Ama Dodo's fish stall", run: talk("dodo")});
-    add("b:dodo", B.dodo, {verb: "Knock at Ama Dodo's house", run: talk("dodo")});
+    add("b:dodo", B.dodo, {verb: "Knock at Ama Dodo's house", run: knock("dodo")});
     add("b:jetty", [JETTY[0], JETTY[1], 14, JETTY[3]], {verb: "Look out over the bay", run: lore("Lahewa bay. Past the point it's the open Indian Ocean, all the way to Africa.")});
-    add("b:cottage", B.cottage, {verb: "Knock at the Yasokhi cottage", run: talk("yasokhi")});
-    add("b:hut", B.hut, {verb: "Visit Pak Darto's hut", run: talk("darto")});
+    add("b:cottage", B.cottage, {verb: "Knock at the Yasokhi cottage", run: knock("cottage")});
+    add("b:hut", B.hut, {verb: "Knock at Pak Darto's hut", run: knock("hut")});
     HIVES.forEach(([x, y], i) => add(`b:hive${i}`, [x, y, 10, 8], {verb: "Watch the bees", run: lore("Pak Darto's bees. They work the wildflowers, the mango blossom and, he says, your farm.")}));
-    add("b:jeremy", B.jeremy, {verb: "Knock at Pak Jeremy's house", run: talk("jeremy")});
-    add("b:shop", B.shop, {verb: "Browse Pak Jeremy's farm shop", run: talk("jeremy")});
+    add("b:jeremy", B.jeremy, {verb: "Knock at Pak Jeremy's house", run: knock("jeremy")});
+    add("b:shop", B.shop, {verb: "Go into Pak Jeremy's farm shop", run: go("shop")});
     add("b:tractor", B.tractor, {verb: "Admire the giant tractor", run: lore("Pak Jeremy's tractor. It doesn't fit down the lane, the bridge or the barn. \"Magnificent,\" he says.")});
-    add("b:sari", B.sari, {verb: "Knock at Bu Sari's house", run: talk("sari")});
+    add("b:sari", B.sari, {verb: "Knock at Bu Sari's house", run: knock("sari")});
     add("b:paddy", [PADDY[0], PADDY[1] + PADDY[3] - 8, PADDY[2], 8], {verb: "Look over the paddies", run: lore("Bu Sari's rice. Two harvests a year if the rains are kind. The ducks do the weeding.")});
     add("b:bengkelpole", [B.bengkel[0] + B.bengkel[2] + 2, B.bengkel[1] - 10, 9, 10], {verb: "Check the transformer", tool: "meter", pose: "use", ms: 600, run: lore("230 V on every phase. Yuni keeps the village supply in good shape.")});
     add("b:lighthouse", B.lighthouse, {verb: "Climb the lighthouse", run: lore("From the top you can see the whole north coast: Lahewa, Lotu and the paddies at Tuhemberua.")});
-    for (const k of ["lotu1", "lotu2", "lotu3", "lahewa1", "lahewa2", "tuhe1", "tuhe2"]) add(`b:${k}`, B[k], {verb: "Knock on the door", run: () => guide(["Nobody home: they're at the market.", "\"Come in for coffee some time!\" a voice calls from inside.", "A dog barks. Then a cat.", "\"We're having lunch, come back later!\""][hash(k.length + k.charCodeAt(0)) * 4 | 0], "thinking")});
+    for (const k of Interior.generic) add(`b:${k}`, B[k], {verb: "Knock on the door", run: knock(k)});
+    add("b:church", B.church, {verb: "Go into the church", run: go("church")});
+    add("b:mosque", [B.mosque[0], B.mosque[1], B.mosque[2] + 12, B.mosque[3]], {verb: "Go into the mosque", run: go("mosque")});
+    add("b:school", B.school, {verb: "Go into the school", run: go("school")});
+    add("b:warung", B.warung, {verb: "Go into Warung Kopi", run: go("warung")});
+    add("b:clinic", B.clinic, {verb: "Go into the clinic", run: go("clinic")});
+    add("b:jgreen", B.jgreen, {verb: "Go into Pak Jeremy's greenhouse", run: go("jgreen")});
+    add("b:lumbung", B.lumbung, {verb: "Go into Bu Sari's rice barn", run: go("lumbung")});
+    add("b:gazebo", B.gazebo, {verb: "Sit in the gazebo", pose: "crouch", ms: 2400, run: lore("A breeze off the Indian Ocean, the lighthouse, and nothing on my to-do list for one whole minute.")});
+    add("b:tugu", B.tugu, {verb: "Read the monument", run: lore("Tugu Lompat Batu: a bronze jumper clearing the stone. The plaque thanks everyone who built Taman Lotu, the village park.")});
+    add("b:fountain", B.fountain, {verb: "Make a wish at the fountain", run: () => { tone({f: 1400, f2: 900, type: "sine", dur: 0.25, vol: 0.05}); guide(pick2(["I wish for rain on Tuesdays and sun on market days.", "I wish the PLC never needs a reset. Ever."]), "happy"); }});
+    add("b:swings", B.swings, {verb: "Have a go on the swings", pose: "crouch", ms: 1400, run: () => { Farmer.hop(); toast("Wheee! Nobody saw that. Probably."); }});
+    add("b:slide", B.slide, {verb: "Go down the slide", pose: "lift", ms: 600, run: () => { Farmer.hop(); tone({f: 900, f2: 300, type: "triangle", dur: 0.4, vol: 0.05}); }});
+    add("b:banyan", [B.banyan[0] - 8, B.banyan[1] - 6, 28, 16], {verb: "Rest under the banyan", pose: "crouch", ms: 1800, run: lore("The old banyan. Its roots hang like curtains; kids say it's older than the village. They might be right.")});
+    add("b:cart", B.cart, {verb: "Buy a bowl of bakso", run: () => night() ? toast("The bakso man has gone home. Tomorrow!") : (toast("Meatball soup with noodles and a spoon of sambal. Ahh."), Farmer.heart())});
+    add("b:pitch", [PITCH[0] + 40, PITCH[1] + 24, 32, 18], {verb: "Join the football game", pose: "lift", ms: 700, run: () => { Farmer.hop();
+      guide(night() || raining() ? "No game now. Just the goalposts and a lost flip-flop." : pick2(["I score! Into my own goal. The kids cheer anyway.", "The ball hits me in the face. Rozi says that counts as a header."]), "laugh"); }});
     add("b:terminal", B.terminal, {verb: "Take the bus", run: () => openPop("bus", 0, "lotu")});
     for (const [id, s] of Object.entries(STOPS)) add(`stop:${id}`, [s.sign[0] - 6, s.sign[1] - 20, 14, 20], {verb: `Bus stop: ${s.title}`, run: () => openPop("bus", 0, id)});
     for (const s of SIGNS) add(s.key, [s.at[0] - 12, s.at[1] - 22, 26, 22], {verb: s.verb, run: s.run});
@@ -758,24 +1023,87 @@
   const exitAt = (x, y) => x > W - 9 && Math.abs(y - 830) < 14;
 
   // ------------------------------------------------------------------ the island map for the map window
-  let mapCache = null;
+  // land past the village's east edge, painted the village's own way (for the coast map): the same coast, hills, woods, bushes and palms.
+  // x0..x1 in village coordinates; keep: rects [x, y, w, h] left as open grass (the farm, the road)
+  function wilds(x0, x1, coastY, keep) {
+    const c = canvas2(x1 - x0, H + 120), T = textures(), G = green();
+    const nearK = (x, y, m) => keep.some(([kx, ky, kw, kh]) => x > kx - m && x < kx + kw + m && y > ky - m && y < ky + kh + m);
+    const shore = x => coastY + Math.sin((x - W) / 140) * 16 + Math.sin((x - W) / 53) * 6;      // meets the village's coast at its edge
+    const S0 = []; for (let x = x0 - 30; x <= x1 + 30; x += 12) S0.push([x, shore(x)]);
+    const land = (x, y) => y > shore(x) + 6;
+    paintOn(c, () => {
+      g.save(); g.translate(-x0, 60);
+      R(x0, -60, x1 - x0, H + 120, "#2b6eae"); g.globalAlpha = 0.35; g.fillStyle = pat(T.water); g.fillRect(x0, -60, x1 - x0, H + 120); g.globalAlpha = 1;
+      poly(S0); g.lineJoin = "round"; g.lineWidth = 44; g.strokeStyle = "#3f8ccc"; g.stroke(); g.lineWidth = 22; g.strokeStyle = "#62aee0"; g.stroke();
+      const landPoly = [...S0, [x1 + 30, H + 70], [x0 - 30, H + 70]];
+      poly(landPoly); g.closePath(); g.fillStyle = pat(T.grass); g.fill();
+      g.save(); poly(landPoly); g.closePath(); g.clip();
+      stroke(S0, 18, "#e2d19c"); stroke(S0, 6, "#cdb67c");
+      for (let i = 0; i < 160; i++) { const p = S0[i % S0.length]; R(p[0] + (hash(i) - 0.5) * 10, p[1] + (hash(i + 3) - 0.5) * 10, 1, 1, "#f2e6c0"); }
+      g.restore();
+      for (let i = 0; i < 140; i++) { const x = x0 + hash(i * 3 + 501) * (x1 - x0), y = hash(i * 3 + 502) * H; if (land(x, y)) { g.globalAlpha = 0.1; disc(x, y, 10 + Math.round(hash(i + 7) * 18), G[1]); g.globalAlpha = 1; } }
+      const woods = [];                                                 // forest on the hills, kept off the farm and the road
+      for (let b = 0; b < 9; b++) {
+        const cx = x0 + 60 + hash(b * 7.1 + 3) * (x1 - x0 - 120), cy = shore(cx) + 70 + hash(b * 3.3 + 1) * (H - shore(cx) - 60);
+        let r = 50 + hash(b + 11) * 70;
+        for (const [kx, ky, kw, kh] of keep) r = Math.min(r, Math.hypot(Math.max(kx - cx, 0, cx - kx - kw), Math.max(ky - cy, 0, cy - ky - kh)) - 30);
+        r = Math.min(r, cy - shore(cx) - 30);
+        if (r < 30) continue;
+        const f = []; for (let k = 0; k < 14; k++) { const a = k / 14 * Math.PI * 2, q = r * (0.72 + 0.28 * hash(b * 19 + k)); f.push([cx + Math.cos(a) * q, cy + Math.sin(a) * q * 0.8]); }
+        woods.push(f);
+        g.save(); poly(f); g.closePath(); g.clip(); g.fillStyle = pat(T.forest); g.fillRect(x0, -60, x1 - x0, H + 120); g.restore();
+        f.forEach((a, i) => { const e = f[(i + 1) % f.length], n = Math.round(Math.hypot(e[0] - a[0], e[1] - a[1]) / 12);
+          for (let k = 0; k < n; k++) treeSprite(a[0] + (e[0] - a[0]) * k / n + (hash(b * 7 + i * 3 + k) - 0.5) * 6, a[1] + (e[1] - a[1]) * k / n + (hash(b * 9 + i + k) - 0.5) * 6, 8 + hash(b + i + k) * 6, treeKind(b * 13 + i + k)); });
+      }
+      if (keep.length) {                                                // the woods the farm was cleared from, as in the game, open where the road comes in
+        const [kx, ky, kw, kh] = keep[0], cx = kx + kw / 2, cy = ky + kh / 2, ring = [];
+        for (let k = 0; k < 64; k++) {                                  // a rounded, ragged outline, like the hill forests
+          const a = k / 64 * Math.PI * 2, c = Math.cos(a), sn = Math.sin(a), e = q => Math.sign(q) * Math.pow(Math.abs(q), 0.35);
+          const d = 46 + hash(k * 3.7 + 1) * 34 + Math.sin(k * 0.9) * 8;
+          ring.push([cx + e(c) * (kw / 2 + d), Math.max(shore(cx + e(c) * kw / 2) + 50, cy + e(sn) * (kh / 2 + d))]);
+        }
+        g.save(); g.beginPath(); poly(ring); g.closePath(); g.rect(kx, ky, kw, kh); for (const r of keep.slice(1)) g.rect(...r); g.clip("evenodd");
+        g.fillStyle = pat(T.forest); g.fillRect(x0, -60, x1 - x0, H + 120); g.restore();
+        woods.push(ring.map(([x, y]) => [x, y]));
+        ring.forEach((a, i) => { const e = ring[(i + 1) % ring.length], n = Math.round(Math.hypot(e[0] - a[0], e[1] - a[1]) / 12);
+          for (let k = 0; k < n; k++) { const x = a[0] + (e[0] - a[0]) * k / n + (hash(i * 5 + k) - 0.5) * 6, y = a[1] + (e[1] - a[1]) * k / n + (hash(i * 3 + k * 7) - 0.5) * 6;
+            if (!keep.slice(1).some(([rx, ry, rw, rh]) => x > rx - 8 && x < rx + rw + 8 && y > ry - 8 && y < ry + rh + 8)) treeSprite(x, y, 8 + hash(i + k * 3) * 6, treeKind(i * 17 + k)); } });
+      }
+      const out = [];                                                   // bushes, flowers, rocks, tufts, palms by the beach, and lone trees
+      for (let i = 0; i < 1400; i++) {
+        const x = x0 + 8 + hash(i * 3.1 + 901) * (x1 - x0 - 16), y = 8 + hash(i * 5.7 + 902) * (H - 16), k = hash(i * 1.3 + 909);
+        if (!land(x, y) || nearK(x, y, 12) || woods.some(f => inPoly(f, x, y))) continue;
+        const coast = y < shore(x) + 40;
+        out.push([coast ? (k < 0.55 ? "palm" : k < 0.75 ? "rock" : "tuft") : k < 0.04 ? "tree" : k < 0.08 ? "palm" : k < 0.32 ? "bush" : k < 0.52 ? "flowers" : k < 0.58 ? "rock" : "tuft", Math.round(x), Math.round(y), i]);
+      }
+      for (const [kind, x, y, i] of out.sort((a, b) => a[2] - b[2])) {
+        if (kind === "tree") treeSprite(x, y - 4, 9 + hash(i) * 6, treeKind(i));
+        else { decorAt(kind, x, y, i); if (kind === "palm") g.drawImage(crown(i % 6), Math.round(x + (hash(i) - 0.5) * 10 + 1 - 20), Math.round(y - (22 + hash(i + 3) * 8) - 12)); }
+      }
+      g.restore();
+    });
+    return c;
+  }
+  let mapCache = null, mapCv = null;
   function mapURL() {
     if (mapCache) return mapCache;
     const c = ground(), m = document.createElement("canvas"), k = 0.42;
     m.width = Math.round((W + 2 * 60) * k); m.height = Math.round((H + 2 * 60) * k);
     const x = m.getContext("2d"); x.imageSmoothingEnabled = true; x.imageSmoothingQuality = "high";
     x.drawImage(c, BGM - 60, BGM - 60, W + 120, H + 120, 0, 0, m.width, m.height);
-    mapCache = m.toDataURL();
+    mapCv = m; mapCache = m.toDataURL();
     return mapCache;
   }
   const PLACES = [                                  // labels on the island map: [x, y, label, kind]
     [1040, 600, "Lotu", "town"], [400, 640, "Lahewa harbour", "town"], [1250, 205, "Tuhemberua", "town"], [1430, 396, "Rice paddies", "place"],
     [536, 244, "Pak Darto's grove", "home"], [640, 404, "Yasokhi cottage", "home"], [470, 846, "Pak Jeremy's farm", "home"],
     [1176, 1062, "Zebua ranch", "home"], [1200, 666, "Bus terminal", "place"], [994, 860, "Pasar Lotu", "place"], [212, 300, "Lighthouse", "place"],
+    [1068, 386, "Gereja Lotu", "place"], [512, 556, "Masjid Lahewa", "place"], [876, 396, "SD Lotu", "place"], [1400, 852, "Taman Lotu", "place"], [1526, 862, "Puskesmas", "place"],
+    [1320, 722, "Warung Kopi", "place"],
     [760, 950, "Protected forest", "wild"], [1460, 610, "Protected forest", "wild"], [600, 90, "Samudera Hindia", "sea"], [160, 760, "Lahewa bay", "sea"],
   ];
 
-  window.Village = {W, H, draw, front, solids, blocked, mask, things, near, exitAt, lights, mapURL, PLACES, STOPS, HOME, WHERE,
+  window.Village = {W, H, B, busAt: t => busAt(t), mapCanvas: () => { mapURL(); return mapCv; }, wilds, draw, front, solids, blocked, mask, things, near, exitAt, lights, mapURL, PLACES, STOPS, HOME, WHERE,
                     pad: 60, spawn: [1580, 830], people: () => st, surf: () => { const P = Farmer.pos(); let d = 1e9; for (const [x, y] of COAST) d = Math.min(d, Math.hypot(P.x - x, P.y - y)); return Math.max(0, 1 - d / 260); },
                     penCentre: pid => ({v_cows: [1160, 990], v_pigs: [1268, 880], v_hens: [1113, 910], v_hens2: [625, 491]})[pid] || [0, 0]};
 })();

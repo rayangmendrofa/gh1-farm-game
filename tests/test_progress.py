@@ -449,3 +449,26 @@ def test_prg20_the_second_wave_of_crops_sits_in_the_tree():
     assert all(CROP_TREE[c][1] in CROP_TREE for c in new), "each grows from a crop you already know"
     f = Farm("09:00", seed=2)
     assert f.crop_lock("pineapple") and f.crop_lock("okra")
+
+
+def test_prg_home_furnish_place_move_and_save():
+    f = Farm("10:30", seed=1)
+    s = json.loads(f.state())["farm"]["home"]
+    assert s["size"] == [10, 6] and [it[0] for it in s["items"]][:2] == ["bed", "desk"]
+    f.coins = 1000
+    assert cmd(f, cmd="home", action="buy", id="sofa")["ok"] and f.coins == 450
+    assert not cmd(f, cmd="home", action="place", id="sofa", x=4, y=5)["ok"], "the doorway stays clear"
+    assert not cmd(f, cmd="home", action="place", id="sofa", x=0, y=1)["ok"], "the bed is there"
+    assert not cmd(f, cmd="home", action="place", id="sofa", x=8, y=0)["ok"], "off the edge"
+    assert cmd(f, cmd="home", action="place", id="sofa", x=6, y=3)["ok"] and f.home["box"] == {}
+    i = len(f.home["items"]) - 1
+    assert cmd(f, cmd="home", action="move", i=i, x=6, y=4)["ok"] and f.home["items"][i] == ["sofa", 6, 4]
+    assert not cmd(f, cmd="home", action="take", i=0)["ok"], "the only bed stays"
+    assert cmd(f, cmd="home", action="take", i=i)["ok"] and f.home["box"] == {"sofa": 1}
+    assert not cmd(f, cmd="home", action="place", id="window", x=3, y=-1)["ok"], "a window already hangs there"
+    assert cmd(f, cmd="home", action="look", id="floor:tiles")["ok"] and f.home["floor"] == "tiles" and f.coins == 100
+    assert not cmd(f, cmd="home", action="look", id="wall:brick")["ok"], "too dear"
+    g = Farm("10:30", seed=1)
+    g._load(json.loads(f.save()))
+    assert g.home["floor"] == "tiles" and g.home["box"] == {"sofa": 1} and g.home["items"] == f.home["items"]
+    assert {x["id"] for x in json.loads(meta())["furniture"]} >= {"bed", "sofa", "window", "rug_red"}

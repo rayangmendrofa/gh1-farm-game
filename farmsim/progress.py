@@ -179,6 +179,53 @@ COSMETICS = (
 )
 CO = {c[0]: c for c in COSMETICS}
 
+# the farmhouse inside: furniture you buy once and place on a grid of floor tiles (or on the back wall)
+# id, title, cost, w, h (tiles), layer: floor pieces block each other, rugs lie under them, wall pieces hang on the back wall
+FURNITURE = (
+    ("bed", "Wooden bed", 0, 2, 3, "floor"), ("desk", "Desk with the farm book", 0, 2, 1, "floor"),
+    ("chair", "Chair", 60, 1, 1, "floor"), ("chest", "Storage chest", 0, 1, 1, "floor"),
+    ("bed2", "Double bed", 600, 3, 3, "floor"), ("table", "Dining table", 250, 2, 2, "floor"),
+    ("table_long", "Long table", 400, 3, 2, "floor"), ("stool", "Stool", 40, 1, 1, "floor"),
+    ("bench", "Bench", 150, 3, 1, "floor"), ("sofa", "Sofa", 550, 3, 1, "floor"),
+    ("shelf", "Bookshelf", 300, 2, 1, "floor"), ("cupboard", "Cupboard", 350, 2, 1, "floor"),
+    ("stove", "Wood stove", 300, 2, 1, "floor"), ("jar", "Water jar", 90, 1, 1, "floor"),
+    ("fridge", "Fridge", 650, 1, 1, "floor"), ("plant", "Potted plant", 70, 1, 1, "floor"),
+    ("palm", "Potted palm", 140, 1, 1, "floor"), ("lamp", "Floor lamp", 120, 1, 1, "floor"),
+    ("radio", "Radio", 180, 1, 1, "floor"), ("tv", "Television", 900, 2, 1, "floor"),
+    ("fan", "Electric fan", 200, 1, 1, "floor"), ("guitar", "Guitar", 350, 1, 1, "floor"),
+    ("aquarium", "Aquarium", 700, 2, 1, "floor"), ("cat", "Cat bed (and a cat)", 400, 1, 1, "floor"),
+    ("gong", "Gong", 800, 1, 1, "floor"),
+    ("mat", "Sleeping mat", 80, 2, 3, "rug"), ("rug_red", "Red rug", 150, 3, 2, "rug"),
+    ("rug_blue", "Blue rug", 150, 3, 2, "rug"), ("rug_green", "Woven pandan mat", 120, 3, 2, "rug"),
+    ("window", "Window", 0, 2, 1, "wall"), ("picture_sea", "Painting: Lahewa bay", 200, 1, 1, "wall"),
+    ("picture_farm", "Painting: the farm", 200, 1, 1, "wall"), ("clock", "Wall clock", 150, 1, 1, "wall"),
+    ("shelfwall", "Wall shelf", 120, 2, 1, "wall"), ("calendar", "Calendar", 40, 1, 1, "wall"),
+    ("mirror", "Mirror", 180, 1, 1, "wall"), ("fish", "Mounted fish", 260, 1, 1, "wall"),
+    ("poster", "PLC poster", 90, 1, 1, "wall"),
+    ("galon", "Water dispenser", 150, 1, 1, "floor"), ("dapur", "Kitchen counter with sink", 700, 3, 1, "floor"),
+    ("netbed", "Bed with a mosquito net", 750, 2, 3, "floor"), ("vitrine", "Glass display cabinet", 500, 2, 1, "floor"),
+    ("birdcage", "Songbird in a cage", 300, 1, 1, "floor"), ("sewing", "Sewing machine", 450, 2, 1, "floor"),
+    ("shoerack", "Shoe rack", 120, 2, 1, "floor"), ("laundry", "Laundry rack", 90, 2, 1, "floor"), ("toys", "Toy box", 80, 1, 1, "floor"),
+    ("photos", "Family photos", 120, 2, 1, "wall"), ("caping", "Woven farm hat", 60, 1, 1, "wall"), ("bunting", "Red and white bunting", 90, 3, 1, "wall"),
+)
+FU = {f[0]: f for f in FURNITURE}
+HOME_LOOKS = (("wall:plaster", "Lime plaster", 0), ("wall:bamboo", "Woven bamboo", 250), ("wall:wood", "Timber boards", 300),
+              ("wall:blue", "Sky blue paint", 300), ("wall:flowers", "Flower wallpaper", 350), ("wall:brick", "Bare brick", 450),
+              ("floor:planks", "Wood planks", 0), ("floor:bamboo", "Split bamboo", 250), ("floor:tiles", "Patterned tiles", 350),
+              ("floor:stone", "Flagstones", 400), ("floor:carpet", "Carpet", 450))
+HL = {c[0]: c for c in HOME_LOOKS}
+HOME_KEEP = ("bed", "desk")                      # you can move these, not put the last one away
+
+
+def home_size(level: int) -> tuple[int, int]:
+    """The farmhouse's room, in floor tiles: it grows with the house."""
+    return (10, 6) if level <= 2 else (12, 7) if level <= 4 else (14, 8) if level <= 7 else (16, 9)
+
+
+def new_home() -> dict:
+    return {"wall": "plaster", "floor": "planks", "looks": ["wall:plaster", "floor:planks"], "box": {},
+            "items": [["bed", 0, 0], ["desk", 4, 0], ["chair", 4, 1], ["chest", 9, 0], ["window", 2, -1], ["window", 6, -1]]}
+
 # the farm year: 4 seasons of 7 days, as in Indonesia (dry, the change to wet, wet, the change back)
 SEASON_DAYS = 7
 SEASONS = (
@@ -344,6 +391,7 @@ class Farm:
         self.parts = {k: STARTER[1].get(k, 0) for k in PT}
         self.owned = [c[0] for c in COSMETICS if c[3] == 0]
         self.style = {"outfit": "farmer", "paint": "white", "path": "gravel", "decor": []}
+        self.home = new_home()
         self.repairs: list[dict] = []                    # faults found but not fixed yet
         self.today = {"weather": "clear", "heat": False, "hot": None, "glut": None, "festival": None,
                       "drought": False, "flood": False, "merchant": None}
@@ -857,6 +905,76 @@ class Farm:
         else:
             self.style[slot] = cid.split(":")[1]
 
+    # ------------------------------------------------------------------ the farmhouse inside
+    def _fits(self, fid: str, x: int, y: int, skip: int = -1) -> bool:
+        w, h = home_size(self.level)
+        _, _t, _c, fw, fh, layer = FU[fid]
+        if layer == "wall":
+            if y != -1 or not 0 <= x <= w - fw:
+                return False
+        elif not (0 <= x <= w - fw and 0 <= y <= h - fh):
+            return False
+        if layer == "floor" and y + fh == h and x <= w // 2 and x + fw > w // 2 - 1:
+            return False                                                   # the doorway stays clear
+        for i, (oid, ox, oy) in enumerate(self.home["items"]):
+            o = FU[oid]
+            if i == skip or o[5] != layer:
+                continue
+            if x < ox + o[3] and ox < x + fw and (layer == "wall" or (y < oy + o[4] and oy < y + fh)):
+                return False
+        return True
+
+    def home_action(self, m: dict):
+        """Buy, place, move and put away furniture; choose the walls and the floor."""
+        a, hm = m["action"], self.home
+        if a == "buy":
+            fid = m["id"]
+            cost = FU[fid][2]
+            if self.coins < cost:
+                raise ValueError(f"needs {cost} coins")
+            self.coins -= cost
+            hm["box"][fid] = hm["box"].get(fid, 0) + 1
+            return {"bought": fid}
+        if a == "look":
+            lid = m["id"]
+            cost = HL[lid][2]
+            if lid not in hm["looks"]:
+                if self.coins < cost:
+                    raise ValueError(f"needs {cost} coins")
+                self.coins -= cost
+                hm["looks"].append(lid)
+            slot, name = lid.split(":")
+            hm[slot] = name
+            return None
+        if a == "place":
+            fid, x, y = m["id"], int(m["x"]), int(m["y"])
+            if hm["box"].get(fid, 0) < 1:
+                raise ValueError("you don't have one in the box")
+            if not self._fits(fid, x, y):
+                raise ValueError("it doesn't fit there")
+            hm["box"][fid] -= 1
+            if not hm["box"][fid]:
+                del hm["box"][fid]
+            hm["items"].append([fid, x, y])
+            return None
+        i = int(m["i"])
+        if not 0 <= i < len(hm["items"]):
+            raise IndexError(i)
+        fid = hm["items"][i][0]
+        if a == "move":
+            x, y = int(m["x"]), int(m["y"])
+            if not self._fits(fid, x, y, skip=i):
+                raise ValueError("it doesn't fit there")
+            hm["items"][i] = [fid, x, y]
+            return None
+        if a == "take":
+            if fid in HOME_KEEP and sum(1 for it in hm["items"] if it[0] == fid) == 1:
+                raise ValueError(f"the house needs its {FU[fid][1].lower()}")
+            hm["items"].pop(i)
+            hm["box"][fid] = hm["box"].get(fid, 0) + 1
+            return None
+        raise ValueError(a)
+
     def repair(self, hi: int, fault: str, hire: bool, clean: bool = False):
         rep = next((r for r in self.repairs if r["house"] == hi and r["fault"] == fault), None)
         if rep is None:
@@ -1217,6 +1335,8 @@ class Farm:
             return self.use(m["item"])
         if c == "cosmetic":
             return self.cosmetic(m["id"])
+        if c == "home":
+            return self.home_action(m)
         if c == "animals":
             return self.animals(m["action"], m["pen"], int(m.get("n", 1)))
         if c == "shroom":
@@ -1334,6 +1454,7 @@ class Farm:
                 "ach": self.ach, "trouble": self.trouble, "problems_on": self.problems_on,
                 "friends": self.friends, "hearts": {n: self.hearts(n) for n in NB}, "world": self.world, "favour": self.favour,
                 "tools": self.tools, "parts": self.parts, "owned": self.owned, "style": self.style,
+                "home": {**self.home, "size": home_size(self.level)},
                 "repairs": [{**r, "tools": FIX[r["fault"]][0], "parts": FIX[r["fault"]][1],
                              "missing": self.missing(FIX[r["fault"]])} for r in self.repairs],
                 "events": self.events,
@@ -1349,7 +1470,7 @@ class Farm:
             "lost": self.lost, "ach": self.ach, "cleared": self.cleared, "crops_done": self.crops_done,
             "upgrades": self.upgrades, "items": self.items, "problems_on": self.problems_on,
             "ranch": self.ranch.save(), "land": self.land, "shroom": self.shroom.save(),
-            "tools": self.tools, "parts": self.parts, "owned": self.owned, "style": self.style,
+            "tools": self.tools, "parts": self.parts, "owned": self.owned, "style": self.style, "home": self.home,
             "repairs": self.repairs, "order": self.order, "today": self.today, "day": self._day,
             "ponds": getattr(self.ranch, "ponds", 0), "produce": self.produce,
             "friends": self.friends, "world": self.world, "favour": self.favour,
@@ -1409,6 +1530,26 @@ class Farm:
                 if f"{slot}:{st.get(slot)}" in self.owned:
                     self.style[slot] = st[slot]
             self.style["decor"] = [c for c in st.get("decor", []) if c in self.owned and c.startswith("decor:")]
+        hm = d.get("home")
+        if isinstance(hm, dict):
+            self.home = new_home()
+            self.home["looks"] = list(dict.fromkeys(self.home["looks"] + [x for x in hm.get("looks", []) if x in HL]))
+            for slot in ("wall", "floor"):
+                if f"{slot}:{hm.get(slot)}" in self.home["looks"]:
+                    self.home[slot] = hm[slot]
+            self.home["box"] = {k: int(v) for k, v in hm.get("box", {}).items() if k in FU and int(v) > 0}
+            self.home["items"] = []
+            for it in hm.get("items", []):                            # anything that no longer fits goes back in the box
+                fid, x, y = it[0], int(it[1]), int(it[2])
+                if fid not in FU:
+                    continue
+                if self._fits(fid, x, y):
+                    self.home["items"].append([fid, x, y])
+                else:
+                    self.home["box"][fid] = self.home["box"].get(fid, 0) + 1
+            for k in HOME_KEEP:
+                if not any(it[0] == k for it in self.home["items"]):
+                    self.home["items"] += [it for it in new_home()["items"] if it[0] == k and self._fits(*it)]
         for lv in range(2, level_of(self.xp) + 1):                    # gifts for levels reached before they existed
             if LEVEL_REWARDS.get(lv) and LEVEL_REWARDS[lv] not in self.owned:
                 self.owned.append(LEVEL_REWARDS[lv])
@@ -1452,6 +1593,8 @@ def meta() -> str:
               "tools": [{"id": t[0], "title": t[1], "desc": t[2], "cost": t[3]} for t in TOOLS],
               "parts": [{"id": t[0], "title": t[1], "desc": t[2], "cost": t[3]} for t in PARTS],
               "cosmetics": [{"id": c[0], "slot": c[1], "title": c[2], "cost": c[3]} for c in COSMETICS],
+              "furniture": [{"id": f[0], "title": f[1], "cost": f[2], "w": f[3], "h": f[4], "layer": f[5]} for f in FURNITURE],
+              "home_looks": [{"id": c[0], "title": c[1], "cost": c[2]} for c in HOME_LOOKS],
               "pens": {k: {"title": v[0], "animal": v[1], "cap": v[2], "cost": v[3], "level": v[4]} for k, v in PENS.items()},
               "shrooms": {k: {kk: v[kk] for kk in ("name", "local", "bag", "sell", "flushes", "spawn_h", "fruit_h", "t", "rh")} for k, v in SPECIES.items()},
               "shroom_ups": {k: {"title": v[0], "desc": v[1], "cost": v[2], "level": v[3]} for k, v in SHROOM_UPS.items()},
