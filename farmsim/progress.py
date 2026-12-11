@@ -17,12 +17,20 @@ from .crops import CROPS, ZONE_M2
 from .plant import PlantConfig
 from .mushroom import BUILD_COST as SHROOM_COST, BUILD_LEVEL as SHROOM_LEVEL, SPECIES, UPGRADES as SHROOM_UPS, Kumbung
 from .ranch import ANIMALS, FISH_GROW_H, MANURE_PER_TEA, PENS, Ranch
+from .endeavours import (ANGLER_FEE, ANGLER_SEASON, ANGLERS, CALF_K, DIRTY_BELOW, ENDEAVOURS, FISH_CATCH, PARTNER,
+                         PARTNER_SHARE, SCHOOL_DAY, SCHOOL_FEE, SCHOOL_KIDS, WEATHER_K, WEEKEND, WEEKEND_K, ZOO_FEE, ZOO_VISITORS)
+from .vehicles import (BIKE_K, CITY_MARKET_K, NENEK_GIFT, NENEK_XP, VEHICLES, WEEK_DAYS, WHOLESALE_K, WHOLESALE_PACK)
+from .machines import (AREAS, CLEAN_BELOW, FEED_BELOW, KEEP, LOW_TANK, MACHINES, RESERVE, SELL_HOUR, SHROOM_SWEEP_BELOW,
+                       STAFF)
+from .story import CHAINS, CHAPTERS, INTRO, INTRO_OLD, KEEPSAKES, LETTERS, STORY_ACTIVITY, STORY_FOLK
 from .webdemo import TICKS_PER_MIN, WEB_FAULTS, Demo
 
 PRICE = {"kangkung": 0.6, "lettuce": 0.8, "tomato": 1.5, "chili": 4.0, "cucumber": 1.0, "strawberry": 4.0,
          "melon": 2.5, "amaranth": 0.7, "pakchoi": 1.0, "longbean": 1.4, "eggplant": 1.3, "shallot": 3.0,
          "paprika": 5.0, "rice": 10.0, "corn": 4.5, "ginger": 6.0, "cassava": 5.0, "sugarcane": 3.0,
-         "okra": 2.0, "bittergourd": 2.0, "pumpkin": 1.6, "watermelon": 1.2, "sweetpotato": 4.0, "patchouli": 20.0, "pineapple": 4.5}   # coins per kg
+         "okra": 2.0, "bittergourd": 2.0, "pumpkin": 1.6, "watermelon": 1.2, "sweetpotato": 4.0, "patchouli": 20.0, "pineapple": 4.5,
+         "lemongrass": 2.6, "torchginger": 7.0, "papaya": 1.6, "banana": 2.4, "dragonfruit": 4.0,
+         "red_rice": 16.0, "coffee": 30.0, "cocoa": 22.0, "vanilla": 250.0, "durian": 18.0}   # coins per kg
 # heat-tolerant crops first: lettuce and strawberry need a cool house, which a tropical one is not
 # crop tree: crop -> (level, parent crop to harvest first, upgrade it needs, row, column in the tree view)
 CROP_TREE = {
@@ -37,7 +45,48 @@ CROP_TREE = {
     "sweetpotato": (4, "cassava", None, 4, 3), "pineapple": (6, "sugarcane", "fog", 4, 4),
     "patchouli": (6, "rice", None, 5, 0), "okra": (5, "corn", None, 5, 1), "bittergourd": (5, "ginger", None, 5, 2),
     "watermelon": (5, "sweetpotato", "solar", 5, 3), "pumpkin": (7, "pineapple", None, 5, 4),
+    "red_rice": (4, "rice", None, 6, 0), "lemongrass": (4, "ginger", None, 6, 1), "torchginger": (5, "ginger", None, 6, 2),
+    "papaya": (5, "watermelon", None, 6, 3), "dragonfruit": (7, "pumpkin", None, 6, 4),
+    "coffee": (6, "lemongrass", None, 7, 1), "cocoa": (6, "torchginger", None, 7, 2), "banana": (6, "papaya", None, 7, 3),
+    "durian": (8, "dragonfruit", None, 7, 4), "vanilla": (8, "cocoa", None, 8, 2),
 }
+# heirloom seed: crop -> (the keepsake that opens it, whose story gives it)
+# Cheats, typed in the More menu's cheat box, are named after Nias dishes. Each is
+# key -> (what it does, the dish's full name, the hint shown in the cheat list).
+# Typing the full name works too ("gowi nifufu 5", "kofo-kofo", "ni'owuru").
+CHEATS = {
+    "harinake": ("coins", "Harinake", "harinake N: a feast's worth of coins, add N (10000)"),
+    "fakhe": ("xp", "Fakhe Nifalogu", "fakhe nifalogu N: clay-pot rice, add N xp (1000)"),
+    "hambae": ("level", "Hambae Nititi", "hambae nititi N: jump to level N (10)"),
+    "niowuru": ("shed", "Ni'owuru", "ni'owuru N: salted stores, N of every part and item, and every tool (10)"),
+    "gowi": ("seeds", "Gowi Nifufu", "gowi nifufu N: N seed packets of every open crop (10)"),
+    "lehendalo": ("crops", "Lehendalo Nifange", "lehendalo nifange: every crop counts as grown, so the tree opens by level"),
+    "nibini": ("keeps", "Nibini Ogo", "nibini ogo: every keepsake, wrapped in banana leaf (opens heirlooms and hires)"),
+    "babae": ("hearts", "Babae", "babae NAME N: a villager (or all) to N hearts (10)"),
+    "silio": ("grow", "Silio Guro", "silio guro: every growing bed ripe now, as if roasted on the embers"),
+    "kofo": ("ranch", "Kofo-kofo", "kofo-kofo: every pen fed, clean and healthy"),
+    "gawu": ("fix", "Gawu Sivo", "gawu sivo: clear every fault and problem"),
+    "help": ("help", "Help", "help: list the cheats"),
+}
+HEIRLOOM = {"red_rice": ("red_rice", "Bu Sari"), "coffee": ("seed_counter", "Koh Hendra"), "cocoa": ("seed_counter", "Koh Hendra"),
+            "vanilla": ("seed_tip", "Ina Mawar"), "durian": ("blessing", "Ama Faogoli")}
+# seed packets: one packet plants one bed
+SEED_SHARE = 0.08                                       # a packet costs about this share of what one bed of the crop sells for
+SEED_HOT, SEED_GLUT = 1.4, 0.6                          # a crop in demand has dear seed, one in glut cheap seed
+RARE_SEED = 1.5                                         # heirloom packets cost more, unless you're Koh Hendra's partner
+START_SEEDS = {"kangkung": 3}
+OLD_SAVE_SEEDS = 3                                      # packets of every open crop for a farm saved before seed packets
+SEED_GIFT = 2                                           # Bu Sari's packets of kangkung when you have no seed and no money
+DRIED = ("coffee", "cocoa", "vanilla")                  # crops the drying rack sells for more
+DRY_K = 1.5
+COAT_BEDS = 3                                           # beds one seed coating covers
+COAT_HEAD = 0.25                                        # ...which start this far grown
+SPRINKLE_K = 1.25
+
+
+def seed_base(crop: str) -> int:
+    v = CROPS[crop]["variants"][0]
+    return max(10, round(v[2] * ZONE_M2 * PRICE[crop] * SEED_SHARE / 5) * 5)
 LEVELS = (0, 1200, 4000, 10000, 20000, 35000, 55000, 80000, 115000, 160000)   # xp (= kg harvested) for level 1..10
 # the farmhouse grows with every level (title, what changes)
 HOUSE_STAGES = (
@@ -91,6 +140,8 @@ ITEMS = (
     ("lamp", "Grow lamps", "Crops grow at night and on dull days, for 6 hours.", 300, 360),
     ("bees", "Bee hive", "25 % more kg from every harvest, for a day.", 400, 1440),
     ("market", "Market day", "Produce sells for 50 % more, for 12 hours.", 500, 720),
+    ("coat", "Seed coating", "The next three beds you plant start a quarter grown.", 250, 0),
+    ("sprinkler", "Sprinkler line", "A fine overhead spray: crops grow 25 % faster, for 12 hours.", 350, 720),
 )
 IT = {i[0]: i for i in ITEMS}
 
@@ -118,7 +169,8 @@ TECH_FEE = 250                                          # or hire the technician
 # market: tools are bought once, parts are used up by a repair or a build
 TOOLS = (("wrench", "Pipe wrench", "Pipes, valves and the vent drive.", 300),
          ("multimeter", "Multimeter", "Motors, sensors and cables.", 500),
-         ("ladder", "Ladder", "Anything on the roof.", 400))
+         ("ladder", "Ladder", "Anything on the roof.", 400),
+         ("dryer", "Drying rack", "Dries coffee, cocoa and vanilla in the sun: they sell for 50 % more.", 1500))
 PARTS = (("pipe_kit", "Pipe kit", "Fittings, seals and a strainer screen.", 120),
          ("drippers", "Dripper kit", "New drippers for one bed.", 80),
          ("fertilizer", "Fertilizer sack", "Refills or remixes stock tank A.", 100),
@@ -176,7 +228,12 @@ COSMETICS = (
     ("decor:dog", "decor", "Guard dog", 800), ("decor:windmill", "decor", "Windmill", 900),
     ("decor:fountain", "decor", "Fountain", 700), ("decor:ducks", "decor", "Ducks on the pond", 400),
     ("decor:bunting", "decor", "Festival bunting", 300),
+    ("outfit:batik", "outfit", "Batik shirt and peci", 700), ("outfit:raincoat", "outfit", "Raincoat and caping", 500),
+    ("outfit:warrior", "outfit", "Nias warrior costume", 1500),
+    ("paint:teal", "paint", "Lagoon teal frame", 550), ("paint:orange", "paint", "Papaya orange frame", 550),
+    ("decor:hombo", "decor", "Hombo batu, a jumping stone", 1200), ("decor:lights", "decor", "Garden lights", 400),
 )
+GIFT_ONLY = {"outfit:warrior": "Ama Faogoli's story"}     # cosmetics you're given, not sold
 CO = {c[0]: c for c in COSMETICS}
 
 # the farmhouse inside: furniture you buy once and place on a grid of floor tiles (or on the back wall)
@@ -248,6 +305,7 @@ FESTIVAL_GIFT = 300
 DROUGHT_CHANCE, DROUGHT_REFILL = 0.3, 0.4                # dry season: chance per day, the well's refill rate left
 FLOOD_DIRT = 40.0                                        # a wet-season storm muddies every pen
 MERCHANT_CHANCE, MERCHANT_DISCOUNT = 0.25, 0.6
+MERCHANT_SEEDS = 0.4                                    # of the merchant's days, the share he sells seed instead
 RAID_CHANCE = 0.15                                       # a monitor lizard at the coop, once a night
 MARKET_UP, MARKET_DOWN = 1.8, 0.6                       # today's price for the crop in demand / in glut
 ORDER_CHANCE, ORDER_DAYS = 0.5, 3
@@ -291,13 +349,14 @@ TOWNSFOLK = (
     ("mawar", "Ina Mawar", "Runs the busiest stall at Pasar Lotu, the local market. Knows every price and every rumour.", ("egg", "milk"), (
         (3, "market_day", "Market day", "She saves you a spot for a busy market day.", ("item", "market", 1)),
         (6, "grain_sacks", "Sacks of grain", "Three sacks of chicken grain from her stall.", ("part", "grain", 3)))),
-    ("jeremy", "Pak Jeremy", "A tall, loud Englishman who used to present a car show on TV, bought the hill farm and a tractor far too big for it.", ("milk", "truffle"), (
+    ("jeremy", "Pak Jeremi", "Jeremi Gulö, a retired radio DJ from Medan. He binge-watched Clarkson's Farm, then bought the hill farm and a tractor far too big for it.", ("milk", "truffle"), (
         (3, "spare_cable", "A cable he swears he doesn't need", "Spare cable from his shed. He bought far too much.", ("part", "cable", 1)),
-        (6, "farm_shop_cut", "Farm-shop takings", "He insists you take a cut of his farm shop. It's the best farm shop in the world, he says.", ("coins", 600)))),
+        (6, "farm_shop_cut", "Farm-shop takings", "He insists you take a cut of his farm shop. The best farm shop in the world, he announces, like on the telly.", ("coins", 600)))),
     ("halawa", "Pak Halawa", "Drives the village bus from the Lotu terminal round the north coast.", ("fish", "egg"), (
         (3, "free_bus", "Free bus pass", "Friends ride free on his bus.", ("perk", "free_bus")),
         (6, "bus_tip", "Shortcut gossip", "He shares the market gossip he hears on his route, and a tip.", ("coins", 300)))),
 )
+TOWNSFOLK += STORY_FOLK
 NPCS = NEIGHBOURS + TOWNSFOLK
 NB = {n[0]: n for n in NPCS}
 VISITORS = BUILDERS = ("sari", "darto", "yuni")       # the neighbours who drop by the farm, and build there
@@ -309,11 +368,12 @@ ACTIVITY = {                                            # something to do with e
     "yasokhi": ("kite", "Fly the kite with Rozi and Lina", ("pts", 2)),
     "dodo": ("fishing", "Go fishing with Ama Dodo", ("produce", "fish", 2)),
     "zebua": ("milking", "Help Ita with the milking", ("produce", "milk", 2)),
-    "jeremy": ("tractor", "Help start the giant tractor", ("pts", 2)),
+    "jeremy": ("tractor", "Help start the Lambo, his giant tractor", ("pts", 2)),
     "hendra": ("stock", "Sort the new stock with Koh Hendra", ("coins", 80)),
     "mawar": ("stall", "Serve customers at Ina Mawar's stall", ("pts", 2)),
     "halawa": ("route", "Ride along and call the stops", ("pts", 2)),
 }
+ACTIVITY.update(STORY_ACTIVITY)
 BUS_FARE = 15
 FRIEND_PTS = 3                                          # friendship points per heart; 10 hearts at most
 TALK_PTS, GIFT_PTS, LIKED_PTS, FAVOUR_PTS = 1, 1, 2, 3
@@ -355,6 +415,27 @@ ACHIEVEMENTS = (
     ("dairy", "Dairy farmer", "Collect 100 L of milk."),
     ("angler", "Angler", "Harvest the fish pond three times."),
     ("fashionable", "Fashionable", "Own ten cosmetics."),
+    ("seed_trader", "Seed trader", "Buy 50 packets of seed."),
+    ("heirloom", "Heirloom grower", "Harvest a crop grown from heirloom seed."),
+    ("first_machine", "Labour saver", "Buy your first farm machine."),
+    ("first_hire", "Boss", "Hire your first farm hand."),
+    ("hands_off", "Hands off", "Every part of the farm runs by itself."),
+    ("host", "Empang host", "Open the fishing hut."),
+    ("zookeeper", "Zookeeper", "Welcome 200 visitors to the petting zoo."),
+    ("biker", "Easy rider", "Buy the motorbike."),
+    ("driver", "Road trip", "Buy the car."),
+    ("come_back", "Come back often", "Finish Grandpa's notebook."),
+    # the story
+    ("notebook", "Grandpa's notebook", "Find Grandpa's notebook."),
+    ("first_page", "Start small", "Finish the first page of the notebook."),
+    ("halfway", "Halfway home", "Finish three pages of the notebook."),
+    ("good_people", "Good people", "Win the promise of three people to keep the farm."),
+    ("listener", "Good listener", "Finish a part of someone's story."),
+    ("historian", "Village historian", "Hear the whole story of five people."),
+    ("whole_coast", "The whole coast", "Hear every story on the coast."),
+    ("keepsakes", "Keepsakes", "Collect ten keepsakes."),
+    ("pen_pal", "Pen pal", "Get three letters from Grandma."),
+    ("best_friend", "Best friends", "Reach 10 hearts with someone."),
     ("rich", "Well off", "Have 50,000 coins at once."),
     ("grand_home", "Grand homestead", "Reach level 10: the joglo homestead."),
 )
@@ -407,6 +488,25 @@ class Farm:
         self.friends = {n: 0 for n in NB}                # friendship points
         self.world: list[str] = []                       # what neighbours built on the farm
         self.favour = None                               # a neighbour's request: crop kg or basket items, by a day
+        self.chapter = 0                                 # notebook chapters finished
+        self.chains = {n: 0 for n in CHAINS}             # steps of each villager's story finished
+        self.keeps: list[str] = []                       # keepsakes
+        self.letters: list[str] = []                     # Grandma's letters
+        self.seeds = dict(START_SEEDS)                   # seed packets in the shed: crop -> packets
+        self.packets = 0                                 # packets ever bought
+        self.coated = 0                                  # beds still to plant with coated seed
+        self.machines: dict[str, bool] = {}              # machines bought: id -> switched on
+        self.staff: list[str] = []                       # hired hands
+        self.paid: list[str] = []                        # ...paid today, so they come to work
+        self.auto_log: list[str] = []                    # what the machines and hands did lately, newest first
+        self._short: set[str] = set()                    # supplies already reported missing today
+        self.cheated = False                             # a cheat was used on this farm
+        self.ventures: list[str] = []                    # endeavours built: the jetty, the fishing hut, the petting zoo
+        self.guests = {"anglers": 0, "visitors": 0, "school": 0, "earned": 0}   # all time
+        self.vehicles: list[str] = []
+        self.city = {"day": -1, "done": [], "nenek_season": -1}   # today's stops in Gunungsitoli
+        self.ended = False                               # you drove to the airport: the farm runs on, you visit
+        self.week_from = 0.0                             # coins at the start of the week, for Pak Halawa's report
         if save:
             self._load(save)
         else:
@@ -445,6 +545,7 @@ class Farm:
         lamp = 0.6 if "lamp" in self.boosts else 0.0
         for h in self.houses:
             h.light_floor = lamp
+            h.growth = getattr(h, "day_growth", 1.0) * (SPRINKLE_K if "sprinkler" in self.boosts else 1.0)
             h.run(n)
         t = self.houses[0].ticks
         for k, until in list(self.boosts.items()):
@@ -486,6 +587,8 @@ class Farm:
             self._hour = hour
             self._maybe_problem()
             self._maybe_critters()
+            self._automate(hour)
+            self._turn_page()
 
     @staticmethod
     def season_of(day: int):
@@ -514,7 +617,7 @@ class Farm:
         for h in self.houses:
             self._sky(h)
             h.in_season = set(season[4])
-            h.growth = 1.3 if fest and fest[0] == "planting" else 1.0
+            h.day_growth = h.growth = 1.3 if fest and fest[0] == "planting" else 1.0
             h.b.plant.cfg.refill_lph = PlantConfig().refill_lph * (DROUGHT_REFILL if self.today["drought"] else 1.0)
 
     def _new_day(self):
@@ -527,10 +630,16 @@ class Farm:
         hot = r.choice(opens)
         glut = r.choice([c for c in opens if c != hot]) if len(opens) > 1 else None
         merchant = None
-        offer = [c for c in COSMETICS if c[3] > 0 and c[0] not in self.owned]
-        if offer and r.random() < MERCHANT_CHANCE:
-            c = r.choice(offer)
-            merchant = {"id": c[0], "title": c[2], "price": round(c[3] * MERCHANT_DISCOUNT, -1)}
+        offer = [c for c in COSMETICS if c[3] > 0 and c[0] not in self.owned and c[0] not in GIFT_ONLY]
+        seedy = r.random() < MERCHANT_SEEDS                 # the merchant's other trade: rare packets
+        if (offer or seedy) and r.random() < MERCHANT_CHANCE:
+            if seedy or not offer:
+                c = r.choice(sorted(opens, key=lambda k: -seed_base(k))[:6])
+                merchant = {"id": "seeds:" + c, "title": f"Three packets of {CROPS[c]['name'].lower()} seed", "seeds": c, "n": 3,
+                            "price": round(3 * seed_base(c) * MERCHANT_DISCOUNT, -1)}
+            else:
+                c = r.choice(offer)
+                merchant = {"id": c[0], "title": c[2], "price": round(c[3] * MERCHANT_DISCOUNT, -1)}
         self.today = {**wx, "hot": hot, "glut": glut, "festival": fest[0] if fest else None,
                       "drought": sid == "dry" and r.random() < DROUGHT_CHANCE,
                       "flood": sid in ("wet", "to_wet") and wx["weather"] == "storm", "merchant": merchant}
@@ -571,6 +680,23 @@ class Farm:
             self.events.append({"type": "favour_failed", **self.favour})
             self.favour = None
         self._neighbour_day()
+        self._short.clear()
+        self._guests()
+        self.paid = []
+        for sid in self.staff:                           # wages: a hand you can't pay stays home today
+            wage = STAFF[sid][3]
+            if self.coins >= wage:
+                self.coins -= wage
+                self.paid.append(sid)
+            else:
+                self.events.append({"type": "staff_unpaid", "who": sid, "wage": wage})
+        if self.ended and self._day % WEEK_DAYS == 0:     # Pak Halawa's weekly report, once you've gone home
+            self.events.append({"type": "weekly", "earned": round(self.coins - self.week_from), "coins": round(self.coins)})
+            self.week_from = self.coins
+        if (not any(self.seeds.values()) and not any(b.crop for h in self.houses for b in h.beds)
+                and self.coins < self.seed_price("kangkung")):        # no seed, nothing growing and no money: never stuck
+            self.seeds["kangkung"] = SEED_GIFT
+            self.events.append({"type": "seed_gift", "crop": "kangkung", "n": SEED_GIFT})
         self.events.append({"type": "new_day", **self.calendar(), **self.today, "order": new_order,
                             "season_title": self.season_of(self._day)[1],
                             "festival_title": fest[1] if fest else None, "festival_desc": fest[2] if fest else None})
@@ -656,20 +782,47 @@ class Farm:
         fest_k = 1.5 if fest == "harvest" and crop else 2.0 if fest == "fair" and crop is None else 1.0
         return (1.2 if "cold" in self.upgrades else 1.0) * (1.5 if "market" in self.boosts else 1.0) * news * fest_k
 
+    def seed_price(self, crop: str) -> int:
+        """Today's price of one packet: dearer when the crop is in demand, cheaper in a glut, and a little drift."""
+        k = SEED_HOT if crop == self.today["hot"] else SEED_GLUT if crop == self.today["glut"] else 1.0
+        drift = 0.9 + 0.2 * ((self._day * 7919 + sum(map(ord, crop)) * 104729) % 1000) / 1000
+        rare = RARE_SEED if crop in HEIRLOOM and "seed_counter" not in self.keeps else 1.0
+        return max(5, round(seed_base(crop) * k * drift * rare / 5) * 5)
+
+    def buy_seeds(self, crop: str, n=1) -> dict:
+        if crop not in CROP_TREE:
+            raise ValueError(f"unknown crop {crop!r}")
+        why = self.crop_lock(crop)
+        if why:
+            raise ValueError(f"{CROPS[crop]['name']} is locked: {why}")
+        n = max(1, min(99, int(n)))
+        cost = self.seed_price(crop) * n
+        if self.coins < cost:
+            raise ValueError(f"needs {cost} coins")
+        self.coins -= cost
+        self.seeds[crop] = self.seeds.get(crop, 0) + n
+        self.packets += n
+        if self.packets >= 50:
+            self._award("seed_trader")
+        return {"crop": crop, "n": n, "cost": cost}
+
     def _harvest(self, hi: int, z: int) -> dict:
         h = self.houses[hi]
         bed = h.beds[z]
         crop, health, ripe = bed.crop, bed.health, bed.stage == "ripe"
         look = json.loads(h.state())["weather"]["look"] if ripe else ""
+        variant = bed.variant
         kg = h.beds[z].harvest()
         if ripe:
             h.harvested_kg += kg
             h.harvests += 1
         h.apply_recipe()
+        if ripe and self.machines.get("seeder"):           # the auto-seeder puts the same crop straight back in
+            self._reseed(hi, z, crop, variant)
         if kg <= 0:
             return {"kg": 0}
         kg *= 1.25 if "bees" in self.boosts else 1.0
-        coins = kg * PRICE[crop] * self.price_mult(crop)
+        coins = kg * PRICE[crop] * self.price_mult(crop) * (DRY_K if crop in DRIED and "dryer" in self.tools else 1.0)
         self._gain(kg, coins, crop, health, look)
         if self.today.get("drought"):
             self._award("dry_spell")
@@ -699,7 +852,7 @@ class Farm:
         self._award("first_harvest")
         for n, a in ((self.harvests >= 10, "regular"), (self.kg >= 1000, "tonne"), (self.kg >= 10000, "ten_tonnes"),
                      (len(self.crops_done) == len(CROPS), "catalogue"), (health >= 95, "perfect"),
-                     (look in ("rain", "storm"), "weathered")):
+                     (look in ("rain", "storm"), "weathered"), (crop in HEIRLOOM, "heirloom")):
             if n:
                 self._award(a)
         self._levelled(before)
@@ -722,6 +875,8 @@ class Farm:
     def crop_lock(self, crop: str) -> str:
         """Why a crop is still locked ('' when it is open)."""
         lv, parent, up, *_ = CROP_TREE[crop]
+        if crop in HEIRLOOM and HEIRLOOM[crop][0] not in self.keeps:
+            return f"heirloom seed: a gift from {HEIRLOOM[crop][1]}'s story"
         if parent and parent not in self.crops_done:
             return f"harvest {CROPS[parent]['name'].lower()} first"
         if up and up not in self.upgrades:
@@ -873,9 +1028,12 @@ class Farm:
         if self.coins < m["price"]:
             raise ValueError(f"needs {m['price']} coins")
         self.coins -= m["price"]
-        self.owned.append(m["id"])
         self.today["merchant"] = None
         self._award("bargain")
+        if m.get("seeds"):                               # a bundle of seed packets
+            self.seeds[m["seeds"]] = self.seeds.get(m["seeds"], 0) + m["n"]
+            return {"bought": m["id"]}
+        self.owned.append(m["id"])
         self._award("stylish")
         self._after_cosmetic()
         return {"bought": m["id"]}
@@ -890,6 +1048,8 @@ class Farm:
             raise ValueError(cid)
         _, slot, _title, cost = CO[cid]
         if cid not in self.owned:
+            if cid in GIFT_ONLY:
+                raise ValueError(f"not for sale: a gift from {GIFT_ONLY[cid]}")
             if self.coins < cost:
                 raise ValueError(f"needs {cost} coins")
             self.coins -= cost
@@ -1013,11 +1173,11 @@ class Farm:
             if pid == "pond":
                 if p.n:
                     raise ValueError("harvest the pond before you stock it again")
-                n = PENS[pid][2]
+                n = self.ranch.cap(pid)
             if n < 1:
                 raise ValueError("buy at least one")
-            if p.n + n > PENS[pid][2]:
-                raise ValueError(f"the {PENS[pid][0].lower()} holds {PENS[pid][2]}")
+            if p.n + n > self.ranch.cap(pid):
+                raise ValueError(f"the {PENS[pid][0].lower()} holds {self.ranch.cap(pid)}")
             if self.coins < a["price"] * n:
                 raise ValueError(f"needs {a['price'] * n} coins")
             self.coins -= a["price"] * n
@@ -1120,6 +1280,11 @@ class Farm:
                                     "who": who, "id": pid, "title": title, "desc": desc, "gift": gift})
         if self.hearts(who) > before:
             self.events.append({"type": "friendship", "who": who, "hearts": self.hearts(who)})
+            if self.hearts(who) >= 10:
+                self._award("best_friend")
+            k = self.chains.get(who, 99)
+            if k < len(CHAINS[who]) and before < CHAINS[who][k]["hearts"] <= self.hearts(who):
+                self.events.append({"type": "story_open", "who": who, "step": k, "title": CHAINS[who][k]["title"]})
 
     def _favour_done(self):
         f = self.favour
@@ -1301,7 +1466,9 @@ class Farm:
             raise ValueError("none left: buy one first")
         self.items[item] -= 1
         mins = IT[item][4]
-        if item == "tea":
+        if item == "coat":
+            self.coated += COAT_BEDS
+        elif item == "tea":
             for h in self.houses:
                 for b in h.beds:
                     if b.crop and b.health > 0:
@@ -1311,6 +1478,562 @@ class Farm:
         self.events.append({"type": "used", "item": item})
 
     # ------------------------------------------------------------------ visitor actions
+    # ------------------------------------------------------------------ endeavours: the empang and the petting zoo
+    def venture_cost(self, vid: str) -> int:
+        cost = ENDEAVOURS[vid][3]
+        return round(cost * (1 - PARTNER_SHARE)) if PARTNER in self.keeps else cost
+
+    def venture_lock(self, vid: str) -> str:
+        *_x, lv, after = ENDEAVOURS[vid]
+        for a in after:
+            kind, _s, what = a.partition(":")
+            if kind == "pen" and what not in self.ranch.pens:
+                return f"build the {PENS[what][0].lower()} first"
+            if kind == "keep" and what not in self.keeps:
+                return f"needs {KEEPSAKES[what][0]}"
+            if not what and a not in self.ventures:
+                return f"build {ENDEAVOURS[a][1].lower()} first"
+        return f"needs level {lv}" if self.level < lv else ""
+
+    def venture(self, action: str, vid=None):
+        if action == "build":
+            if vid not in ENDEAVOURS:
+                raise ValueError(f"no such endeavour {vid!r}")
+            if vid in self.ventures:
+                raise ValueError("it's already built")
+            why = self.venture_lock(vid)
+            if why:
+                raise ValueError(why)
+            self._pay(self.venture_cost(vid))
+            self.ventures.append(vid)
+            self.ranch.big_pond = "jetty" in self.ventures
+            if vid == "hut":
+                self._award("host")
+            self.events.append({"type": "venture", "id": vid, "partner": PARTNER in self.keeps})
+            return {"built": vid}
+        if action == "fish":                             # your own cast from the jetty, after the fishing game: once a day
+            if "jetty" not in self.ventures:
+                raise ValueError("build the jetty first")
+            if not self.ranch.pens["pond"].n:
+                raise ValueError("stock the pond first")
+            if self.today.get("fished"):
+                raise ValueError("you've had your fishing for today")
+            self.today["fished"] = True
+            self.produce["fish"] += FISH_CATCH
+            self.xp += 2
+            return {"fish": FISH_CATCH}
+        raise ValueError(f"unknown action {action!r}")
+
+    def _guests(self):
+        """The morning's visitors: anglers at the fishing hut, families and school trips at the petting zoo."""
+        if not {"hut", "zoo"} & set(self.ventures):
+            return
+        day = self._day % SEASON_DAYS
+        wk = WEEKEND_K if day in WEEKEND else 1.0
+        sky = WEATHER_K.get(self.today["weather"], 1.0)
+        wobble = 0.8 + 0.4 * ((self._day * 6151) % 1000) / 1000
+        fest = 2.0 if self.today.get("festival") else 1.0
+        ev = {"type": "guests", "anglers": 0, "hut": 0, "visitors": 0, "zoo": 0, "school": 0}
+        pond = self.ranch.pens.get("pond")
+        if "hut" in self.ventures and pond and pond.n:
+            n = round(ANGLERS * ANGLER_SEASON[self.season_of(self._day)[0]] * wk * sky * wobble * fest * (0.5 if pond.clean < 40 else 1.0))
+            ev.update(anglers=n, hut=n * ANGLER_FEE)
+        barn = self.ranch.pens.get("barn")
+        if "zoo" in self.ventures and barn:
+            k = (0.5 if barn.clean < DIRTY_BELOW or barn.sick else 1.0) * (CALF_K if "promise_ita" in self.keeps else 1.0)
+            n = round(ZOO_VISITORS * wk * max(sky, 0.3) * wobble * fest * k)
+            kids = SCHOOL_KIDS if day == SCHOOL_DAY and "drawings" in self.keeps and sky > 0 else 0
+            ev.update(visitors=n, school=kids, zoo=n * ZOO_FEE + kids * SCHOOL_FEE)
+        got = ev["hut"] + ev["zoo"]
+        if not got:
+            return
+        self.coins += got
+        self.guests["anglers"] += ev["anglers"]
+        self.guests["visitors"] += ev["visitors"] + ev["school"]
+        self.guests["school"] += 1 if ev["school"] else 0
+        self.guests["earned"] += got
+        if self.guests["visitors"] >= 200:
+            self._award("zookeeper")
+        self.events.append(ev)
+
+    # ------------------------------------------------------------------ vehicles and Gunungsitoli
+    def vehicle_lock(self, vid: str) -> str:
+        _t, _d, _c, lv, keep = VEHICLES[vid]
+        if keep and keep not in self.keeps:
+            return f"needs {KEEPSAKES[keep][0].lower()} (Pak Halawa's story)"
+        return f"needs level {lv}" if self.level < lv else ""
+
+    def buy_vehicle(self, vid: str):
+        if vid not in VEHICLES:
+            raise ValueError(f"no vehicle {vid!r}")
+        if vid in self.vehicles:
+            raise ValueError("you already have one")
+        why = self.vehicle_lock(vid)
+        if why:
+            raise ValueError(why)
+        self._pay(VEHICLES[vid][2])
+        self.vehicles.append(vid)
+        self._award("biker" if vid == "bike" else "driver")
+        self.events.append({"type": "vehicle", "id": vid})
+        return {"vehicle": vid}
+
+    def city_stops(self) -> list[str]:
+        if self.city["day"] != self._day:
+            self.city = {**self.city, "day": self._day, "done": []}
+        return self.city["done"]
+
+    def city_trip(self, action: str, crop=None):
+        """A day trip to Gunungsitoli by car: the big market once a day, Nenek once a season, the wholesaler any time."""
+        if "car" not in self.vehicles:
+            raise ValueError("Gunungsitoli is 34 km: you need the car")
+        done = self.city_stops()
+        if action in done:
+            raise ValueError("you've been there today")
+        if action == "nenek":
+            season = self._day // SEASON_DAYS
+            if self.city["nenek_season"] == season:
+                raise ValueError("you saw Nenek this season: she'll scold you for spending on petrol")
+            self.city["nenek_season"] = season
+            for _kind, item, n in NENEK_GIFT:
+                self.items[item] += n
+            self.xp += NENEK_XP
+            return {"gift": [list(x) for x in NENEK_GIFT]}
+        if action == "market":
+            got = 0.0
+            for prod, n in list(self.produce.items()):
+                if n > 0:
+                    got += n * self.unit_price(prod) * CITY_MARKET_K
+                    self.produce[prod] = 0
+            if not got:
+                raise ValueError("the basket is empty")
+            self.coins += got
+            done.append(action)
+            return {"coins": round(got)}
+        if action == "seeds":
+            if crop not in CROP_TREE or self.crop_lock(crop):
+                raise ValueError(self.crop_lock(crop) if crop in CROP_TREE else "no such seed")
+            price = round(self.seed_price(crop) * WHOLESALE_K) * WHOLESALE_PACK
+            self._pay(price)
+            self.seeds[crop] = self.seeds.get(crop, 0) + WHOLESALE_PACK
+            self.packets += WHOLESALE_PACK
+            return {"crop": crop, "n": WHOLESALE_PACK, "paid": price}
+        raise ValueError(f"no stop {action!r} in Gunungsitoli")
+
+    def leave(self):
+        """The last page: drive to Binaka airport. The farm runs on; you come back to visit."""
+        if self.chapter != len(CHAPTERS) - 1:
+            raise ValueError("not yet: Grandpa's notebook isn't at the last page")
+        ch = CHAPTERS[self.chapter]
+        self._settle(ch["needs"], ch["reward"])
+        self.chapter += 1
+        self.ended = True
+        self.week_from = self.coins
+        self._award("come_back")
+        self._story_awards()
+        self.events.append({"type": "chapter_done", "chapter": self.chapter - 1, "title": ch["title"], "reward": ch["reward"], "ending": True})
+        return {"chapter": self.chapter - 1}
+
+    # ------------------------------------------------------------------ cheats
+    def cheat(self, text: str) -> dict:
+        """A typed cheat, e.g. "coins 5000" or "hearts sari 8". The farm remembers that it was used."""
+        words = str(text).lower().replace("'", "").replace("-", " ").split()
+        if not words or words[0] not in CHEATS:
+            raise ValueError("unknown cheat: that's not on the menu")
+        key, args = words[0], words[1:]
+        rest = CHEATS[key][1].lower().replace("'", "").replace("-", " ").split()[1:]
+        if args[:len(rest)] == rest:                     # the dish's full name was typed
+            args = args[len(rest):]
+        w = CHEATS[key][0]
+
+        def num(i, default):
+            try:
+                return int(args[i]) if len(args) > i else default
+            except ValueError:
+                raise ValueError(f"{w}: {args[i]!r} is not a number") from None
+        if w == "help":
+            return {"cheats": {k: v[2] for k, v in CHEATS.items()}}
+        before = self.level
+        if w == "coins":
+            self.coins += num(0, 10000)
+        elif w == "xp":
+            self.xp += max(0, num(0, 1000))
+        elif w == "level":
+            lv = max(1, min(len(LEVELS), num(0, len(LEVELS))))
+            self.xp = max(self.xp, LEVELS[lv - 1])
+        elif w == "shed":
+            n = max(0, num(0, 10))
+            self.parts.update({k: max(self.parts[k], n) for k in PT})
+            self.items.update({k: max(self.items[k], n) for k in IT})
+            self.tools += [t[0] for t in TOOLS if t[0] not in self.tools]
+        elif w == "seeds":
+            n = max(0, num(0, 10))
+            for c in self.crops_open():
+                self.seeds[c] = max(self.seeds.get(c, 0), n)
+        elif w == "crops":                               # every crop counts as grown once, so the whole tree opens by level
+            self.crops_done += [c for c in CROP_TREE if c not in self.crops_done]
+        elif w == "keeps":
+            self.keeps += [k for k in KEEPSAKES if k not in self.keeps]
+        elif w == "hearts":
+            who = args[0] if args else "all"
+            if who != "all" and who not in NB:
+                raise ValueError(f"nobody called {who!r}: try " + ", ".join(NB))
+            for n in (NB if who == "all" else [who]):
+                self.friends[n] = max(self.friends[n], max(0, min(10, num(1, 10))) * FRIEND_PTS)
+        elif w == "grow":                                # every growing bed ripe now
+            for h in self.houses:
+                for b in h.beds:
+                    if b.crop and b.health > 0:
+                        b.days = max(b.days, b.target_days)
+        elif w == "ranch":                               # every pen fed, clean and well
+            for p in self.ranch.pens.values():
+                p.feed = p.clean = p.health = 100.0
+                p.sick = False
+        elif w == "fix":                                 # every fault and problem gone
+            for r in self.repairs:
+                self.houses[r["house"]].b.fault(r["fault"], False)
+            if self.trouble and self.trouble["kind"] == "roadblock":
+                self.repairs.append({"item": self.trouble["item"], "kind": "roadblock"})
+            self.cleared += [r["item"] for r in self.repairs if r["kind"] == "roadblock" and r["item"] not in self.cleared]
+            self.repairs = []
+            if self.trouble:
+                h = self.houses[self.trouble["house"]]
+                h.b.plant.faults.clear()
+                h.challenge = None
+                self.trouble = None
+        self.cheated = True
+        if self.level > before:
+            self._levelled(before)
+        self._check_unlocks()
+        self.events.append({"type": "cheat", "text": " ".join(words)})
+        return {"cheat": w, "dish": CHEATS[key][1]}
+
+    # ------------------------------------------------------------------ machines and hired hands
+    def machine_lock(self, mid: str) -> str:
+        *_x, lv, after = MACHINES[mid]
+        for a in after:
+            if a == "pen" and not self.ranch.pens:
+                return "build a pen first"
+            if a == "kumbung" and not self.shroom.built:
+                return "build the mushroom house first"
+            if a in UP and a not in self.upgrades:
+                return f"needs {UP[a][1].lower()}"
+        return f"needs level {lv}" if self.level < lv else ""
+
+    def machine(self, action: str, mid: str):
+        if mid not in MACHINES:
+            raise ValueError(f"no machine {mid!r}")
+        if action == "buy":
+            if mid in self.machines:
+                raise ValueError("you already have one")
+            why = self.machine_lock(mid)
+            if why:
+                raise ValueError(why)
+            self._pay(MACHINES[mid][3])
+            self.machines[mid] = True
+            self._award("first_machine")
+            self._hands_off()
+            return {"machine": mid}
+        if action == "toggle":
+            if mid not in self.machines:
+                raise ValueError("buy it first")
+            self.machines[mid] = not self.machines[mid]
+            return {"on": self.machines[mid]}
+        raise ValueError(f"unknown action {action!r}")
+
+    def staff_action(self, action: str, who: str):
+        if who not in STAFF:
+            raise ValueError(f"nobody called {who!r} works here")
+        name, _job, _d, wage, promise, _areas = STAFF[who]
+        if action == "hire":
+            if who in self.staff:
+                raise ValueError(f"{name} already works here")
+            if promise not in self.keeps:
+                raise ValueError(f"{name} hasn't promised yet: finish their story first")
+            self._pay(wage)                              # the first day's wage, now
+            self.staff.append(who)
+            self.paid.append(who)
+            self._award("first_hire")
+            self._hands_off()
+            return {"hired": who}
+        if action == "dismiss":
+            if who not in self.staff:
+                raise ValueError(f"{name} doesn't work here")
+            self.staff.remove(who)
+            return {"dismissed": who}
+        raise ValueError(f"unknown action {action!r}")
+
+    def coverage(self) -> dict:
+        """Which areas run by themselves."""
+        on = self.machines.get
+        return {"greenhouse": "robot" in self.upgrades and all(on(m) for m in ("sprayer", "doser", "seeder")),
+                "repairs": "yuni" in self.staff,
+                "ranch": not self.ranch.pens or "ita" in self.staff or all(on(m) for m in ("feeder", "collector", "scraper")),
+                "mushroom": not self.shroom.built or (bool(on("picker")) and {"humidistat", "fan"} <= set(self.shroom.upgrades)),
+                "market": "halawa" in self.staff}
+
+    def _hands_off(self):
+        if all(self.coverage().values()):
+            self._award("hands_off")
+
+    def _log(self, line: str):
+        self.auto_log.insert(0, f"{self.houses[0].b.plant.clock_min // 60:02d}:00 {line}")
+        del self.auto_log[12:]
+
+    def _short_of(self, what: str, who: str):
+        """A machine or a hand ran out of something: say so once a day."""
+        if what not in self._short:
+            self._short.add(what)
+            self.events.append({"type": "auto_short", "what": what, "name": self._name(what) if what in PT else
+                                f"{CROPS[what]['name'].lower()} seed" if what in CROPS else what, "who": who})
+
+    def _works(self, who: str) -> bool:
+        return who in self.staff and who in self.paid
+
+    def _reseed(self, hi: int, z: int, crop: str, variant: int):
+        if not self.seeds.get(crop) and self._works("halawa") and self.coins - self.seed_price(crop) >= RESERVE:
+            self.buy_seeds(crop, 1)                      # the manager fetches a packet
+        if not self.seeds.get(crop):
+            self._short_of(crop, "seeder")
+            return
+        try:
+            self._command({"cmd": "plant", "house": hi, "zone": z, "crop": crop, "variant": variant})
+            self._log(f"Auto-seeder replanted {HOUSE_NAMES[hi]} bed {z + 1} with {CROPS[crop]['name'].lower()}")
+        except ValueError:
+            pass
+
+    def _automate(self, hour: int):
+        """Once an hour: every machine that is switched on, and every hand at work, does its chores."""
+        on = self.machines.get
+        if on("sprayer"):
+            for hi, h in enumerate(self.houses):
+                for z, b in enumerate(h.beds):
+                    if b.pest:
+                        if self.parts["neem"] < 1:
+                            self._short_of("neem", "sprayer")
+                            break
+                        self.parts["neem"] -= 1
+                        b.pest = False
+                        self._log(f"Sprayer cleared pests in {HOUSE_NAMES[hi]} bed {z + 1}")
+        if on("doser"):
+            for h in self.houses:
+                p, c = h.b.plant, h.b.plant.cfg
+                for k, full, part in (("a", c.stock_l, "fertilizer"), ("b", c.stock_l, "fertilizer"), ("acid", c.acid_l, "acid")):
+                    if p.stock[k] < LOW_TANK * full:
+                        if self.parts[part] < 1:
+                            self._short_of(part, "doser")
+                            continue
+                        self._call(h, {"cmd": "refill", "tank": k})
+                        self.parts[part] -= 1
+                        self._log(f"Float valve topped up {'the acid jug' if k == 'acid' else 'stock tank ' + k.upper()}")
+        ita = self._works("ita")
+        for pid, p in list(self.ranch.pens.items()):
+            if not p.n and not (ita and pid == "pond"):
+                continue
+            a = self.ranch.animal(pid)
+            if p.n and (on("feeder") or ita) and p.feed < FEED_BELOW:
+                if self.parts[a["feed"]] < 1:
+                    self._short_of(a["feed"], "Ita" if ita else "feeder")
+                else:
+                    self.animals("feed", pid)
+            if p.n and (on("scraper") or ita) and p.clean < CLEAN_BELOW:
+                self.animals("clean", pid)
+            if self.ranch.ready(pid) and (ita or (on("collector") and pid != "pond")):
+                r = self.animals("collect", pid)
+                self._log(f"{'Ita' if ita else 'The belt'} collected {r['units']} {r['product']}")
+            if ita and p.n and pid != "pond" and not p.petted:
+                self.animals("pet", pid)
+            if ita and p.sick:
+                if self.parts[a["medicine"]] < 1:
+                    self._short_of(a["medicine"], "Ita")
+                else:
+                    self.animals("treat", pid)
+                    self._log(f"Ita treated the {PENS[pid][0].lower()}")
+            if ita and pid == "pond" and not p.n and self.coins - a["price"] * self.ranch.cap(pid) >= RESERVE:
+                self.animals("buy", pid)                 # restock the pond with fingerlings
+                self._log("Ita restocked the fish pond")
+        k = self.shroom
+        if on("picker") and k.built:
+            if any(b.stage == "ready" for b in k.bags):
+                self.mushrooms("harvest")
+                self._log("The trolley picked the mushrooms")
+            if any(b.stage in ("spent", "mould") for b in k.bags):
+                self.mushrooms("clear")
+            if k.clean < SHROOM_SWEEP_BELOW:
+                self.mushrooms("sweep")
+        if self._works("yuni"):
+            self._technician()
+        if self._works("halawa") and hour == 7:
+            self._restock()
+        if hour == SELL_HOUR and (on("truck") or self._works("halawa")):
+            got = 0.0
+            for prod, n in list(self.produce.items()):
+                if n > 0:
+                    got += self.sell(prod, "all")["coins"]
+            if got:
+                self._log(f"{'Pak Halawa' if self._works('halawa') else 'The truck'} sold the basket for {round(got)} coins")
+                self.events.append({"type": "auto_sold", "coins": round(got)})
+
+    def _technician(self):
+        """Mbak Yuni: finds the running fault, then repairs whatever she has the parts for."""
+        tr = self.trouble
+        if tr and tr["kind"] == "problem" and self.houses[tr["house"]].challenge:
+            hi = tr["house"]
+            self._challenge(hi, {"cmd": "challenge", "action": "answer", "fault": self.houses[hi].challenge["fault"]})
+            self.events[-1]["by"] = "yuni"
+        for rep in list(self.repairs):
+            if rep["kind"] != "problem":
+                continue
+            fault, hi = rep["fault"], rep["house"]
+            miss = self.missing(FIX[fault])
+            if miss:
+                for x in miss:
+                    self._short_of(x, "Mbak Yuni")
+                continue
+            for x in FIX[fault][1]:
+                self.parts[x] -= 1
+            self.repairs.remove(rep)
+            self.houses[hi].b.fault(fault, False)
+            self.events.append({"type": "repaired", "house": hi, "fault": fault, "hired": False, "kind": "problem", "by": "yuni"})
+            self._log(f"Mbak Yuni fixed {HOUSE_NAMES[hi]}: {fault.replace('_', ' ')}")
+
+    def _restock(self):
+        """Pak Halawa's morning round: bring the shed up to KEEP of everything the farm uses, money allowing."""
+        want = {"neem", "fertilizer", "acid"}
+        want |= {ANIMALS[PENS[pid][1]]["feed"] for pid, p in self.ranch.pens.items() if p.n} | ({"vet_kit"} if self.ranch.pens else set())
+        if "yuni" in self.staff:
+            want |= {x for _t, parts in FIX.values() for x in parts}
+        bought = []
+        for part in sorted(want):
+            while self.parts[part] < KEEP and self.coins - PT[part][3] >= RESERVE:
+                self.buy(part)
+                bought.append(part)
+        for crop in {b.crop for h in self.houses for b in h.beds if b.crop}:
+            while self.seeds.get(crop, 0) < KEEP and not self.crop_lock(crop) and self.coins - self.seed_price(crop) >= RESERVE:
+                self.buy_seeds(crop, 1)
+                bought.append(crop)
+        if bought:
+            self._log(f"Pak Halawa restocked the shed ({len(bought)} things)")
+
+    # ------------------------------------------------------------------ the story
+    def _need(self, n) -> tuple[int, int]:
+        """What the farm has towards one need, and what it takes."""
+        k, a = n[0], n[1:]
+        has = {"level": lambda: self.level, "harvests": lambda: self.harvests, "beds": lambda: self.open_beds[0],
+               "houses": lambda: len(self.houses), "pens": lambda: len(self.ranch.pens),
+               "upgrade": lambda: int(a[0] in self.upgrades), "land": lambda: int(a[0] in self.land),
+               "pen": lambda: int(a[0] in self.ranch.pens), "crop": lambda: int(a[0] in self.crops_done),
+               "keep": lambda: int(a[0] in self.keeps), "hearts": lambda: self.hearts(a[0]),
+               "friends": lambda: sum(1 for w in NB if self.hearts(w) >= a[1]),
+               "give": lambda: self.produce[a[0]], "parts": lambda: self.parts[a[0]], "pay": lambda: int(self.coins),
+               "vehicle": lambda: int(a[0] in self.vehicles), "handsoff": lambda: int(all(self.coverage().values())),
+               "soon": lambda: 0}[k]()
+        need = {"hearts": a[-1:], "friends": a[:1], "give": a[1:], "parts": a[1:]}.get(k, a if k in ("level", "harvests", "beds", "houses", "pens", "pay") else (1,))
+        return int(has), int(need[0])
+
+    def _needs(self, needs) -> list[dict]:
+        out = []
+        for n in needs:
+            have, need = self._need(n)
+            out.append({"k": n[0], "a": list(n[1:]), "have": have, "need": need})
+        return out
+
+    def _story_step(self):
+        """Where the notebook is, and each villager's story: what the next step needs."""
+        ch = CHAPTERS[self.chapter] if self.chapter < len(CHAPTERS) else None
+        chains = {}
+        for who, steps in CHAINS.items():
+            k = self.chains[who]
+            st = steps[k] if k < len(steps) else None
+            chains[who] = {"done": k, "open": bool(st) and self.hearts(who) >= st["hearts"],
+                           "needs": self._needs(st["needs"]) if st else []}
+        return {"chapter": self.chapter, "needs": self._needs(ch["needs"]) if ch else [], "chains": chains,
+                "keeps": self.keeps, "letters": self.letters}
+
+    def _settle(self, needs, reward):
+        """Check every need, hand over what's handed over, then the reward."""
+        for n in needs:
+            have, need = self._need(n)
+            if have < need:
+                raise ValueError("not ready yet")
+        for n in needs:
+            if n[0] == "give":
+                self.produce[n[1]] -= n[2]
+            elif n[0] == "parts":
+                self.parts[n[1]] -= n[2]
+            elif n[0] == "pay":
+                self.coins -= n[1]
+        for kind, *r in reward:
+            if kind == "coins":
+                self.coins += r[0]
+            elif kind == "xp":
+                self.xp += r[0]
+            elif kind == "item":
+                self.items[r[0]] += r[1]
+            elif kind == "part":
+                self.parts[r[0]] += r[1]
+            elif kind == "produce":
+                self.produce[r[0]] += r[1]
+            elif kind == "keep" and r[0] not in self.keeps:
+                self.keeps.append(r[0])
+            elif kind == "letter" and r[0] not in self.letters:
+                self.letters.append(r[0])
+            elif kind == "seeds":
+                self.seeds[r[0]] = self.seeds.get(r[0], 0) + r[1]
+            elif kind == "cosmetic" and r[0] not in self.owned:
+                self.owned.append(r[0])
+        self._check_unlocks()                            # a keepsake can open an heirloom crop
+
+    def _story_awards(self):
+        told = sum(1 for w, k in self.chains.items() if k >= len(CHAINS[w]))
+        for ach, ok in (("first_page", self.chapter >= 1), ("halfway", self.chapter >= 3),
+                        ("good_people", all(k in self.keeps for k in ("promise_yuni", "promise_ita", "promise_halawa"))),
+                        ("listener", any(self.chains.values())), ("historian", told >= 5), ("whole_coast", told == len(CHAINS)),
+                        ("keepsakes", len(self.keeps) >= 10), ("pen_pal", len(self.letters) >= 3)):
+            if ok:
+                self._award(ach)
+
+    def _turn_page(self):
+        """A page of the notebook turns by itself once its goal is met (its scene plays in the speech box)."""
+        if "notebook" in self.keeps and self.chapter < len(CHAPTERS) and not CHAPTERS[self.chapter].get("choose") and all(
+                h >= n for h, n in map(self._need, CHAPTERS[self.chapter]["needs"])):
+            self.story("chapter")
+
+    def story(self, action: str, who=None):
+        if action == "begin":                            # the opening scene has played
+            if "notebook" in self.keeps:
+                return {"scene": None}
+            self.keeps.insert(0, "notebook")
+            self._award("notebook")
+            return {"scene": "intro"}
+        if action == "leave":
+            return self.leave()
+        if action == "chapter":
+            if self.chapter >= len(CHAPTERS):
+                raise ValueError("the notebook is finished")
+            ch = CHAPTERS[self.chapter]
+            if ch.get("choose"):
+                raise ValueError("the last page is yours to turn: drive to the airport from the Story window")
+            self._settle(ch["needs"], ch["reward"])
+            self.chapter += 1
+            self._story_awards()
+            self.events.append({"type": "chapter_done", "chapter": self.chapter - 1, "title": ch["title"], "reward": ch["reward"]})
+            return {"chapter": self.chapter - 1}
+        if action == "step":
+            if who not in CHAINS:
+                raise ValueError(f"no story for {who!r}")
+            k = self.chains[who]
+            if k >= len(CHAINS[who]):
+                raise ValueError("their story is told")
+            st = CHAINS[who][k]
+            if self.hearts(who) < st["hearts"]:
+                raise ValueError(f"needs {st['hearts']} hearts")
+            self._settle(st["needs"], st["reward"])
+            self.chains[who] += 1
+            self._story_awards()
+            self.events.append({"type": "story_step", "who": who, "step": k, "title": st["title"], "reward": st["reward"]})
+            return {"who": who, "step": k}
+        raise ValueError(f"unknown story action {action!r}")
+
     def command(self, msg: str) -> str:
         m = json.loads(msg)
         try:
@@ -1358,6 +2081,22 @@ class Farm:
             return self.deliver()
         if c == "neighbour":
             return self.neighbour(m["action"], m["who"], m.get("product"))
+        if c == "story":
+            return self.story(m["action"], m.get("who"))
+        if c == "seeds":
+            return self.buy_seeds(m["crop"], m.get("n", 1))
+        if c == "cheat":
+            return self.cheat(m["text"])
+        if c == "venture":
+            return self.venture(m["action"], m.get("id"))
+        if c == "vehicle":
+            return self.buy_vehicle(m["id"])
+        if c == "city":
+            return self.city_trip(m["action"], m.get("crop"))
+        if c == "machine":
+            return self.machine(m["action"], m["id"])
+        if c == "staff":
+            return self.staff_action(m["action"], m["who"])
         if c in ("skip_night",):                         # one clock over the whole farm
             for h in self.houses:
                 r = self._call(h, m)
@@ -1377,6 +2116,15 @@ class Farm:
             why = self.crop_lock(crop)
             if why:
                 raise ValueError(f"{CROPS[crop]['name']} is locked: {why}")
+            if self.seeds.get(crop, 0) < 1:
+                raise ValueError(f"no {CROPS[crop]['name'].lower()} seed: buy a packet at the market")
+            r = self._call(house, m)
+            self.seeds[crop] -= 1
+            bed = house.beds[z]
+            if self.coated and bed.crop == crop:
+                self.coated -= 1
+                bed.days = COAT_HEAD * bed.target_days
+            return r
         if c == "harvest":
             return self._harvest(hi, int(m["zone"]))
         if c == "water" and int(m["zone"]) >= self.open_beds[hi]:
@@ -1445,6 +2193,14 @@ class Farm:
                 "beds": self.open_beds, "shop": self.shop(), "upgrades": self.upgrades,
                 "items": self.items, "boosts": {k: (u - t) // TICKS_PER_MIN for k, u in self.boosts.items()},
                 "crops": self.crops_open(), "crop_locks": {c: self.crop_lock(c) for c in CROP_TREE},
+                "seeds": self.seeds, "seed_price": {c: self.seed_price(c) for c in CROP_TREE}, "coated": self.coated,
+                "machines": self.machines, "machine_locks": {m: self.machine_lock(m) for m in MACHINES}, "staff": self.staff,
+                "paid": self.paid, "coverage": self.coverage(), "auto_log": self.auto_log, "cheated": self.cheated,
+                "ventures": self.ventures, "guests": self.guests, "venture_cost": {v: self.venture_cost(v) for v in ENDEAVOURS},
+                "venture_locks": {v: self.venture_lock(v) for v in ENDEAVOURS},
+                "vehicles": self.vehicles, "vehicle_locks": {v: self.vehicle_lock(v) for v in VEHICLES}, "ended": self.ended,
+                "city": {"done": list(self.city_stops()), "nenek": self.city["nenek_season"] == self._day // SEASON_DAYS,
+                         "wholesale": {c: round(self.seed_price(c) * WHOLESALE_K) * WHOLESALE_PACK for c in self.crops_open()}},
                 "crops_done": self.crops_done, "today": self.today, "order": self.order,
                 "calendar": self.calendar(), "forecast": self.forecast, "produce": self.produce,
                 "produce_price": {k: round(self.unit_price(k), 1) for k in self.produce},
@@ -1453,6 +2209,7 @@ class Farm:
                 "prices_now": {c: round(PRICE[c] * self.price_mult(c), 2) for c in CROP_TREE},
                 "ach": self.ach, "trouble": self.trouble, "problems_on": self.problems_on,
                 "friends": self.friends, "hearts": {n: self.hearts(n) for n in NB}, "world": self.world, "favour": self.favour,
+                "story": self._story_step(),
                 "tools": self.tools, "parts": self.parts, "owned": self.owned, "style": self.style,
                 "home": {**self.home, "size": home_size(self.level)},
                 "repairs": [{**r, "tools": FIX[r["fault"]][0], "parts": FIX[r["fault"]][1],
@@ -1474,6 +2231,11 @@ class Farm:
             "repairs": self.repairs, "order": self.order, "today": self.today, "day": self._day,
             "ponds": getattr(self.ranch, "ponds", 0), "produce": self.produce,
             "friends": self.friends, "world": self.world, "favour": self.favour,
+            "story": {"chapter": self.chapter, "chains": self.chains, "keeps": self.keeps, "letters": self.letters},
+            "seeds": self.seeds, "packets": self.packets, "coated": self.coated,
+            "machines": self.machines, "staff": self.staff, "paid": self.paid, "cheated": self.cheated,
+            "ventures": self.ventures, "guests": self.guests,
+            "vehicles": self.vehicles, "city": self.city, "ended": self.ended, "week_from": self.week_from,
             "clock": self.houses[0].b.plant.clock_min, "open_beds": self.open_beds,
             "beds": [[{"crop": b.crop, "variant": b.variant, "days": b.days, "health": b.health, "pest": b.pest}
                       for b in h.beds] for h in self.houses],
@@ -1521,6 +2283,31 @@ class Farm:
             self.favour = {k: fv[k] for k in ("who", "crop", "product") if k in fv}
             self.favour.update({k: int(fv[k]) for k in ("n", "got", "due", "coins")})
         self.produce.update({k: max(0, int(v)) for k, v in d.get("produce", {}).items() if k in self.produce})
+        sy = d.get("story")
+        if isinstance(sy, dict):
+            self.chapter = max(0, min(len(CHAPTERS), int(sy.get("chapter", 0))))
+            self.chains.update({k: max(0, min(len(CHAINS[k]), int(v))) for k, v in sy.get("chains", {}).items() if k in CHAINS})
+            self.keeps = [k for k in dict.fromkeys(sy.get("keeps", [])) if k in KEEPSAKES]
+            self.letters = [k for k in dict.fromkeys(sy.get("letters", [])) if k in LETTERS]
+        if isinstance(d.get("seeds"), dict):
+            self.seeds = {k: max(0, min(999, int(v))) for k, v in d["seeds"].items() if k in CROP_TREE}
+            self.packets = max(0, int(d.get("packets", 0)))
+            self.coated = max(0, min(99, int(d.get("coated", 0))))
+        else:                                            # saved before seed packets: a starter stock of every open crop
+            self.seeds = {c: OLD_SAVE_SEEDS for c in self.crops_open()}
+        self.machines = {k: bool(v) for k, v in d.get("machines", {}).items() if k in MACHINES}
+        self.staff = [k for k in dict.fromkeys(d.get("staff", [])) if k in STAFF]
+        self.paid = [k for k in d.get("paid", []) if k in self.staff]
+        self.cheated = bool(d.get("cheated", False))
+        self.ventures = [v for v in dict.fromkeys(d.get("ventures", [])) if v in ENDEAVOURS]
+        self.guests.update({k: int(v) for k, v in d.get("guests", {}).items() if k in self.guests})
+        self.ranch.big_pond = "jetty" in self.ventures
+        self.vehicles = [v for v in dict.fromkeys(d.get("vehicles", [])) if v in VEHICLES]
+        c = d.get("city", {})
+        self.city = {"day": int(c.get("day", -1)), "done": [x for x in c.get("done", []) if x == "market"],
+                     "nenek_season": int(c.get("nenek_season", -1))}
+        self.ended = bool(d.get("ended", False)) and self.chapter >= len(CHAPTERS)
+        self.week_from = float(d.get("week_from", self.coins))
         if "tools" in d:
             self.tools = [t for t in d["tools"] if t in TL]
             self.parts.update({k: max(0, int(v)) for k, v in d["parts"].items() if k in PT})
@@ -1580,7 +2367,7 @@ def meta() -> str:
     m = json.loads(demo_meta())
     m.update({"prices": PRICE, "levels": LEVELS, "house_names": HOUSE_NAMES,
               "house_stages": [{"title": t, "desc": d} for t, d in HOUSE_STAGES], "level_rewards": LEVEL_REWARDS,
-              "crop_tree": [{"id": c, "level": v[0], "after": v[1], "up": v[2], "row": v[3], "col": v[4]}
+              "crop_tree": [{"id": c, "level": v[0], "after": v[1], "up": v[2], "row": v[3], "col": v[4], "heirloom": HEIRLOOM.get(c, (None, None))[1]}
                             for c, v in CROP_TREE.items()],
               "up_tree": [{"id": k, "row": r, "col": c, "after": UP_AFTER.get(k, ()), "tool": k in TL}
                           for k, (r, c) in UP_POS.items()],
@@ -1592,7 +2379,15 @@ def meta() -> str:
               "callout_fee": CALLOUT_FEE, "tech_fee": TECH_FEE, "clean_fix_xp": CLEAN_FIX_XP, "fix": FIX,
               "tools": [{"id": t[0], "title": t[1], "desc": t[2], "cost": t[3]} for t in TOOLS],
               "parts": [{"id": t[0], "title": t[1], "desc": t[2], "cost": t[3]} for t in PARTS],
-              "cosmetics": [{"id": c[0], "slot": c[1], "title": c[2], "cost": c[3]} for c in COSMETICS],
+              "cosmetics": [{"id": c[0], "slot": c[1], "title": c[2], "cost": c[3], "gift": GIFT_ONLY.get(c[0])} for c in COSMETICS],
+              "dried": DRIED, "dry_k": DRY_K,
+              "machines": {k: {"area": v[0], "title": v[1], "desc": v[2], "cost": v[3], "level": v[4]} for k, v in MACHINES.items()},
+              "staff": {k: {"name": v[0], "job": v[1], "desc": v[2], "wage": v[3], "promise": v[4], "areas": v[5]} for k, v in STAFF.items()},
+              "areas": AREAS,
+              "ventures": {k: {"area": v[0], "title": v[1], "desc": v[2], "cost": v[3], "level": v[4]} for k, v in ENDEAVOURS.items()},
+              "fish_catch": FISH_CATCH, "angler_fee": ANGLER_FEE, "zoo_fee": ZOO_FEE,
+              "vehicles": {k: {"title": v[0], "desc": v[1], "cost": v[2], "level": v[3], "keep": v[4]} for k, v in VEHICLES.items()},
+              "bike_k": BIKE_K, "city_market_k": CITY_MARKET_K, "wholesale_k": WHOLESALE_K, "wholesale_pack": WHOLESALE_PACK, "cheats": {k: v[2] for k, v in CHEATS.items()},
               "furniture": [{"id": f[0], "title": f[1], "cost": f[2], "w": f[3], "h": f[4], "layer": f[5]} for f in FURNITURE],
               "home_looks": [{"id": c[0], "title": c[1], "cost": c[2]} for c in HOME_LOOKS],
               "pens": {k: {"title": v[0], "animal": v[1], "cap": v[2], "cost": v[3], "level": v[4]} for k, v in PENS.items()},
@@ -1609,5 +2404,7 @@ def meta() -> str:
               "neighbours": [{"id": n[0], "name": n[1], "role": n[2], "likes": n[3], "builds": n[0] in BUILDERS, "visits": n[0] in VISITORS,
                               "activity": dict(zip(("id", "label", "reward"), ACTIVITY[n[0]])) if n[0] in ACTIVITY else None,
                               "projects": [{"hearts": h, "id": i, "title": t, "desc": d, "gift": g} for h, i, t, d, g in n[4]]}
-                             for n in NPCS]})
+                             for n in NPCS],
+              "story": {"intro": INTRO, "intro_old": INTRO_OLD, "chapters": CHAPTERS, "chains": CHAINS,
+                        "keeps": KEEPSAKES, "letters": LETTERS}})
     return json.dumps(m)

@@ -19,7 +19,14 @@ const Portrait = (() => {
     ita:         {hair: "long", hairC: "#1c2233", extra: ["flower"], skirt: true},
     hendra:      {hair: "parted", hairC: "#1c2233", extra: ["pen", "collar"]},
     mawar:       {hair: "scarf", extra: ["apron", "dots", "brooch"], skirt: true},
-    jeremy:      {hair: "short", hairC: "#9a8a7a", extra: ["blazer", "bigbrow", "nose", "wrinkles"]},
+    jeremy:      {hair: "short", hairC: "#9a8a7a", extra: ["blazer", "bigbrow", "wrinkles", "stubble"]},
+    ndruru:      {hair: "short", hairC: "#1c2233", extra: ["badge", "moustache"]},
+    lase:        {hair: "parted", hairC: "#3a3d42", extra: ["collar", "wrinkles"]},
+    zalukhu:     {hair: "short", hairC: "#c9c6b8", extra: ["beard", "wrinkles"]},
+    ernita:      {hair: "long", hairC: "#2a1c18", extra: ["pen", "dots"], skirt: true},
+    rina:        {hair: "scarf", extra: ["pen", "collar"]},
+    budi:        {hair: "parted", hairC: "#1c2233", extra: ["blazer", "collar"]},
+    aminah:      {hair: "scarf", extra: ["brooch", "wrinkles", "dots"], skirt: true},
     halawa:      {hair: "short", hairC: "#1c2233", extra: ["badge", "collar"]},
   };
   // how each mood sets the eyes, brows and mouth, plus a little sign beside the head (the farmer's sheets have the same set)

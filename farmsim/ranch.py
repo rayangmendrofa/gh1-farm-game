@@ -58,6 +58,10 @@ class Ranch:
         self.pens: dict[str, Pen] = {}
         self.collected = {a["product"]: 0 for a in ANIMALS.values()}
         self.events: list[dict] = []
+        self.big_pond = False        # the empang's jetty doubles the pond
+
+    def cap(self, pid) -> int:
+        return PENS[pid][2] * (2 if pid == "pond" and self.big_pond else 1)
 
     def animal(self, pid):
         return ANIMALS[PENS[pid][1]]
@@ -100,15 +104,16 @@ class Ranch:
         return p.n > 0 and p.stock >= (FISH_GROW_H if pid == "pond" else 1)
 
     def state(self) -> dict:
-        return {pid: {**asdict(p), "ready": self.ready(pid), "cap": PENS[pid][2]} for pid, p in self.pens.items()}
+        return {pid: {**asdict(p), "ready": self.ready(pid), "cap": self.cap(pid)} for pid, p in self.pens.items()}
 
     def save(self) -> dict:
-        return {"pens": {pid: asdict(p) for pid, p in self.pens.items()}, "collected": self.collected}
+        return {"pens": {pid: asdict(p) for pid, p in self.pens.items()}, "collected": self.collected, "big_pond": self.big_pond}
 
     def load(self, d: dict):
+        self.big_pond = bool(d.get("big_pond", False))
         for pid, p in d.get("pens", {}).items():
             if pid in PENS:
                 pen = Pen(**{k: v for k, v in p.items() if k in Pen.__dataclass_fields__})
-                pen.n = max(0, min(PENS[pid][2], int(pen.n)))
+                pen.n = max(0, min(self.cap(pid), int(pen.n)))
                 self.pens[pid] = pen
         self.collected.update({k: int(v) for k, v in d.get("collected", {}).items() if k in self.collected})

@@ -34,13 +34,13 @@
     {w: 12, kind: "dirt", pts: [[1066, 735], [1066, 830], [1058, 920], [1044, 1000], [1034, H + BGM]]},          // south to Afulu, between the market and the toko
     {w: 10, kind: "dirt", pts: [[580, 705], [582, 620], [600, 540], [630, 476]]},                                 // up to the Yasokhi cottage
     {w: 9, kind: "dirt", pts: [[586, 600], [548, 520], [510, 450], [494, 402]]},                                  // and on to Pak Darto's hut
-    {w: 10, kind: "dirt", pts: [[560, 704], [560, 800], [560, 880]]},                                             // down to Pak Jeremy's
+    {w: 10, kind: "dirt", pts: [[560, 704], [560, 800], [560, 880]]},                                             // down to Pak Jeremi's
     {w: 9, kind: "dirt", pts: [[1266, 480], [1232, 478], [1216, 470]]},                                           // Bu Sari's gate
     {w: 9, kind: "dirt", pts: [[1288, 262], [1252, 252], [1240, 244]]},                                           // Tuhemberua lane
     {w: 8, kind: "dirt", pts: [[1120, 644], [1118, 560], [1090, 486], [1068, 472]]},                              // up to the church
     {w: 9, kind: "dirt", pts: [[872, 712], [872, 600], [880, 536]]},                                              // to the school and the pitch
     {w: 8, kind: "dirt", pts: [[372, 706], [352, 790], [340, 880], [340, 960]]},                                  // the new Lahewa houses
-    {w: 8, kind: "dirt", pts: [[560, 880], [548, 940], [404, 944]]},                                              // round to Pak Jeremy's greenhouse
+    {w: 8, kind: "dirt", pts: [[560, 880], [548, 940], [404, 944]]},                                              // round to Pak Jeremi's greenhouse
   ];
   const FOREST = [
     [[640, 800], [760, 795], [880, 845], [905, 940], [870, 1060], [740, 1100], [660, 1060], [648, 960]],
@@ -60,7 +60,7 @@
     sari: [1190, 430, 52, 40], hut: [470, 360, 48, 40], jeremy: [456, 878, 72, 48], shop: [598, 852, 42, 32], tractor: [570, 902, 40, 34],
     ranch: [1084, 846, 48, 40], barn: [1140, 856, 80, 58], sty: [1228, 852, 80, 56], tuhe1: [1196, 178, 40, 32], tuhe2: [1210, 222, 36, 28],
     lighthouse: [206, 296, 14, 20], hombo: [1102, 650, 32, 24], stones: [960, 650, 28, 16],
-    // the newer village: church, school, warung, clinic, more houses, Pak Jeremy's greenhouse, Bu Sari's rice barn, a gazebo by the lighthouse
+    // the newer village: church, school, warung, clinic, more houses, Pak Jeremi's greenhouse, Bu Sari's rice barn, a gazebo by the lighthouse
     church: [1036, 396, 64, 70], school: [836, 404, 80, 42], warung: [1296, 728, 50, 34], clinic: [1496, 870, 60, 40],
     lahewa3: [232, 858, 40, 32], lahewa4: [284, 900, 40, 32], lahewa5: [236, 952, 44, 34], tuhe3: [1150, 214, 38, 30], tuhe4: [1196, 290, 40, 30],
     mosque: [486, 566, 52, 52],                     // Masjid Lahewa, above the harbour
@@ -106,13 +106,22 @@
     {o: "sari", id: "sari", day: [1400, 300], night: [1216, 480], r: 22},
     {o: "darto", id: "darto", day: [560, 332], night: [494, 406], r: 16},
     {o: "yuni", id: "yuni", day: [898, 812], night: [898, 812], r: 10},
+    {o: "ndruru", id: "ndruru", day: [1196, 772], night: [1196, 772], r: 18},
+    {o: "lase", id: "lase", day: [1062, 484], night: [1062, 484], r: 10},
+    {o: "zalukhu", id: "zalukhu", day: [562, 628], night: [562, 628], r: 6},
+    {o: "ernita", id: "ernita", day: [874, 462], night: [874, 462], r: 14},
+    {o: "rina", id: "rina", day: [1522, 926], night: [1522, 926], r: 8},
+    {o: "budi", id: "budi", day: [1318, 780], night: [1318, 780], r: 10},
   ];
   const HOME = {faogoli: "elder", yasokhi: "cottage", dodo: "dodo", zebua: "ranch", hendra: "toko", mawar: "market", jeremy: "jeremy",
-                halawa: "terminal", sari: "sari", darto: "hut", yuni: "bengkel"};
+                halawa: "terminal", sari: "sari", darto: "hut", yuni: "bengkel", ndruru: "lahewa3", lase: "church", zalukhu: "mosque",
+                ernita: "school", rina: "clinic", budi: "warung"};
   const WHERE = {faogoli: "Lotu, the stone-jumping square", yasokhi: "the cottage by the river", dodo: "Lahewa harbour",
                  zebua: "the ranch south of Lotu", hendra: "his trading post in Lotu", mawar: "Pasar Lotu, the market",
                  jeremy: "the hill farm south-west", halawa: "the Lotu bus terminal", sari: "the paddies at Tuhemberua",
-                 darto: "the grove up the hill", yuni: "her workshop in Lotu"};
+                 darto: "the grove up the hill", yuni: "her workshop in Lotu", ndruru: "the Lotu bus terminal, waiting for the post",
+                 lase: "Gereja Lotu, the church", zalukhu: "Masjid Lahewa, above the harbour", ernita: "SD Lotu, the school",
+                 rina: "Puskesmas Lotu, the clinic", budi: "the warung kopi in Lotu"};
   const st = PEOPLE.map(p => ({...p, x: p.day[0], y: p.day[1], tx: p.day[0], ty: p.day[1], dir: "down", dist: 0, moving: false, next: 0, shown: true}));
 
   // ------------------------------------------------------------------ geometry helpers
@@ -241,7 +250,7 @@
         if (!inPoly(LAND, x, y)) continue;
         g.globalAlpha = 0.1; disc(x, y, 10 + Math.round(hash(i) * 18), G[1]); g.globalAlpha = 1;
       }
-      // rice paddies at Tuhemberua, Pak Jeremy's field, the Zebua pasture, the paved squares
+      // rice paddies at Tuhemberua, Pak Jeremi's field, the Zebua pasture, the paved squares
       const st = stage();                                              // the neighbours' crops grow through the season, like yours
       { const [x, y, w, h] = PADDY; R(x, y, w, h, "#8a7a4a");
         const rice = ["#7cc242", "#6ab83a", "#5aa83a", "#8ab83a", "#c9b84a", "#e6c45a"][st], hi = ["#9ad862", "#86c862", "#7cc242", "#a8c84a", "#e6d06a", "#f2dc7a"][st];
@@ -460,7 +469,7 @@
     for (let i = 0; i < 20; i++) R(x - 4 + i * 0.4, y + i, w + 8 - i * 0.8, 1, i % 2 ? "#a8553a" : "#c8603f");
     R(x + w - 14, y - 4, 5, 10, "#7a3a2a");                                                                     // chimney
   }
-  function stoneHouse([x, y, w, h]) {               // Pak Jeremy's house: a grey stone cottage, a long way from home
+  function stoneHouse([x, y, w, h]) {               // Pak Jeremi's house: a grey stone cottage, a long way from home
     shadow(x, y, w, h);
     R(x, y + 18, w, h - 18, "#9a9a90");
     for (let py = y + 18; py < y + h; py += 4) for (let px = x + (py % 8 ? 0 : 3); px < x + w; px += 6) R(px, py, 5, 3, hash(px + py * 3) > 0.5 ? "#a8a89e" : "#8a8a80");
@@ -550,7 +559,7 @@
     R(x + w / 2 - 2, y + 12, 4, 10, "#2c8a5a"); R(x + w / 2 - 5, y + 15, 10, 4, "#2c8a5a");
     sign(x + w / 2 - 22, y - 9, "PUSKESMAS", "#2c6a42", "#f4f4f0", 44);
   }
-  function jgreen([x, y, w, h]) {                  // Pak Jeremy's greenhouse: glass panes on a white frame, his plants inside
+  function jgreen([x, y, w, h]) {                  // Pak Jeremi's greenhouse: glass panes on a white frame, his plants inside
     shadow(x, y, w, h);
     R(x, y + 8, w, h - 8, "#bfe3ff"); g.globalAlpha = 0.6; R(x, y + 8, w, h - 8, "#8ad0a8"); g.globalAlpha = 1;
     const st = stage();
@@ -681,8 +690,12 @@
       R(kx - 3, ky - 4, 7, 8, "#e0574b"); R(kx, ky - 4, 1, 8, "#f2c14e"); R(kx - 3, ky, 7, 1, "#f2c14e");
       for (let s = 0; s < 4; s++) R(kx + Math.sin(t / 300 + s) * 2, ky + 5 + s * 3, 2, 1, ["#5aa9e6", "#f2c14e"][s % 2]);
     }
-    const t0 = S.farm.today, fv = S.farm.favour, family = st.filter(q => q.id === p.id);
-    if (family[0] === p && (!t0.talked.includes(p.id) || (fv && fv.who === p.id))) {   // a bubble: they'd like a word
+    const t0 = S.farm.today, fv = S.farm.favour, family = st.filter(q => q.id === p.id), tale = S.farm.story && S.farm.story.chains[p.id];
+    if (family[0] === p && tale && tale.open) {                        // a gold "!": they have a story to tell you
+      const by = y - (p.kid ? 30 : 38) + (Math.floor(t / 300) % 2);
+      R(x - 4, by, 9, 9, "#070914"); R(x - 3, by + 1, 7, 7, "#f2c14e"); R(x - 1, by + 9, 3, 2, "#070914");
+      R(x, by + 2, 1, 3, "#5a3a10"); R(x, by + 6, 1, 1, "#5a3a10");
+    } else if (family[0] === p && (!t0.talked.includes(p.id) || (fv && fv.who === p.id))) {   // a bubble: they'd like a word
       const by = y - (p.kid ? 30 : 38) + (Math.floor(t / 400) % 2);
       R(x - 4, by, 9, 8, "#070914"); R(x - 3, by + 1, 7, 6, "#f1ecd8"); R(x - 1, by + 8, 3, 2, "#070914");
       R(x, by + 2, 1, 3, "#3a4466"); R(x, by + 6, 1, 1, "#3a4466");
@@ -992,9 +1005,9 @@
     add("b:cottage", B.cottage, {verb: "Knock at the Yasokhi cottage", run: knock("cottage")});
     add("b:hut", B.hut, {verb: "Knock at Pak Darto's hut", run: knock("hut")});
     HIVES.forEach(([x, y], i) => add(`b:hive${i}`, [x, y, 10, 8], {verb: "Watch the bees", run: lore("Pak Darto's bees. They work the wildflowers, the mango blossom and, he says, your farm.")}));
-    add("b:jeremy", B.jeremy, {verb: "Knock at Pak Jeremy's house", run: knock("jeremy")});
-    add("b:shop", B.shop, {verb: "Go into Pak Jeremy's farm shop", run: go("shop")});
-    add("b:tractor", B.tractor, {verb: "Admire the giant tractor", run: lore("Pak Jeremy's tractor. It doesn't fit down the lane, the bridge or the barn. \"Magnificent,\" he says.")});
+    add("b:jeremy", B.jeremy, {verb: "Knock at Pak Jeremi's house", run: knock("jeremy")});
+    add("b:shop", B.shop, {verb: "Go into Pak Jeremi's farm shop", run: go("shop")});
+    add("b:tractor", B.tractor, {verb: "Admire the giant tractor", run: lore("Pak Jeremi's tractor. It doesn't fit down the lane, the bridge or the barn. \"Magnificent,\" he says.")});
     add("b:sari", B.sari, {verb: "Knock at Bu Sari's house", run: knock("sari")});
     add("b:paddy", [PADDY[0], PADDY[1] + PADDY[3] - 8, PADDY[2], 8], {verb: "Look over the paddies", run: lore("Bu Sari's rice. Two harvests a year if the rains are kind. The ducks do the weeding.")});
     add("b:bengkelpole", [B.bengkel[0] + B.bengkel[2] + 2, B.bengkel[1] - 10, 9, 10], {verb: "Check the transformer", tool: "meter", pose: "use", ms: 600, run: lore("230 V on every phase. Yuni keeps the village supply in good shape.")});
@@ -1005,7 +1018,7 @@
     add("b:school", B.school, {verb: "Go into the school", run: go("school")});
     add("b:warung", B.warung, {verb: "Go into Warung Kopi", run: go("warung")});
     add("b:clinic", B.clinic, {verb: "Go into the clinic", run: go("clinic")});
-    add("b:jgreen", B.jgreen, {verb: "Go into Pak Jeremy's greenhouse", run: go("jgreen")});
+    add("b:jgreen", B.jgreen, {verb: "Go into Pak Jeremi's greenhouse", run: go("jgreen")});
     add("b:lumbung", B.lumbung, {verb: "Go into Bu Sari's rice barn", run: go("lumbung")});
     add("b:gazebo", B.gazebo, {verb: "Sit in the gazebo", pose: "crouch", ms: 2400, run: lore("A breeze off the Indian Ocean, the lighthouse, and nothing on my to-do list for one whole minute.")});
     add("b:tugu", B.tugu, {verb: "Read the monument", run: lore("Tugu Lompat Batu: a bronze jumper clearing the stone. The plaque thanks everyone who built Taman Lotu, the village park.")});
@@ -1099,7 +1112,7 @@
   }
   const PLACES = [                                  // labels on the island map: [x, y, label, kind]
     [1040, 600, "Lotu", "town"], [400, 640, "Lahewa harbour", "town"], [1250, 205, "Tuhemberua", "town"], [1430, 396, "Rice paddies", "place"],
-    [536, 244, "Pak Darto's grove", "home"], [640, 404, "Yasokhi cottage", "home"], [470, 846, "Pak Jeremy's farm", "home"],
+    [536, 244, "Pak Darto's grove", "home"], [640, 404, "Yasokhi cottage", "home"], [470, 846, "Pak Jeremi's farm", "home"],
     [1176, 1062, "Zebua ranch", "home"], [1200, 666, "Bus terminal", "place"], [994, 860, "Pasar Lotu", "place"], [212, 300, "Lighthouse", "place"],
     [1068, 386, "Gereja Lotu", "place"], [512, 556, "Masjid Lahewa", "place"], [876, 396, "SD Lotu", "place"], [1400, 852, "Taman Lotu", "place"], [1526, 862, "Puskesmas", "place"],
     [1320, 722, "Warung Kopi", "place"],

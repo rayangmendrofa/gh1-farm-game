@@ -604,6 +604,12 @@
     run.live = false;
     const secs = (performance.now() - run.t0) / 1000, clean = !run.slips && secs <= INFO[run.kind][3];
     S2.win();
+    if (run.solo) {                                  // a game of your own (fishing at the empang): the caller says what it wins
+      $("mgMsg").innerHTML = `<span class="ok">Done in ${secs.toFixed(1)} s!</span> ${esc(run.solo.won || "")}`;
+      run.solo.done();
+      btns([["Done", "done"]], close);
+      return;
+    }
     if (run.help) {                                  // a job for a neighbour: it counts as the day's time together
       $("mgMsg").innerHTML = `<span class="ok">Done in ${secs.toFixed(1)} s!</span> ${esc(npcName(run.help))} is delighted.`;
       send({cmd: "neighbour", action: "activity", who: run.help});
@@ -618,14 +624,14 @@
   function lose(msg) {
     if (!run || !run.live) return;
     run.live = false; S2.bad();
-    $("mgMsg").innerHTML = `<span class="bad">${esc(msg)}</span> ${run.help ? "Have another go." : "Nothing was used up."}`;
-    const {fault, h, practice, help} = run;
-    btns([["Try again", "again"], ["Leave it", "leave"]], v => v === "again" ? start(fault, h, practice, help) : close());
+    $("mgMsg").innerHTML = `<span class="bad">${esc(msg)}</span> ${run.help || run.solo ? "Have another go." : "Nothing was used up."}`;
+    const {fault, h, practice, help, solo} = run;
+    btns([["Try again", "again"], ["Leave it", "leave"]], v => v === "again" ? start(fault, h, practice, help, solo) : close());
   }
   function close() { run = null; mgBox.hidden = true; cancelAnimationFrame(raf); }
-  function start(fault, h, practice, help) {
-    const [kind, o] = help ? [fault, {who: help}] : KIND[fault], G = GAMES[kind];
-    run = {fault, h, practice, help, kind, G, s: G.init(o, h), t0: performance.now(), last: performance.now(), slips: 0, live: true, note: "", noteT: 0};
+  function start(fault, h, practice, help, solo) {
+    const [kind, o] = solo || help ? [fault, {who: help}] : KIND[fault], G = GAMES[kind];
+    run = {fault, h, practice, help, solo, kind, G, s: G.init(o, h), t0: performance.now(), last: performance.now(), slips: 0, live: true, note: "", noteT: 0};
     $("mgTitle").textContent = INFO[kind][0] + (practice ? " · practice" : "") + (help ? ` · with ${npcName(help)}` : "");
     $("mgHow").textContent = INFO[kind][1];
     $("mgBtns").innerHTML = ""; $("mgBtns").onclick = null;
@@ -670,6 +676,7 @@
     // the helping games (helpgames.js) plug in here: register(kind, [title, how to play, seconds, clean seconds], game)
     register: (kind, info, game) => { INFO[kind] = info; GAMES[kind] = game; },
     help: (who, kind) => GAMES[kind] ? start(kind, 0, false, who) : send({cmd: "neighbour", action: "activity", who}),
+    solo: (kind, won, done) => GAMES[kind] ? start(kind, 0, false, null, {won, done}) : done(),
     has: kind => !!GAMES[kind],
     kit: {W, H, ctx: x, r, rnd, shuffle, ring, line, L, D, alpha, oval, shadow, box, bolt, wireV, core, glass, ticks, brackets, tex, seeded, plant, S2,
           status, mistake, win, lose, slips: () => run && run.slips},

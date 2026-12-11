@@ -1,6 +1,7 @@
 // GH-1 farm: the helping mini-games, one for each villager you can spend time with (see games.js for the frame).
 // Each is a short job done side by side with a neighbour: plant rice, take honey, steady a ladder, retell a story,
-// fly a kite, catch catfish, milk a cow, start a tractor, sort stock, mind a stall, drive the bus. Original pixel art drawn in code.
+// fly a kite, catch catfish, milk a cow, start a tractor, sort stock, mind a stall, drive the bus; and for the story folk:
+// ride the post round, sing in the choir, mend nets, answer logic gates in class, weigh babies, pour kopi. Original pixel art drawn in code.
 "use strict";
 {
   const {W, H, ctx: x, r, rnd, shuffle, ring, line, L, D, alpha, oval, shadow, box, bolt, wireV, core, glass, ticks, brackets, tex, seeded, plant, S2,
@@ -891,7 +892,7 @@
       s.n += 0.08; s.pumpT = t; S2.tick();
       if (s.n > 1) {
         s.n = 0; s.bad++; s.bangT = t; this.smoke(s, 14, "#2a2a2a", 1.6); this.say(s, "FLOODED!", t); SFX.bang();
-        if (s.bad >= 4) return lose("The battery's flat. Pak Jeremy says he'll push-start her tomorrow.");
+        if (s.bad >= 4) return lose("The battery's flat. Pak Jeremi says he'll push-start her tomorrow.");
         mistake("Flooded it! Too much choke.");
       }
     },
@@ -905,7 +906,7 @@
       } else {
         s.bad++; s.bangT = t; s.shake = 0.3; SFX.bang(); this.smoke(s, 10, "#3a3a3a", 1.3); this.say(s, "BLIMEY!", t);
         const low = v < g0; s.n = Math.max(0, s.n - 0.2);
-        if (s.bad >= 4) return lose("The battery's flat. Pak Jeremy says he'll push-start her tomorrow.");
+        if (s.bad >= 4) return lose("The battery's flat. Pak Jeremi says he'll push-start her tomorrow.");
         mistake(low ? "Not enough choke yet: it just coughed." : "Too rich: BANG! Turn the key a little sooner.");
       }
     },
@@ -1279,6 +1280,303 @@
     },
   };
 
+  // ================================================================== the story folk's chores (update 5)
+  // 12. post: ride the round with Pak Ndruru and toss letters into the boxes with a red flag up
+  const POST = {
+    init() {
+      const want = shuffle([1, 1, 1, 1, 1, 1, 1, 0, 0, 0]);
+      return {pos: 0, got: 0, need: 6, miss: 0, fly: [], badT: -9, houses: want.map((w, i) => ({X: 170 + i * 84, want: !!w, got: false, col: ["#c8553d", "#3a6fd8", "#4f9a3a", "#e8963c", "#8a5a9a"][i % 5]}))};
+    },
+    update(s, dt, t) {
+      s.pos += 44 * dt;
+      for (const h of s.houses) if (h.want && !h.got && !h.gone && h.X + 22 - s.pos < 30) {
+        h.gone = true; s.miss++;
+        if (s.miss >= 3) return lose("Three houses went without their post. Pak Ndruru sighs and turns the bike round.");
+        mistake("You rode past a red flag: someone's letter is still in the bag!");
+      }
+      s.fly = s.fly.filter(f => t - f.t0 < 500);
+      if (s.got >= s.need) return win();
+      if (s.houses[s.houses.length - 1].X + 22 - s.pos < 0) return lose("The round's over and the bag's still heavy. Try again tomorrow.");
+      status(`Letters delivered <b>${s.got} / ${s.need}</b> · toss when a box with its <span class="ok">red flag up</span> is in the ring`);
+    },
+    toss(s, t) {
+      if (t - s.badT < 300) return;
+      const h = s.houses.find(q => Math.abs(q.X + 22 - s.pos - 62) <= 9);
+      s.fly.push({t0: t, tx: h ? h.X + 22 - s.pos : 70});
+      if (!h) { s.badT = t; return mistake("Into the ditch! Wait until a box is in the ring."); }
+      if (!h.want || h.got) { s.badT = t; s.miss++; if (s.miss >= 3) return lose("Too many letters in the wrong boxes. Pak Ndruru will sort it out himself."); return mistake(h.got ? "They've had their post." : "No flag up: there's nothing for that house."); }
+      h.got = true; s.got++; SFX.pop();
+    },
+    down(s, px, py, t) { this.toss(s, t); },
+    key(s, k, t) { if (fire(k) || isR(k)) this.toss(s, t); },
+    draw(s, t) {
+      x.drawImage(mk("coast", paintCoast), 0, 0);
+      tile(mk("hills", paintHills, 256, H), s.pos * 0.12);
+      tile(mk("shore", paintShore, 256, H), s.pos * 0.45);
+      tile(mk("road", paintRoad, 64, H), s.pos);
+      for (const h of s.houses) {
+        const sx = Math.round(h.X - s.pos); if (sx < -40 || sx > W + 10) continue;
+        r(sx + 2, 58, 2, 14, "#6a4a2a"); r(sx + 26, 58, 2, 14, "#6a4a2a");                       // a house on stilts
+        box(sx, 44, 30, 15, "#d8c090"); r(sx, 44, 30, 1, "#efe0b8"); r(sx + 12, 49, 6, 10, "#6a4a2a"); r(sx + 4, 48, 5, 5, "#2a3a4a"); r(sx + 21, 48, 5, 5, "#2a3a4a");
+        for (let j = 0; j < 8; j++) r(sx - 3 + j, 43 - j, 36 - j * 2, 1, j % 2 ? h.col : D(h.col, 0.2));
+        const bx = sx + 22; r(bx, 62, 1, 12, "#5d6672"); box(bx - 3, 58, 7, 5, "#3a3f46"); r(bx - 3, 58, 7, 1, "#6a7079");   // the letterbox
+        if (h.want && !h.got) { r(bx + 4, 53, 1, 6, "#3a3f46"); r(bx + 5, 53, 3, 2, "#e0473a"); }
+        if (h.got) r(bx - 2, 59, 5, 1, "#f4f1e6");
+      }
+      const ring = 62; alpha(0.5 + 0.3 * Math.sin(t / 150), () => { r(ring - 9, 56, 1, 10, "#fff4c0"); r(ring + 9, 56, 1, 10, "#fff4c0"); r(ring - 9, 56, 3, 1, "#fff4c0"); r(ring + 7, 56, 3, 1, "#fff4c0"); r(ring - 9, 65, 3, 1, "#fff4c0"); r(ring + 7, 65, 3, 1, "#fff4c0"); });
+      const by = 96 + (Math.floor(s.pos / 9) % 2);                                                         // the old post motorbike
+      for (const wx of [30, 52]) { oval(wx, 98, 5, 5, "#1d1f24"); oval(wx, 98, 2, 2, "#9aa5af"); }
+      box(28, by - 8, 26, 5, "#e8963c"); r(28, by - 8, 26, 1, "#ffc080"); box(24, by - 11, 9, 7, "#c8553d"); r(26, by - 10, 5, 1, "#f4f1e6");
+      spr("ndruru", 42, by - 3, "right", "idle", 0, 1, 0);
+      for (const f of s.fly) { const a = (t - f.t0) / 500, lx = 44 + (f.tx - 44) * a, ly = by - 20 - Math.sin(a * Math.PI) * 18 + a * 4; r(lx - 2, ly - 1, 5, 3, "#f4f1e6"); r(lx - 2, ly - 1, 5, 1, "#c8403a"); }
+      if (s.pos < 80) hint("TAP WHEN A RED FLAG IS IN THE RING", 30, 14);
+    },
+  };
+
+  // 13. choir: sing the hymn with Pendeta Lase, moving your voice to the line of each note as it reaches you
+  const rn3 = () => rnd(3);
+  const LANE_Y = [62, 46, 30];                       // low, middle, high
+  const paintChurch = ({R, E, grad, noise, rn}) => {
+    grad(0, 84, "#f4ead2", "#e2d4b0"); noise(6, 0, 0, W, 84);
+    for (const wx of [14, 164]) { R(wx, 10, 14, 30, "#5a4a3a"); E(wx + 7, 10, 7, 7, "#5a4a3a"); R(wx + 1, 10, 12, 29, "#3a6fd8"); E(wx + 7, 10, 6, 6, "#3a6fd8");
+      R(wx + 1, 22, 12, 8, "#e8b830", 0.8); R(wx + 1, 30, 12, 9, "#c8403a", 0.7); R(wx + 6, 4, 2, 35, "#2a2238"); R(wx + 1, 22, 12, 1, "#2a2238"); }
+    R(94, 2, 4, 14, "#8a5a2b"); R(89, 6, 14, 3, "#8a5a2b");
+    grad(84, 28, "#8a5a3a", "#6a4228"); noise(10, 0, 84, W, 28);
+    for (let b = 90; b < H; b += 9) R(0, b, W, 1, "#5a3a20", 0.6);
+  };
+  const CHOIR = {
+    init() {
+      const notes = []; let ln = 1;
+      for (let k = 0; k < 16; k++) { ln = clamp(ln + (rn3() - 1), 0, 2); notes.push({T: 2 + k * 0.8, lane: ln, done: 0}); }
+      return {lane: 1, notes, el: 0, sung: 0, missed: 0, flashT: -9};
+    },
+    update(s, dt, t) {
+      s.el += dt;
+      for (const n of s.notes) if (!n.done && s.el >= n.T) {
+        if (n.lane === s.lane) { n.done = 1; s.sung++; s.flashT = t; SFX.note(n.lane * 2 + (s.sung % 2)); }
+        else { n.done = -1; s.missed++; if (s.missed >= 5) return lose("The choir lost the tune. Pendeta Lase laughs: 'Again, from the top.'"); mistake(n.lane > s.lane ? "Higher! The note was above you." : "Lower! The note was below you."); }
+      }
+      if (s.notes.every(n => n.done)) return win();
+      status(`Notes sung <b>${s.sung} / ${s.notes.length}</b> · missed ${s.missed} of 4 allowed`);
+    },
+    set(s, ln) { s.lane = clamp(ln, 0, 2); },
+    down(s, px, py) { this.set(s, py < 38 ? 2 : py < 54 ? 1 : 0); },
+    key(s, k) { if (k === "ArrowUp" || k === "w") this.set(s, s.lane + 1); else if (k === "ArrowDown" || k === "s") this.set(s, s.lane - 1); else if (k >= "1" && k <= "3") this.set(s, 3 - +k); },
+    draw(s, t) {
+      x.drawImage(mk("church", paintChurch), 0, 0);
+      box(34, 20, 124, 52, "#fbf3dc"); r(34, 20, 124, 1, "#ffffff"); r(32, 18, 3, 56, "#8a5a2b"); r(157, 18, 3, 56, "#8a5a2b");   // the hymn scroll
+      for (const y of LANE_Y) r(36, y, 120, 1, "#8a7a5a");
+      alpha(0.25, () => r(36, LANE_Y[s.lane] - 6, 120, 13, "#e8b830"));
+      r(48, 22, 1, 48, "#c8403a");
+      for (const n of s.notes) {
+        const nx = Math.round(48 + (n.T - s.el) * 46); if (nx < 36 || nx > 154) continue;
+        const ny = LANE_Y[n.lane], c = n.done > 0 ? "#4f9a3a" : n.done < 0 ? "#c8403a" : INK;
+        oval(nx, ny, 3.5, 2.5, c); r(nx + 3, ny - 12, 1, 12, c);
+      }
+      oval(48, LANE_Y[s.lane], 4.5, 3.5, "#e8b830"); oval(48, LANE_Y[s.lane], 2.5, 1.8, "#fff4c0");
+      if (t - s.flashT < 200) sparkle(54, LANE_Y[s.lane] - 4, t);
+      const beat = Math.floor(s.el / 0.4) % 2;
+      spr("lase", 176, 106, "down", beat ? "lift" : "idle", 0);
+      [["sari", 70], ["mawar", 96], ["ina_yasokhi", 122]].forEach(([id, fx], i) => spr(id, fx, 108 - ((beat + i) % 2), "up", "idle", 0));
+      spr("rozi", 18, 108, "up", "idle", 0, 0.75);
+      if (s.el < 2) hint("TAP A LINE, OR UP / DOWN", 58, 8);
+    },
+  };
+
+  // 14. nets: mend the holes in the fishing net with Pak Imam before they tear wide open
+  const NETS = {
+    SPOT: [[58, 38], [96, 38], [134, 38], [58, 66], [96, 66], [134, 66]],
+    init() { return {holes: [0, 0, 0, 0, 0, 0], mended: 0, need: 10, torn: 0, next: 0.6, cur: 1, stitch: [], el: 0}; },
+    update(s, dt, t) {
+      s.el += dt;
+      if ((s.next -= dt) <= 0) { const free = s.holes.map((h, i) => h ? -1 : i).filter(i => i >= 0); if (free.length) s.holes[free[rnd(free.length)]] = 0.05; s.next = Math.max(0.7, 1.7 - s.el * 0.04); }
+      for (let i = 0; i < 6; i++) {
+        if (!s.holes[i]) continue;
+        s.holes[i] += dt / Math.max(2.6, 4.2 - s.el * 0.05);
+        if (s.holes[i] < 1) continue;
+        s.holes[i] = 0; s.torn++; SFX.splash();
+        if (s.torn >= 3) return lose("The net tore three times. Pak Imam smiles: 'Patience is half the knot.' Try again.");
+        mistake("A hole tore wide open: the fish swam through!");
+      }
+      s.stitch = s.stitch.filter(q => t - q.t0 < 400);
+      if (s.mended >= s.need) return win();
+      status(`Holes mended <b>${s.mended} / ${s.need}</b> · ${s.torn ? `${s.torn} torn` : "mend them while they're small"}`);
+    },
+    mend(s, i, t) {
+      s.cur = i;
+      if (!s.holes[i]) return;
+      s.holes[i] = 0; s.mended++; s.stitch.push({i, t0: t}); SFX.pop();
+    },
+    down(s, px, py, t) { let b = -1, bd = 18; this.SPOT.forEach(([a, c], i) => { const d = Math.hypot(px - a, py - c); if (d < bd) { bd = d; b = i; } }); if (b >= 0) this.mend(s, b, t); },
+    key(s, k, t) {
+      if (isL(k)) s.cur = s.cur % 3 ? s.cur - 1 : s.cur; else if (isR(k)) s.cur = s.cur % 3 < 2 ? s.cur + 1 : s.cur;
+      else if (k === "ArrowUp" || k === "w") s.cur = s.cur % 3; else if (k === "ArrowDown" || k === "s") s.cur = s.cur % 3 + 3;
+      else if (k >= "1" && k <= "6") this.mend(s, +k - 1, t); else if (fire(k)) this.mend(s, s.cur, t);
+    },
+    draw(s, t) {
+      x.drawImage(mk("bay", paintBay), 0, 0);
+      for (const px of [34, 158]) { r(px, 16, 3, 80, "#8a6a4a"); r(px, 16, 1, 80, "#b08a5a"); }
+      r(34, 18, 127, 1, "#c9a670");
+      const sag = a => Math.sin((a - 36) / 122 * Math.PI) * 3;
+      alpha(0.85, () => { for (let a = 38; a < 158; a += 6) for (let b = 22; b < 84; b += 6) { const y0 = b + sag(a); r(a, y0, 1, 1, "#e8dcc0"); r(a + 1, y0 + 1, 1, 1, "#e8dcc0"); r(a + 2, y0 + 2, 1, 1, "#d8c8a0"); r(a + 3, y0 + 1, 1, 1, "#e8dcc0"); r(a + 4, y0, 1, 1, "#e8dcc0"); r(a + 2, y0 + 3, 1, 3, "#d8c8a0"); } });
+      this.SPOT.forEach(([a, c], i) => {
+        const h = s.holes[i];
+        if (h) { const rr = 2 + h * 9, col = h > 0.7 ? "#3a1a10" : "#2a3a4a"; oval(a, c, rr, rr * 0.8, col); for (let k = 0; k < 6; k++) { const an = k * 1.05 + h; r(a + Math.cos(an) * rr, c + Math.sin(an) * rr * 0.8, 1, 2, "#c9b890"); } if (h > 0.7 && Math.floor(t / 150) % 2) ring(a, c, rr + 2, "#e0473a", 0, 7, 1); }
+        if (i === s.cur) brackets(a - 10, c - 9, 20, 18, t);
+      });
+      for (const q of s.stitch) { const [a, c] = this.SPOT[q.i]; for (let k = -3; k <= 3; k += 2) r(a + k, c - 2 + (k % 4 ? 0 : 2), 2, 1, "#f2c14e"); sparkle(a + 5, c - 5, t); }
+      spr("zalukhu", 18, 104, "right", Math.floor(t / 300) % 2 ? "use" : "idle", 0);
+      if (s.el < 2) hint("TAP A HOLE TO MEND IT", 60, 92);
+    },
+  };
+
+  // 15. class: Bu Guru Ernita's lesson on how machines think: will the gate's lamp light, or not?
+  const paintClass = ({R, grad, noise, rn}) => {
+    grad(0, 80, "#e8e0c8", "#d8ccb0"); noise(6, 0, 0, W, 80);
+    R(14, 6, 164, 62, "#6a4a2a"); R(16, 8, 160, 58, "#2f5a3e"); noise(10, 16, 8, 160, 58);
+    for (let i = 0; i < 9; i++) R(20 + rn() * 150, 12 + rn() * 50, 6 + rn() * 12, 1, "#ffffff", 0.06);
+    R(14, 67, 164, 2, "#8a6a4a"); R(30, 66, 8, 2, "#f4f1e6"); R(42, 66, 4, 2, "#f2c14e");
+    grad(80, 32, "#b08a5a", "#8a6a42"); noise(8, 0, 80, W, 32);
+  };
+  const GATES = ["AND", "OR", "NOT"];
+  const CLASS = {
+    init() { const s = {right: 0, need: 8, wrong: 0, q: null, showT: -9, k: 0}; this.next(s); return s; },
+    next(s) {
+      const g = GATES[s.k < 2 ? s.k : rnd(3)], a = rnd(2), b = rnd(2);
+      s.q = {g, a, b, out: g === "AND" ? a & b : g === "OR" ? a | b : 1 - a, left: Math.max(3, 7 - s.k * 0.4), max: Math.max(3, 7 - s.k * 0.4), ans: -1};
+      s.k++;
+    },
+    update(s, dt, t) {
+      const q = s.q;
+      if (q.ans >= 0) { if (t - s.showT > 900) { if (s.right >= s.need) return win(); this.next(s); } }
+      else if ((q.left -= dt) <= 0) this.answer(s, -2, t);
+      status(`Right answers <b>${s.right} / ${s.need}</b> · <b>${q.g}</b>${q.g === "NOT" ? ": the lamp is the opposite of the switch" : q.g === "AND" ? ": lamp on only if both switches are on" : ": lamp on if either switch is on"}`);
+    },
+    answer(s, v, t) {
+      const q = s.q; if (q.ans >= 0) return;
+      q.ans = v === -2 ? 1 - q.out : v; s.showT = t;
+      if (q.ans === q.out) { s.right++; SFX.ding(); return; }
+      s.wrong++; if (s.wrong >= 3) return lose("Three wrong in front of the whole class! Bu Ernita gives you homework.");
+      mistake(v === -2 ? "Too slow: the bell rang!" : `Not quite: with ${q.g} the lamp ${q.out ? "lights" : "stays dark"}.`);
+    },
+    down(s, px, py, t) { this.answer(s, px < W / 2 ? 0 : 1, t); },
+    key(s, k, t) { if (isL(k) || k === "0") this.answer(s, 0, t); else if (isR(k) || k === "1") this.answer(s, 1, t); },
+    draw(s, t) {
+      x.drawImage(mk("class", paintClass), 0, 0);
+      const q = s.q, chalk = "#f4f1e6", ins = q.g === "NOT" ? [q.a] : [q.a, q.b];
+      ins.forEach((v, i) => { const y = q.g === "NOT" ? 34 : 24 + i * 20;                               // the switches and their wires
+        r(30, y - 3, 12, 7, v ? "#f2c14e" : "#5d6672"); r(v ? 36 : 31, y - 2, 5, 5, chalk); txt(v ? "1" : "0", 24, y - 2, chalk);
+        r(42, y, q.g === "NOT" ? 30 : 34, 1, chalk); });
+      if (q.g === "AND") { r(76, 18, 1, 32, chalk); r(76, 18, 14, 1, chalk); r(76, 49, 14, 1, chalk); for (let k = 0; k <= 48; k++) { const an = -Math.PI / 2 + k / 48 * Math.PI; r(90 + Math.cos(an) * 16, 34 + Math.sin(an) * 15.5, 1, 1, chalk); } }
+      else if (q.g === "OR") { for (let k = 0; k <= 48; k++) { const v = k / 48; r(72 + Math.sin(v * Math.PI) * 5, 18 + v * 32, 1, 1, chalk); r(74 + v * 30, 18 + v * v * 16, 1, 1, chalk); r(74 + v * 30, 50 - v * v * 16, 1, 1, chalk); } }
+      else { for (let k = 0; k <= 20; k++) { r(72, 22 + k * 1.2, 1, 1, chalk); r(72 + k * 1.2, 22 + k * 0.6, 1, 1, chalk); r(72 + k * 1.2, 46 - k * 0.6, 1, 1, chalk); } ring(99, 34, 3, chalk, 0, 7, 1); }
+      txt(q.g, q.g === "NOT" ? 76 : 80, 32, "#f2c14e");
+      r(106, 34, 30, 1, chalk);
+      const lit = q.ans >= 0 && q.out;
+      oval(146, 34, 8, 8, lit ? "#f2c14e" : "#3a4a3e"); ring(146, 34, 8, chalk, 0, 7, 1); if (lit) alpha(0.3, () => oval(146, 34, 14, 14, "#fff4c0"));
+      if (q.ans < 0) txt("?", 145, 32, chalk);
+      bar(30, 58, 132, 3, q.left / q.max, "#f2c14e");
+      for (const [cx, lab, v] of [[50, "OFF", 0], [142, "ON", 1]]) {                                       // the answer cards
+        const pick = q.ans === v; box(cx - 18, 74, 36, 16, pick ? (v === q.out ? "#7fe08a" : "#e0574b") : PAPER); txt(lab, cx - tw(lab) / 2, 80, INK);
+      }
+      spr("ernita", 176, 106, "left", q.ans >= 0 ? "lift" : "idle", 0);
+      spr("lina", 82, 110, "up", "idle", 0, 0.75); spr("rozi", 106, 110, "up", q.ans >= 0 && q.ans === q.out ? "lift" : "idle", 0, 0.75);
+    },
+  };
+
+  // 16. clinic: weigh the babies at dr. Rina's posyandu on the hanging dacin scale: slide the weight until the beam hangs level
+  const paintClinic = ({R, grad, noise, rn}) => {
+    grad(0, 84, "#e4f2ec", "#cfe4da"); noise(5, 0, 0, W, 84);
+    R(140, 10, 34, 24, "#ffffff"); R(141, 11, 32, 3, "#4f9a3a"); R(152, 17, 10, 12, "#e0473a"); R(149, 20, 16, 6, "#e0473a"); R(150, 16, 14, 1, "#ffffff", 0.5);
+    R(10, 12, 26, 34, "#f4f1e6"); for (let b = 16; b < 44; b += 5) R(13, b, 20, 1, "#9ab8c8");
+    grad(84, 28, "#c8d4d0", "#a8b8b4"); for (let a = 0; a < W; a += 16) R(a, 84, 1, 28, "#98a8a4");
+  };
+  const CLINIC = {
+    init() { const s = {done: 0, need: 5, miss: 0}; this.next(s); return s; },
+    next(s) { Object.assign(s, {m: 0.25 + rnd(60) / 100, w: 0.5, ang: 0, av: 0, still: 0, left: 13, dir: 0}); },
+    update(s, dt, t) {
+      s.w = clamp(s.w + s.dir * dt * 0.35, 0.05, 0.95);
+      const aim = clamp((s.w - s.m) * 1.6, -0.35, 0.35);                    // a steelyard settles at a tilt set by the imbalance
+      s.av += ((aim - s.ang) * 14 - s.av * 2.2) * dt; s.ang += s.av * dt;
+      s.still = Math.abs(s.w - s.m) < 0.035 && Math.abs(s.ang) < 0.05 && !s.dir ? s.still + dt : 0;
+      if (s.still > 1) { s.done++; SFX.ding(); if (s.done >= s.need) return win(); this.next(s); return; }
+      if ((s.left -= dt) <= 0) { s.miss++; if (s.miss >= 2) return lose("Two babies cried themselves out of the sling. dr. Rina takes over, gently."); mistake("The baby started crying: Ibu took her home unweighed."); this.next(s); }
+      status(`Babies weighed <b>${s.done} / ${s.need}</b> · ${Math.abs(s.ang) < 0.05 ? "level: hold it steady" : s.ang > 0 ? "the weight end is down: slide it in (left)" : "the baby end is down: slide it out (right)"}`);
+    },
+    down(s, px) { s.dir = px < W / 2 ? -1 : 1; }, up(s) { s.dir = 0; },
+    key(s, k) { if (isL(k)) s.dir = -1; else if (isR(k)) s.dir = 1; },
+    keyup(s, k) { if (isL(k) || isR(k)) s.dir = 0; },
+    draw(s, t) {
+      x.drawImage(mk("clinic", paintClinic), 0, 0);
+      const px = 76, py = 22, ca = Math.cos(s.ang), sa = Math.sin(s.ang);
+      const at = d => [px + d * ca, py + d * sa];
+      r(px - 1, 4, 2, 18, "#5d6672"); r(px - 3, 2, 6, 3, "#3a3f46");                                     // the hook from the beam above
+      for (let d = -22; d <= 80; d++) { const [a, b] = at(d); r(a, b - 1, 1, 3, "#8a6a4a"); r(a, b - 1, 1, 1, "#b08a5a"); if (d > 0 && d % 10 === 0) r(a, b + 2, 1, 2, INK); }
+      const [ha, hb] = at(-20), sw = Math.sin(t / 500) * 1.5;                                             // the sarong sling and the baby
+      line(ha, hb, ha - 6 + sw, hb + 26, "#c8b890"); line(ha, hb, ha + 6 + sw, hb + 26, "#c8b890");
+      oval(ha + sw, hb + 32, 12, 8, "#c8403a"); for (let k = -10; k < 10; k += 4) r(ha + sw + k, hb + 28, 2, 8, "#e8b830");
+      oval(ha + sw, hb + 27, 4.5, 4, "#d8a070"); r(ha + sw - 2, hb + 26, 1, 1, INK); r(ha + sw + 1, hb + 26, 1, 1, INK);
+      if (s.left < 4 && Math.floor(t / 200) % 2) { r(ha + sw - 1, hb + 28, 3, 2, INK); txt("WAA", ha + sw - 26, hb + 18, "#c8403a"); }
+      const [wa, wb] = at(10 + s.w * 70);                                                                 // the sliding weight
+      line(wa, wb, wa, wb + 8, "#5d6672"); box(wa - 4, wb + 8, 9, 8, "#3a3f46"); r(wa - 3, wb + 9, 7, 1, "#6a7079");
+      const lv = Math.abs(s.ang) < 0.05; r(px - 2, py - 7, 5, 3, lv ? "#7fe08a" : "#e0574b");
+      bar(100, 104, 70, 3, s.left / 13, "#7fe08a"); bar(20, 104, 60, 3, s.still, "#f2c14e");
+      spr("rina", 176, 100, "left", s.dir ? "use" : "idle", 0);
+      if (s.done === 0 && s.left > 9) hint("HOLD LEFT / RIGHT TO SLIDE", 96, 60);
+    },
+  };
+
+  // 17. kopi: pour Pak Budi a glass of kopi to the line; the froth keeps rising a moment after you stop
+  const paintWarung = ({R, grad, noise, rn}) => {
+    grad(0, 70, "#c9a670", "#a8865a"); for (let a = 0; a < W; a += 6) { R(a, 0, 1, 70, "#8a6a42", 0.6); R(a + 3, 0, 1, 70, "#d8b880", 0.3); }
+    R(12, 14, 40, 26, "#f4f1e6"); R(14, 16, 36, 4, "#c8403a"); for (let b = 24; b < 38; b += 4) R(16, b, 30, 1, "#8a7a5a");
+    R(140, 20, 40, 3, "#6a4a2a"); for (const a of [144, 156, 168]) { R(a, 10, 8, 10, ["#e8963c", "#4f9a3a", "#c8403a"][(a - 144) / 12]); R(a, 10, 8, 2, "#ffffff", 0.3); }
+    grad(70, 42, "#8a5a3a", "#6a4228"); noise(10, 0, 70, W, 42); R(0, 70, W, 2, "#b08a5a");
+  };
+  const CUPS = [[0.62, 0.78], [0.55, 0.7], [0.7, 0.82], [0.6, 0.72]];
+  const KOPI = {
+    init() { const s = {cup: 0, need: 4, miss: 0}; this.next(s); return s; },
+    next(s) { Object.assign(s, {lvl: 0, froth: 0, pour: false, rest: 0, band: CUPS[s.cup % CUPS.length], served: false}); },
+    update(s, dt, t) {
+      if (s.served) { if ((s.rest += dt) > 0.9) { s.cup++; if (s.cup >= s.need) return win(); this.next(s); } return; }
+      if (s.pour) { s.lvl += dt * 0.3; s.froth = Math.min(0.12, s.froth + dt * 0.1); }
+      else if (s.froth > 0) { const d = Math.min(s.froth, dt * 0.07); s.froth -= d; s.lvl += d * 0.9; }
+      s.rest = !s.pour && s.froth <= 0 && s.lvl > 0 ? s.rest + dt : 0;
+      const [lo, hi] = s.band;
+      if (s.lvl > hi) {
+        s.miss++; s.served = true; s.rest = 0; SFX.splash();
+        if (s.miss >= 2) return lose("Kopi all over Pak Budi's good trousers. Twice. He'll pour his own.");
+        mistake(s.lvl >= 1 ? "It spilled over the saucer!" : "Over the line: Pak Budi likes room for the sugar.");
+      } else if (s.rest > 0.6 && s.lvl >= lo) { s.served = true; s.rest = 0; SFX.coin(); }
+      status(`Glasses poured <b>${s.cup} / ${s.need}</b> · ${s.pour ? "pouring…" : s.froth > 0 ? "the froth is still rising" : s.lvl < lo ? "a bit more" : "just right"}`);
+    },
+    down(s) { if (!s.served) s.pour = true; }, up(s) { s.pour = false; },
+    key(s, k) { if (fire(k) || k === "ArrowDown" || k === "s") { if (!s.served) s.pour = true; } },
+    keyup(s, k) { if (fire(k) || k === "ArrowDown" || k === "s") s.pour = false; },
+    draw(s, t) {
+      x.drawImage(mk("warung", paintWarung), 0, 0);
+      r(56, 89, 80, 3, "#b08a5a"); r(56, 89, 80, 1, "#d8b880"); r(60, 92, 3, 14, "#6a4a2a"); r(129, 92, 3, 14, "#6a4a2a");   // the warung table
+      const gx = 84, gt = 52, gh = 32, gw = 20, [lo, hi] = s.band;                                        // the glass
+      const lvY = v => gt + gh - Math.min(1, v) * gh;
+      alpha(0.35, () => r(gx, gt, gw, gh, "#dff2ff"));
+      r(gx + 1, lvY(s.lvl), gw - 2, gt + gh - lvY(s.lvl), "#4a2a14"); r(gx + 1, lvY(s.lvl), gw - 2, 1, "#7a4a2a");
+      if (s.froth > 0) r(gx + 1, lvY(s.lvl + s.froth), gw - 2, Math.max(1, lvY(s.lvl) - lvY(s.lvl + s.froth)), "#c9a06a");
+      r(gx - 1, gt, 1, gh + 1, "#e8f4ff"); r(gx + gw, gt, 1, gh + 1, "#a8c8d8"); r(gx - 1, gt + gh, gw + 2, 1, "#a8c8d8");
+      alpha(0.7, () => { for (let a = gx - 4; a < gx + gw + 4; a += 3) { r(a, lvY(hi), 2, 1, "#f4f1e6"); r(a, lvY(lo), 2, 1, "#f2c14e"); } });
+      oval(gx + gw / 2, gt + gh + 3, 18, 3, "#f4f1e6"); oval(gx + gw / 2, gt + gh + 2, 15, 2, "#ffffff");
+      if (s.lvl > 1 || (s.served && s.lvl > hi)) for (let k = 0; k < 5; k++) r(gx - 6 + k * 8, gt + gh + 4, 4, 1, "#4a2a14");
+      const tilt = s.pour ? 1 : 0, kx = 58, ky = 26 - tilt * 2;                                            // a high pour, for the froth                                          // the kettle
+      box(kx, ky, 20, 16, "#9aa5af"); r(kx, ky, 20, 1, "#d7dde2"); r(kx + 6, ky - 3, 8, 3, "#5d6672"); r(kx - 6, ky + 4, 6, 3, "#3a3f46");
+      for (let k = 0; k < 8; k++) r(kx + 20 + k, ky + 10 - k * (tilt ? 0.2 : 0.6), 2, 2, "#9aa5af");
+      if (s.pour) r(kx + 27, ky + 9, 2, lvY(s.lvl + s.froth) - ky - 9, "#4a2a14");
+      if (!s.pour && s.froth > 0) for (let k = 0; k < 3; k++) r(gx + 4 + k * 6, lvY(s.lvl + s.froth) - 2 - ((t / 90 + k) % 3), 2, 2, "#e8d0a0");
+      spr("budi", 156, 104, "left", s.served && s.lvl <= hi ? "lift" : "idle", 0);
+      spr("farmer", 64, 106, "right", s.pour ? "lift" : "idle", 0);
+      if (s.served && s.lvl <= hi) txt("MANTAP!", 136, 56, "#f2c14e", INK);
+      if (s.cup === 0 && s.lvl === 0) hint("HOLD TO POUR, STOP BEFORE THE LINE", 22, 92);
+    },
+  };
+
   // ------------------------------------------------------------------ plug them into the frame
   const GAMES = {
     rice: [["Plant the rice", "A marker runs along the row. Plant (tap, Space or E) just as it passes each peg, so the rows come out straight. Bu Sari plants the row beside you.", 40, 22], RICE],
@@ -1292,8 +1590,15 @@
     stock: [["Sort the stock", "Sort the item at the front of the belt: city goods (paint, radios, tea) to the left crate, local goods (fish, eggs, mangoes, chillies) to the right. Tap a side, or ← / →.", 40, 24], STOCK],
     stall: [["Mind the stall", "Each customer asks for something. Pick it from the stall (tap the tray, or keys 1–6) before they lose patience. Serve 6 customers.", 50, 30], STALL],
     route: [["Drive the bus route", "Ride with Pak Halawa. Hold to brake (hold, Space or ↓) and stop with the bus door right at each bus-stop sign. Don't drive past anyone!", 50, 32], ROUTE],
+    post: [["Ride the post round", "Ride with Pak Ndruru. Toss a letter (tap, Space or →) when a letterbox with its red flag up is inside the ring. No flag, no post!", 45, 28], POST],
+    choir: [["Sing with the choir", "Notes scroll towards the red line. Move your voice to each note's line before it arrives (tap a line, ↑ / ↓, or keys 1–3).", 45, 26], CHOIR],
+    nets: [["Mend the nets", "Holes open in Pak Imam's net and grow. Mend each one (tap it, or arrows and Space) before it tears wide open. Mend 10.", 45, 28], NETS],
+    class: [["Help in the classroom", "Bu Guru Ernita draws a logic gate with its switches. Will the lamp light? Answer before the bell (tap OFF or ON, or ← / →). Get 8 right.", 55, 34], CLASS],
+    clinic: [["Weigh the babies", "The posyandu's hanging scale: slide the weight along the beam (hold the left or right side, or ← / →) until the beam hangs level, then hold it still. Weigh 5 babies.", 60, 40], CLINIC],
+    kopi: [["Pour the kopi", "Hold to pour (hold, Space or ↓). The froth keeps rising after you stop, so stop early: land between the yellow and white lines. Pour 4 glasses.", 40, 24], KOPI],
   };
   for (const [kind, [info, game]] of Object.entries(GAMES)) Games.register(kind, info, game);
-  const HELP_KIND = {sari: "rice", darto: "honey", yuni: "ladder", faogoli: "story", yasokhi: "kite", dodo: "fishing", zebua: "milking", jeremy: "tractor", hendra: "stock", mawar: "stall", halawa: "route"};
+  const HELP_KIND = {sari: "rice", darto: "honey", yuni: "ladder", faogoli: "story", yasokhi: "kite", dodo: "fishing", zebua: "milking", jeremy: "tractor", hendra: "stock", mawar: "stall", halawa: "route",
+    ndruru: "post", lase: "choir", zalukhu: "nets", ernita: "class", rina: "clinic", budi: "kopi"};
   Games.helpKind = HELP_KIND;
 }

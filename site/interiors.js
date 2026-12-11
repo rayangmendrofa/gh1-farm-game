@@ -1,5 +1,5 @@
 // Inside: your farmhouse (furnish and decorate it), the neighbours' homes, Pasar Lotu's hall, the workshops, the barns,
-// Pak Jeremy's greenhouse, Bu Sari's rice barn, and the new church, school, warung and clinic. A room is a back wall,
+// Pak Jeremi's greenhouse, Bu Sari's rice barn, and the new church, school, warung and clinic. A room is a back wall,
 // a floor of 16-pixel tiles and the things on it; everything is original pixel art drawn in code.
 // Shared helpers (g, R, disc, mix, hash, text, canvas2, paintOn, gelasPass, S, META, send, openPop, toast, guide, tone, hiss,
 // floaters, daylight, scene, mtab, cam, VW, VH, card, esc, ico) come from app.js; Farmer from player.js; Village from village.js.
@@ -352,7 +352,7 @@
       ["honey", 0, 0, {verb: "Look at the honey", say: "Jars of honey, dark as tea. Mango-blossom honey is his pride."}], ["frames", 3, 0, {verb: "Look at the hive frames", say: "Comb frames waiting to be spun. Each cell is a perfect hexagon. Engineers, the lot of them."}],
       ["mat", 6, 0, {v: 1}], ["stove", 0, 3], ["stool", 5, 3], ["jar", 2, 4]],
       spots: {darto: [4, 2]}},
-    jeremy: {title: "Pak Jeremy's stone house", w: 12, h: 7, wall: "stone", floor: "planks", items: [
+    jeremy: {title: "Pak Jeremi's stone house", w: 12, h: 7, wall: "stone", floor: "planks", items: [
       ["window", 1, -1, {v: 1}], ["picture_farm", 4, -1, {v: 1, say: "A tractor, painted lovingly. Same tractor as outside. Bigger, somehow."}], ["clock", 6, -1], ["window", 8, -1, {v: 1}], ["shelfwall", 10, -1],
       ["shelf", 0, 0, {v: 5, say: ["\"Soil and Its Secrets\". \"Tractors of the World\". \"Tractors of the World, Volume 2\".", "A seed catalogue from his home country, read to rags."]}],
       ["fireplace", 5, 0, {say: "A fireplace. On Nias. He says it reminds him of home. It has never been lit."}], ["bed", 10, 0, {v: 1}],
@@ -389,12 +389,12 @@
       ["feed", 13, 0, {verb: "Buy feed and timber", shop: "ranch"}], ["feed", 13, 1, {verb: "Buy feed and timber", shop: "ranch"}],
       ["milkcan", 0, 4], ["milkcan", 1, 4], ["trough", 9, 3], ["basket", 3, 5, {v: "egg"}], ["cat", 12, 5, {v: 2}]],
       extras: [P_("walker_c", 4, 3, "Pak Zebua's nephew", ["Milking's at five. The cows are more punctual than me.", "Feed and medicine are by the door. Tell Pak Zebua what you take."], "day")]},
-    shop: {title: "Pak Jeremy's farm shop", w: 8, h: 5, wall: "wood", floor: "planks", items: [
+    shop: {title: "Pak Jeremi's farm shop", w: 8, h: 5, wall: "wood", floor: "planks", items: [
       ["sign", 0, -1, {v: "SEEDS"}], ["window", 3, -1, {v: 1}], ["poster", 6, -1, {v: 1, say: "BIG TRACTOR, BIG HARVEST. He designed it himself."}],
       ["goods", 0, 0, {v: "seeds", verb: "Look at the seed packets", say: "Seeds from three continents, sorted by how much he likes them."}], ["goods", 5, 0, {v: "tools", verb: "Look at the tools", say: "Hoes, sickles and a spare tractor seat. Just in case."}], ["sacks", 7, 0],
       ["counter", 2, 2, {verb: "Ring the bell", run: () => { tone({f: 1800, type: "triangle", dur: 0.5, vol: 0.06}); guide("Ding! A shout from the field: \"Coming! Unless it's about the tractor. Then I'm already there.\"", "laugh"); }}],
       ["crates", 0, 3, {v: "potato"}], ["crates", 7, 3, {v: "carrot"}]]},
-    jgreen: {title: "Pak Jeremy's greenhouse", w: 14, h: 7, wall: "glass", floor: "earth", items: [
+    jgreen: {title: "Pak Jeremi's greenhouse", w: 14, h: 7, wall: "glass", floor: "earth", items: [
       ["timer", 2, -1, {verb: "Look at the controller", say: "His 'controller': a kitchen timer taped to a valve. It ticks. Sometimes it waters. I keep my PLC to myself."}], ["sign", 10, -1, {v: "TOMATO"}],
       ["croprow", 0, 1, {v: "tomato"}], ["croprow", 0, 3, {v: "chili"}], ["croprow", 0, 5, {v: "eggplant"}], ["croprow", 9, 1, {v: "cucumber"}], ["croprow", 9, 3, {v: "paprika"}], ["croprow", 9, 5, {v: "lettuce"}],
       ["hosereel", 6, 0], ["sacks", 7, 0, {v: 1, say: "Compost: his own, and very proud of it. It smells like it too."}]]},
@@ -413,8 +413,7 @@
       ["window", 1, -1, {v: 1, say: "The football pitch. Twenty kids, one ball, no rules I can follow."}], ["flag", 4, -1], ["blackboard", 5, -1, {say: "2+2=4, and BUNGA, flower. Somebody drew a kite in the corner."}], ["clock", 9, -1], ["mapposter", 11, -1, {say: "A map of Nias. Somebody added our farm with a sticker. It's a cow."}],
       ["shelf", 0, 0, {v: 2, verb: "Look at the books", say: "Exercise books, an atlas, and a pile of drawings of the bus."}], ["tdesk", 6, 1], ["globe", 9, 1, {verb: "Spin the globe", run: () => toast("Spin! It stops on the Indian Ocean. Of course.")}], ["plant", 13, 0],
       ["sdesk", 2, 3], ["sdesk", 4, 3], ["sdesk", 9, 3], ["sdesk", 11, 3, {v: 1}], ["sdesk", 2, 5, {v: 1}], ["sdesk", 4, 5], ["sdesk", 9, 5], ["sdesk", 11, 5, {v: 1}]],
-      extras: [P_("walker_d", 7, 0, "Bu Guru, the teacher", ["Today: plants need water, light and food. The children say you have a computer that does it.", "Come and talk to the class about your farm one day!"], "school"),
-        P_("walker_a", 2, 4, "A pupil", ["Is it true your greenhouse talks?"], "school", true), P_("walker_b", 4, 4, "A pupil", ["I'm going to be a farmer. Or a bus driver."], "school", true),
+      extras: [P_("walker_a", 2, 4, "A pupil", ["Is it true your greenhouse talks?"], "school", true), P_("walker_b", 4, 4, "A pupil", ["I'm going to be a farmer. Or a bus driver."], "school", true),
         P_("walker_c", 9, 4, "A pupil", ["Shh, she's looking!"], "school", true), P_("walker_d", 11, 6, "A pupil", ["Rozi's kite is the best kite."], "school", true)]},
     warung: {title: "Warung Kopi", w: 10, h: 6, wall: "wood", floor: "concrete", items: [
       ["sign", 0, -1, {v: "KOPI"}], ["shelfwall", 3, -1], ["window", 6, -1, {v: 2}], ["calendar", 9, -1],
@@ -431,15 +430,13 @@
       ["bedug", 0, 0, {say: "The bedug, a big drum stretched with buffalo hide. It's beaten before the call to prayer, and all night at the end of Ramadan."}],
       ["minbar", 9, 0, {say: "The minbar, the stepped pulpit for the Friday sermon."}], ["shelf", 12, 0, {v: 4, verb: "Look at the shelf", say: "Copies of the Qur'an on wooden stands, and a stack of prayer caps for whoever forgot theirs."}],
       ["fan", 3, 0], ["fan", 11, 4], ["plant", 13, 5, {v: 1}], ["plant", 0, 5, {v: 1}]],
-      extras: [P_("walker_c", 7, 2, "Pak Imam", ["Assalamualaikum! You're welcome here. Sit, rest out of the sun.", "On Friday the whole harbour comes. The singing from the church in Lotu, the call from here: that's the north coast.", "Ama Dodo prays here before he takes the boat out. Then he blames the weather anyway."], "day"),
-        P_("walker_a", 3, 4, "A fisherman", ["Resting before the night catch. Shh, the fish might hear."], "day"),
+      extras: [P_("walker_a", 3, 4, "A fisherman", ["Resting before the night catch. Shh, the fish might hear."], "day"),
         P_("walker_c", 2, 3, "A neighbour", ["Jumat mubarak!"], "friday"), P_("walker_a", 5, 3, "A neighbour", ["Good to see you here."], "friday"), P_("walker_d", 11, 3, "A neighbour", ["The sermon was about patience. My wife says I should listen twice."], "friday")]},
     clinic: {title: "Puskesmas Lotu, the clinic", w: 12, h: 6, wall: "white", floor: "terrazzo", items: [
       ["window", 1, -1, {v: 1}], ["poster", 4, -1, {v: 2, say: "WASH YOUR HANDS. Drink clean water. Sleep under a net."}], ["clock", 6, -1], ["sign3", 9, -1, {v: "PUSKESMAS"}],
       ["clinicbed", 0, 0], ["clinicbed", 2, 0], ["cabinet", 4, 0, {say: "Bandages, ORS sachets, antimalarials. Everything labelled, everything in date."}], ["tdesk", 7, 1], ["chair", 7, 2], ["scale", 10, 0, {verb: "Weigh yourself", run: () => toast("The nurse writes it down. 'Eat more vegetables.' I grow vegetables!")}],
       ["bench", 8, 4], ["bench", 0, 4], ["plant", 11, 5]],
-      extras: [P_("walker_d", 8, 0, "Suster Rina, the nurse", ["Sunburn, a cut from a sickle, a cough: that's a normal Tuesday.", "Drink water out there. Your PLC can't do that for you."], "day"),
-        P_("walker_a", 11, 4, "Someone waiting", ["Just a check-up. The nurse has a scale that doesn't lie."], "day")]},
+      extras: [P_("walker_a", 11, 4, "Someone waiting", ["Just a check-up. The nurse has a scale that doesn't lie."], "day")]},
   };
   // the everyday things that make a room lived in: water, gas, shoes, the broom in the corner, the kids' things
   const MORE = {
@@ -488,7 +485,7 @@
                 P_(["walker_d", "walker_c", "walker_a", "walker_b"][n % 4], bx, by, `Someone from ${fam}`, ["My son wants to study engineering now. Because of you.", "Take a mango for the road."], "night")];
     return {title: `The house of ${fam}`, cfan: lay === 2, w: 10, h: 6, wall: walls[n % walls.length], floor: floors[n % floors.length], items, extras: ex};
   }
-  const HOME_OF = {mawar: "lotu2"};                                  // Mawar keeps her stall at the market but lives in the yellow house
+  const HOME_OF = {mawar: "lotu2", ernita: "lotu4"};                                  // Mawar keeps her stall at the market but lives in the yellow house
 
   // ------------------------------------------------------------------ the room you're in, built from the plan
   let cur = null, curKey = "", stat = null, statKey = "";

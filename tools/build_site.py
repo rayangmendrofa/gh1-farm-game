@@ -8,7 +8,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 FILES = ["farmsim/__init__.py", "farmsim/stvm.py", "farmsim/tags.py", "farmsim/weather.py", "farmsim/plant.py",
          "farmsim/bench.py", "farmsim/faults.py", "farmsim/crops.py", "farmsim/webdemo.py", "farmsim/progress.py", "farmsim/ranch.py",
-         "farmsim/mushroom.py",
+         "farmsim/mushroom.py", "farmsim/story.py", "farmsim/machines.py", "farmsim/endeavours.py", "farmsim/vehicles.py",
          "plc/greenhouse.st"]
 
 if __name__ == "__main__":

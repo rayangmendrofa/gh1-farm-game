@@ -1,7 +1,7 @@
 """Browser demo calendar: seasons, weather by season, festivals, merchant, raids, drought, flood (SEA)."""
 import json
 
-from farmsim.progress import FESTIVALS, SEASON_DAYS, SEASONS, YEAR_DAYS, Farm
+from farmsim.progress import seed_base, FESTIVALS, SEASON_DAYS, SEASONS, YEAR_DAYS, Farm
 from farmsim.webdemo import TICKS_PER_MIN
 
 
@@ -65,8 +65,10 @@ def test_sea04_merchant_drought_and_flood():
     f.rng.random = lambda: 0.0                            # every chance comes up
     next_day(f)
     m = f.today["merchant"]
-    assert m and m["price"] < [c for c in json.loads(__import__("farmsim.progress", fromlist=["meta"]).meta())["cosmetics"] if c["id"] == m["id"]][0]["cost"]
-    assert cmd(f, cmd="merchant")["ok"] and m["id"] in f.owned and "bargain" in f.ach and f.today["merchant"] is None
+    assert m and m.get("seeds"), "every chance comes up, so it's the seed bundle"
+    assert m["price"] < 3 * seed_base(m["seeds"])
+    n = f.seeds.get(m["seeds"], 0)
+    assert cmd(f, cmd="merchant")["ok"] and f.seeds[m["seeds"]] == n + 3 and "bargain" in f.ach and f.today["merchant"] is None
     assert f.today["drought"] and f.houses[0].b.plant.cfg.refill_lph < 3000, "the well refills slowly"
     f.ranch.build("coop")
     f.ranch.pens["coop"].n = 3

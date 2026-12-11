@@ -19,6 +19,9 @@
     farmer: {hat: ["#e8c77a", "#c9a55a", "#f2d98b"], band: "#c8553d", top: ["#c8553d", "#9e3b2a"], low: ["#4f6e9e", "#3f5f8c"], shoe: "#6e4a3a", kind: "straw"},
     mechanic: {hat: ["#4a5d7e", "#2f3d57", "#6a7d9e"], band: "#d96629", top: ["#d96629", "#b5531f"], low: ["#d96629", "#b5531f"], shoe: "#26221f", kind: "cap"},
     pajama: {hat: ["#5a82b3", "#3f6a9a", "#8db4d0"], band: "#f4f5f7", top: ["#b9d7e8", "#8db4d0"], low: ["#b9d7e8", "#8db4d0"], shoe: "#f7c46c", kind: "night"},
+    batik: {hat: ["#1c1c24", "#101018", "#3a3a48"], band: "#f2c14e", top: ["#8a4a22", "#5a2e14"], low: ["#2a2a3a", "#1c1c28"], shoe: "#3a2418", kind: "peci", dots: "#f2c14e"},
+    raincoat: {hat: ["#e8c77a", "#c9a55a", "#f2d98b"], band: "#f2c230", top: ["#f2c230", "#c89a18"], low: ["#f2c230", "#c89a18"], shoe: "#2a3a2a", kind: "caping"},
+    warrior: {hat: ["#f2c14e", "#a6761b", "#ffe08a"], band: "#e0574b", top: ["#1c1c24", "#101018"], low: ["#e0574b", "#a03a2a"], shoe: "#6b4f2a", kind: "hard", dots: "#f2c14e"},
     // the neighbours
     sari: {hat: ["#3e8f5a", "#2c6a42", "#5fb07a"], band: "#f2c14e", top: ["#d8823a", "#a85f24"], low: ["#7a4a2a", "#5a341c"], shoe: "#3a2418", kind: "scarf",
            skin: ["#c98e62", "#a8704a"], eyes: true, dots: "#f2d98b"},
@@ -53,7 +56,22 @@
     mawar: {hat: ["#c8403a", "#9a2a26", "#e8706a"], band: "#f2c14e", top: ["#e8963c", "#c0741f"], low: ["#5a3a6a", "#3f2850"], shoe: "#3a2418", kind: "scarf",
             skin: ["#b8805a", "#97643e"], eyes: true, dots: "#f8e0a0"},
     jeremy: {hat: ["#7a6a50", "#5a4a34", "#9a8a6a"], band: "#7a6a50", top: ["#5a7aa8", "#3f5f8c"], low: ["#3a4a6a", "#2a3550"], shoe: "#6e4a3a", kind: "flat",
-             skin: ["#f0c8b0", "#d8a890"], eyes: true, hair: "#9a8a7a"},
+             skin: ["#b8805a", "#97643e"], eyes: true, hair: "#9a8a7a"},
+    // the story's people: the postman, the pastor, the imam, the teacher, the doctor, the man from the resort company, and Grandma
+    ndruru: {hat: ["#e8822c", "#c0641a", "#f2a050"], band: "#f2d98b", top: ["#e8822c", "#c0641a"], low: ["#2c3a5a", "#1d2840"], shoe: "#1d212a", kind: "cap",
+             skin: ["#a8724a", "#8a5a36"], eyes: true},
+    lase: {hat: ["#3a3d42"], band: "#3a3d42", top: ["#2a2d38", "#1a1c24"], low: ["#3a3d42", "#26292e"], shoe: "#1d212a", kind: "bare",
+           skin: ["#b07a50", "#8f603a"], eyes: true, hair: "#3a3d42"},
+    zalukhu: {hat: ["#22252e", "#15171d", "#3a3e4c"], band: "#22252e", top: ["#f4f5f7", "#c9ccd4"], low: ["#3e8f5a", "#2c6a42"], shoe: "#3a2418", kind: "peci",
+              skin: ["#9a643c", "#7a4a2a"], eyes: true, hair: "#c9c6b8"},
+    ernita: {hat: ["#2a1c18"], band: "#2a1c18", top: ["#b5702f", "#8a5222"], low: ["#3a3d42", "#26292e"], shoe: "#5a2a22", kind: "bare",
+             skin: ["#c08a60", "#a06e46"], eyes: true, hair: "#2a1c18", long: true, dots: "#f2d98b"},
+    rina: {hat: ["#8fb4d8", "#6a90b8", "#b0d0ec"], band: "#f4f5f7", top: ["#f4f5f7", "#c9ccd4"], low: ["#3aa89a", "#2a8074"], shoe: "#f4f5f7", kind: "scarf",
+           skin: ["#d0966a", "#b0784e"], eyes: true},
+    budi: {hat: ["#1c2233"], band: "#1c2233", top: ["#2c3e66", "#1d2a48"], low: ["#c9b48a", "#a8946a"], shoe: "#15171d", kind: "bare",
+           skin: ["#e0b088", "#c09068"], hair: "#1c2233"},
+    aminah: {hat: ["#f1ecd8", "#c9c0a4", "#ffffff"], band: "#c86a88", top: ["#c86a88", "#a04e6a"], low: ["#6b4f2a", "#4a3420"], shoe: "#3a2418", kind: "scarf",
+             skin: ["#b07a50", "#8f603a"], eyes: true, dots: "#f8e0a0"},
     halawa: {hat: ["#2c4a7a", "#1d3358", "#4a6a9e"], band: "#f2c14e", top: ["#8fb4d8", "#6a90b8"], low: ["#2c4a7a", "#1d3358"], shoe: "#1d212a", kind: "cap",
              skin: ["#a8724a", "#8a5a36"], eyes: true},
   };
@@ -205,6 +223,8 @@
   const CELL = 4;
   const village = () => scene === "village";
   const indoor = () => scene.startsWith("in:");
+  const riding = () => !indoor() && !!(S && S.farm.vehicles && S.farm.vehicles.includes("bike"));   // update 5: the motorbike, outdoors
+  const hasCar = () => !!(S && S.farm.vehicles && S.farm.vehicles.includes("car"));
   let GW = Math.ceil(WORLD_W / CELL), GHT = Math.ceil(WORLD_H / CELL);
   let rects = [], grid = new Uint8Array(GW * GHT), solidKey = "";
   function houseBox(L) {                 // the farmhouse footprint for level L, in the home plot
@@ -518,7 +538,7 @@
     }
     if (NPC.who) add("npc", [NPC.x - 7, NPC.y - 26, 14, 28], {verb: `Talk to ${npcName(NPC.who)}`, run: () => talkTo(NPC.who)});
     add("sign:village", [4, MAIN_Y - 14, 12, 28], {verb: "Walk to the village", run: () => travel("village")});
-    add("sign:city", [WORLD_W - 16, MAIN_Y - 14, 12, 28], {verb: "Read the signpost", run: () => toast(CITY_SAY)});
+    add("sign:city", [WORLD_W - 16, MAIN_Y - 14, 12, 28], {verb: hasCar() ? "Drive to Gunungsitoli" : "Read the signpost", run: () => hasCar() ? openPop("city") : toast(CITY_SAY)});
     thingCache = out; thingT = now();
     return out;
   }
@@ -594,11 +614,11 @@
     if (busy) { /* hands full */ }
     else if (len > 0.2) {
       P.path = null; P.goal = null; P.free = false;
-      const sp = (P.run || (stick.on && len > 0.92) ? RUN : WALK) * dt / Math.max(1, len);
+      const sp = (riding() ? WALK * META.bike_k : P.run || (stick.on && len > 0.92) ? RUN : WALK) * dt / Math.max(1, len);
       step(vx * sp, vy * sp);
     } else if (P.path && !P.path.length) { P.path = null; arrive();     // a path that was empty from the start (already standing at the goal)
     } else if (P.path) {
-      const sp = (P.pathRun || P.run ? RUN : WALK) * dt, wp = P.path[0], dx = wp[0] - P.x, dy = wp[1] - P.y, d = Math.hypot(dx, dy);
+      const sp = (riding() ? WALK * META.bike_k : P.pathRun || P.run ? RUN : WALK) * dt, wp = P.path[0], dx = wp[0] - P.x, dy = wp[1] - P.y, d = Math.hypot(dx, dy);
       if (d < 1.2) { P.path.shift(); if (!P.path.length) { P.path = null; arrive(); } }
       else if (step(dx / d * Math.min(sp, d), dy / d * Math.min(sp, d)) < 0.05 * sp) {
         if ((P.stuck += dt) > 0.7) { P.path = null; P.goal = null; P.stuck = 0; }
@@ -607,7 +627,7 @@
     if (P.moving && Math.floor(P.dist / 9) !== P.steps) { P.steps = Math.floor(P.dist / 9); sfx2.step(); }
     if (!P.trip && P.moving && indoor()) { if (Interior.exitAt(P.x, P.y) && P.dir === "down") { const [sc, at] = Interior.exitTo(); travel(sc, at); } }
     else if (!P.trip && P.moving && (village() ? Village.exitAt(P.x, P.y) : P.x < 10 && Math.abs(P.y - EXIT[1]) < 14)) travel(village() ? "farm" : "village");
-    else if (!P.trip && P.moving && scene === "farm" && P.x > WORLD_W - 10 && Math.abs(P.y - CITY[1]) < 14) { P.x = WORLD_W - 22; P.path = null; P.goal = null; keys.clear(); toast(CITY_SAY); }
+    else if (!P.trip && P.moving && scene === "farm" && P.x > WORLD_W - 10 && Math.abs(P.y - CITY[1]) < 14) { P.x = WORLD_W - 22; P.path = null; P.goal = null; keys.clear(); if (hasCar()) openPop("city"); else toast(CITY_SAY); }
     if (!P.free) {                       // the camera keeps him in the middle of the farm you can see
       const r = cv.getBoundingClientRect(), k = r.height ? VH / r.height : 1;
       const top = ($("app").querySelector(".top").offsetHeight || 0) * k, bot = ($("app").querySelector(".bottom").offsetHeight || 0) * k;
@@ -671,6 +691,7 @@
   }
   function talkTo(who, face) {            // they say their piece in the guide box; "Chat" there opens gifts, favours and outings
     say2(who, npcSays(who, face), "happy", face);
+    storyTalk(who);
     $("guide").classList.remove("min");
     if (!S.farm.today.talked.includes(who)) { send({cmd: "neighbour", action: "talk", who}); heart(P.x, P.y - 34); }
   }
@@ -738,13 +759,19 @@
     const npcBehind = NPC.who && NPC.y <= P.y;
     if (npcBehind) npcDraw(t, cx, cy);
     const n = now(), busy = P.act && n < P.act.until;
-    const pose = busy ? P.act.pose : P.moving ? "walk" : "idle";
+    const onBike = riding() && P.moving && !busy;
+    const pose = busy ? P.act.pose : P.moving && !onBike ? "walk" : "idle";
     const f = pose === "walk" ? Math.floor(P.dist / (P.run || P.pathRun ? 7 : 5)) % 4 : pose === "idle" ? 0 : Math.floor((n - P.act.t0) / 170) % 2;
     const spr = sprite(outfit(), P.dir, pose, f, busy ? P.act.tool : "");
     const x = Math.round(P.x - cx), y = Math.round(P.y - cy), ha = P.hop ? (n - P.hop) / 800 : 1;
     if (ha >= 1) P.hop = 0;
     g.globalAlpha = 0.3; R(x - 5, y - 1, 11, 2, "#0b1a10"); R(x - 4, y - 2, 9, 4, "#0b1a10"); g.globalAlpha = 1;
-    g.drawImage(spr, x - 16, y - 32 - (ha < 1 ? Math.round(Math.sin(ha * Math.PI) * 18) : 0));
+    if (onBike) {                                   // riding: the bike under him, wheels and a red frame
+      const side = P.dir === "left" || P.dir === "right";
+      if (side) { for (const wx of [x - 9, x + 4]) { R(wx, y - 4, 6, 6, "#1d1d1d"); R(wx + 2, y - 2, 2, 2, "#9aa5af"); } R(x - 6, y - 6, 13, 3, "#c8553d"); }
+      else { R(x - 2, y - 8, 4, 9, "#1d1d1d"); R(x - 3, y - 6, 6, 3, "#c8553d"); R(x - 5, y - 12, 10, 1, "#2a2a2a"); }
+    }
+    g.drawImage(spr, x - 16, y - 32 - (onBike ? 4 : 0) - (ha < 1 ? Math.round(Math.sin(ha * Math.PI) * 18) : 0));
     if (busy && P.act.pour && f) {                  // water from the can's rose
       const dx = {right: 11, left: -11, down: 8, up: 8}[P.dir], dy = P.dir === "up" ? -12 : -12;
       if (Math.random() < 0.6) drops.push({x: P.x + dx, y: P.y + dy, vx: (Math.random() - 0.5) * 8 + (P.dir === "left" ? -10 : P.dir === "right" ? 10 : 0), vy: 4, t0: n});

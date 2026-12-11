@@ -37,7 +37,7 @@ def test_prg01_new_farm_starts_simple():
     assert sorted(GROUPS["water"] + GROUPS["beds"] + GROUPS["feed"] + GROUPS["climate"]) == sorted(WEB_FAULTS)
     assert sorted(FIX) == sorted(WEB_FAULTS), "every fault has a repair"
     m = json.loads(meta())
-    assert len(m["achievements"]) == 37 and len(m["upgrades"]) == 7 and len(m["cosmetics"]) == 22
+    assert len(m["achievements"]) == 57 and len(m["upgrades"]) == 7 and len(m["cosmetics"]) == 29
 
 
 def test_prg02_harvest_pays_and_unlocks():
@@ -328,7 +328,7 @@ def test_prg15_a_clean_fix_in_the_repair_game_earns_xp():
 def test_prg16_neighbours_visit_befriend_and_build():
     f = Farm("10:30", seed=3)
     s = json.loads(f.state())["farm"]
-    assert s["today"]["visitor"] == "sari" and set(s["hearts"].values()) == {0} and len(s["hearts"]) == 11, "Bu Sari says hello on day one"
+    assert s["today"]["visitor"] == "sari" and set(s["hearts"].values()) == {0} and len(s["hearts"]) == 17, "Bu Sari says hello on day one"
     assert cmd(f, cmd="neighbour", action="talk", who="sari")["pts"] == 1
     assert cmd(f, cmd="neighbour", action="talk", who="sari")["pts"] == 0, "one chat a day counts"
     assert not cmd(f, cmd="neighbour", action="talk", who="nobody")["ok"]
@@ -392,7 +392,7 @@ def test_prg18_villagers_activities_presents_and_the_bus():
     g = Farm(save=json.loads(f.save()))
     assert g.today["did"] == ["dodo", "hendra", "yasokhi"] and "free_bus" in g.world
     m = json.loads(meta())
-    assert len(m["neighbours"]) == 11 and sum(n["visits"] for n in m["neighbours"]) == 3
+    assert len(m["neighbours"]) == 17 and sum(n["visits"] for n in m["neighbours"]) == 3
 
 
 def test_prg19_the_mushroom_house_grows_flushes_and_moulds():

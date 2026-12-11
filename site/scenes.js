@@ -451,5 +451,5 @@ const Scenes = (() => {
     });
     return sc;
   }
-  return {W, H, render, modeNow, info: w => w === "village" ? {title: "LOTU VILLAGE", sub: "The market, the harbour and the stone-jumping tower"} : {title: "GH-1 FARM", sub: "Home: the greenhouse, the PLC and the fields"}};
+  return {W, H, render, modeNow, kit: {poly, ell, line, heavens, birds, glow, palmCrown, trunk}, info: w => w === "village" ? {title: "LOTU VILLAGE", sub: "The market, the harbour and the stone-jumping tower"} : {title: "GH-1 FARM", sub: "Home: the greenhouse, the PLC and the fields"}};
 })();
