@@ -2945,11 +2945,12 @@ function renderBar() {
   const basket = S ? Object.values(S.farm.produce).reduce((a, n) => a + n, 0) : 0, list = barList();
   if (!changed($("hotbar"), JSON.stringify([open, items, armed, S && S.farm.crop_locks, basket, list]))) return;
   $("hotbar").innerHTML = list.map((id, n) => slotHtml(id, "data-bar").replace("<button ", `<button data-key="${n + 1}" `)).join("") +
+    Array.from({length: BAR_N - list.length}, (_, n) => `<button class="slot empty" data-key="${list.length + n + 1}" data-allseeds title="An empty box: pick something from All"></button>`).join("") +
     `<button class="slot all" data-allseeds title="Every seed, item and the basket"><img src="${icoSrc("bag")}" alt="" style="width:32px;height:32px;image-rendering:pixelated">
      ${basket ? `<span class="count">${basket}</span>` : ""}<span>All ▸</span></button>`;
   $("hotbar").querySelectorAll("canvas").forEach(cv => cropIcon(cv, cv.closest("[data-seed]").dataset.seed));
   $("hotbar").querySelectorAll("[data-bar]").forEach(b => b.onclick = () => pickThing(b.dataset.bar, false));
-  $("hotbar").querySelector("[data-allseeds]").onclick = () => openPop("seeds");
+  $("hotbar").querySelectorAll("[data-allseeds]").forEach(b => b.onclick = () => openPop("seeds"));      // All, and every empty box
   renderSeedInfo();
 }
 POPS.seeds = () => {
