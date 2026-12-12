@@ -37,7 +37,7 @@ const Fanfare = (() => {
       #fanOpen{position:fixed;left:50%;top:calc(var(--hud,64px) + 8px);z-index:42;display:flex;align-items:center;gap:10px;padding:8px 16px 8px 8px;transform:translate(-50%,-140%);
         background:var(--win);box-shadow:0 0 0 3px var(--edge),0 0 0 5px var(--gold),0 6px 0 5px rgba(0,0,0,.35);pointer-events:auto;cursor:pointer;max-width:92vw}
       #fanOpen.in{animation:fanDown .45s steps(5) forwards} #fanOpen.up{animation:fanUp .4s steps(4) forwards}
-      @keyframes fanDown{to{transform:translate(-50%,0)}} @keyframes fanUp{from{transform:translate(-50%,0)}to{transform:translate(-50%,-160%)}}
+      @keyframes fanDown{to{transform:translate(-50%,0)}} @keyframes fanUp{from{transform:translate(-50%,0)}to{transform:translate(-50%,calc(-100% - var(--hud,64px) - 24px));visibility:hidden}}
       #fanOpen img{width:48px;height:54px;image-rendering:pixelated;background:radial-gradient(circle at 50% 40%,#5a8fd0,#2a3a6a 75%);box-shadow:0 0 0 2px var(--edge)}
       #fanOpen .bang{font-size:34px;color:var(--gold);text-shadow:3px 3px 0 var(--edge);animation:fanBang .7s steps(6) 2;margin:0 2px}
       @keyframes fanBang{0%{transform:scale(.2)}40%{transform:scale(1.5) rotate(-8deg)}70%{transform:scale(.9)}100%{transform:scale(1)}}
