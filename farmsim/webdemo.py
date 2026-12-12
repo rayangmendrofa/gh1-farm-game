@@ -14,6 +14,7 @@ from . import tags
 from .bench import ST_FILE, Bench
 from .crops import CROPS, Bed, house_recipe
 from .faults import FAULT_INFO
+from .i18n import tr
 from .plant import FIELD_CHECKS
 from .stvm import STMachine
 from .weather import SCENARIOS
@@ -191,7 +192,7 @@ class Demo:
                     b.hmi("clim_auto")
             self.test = None
             if t.get("refused"):
-                clue = dg._r(f"dg.{t['asm']}.test.busy", "The PLC refused MAN: a shot is running. Try again when it ends.",
+                clue = dg._r(f"dg.{t['asm']}.test.busy", tr("The PLC refused MAN: a shot is running. Try again when it ends."),
                              dg.OK, True)
             else:
                 clue = dg.test_clue(self, t)
@@ -241,14 +242,14 @@ class Demo:
         elif c == "setpoint":
             tags.SP[m["name"]]                       # KeyError for an unknown name
             if m["name"] in self.park:
-                raise ValueError("that hardware is not installed yet")
+                raise ValueError(tr("that hardware is not installed yet"))
             b.setpoint(m["name"], float(m["value"]))
         elif c == "recipe":
             self.apply_recipe()
         elif c == "manual":
             # the farmer at the cabinet: the PLC only takes these outputs in MAN, and its interlocks still apply
             if not b.status["irr_flags"]["manual"]:
-                raise ValueError("switch irrigation to MAN first")
+                raise ValueError(tr("switch irrigation to MAN first"))
             devs = list(m["devices"])
             for d in devs:
                 tags.MAN_IRR_BITS[d]                 # KeyError for an unknown output
@@ -256,7 +257,7 @@ class Demo:
         elif c == "water":                           # a watering can, by hand
             z = int(m["zone"])
             if not self.beds[z].crop:
-                raise ValueError("nothing growing in that bed")
+                raise ValueError(tr("nothing growing in that bed"))
             p = b.plant
             p.deficit[z] = max(0.0, p.deficit[z] - HAND_WATER_L)
             return {"deficit": round(p.deficit[z], 1)}
@@ -264,7 +265,7 @@ class Demo:
             k, cfg = m["tank"], b.plant.cfg
             full = {"a": cfg.stock_l, "b": cfg.stock_l, "acid": cfg.acid_l}[k]
             if b.plant.stock[k] > 0.9 * full:
-                raise ValueError("that jug is still full")
+                raise ValueError(tr("that jug is still full"))
             b.plant.stock[k] = full
         elif c == "weather":
             # the model's rain and storm come only in the afternoon; a visitor gets them now
@@ -277,7 +278,7 @@ class Demo:
             self.skip_night()
         elif c == "fault":
             if self.challenge:
-                raise ValueError("faults are locked during the challenge")
+                raise ValueError(tr("faults are locked during the challenge"))
             if m["name"] not in WEB_FAULTS:
                 raise ValueError(m["name"])
             b.fault(m["name"], bool(m["on"]))
@@ -288,7 +289,7 @@ class Demo:
             # a visitor's challenge is always random; a forced fault comes only from the progress layer
             return self._challenge(m["action"], None if m["action"] == "start" else m.get("fault"), m)
         else:
-            raise ValueError(f"unknown command {c!r}")
+            raise ValueError(tr("unknown command {cmd}", cmd=repr(c)))
 
     def skip_night(self):
         """Jump to 05:50 the next morning, through midnight so the PLC's daily counters roll over."""
@@ -318,9 +319,9 @@ class Demo:
         elif action == "inspect" and ch:
             asm, how = m["asm"], m["how"]
             if asm not in dg.ASSEMBLIES or how not in dg.ASSEMBLIES[asm][3]:
-                raise ValueError(f"can't do that on {asm}")
+                raise ValueError(tr("can't do that on {asm}", asm=asm))
             if not self.installed(asm):
-                raise ValueError(f"{dg.ASSEMBLIES[asm][0]} is not installed")
+                raise ValueError(tr("{part} is not installed", part=dg.ASSEMBLIES[asm][0]))
             if how == "test":
                 return self._start_test(asm)
             clue = self._add_clue(asm, how, dg.reading(self, asm, how, bool(m.get("ladder", True))))
@@ -329,7 +330,7 @@ class Demo:
             return self._start_test(m["asm"])
         elif action == "hint" and ch:
             if ch["hints"] >= 3:
-                raise ValueError("Kak Yuni has told you all she can: call the technician")
+                raise ValueError(tr("Kak Yuni has told you all she can: call the technician"))
             ch["hints"] += 1
             h = dg.hint(ch["fault"], ch["hints"], ch["clues"])
             if h.get("lend"):
@@ -342,7 +343,7 @@ class Demo:
                 asm, mode = m["asm"], m.get("mode")
                 modes = dict(dg.MODES.get(asm, ()))
                 if mode not in modes:
-                    raise ValueError("pick what failed")
+                    raise ValueError(tr("pick what failed"))
                 guess, label = dg.MODE_FAULT.get((asm, mode)), modes[mode]
                 if guess != f and asm == dg.DIAG[f]["asm"] and not ch["attempts"]:
                     ch["attempts"] = 1                   # the right part, the wrong failure: one more look
@@ -352,7 +353,7 @@ class Demo:
             if action == "answer":
                 answered = label or FAULT_INFO[fault]["title"]
             else:
-                answered = "(gave up)"
+                answered = tr("(gave up)")
             self.challenge_fault = f                     # the progress layer keeps a found fault until repaired
             d = dg.DIAG[f]
             self.result = {"correct": guess == f, "answered": answered, **FAULT_INFO[f],
@@ -367,19 +368,19 @@ class Demo:
             self.challenge = None
             return {"result": self.result}
         else:
-            raise ValueError(f"challenge {action!r} not possible now")
+            raise ValueError(tr("challenge {action} not possible now", action=repr(action)))
 
     def _start_test(self, asm):
         if asm not in dg.TESTS:
-            raise ValueError("that has nothing to test-run")
+            raise ValueError(tr("that has nothing to test-run"))
         if not self.installed(asm):
-            raise ValueError(f"{dg.ASSEMBLIES[asm][0]} is not installed")
+            raise ValueError(tr("{part} is not installed", part=dg.ASSEMBLIES[asm][0]))
         if self.test:
-            raise ValueError("a test run is going already")
+            raise ValueError(tr("a test run is going already"))
         b, side = self.b, dg.TESTS[asm][0]
         st = b.status
         if side == "irr" and st["irr_step"] not in (0, 99) and not st["irr_flags"]["manual"]:
-            raise ValueError("a shot is running: test it when the shot ends")
+            raise ValueError(tr("a shot is running: test it when the shot ends"))
         prev = st["irr_flags"]["manual"] if side == "irr" else st["clim_flags"]["manual"]
         p = b.plant
         self.test = {"asm": asm, "phase": 0, "until": self.ticks + dg.TEST_S * 20 + 1, "prev": prev, "estop": p.estop,
@@ -490,7 +491,7 @@ class Demo:
 def meta() -> str:
     """Static tables for the page."""
     return json.dumps({
-        "crops": {k: {"name": v["name"], "colour": v["colour"], "recipe": v["recipe"], "comfort": v["comfort"],
+        "crops": {k: {"name": v["name"], "short": v["short"], "colour": v["colour"], "recipe": v["recipe"], "comfort": v["comfort"],
                       "variants": [{"name": n, "days": d, "kg_m2": kg} for n, d, kg, _h in v["variants"]]}
                   for k, v in CROPS.items()},
         "faults": [{"id": f, "title": FAULT_INFO[f]["title"], "level": FAULT_INFO[f]["level"]} for f in WEB_FAULTS],

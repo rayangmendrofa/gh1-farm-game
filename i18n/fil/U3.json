@@ -1,0 +1,4691 @@
+{
+ "_meta": {
+  "chunk": "U3",
+  "lang": "fil",
+  "source_rev": "1c03b37"
+ },
+ "entries": [
+  {
+   "en": "Ama Faogöli's omo hada",
+   "ref": "site/interiors.js:325",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang omo hada ni Ama Faogöli"
+  },
+  {
+   "en": "Through the carved window: the whole square, and the Löwatö. An omo hada watches its village.",
+   "ref": "site/interiors.js:326",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sa inukit na bintana: tanaw ang buong plaza, at ang Löwatö. Binabantayan ng omo hada ang baryo nito."
+  },
+  {
+   "en": "The old gong. It calls the village to a feast, a meeting, or a wedding.",
+   "ref": "site/interiors.js:327",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang lumang gong. Tinatawag nito ang baryo sa handaan, pulong, o kasalan."
+  },
+  {
+   "en": "Woven baskets and folded cloth for feasts.",
+   "ref": "site/interiors.js:327",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mga hinabing basket at nakatiklop na tela para sa handaan."
+  },
+  {
+   "en": "Look at the guest tray",
+   "ref": "site/interiors.js:328",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tingnan ang tray ng bisita"
+  },
+  {
+   "en": "Two cups, water and coffee: the Folowi. Water for the road behind you, coffee for the talk ahead.",
+   "ref": "site/interiors.js:328",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dalawang tasa, tubig at kape: ang Folowi. Tubig para sa daang nilakbay mo, kape para sa usapang darating."
+  },
+  {
+   "en": "Look at the old records",
+   "ref": "site/interiors.js:329",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tingnan ang mga lumang talaan"
+  },
+  {
+   "en": "Ledgers of every Sowahau: who hosted, who sang, who still owes a verse. Ama Faogöli knows every page.",
+   "ref": "site/interiors.js:329",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mga talaan ng bawat Sowahau: sino ang nag-host, sino ang kumanta, sino ang may utang pang taludtod. Kabisado ni Ama Faogöli ang bawat pahina."
+  },
+  {
+   "en": "Sit, sit! You're too thin. Have you eaten?",
+   "ref": "site/interiors.js:330",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Upo, upo! Ang payat mo. Kumain ka na ba?"
+  },
+  {
+   "en": "My husband talks about your PLC as if it were a buffalo. A good buffalo.",
+   "ref": "site/interiors.js:330",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kung ikuwento ng asawa ko ang PLC mo, parang kalabaw. Mabait na kalabaw."
+  },
+  {
+   "en": "The house was built without one nail. Pegs and joints. It has stood through every earthquake.",
+   "ref": "site/interiors.js:330",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Itinayo ang bahay nang walang kahit isang pako. Puro tarugo at dugtungan. Nakatayo pa rin ito sa bawat lindol."
+  },
+  {
+   "en": "The Yasokhi cottage",
+   "ref": "site/interiors.js:331",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang kubo ng mga Yasokhi"
+  },
+  {
+   "en": "Rozi's spare kite. The good one is always up in the sky.",
+   "ref": "site/interiors.js:332",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang reserbang saranggola ni Rozi. Ang magandang saranggola, laging nasa langit."
+  },
+  {
+   "en": "Smell the cooking",
+   "ref": "site/interiors.js:333",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Amuyin ang niluluto",
+   "also": [
+    "site/interiors.js:822"
+   ]
+  },
+  {
+   "en": "Fish curry with daun ubi. Ina Yasokhi waves the spoon at me: wait for dinner.",
+   "ref": "site/interiors.js:333",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ginataang isda na may daun ubi. Iwinawasiwas ni Ina Yasokhi ang sandok sa akin: hintayin ang hapunan."
+  },
+  {
+   "en": "Rice on one fire, sambal on the other. My stomach growls.",
+   "ref": "site/interiors.js:333",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kanin sa isang kalan, sambal sa kabila. Kumakalam ang sikmura ko."
+  },
+  {
+   "en": "Ama Dodo's house",
+   "ref": "site/interiors.js:336",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang bahay ni Ama Dodo"
+  },
+  {
+   "en": "A spare net, mended so many times it's more knot than net.",
+   "ref": "site/interiors.js:337",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Reserbang lambat, sa dami ng tagpi mas marami na ang buhol kaysa lambat."
+  },
+  {
+   "en": "The harbour. Ama Dodo can tell the weather by the colour of the water.",
+   "ref": "site/interiors.js:337",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang daungan. Nahuhulaan ni Ama Dodo ang panahon sa kulay ng tubig."
+  },
+  {
+   "en": "\"A 40-kilo tuna,\" says Ama Dodo. It looks about eight. I don't argue.",
+   "ref": "site/interiors.js:337",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "\"Tunang 40 kilo,\" sabi ni Ama Dodo. Mukhang mga walo. Hindi na ako kumontra."
+  },
+  {
+   "en": "Peek in the cool box",
+   "ref": "site/interiors.js:338",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Silipin ang cooler"
+  },
+  {
+   "en": "Ice, and this morning's catch: snapper, a few squid.",
+   "ref": "site/interiors.js:338",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Yelo, at ang huli kaninang umaga: maya-maya, ilang pusit."
+  },
+  {
+   "en": "He says the fish were biting. The fish say otherwise.",
+   "ref": "site/interiors.js:340",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sabi niya, kumakagat daw ang isda. Iba ang sabi ng isda."
+  },
+  {
+   "en": "Take some dried fish home! No? Next time, then.",
+   "ref": "site/interiors.js:340",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mag-uwi ka ng tuyo! Ayaw mo? Sa susunod na lang."
+  },
+  {
+   "en": "The Zebua house",
+   "ref": "site/interiors.js:341",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang bahay ng mga Zebua"
+  },
+  {
+   "en": "The pasture, and the cows lined up at the fence like they're waiting for a bus.",
+   "ref": "site/interiors.js:342",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang pastulan, at ang mga baka na nakapila sa bakod na parang naghihintay ng bus."
+  },
+  {
+   "en": "Look in the fridge",
+   "ref": "site/interiors.js:343",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Silipin ang ref"
+  },
+  {
+   "en": "Bottles of fresh milk, and a cake with a note: FOR SUNDAY. DO NOT.",
+   "ref": "site/interiors.js:343",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mga bote ng sariwang gatas, at isang keyk na may sulat: PARA SA LINGGO. HUWAG."
+  },
+  {
+   "en": "Bu Sari's house",
+   "ref": "site/interiors.js:346",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang bahay ni Bu Sari"
+  },
+  {
+   "en": "A nyiru: a woven tray for winnowing rice. Toss, catch, and the wind takes the chaff.",
+   "ref": "site/interiors.js:347",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Isang nyiru: bilaong hinabi para pantahip ng bigas. Ihagis, saluhin, at tangay ng hangin ang ipa."
+  },
+  {
+   "en": "Paddies to the horizon. Bu Sari's ducks in a row, literally.",
+   "ref": "site/interiors.js:347",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Palayan hanggang abot-tanaw. Nakahanay ang mga bibe ni Bu Sari, literal."
+  },
+  {
+   "en": "Pak Darto's hut",
+   "ref": "site/interiors.js:350",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang kubo ni Pak Darto"
+  },
+  {
+   "en": "The grove and the hives. Bees zip past the window like little delivery bikes.",
+   "ref": "site/interiors.js:351",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang taniman at ang mga bahay-pukyutan. Humahagibis ang mga bubuyog sa bintana na parang maliliit na delivery rider."
+  },
+  {
+   "en": "Look at the honey",
+   "ref": "site/interiors.js:352",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tingnan ang pulot",
+   "also": [
+    "site/interiors.js:795"
+   ]
+  },
+  {
+   "en": "Jars of honey, dark as tea. Mango-blossom honey is his pride.",
+   "ref": "site/interiors.js:352",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mga garapon ng pulot, kasing-itim ng tsaa. Ipinagmamalaki niya ang pulot ng bulaklak ng mangga."
+  },
+  {
+   "en": "Look at the hive frames",
+   "ref": "site/interiors.js:352",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tingnan ang mga hive frame"
+  },
+  {
+   "en": "Comb frames waiting to be spun. Each cell is a perfect hexagon. Engineers, the lot of them.",
+   "ref": "site/interiors.js:352",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mga frame ng pulot-pukyutan na hinihintay iikot. Perpektong heksagono ang bawat butas. Mga inhinyero, lahat sila."
+  },
+  {
+   "en": "Pak Jeremi's stone house",
+   "ref": "site/interiors.js:355",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang bahay na bato ni Pak Jeremi"
+  },
+  {
+   "en": "A tractor, painted lovingly. Same tractor as outside. Bigger, somehow.",
+   "ref": "site/interiors.js:356",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Isang traktora, pininturahan nang may pagmamahal. Kapareho ng traktora sa labas. Pero mas malaki, ewan ko kung paano."
+  },
+  {
+   "en": "\"Soil and Its Secrets\". \"Tractors of the World\". \"Tractors of the World, Volume 2\".",
+   "ref": "site/interiors.js:357",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "\"Ang Lupa at ang mga Lihim Nito\". \"Mga Traktora ng Mundo\". \"Mga Traktora ng Mundo, Tomo 2\"."
+  },
+  {
+   "en": "A seed catalogue from his home country, read to rags.",
+   "ref": "site/interiors.js:357",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Isang seed catalogue mula sa bayan niya, binasa hanggang magkagutay-gutay."
+  },
+  {
+   "en": "A fireplace. On Hulayo. He says it reminds him of home. It has never been lit.",
+   "ref": "site/interiors.js:358",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Isang fireplace. Sa Hulayo. Ipinaaalala raw nito ang bayan niya. Hindi pa ito kailanman nasindihan."
+  },
+  {
+   "en": "SALE! Everything 10% off. The date on it is from three years ago.",
+   "ref": "site/interiors.js:362",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "SALE! Lahat 10% off. Tatlong taon na ang nakaraan ang petsa."
+  },
+  {
+   "en": "Try clothes in the mirror",
+   "ref": "site/interiors.js:362",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Magsukat ng damit sa salamin"
+  },
+  {
+   "en": "Look at the snacks",
+   "ref": "site/interiors.js:363",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tingnan ang mga meryenda",
+   "also": [
+    "site/interiors.js:421"
+   ]
+  },
+  {
+   "en": "Kerupuk, instant noodles, kacang. Koh Hendra knows the price of every one, and of everything in Medan.",
+   "ref": "site/interiors.js:363",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kerupuk, instant noodles, kacang. Alam ni Koh Hendra ang presyo ng bawat isa, at ng lahat ng nasa Medan."
+  },
+  {
+   "en": "Look at the shelves",
+   "ref": "site/interiors.js:364",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tingnan ang mga istante"
+  },
+  {
+   "en": "Soap, matches, batteries, mosquito coils, and one very dusty umbrella.",
+   "ref": "site/interiors.js:364",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sabon, posporo, baterya, katol, at isang napakaalikabok na payong."
+  },
+  {
+   "en": "Have a cold drink",
+   "ref": "site/interiors.js:365",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Uminom ng malamig",
+   "also": [
+    "site/interiors.js:824"
+   ]
+  },
+  {
+   "en": "A cold teh botol. Koh Hendra waves the money away: 'Next time!'",
+   "ref": "site/interiors.js:365",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Malamig na teh botol. Ayaw tanggapin ni Koh Hendra ang bayad: 'Sa susunod na!'"
+  },
+  {
+   "en": "Browse the clothes",
+   "ref": "site/interiors.js:366",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tumingin ng damit"
+  },
+  {
+   "en": "Talk at the counter",
+   "ref": "site/interiors.js:367",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Makipag-usap sa counter"
+  },
+  {
+   "en": "Budi, at the till",
+   "ref": "site/interiors.js:368",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Si Budi, sa kaha"
+  },
+  {
+   "en": "Koh Hendra's at the front. I mind the till.",
+   "ref": "site/interiors.js:368",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nasa harap si Koh Hendra. Ako ang bantay sa kaha."
+  },
+  {
+   "en": "We have everything. If we don't, he can get it by Thursday.",
+   "ref": "site/interiors.js:368",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nasa amin ang lahat. Kung wala, makukuha niya bago mag-Huwebes."
+  },
+  {
+   "en": "Every spanner traced in marker, so you know which one went missing. Very PLC.",
+   "ref": "site/interiors.js:370",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bawat liyabe, binakatan ng marker, para alam mo kung alin ang nawawala. Very PLC."
+  },
+  {
+   "en": "Check the fuse board",
+   "ref": "site/interiors.js:370",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Suriin ang fuse board"
+  },
+  {
+   "en": "Breakers all in, the RCD tests fine. Yuni keeps the village supply in good shape.",
+   "ref": "site/interiors.js:370",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Naka-on lahat ng breaker, pasado ang RCD. Maayos ang alaga ni Yuni sa kuryente ng baryo."
+  },
+  {
+   "en": "Look at the workbench",
+   "ref": "site/interiors.js:372",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tingnan ang workbench",
+   "also": [
+    "site/interiors.js:792"
+   ]
+  },
+  {
+   "en": "A motorbike with its carburettor in a tray beside it. Patient, like a cat at the vet.",
+   "ref": "site/interiors.js:372",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Isang motor na nasa tray sa tabi ang carburetor. Matiyaga, parang pusa sa beterinaryo."
+  },
+  {
+   "en": "Look at parts and oil",
+   "ref": "site/interiors.js:373",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tingnan ang piyesa at langis"
+  },
+  {
+   "en": "Look at the air line",
+   "ref": "site/interiors.js:373",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tingnan ang air line"
+  },
+  {
+   "en": "Air line for tyres. Yuni pumps up the kids' footballs for free.",
+   "ref": "site/interiors.js:373",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Air line para sa gulong. Libreng hinahanginan ni Yuni ang mga bola ng mga bata."
+  },
+  {
+   "en": "Ucok, the apprentice",
+   "ref": "site/interiors.js:374",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Si Ucok, ang aprentis"
+  },
+  {
+   "en": "Kak Yuni says I'm not allowed to touch the welder yet. Soon.",
+   "ref": "site/interiors.js:374",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bawal pa raw akong humawak ng welder sabi ni Kak Yuni. Malapit na."
+  },
+  {
+   "en": "Tools and parts are on the bench. Pick what you need!",
+   "ref": "site/interiors.js:374",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nasa bench ang gamit at piyesa. Kunin mo ang kailangan mo!"
+  },
+  {
+   "en": "Sell your harvest",
+   "ref": "site/interiors.js:377",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ibenta ang ani"
+  },
+  {
+   "en": "Look at the fruit",
+   "ref": "site/interiors.js:377",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tingnan ang prutas"
+  },
+  {
+   "en": "Rambutan, salak, and mangoes so ripe the flies queue up.",
+   "ref": "site/interiors.js:377",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Rambutan, salak, at manggang sobrang hinog, pumipila na ang langaw."
+  },
+  {
+   "en": "Bananas: six kinds, and the seller has an opinion on every one.",
+   "ref": "site/interiors.js:377",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Saging: anim na klase, at may opinyon ang tindera sa bawat isa."
+  },
+  {
+   "en": "Sell fish and produce",
+   "ref": "site/interiors.js:378",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Magbenta ng isda at ani"
+  },
+  {
+   "en": "Look at the spices",
+   "ref": "site/interiors.js:378",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tingnan ang mga pampalasa"
+  },
+  {
+   "en": "Turmeric, galangal, chillies, candlenuts. The air makes my eyes water.",
+   "ref": "site/interiors.js:378",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Luyang dilaw, langkawas, sili, kemiri. Naluluha ako sa hangin."
+  },
+  {
+   "en": "Look at the cloth",
+   "ref": "site/interiors.js:379",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tingnan ang tela"
+  },
+  {
+   "en": "Sarongs and batik. 'For your wedding!' says the seller. Whose wedding?",
+   "ref": "site/interiors.js:379",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sarong at batik. 'Para sa kasal mo!' sabi ng tindera. Kaninong kasal?"
+  },
+  {
+   "en": "Teas, lamps and boosts",
+   "ref": "site/interiors.js:379",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tsaa, lampara at boost"
+  },
+  {
+   "en": "Weigh yourself",
+   "ref": "site/interiors.js:380",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Magtimbang",
+   "also": [
+    "site/interiors.js:437"
+   ]
+  },
+  {
+   "en": "The market scale says {kg} kg. Rice is working.",
+   "ref": "site/interiors.js:380",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{kg} kg ang sabi ng timbangan sa palengke. Umeepekto ang kanin."
+  },
+  {
+   "en": "The vegetable seller",
+   "ref": "site/interiors.js:381",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang tindera ng gulay"
+  },
+  {
+   "en": "Fresh from the hills this morning! Selling? I'll give you a fair price.",
+   "ref": "site/interiors.js:381",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sariwa mula sa bundok kaninang umaga! Magbebenta ka? Bibigyan kita ng patas na presyo."
+  },
+  {
+   "en": "Kangkung moves fast. Long beans too.",
+   "ref": "site/interiors.js:381",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mabilis maubos ang kangkung. Pati sitaw."
+  },
+  {
+   "en": "The fruit seller",
+   "ref": "site/interiors.js:382",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang tindera ng prutas"
+  },
+  {
+   "en": "Try one! No? Your loss.",
+   "ref": "site/interiors.js:382",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tikman mo! Ayaw mo? Ikaw ang lugi."
+  },
+  {
+   "en": "Durian next month. You'll smell it before you see it.",
+   "ref": "site/interiors.js:382",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Durian sa susunod na buwan. Maaamoy mo bago mo makita."
+  },
+  {
+   "en": "Ina Dodo, at the fish stall",
+   "ref": "site/interiors.js:383",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Si Ina Dodo, sa puwesto ng isda"
+  },
+  {
+   "en": "Dodo's catch, sold by me, because he'd give it all away.",
+   "ref": "site/interiors.js:383",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Huli ni Dodo, ako ang nagbebenta, kasi ipamimigay niya lahat."
+  },
+  {
+   "en": "Catfish from your pond sells well here.",
+   "ref": "site/interiors.js:383",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mabenta rito ang hito mula sa palaisdaan mo."
+  },
+  {
+   "en": "The spice seller",
+   "ref": "site/interiors.js:384",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang tindera ng pampalasa"
+  },
+  {
+   "en": "A little turmeric in everything. Everything!",
+   "ref": "site/interiors.js:384",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Konting luyang dilaw sa lahat. Lahat!"
+  },
+  {
+   "en": "Candlenuts for the sambal. Not for eating raw, trust me.",
+   "ref": "site/interiors.js:384",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kemiri para sa sambal. Hindi para kainin nang hilaw, maniwala ka."
+  },
+  {
+   "en": "The jamu seller",
+   "ref": "site/interiors.js:385",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang tindera ng jamu"
+  },
+  {
+   "en": "Teas and tonics for your plants and you. Lamps too.",
+   "ref": "site/interiors.js:385",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tsaa at tonic para sa halaman mo at sa iyo. May lampara rin."
+  },
+  {
+   "en": "Ginger tea for the farmer, a boost for the beds.",
+   "ref": "site/interiors.js:385",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Salabat para sa magsasaka, boost para sa taniman."
+  },
+  {
+   "en": "The Zebua barn",
+   "ref": "site/interiors.js:386",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang kamalig ng mga Zebua"
+  },
+  {
+   "en": "Buy feed and timber",
+   "ref": "site/interiors.js:389",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bumili ng pakain at kahoy"
+  },
+  {
+   "en": "Pak Zebua's nephew",
+   "ref": "site/interiors.js:391",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang pamangkin ni Pak Zebua"
+  },
+  {
+   "en": "Milking's at five. The cows are more punctual than me.",
+   "ref": "site/interiors.js:391",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Alas-singko ang paggatas. Mas maagap pa ang mga baka kaysa sa akin."
+  },
+  {
+   "en": "Feed and medicine are by the door. Tell Pak Zebua what you take.",
+   "ref": "site/interiors.js:391",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nasa may pinto ang pakain at gamot. Sabihin kay Pak Zebua kung ano ang kinuha mo."
+  },
+  {
+   "en": "Pak Jeremi's farm shop",
+   "ref": "site/interiors.js:392",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang farm shop ni Pak Jeremi"
+  },
+  {
+   "en": "SEEDS",
+   "ref": "site/interiors.js:393",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "BINHI"
+  },
+  {
+   "en": "BIG TRACTOR, BIG HARVEST. He designed it himself.",
+   "ref": "site/interiors.js:393",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "BIG TRACTOR, BIG HARVEST. Siya mismo ang nagdisenyo."
+  },
+  {
+   "en": "Look at the seed packets",
+   "ref": "site/interiors.js:394",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tingnan ang mga pakete ng binhi"
+  },
+  {
+   "en": "Seeds from three continents, sorted by how much he likes them.",
+   "ref": "site/interiors.js:394",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mga binhi mula sa tatlong kontinente, nakaayos ayon sa kung gaano niya kagusto."
+  },
+  {
+   "en": "Look at the tools",
+   "ref": "site/interiors.js:394",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tingnan ang mga gamit"
+  },
+  {
+   "en": "Hoes, sickles and a spare tractor seat. Just in case.",
+   "ref": "site/interiors.js:394",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Asarol, karit at reserbang upuan ng traktora. Just in case."
+  },
+  {
+   "en": "Ring the bell",
+   "ref": "site/interiors.js:395",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Patunugin ang kampana"
+  },
+  {
+   "en": "Ding! A shout from the field: \"Coming! Unless it's about the tractor. Then I'm already there.\"",
+   "ref": "site/interiors.js:395",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ding! May sigaw mula sa bukid: \"Papunta na! Maliban kung tungkol sa traktora. E di nandiyan na ako.\""
+  },
+  {
+   "en": "Pak Jeremi's greenhouse",
+   "ref": "site/interiors.js:397",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang greenhouse ni Pak Jeremi"
+  },
+  {
+   "en": "Look at the controller",
+   "ref": "site/interiors.js:398",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tingnan ang controller"
+  },
+  {
+   "en": "His 'controller': a kitchen timer taped to a valve. It ticks. Sometimes it waters. I keep my PLC to myself.",
+   "ref": "site/interiors.js:398",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang 'controller' niya: kitchen timer na nakadikit sa valve. Tumitiktak. Minsan nagdidilig. Sa akin na lang ang PLC ko."
+  },
+  {
+   "en": "TOMATO",
+   "ref": "site/interiors.js:398",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "KAMATIS"
+  },
+  {
+   "en": "Compost: his own, and very proud of it. It smells like it too.",
+   "ref": "site/interiors.js:400",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Compost: gawa niya, at proud na proud siya. Amoy din."
+  },
+  {
+   "en": "Bu Sari's rice barn",
+   "ref": "site/interiors.js:401",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang kamalig ng palay ni Bu Sari"
+  },
+  {
+   "en": "Work the thresher",
+   "ref": "site/interiors.js:403",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Paandarin ang thresher"
+  },
+  {
+   "en": "Whirr: rice grains rattle into the drum.",
+   "ref": "site/interiors.js:403",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Vrrr: kumakalansing ang butil ng palay sa tambol."
+  },
+  {
+   "en": "Pound some rice",
+   "ref": "site/interiors.js:404",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Magbayo ng palay"
+  },
+  {
+   "en": "Thok, thok, thok. Husks off, rice white.",
+   "ref": "site/interiors.js:404",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tok, tok, tok. Wala nang ipa, puti na ang bigas."
+  },
+  {
+   "en": "A plain wooden cross. Most of Molaö is Christian; on Sunday the whole road empties toward this door.",
+   "ref": "site/interiors.js:407",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Isang payak na krus na kahoy. Kristiyano ang karamihan sa Molaö; tuwing Linggo, nauubos ang tao sa daan papunta sa pintong ito."
+  },
+  {
+   "en": "White cloth, candles, and flowers from somebody's garden every week.",
+   "ref": "site/interiors.js:408",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Puting tela, kandila, at bulaklak mula sa hardin ng kung sino linggo-linggo."
+  },
+  {
+   "en": "The caretaker",
+   "ref": "site/interiors.js:410",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang tagapag-alaga"
+  },
+  {
+   "en": "Choir practice is Thursday. You have a singing face.",
+   "ref": "site/interiors.js:410",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Huwebes ang practice ng koro. Mukha kang marunong kumanta."
+  },
+  {
+   "en": "On Sunday every pew is full, and the singing carries to the harbour.",
+   "ref": "site/interiors.js:410",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tuwing Linggo puno ang bawat upuan, at umaabot sa daungan ang kanta."
+  },
+  {
+   "en": "A neighbour",
+   "ref": "site/interiors.js:411",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Isang kapitbahay",
+   "also": [
+    "site/interiors.js:434"
+   ]
+  },
+  {
+   "en": "Shh, I'm resting my eyes.",
+   "ref": "site/interiors.js:411",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Shh, pinapahinga ko ang mata ko."
+  },
+  {
+   "en": "Good morning! Sit anywhere.",
+   "ref": "site/interiors.js:411",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Magandang umaga! Upo kahit saan."
+  },
+  {
+   "en": "Lovely singing today.",
+   "ref": "site/interiors.js:411",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang ganda ng kantahan ngayon."
+  },
+  {
+   "en": "SD Molaö, the primary school",
+   "ref": "site/interiors.js:412",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "SD Molaö, ang elementarya"
+  },
+  {
+   "en": "The football pitch. Twenty kids, one ball, no rules I can follow.",
+   "ref": "site/interiors.js:413",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang football field. Dalawampung bata, isang bola, walang patakarang masundan ko."
+  },
+  {
+   "en": "2+2=4, and BUNGA, flower. Somebody drew a kite in the corner.",
+   "ref": "site/interiors.js:413",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "2+2=4, at BUNGA, bulaklak. May nagdrowing ng saranggola sa sulok."
+  },
+  {
+   "en": "A map of Hulayo. Somebody added our farm with a sticker. It's a cow.",
+   "ref": "site/interiors.js:413",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mapa ng Hulayo. May naglagay ng sticker sa bukid namin. Baka ito."
+  },
+  {
+   "en": "Look at the books",
+   "ref": "site/interiors.js:414",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tingnan ang mga libro"
+  },
+  {
+   "en": "Exercise books, an atlas, and a pile of drawings of the bus.",
+   "ref": "site/interiors.js:414",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mga kuwaderno, atlas, at isang tumpok ng drowing ng bus."
+  },
+  {
+   "en": "Spin the globe",
+   "ref": "site/interiors.js:414",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Paikutin ang globo"
+  },
+  {
+   "en": "Spin! It stops on the Indian Ocean. Of course.",
+   "ref": "site/interiors.js:414",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ikot! Huminto sa Indian Ocean. Siyempre."
+  },
+  {
+   "en": "A pupil",
+   "ref": "site/interiors.js:416",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Isang estudyante",
+   "also": [
+    "site/interiors.js:417"
+   ]
+  },
+  {
+   "en": "Is it true your greenhouse talks?",
+   "ref": "site/interiors.js:416",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Totoo bang nagsasalita ang greenhouse mo?"
+  },
+  {
+   "en": "I'm going to be a farmer. Or a bus driver.",
+   "ref": "site/interiors.js:416",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Magsasaka ako paglaki. O drayber ng bus."
+  },
+  {
+   "en": "Shh, she's looking!",
+   "ref": "site/interiors.js:417",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Shh, nakatingin siya!"
+  },
+  {
+   "en": "Rozi's kite is the best kite.",
+   "ref": "site/interiors.js:417",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang saranggola ni Rozi ang pinakamagaling na saranggola."
+  },
+  {
+   "en": "Order a kopi",
+   "ref": "site/interiors.js:420",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Umorder ng kopi",
+   "also": [
+    "site/interiors.js:422"
+   ]
+  },
+  {
+   "en": "Kopi tubruk, thick and sweet. The first cup's on the house for the PLC farmer.",
+   "ref": "site/interiors.js:420",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kopi tubruk, malapot at matamis. Libre ang unang tasa para sa PLC farmer."
+  },
+  {
+   "en": "Gorengan: fried banana, tempe, tahu. Still warm.",
+   "ref": "site/interiors.js:421",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Gorengan: pritong saging, tempe, tahu. Mainit-init pa."
+  },
+  {
+   "en": "Football on the TV. Everybody is a coach.",
+   "ref": "site/interiors.js:421",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Football sa TV. Coach ang lahat."
+  },
+  {
+   "en": "Kopi tubruk, thick and sweet. Ahh.",
+   "ref": "site/interiors.js:422",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kopi tubruk, malapot at matamis. Ahh."
+  },
+  {
+   "en": "Ibu warung",
+   "ref": "site/interiors.js:424",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ibu warung"
+  },
+  {
+   "en": "Kopi? Teh? Both?",
+   "ref": "site/interiors.js:424",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kopi? Teh? Pareho?"
+  },
+  {
+   "en": "The men here argue about football. The women run the village.",
+   "ref": "site/interiors.js:424",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Football ang pinagtatalunan ng mga lalaki rito. Ang mga babae ang nagpapatakbo ng baryo."
+  },
+  {
+   "en": "A regular",
+   "ref": "site/interiors.js:425",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Isang suki",
+   "also": [
+    "site/interiors.js:426"
+   ]
+  },
+  {
+   "en": "Your bus is late? The bus is always late. That's how you know it's the bus.",
+   "ref": "site/interiors.js:425",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Late ang bus mo? Laging late ang bus. Doon mo malalaman na bus nga."
+  },
+  {
+   "en": "They say you grow vegetables with a computer. Can it pick the winner tonight?",
+   "ref": "site/interiors.js:426",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nagtatanim ka raw ng gulay gamit ang computer. Kaya ba nitong hulaan ang mananalo mamaya?"
+  },
+  {
+   "en": "Shoes off at the door, like everyone else's.",
+   "ref": "site/interiors.js:427",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hubad ang sapatos sa pinto, gaya ng lahat."
+  },
+  {
+   "en": "The harbour, and the boats coming in. The call to prayer carries right out over the water.",
+   "ref": "site/interiors.js:428",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang daungan, at ang mga bangkang dumarating. Umaabot ang adhan hanggang sa ibabaw ng dagat."
+  },
+  {
+   "en": "The mihrab, the niche in the wall that shows which way to face for prayer.",
+   "ref": "site/interiors.js:428",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang mihrab, ang uka sa pader na nagtuturo kung saan haharap sa pagdarasal."
+  },
+  {
+   "en": "Today's prayer times, chalked up neatly. Fajr before dawn, Isha after dark; the fishermen plan their day by them.",
+   "ref": "site/interiors.js:429",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mga oras ng dasal ngayon, maayos na nakatisa. Fajr bago magbukang-liwayway, Isha pagdilim; dito ibinabatay ng mga mangingisda ang araw nila."
+  },
+  {
+   "en": "The bedug, a big drum stretched with buffalo hide. It's beaten before the call to prayer, and all night at the end of Ramadan.",
+   "ref": "site/interiors.js:430",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang bedug, malaking tambol na balat ng kalabaw ang tapis. Pinapalo ito bago ang adhan, at magdamag sa pagtatapos ng Ramadan."
+  },
+  {
+   "en": "The minbar, the stepped pulpit for the Friday sermon.",
+   "ref": "site/interiors.js:431",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang minbar, ang baitang-baitang na pulpito para sa sermon tuwing Biyernes."
+  },
+  {
+   "en": "Look at the shelf",
+   "ref": "site/interiors.js:431",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tingnan ang istante",
+   "also": [
+    "site/interiors.js:790",
+    "site/interiors.js:842"
+   ]
+  },
+  {
+   "en": "Copies of the Qur'an on wooden stands, and a stack of prayer caps for whoever forgot theirs.",
+   "ref": "site/interiors.js:431",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mga kopya ng Qur'an sa patungang kahoy, at isang tumpok ng prayer cap para sa nakalimot ng kanila."
+  },
+  {
+   "en": "A fisherman",
+   "ref": "site/interiors.js:433",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Isang mangingisda"
+  },
+  {
+   "en": "Resting before the night catch. Shh, the fish might hear.",
+   "ref": "site/interiors.js:433",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nagpapahinga bago ang panghuhuli mamayang gabi. Shh, baka marinig ng isda."
+  },
+  {
+   "en": "Jumat mubarak!",
+   "ref": "site/interiors.js:434",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Jumat mubarak!"
+  },
+  {
+   "en": "Good to see you here.",
+   "ref": "site/interiors.js:434",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mabuti't nandito ka."
+  },
+  {
+   "en": "The sermon was about patience. My wife says I should listen twice.",
+   "ref": "site/interiors.js:434",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tungkol sa pasensya ang sermon. Dapat ko raw pakinggan nang dalawang beses, sabi ng misis ko."
+  },
+  {
+   "en": "Puskesmas Molaö, the clinic",
+   "ref": "site/interiors.js:435",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Puskesmas Molaö, ang klinika",
+   "also": [
+    "site/village.js:124"
+   ]
+  },
+  {
+   "en": "WASH YOUR HANDS. Drink clean water. Sleep under a net.",
+   "ref": "site/interiors.js:436",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "MAGHUGAS NG KAMAY. Uminom ng malinis na tubig. Matulog sa ilalim ng kulambo."
+  },
+  {
+   "en": "Bandages, ORS sachets, antimalarials. Everything labelled, everything in date.",
+   "ref": "site/interiors.js:437",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Benda, sachet ng ORS, gamot kontra-malarya. Lahat may label, lahat hindi expired."
+  },
+  {
+   "en": "The nurse writes it down. 'Eat more vegetables.' I grow vegetables!",
+   "ref": "site/interiors.js:437",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Isinusulat ng nars. 'Kumain ng mas maraming gulay.' Nagtatanim ako ng gulay!"
+  },
+  {
+   "en": "Someone waiting",
+   "ref": "site/interiors.js:439",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Isang naghihintay"
+  },
+  {
+   "en": "Just a check-up. The nurse has a scale that doesn't lie.",
+   "ref": "site/interiors.js:439",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Check-up lang. May timbangan ang nars na hindi nagsisinungaling."
+  },
+  {
+   "en": "Someone from the {family} family",
+   "ref": "site/interiors.js:483",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Isang taga-pamilya {family}"
+  },
+  {
+   "en": "Come in, come in! Coffee? It's already made.",
+   "ref": "site/interiors.js:485",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pasok, pasok! Kape? Handa na."
+  },
+  {
+   "en": "So you're the one with the talking greenhouse!",
+   "ref": "site/interiors.js:485",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ikaw pala ang may greenhouse na nagsasalita!"
+  },
+  {
+   "en": "Sit down, you've walked a long way. Everyone walks a long way here.",
+   "ref": "site/interiors.js:485",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Umupo ka, malayo ang nilakad mo. Malayo ang lakaran ng lahat dito."
+  },
+  {
+   "en": "My son wants to study engineering now. Because of you.",
+   "ref": "site/interiors.js:486",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Gusto na ng anak ko mag-engineering. Dahil sa iyo."
+  },
+  {
+   "en": "Take a mango for the road.",
+   "ref": "site/interiors.js:486",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Magbaon ka ng mangga."
+  },
+  {
+   "en": "The house of the {family} family",
+   "ref": "site/interiors.js:487",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang bahay ng pamilya {family}"
+  },
+  {
+   "en": "Your farmhouse",
+   "ref": "site/interiors.js:495",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang bahay mo sa bukid",
+   "also": [
+    "site/interiors.js:1011"
+   ]
+  },
+  {
+   "en": "Neatly made, with a batik blanket. Not mine to nap on.",
+   "ref": "site/interiors.js:773",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Maayos ang pagkakaayos, may kumot na batik. Hindi para sa idlip ko."
+  },
+  {
+   "en": "A big bed, a mosquito net tied up above it.",
+   "ref": "site/interiors.js:773",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Malaking kama, may kulambong nakatali sa itaas."
+  },
+  {
+   "en": "A bed under a white mosquito net, tucked in all round. Nobody sleeps without one here.",
+   "ref": "site/interiors.js:773",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kama sa ilalim ng puting kulambo, nakasuksok sa paligid. Walang natutulog nang walang kulambo rito."
+  },
+  {
+   "en": "A tikar, a woven sleeping mat. Rolled out at night, rolled up by day.",
+   "ref": "site/interiors.js:773",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Isang tikar, banig na hinabi. Inilalatag sa gabi, inirorolyo sa araw."
+  },
+  {
+   "en": "A carved chest. Family things, not mine to open.",
+   "ref": "site/interiors.js:774",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Inukit na baul. Gamit ng pamilya, hindi ko dapat buksan."
+  },
+  {
+   "en": "Plates, glasses for guests, and the good tablecloth.",
+   "ref": "site/interiors.js:774",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mga plato, baso para sa bisita, at ang magandang mantel."
+  },
+  {
+   "en": "Books, papers and a photo album.",
+   "ref": "site/interiors.js:774",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mga libro, papel at photo album."
+  },
+  {
+   "en": "A clay water jar. The water inside stays cool all day.",
+   "ref": "site/interiors.js:775",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Banga ng tubig. Malamig ang tubig sa loob buong araw."
+  },
+  {
+   "en": "Somebody waters this every morning. It shows.",
+   "ref": "site/interiors.js:775",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "May nagdidilig nito tuwing umaga. Halata."
+  },
+  {
+   "en": "A potted palm. Inside, out of the wind, it looks almost smug.",
+   "ref": "site/interiors.js:775",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Isang palmang nakapaso. Sa loob, malayo sa hangin, mukhang mayabang pa."
+  },
+  {
+   "en": "Rice sacks, 25 kilos each.",
+   "ref": "site/interiors.js:776",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mga sako ng bigas, 25 kilo bawat isa."
+  },
+  {
+   "en": "Crates of produce, waiting for the market.",
+   "ref": "site/interiors.js:776",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mga kahon ng ani, naghihintay sa palengke."
+  },
+  {
+   "en": "A stack of tyres.",
+   "ref": "site/interiors.js:776",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Isang patong ng gulong."
+  },
+  {
+   "en": "A drum of oil. Do not stand downwind.",
+   "ref": "site/interiors.js:776",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Isang drum ng langis. Huwag tumayo sa ilalim ng hangin."
+  },
+  {
+   "en": "A cool box, full of ice.",
+   "ref": "site/interiors.js:777",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Isang cooler, puno ng yelo."
+  },
+  {
+   "en": "Sweet-smelling hay.",
+   "ref": "site/interiors.js:777",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mabangong dayami."
+  },
+  {
+   "en": "A milk can, still cold.",
+   "ref": "site/interiors.js:777",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lata ng gatas, malamig pa."
+  },
+  {
+   "en": "Clean water in the trough.",
+   "ref": "site/interiors.js:777",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Malinis na tubig sa labangan."
+  },
+  {
+   "en": "A woven basket.",
+   "ref": "site/interiors.js:777",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Isang hinabing basket."
+  },
+  {
+   "en": "A clean bed with fresh sheets.",
+   "ref": "site/interiors.js:778",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Malinis na kama, bagong palit ang kumot."
+  },
+  {
+   "en": "A long wooden pew, worn smooth.",
+   "ref": "site/interiors.js:778",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mahabang upuang kahoy, kinis na sa gamit."
+  },
+  {
+   "en": "An old organ.",
+   "ref": "site/interiors.js:778",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Isang lumang organ."
+  },
+  {
+   "en": "The pulpit, with the Bible open.",
+   "ref": "site/interiors.js:778",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang pulpito, nakabukas ang Bibliya."
+  },
+  {
+   "en": "Papers to mark, and a mangosteen for later.",
+   "ref": "site/interiors.js:778",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mga papel na wawastuhin, at isang mangosteen para mamaya."
+  },
+  {
+   "en": "Somebody carved 'ROZI' into this desk.",
+   "ref": "site/interiors.js:779",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "May umukit ng 'ROZI' sa mesang ito."
+  },
+  {
+   "en": "Talewu bay at sunset, painted by somebody who loves it.",
+   "ref": "site/interiors.js:779",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang look ng Talewu sa paglubog ng araw, ipininta ng isang nagmamahal dito."
+  },
+  {
+   "en": "A painting of a farm. Not as good as mine.",
+   "ref": "site/interiors.js:779",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Painting ng isang bukid. Hindi kasingganda ng akin."
+  },
+  {
+   "en": "A mounted fish. It looks surprised.",
+   "ref": "site/interiors.js:780",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Isang isdang nakadispley. Mukhang gulat."
+  },
+  {
+   "en": "A poster: a ladder diagram, rung by rung. Somebody has been studying.",
+   "ref": "site/interiors.js:780",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Isang poster: ladder diagram, rung by rung. May nag-aaral dito."
+  },
+  {
+   "en": "Carved timber: lozenges and zigzags, the old island patterns.",
+   "ref": "site/interiors.js:780",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Inukit na kahoy: diyamante at zigzag, ang mga lumang disenyo ng isla."
+  },
+  {
+   "en": "A fishing net with orange floats.",
+   "ref": "site/interiors.js:781",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lambat na may orange na boya."
+  },
+  {
+   "en": "A nyiru, a woven winnowing tray.",
+   "ref": "site/interiors.js:781",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Isang nyiru, bilaong hinabi pantahip."
+  },
+  {
+   "en": "A painted sign.",
+   "ref": "site/interiors.js:781",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Isang pinintahang karatula."
+  },
+  {
+   "en": "Merah putih, red and white.",
+   "ref": "site/interiors.js:781",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Merah putih, pula at puti."
+  },
+  {
+   "en": "Coloured glass: the light comes through like a fruit stall.",
+   "ref": "site/interiors.js:781",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Makukulay na salamin: pumapasok ang liwanag na parang puwesto ng prutas."
+  },
+  {
+   "en": "A map of Hulayo.",
+   "ref": "site/interiors.js:782",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mapa ng Hulayo."
+  },
+  {
+   "en": "Tools on a pegboard.",
+   "ref": "site/interiors.js:782",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mga gamit sa pegboard."
+  },
+  {
+   "en": "A kite on the wall.",
+   "ref": "site/interiors.js:782",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Saranggola sa pader."
+  },
+  {
+   "en": "The view outside.",
+   "ref": "site/interiors.js:782",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang tanawin sa labas."
+  },
+  {
+   "en": "A hose, coiled neatly. Unlike mine.",
+   "ref": "site/interiors.js:782",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hose, maayos ang pagkakarolyo. Hindi tulad ng akin."
+  },
+  {
+   "en": "Honeycomb frames.",
+   "ref": "site/interiors.js:783",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mga frame ng pulot-pukyutan."
+  },
+  {
+   "en": "Jars of honey.",
+   "ref": "site/interiors.js:783",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mga garapon ng pulot."
+  },
+  {
+   "en": "A weighing scale.",
+   "ref": "site/interiors.js:783",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Isang timbangan."
+  },
+  {
+   "en": "A pedal rice thresher.",
+   "ref": "site/interiors.js:783",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pedal na thresher ng palay."
+  },
+  {
+   "en": "A rice mortar and pestle.",
+   "ref": "site/interiors.js:783",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lusong at halo."
+  },
+  {
+   "en": "Fishing rods.",
+   "ref": "site/interiors.js:783",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mga pamingwit."
+  },
+  {
+   "en": "A motorbike.",
+   "ref": "site/interiors.js:784",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Isang motor."
+  },
+  {
+   "en": "The shop counter.",
+   "ref": "site/interiors.js:784",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang counter ng tindahan."
+  },
+  {
+   "en": "Shelves of goods.",
+   "ref": "site/interiors.js:784",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mga istante ng paninda."
+  },
+  {
+   "en": "A rail of clothes.",
+   "ref": "site/interiors.js:784",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sabitan ng damit."
+  },
+  {
+   "en": "A market stall.",
+   "ref": "site/interiors.js:784",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Puwesto sa palengke."
+  },
+  {
+   "en": "A workbench.",
+   "ref": "site/interiors.js:784",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Isang workbench."
+  },
+  {
+   "en": "A cabinet.",
+   "ref": "site/interiors.js:785",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Isang kabinet."
+  },
+  {
+   "en": "Sacks of feed.",
+   "ref": "site/interiors.js:785",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mga sako ng pakain."
+  },
+  {
+   "en": "A bronze gong.",
+   "ref": "site/interiors.js:785",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Gong na tanso."
+  },
+  {
+   "en": "A desk.",
+   "ref": "site/interiors.js:785",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Isang desk."
+  },
+  {
+   "en": "A table.",
+   "ref": "site/interiors.js:785",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Isang mesa."
+  },
+  {
+   "en": "A long table.",
+   "ref": "site/interiors.js:785",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mahabang mesa."
+  },
+  {
+   "en": "A globe.",
+   "ref": "site/interiors.js:785",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Isang globo."
+  },
+  {
+   "en": "A betel tray.",
+   "ref": "site/interiors.js:785",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tray ng nganga."
+  },
+  {
+   "en": "The altar.",
+   "ref": "site/interiors.js:785",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang altar."
+  },
+  {
+   "en": "Sit down",
+   "ref": "site/interiors.js:787",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Umupo"
+  },
+  {
+   "en": "Sit on the bench",
+   "ref": "site/interiors.js:787",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Umupo sa bangko"
+  },
+  {
+   "en": "Sit on the sofa",
+   "ref": "site/interiors.js:787",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Umupo sa sofa"
+  },
+  {
+   "en": "Sit in the pew",
+   "ref": "site/interiors.js:787",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Umupo sa upuan ng simbahan"
+  },
+  {
+   "en": "Sit at the desk",
+   "ref": "site/interiors.js:787",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Umupo sa desk"
+  },
+  {
+   "en": "Sit in the armchair",
+   "ref": "site/interiors.js:787",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Umupo sa armchair"
+  },
+  {
+   "en": "Look at the desk",
+   "ref": "site/interiors.js:790",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tingnan ang desk"
+  },
+  {
+   "en": "Look at the chest",
+   "ref": "site/interiors.js:790",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tingnan ang baul"
+  },
+  {
+   "en": "Look at the table",
+   "ref": "site/interiors.js:790",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tingnan ang mesa"
+  },
+  {
+   "en": "Look at the table long",
+   "ref": "site/interiors.js:790",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tingnan ang mahabang mesa"
+  },
+  {
+   "en": "Look at the cupboard",
+   "ref": "site/interiors.js:791",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tingnan ang aparador"
+  },
+  {
+   "en": "Look at the counter",
+   "ref": "site/interiors.js:791",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tingnan ang counter"
+  },
+  {
+   "en": "Look at the goods",
+   "ref": "site/interiors.js:791",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tingnan ang paninda"
+  },
+  {
+   "en": "Look at the rack",
+   "ref": "site/interiors.js:791",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tingnan ang sabitan"
+  },
+  {
+   "en": "Look at the stall",
+   "ref": "site/interiors.js:791",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tingnan ang puwesto"
+  },
+  {
+   "en": "Look at the scale",
+   "ref": "site/interiors.js:791",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tingnan ang timbangan"
+  },
+  {
+   "en": "Look at the sacks",
+   "ref": "site/interiors.js:792",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tingnan ang mga sako"
+  },
+  {
+   "en": "Look at the crates",
+   "ref": "site/interiors.js:792",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tingnan ang mga kahon"
+  },
+  {
+   "en": "Look at the icebox",
+   "ref": "site/interiors.js:792",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tingnan ang cooler"
+  },
+  {
+   "en": "Look at the motorbike",
+   "ref": "site/interiors.js:792",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tingnan ang motor"
+  },
+  {
+   "en": "Look at the tires",
+   "ref": "site/interiors.js:793",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tingnan ang mga gulong"
+  },
+  {
+   "en": "Look at the drum",
+   "ref": "site/interiors.js:793",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tingnan ang drum"
+  },
+  {
+   "en": "Look at the altar",
+   "ref": "site/interiors.js:793",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tingnan ang altar"
+  },
+  {
+   "en": "Look at the pulpit",
+   "ref": "site/interiors.js:793",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tingnan ang pulpito"
+  },
+  {
+   "en": "Look at the tdesk",
+   "ref": "site/interiors.js:793",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tingnan ang mesa ng guro"
+  },
+  {
+   "en": "Look at the globe",
+   "ref": "site/interiors.js:793",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tingnan ang globo"
+  },
+  {
+   "en": "Look at the clinicbed",
+   "ref": "site/interiors.js:794",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tingnan ang kama ng klinika"
+  },
+  {
+   "en": "Look at the cabinet",
+   "ref": "site/interiors.js:794",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tingnan ang kabinet"
+  },
+  {
+   "en": "Look at the milkcan",
+   "ref": "site/interiors.js:794",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tingnan ang lata ng gatas"
+  },
+  {
+   "en": "Look at the feed",
+   "ref": "site/interiors.js:794",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tingnan ang pakain"
+  },
+  {
+   "en": "Look at the thresher",
+   "ref": "site/interiors.js:794",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tingnan ang thresher"
+  },
+  {
+   "en": "Look at the lesung",
+   "ref": "site/interiors.js:795",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tingnan ang lesung"
+  },
+  {
+   "en": "Look at the hosereel",
+   "ref": "site/interiors.js:795",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tingnan ang hose reel"
+  },
+  {
+   "en": "Look at the frames",
+   "ref": "site/interiors.js:795",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tingnan ang mga frame"
+  },
+  {
+   "en": "Look at the fireplace",
+   "ref": "site/interiors.js:795",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tingnan ang fireplace"
+  },
+  {
+   "en": "Look at the kettle",
+   "ref": "site/interiors.js:796",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tingnan ang takure"
+  },
+  {
+   "en": "Look at the rods",
+   "ref": "site/interiors.js:796",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tingnan ang mga pamingwit"
+  },
+  {
+   "en": "Look at the basket",
+   "ref": "site/interiors.js:796",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tingnan ang basket"
+  },
+  {
+   "en": "Look at the sirih",
+   "ref": "site/interiors.js:796",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tingnan ang sirih"
+  },
+  {
+   "en": "Look at the bedug",
+   "ref": "site/interiors.js:796",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tingnan ang bedug"
+  },
+  {
+   "en": "Look at the minbar",
+   "ref": "site/interiors.js:796",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tingnan ang minbar"
+  },
+  {
+   "en": "Look at the blackboard",
+   "ref": "site/interiors.js:797",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tingnan ang pisara"
+  },
+  {
+   "en": "Look at the cross",
+   "ref": "site/interiors.js:797",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tingnan ang krus"
+  },
+  {
+   "en": "Look at the fish",
+   "ref": "site/interiors.js:797",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tingnan ang isda"
+  },
+  {
+   "en": "Look at the gong",
+   "ref": "site/interiors.js:797",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tingnan ang gong"
+  },
+  {
+   "en": "Look at the jadwal",
+   "ref": "site/interiors.js:797",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tingnan ang jadwal"
+  },
+  {
+   "en": "Look at the kite",
+   "ref": "site/interiors.js:797",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tingnan ang saranggola"
+  },
+  {
+   "en": "Look at the mapposter",
+   "ref": "site/interiors.js:798",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tingnan ang mapa"
+  },
+  {
+   "en": "Look at the mihrab",
+   "ref": "site/interiors.js:798",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tingnan ang mihrab"
+  },
+  {
+   "en": "Look at the net",
+   "ref": "site/interiors.js:798",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tingnan ang lambat"
+  },
+  {
+   "en": "Look at the nyiru",
+   "ref": "site/interiors.js:798",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tingnan ang nyiru"
+  },
+  {
+   "en": "Look at the picture farm",
+   "ref": "site/interiors.js:798",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tingnan ang painting ng bukid"
+  },
+  {
+   "en": "Look at the poster",
+   "ref": "site/interiors.js:799",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tingnan ang poster"
+  },
+  {
+   "en": "Look at the toolwall",
+   "ref": "site/interiors.js:799",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tingnan ang toolwall"
+  },
+  {
+   "en": "Look at the tv",
+   "ref": "site/interiors.js:799",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tingnan ang TV"
+  },
+  {
+   "en": "Look at the window",
+   "ref": "site/interiors.js:799",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tingnan ang bintana"
+  },
+  {
+   "en": "Say hi to {name}",
+   "ref": "site/interiors.js:802",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kumustahin si {name}"
+  },
+  {
+   "en": "Say hi to little Dodo",
+   "ref": "site/interiors.js:802",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kumustahin si Munting Dodo",
+   "also": [
+    "site/village.js:989"
+   ]
+  },
+  {
+   "en": "Say hi to the kid",
+   "ref": "site/interiors.js:802",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kumustahin ang bata"
+  },
+  {
+   "en": "Sleep till morning",
+   "ref": "site/interiors.js:812",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Matulog hanggang umaga"
+  },
+  {
+   "en": "Have a quick nap",
+   "ref": "site/interiors.js:813",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Umidlip sandali"
+  },
+  {
+   "en": "Five minutes. Okay, ten. The greenhouse can run itself: that's the whole point of the PLC.",
+   "ref": "site/interiors.js:813",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Limang minuto. Sige, sampu. Kusang tumatakbo ang greenhouse: iyon nga ang punto ng PLC."
+  },
+  {
+   "en": "Open the farm book",
+   "ref": "site/interiors.js:814",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Buksan ang farm book"
+  },
+  {
+   "en": "Decorate the house",
+   "ref": "site/interiors.js:815",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dekorasyunan ang bahay"
+  },
+  {
+   "en": "Change my outfit",
+   "ref": "site/interiors.js:816",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Magpalit ng damit"
+  },
+  {
+   "en": "Cook a meal",
+   "ref": "site/interiors.js:820",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Magluto"
+  },
+  {
+   "en": "Rice, kangkung with garlic and a fried egg. Perfect.",
+   "ref": "site/interiors.js:821",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kanin, kangkung sa bawang at pritong itlog. Perpekto."
+  },
+  {
+   "en": "Fish curry with daun ubi. Like Ina Yasokhi's, almost.",
+   "ref": "site/interiors.js:821",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ginataang isda na may daun ubi. Halos kagaya ng kay Ina Yasokhi."
+  },
+  {
+   "en": "Mie goreng with chillies from my own beds.",
+   "ref": "site/interiors.js:821",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mie goreng na may sili mula sa sarili kong taniman."
+  },
+  {
+   "en": "Something with garlic and lemongrass. My stomach growls.",
+   "ref": "site/interiors.js:822",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kung anong may bawang at tanglad. Kumakalam ang sikmura ko."
+  },
+  {
+   "en": "Drink some water",
+   "ref": "site/interiors.js:823",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Uminom ng tubig"
+  },
+  {
+   "en": "Cool water from the jar. Ahh.",
+   "ref": "site/interiors.js:823",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Malamig na tubig mula sa banga. Ahh."
+  },
+  {
+   "en": "Cold tea from the fridge. The best invention after the PLC.",
+   "ref": "site/interiors.js:824",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Malamig na tsaa mula sa ref. Pinakamagandang imbento kasunod ng PLC."
+  },
+  {
+   "en": "A cold drink, offered before I can say no.",
+   "ref": "site/interiors.js:824",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Malamig na inumin, inalok bago pa ako makatanggi."
+  },
+  {
+   "en": "Water the plant",
+   "ref": "site/interiors.js:825",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Diligan ang halaman"
+  },
+  {
+   "en": "Watered. It perks up already.",
+   "ref": "site/interiors.js:825",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nadiligan na. Sumisigla na agad."
+  },
+  {
+   "en": "Switch off the lamp",
+   "ref": "site/interiors.js:826",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Patayin ang lampara"
+  },
+  {
+   "en": "Switch on the lamp",
+   "ref": "site/interiors.js:826",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Buksan ang lampara"
+  },
+  {
+   "en": "Click: warm light.",
+   "ref": "site/interiors.js:826",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Klik: mainit na liwanag."
+  },
+  {
+   "en": "Click: off.",
+   "ref": "site/interiors.js:826",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Klik: patay."
+  },
+  {
+   "en": "Switch off the fan",
+   "ref": "site/interiors.js:827",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Patayin ang bentilador"
+  },
+  {
+   "en": "Switch on the fan",
+   "ref": "site/interiors.js:827",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Buksan ang bentilador"
+  },
+  {
+   "en": "Whirr: a breeze at last.",
+   "ref": "site/interiors.js:827",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Vrrr: may hangin na rin sa wakas."
+  },
+  {
+   "en": "The fan winds down.",
+   "ref": "site/interiors.js:827",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Humihina ang ikot ng bentilador."
+  },
+  {
+   "en": "Switch off the TV",
+   "ref": "site/interiors.js:828",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Patayin ang TV"
+  },
+  {
+   "en": "Watch some TV",
+   "ref": "site/interiors.js:828",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Manood ng TV"
+  },
+  {
+   "en": "Football. Somebody is about to score. Or not.",
+   "ref": "site/interiors.js:828",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Football. May magsko-score na. O baka hindi."
+  },
+  {
+   "en": "Off. Back to work.",
+   "ref": "site/interiors.js:828",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Patay. Balik trabaho."
+  },
+  {
+   "en": "Switch off the radio",
+   "ref": "site/interiors.js:829",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Patayin ang radyo"
+  },
+  {
+   "en": "Switch on the radio",
+   "ref": "site/interiors.js:829",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Buksan ang radyo"
+  },
+  {
+   "en": "Radio Hulayo: dangdut, then the fish prices.",
+   "ref": "site/interiors.js:829",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Radio Hulayo: dangdut, tapos presyo ng isda."
+  },
+  {
+   "en": "Off.",
+   "ref": "site/interiors.js:829",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Patay."
+  },
+  {
+   "en": "Play a song",
+   "ref": "site/interiors.js:830",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Magpatugtog ng kanta"
+  },
+  {
+   "en": "Play a chord",
+   "ref": "site/interiors.js:831",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tumipa ng chord"
+  },
+  {
+   "en": "A soft chord fills the church.",
+   "ref": "site/interiors.js:831",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Isang malambing na chord ang pumuno sa simbahan."
+  },
+  {
+   "en": "Strike the gong",
+   "ref": "site/interiors.js:832",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Paluin ang gong"
+  },
+  {
+   "en": "Pet the cat",
+   "ref": "site/interiors.js:833",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Haplusin ang pusa"
+  },
+  {
+   "en": "Purrrr.",
+   "ref": "site/interiors.js:833",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Purrrr."
+  },
+  {
+   "en": "Feed the fish",
+   "ref": "site/interiors.js:834",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pakainin ang isda"
+  },
+  {
+   "en": "A pinch of flakes: the fish race up like it's market day.",
+   "ref": "site/interiors.js:834",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Isang kurot ng flakes: nag-unahan ang isda na parang araw ng palengke."
+  },
+  {
+   "en": "Pet the cow",
+   "ref": "site/interiors.js:835",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Haplusin ang baka",
+   "also": [
+    "site/player.js:395"
+   ]
+  },
+  {
+   "en": "She leans into the scratch and moos.",
+   "ref": "site/interiors.js:835",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Isinandal niya ang sarili sa kamot at umungol."
+  },
+  {
+   "en": "Fork some hay",
+   "ref": "site/interiors.js:836",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Magtinidor ng dayami"
+  },
+  {
+   "en": "Hay into the manger. The cows approve.",
+   "ref": "site/interiors.js:836",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dayami sa sabsaban. Aprub sa mga baka."
+  },
+  {
+   "en": "Top up the trough",
+   "ref": "site/interiors.js:837",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Punuin ang labangan"
+  },
+  {
+   "en": "Fresh water for the cows.",
+   "ref": "site/interiors.js:837",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sariwang tubig para sa mga baka."
+  },
+  {
+   "en": "Check the time",
+   "ref": "site/interiors.js:838",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tingnan ang oras"
+  },
+  {
+   "en": "It's {time}.",
+   "ref": "site/interiors.js:838",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{time} na."
+  },
+  {
+   "en": "Look at the calendar",
+   "ref": "site/interiors.js:839",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tingnan ang kalendaryo"
+  },
+  {
+   "en": "Day {day} of the {season} season, year {year}.",
+   "ref": "site/interiors.js:839",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Panahon: {season}, araw {day}. Taon {year}."
+  },
+  {
+   "en": "Look out of the window",
+   "ref": "site/interiors.js:840",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dumungaw sa bintana"
+  },
+  {
+   "en": "The greenhouses, GH-1's vents open, the tank half full. All quiet.",
+   "ref": "site/interiors.js:840",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang mga greenhouse, bukas ang vent ng GH-1, kalahati ang laman ng tangke. Tahimik lahat."
+  },
+  {
+   "en": "The yard, the road and, far off, the village roofs.",
+   "ref": "site/interiors.js:840",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang bakuran, ang daan at, sa malayo, ang mga bubong ng baryo."
+  },
+  {
+   "en": "Palms, the road, and a goat looking back at me.",
+   "ref": "site/interiors.js:840",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mga palma, ang daan, at isang kambing na nakatitig pabalik sa akin."
+  },
+  {
+   "en": "The village going about its day.",
+   "ref": "site/interiors.js:840",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang baryo, abala sa araw nito."
+  },
+  {
+   "en": "Look at the {crop}",
+   "ref": "site/interiors.js:841",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tingnan ang {crop}"
+  },
+  {
+   "en": "Seedlings, just in. He waters them by hand, by feel.",
+   "ref": "site/interiors.js:841",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mga punla, bagong tanim. Kamay niya ang pandilig, kiramdam ang gabay."
+  },
+  {
+   "en": "Young plants, finding their feet.",
+   "ref": "site/interiors.js:841",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mga batang halaman, natututong tumayo."
+  },
+  {
+   "en": "Growing well. He talks to them. In two languages.",
+   "ref": "site/interiors.js:841",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Malusog ang tubo. Kinakausap niya sila. Sa dalawang wika."
+  },
+  {
+   "en": "In flower. He's counting the flowers. Out loud.",
+   "ref": "site/interiors.js:841",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Namumulaklak. Binibilang niya ang mga bulaklak. Nang malakas."
+  },
+  {
+   "en": "Fruit setting! He'll be insufferable.",
+   "ref": "site/interiors.js:841",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Namumunga na! Hindi na siya mapagtitiisan."
+  },
+  {
+   "en": "Ready to pick. He offers me one; it's very good.",
+   "ref": "site/interiors.js:841",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Puwede nang pitasin. Inalok niya ako ng isa; ang sarap."
+  },
+  {
+   "en": "Honey jars, catching the light like amber.",
+   "ref": "site/interiors.js:842",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mga garapon ng pulot, kumikislap na parang amber."
+  },
+  {
+   "en": "Jars of spices, a little plant, a few books.",
+   "ref": "site/interiors.js:842",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mga garapon ng pampalasa, isang maliit na halaman, ilang libro."
+  },
+  {
+   "en": "Look at the bed",
+   "ref": "site/interiors.js:843",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tingnan ang kama"
+  },
+  {
+   "en": "Pour a glass of water",
+   "ref": "site/interiors.js:844",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Magsalin ng isang basong tubig"
+  },
+  {
+   "en": "Glug, glug. Cold water from the galon.",
+   "ref": "site/interiors.js:844",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Glug, glug. Malamig na tubig mula sa galon."
+  },
+  {
+   "en": "Check the gas tank",
+   "ref": "site/interiors.js:845",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tingnan ang tangke ng gas"
+  },
+  {
+   "en": "The green 3 kg \"melon\" tank. Every kitchen on the island has one, and nobody ever knows how full it is.",
+   "ref": "site/interiors.js:845",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang berdeng 3 kg na tangkeng \"melon\". Mayroon nito ang bawat kusina sa isla, at walang nakakaalam kung gaano pa kalaman."
+  },
+  {
+   "en": "Look at the kitchen",
+   "ref": "site/interiors.js:846",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tingnan ang kusina"
+  },
+  {
+   "en": "Rice in the cooker, plates drying in the rack, chillies on the board: dinner's on its way.",
+   "ref": "site/interiors.js:846",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kanin sa rice cooker, mga platong pinatutuyo sa rack, sili sa sangkalan: parating na ang hapunan."
+  },
+  {
+   "en": "A clean kitchen. Somebody here is very organised.",
+   "ref": "site/interiors.js:846",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Malinis na kusina. May napakaorganisadong tao rito."
+  },
+  {
+   "en": "Look at the shoe rack",
+   "ref": "site/interiors.js:847",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tingnan ang lagayan ng sapatos"
+  },
+  {
+   "en": "Sandals for every day, shoes for church and one pair of football boots.",
+   "ref": "site/interiors.js:847",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tsinelas pang-araw-araw, sapatos pansimba at isang pares ng football boots."
+  },
+  {
+   "en": "Shoes off at the door; everyone does it.",
+   "ref": "site/interiors.js:847",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hubad ang sapatos sa pinto; lahat ganoon."
+  },
+  {
+   "en": "Look in the glass cabinet",
+   "ref": "site/interiors.js:848",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Silipin ang glass cabinet"
+  },
+  {
+   "en": "The good plates, only for weddings. A trophy for a football match in 1998. A photo of a grandchild in a graduation cap.",
+   "ref": "site/interiors.js:848",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang magagandang plato, para lang sa kasal. Tropeo sa isang laban ng football noong 1998. Litrato ng apo na naka-toga."
+  },
+  {
+   "en": "Wedding plates, tea cups never used, and a model ship.",
+   "ref": "site/interiors.js:848",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mga platong pangkasal, mga tasang hindi pa nagagamit, at isang modelong barko."
+  },
+  {
+   "en": "Tidy the toys",
+   "ref": "site/interiors.js:849",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ligpitin ang mga laruan"
+  },
+  {
+   "en": "Look at the toys",
+   "ref": "site/interiors.js:849",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tingnan ang mga laruan"
+  },
+  {
+   "en": "Tidied. Where do they all come from?",
+   "ref": "site/interiors.js:849",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nailigpit na. Saan ba nanggagaling ang lahat ng ito?"
+  },
+  {
+   "en": "A toy truck with three wheels, a ball and some blocks. Well loved.",
+   "ref": "site/interiors.js:849",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Laruang trak na tatlo ang gulong, isang bola at ilang bloke. Mahal na mahal."
+  },
+  {
+   "en": "Look at the bucket",
+   "ref": "site/interiors.js:850",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tingnan ang balde"
+  },
+  {
+   "en": "A bucket and a gayung, the dipper for the mandi: the bathroom's scoop-and-pour shower.",
+   "ref": "site/interiors.js:850",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Isang balde at gayung, ang tabo para sa mandi: ang sandok-at-buhos na paligo sa banyo."
+  },
+  {
+   "en": "Sweep the floor",
+   "ref": "site/interiors.js:851",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Magwalis ng sahig"
+  },
+  {
+   "en": "Swept. It'll last till lunch.",
+   "ref": "site/interiors.js:851",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nawalisan na. Tatagal hanggang tanghalian."
+  },
+  {
+   "en": "A quick sweep, to say thank you for having me.",
+   "ref": "site/interiors.js:851",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mabilis na walis, bilang pasasalamat sa pagtanggap sa akin."
+  },
+  {
+   "en": "Look at the school bag",
+   "ref": "site/interiors.js:852",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tingnan ang school bag"
+  },
+  {
+   "en": "A school bag: exercise books, a pencil case, and half a banana. Homework is due tomorrow.",
+   "ref": "site/interiors.js:852",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "School bag: mga kuwaderno, pencil case, at kalahating saging. Bukas ang pasahan ng homework."
+  },
+  {
+   "en": "Whistle to the bird",
+   "ref": "site/interiors.js:853",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sipulan ang ibon"
+  },
+  {
+   "en": "It whistles back. Show-off.",
+   "ref": "site/interiors.js:853",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sumipol pabalik. Pasikat."
+  },
+  {
+   "en": "Sew a patch",
+   "ref": "site/interiors.js:854",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Magtahi ng tagpi"
+  },
+  {
+   "en": "Look at the sewing machine",
+   "ref": "site/interiors.js:854",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tingnan ang makinang panahi"
+  },
+  {
+   "en": "A neat patch on my work trousers.",
+   "ref": "site/interiors.js:854",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Maayos na tagpi sa pantalon kong pantrabaho."
+  },
+  {
+   "en": "An old treadle machine, still the best one in the village.",
+   "ref": "site/interiors.js:854",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lumang makinang may padyakan, pinakamagaling pa rin sa baryo."
+  },
+  {
+   "en": "Feel the washing",
+   "ref": "site/interiors.js:855",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hawakan ang sinampay"
+  },
+  {
+   "en": "Still damp. In the wet season it's always still damp.",
+   "ref": "site/interiors.js:855",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Basa pa. Kapag tag-ulan, laging basa pa."
+  },
+  {
+   "en": "Look at the photos",
+   "ref": "site/interiors.js:856",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tingnan ang mga litrato"
+  },
+  {
+   "en": "A wedding, a graduation, and the whole family squeezed onto one motorbike.",
+   "ref": "site/interiors.js:856",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Isang kasal, isang graduation, at ang buong pamilya na nagsiksikan sa iisang motor."
+  },
+  {
+   "en": "Grandparents in their best clothes, and a baby who is now the size of a door.",
+   "ref": "site/interiors.js:856",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mga lolo't lola sa pinakamagaling nilang damit, at isang sanggol na kasinlaki na ngayon ng pinto."
+  },
+  {
+   "en": "Look at the hat",
+   "ref": "site/interiors.js:857",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tingnan ang sombrero"
+  },
+  {
+   "en": "A caping, a woven farm hat, wide enough to keep off sun and rain both.",
+   "ref": "site/interiors.js:857",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Isang caping, hinabing sombrerong pambukid, malapad para sa araw at ulan."
+  },
+  {
+   "en": "Look at the bunting",
+   "ref": "site/interiors.js:858",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tingnan ang banderitas"
+  },
+  {
+   "en": "Red and white flags, left up since Independence Day in August. Or the one before.",
+   "ref": "site/interiors.js:858",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pula at puting bandila, nakasabit pa mula Independence Day noong Agosto. O noong nakaraan pa."
+  },
+  {
+   "en": "Look at it",
+   "ref": "site/interiors.js:860",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tingnan ito"
+  },
+  {
+   "en": "Nothing special. Nice, though.",
+   "ref": "site/interiors.js:860",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Walang espesyal. Maganda naman."
+  },
+  {
+   "en": "Talk to {name}",
+   "ref": "site/interiors.js:869",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kausapin si {name}",
+   "also": [
+    "site/interiors.js:871",
+    "site/player.js:549",
+    "site/village.js:993"
+   ]
+  },
+  {
+   "en": "{name}: \"{line}\"",
+   "ref": "site/interiors.js:871",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{name}: \"{line}\""
+  },
+  {
+   "en": "Go outside",
+   "ref": "site/interiors.js:873",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lumabas"
+  },
+  {
+   "en": "Nobody answers. The lights are off: it's late.",
+   "ref": "site/interiors.js:898",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Walang sumasagot. Patay ang ilaw: gabi na."
+  },
+  {
+   "en": "A sleepy voice: \"Tomorrow!\"",
+   "ref": "site/interiors.js:898",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Isang antok na boses: \"Bukas na!\""
+  },
+  {
+   "en": "Tap a piece to move it, or open the box to add one",
+   "ref": "site/interiors.js:932",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "I-tap ang piraso para ilipat, o buksan ang kahon para magdagdag"
+  },
+  {
+   "en": "It doesn't fit there",
+   "ref": "site/interiors.js:936",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hindi kasya diyan"
+  },
+  {
+   "en": "Decorate",
+   "ref": "site/interiors.js:951",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dekorasyon"
+  },
+  {
+   "en": "<b>{item}</b>: tap where it goes",
+   "ref": "site/interiors.js:958",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "<b>{item}</b>: i-tap kung saan ilalagay"
+  },
+  {
+   "en": "Put in the box",
+   "ref": "site/interiors.js:958",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ibalik sa kahon"
+  },
+  {
+   "en": "Cancel",
+   "ref": "site/interiors.js:958",
+   "who": null,
+   "mood": null,
+   "max": 12,
+   "tr": "Kanselahin",
+   "also": [
+    "site/i18n.js:152"
+   ]
+  },
+  {
+   "en": "Tap a piece to move it",
+   "ref": "site/interiors.js:959",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "I-tap ang piraso para ilipat"
+  },
+  {
+   "en": "Open the box",
+   "ref": "site/interiors.js:959",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Buksan ang kahon"
+  },
+  {
+   "en": "Done",
+   "ref": "site/interiors.js:959",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tapos",
+   "also": [
+    "site/games.js:617",
+    "site/games.js:623",
+    "site/games.js:629"
+   ]
+  },
+  {
+   "en": "In the box",
+   "ref": "site/interiors.js:977",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nasa kahon"
+  },
+  {
+   "en": "Buy furniture",
+   "ref": "site/interiors.js:977",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bumili ng muwebles"
+  },
+  {
+   "en": "Walls & floor",
+   "ref": "site/interiors.js:977",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pader at sahig"
+  },
+  {
+   "en": "Place it",
+   "ref": "site/interiors.js:981",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ilagay"
+  },
+  {
+   "en": "The box is empty. Buy something, or tap Decorate and pick up a piece to put it away.",
+   "ref": "site/interiors.js:982",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Walang laman ang kahon. Bumili ng gamit, o i-tap ang Dekorasyon at pumulot ng piraso para itabi."
+  },
+  {
+   "en": "FURNITURE",
+   "ref": "site/interiors.js:984",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "MUWEBLES"
+  },
+  {
+   "en": "RUGS AND MATS",
+   "ref": "site/interiors.js:984",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "ALPOMBRA AT BANIG"
+  },
+  {
+   "en": "ON THE WALL",
+   "ref": "site/interiors.js:984",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "SA PADER"
+  },
+  {
+   "en": "You have {n}",
+   "ref": "site/interiors.js:985",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mayroon kang {n}"
+  },
+  {
+   "en": "WALLS",
+   "ref": "site/interiors.js:988",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "PADER"
+  },
+  {
+   "en": "FLOOR",
+   "ref": "site/interiors.js:988",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "SAHIG"
+  },
+  {
+   "en": "In the house",
+   "ref": "site/interiors.js:991",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nasa bahay"
+  },
+  {
+   "en": "Move things around",
+   "ref": "site/interiors.js:995",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ayusin ang mga gamit"
+  },
+  {
+   "en": "Go inside your farmhouse to place things.",
+   "ref": "site/interiors.js:995",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pumasok sa bahay mo sa bukid para maglagay ng gamit."
+  },
+  {
+   "en": "DECORATE YOUR HOUSE",
+   "ref": "site/interiors.js:996",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "DEKORASYUNAN ANG BAHAY"
+  },
+  {
+   "en": "Go inside your farmhouse first",
+   "ref": "site/interiors.js:1004",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pumasok muna sa bahay mo sa bukid"
+  },
+  {
+   "en": "Tap the floor (or the wall) where it goes",
+   "ref": "site/interiors.js:1004",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "I-tap ang sahig (o pader) kung saan ilalagay"
+  },
+  {
+   "en": "P-201 shaft turning when its contactor is in",
+   "ref": "site/player.js:380",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Umiikot ang shaft ng P-201 kapag naka-in ang contactor"
+  },
+  {
+   "en": "Stock tank A at normal strength",
+   "ref": "site/player.js:380",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Normal ang lakas ng stock tank A"
+  },
+  {
+   "en": "Zone 2 drippers all dripping evenly",
+   "ref": "site/player.js:380",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pantay ang tulo ng lahat ng dripper sa Zone 2"
+  },
+  {
+   "en": "Zone 3 drippers all dripping evenly",
+   "ref": "site/player.js:381",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pantay ang tulo ng lahat ng dripper sa Zone 3"
+  },
+  {
+   "en": "Zone 4 laterals intact (no wet patch)",
+   "ref": "site/player.js:381",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Buo ang mga lateral ng Zone 4 (walang basang bahagi)"
+  },
+  {
+   "en": "Main line dry outside (no burst)",
+   "ref": "site/player.js:381",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tuyo ang main line sa labas (walang butas)"
+  },
+  {
+   "en": "Vent moves when its motor runs",
+   "ref": "site/player.js:382",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Gumagalaw ang vent kapag umaandar ang motor nito"
+  },
+  {
+   "en": "Shade net moves when its motor runs",
+   "ref": "site/player.js:382",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Gumagalaw ang shade net kapag umaandar ang motor nito"
+  },
+  {
+   "en": "Fog pump inlet pressure normal",
+   "ref": "site/player.js:382",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Normal ang inlet pressure ng fog pump"
+  },
+  {
+   "en": "Refill valve passes water when open",
+   "ref": "site/player.js:383",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dumadaloy ang tubig sa refill valve kapag bukas"
+  },
+  {
+   "en": "Rain sensor dry and its wiring intact",
+   "ref": "site/player.js:383",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tuyo ang rain sensor at buo ang wiring nito"
+  },
+  {
+   "en": "Strainer before the zone header clean",
+   "ref": "site/player.js:383",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Malinis ang strainer bago ang zone header"
+  },
+  {
+   "en": "Return line quiet with XV-301 closed",
+   "ref": "site/player.js:384",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tahimik ang return line kapag sarado ang XV-301"
+  },
+  {
+   "en": "tank T-201",
+   "ref": "site/player.js:389",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "tangke T-201"
+  },
+  {
+   "en": "stock jug A",
+   "ref": "site/player.js:389",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "stock jug A"
+  },
+  {
+   "en": "stock jug B",
+   "ref": "site/player.js:389",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "stock jug B"
+  },
+  {
+   "en": "the acid jug",
+   "ref": "site/player.js:389",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "ang pitsel ng asido",
+   "also": [
+    "site/player.js:393"
+   ]
+  },
+  {
+   "en": "pump P-201",
+   "ref": "site/player.js:390",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "bomba P-201"
+  },
+  {
+   "en": "the main line",
+   "ref": "site/player.js:390",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "ang main line"
+  },
+  {
+   "en": "the strainer",
+   "ref": "site/player.js:390",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "ang strainer"
+  },
+  {
+   "en": "valve XV-301",
+   "ref": "site/player.js:390",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "valve XV-301"
+  },
+  {
+   "en": "bed 1",
+   "ref": "site/player.js:391",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "taniman 1"
+  },
+  {
+   "en": "bed 2",
+   "ref": "site/player.js:391",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "taniman 2"
+  },
+  {
+   "en": "bed 3",
+   "ref": "site/player.js:391",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "taniman 3"
+  },
+  {
+   "en": "bed 4",
+   "ref": "site/player.js:391",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "taniman 4"
+  },
+  {
+   "en": "the thermometer",
+   "ref": "site/player.js:391",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "ang thermometer"
+  },
+  {
+   "en": "the weather sensors",
+   "ref": "site/player.js:392",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "ang mga weather sensor"
+  },
+  {
+   "en": "the roof vent",
+   "ref": "site/player.js:392",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "ang vent sa bubong"
+  },
+  {
+   "en": "the fans",
+   "ref": "site/player.js:392",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "ang mga fan"
+  },
+  {
+   "en": "the pad wall",
+   "ref": "site/player.js:392",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "ang pad wall"
+  },
+  {
+   "en": "jug A",
+   "ref": "site/player.js:393",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "jug A"
+  },
+  {
+   "en": "jug B",
+   "ref": "site/player.js:393",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "jug B"
+  },
+  {
+   "en": "Let the hen sleep",
+   "ref": "site/player.js:394",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hayaang matulog ang manok"
+  },
+  {
+   "en": "Pet the hen",
+   "ref": "site/player.js:394",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Haplusin ang manok"
+  },
+  {
+   "en": "Say hello to the hen",
+   "ref": "site/player.js:394",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Batiin ang manok"
+  },
+  {
+   "en": "Let the pig sleep",
+   "ref": "site/player.js:394",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hayaang matulog ang baboy"
+  },
+  {
+   "en": "Pet the pig",
+   "ref": "site/player.js:394",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Haplusin ang baboy"
+  },
+  {
+   "en": "Say hello to the pig",
+   "ref": "site/player.js:394",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Batiin ang baboy"
+  },
+  {
+   "en": "Let the cow sleep",
+   "ref": "site/player.js:395",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hayaang matulog ang baka"
+  },
+  {
+   "en": "Say hello to the cow",
+   "ref": "site/player.js:395",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Batiin ang baka"
+  },
+  {
+   "en": "Let the sheep sleep",
+   "ref": "site/player.js:395",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hayaang matulog ang tupa"
+  },
+  {
+   "en": "Pet the sheep",
+   "ref": "site/player.js:395",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Haplusin ang tupa"
+  },
+  {
+   "en": "Say hello to the sheep",
+   "ref": "site/player.js:395",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Batiin ang tupa"
+  },
+  {
+   "en": "{label}: meter {a}{unit} · PLC {b}{unit}",
+   "ref": "site/player.js:403",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{label}: metro {a}{unit} · PLC {b}{unit}"
+  },
+  {
+   "en": "{jug}: {pct} % full",
+   "ref": "site/player.js:404",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{jug}: {pct} % ang laman"
+  },
+  {
+   "en": "Level",
+   "ref": "site/player.js:405",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Level"
+  },
+  {
+   "en": "Jug A",
+   "ref": "site/player.js:407",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Jug A"
+  },
+  {
+   "en": "Jug B",
+   "ref": "site/player.js:408",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Jug B"
+  },
+  {
+   "en": "Acid jug",
+   "ref": "site/player.js:409",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pitsel ng asido"
+  },
+  {
+   "en": "Drip line: {v} L/h",
+   "ref": "site/player.js:410",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Drip line: {v} L/h"
+  },
+  {
+   "en": "Air",
+   "ref": "site/player.js:414",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hangin"
+  },
+  {
+   "en": "Sensor cable intact",
+   "ref": "site/player.js:414",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Buo ang kable ng sensor"
+  },
+  {
+   "en": "Wind sensor cable intact",
+   "ref": "site/player.js:415",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Buo ang kable ng wind sensor"
+  },
+  {
+   "en": "Every fan runs when it is called",
+   "ref": "site/player.js:417",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Umaandar ang bawat fan kapag tinawag"
+  },
+  {
+   "en": "Pad wall wet while cooling",
+   "ref": "site/player.js:418",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Basa ang pad wall habang nagpapalamig"
+  },
+  {
+   "en": "Needs {items}",
+   "ref": "site/player.js:434",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kailangan: {items}"
+  },
+  {
+   "en": "Repair: {fault}",
+   "ref": "site/player.js:435",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ayusin: {fault}"
+  },
+  {
+   "en": "Inspect {device}",
+   "ref": "site/player.js:436",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Suriin ang {device}"
+  },
+  {
+   "en": "Check {device}",
+   "ref": "site/player.js:451",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tingnan ang {device}"
+  },
+  {
+   "en": "Build this bed",
+   "ref": "site/player.js:455",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Itayo ang taniman na ito"
+  },
+  {
+   "en": "Pests! Needs neem oil",
+   "ref": "site/player.js:458",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "May peste! Kailangan ng neem oil"
+  },
+  {
+   "en": "Clear the dead crop",
+   "ref": "site/player.js:459",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Linisin ang patay na tanim"
+  },
+  {
+   "en": "Plant {crop}",
+   "ref": "site/player.js:460",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Itanim ang {crop}"
+  },
+  {
+   "en": "Pick a seed first",
+   "ref": "site/player.js:461",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pumili muna ng binhi"
+  },
+  {
+   "en": "Pick a seed in the bar below, then plant it",
+   "ref": "site/player.js:461",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pumili ng binhi sa bar sa ibaba, saka itanim"
+  },
+  {
+   "en": "Water by hand",
+   "ref": "site/player.js:462",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Diligan nang mano-mano"
+  },
+  {
+   "en": "Check the {crop}",
+   "ref": "site/player.js:463",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tingnan ang {crop}"
+  },
+  {
+   "en": "Read the sight glass",
+   "ref": "site/player.js:466",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Basahin ang sight glass"
+  },
+  {
+   "en": "Refill {jug}",
+   "ref": "site/player.js:470",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Punuin ang {jug}"
+  },
+  {
+   "en": "Refill {jug}: needs {item}",
+   "ref": "site/player.js:471",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Punuin ang {jug}: kailangan ng {item}"
+  },
+  {
+   "en": "Open the PLC cabinet",
+   "ref": "site/player.js:478",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Buksan ang PLC cabinet"
+  },
+  {
+   "en": "Look at this lot",
+   "ref": "site/player.js:488",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tingnan ang lote"
+  },
+  {
+   "en": "Go inside (time for bed)",
+   "ref": "site/player.js:492",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pumasok (oras na ng tulog)"
+  },
+  {
+   "en": "Go inside",
+   "ref": "site/player.js:492",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pumasok"
+  },
+  {
+   "en": "Market stall",
+   "ref": "site/player.js:493",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Puwesto sa palengke"
+  },
+  {
+   "en": "Pick the mushrooms",
+   "ref": "site/player.js:495",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pitasin ang kabute"
+  },
+  {
+   "en": "Mushroom house",
+   "ref": "site/player.js:495",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bahay-kabute"
+  },
+  {
+   "en": "Build a mushroom house",
+   "ref": "site/player.js:495",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Magtayo ng bahay-kabute"
+  },
+  {
+   "en": "Drink from the well",
+   "ref": "site/player.js:496",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Uminom sa balon"
+  },
+  {
+   "en": "THE WELL",
+   "ref": "site/player.js:496",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "ANG BALON"
+  },
+  {
+   "en": "Cool, clean water. Ahh!",
+   "ref": "site/player.js:496",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Malamig, malinis na tubig. Ahh!"
+  },
+  {
+   "en": "Talk to the merchant",
+   "ref": "site/player.js:497",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kausapin ang negosyante"
+  },
+  {
+   "en": "Deliver {product}",
+   "ref": "site/player.js:500",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "I-deliver ang {product}"
+  },
+  {
+   "en": "Read the buyer's order",
+   "ref": "site/player.js:501",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Basahin ang order ng buyer"
+  },
+  {
+   "en": "Pat the dog",
+   "ref": "site/player.js:503",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tapikin ang aso"
+  },
+  {
+   "en": "Check the {pen}",
+   "ref": "site/player.js:509",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tingnan ang {pen}"
+  },
+  {
+   "en": "{action}: needs {item}",
+   "ref": "site/player.js:513",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{action}: kailangan ng {item}"
+  },
+  {
+   "en": "feed",
+   "ref": "site/player.js:513",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "pakainin"
+  },
+  {
+   "en": "Feed the catfish",
+   "ref": "site/player.js:516",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pakainin ang hito"
+  },
+  {
+   "en": "Net the catfish",
+   "ref": "site/player.js:517",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lambatin ang hito"
+  },
+  {
+   "en": "Clean the pond",
+   "ref": "site/player.js:518",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Linisin ang palaisdaan"
+  },
+  {
+   "en": "Plant a mango tree",
+   "ref": "site/player.js:524",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Magtanim ng puno ng mangga"
+  },
+  {
+   "en": "Pick mangoes",
+   "ref": "site/player.js:525",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mamitas ng mangga"
+  },
+  {
+   "en": "Fertilise the trees",
+   "ref": "site/player.js:526",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Abunuhan ang mga puno"
+  },
+  {
+   "en": "Pull the weeds",
+   "ref": "site/player.js:526",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bunutin ang damo"
+  },
+  {
+   "en": "Fill the feeder",
+   "ref": "site/player.js:530",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Punuin ang feeder"
+  },
+  {
+   "en": "Collect {product}",
+   "ref": "site/player.js:532",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kunin ang {product}"
+  },
+  {
+   "en": "Treat the sick ones",
+   "ref": "site/player.js:534",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Gamutin ang mga may sakit"
+  },
+  {
+   "en": "Muck out",
+   "ref": "site/player.js:535",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Maglinis ng dumi"
+  },
+  {
+   "en": "Land for sale: {cost}",
+   "ref": "site/player.js:547",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lupang ibinebenta: {cost}"
+  },
+  {
+   "en": "Read the signpost",
+   "ref": "site/player.js:551",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Basahin ang karatula"
+  },
+  {
+   "en": "I can't get there",
+   "ref": "site/player.js:595",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hindi ako makakarating doon"
+  },
+  {
+   "en": "That's me on the farm! Walk with the stick at the bottom left, or tap where you want me to go. Tap a thing to walk over and use it, or press the big button when I'm next to it.",
+   "ref": "site/player.js:669",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ako 'yan sa bukid! Maglakad gamit ang stick sa kaliwang ibaba, o i-tap kung saan mo ako gustong pumunta. I-tap ang isang bagay para lapitan at gamitin, o pindutin ang malaking button kapag katabi ko na."
+  },
+  {
+   "en": "That's me on the farm! Walk with WASD or the arrow keys (hold Shift to run), or click where you want me to go. Press E or Space to use what's in front of me. Clicking a thing walks me over and uses it.",
+   "ref": "site/player.js:670",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ako 'yan sa bukid! Maglakad gamit ang WASD o arrow keys (pindutin nang matagal ang Shift para tumakbo), o i-click kung saan mo ako gustong pumunta. Pindutin ang E o Space para gamitin ang nasa harap ko. Kapag nag-click ka sa isang bagay, lalapitan ko ito at gagamitin."
+  },
+  {
+   "en": "Gawalo, 34 km. The city's a long way on foot: the bus from Molaö goes there, and the buyers' trucks come from there.",
+   "ref": "site/player.js:679",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Gawalo, 34 km. Malayo ang lungsod kung lalakarin: papunta roon ang bus mula Molaö, at doon galing ang mga trak ng buyer."
+  },
+  {
+   "en": "The village! Molaö is just west of here, with the market and the bus terminal. Talewu harbour is far west, the paddies are up north. Everyone has a spot they like: walk up and say hello. The road east takes me home.",
+   "ref": "site/player.js:698",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang baryo! Nasa kanluran lang ang Molaö, kasama ang palengke at terminal ng bus. Malayo sa kanluran ang daungan ng Talewu, nasa hilaga ang palayan. Bawat isa may paboritong puwesto: lumapit at bumati. Pauwi ang daan sa silangan."
+  },
+  {
+   "en": "Waiting. A cycle starts when enough sunlight has fallen since the last one (rad_sum ≥ SP_RAD_SUM), or the longest gap runs out.",
+   "ref": "site/player.js:933",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Naghihintay. Nagsisimula ang cycle kapag sapat na ang sikat ng araw mula sa huli (rad_sum ≥ SP_RAD_SUM), o kapag naubos ang pinakamahabang pagitan."
+  },
+  {
+   "en": "Pump P-201 circulates through return valve XV-301 while the dosing pumps bring EC and pH into their bands.",
+   "ref": "site/player.js:934",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pinaiikot ng bomba P-201 ang tubig sa return valve XV-301 habang dinadala ng dosing pumps ang EC at pH sa kani-kanilang band."
+  },
+  {
+   "en": "A bed's valve is open and flow meter FT-201 counts the shot into it, bed after bed.",
+   "ref": "site/player.js:935",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bukas ang valve ng isang taniman at binibilang ng flow meter FT-201 ang shot papasok dito, isa-isang taniman."
+  },
+  {
+   "en": "EC or pH drifted out of band, so the water goes back round the tank. The shot so far is kept.",
+   "ref": "site/player.js:936",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lumabas sa band ang EC o pH, kaya bumabalik sa tangke ang tubig. Naitatabi ang nakuhang shot."
+  },
+  {
+   "en": "Dosing stops, the bed valve closes at 2 s and the pump stops at 5 s.",
+   "ref": "site/player.js:937",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hihinto ang dosing, sasara ang valve ng taniman sa 2 s at hihinto ang bomba sa 5 s."
+  },
+  {
+   "en": "Paused by STOP. START carries on, Abort drops the cycle.",
+   "ref": "site/player.js:938",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Naka-pause dahil sa STOP. Itutuloy ng START, ibabasura ng Abort ang cycle."
+  },
+  {
+   "en": "A trip stopped irrigation. Fix the cause, then RESET.",
+   "ref": "site/player.js:939",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pinahinto ng trip ang patubig. Ayusin ang sanhi, saka RESET."
+  },
+  {
+   "en": "Refill XV-201",
+   "ref": "site/player.js:940",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Refill XV-201"
+  },
+  {
+   "en": "Pump P-201",
+   "ref": "site/player.js:940",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bomba P-201"
+  },
+  {
+   "en": "Return XV-301",
+   "ref": "site/player.js:940",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Return XV-301"
+  },
+  {
+   "en": "Bed 1 XV-401",
+   "ref": "site/player.js:941",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Taniman 1 XV-401"
+  },
+  {
+   "en": "Bed 2 XV-402",
+   "ref": "site/player.js:941",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Taniman 2 XV-402"
+  },
+  {
+   "en": "Bed 3 XV-403",
+   "ref": "site/player.js:941",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Taniman 3 XV-403"
+  },
+  {
+   "en": "Bed 4 XV-404",
+   "ref": "site/player.js:941",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Taniman 4 XV-404"
+  },
+  {
+   "en": "Mode",
+   "ref": "site/player.js:948",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mode"
+  },
+  {
+   "en": "PUSHBUTTONS",
+   "ref": "site/player.js:950",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "PUSHBUTTONS"
+  },
+  {
+   "en": "Abort",
+   "ref": "site/player.js:952",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Abort"
+  },
+  {
+   "en": "IRRIGATION MODE",
+   "ref": "site/player.js:954",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "IRRIGATION MODE"
+  },
+  {
+   "en": "You drive the outputs now. The PLC still checks every interlock before it lets one run.",
+   "ref": "site/player.js:957",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ikaw na ang nagpapatakbo ng outputs. Sinusuri pa rin ng PLC ang bawat interlock bago nito payagang umandar ang isa."
+  },
+  {
+   "en": "Blocked ({group}): {list}",
+   "ref": "site/player.js:959",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Blocked ({group}): {list}"
+  },
+  {
+   "en": "MAN hands the pump and valves to you. Try it: open the return valve, then start the pump.",
+   "ref": "site/player.js:960",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sa MAN, sa iyo na ang bomba at mga valve. Subukan: buksan ang return valve, saka paandarin ang bomba."
+  },
+  {
+   "en": "The PLC only hands over when irrigation is IDLE or in FAULT. Press STOP, then Abort, then MAN.",
+   "ref": "site/player.js:961",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ibinibigay lang ng PLC kapag IDLE o FAULT ang patubig. Pindutin ang STOP, saka Abort, saka MAN."
+  },
+  {
+   "en": "INPUTS",
+   "ref": "site/player.js:962",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "INPUTS"
+  },
+  {
+   "en": "OUTPUTS",
+   "ref": "site/player.js:963",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "OUTPUTS"
+  },
+  {
+   "en": "LIVE LOGIC · greenhouse.st",
+   "ref": "site/player.js:964",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "LIVE LOGIC · greenhouse.st"
+  },
+  {
+   "en": "Loading the program…",
+   "ref": "site/player.js:965",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nilo-load ang program…"
+  },
+  {
+   "en": "This is the code the PLC is running right now, step {step} of the irrigation sequence.",
+   "ref": "site/player.js:966",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ito ang code na pinapatakbo ng PLC ngayon mismo, step {step} ng irrigation sequence."
+  },
+  {
+   "en": "Alarms, diagnosis and practice",
+   "ref": "site/player.js:967",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Alarm, diagnosis at practice"
+  },
+  {
+   "en": "Watered by hand",
+   "ref": "site/player.js:1001",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nadiligan nang mano-mano"
+  },
+  {
+   "en": "Refilled {jug}",
+   "ref": "site/player.js:1002",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Napuno ang {jug}"
+  },
+  {
+   "en": "They loved that (health +10)",
+   "ref": "site/player.js:1003",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Gustong-gusto nila (health +10)"
+  },
+  {
+   "en": "Clean fix! +{xp} xp",
+   "ref": "site/player.js:1004",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Malinis na ayos! +{xp} xp"
+  },
+  {
+   "en": "Repaired · +{xp} xp",
+   "ref": "site/player.js:1004",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Naayos · +{xp} xp"
+  },
+  {
+   "en": "Walk round with the multimeter: use the tank, jugs, pump, valves, beds and sensors (E or tap) to compare what's really there with what the PLC reads.",
+   "ref": "site/player.js:1012",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Maglibot dala ang multimeter: gamitin ang tangke, jugs, bomba, valve, taniman at sensor (E o tap) para ikumpara ang totoong nandoon sa binabasa ng PLC."
+  },
+  {
+   "en": "FIELD NOTES",
+   "ref": "site/player.js:1013",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "FIELD NOTES"
+  }
+ ],
+ "retired": [
+  {
+   "en": "Mushroom house",
+   "ref": "site/player.js:495",
+   "tr": "Bahay-kabute"
+  },
+  {
+   "en": "Pump P-201",
+   "ref": "site/player.js:940",
+   "tr": "Bomba P-201"
+  }
+ ]
+}

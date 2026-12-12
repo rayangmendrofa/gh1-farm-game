@@ -1,0 +1,1676 @@
+{
+ "_meta": {
+  "chunk": "T2b",
+  "lang": "en",
+  "source_rev": "1c03b37"
+ },
+ "entries": [
+  {
+   "en": "Sit, sit. There's ginger tea, and if you're too thin there's rice. You're too thin. There's rice.",
+   "ref": "talk_elders.KIDS.ina_yasokhi.chat.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "My husband tells the stories. I'm the one who remembers how they really went.",
+   "ref": "talk_elders.KIDS.ina_yasokhi.chat.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Your grandmother and I sewed our wedding sarongs together in 1974. Hers was straighter. Don't tell her I admitted it.",
+   "ref": "talk_elders.KIDS.ina_yasokhi.chat.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "I make Kawöla pouches for half the coast. A pinch of yard soil, one good seed. Half of Batam has my knots in its pockets.",
+   "ref": "talk_elders.KIDS.ina_yasokhi.chat.3",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "'I'm full.' Don't say that in my house. There's no such thing as full. There's only 'later'.",
+   "ref": "talk_elders.KIDS.ina_yasokhi.chat.4",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Those two eat like buffalo and sleep like stones. Their papa ate the same. Then he grew up and went to eat in Batam.",
+   "ref": "talk_elders.KIDS.ina_yasokhi.chat.5",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Rain! Ginger tea for the street. Take a cup to Bu Sari on your way. And one for you. Two. You're thin.",
+   "ref": "talk_elders.KIDS.ina_yasokhi.lines.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hari Ulayang. Lina's hornbill, Rozi's... thing. And Elias telling everyone he flew higher in 1978. He didn't. I was there.",
+   "ref": "talk_elders.KIDS.ina_yasokhi.lines.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hari Sowaya. My best eggs are going to market. If a pumpkin beats me again this year, I'm entering a pumpkin.",
+   "ref": "talk_elders.KIDS.ina_yasokhi.lines.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Malam Sinaru. I put the lamps out: Ferry's, the children's mama's, Yasokhi's on night shift. I count them twice.",
+   "ref": "talk_elders.KIDS.ina_yasokhi.lines.3.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "It's late. Here, take rice home. No, I don't care if you ate. It's for tomorrow.",
+   "ref": "talk_elders.KIDS.ina_yasokhi.lines.4.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "I set five plates on Sunday. Then I put one back. Some Sundays I don't put it back. Those Sundays, you sit there.",
+   "ref": "talk_elders.KIDS.ina_yasokhi.lines.5.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ferry's home, so I cook double. Then triple, because he's too thin. Everyone in this family is too thin.",
+   "ref": "talk_elders.KIDS.ina_yasokhi.lines.6.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Aminah phones me every Thursday. Now she asks about you first. I used to be first. I don't mind. I mind a little.",
+   "ref": "talk_elders.KIDS.ina_yasokhi.lines.7.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "This week I'm going to be a pilot. Nenek Ina wrote it on the fridge. Last week was tractor. Not driving one. Being one.",
+   "ref": "talk_elders.KIDS.rozi.chat.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Beep. That's my robot noise. I'm practising, in case next week I'm a robot. It's on the fridge.",
+   "ref": "talk_elders.KIDS.rozi.chat.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Did you know chillies are hotter when it's dry? Bu Sari told me. I tested it. On me. Beep... ow.",
+   "ref": "talk_elders.KIDS.rozi.chat.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "I found a beetle as big as my thumb. I named it Pak Halawa. Don't tell him. It's also always late.",
+   "ref": "talk_elders.KIDS.rozi.chat.3",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Me and Lina made an Olayo: 'The bus is so slow, a mango grew on the roof!' Olayo! Pak Halawa honked along.",
+   "ref": "talk_elders.KIDS.rozi.chat.4",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Papa calls on Sundays from Batam. He welds ships. I told him this week I'm a ship. He laughed. Then he went quiet.",
+   "ref": "talk_elders.KIDS.rozi.chat.5",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Rain means homework under Kak Yuni's lamp. I'm doing maths. The maths is doing me.",
+   "ref": "talk_elders.KIDS.rozi.lines.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hari Ulayang! My kite is a drone. A kite shaped like a drone. Beep. It goes up. Mostly sideways.",
+   "ref": "talk_elders.KIDS.rozi.lines.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pekan Talewu! This week I'm a fish seller. Ama Dodo says I'm too honest. Is that bad? Beep?",
+   "ref": "talk_elders.KIDS.rozi.lines.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Malam Sinaru. I put a lamp out for Papa. Lina put one out for Mama. Nenek Ina put out everybody's twice.",
+   "ref": "talk_elders.KIDS.rozi.lines.3.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "I'm not sleepy. This week I'm a night pilot. Beep. Zzz. ...Beep.",
+   "ref": "talk_elders.KIDS.rozi.lines.4.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The play! I was the machine. Beep. Watering. Beep. Ama Faogöli clapped with his eyes closed.",
+   "ref": "talk_elders.KIDS.rozi.lines.5.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Papa's home! He fixed the roof. This week I'm going to be a welder. Beep. Ssssss.",
+   "ref": "talk_elders.KIDS.rozi.lines.6.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Your farm runs itself? Like a robot? This week I'm going to be your farm. Beep. Watering.",
+   "ref": "talk_elders.KIDS.rozi.lines.7.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Say 'aaa'. ...Good. You're healthy. That's five hundred coins. Joking. It's free for farmers.",
+   "ref": "talk_elders.KIDS.lina.chat.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "When I grow up I'm going to be dr. Rina. Not a doctor like her. Her. She says there's only one, so I'll be the next one.",
+   "ref": "talk_elders.KIDS.lina.chat.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Look at my kite! It's a hornbill. Mostly. The beak fell off, so now it's a chicken that flies.",
+   "ref": "talk_elders.KIDS.lina.chat.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Rozi lost his sandal in the river. Again. The river has three now. It's collecting them.",
+   "ref": "talk_elders.KIDS.lina.chat.3",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "dr. Rina gave me this stethoscope. It's real. Kakek's heart goes boom, boom, then a long story.",
+   "ref": "talk_elders.KIDS.lina.chat.4",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Mama sends voice notes from Batam. She sings the bus song wrong. I sing it back right.",
+   "ref": "talk_elders.KIDS.lina.chat.5",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Rain! dr. Rina says wet feet don't give you a cold. Nenek Ina says they do. I'm with dr. Rina. Quietly.",
+   "ref": "talk_elders.KIDS.lina.lines.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Storm. We're under the table with Nenek's lamp. I'm taking everyone's pulse. Rozi's is the fastest. He says it isn't.",
+   "ref": "talk_elders.KIDS.lina.lines.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hari Ulayang! My hornbill beats Rozi's... Rozi, what IS that?",
+   "ref": "talk_elders.KIDS.lina.lines.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hari Sowaya! I listened to the biggest pumpkin's heartbeat. It doesn't have one. It still won.",
+   "ref": "talk_elders.KIDS.lina.lines.3.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "I'm doing my rounds. Kakek: asleep. Nenek: asleep. Rozi: pretending. You: should be asleep.",
+   "ref": "talk_elders.KIDS.lina.lines.4.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Good morning! Open your mouth. Say 'aaa'. ...You had kopi. Doctor knows.",
+   "ref": "talk_elders.KIDS.lina.lines.5.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "I was the sheep in the play. Baa. The wool came from your farm. I'm the warmest sheep in Molaö.",
+   "ref": "talk_elders.KIDS.lina.lines.6.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Papa's home! I listened to his heart. It goes fast when Kakek talks to him. Fast but happy, I think.",
+   "ref": "talk_elders.KIDS.lina.lines.7.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Siap, Kapten! That's what I say to Papa. He says I'm not a captain. I say: not yet, Kapten.",
+   "ref": "talk_elders.KIDS.dodo_kid.chat.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Papa caught a fish THIS big. Well... this big. Mama smoked it, so now it's even smaller.",
+   "ref": "talk_elders.KIDS.dodo_kid.chat.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pak Imam taught me a knot that never slips. I tied my shoes with it. Now I can't get them off.",
+   "ref": "talk_elders.KIDS.dodo_kid.chat.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Kak Dani says I can be his deckhand when I'm thirteen. I'm twelve and a half. That's basically thirteen.",
+   "ref": "talk_elders.KIDS.dodo_kid.chat.3",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Aisyah naps in the boat's shade. She's four. She says she's captain of sleeping. I let her have that one.",
+   "ref": "talk_elders.KIDS.dodo_kid.chat.4",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Papa says 'the sea decides'. I asked the sea. It didn't say anything. I think that means yes.",
+   "ref": "talk_elders.KIDS.dodo_kid.chat.5",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Rain and swell. No boats. Papa's mending nets and arguing with the radio. The radio's winning.",
+   "ref": "talk_elders.KIDS.dodo_kid.lines.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Storm! All the boats are tied up. I tied ours with Pak Imam's knot. Papa checked it three times anyway.",
+   "ref": "talk_elders.KIDS.dodo_kid.lines.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Calm sea! If I finish my homework I can steer to the white rock. I finished. Mostly.",
+   "ref": "talk_elders.KIDS.dodo_kid.lines.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pekan Talewu! We washed the Harapan Baru and I painted 'Pak Imam' small on the bow. He taught me. That's the rule.",
+   "ref": "talk_elders.KIDS.dodo_kid.lines.3.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Malam Sinaru. I wanted to float my lamp from the boat. Papa said from the jetty. I heard 'boat'. Then I heard 'Ridho!'",
+   "ref": "talk_elders.KIDS.dodo_kid.lines.4.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Papa goes out before the sun. I'm allowed when I'm bigger. I'm bigger than last week. I measured on the door.",
+   "ref": "talk_elders.KIDS.dodo_kid.lines.5.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Past the reef! Left of the white rock, then straight. Papa pointed the whole way. I didn't need it. I liked it.",
+   "ref": "talk_elders.KIDS.dodo_kid.lines.6.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "My first catch as captain! The first fish went to the oldest man on our street, uncleaned. Odulö. He gave me a knot back.",
+   "ref": "talk_elders.KIDS.dodo_kid.lines.7.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Nando wants to record my stories on his phone. Tell me honestly, cucu: does a phone pause in the right places?",
+   "ref": "talk_elders.CHOICES.faogoli_phone.line",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "No, but it keeps them till he learns.",
+   "ref": "talk_elders.CHOICES.faogoli_phone.opts.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Only if you pause long enough to charge.",
+   "ref": "talk_elders.CHOICES.faogoli_phone.opts.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Stories die when nobody listens.",
+   "ref": "talk_elders.CHOICES.faogoli_phone.opts.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "No. But it keeps the words safe until he learns where the pauses go.",
+   "ref": "talk_elders.CHOICES.faogoli_phone.opts.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Only if you pause long enough for it to charge, Ama.",
+   "ref": "talk_elders.CHOICES.faogoli_phone.opts.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Stories don't die in phones. They die when nobody listens.",
+   "ref": "talk_elders.CHOICES.faogoli_phone.opts.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Until he learns. Hm. The words in the phone, the pauses in the boy.",
+   "ref": "talk_elders.CHOICES.faogoli_phone.opts.0.2.0.1",
+   "who": "thinking",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Yes. I can live with that. I may even sit still for it.",
+   "ref": "talk_elders.CHOICES.faogoli_phone.opts.0.2.1.1",
+   "who": "happy",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ha! I pause longer than any battery. Ask Pendeta Lase, he's timed my prayers.",
+   "ref": "talk_elders.CHOICES.faogoli_phone.opts.1.2.0.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "...That one stings, because it's true.",
+   "ref": "talk_elders.CHOICES.faogoli_phone.opts.2.2.0.1",
+   "who": "sad",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Then he listens first and records after. I'll tell him it was my idea.",
+   "ref": "talk_elders.CHOICES.faogoli_phone.opts.2.2.1.1",
+   "who": "determined",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The resort man offered Nando a job: 'cultural host', for the tourists. What do I tell my grandson?",
+   "ref": "talk_elders.CHOICES.faogoli_nando.line",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The stories travel with him.",
+   "ref": "talk_elders.CHOICES.faogoli_nando.opts.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The real host is you, and not hiring.",
+   "ref": "talk_elders.CHOICES.faogoli_nando.opts.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "I left home too. That's how I came back.",
+   "ref": "talk_elders.CHOICES.faogoli_nando.opts.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Tell him the stories travel with him, wherever he works.",
+   "ref": "talk_elders.CHOICES.faogoli_nando.opts.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Tell him the real cultural host is you, and you're not hiring.",
+   "ref": "talk_elders.CHOICES.faogoli_nando.opts.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "I left home too. Maybe that's how I found my way back.",
+   "ref": "talk_elders.CHOICES.faogoli_nando.opts.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Travel. A story that travels comes home in new clothes.",
+   "ref": "talk_elders.CHOICES.faogoli_nando.opts.0.2.0.1",
+   "who": "thinking",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Yes. I'll tell him that. Then I'll tell him to come home for dinner.",
+   "ref": "talk_elders.CHOICES.faogoli_nando.opts.0.2.1.1",
+   "who": "happy",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ha! Not hiring. The pay is gowi nifufu and the hours are forever.",
+   "ref": "talk_elders.CHOICES.faogoli_nando.opts.1.2.0.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "...You found your way back because someone died.",
+   "ref": "talk_elders.CHOICES.faogoli_nando.opts.2.2.0.1",
+   "who": "thinking",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Forgive me. That was true and unkind. Old men say both at once.",
+   "ref": "talk_elders.CHOICES.faogoli_nando.opts.2.2.1.1",
+   "who": "sad",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Good answer. I'll steal it and say it's mine.",
+   "ref": "talk_elders.CHOICES.faogoli_nando.opts.2.2.2.1",
+   "who": "proud",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Anyone who comes home after many years may carry a stone. You came home. Will you carry one at Hari Ulayang?",
+   "ref": "talk_elders.CHOICES.faogoli_stone.line",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Yes, if you'll be the one to remind me.",
+   "ref": "talk_elders.CHOICES.faogoli_stone.opts.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Only if I can use Grandpa's lever.",
+   "ref": "talk_elders.CHOICES.faogoli_stone.opts.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Not yet. I don't know what to promise.",
+   "ref": "talk_elders.CHOICES.faogoli_stone.opts.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Yes. If you'll be the one who reminds me.",
+   "ref": "talk_elders.CHOICES.faogoli_stone.opts.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Only if I can borrow Grandpa's coconut-trunk lever.",
+   "ref": "talk_elders.CHOICES.faogoli_stone.opts.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Not yet. I don't know what I'd promise, and I won't fake it.",
+   "ref": "talk_elders.CHOICES.faogoli_stone.opts.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "'And who will remind you?' I'll ask it, and then I'll answer it myself. Loudly.",
+   "ref": "talk_elders.CHOICES.faogoli_stone.opts.0.2.0.1",
+   "who": "proud",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "It's still behind the Balai Desa. Nobody dared burn it.",
+   "ref": "talk_elders.CHOICES.faogoli_stone.opts.1.2.0.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Bring a smaller stone. And a smaller ego. He never managed either.",
+   "ref": "talk_elders.CHOICES.faogoli_stone.opts.1.2.1.1",
+   "who": "happy",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Good. A stone carried is lighter than a stone promised.",
+   "ref": "talk_elders.CHOICES.faogoli_stone.opts.2.2.0.1",
+   "who": "thinking",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Most of them don't wait. You waited. That is already half a promise.",
+   "ref": "talk_elders.CHOICES.faogoli_stone.opts.2.2.1.1",
+   "who": "happy",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "In my day the fish in this river were as long as this porch. Ina says I exaggerate. Who's right?",
+   "ref": "talk_elders.CHOICES.yasokhi_fish.line",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Fish were bigger then. Everything was.",
+   "ref": "talk_elders.CHOICES.yasokhi_fish.opts.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Maybe the porch was smaller then.",
+   "ref": "talk_elders.CHOICES.yasokhi_fish.opts.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "talk_elders.CHOICES.yasokhi_fish.opts.1.1"
+   ]
+  },
+  {
+   "en": "Ina's right. She's always right.",
+   "ref": "talk_elders.CHOICES.yasokhi_fish.opts.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Fish were bigger then, Ama. Everything was.",
+   "ref": "talk_elders.CHOICES.yasokhi_fish.opts.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ina's right, Ama. Fifty years, she's always right.",
+   "ref": "talk_elders.CHOICES.yasokhi_fish.opts.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "You hear that, Ina? An educated person from Jakarta agrees with me.",
+   "ref": "talk_elders.CHOICES.yasokhi_fish.opts.0.2.0.1",
+   "who": "proud",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ha! I built this porch! It's exactly as long as it... Ina, don't laugh.",
+   "ref": "talk_elders.CHOICES.yasokhi_fish.opts.1.2.0.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Traitor! On my own porch!",
+   "ref": "talk_elders.CHOICES.yasokhi_fish.opts.2.2.0.1",
+   "who": "shocked",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "...Fine. She's never been wrong. I check every year.",
+   "ref": "talk_elders.CHOICES.yasokhi_fish.opts.2.2.1.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ferry wanted to sell the river field. You came here to sell too. Tell me straight: was I wrong to say no?",
+   "ref": "talk_elders.CHOICES.yasokhi_wrong.line",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Not wrong to love it. Just louder.",
+   "ref": "talk_elders.CHOICES.yasokhi_wrong.opts.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "You're wrong about plastic roofs.",
+   "ref": "talk_elders.CHOICES.yasokhi_wrong.opts.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Nobody shouted me into staying.",
+   "ref": "talk_elders.CHOICES.yasokhi_wrong.opts.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Not wrong to love the field. Maybe wrong to love it louder than him.",
+   "ref": "talk_elders.CHOICES.yasokhi_wrong.opts.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "You're wrong about plastic roofs. The field, I don't know.",
+   "ref": "talk_elders.CHOICES.yasokhi_wrong.opts.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "I changed my mind myself. Nobody shouted me into it.",
+   "ref": "talk_elders.CHOICES.yasokhi_wrong.opts.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Louder than him. Ina said the same thing, in one word.",
+   "ref": "talk_elders.CHOICES.yasokhi_wrong.opts.0.2.0.1",
+   "who": "sad",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The word was 'Elias'.",
+   "ref": "talk_elders.CHOICES.yasokhi_wrong.opts.0.2.1.1",
+   "who": "thinking",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Plastic! I'm never wrong about plastic. ...The field I'll think about.",
+   "ref": "talk_elders.CHOICES.yasokhi_wrong.opts.1.2.0.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Nobody shouted. Hm.",
+   "ref": "talk_elders.CHOICES.yasokhi_wrong.opts.2.2.0.1",
+   "who": "thinking",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "I shouted. In my day a father shouted and the son stayed. Ferry is not in my day.",
+   "ref": "talk_elders.CHOICES.yasokhi_wrong.opts.2.2.1.1",
+   "who": "sad",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ferry's home. Under my bed there's a kite-string tin: a letter to him every month, three years, never posted. What do I do?",
+   "ref": "talk_elders.CHOICES.yasokhi_tin.line",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Give him the tin. Let him read slowly.",
+   "ref": "talk_elders.CHOICES.yasokhi_tin.opts.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Post them. Pak Ndruru loves a challenge.",
+   "ref": "talk_elders.CHOICES.yasokhi_tin.opts.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Read him one. Out loud. Yourself.",
+   "ref": "talk_elders.CHOICES.yasokhi_tin.opts.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Give him the tin. Let him read them slowly, in his own time.",
+   "ref": "talk_elders.CHOICES.yasokhi_tin.opts.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Post them now. Pak Ndruru loves a challenge.",
+   "ref": "talk_elders.CHOICES.yasokhi_tin.opts.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Read him one yourself. Out loud, at the table.",
+   "ref": "talk_elders.CHOICES.yasokhi_tin.opts.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Slowly. He reads like me, with his finger.",
+   "ref": "talk_elders.CHOICES.yasokhi_tin.opts.0.2.0.1",
+   "who": "thinking",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Thirty-six letters. That's a lot of finger.",
+   "ref": "talk_elders.CHOICES.yasokhi_tin.opts.0.2.1.1",
+   "who": "sad",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Thirty-six letters to a man at my own table. Ndruru would deliver them to Ina.",
+   "ref": "talk_elders.CHOICES.yasokhi_tin.opts.1.2.0.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Out loud. With my voice. In front of Ina.",
+   "ref": "talk_elders.CHOICES.yasokhi_tin.opts.2.2.0.1",
+   "who": "nervous",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "...In my day a man didn't. Fine. My day is over. I'm in his now.",
+   "ref": "talk_elders.CHOICES.yasokhi_tin.opts.2.2.1.1",
+   "who": "determined",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Halimah wants me in a life vest. Vests are for tourists. You agree, farmer?",
+   "ref": "talk_elders.CHOICES.dodo_vest.line",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Wear it. Dodo copies everything you do.",
+   "ref": "talk_elders.CHOICES.dodo_vest.opts.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Tourists float. You should too.",
+   "ref": "talk_elders.CHOICES.dodo_vest.opts.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Can you actually swim, Ama?",
+   "ref": "talk_elders.CHOICES.dodo_vest.opts.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Wear it for Halimah. And for Dodo, who copies everything you do.",
+   "ref": "talk_elders.CHOICES.dodo_vest.opts.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Tourists float, Ama. Fishermen should too.",
+   "ref": "talk_elders.CHOICES.dodo_vest.opts.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Honest question: can you actually swim, Ama?",
+   "ref": "talk_elders.CHOICES.dodo_vest.opts.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "...He does copy me. If I go bare, he goes bare. Hm.",
+   "ref": "talk_elders.CHOICES.dodo_vest.opts.0.2.0.1",
+   "who": "thinking",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Orange is a terrible colour. Fine.",
+   "ref": "talk_elders.CHOICES.dodo_vest.opts.0.2.1.1",
+   "who": "sad",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Tourists float because of the buffet. ...That was funny. Still no.",
+   "ref": "talk_elders.CHOICES.dodo_vest.opts.1.2.0.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "What kind of question is that for a fisherman?",
+   "ref": "talk_elders.CHOICES.dodo_vest.opts.2.2.0.1",
+   "who": "shocked",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "...Next question. There is no next question. Good day.",
+   "ref": "talk_elders.CHOICES.dodo_vest.opts.2.2.1.1",
+   "who": "nervous",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Dodo asked me what a caddie is. The resort man's people say there'll be jobs. So. What is a caddie?",
+   "ref": "talk_elders.CHOICES.dodo_caddie.line",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Someone who carries others' bags.",
+   "ref": "talk_elders.CHOICES.dodo_caddie.opts.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A deckhand for tiny white balls.",
+   "ref": "talk_elders.CHOICES.dodo_caddie.opts.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Jobs are real. So is the beach.",
+   "ref": "talk_elders.CHOICES.dodo_caddie.opts.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Someone who carries other people's bags. Ask him what he'd rather carry.",
+   "ref": "talk_elders.CHOICES.dodo_caddie.opts.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A deckhand, but the fish are tiny white balls.",
+   "ref": "talk_elders.CHOICES.dodo_caddie.opts.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Jobs are real. So is the beach. Ask the whole harbour, not just me.",
+   "ref": "talk_elders.CHOICES.dodo_caddie.opts.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "What he'd rather carry. Hm. I'll ask him tonight, on the jetty.",
+   "ref": "talk_elders.CHOICES.dodo_caddie.opts.0.2.0.1",
+   "who": "thinking",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Tiny white balls. That you can't eat. Dodo is telling the whole jetty.",
+   "ref": "talk_elders.CHOICES.dodo_caddie.opts.1.2.0.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The whole harbour. Forty men, forty opinions, three of them about golf.",
+   "ref": "talk_elders.CHOICES.dodo_caddie.opts.2.2.0.1",
+   "who": "thinking",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pak Imam will like you.",
+   "ref": "talk_elders.CHOICES.dodo_caddie.opts.2.2.1.1",
+   "who": "happy",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Dodo wants to crew with Yuni's brother Dani on the Sibolga run. One season. He's twelve. Say something.",
+   "ref": "talk_elders.CHOICES.dodo_sibolga.line",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "One season, and he calls every Friday.",
+   "ref": "talk_elders.CHOICES.dodo_sibolga.opts.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Only if Aisyah goes. She'd run it.",
+   "ref": "talk_elders.CHOICES.dodo_sibolga.opts.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "I'd be scared too. Tell him that.",
+   "ref": "talk_elders.CHOICES.dodo_sibolga.opts.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "One season, and he calls you every Friday after Jumat.",
+   "ref": "talk_elders.CHOICES.dodo_sibolga.opts.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Only if Aisyah goes too. She'd run the boat in a week.",
+   "ref": "talk_elders.CHOICES.dodo_sibolga.opts.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "I'd be scared too. Tell him that, not just 'no'.",
+   "ref": "talk_elders.CHOICES.dodo_sibolga.opts.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "After Jumat. I'll be at the mosque. He can't lie to me there.",
+   "ref": "talk_elders.CHOICES.dodo_sibolga.opts.0.2.0.1",
+   "who": "thinking",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Aisyah is four. She would run the boat. Into Sibolga market.",
+   "ref": "talk_elders.CHOICES.dodo_sibolga.opts.1.2.0.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A father says no. A father doesn't say scared.",
+   "ref": "talk_elders.CHOICES.dodo_sibolga.opts.2.2.0.1",
+   "who": "sad",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "...My father never said it to me. I might have listened. Hm.",
+   "ref": "talk_elders.CHOICES.dodo_sibolga.opts.2.2.1.1",
+   "who": "thinking",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pak Halawa! You held the bus fifteen minutes for my wife again.",
+   "ref": "talk_elders.BANTER.yasokhi_halawa_seat.lines.0.2",
+   "who": "yasokhi",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ina Yasokhi is a scheduled stop, Ama. The timetable says 'when Ina is ready'.",
+   "ref": "talk_elders.BANTER.yasokhi_halawa_seat.lines.1.2",
+   "who": "halawa",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "In my day a bus left when the driver said so. It left without me twice.",
+   "ref": "talk_elders.BANTER.yasokhi_halawa_seat.lines.2.2",
+   "who": "yasokhi",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "In your day you weren't married to the front seat.",
+   "ref": "talk_elders.BANTER.yasokhi_halawa_seat.lines.3.2",
+   "who": "halawa",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Fifty years in the second seat. It's the best seat. You can see her.",
+   "ref": "talk_elders.BANTER.yasokhi_halawa_seat.lines.4.2",
+   "who": "yasokhi",
+   "mood": "proud",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pak Ndruru. Any letters for our house?",
+   "ref": "talk_elders.BANTER.yasokhi_ndruru_post.lines.0.2",
+   "who": "yasokhi",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Letters? No. No envelopes. Certainly nothing from Batam with no name on it.",
+   "ref": "talk_elders.BANTER.yasokhi_ndruru_post.lines.1.2",
+   "who": "ndruru",
+   "mood": "nervous",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "I didn't say Batam.",
+   "ref": "talk_elders.BANTER.yasokhi_ndruru_post.lines.2.2",
+   "who": "yasokhi",
+   "mood": "confused",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Nobody said Batam. Batam is just a word. I say words, as a postman. Good day, Ama!",
+   "ref": "talk_elders.BANTER.yasokhi_ndruru_post.lines.3.2",
+   "who": "ndruru",
+   "mood": "shocked",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ina! The postman's keeping secrets again. Make him tea. He'll tell you by the second cup.",
+   "ref": "talk_elders.BANTER.yasokhi_ndruru_post.lines.4.2",
+   "who": "yasokhi",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "dr. Rina! My granddaughter says my heart goes boom, boom, then a long story. She learned that from you.",
+   "ref": "talk_elders.BANTER.yasokhi_rina_pulse.lines.0.2",
+   "who": "yasokhi",
+   "mood": "proud",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "She learned to listen from me. The long story she learned from you, Ama.",
+   "ref": "talk_elders.BANTER.yasokhi_rina_pulse.lines.1.2",
+   "who": "rina",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "In my day doctors didn't make jokes.",
+   "ref": "talk_elders.BANTER.yasokhi_rina_pulse.lines.2.2",
+   "who": "yasokhi",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "In your day doctors didn't have Lina for an assistant. She billed me five hundred coins for a check-up.",
+   "ref": "talk_elders.BANTER.yasokhi_rina_pulse.lines.3.2",
+   "who": "rina",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Five hundred! She'll be a fine doctor. Or a fine Koh Hendra.",
+   "ref": "talk_elders.BANTER.yasokhi_rina_pulse.lines.4.2",
+   "who": "yasokhi",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Kak Yuni. Your brother Dani. Is he careful on the Sibolga boat? Dodo watches him like a film.",
+   "ref": "talk_elders.BANTER.dodo_yuni_dani.lines.0.2",
+   "who": "dodo",
+   "mood": "nervous",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Dani? He checks the bilge pump four times a night. He sleeps in his life vest.",
+   "ref": "talk_elders.BANTER.dodo_yuni_dani.lines.1.2",
+   "who": "yuni",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "In his vest. To sleep. Hm.",
+   "ref": "talk_elders.BANTER.dodo_yuni_dani.lines.2.2",
+   "who": "dodo",
+   "mood": "shocked",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Why, Ama? Do you wear yours?",
+   "ref": "talk_elders.BANTER.dodo_yuni_dani.lines.3.2",
+   "who": "yuni",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "...Tell Dani he's a good example. Tell him louder when my son is near.",
+   "ref": "talk_elders.BANTER.dodo_yuni_dani.lines.4.2",
+   "who": "dodo",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ama Yasokhi. Lina tells me your stone in 1968 was twice the size of anyone's.",
+   "ref": "talk_elders.BANTER.faogoli_yasokhi_stone.lines.0.2",
+   "who": "faogoli",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "It was. Ask anyone who was there.",
+   "ref": "talk_elders.BANTER.faogoli_yasokhi_stone.lines.1.2",
+   "who": "yasokhi",
+   "mood": "proud",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "I was there. I keep the stories, remember. It was a normal stone. A nice one.",
+   "ref": "talk_elders.BANTER.faogoli_yasokhi_stone.lines.2.2",
+   "who": "faogoli",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "In my day a normal stone was twice the size of today's.",
+   "ref": "talk_elders.BANTER.faogoli_yasokhi_stone.lines.3.2",
+   "who": "yasokhi",
+   "mood": "determined",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Fine. At Hari Ulayang I'll tell it your way. Facing you with my deaf ear.",
+   "ref": "talk_elders.BANTER.faogoli_yasokhi_stone.lines.4.2",
+   "who": "faogoli",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pak Darto. Three young ones carry at Hari Ulayang. There is room for a fourth stone.",
+   "ref": "talk_elders.BANTER.faogoli_darto_notyet.lines.0.2",
+   "who": "faogoli",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Not yet, Ama. Steady, steady. A man should know his promise first.",
+   "ref": "talk_elders.BANTER.faogoli_darto_notyet.lines.1.2",
+   "who": "darto",
+   "mood": "nervous",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "You've said 'not yet' every year since you came home from Sabah.",
+   "ref": "talk_elders.BANTER.faogoli_darto_notyet.lines.2.2",
+   "who": "faogoli",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Then I'm very consistent, lah. That's nearly a promise.",
+   "ref": "talk_elders.BANTER.faogoli_darto_notyet.lines.3.2",
+   "who": "darto",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Nearly. I'll keep the stone warm for you. It has nothing else to do.",
+   "ref": "talk_elders.BANTER.faogoli_darto_notyet.lines.4.2",
+   "who": "faogoli",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Koh Hendra. You have counted that change three times.",
+   "ref": "talk_elders.BANTER.faogoli_hendra_count.lines.0.2",
+   "who": "faogoli",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Twice, Ama. The third was a review. Very different process.",
+   "ref": "talk_elders.BANTER.faogoli_hendra_count.lines.1.2",
+   "who": "hendra",
+   "mood": "nervous",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "I tell a story twice, slower each time someone is watching. You do the same with coins.",
+   "ref": "talk_elders.BANTER.faogoli_hendra_count.lines.2.2",
+   "who": "faogoli",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Then we're in the same business. Keeping what nobody else bothers to keep.",
+   "ref": "talk_elders.BANTER.faogoli_hendra_count.lines.3.2",
+   "who": "hendra",
+   "mood": "proud",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Yes. But my stories don't come with a receipt.",
+   "ref": "talk_elders.BANTER.faogoli_hendra_count.lines.4.2",
+   "who": "faogoli",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Haiya. That's why I'm rich and you're wise.",
+   "ref": "talk_elders.BANTER.faogoli_hendra_count.lines.5.2",
+   "who": "hendra",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Bu Guru. My son says he can spell four words now.",
+   "ref": "talk_elders.BANTER.dodo_ernita_knots.lines.0.2",
+   "who": "dodo",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Four! And he ties twelve knots. Who can tell me which he practises more?",
+   "ref": "talk_elders.BANTER.dodo_ernita_knots.lines.1.2",
+   "who": "ernita",
+   "mood": "proud",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The knots. That's Pak Imam's fault. Knots catch fish.",
+   "ref": "talk_elders.BANTER.dodo_ernita_knots.lines.2.2",
+   "who": "dodo",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Words catch better jobs, Ama. Five words by Pekan Talewu.",
+   "ref": "talk_elders.BANTER.dodo_ernita_knots.lines.3.2",
+   "who": "ernita",
+   "mood": "determined",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Five. Hm. Can one of them be 'fish'?",
+   "ref": "talk_elders.BANTER.dodo_ernita_knots.lines.4.2",
+   "who": "dodo",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Böi! He already spells 'fish'. That's one of the four.",
+   "ref": "talk_elders.BANTER.dodo_ernita_knots.lines.5.2",
+   "who": "ernita",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ina Mawar. You sold my snapper for twice what you paid me.",
+   "ref": "talk_elders.BANTER.dodo_mawar_price.lines.0.2",
+   "who": "dodo",
+   "mood": "determined",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hadia duria, Ama Dodo? Yes. I added the talking. Talking is expensive.",
+   "ref": "talk_elders.BANTER.dodo_mawar_price.lines.1.2",
+   "who": "mawar",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "I caught it. In the dark. At four in the morning.",
+   "ref": "talk_elders.BANTER.dodo_mawar_price.lines.2.2",
+   "who": "dodo",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "And I described it. In the light. At nine. With feeling, sayang.",
+   "ref": "talk_elders.BANTER.dodo_mawar_price.lines.3.2",
+   "who": "mawar",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The sea decides the catch. Ina Mawar decides the price. I just row.",
+   "ref": "talk_elders.BANTER.dodo_mawar_price.lines.4.2",
+   "who": "dodo",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  }
+ ]
+}

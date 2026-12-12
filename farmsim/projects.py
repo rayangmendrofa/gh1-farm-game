@@ -6,6 +6,8 @@ at every step, and the last pages of Grandpa's notebook ask for a share of it.
 """
 from __future__ import annotations
 
+from .i18n import localize
+
 # id: title, patrons (villager ids), stages: (coins, level, title, one line about it, (patron, what they say when it's done))
 PROJECTS = {
     "well": ("The village well", ("sari", "darto", "faogoli"), (
@@ -58,6 +60,7 @@ PROJECTS = {
         (500000, 10, "Tar all the way to Gawalo", "Thirty-four smooth kilometres to the city, the airport and Nenek's gate.",
          ("halawa", "Tar all the way to Gawalo! Thirty years of potholes and now the bus purrs. Your Nenek is an hour away.")))),
 }
+PROJECTS = localize("projects.PROJECTS", PROJECTS)
 PROJECT_PTS = 3                  # friendship points for each patron when a stage is funded (one heart); the last stage, twice
 PROJECT_XP_K = 0.25              # xp per coin spent: building the village is how the farm grows, too
 HARBOUR_FISH_K = (1.0, 1.1, 1.25, 1.5)   # the fish price by harbour stages done: the slipway, the ice house, the breakwater

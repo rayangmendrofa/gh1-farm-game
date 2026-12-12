@@ -1,0 +1,1322 @@
+{
+ "_meta": {
+  "chunk": "C2",
+  "lang": "en",
+  "source_rev": "1c03b37"
+ },
+ "entries": [
+  {
+   "en": "Hold it high",
+   "ref": "cuts_market_road.CUTS.zebua_h4.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hm. Mendrofa. You walk loud. Good. She likes to know who's coming.",
+   "ref": "cuts_market_road.CUTS.zebua_h4.script.9.3",
+   "who": "zebua",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Yours was the only light on in Molaö. Is everything all right?",
+   "ref": "cuts_market_road.CUTS.zebua_h4.script.10.3",
+   "who": "me",
+   "mood": "nervous",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "First calf, and she picked midnight. Ita's asleep on her books. Let her sleep. Here. Hold this. Don't talk.",
+   "ref": "cuts_market_road.CUTS.zebua_h4.script.11.3",
+   "who": "zebua",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Higher. Low, she only sees your feet. Hold it high. Like he did.",
+   "ref": "cuts_market_road.CUTS.zebua_h4.script.20.3",
+   "who": "zebua",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Like Grandpa? The night Ita was born?",
+   "ref": "cuts_market_road.CUTS.zebua_h4.script.22.3",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "An hour, over Marta, in the rain. Arms shaking. I've heard about it for eighteen years. Hm. I was chasing a pig.",
+   "ref": "cuts_market_road.CUTS.zebua_h4.script.23.3",
+   "who": "zebua",
+   "mood": "sad",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "There. Front feet. Nose. Good girl. Come on. Come on.",
+   "ref": "cuts_market_road.CUTS.zebua_h4.script.27.3",
+   "who": "zebua",
+   "mood": "determined",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hm. ...Hm. Standing already. Wobbling. Your arms shaking, Mendrofa?",
+   "ref": "cuts_market_road.CUTS.zebua_h4.script.34.3",
+   "who": "zebua",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Like anything, Pak.",
+   "ref": "cuts_market_road.CUTS.zebua_h4.script.36.3",
+   "who": "me",
+   "mood": "wipe_sweat",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Good. That's how you know you held it.",
+   "ref": "cuts_market_road.CUTS.zebua_h4.script.37.3",
+   "who": "zebua",
+   "mood": "proud",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Bapak! She calved WITHOUT me? I had the gloves out! I had page 214 open!",
+   "ref": "cuts_market_road.CUTS.zebua_h4.script.44.3",
+   "who": "ita",
+   "mood": "shocked",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "You were asleep on page 214. Hm. Somebody always misses one. Tonight it wasn't me.",
+   "ref": "cuts_market_road.CUTS.zebua_h4.script.45.3",
+   "who": "zebua",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Move, both of you. Pulse first. And lift that lantern, farmer. Higher. I can't see a thing.",
+   "ref": "cuts_market_road.CUTS.zebua_h4.script.49.3",
+   "who": "ita",
+   "mood": "determined",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Nine piglets",
+   "ref": "cuts_market_road.CUTS.zebua_h7.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "...seven, eight, nine. Nine piglets. Friday prices, with Ina Mawar talking the buyer up. Hm.",
+   "ref": "cuts_market_road.CUTS.zebua_h7.script.8.3",
+   "who": "zebua",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Nine is one term in Medan. Books, or the boarding house. Not both.",
+   "ref": "cuts_market_road.CUTS.zebua_h7.script.9.3",
+   "who": "zebua",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Again. One, two, three, four, five, six, seven, eight... nine. Hm. Still nine.",
+   "ref": "cuts_market_road.CUTS.zebua_h7.script.10.3",
+   "who": "zebua",
+   "mood": "determined",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Were you hoping for ten?",
+   "ref": "cuts_market_road.CUTS.zebua_h7.script.11.3",
+   "who": "me",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pigs hide, sometimes. Never when you need them to.",
+   "ref": "cuts_market_road.CUTS.zebua_h7.script.12.3",
+   "who": "zebua",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Marta wrote her name on it. I-T-A. Three letters. Those I can read from across the yard.",
+   "ref": "cuts_market_road.CUTS.zebua_h7.script.18.3",
+   "who": "zebua",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hm. One of the pigs must have dropped a coin. Very clever pig.",
+   "ref": "cuts_market_road.CUTS.zebua_h7.script.32.3",
+   "who": "zebua",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Very clever pig, Pak.",
+   "ref": "cuts_market_road.CUTS.zebua_h7.script.33.3",
+   "who": "me",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Don't tell Ita. She'll want to know which pig. Then she'll want to examine it.",
+   "ref": "cuts_market_road.CUTS.zebua_h7.script.35.3",
+   "who": "zebua",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "It's getting dark. I sing to them now. Off key. You can go home, or you can be off key with us.",
+   "ref": "cuts_market_road.CUTS.zebua_h7.script.37.3",
+   "who": "zebua",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The paler bead",
+   "ref": "cuts_market_road.CUTS.hendra_h4.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Welcome, welcome! One packet of kangkung. I know. He bought one packet a week for thirty years. Never two.",
+   "ref": "cuts_market_road.CUTS.hendra_h4.script.12.3",
+   "who": "hendra",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "I told him once: buy ten, save the walk. He said, 'Then I'd save the walk.' Very interesting man. Terrible customer.",
+   "ref": "cuts_market_road.CUTS.hendra_h4.script.13.3",
+   "who": "hendra",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Seven. And again: seven. I count twice. Your change. Exact.",
+   "ref": "cuts_market_road.CUTS.hendra_h4.script.27.3",
+   "who": "hendra",
+   "mood": "determined",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Koh... this is too much. A lot too much.",
+   "ref": "cuts_market_road.CUTS.hendra_h4.script.30.3",
+   "who": "me",
+   "mood": "confused",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Impossible. I count twice. Ask anyone in Molaö.",
+   "ref": "cuts_market_road.CUTS.hendra_h4.script.31.3",
+   "who": "hendra",
+   "mood": "proud",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "...He gave it back too. Every week. Thirty years.",
+   "ref": "cuts_market_road.CUTS.hendra_h4.script.41.3",
+   "who": "hendra",
+   "mood": "sad",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Too much change, so he'd stay to give it back. Then we'd argue whose mistake it was. Best ten minutes of my week.",
+   "ref": "cuts_market_road.CUTS.hendra_h4.script.43.3",
+   "who": "hendra",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Akong's abacus. Off the 1958 cart. One bead is a replacement. Nobody knows which. Not even me.",
+   "ref": "cuts_market_road.CUTS.hendra_h4.script.44.3",
+   "who": "hendra",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Third rod, second bead. It's paler. And a bit square.",
+   "ref": "cuts_market_road.CUTS.hendra_h4.script.46.3",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "...A chopstick. I was nine. Broke one, carved one, put it back. Akong counted on it every day for twenty years and never said a word.",
+   "ref": "cuts_market_road.CUTS.hendra_h4.script.49.3",
+   "who": "hendra",
+   "mood": "nervous",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A man who counts twice sees everything. Saying nothing, that's the expensive part.",
+   "ref": "cuts_market_road.CUTS.hendra_h4.script.50.3",
+   "who": "hendra",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "So. Nobody knows which. Not even me. Not even you. Here, your change. Too much. Come back next week and complain.",
+   "ref": "cuts_market_road.CUTS.hendra_h4.script.52.3",
+   "who": "hendra",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Children, kerosene, rain",
+   "ref": "cuts_market_road.CUTS.hendra_h7.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Till once... till twice. Ninety-nine thousand nine hundred. A beautiful number. Pull the shutter, partner-in-waiting.",
+   "ref": "cuts_market_road.CUTS.hendra_h7.script.8.3",
+   "who": "hendra",
+   "mood": "determined",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Koh! Sorry, Koh. Mama says two kilos of rice and a bottle of kerosene. And sorry it's late.",
+   "ref": "cuts_market_road.CUTS.hendra_h7.script.23.3",
+   "who": "dodo_kid",
+   "mood": "nervous",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "That's... all of it. No boats for four days. Papa says the sea decides. The sea's being very slow.",
+   "ref": "cuts_market_road.CUTS.hendra_h7.script.29.3",
+   "who": "dodo_kid",
+   "mood": "nervous",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Rice, two kilos. Kerosene, one. That comes to... exact. Exactly exact. I counted twice.",
+   "ref": "cuts_market_road.CUTS.hendra_h7.script.37.3",
+   "who": "hendra",
+   "mood": "proud",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Siap, Kapten! I mean, Koh. Thank you, Koh!",
+   "ref": "cuts_market_road.CUTS.hendra_h7.script.40.3",
+   "who": "dodo_kid",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Kapten. Very interesting. Tell your Papa, when the sea decides, I want the first fish. Friends' price. Almost.",
+   "ref": "cuts_market_road.CUTS.hendra_h7.script.41.3",
+   "who": "hendra",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Koh. Aren't you going to write it down?",
+   "ref": "cuts_market_road.CUTS.hendra_h7.script.51.3",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Write what? A boy bought rice and paid exact. Very boring entry.",
+   "ref": "cuts_market_road.CUTS.hendra_h7.script.52.3",
+   "who": "hendra",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Akong sold needles to this whole coast on credit. Never once wrote a name down wrong. Some names he never wrote down at all.",
+   "ref": "cuts_market_road.CUTS.hendra_h7.script.55.3",
+   "who": "hendra",
+   "mood": "sad",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Closed means closed, partner. Except for children, kerosene and rain. Now say it: what did you see?",
+   "ref": "cuts_market_road.CUTS.hendra_h7.script.56.3",
+   "who": "hendra",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A boy paid exact.",
+   "ref": "cuts_market_road.CUTS.hendra_h7.script.57.3",
+   "who": "me",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Good. Very good. Write it down.",
+   "ref": "cuts_market_road.CUTS.hendra_h7.script.58.3",
+   "who": "hendra",
+   "mood": "proud",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ten for twenty-five",
+   "ref": "cuts_market_road.CUTS.mawar_h4.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hadia duria? Don't answer. Monday, Pasar Senin, and you're working my front today. Ten eggs. Sell them.",
+   "ref": "cuts_market_road.CUTS.mawar_h4.script.7.3",
+   "who": "mawar",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ten for twenty-five. Shout it over the tarps, so the Talewu women hear you before they reach Koh Hendra.",
+   "ref": "cuts_market_road.CUTS.mawar_h4.script.8.3",
+   "who": "mawar",
+   "mood": "proud",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Eggs... ten for twenty-five?",
+   "ref": "cuts_market_road.CUTS.mawar_h4.script.11.3",
+   "who": "me",
+   "mood": "nervous",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Sayang. The eggs heard you. Only the eggs.",
+   "ref": "cuts_market_road.CUTS.mawar_h4.script.15.3",
+   "who": "mawar",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "From the belly. Like calling a goat off the road. Watch my mouth, not my hands.",
+   "ref": "cuts_market_road.CUTS.mawar_h4.script.21.3",
+   "who": "mawar",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "EGGS! Mendrofa eggs, ten for twenty-five! Chili up, greens steady, and the farmer: rising!",
+   "ref": "cuts_market_road.CUTS.mawar_h4.script.23.3",
+   "who": "mawar",
+   "mood": "proud",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Three. That's hello from Pak Halawa, at the terminal. Every Monday. Your turn.",
+   "ref": "cuts_market_road.CUTS.mawar_h4.script.33.3",
+   "who": "mawar",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "EGGS! TEN FOR TWENTY-FIVE! MENDROFA EGGS!",
+   "ref": "cuts_market_road.CUTS.mawar_h4.script.36.3",
+   "who": "me",
+   "mood": "determined",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "...One long. That's 'the goat's on the road again'. He thinks you're a goat!",
+   "ref": "cuts_market_road.CUTS.mawar_h4.script.42.3",
+   "who": "mawar",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Last week you were nobody. Now you're a goat. At this market, sayang, that's a promotion.",
+   "ref": "cuts_market_road.CUTS.mawar_h4.script.43.3",
+   "who": "mawar",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Your grandfather never shouted. He stood right here with exact coins in notebook paper, and the market came to him.",
+   "ref": "cuts_market_road.CUTS.mawar_h4.script.45.3",
+   "who": "mawar",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "One boiled egg, for the bus. He bought one every Monday. Today it's on me. Don't get used to it. And you didn't hear it from me.",
+   "ref": "cuts_market_road.CUTS.mawar_h4.script.47.3",
+   "who": "mawar",
+   "mood": "proud",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Six in the tin",
+   "ref": "cuts_market_road.CUTS.mawar_h7_tin.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Greens left, eggs right. No. Eggs left. People read left to right, sayang. Even the ones who can't.",
+   "ref": "cuts_market_road.CUTS.mawar_h7_tin.script.17.3",
+   "who": "mawar",
+   "mood": "thinking",
+   "max": null,
+   "tr": "",
+   "also": [
+    "cuts_market_road.CUTS.mawar_h7.script.17.3"
+   ]
+  },
+  {
+   "en": "You had them the other way this morning.",
+   "ref": "cuts_market_road.CUTS.mawar_h7_tin.script.18.3",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": "",
+   "also": [
+    "cuts_market_road.CUTS.mawar_h7.script.18.3"
+   ]
+  },
+  {
+   "en": "This morning the light came from the sea. Afternoon light is a different customer.",
+   "ref": "cuts_market_road.CUTS.mawar_h7_tin.script.19.3",
+   "who": "mawar",
+   "mood": "laugh",
+   "max": null,
+   "tr": "",
+   "also": [
+    "cuts_market_road.CUTS.mawar_h7.script.19.3"
+   ]
+  },
+  {
+   "en": "Pak N... Ah. Never mind. He's busy. Postmen are always busy.",
+   "ref": "cuts_market_road.CUTS.mawar_h7_tin.script.30.3",
+   "who": "mawar",
+   "mood": "nervous",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "He didn't stop. He always stops.",
+   "ref": "cuts_market_road.CUTS.mawar_h7_tin.script.38.3",
+   "who": "me",
+   "mood": "confused",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Tomatoes don't arrange themselves, sayang. I didn't see anybody.",
+   "ref": "cuts_market_road.CUTS.mawar_h7_tin.script.39.3",
+   "who": "mawar",
+   "mood": "determined",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ina. That's the third time.",
+   "ref": "cuts_market_road.CUTS.mawar_h7_tin.script.49.3",
+   "who": "me",
+   "mood": "laugh",
+   "max": null,
+   "tr": "",
+   "also": [
+    "cuts_market_road.CUTS.mawar_h7.script.50.3"
+   ]
+  },
+  {
+   "en": "Six in the tin. I know the first word. Elisabet. I've looked at it all week, like a price I can't quite make out.",
+   "ref": "cuts_market_road.CUTS.mawar_h7_tin.script.55.3",
+   "who": "mawar",
+   "mood": "sad",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The best onion. Under the tarp, for tomorrow. Don't look at me like that. It's an onion. Onions keep.",
+   "ref": "cuts_market_road.CUTS.mawar_h7_tin.script.59.3",
+   "who": "mawar",
+   "mood": "proud",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Onions keep",
+   "ref": "cuts_market_road.CUTS.mawar_h7.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hm. No onion today.",
+   "ref": "cuts_market_road.CUTS.mawar_h7.script.38.3",
+   "who": "mawar",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pak Ndruru? He didn't stop. He always stops.",
+   "ref": "cuts_market_road.CUTS.mawar_h7.script.39.3",
+   "who": "me",
+   "mood": "confused",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Who? I didn't see anybody. Tomatoes don't arrange themselves, sayang.",
+   "ref": "cuts_market_road.CUTS.mawar_h7.script.40.3",
+   "who": "mawar",
+   "mood": "determined",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "One onion, every afternoon, for a year. You don't count a thing like that, sayang. You just notice when it doesn't come.",
+   "ref": "cuts_market_road.CUTS.mawar_h7.script.55.3",
+   "who": "mawar",
+   "mood": "sad",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The best one. Under the tarp, for tomorrow. Don't look at me like that. It's an onion. Onions keep.",
+   "ref": "cuts_market_road.CUTS.mawar_h7.script.57.3",
+   "who": "mawar",
+   "mood": "proud",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Market rules: you hold back the best for the customer who comes back. ...But you didn't hear it from me.",
+   "ref": "cuts_market_road.CUTS.mawar_h7.script.58.3",
+   "who": "mawar",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The breakfast show",
+   "ref": "cuts_market_road.CUTS.jeremy_h4.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Good mooorning, Molaö! Six o'clock on the south road, and this is the breakfast show for... the hens.",
+   "ref": "cuts_market_road.CUTS.jeremy_h4.script.3.3",
+   "who": "jeremy",
+   "mood": "starstruck",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Co-host! Shh. We're live. My own hens have heard all my material. Pak Zebua's are a fresh audience.",
+   "ref": "cuts_market_road.CUTS.jeremy_h4.script.8.3",
+   "who": "jeremy",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Weather! Sun over Bukit Angin, wind off the sea, and a fifty percent chance of Pak Halawa's dust by seven.",
+   "ref": "cuts_market_road.CUTS.jeremy_h4.script.10.3",
+   "who": "jeremy",
+   "mood": "proud",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Did you see that? Three seconds of nothing and every one of them leaned in. Hens, truck drivers, night nurses. Everybody leans into a gap.",
+   "ref": "cuts_market_road.CUTS.jeremy_h4.script.15.3",
+   "who": "jeremy",
+   "mood": "starstruck",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pak, they're pecking a beetle.",
+   "ref": "cuts_market_road.CUTS.jeremy_h4.script.16.3",
+   "who": "me",
+   "mood": "confused",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Attentively. Now: traffic! Over to our correspondent on the road. Here's the microphone. It's a cup. Talk into the handle.",
+   "ref": "cuts_market_road.CUTS.jeremy_h4.script.17.3",
+   "who": "jeremy",
+   "mood": "determined",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Traffic... one bus, on its way to Talewu. And one goat. On the road. Not moving.",
+   "ref": "cuts_market_road.CUTS.jeremy_h4.script.25.3",
+   "who": "me",
+   "mood": "nervous",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "One long honk! Si Biru confirms it: the goat! Live confirmation from the field! Co-host, you're a natural!",
+   "ref": "cuts_market_road.CUTS.jeremy_h4.script.30.3",
+   "who": "jeremy",
+   "mood": "starstruck",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hm. Pak Jeremi. Six o'clock. My hens lay at seven.",
+   "ref": "cuts_market_road.CUTS.jeremy_h4.script.37.3",
+   "who": "zebua",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Then this morning, Pak, they laid for a professional.",
+   "ref": "cuts_market_road.CUTS.jeremy_h4.script.38.3",
+   "who": "jeremy",
+   "mood": "proud",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hm. Four eggs. They never lay four. For the traffic report. Take them before he reads the weather to them too.",
+   "ref": "cuts_market_road.CUTS.jeremy_h4.script.39.3",
+   "who": "zebua",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "That's the breakfast show. Same time tomorrow, same hens, same gap. Jeremi, off air!",
+   "ref": "cuts_market_road.CUTS.jeremy_h4.script.52.3",
+   "who": "jeremy",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Jeremi, off air",
+   "ref": "cuts_market_road.CUTS.jeremy_h7.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Good evening, Molaö, this is... nobody. Habit. Sit, co-host. The studio's open. The studio is a porch.",
+   "ref": "cuts_market_road.CUTS.jeremy_h7.script.13.3",
+   "who": "jeremy",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "My last night on air I played one record, said my line, and a machine read the time. I haven't played that song since. Not once.",
+   "ref": "cuts_market_road.CUTS.jeremy_h7.script.14.3",
+   "who": "jeremy",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "I thought: with my own hands, maybe it's a different song. Request line's open. One caller. You.",
+   "ref": "cuts_market_road.CUTS.jeremy_h7.script.15.3",
+   "who": "jeremy",
+   "mood": "nervous",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "...I don't know the bridge. Forty years, and I never once listened to the bridge. I was always reading the next advert over it.",
+   "ref": "cuts_market_road.CUTS.jeremy_h7.script.28.3",
+   "who": "jeremy",
+   "mood": "sad",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Take your time. I'm not changing the station.",
+   "ref": "cuts_market_road.CUTS.jeremy_h7.script.30.3",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Dead air, on my own porch! The station manager would be having a heart attack. Good. Let him.",
+   "ref": "cuts_market_road.CUTS.jeremy_h7.script.31.3",
+   "who": "jeremy",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "There. The whole song. First time I ever heard it.",
+   "ref": "cuts_market_road.CUTS.jeremy_h7.script.42.3",
+   "who": "jeremy",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Jeremi, off air.",
+   "ref": "cuts_market_road.CUTS.jeremy_h7.script.44.3",
+   "who": "jeremy",
+   "mood": "proud",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Nobody's reading the time. Nobody's reading the news. Huh.",
+   "ref": "cuts_market_road.CUTS.jeremy_h7.script.49.3",
+   "who": "jeremy",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Jeremi... still here, actually. Stay a minute, co-host. It's a good gap.",
+   "ref": "cuts_market_road.CUTS.jeremy_h7.script.53.3",
+   "who": "jeremy",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "No segments. Just two people on a porch.",
+   "ref": "cuts_market_road.CUTS.jeremy_h7.script.54.3",
+   "who": "me",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Three for hello",
+   "ref": "cuts_market_road.CUTS.halawa_h4.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Lesson stop. I gave you tiit-tiit-tiit at the terminal. You didn't answer. Rude, in a bus town.",
+   "ref": "cuts_market_road.CUTS.halawa_h4.script.8.3",
+   "who": "halawa",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Answer with what? I don't have a horn.",
+   "ref": "cuts_market_road.CUTS.halawa_h4.script.9.3",
+   "who": "me",
+   "mood": "confused",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Two at the bridge, for luck. Three, hello. One long, the goat's out again. That's the whole language.",
+   "ref": "cuts_market_road.CUTS.halawa_h4.script.10.3",
+   "who": "halawa",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Si Biru's just there. Driver's window. Reach in. Three for hello. Touch nothing else. She bites.",
+   "ref": "cuts_market_road.CUTS.halawa_h4.script.11.3",
+   "who": "halawa",
+   "mood": "determined",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Two. Well. We are at the bridge. Lucky, but not what I asked for.",
+   "ref": "cuts_market_road.CUTS.halawa_h4.script.20.3",
+   "who": "halawa",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Okay, so whose goat is it THIS time? I'm not chasing it. I chased the last one!",
+   "ref": "cuts_market_road.CUTS.halawa_h4.script.24.3",
+   "who": "yuni",
+   "mood": "shocked",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "One long. Now Kak Yuni's looking for a goat. That'll keep her busy all afternoon.",
+   "ref": "cuts_market_road.CUTS.halawa_h4.script.25.3",
+   "who": "halawa",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Three. Hello. ...Mofanö ita. You honk like a man from Medan, but you honk.",
+   "ref": "cuts_market_road.CUTS.halawa_h4.script.33.3",
+   "who": "halawa",
+   "mood": "proud",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "There's one more. Here, after the two, one short. Soft. That's Bapak's. He called the stops from the step for ten years.",
+   "ref": "cuts_market_road.CUTS.halawa_h4.script.39.3",
+   "who": "halawa",
+   "mood": "sad",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "This bridge was his favourite. I still tell him when we're on it. You don't need that one.",
+   "ref": "cuts_market_road.CUTS.halawa_h4.script.40.3",
+   "who": "halawa",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Next Monday I'll sit behind you. You do Bapak's. I'll do the hello.",
+   "ref": "cuts_market_road.CUTS.halawa_h4.script.43.3",
+   "who": "me",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hm. Behind Ina Yasokhi. Hello is the job. Don't be late. Mofanö ita.",
+   "ref": "cuts_market_road.CUTS.halawa_h4.script.44.3",
+   "who": "halawa",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Washing isn't holding",
+   "ref": "cuts_market_road.CUTS.halawa_h7_truth.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Behind the ear. Pak Gubernur throws mud behind your ear every time. I know. I'm getting it.",
+   "ref": "cuts_market_road.CUTS.halawa_h7_truth.script.12.3",
+   "who": "halawa",
+   "mood": "thinking",
+   "max": null,
+   "tr": "",
+   "also": [
+    "cuts_market_road.CUTS.halawa_h7.script.12.3"
+   ]
+  },
+  {
+   "en": "Don't mind me. I talk to her. Ina Natal says I talk to the bus more than to her. Not true. The bus answers less.",
+   "ref": "cuts_market_road.CUTS.halawa_h7_truth.script.18.3",
+   "who": "halawa",
+   "mood": "happy",
+   "max": null,
+   "tr": "",
+   "also": [
+    "cuts_market_road.CUTS.halawa_h7.script.18.3"
+   ]
+  },
+  {
+   "en": "Ina Natal. 'Rice is on the table, Stefanus.' She only says Stefanus when the rice is getting cold.",
+   "ref": "cuts_market_road.CUTS.halawa_h7_truth.script.21.3",
+   "who": "halawa",
+   "mood": "thinking",
+   "max": null,
+   "tr": "",
+   "also": [
+    "cuts_market_road.CUTS.halawa_h7.script.21.3"
+   ]
+  },
+  {
+   "en": "One more bucket. The headlamp.",
+   "ref": "cuts_market_road.CUTS.halawa_h7_truth.script.22.3",
+   "who": "halawa",
+   "mood": "determined",
+   "max": null,
+   "tr": "",
+   "also": [
+    "cuts_market_road.CUTS.halawa_h7.script.22.3"
+   ]
+  },
+  {
+   "en": "Here. You carry. Gently. She's older than you and in better shape.",
+   "ref": "cuts_market_road.CUTS.halawa_h7_truth.script.32.3",
+   "who": "halawa",
+   "mood": "happy",
+   "max": null,
+   "tr": "",
+   "also": [
+    "cuts_market_road.CUTS.halawa_h7.script.32.3"
+   ]
+  },
+  {
+   "en": "Now it's 'Ama Natal'. That's worse than Stefanus.",
+   "ref": "cuts_market_road.CUTS.halawa_h7_truth.script.40.3",
+   "who": "halawa",
+   "mood": "nervous",
+   "max": null,
+   "tr": "",
+   "also": [
+    "cuts_market_road.CUTS.halawa_h7.script.40.3"
+   ]
+  },
+  {
+   "en": "You said it straight, once. Let go of the wheel. ...I'm washing it. Washing isn't holding. Is it?",
+   "ref": "cuts_market_road.CUTS.halawa_h7_truth.script.47.3",
+   "who": "halawa",
+   "mood": "sad",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "It's a little bit holding, Pak.",
+   "ref": "cuts_market_road.CUTS.halawa_h7_truth.script.49.3",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hm. A little bit. Then I'll hold it a little less. Starting tomorrow. ...Starting now. The rice.",
+   "ref": "cuts_market_road.CUTS.halawa_h7_truth.script.51.3",
+   "who": "halawa",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Goodnight, Biru. Monday, Gawalo. Don't make me late.",
+   "ref": "cuts_market_road.CUTS.halawa_h7_truth.script.53.3",
+   "who": "halawa",
+   "mood": "happy",
+   "max": null,
+   "tr": "",
+   "also": [
+    "cuts_market_road.CUTS.halawa_h7.script.51.3"
+   ]
+  },
+  {
+   "en": "One more minute",
+   "ref": "cuts_market_road.CUTS.halawa_h7.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ten thousand loops, and every evening this one minute. She's never once been late on purpose. Neither have I.",
+   "ref": "cuts_market_road.CUTS.halawa_h7.script.41.3",
+   "who": "halawa",
+   "mood": "sad",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pak. The rice.",
+   "ref": "cuts_market_road.CUTS.halawa_h7.script.47.3",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "You sound like her. Hm. Good. Somebody on this route should.",
+   "ref": "cuts_market_road.CUTS.halawa_h7.script.50.3",
+   "who": "halawa",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Undeliverable",
+   "ref": "cuts_market_road.CUTS.ndruru_h4.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Gulö, hill, Molaö! One hamper, from Medan. 'Fragile. Food. From Lusi.' Bu Lusi packs like she's feeding a choir.",
+   "ref": "cuts_market_road.CUTS.ndruru_h4.script.10.3",
+   "who": "ndruru",
+   "mood": "determined",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Friday. He's at Ina Mawar's, doing 'research'. Of course he is.",
+   "ref": "cuts_market_road.CUTS.ndruru_h4.script.21.3",
+   "who": "ndruru",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Should we take it back to the post office?",
+   "ref": "cuts_market_road.CUTS.ndruru_h4.script.23.3",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Back? Down the hill? With 'not at home' on it, in my own handwriting?",
+   "ref": "cuts_market_road.CUTS.ndruru_h4.script.24.3",
+   "who": "ndruru",
+   "mood": "shocked",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Worst word in the post, Mendrofa. Undeliverable. Twenty-two years, I've written it twice. I remember both houses.",
+   "ref": "cuts_market_road.CUTS.ndruru_h4.script.25.3",
+   "who": "ndruru",
+   "mood": "sad",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "No. At two o'clock the sun comes round that corner. Bu Lusi's dried fish will cook twice.",
+   "ref": "cuts_market_road.CUTS.ndruru_h4.script.33.3",
+   "who": "ndruru",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "'Delivered by hand. Kept in the shade. If two mangoes are missing: not the post.' Very official.",
+   "ref": "cuts_market_road.CUTS.ndruru_h4.script.47.3",
+   "who": "ndruru",
+   "mood": "proud",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Are two mangoes missing?",
+   "ref": "cuts_market_road.CUTS.ndruru_h4.script.48.3",
+   "who": "me",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Not yet. But Pak Jeremi eats on the walk up, and Bu Lusi counts. I'm protecting the post in advance.",
+   "ref": "cuts_market_road.CUTS.ndruru_h4.script.49.3",
+   "who": "ndruru",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "In 2019 the Gawalo office stamped a box for your grandfather: 'Too heavy for the round. Hold for collection.'",
+   "ref": "cuts_market_road.CUTS.ndruru_h4.script.53.3",
+   "who": "ndruru",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "So I strapped it to my back and rode up the south road on Si Tua. Your farm's brain came home on mine. Every pothole.",
+   "ref": "cuts_market_road.CUTS.ndruru_h4.script.54.3",
+   "who": "ndruru",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Grandpa never told me that.",
+   "ref": "cuts_market_road.CUTS.ndruru_h4.script.55.3",
+   "who": "me",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Of course not. Strictly confidential. ...Tell everyone.",
+   "ref": "cuts_market_road.CUTS.ndruru_h4.script.56.3",
+   "who": "ndruru",
+   "mood": "proud",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Corners first",
+   "ref": "cuts_market_road.CUTS.ndruru_h7.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Mendrofa, farm, Molaö! Don't come closer, you're dripping. ...Fine. Come closer. Drip downwards.",
+   "ref": "cuts_market_road.CUTS.ndruru_h7.script.14.3",
+   "who": "ndruru",
+   "mood": "shocked",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Corners first. Never the middle. The middle is where they write the thing they mean.",
+   "ref": "cuts_market_road.CUTS.ndruru_h7.script.16.3",
+   "who": "ndruru",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Who's it for?",
+   "ref": "cuts_market_road.CUTS.ndruru_h7.script.18.3",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Right now? Me. Until it's dry, it's in my care. The ink is still deciding which way to run.",
+   "ref": "cuts_market_road.CUTS.ndruru_h7.script.19.3",
+   "who": "ndruru",
+   "mood": "determined",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Twenty-two years of this coast's handwriting. You learn whose ink runs. Your Nenek's never does. She presses like she's carving it.",
+   "ref": "cuts_market_road.CUTS.ndruru_h7.script.21.3",
+   "who": "ndruru",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Which is lucky, because it's for you. Mendrofa, farm, Molaö. Delivered by hand. In good order. Mostly.",
+   "ref": "cuts_market_road.CUTS.ndruru_h7.script.23.3",
+   "who": "ndruru",
+   "mood": "proud",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "She asks if I'm eating. And she asks if the postman is eating.",
+   "ref": "cuts_market_road.CUTS.ndruru_h7.script.30.3",
+   "who": "me",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The postman? In ink?",
+   "ref": "cuts_market_road.CUTS.ndruru_h7.script.31.3",
+   "who": "ndruru",
+   "mood": "shocked",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Fifty-two years old, and two women on this island ask if I've eaten. Ga'a Rosmini by phone, your Nenek by post. ...I haven't.",
+   "ref": "cuts_market_road.CUTS.ndruru_h7.script.32.3",
+   "who": "ndruru",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Kopi susu. Postman's wages. Signed for, received in good order.",
+   "ref": "cuts_market_road.CUTS.ndruru_h7.script.47.3",
+   "who": "ndruru",
+   "mood": "starstruck",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Strictly confidential: write back and tell her I ate. She'll ask again next month. I'll eat again next month.",
+   "ref": "cuts_market_road.CUTS.ndruru_h7.script.48.3",
+   "who": "ndruru",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  }
+ ]
+}

@@ -1,0 +1,2241 @@
+{
+ "_meta": {
+  "chunk": "S2",
+  "lang": "fil",
+  "source_rev": "1c03b37"
+ },
+ "entries": [
+  {
+   "en": "The last seed sack",
+   "ref": "story.CHAINS.sari.0.title",
+   "who": "sari",
+   "mood": null,
+   "max": null,
+   "tr": "Ang huling sako ng binhi"
+  },
+  {
+   "en": "The paddy ditch",
+   "ref": "story.CHAINS.sari.1.title",
+   "who": "sari",
+   "mood": null,
+   "max": null,
+   "tr": "Ang kanal ng palayan"
+  },
+  {
+   "en": "Red rice again",
+   "ref": "story.CHAINS.sari.2.title",
+   "who": "sari",
+   "mood": null,
+   "max": null,
+   "tr": "Pulang bigas ulit"
+  },
+  {
+   "en": "Planting day for two",
+   "ref": "story.CHAINS.sari.3.title",
+   "who": "sari",
+   "mood": null,
+   "max": null,
+   "tr": "Araw ng pagtatanim para sa dalawa"
+  },
+  {
+   "en": "Mice got into my shed. My late husband's red rice, the old kind, is down to one sack. A mouse-proof tin costs 150 coins. I'm not asking. I'm mentioning.",
+   "ref": "story.CHAINS.sari.0.ask",
+   "who": "sari",
+   "mood": null,
+   "max": null,
+   "tr": "Pinasok ng daga ang kamalig ko. Ang pulang bigas ng yumao kong asawa, 'yung lumang klase, isang sako na lang. 150 coins ang latang hindi mapasok ng daga. Hindi ako humihingi. Nababanggit ko lang."
+  },
+  {
+   "en": "The ditch to my seed bed silted up in the storms. With drip line from your greenhouse I could water a seed bed properly. Two packs of drippers?",
+   "ref": "story.CHAINS.sari.1.ask",
+   "who": "sari",
+   "mood": null,
+   "max": null,
+   "tr": "Nabarahan ng banlik ang kanal papunta sa punlaan ko noong bagyo. Kung may drip line mula sa greenhouse mo, madidiligan ko nang maayos ang punlaan. Dalawang pakete ng dripper?"
+  },
+  {
+   "en": "Grow rice under your glass so I know you understand it. Then I'll tell you something I haven't told anyone. Not even the ducks.",
+   "ref": "story.CHAINS.sari.2.ask",
+   "who": "sari",
+   "mood": null,
+   "max": null,
+   "tr": "Magtanim ka ng palay sa ilalim ng salamin mo, para malaman kong naiintindihan mo ito. Saka ko sasabihin ang isang bagay na hindi ko pa nasasabi kahit kanino. Kahit sa mga pato."
+  },
+  {
+   "en": "Yos comes on Saturday's bus. I told him I need a mechanic. I lied: I need a planter. Bring the red rice you grew and four eggs, and help me ambush my own son.",
+   "ref": "story.CHAINS.sari.3.ask",
+   "who": "sari",
+   "mood": null,
+   "max": null,
+   "tr": "Darating si Yos sa bus sa Sabado. Sabi ko sa kanya, kailangan ko ng mekaniko. Nagsinungaling ako: kailangan ko ng magtatanim. Dalhin mo ang pulang bigas na itinanim mo at apat na itlog, at tulungan mo akong tambangan ang sarili kong anak."
+  },
+  {
+   "en": "He brought it north in a cigarette tin in 1988, from his mother's village in Tanjung Faya. One tin. Look at it now.",
+   "ref": "story.CHAINS.sari.0.scene.0.2",
+   "who": "sari",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Dinala niya ito pahilaga sa isang lata ng sigarilyo noong 1988, mula sa baryo ng nanay niya sa Tanjung Faya. Isang lata. Tingnan mo ngayon."
+  },
+  {
+   "en": "Red rice, the colour of the sky over the paddy at six o'clock. He planted it every year. Then he didn't.",
+   "ref": "story.CHAINS.sari.0.scene.1.2",
+   "who": "sari",
+   "mood": "sad",
+   "max": null,
+   "tr": "Pulang bigas, kulay ng langit sa ibabaw ng palayan pagsapit ng alas-sais. Itinatanim niya ito taon-taon. Hanggang sa hindi na."
+  },
+  {
+   "en": "Grandpa kept a notebook like that. Every seed, every season, every price since 1998.",
+   "ref": "story.CHAINS.sari.0.scene.2.2",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": "May ganyang kuwaderno rin si Lolo. Bawat binhi, bawat panahon, bawat presyo mula pa noong 1998."
+  },
+  {
+   "en": "Now it sits in a tin no mouse can chew. Thank you, truly. Sensible money.",
+   "ref": "story.CHAINS.sari.0.scene.3.2",
+   "who": "sari",
+   "mood": "happy",
+   "max": null,
+   "tr": "Ngayon nasa latang hindi kayang ngatngatin ng daga. Salamat, talaga. Matinong gastos."
+  },
+  {
+   "en": "Your grandfather fixed our pump with his own bicycle chain once. Of course you're his.",
+   "ref": "story.CHAINS.sari.0.scene.4.2",
+   "who": "sari",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Minsan, inayos ng lolo mo ang bomba namin gamit ang kadena ng sarili niyang bisikleta. Siyempre, apo ka niya."
+  },
+  {
+   "en": "Dig there. No, there. Eh, eh, eh. Follow the bend, don't fight it.",
+   "ref": "story.CHAINS.sari.1.scene.0.2",
+   "who": "sari",
+   "mood": "determined",
+   "max": null,
+   "tr": "Hukay diyan. Hindi, diyan. Eh, eh, eh. Sundan mo ang liko, huwag mong labanan."
+  },
+  {
+   "en": "He dug it the way they dig in Tanjung Faya: crooked, so the water slows down and stays to talk.",
+   "ref": "story.CHAINS.sari.1.scene.1.2",
+   "who": "sari",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Hinukay niya ito gaya ng paghuhukay sa Tanjung Faya: paliko-liko, para bumagal ang tubig at tumigil para makipagkuwentuhan."
+  },
+  {
+   "en": "Your husband was a hydraulic engineer and nobody told him.",
+   "ref": "story.CHAINS.sari.1.scene.2.2",
+   "who": "me",
+   "mood": "wipe_sweat",
+   "max": null,
+   "tr": "Hydraulic engineer pala ang asawa ninyo, at walang nagsabi sa kanya."
+  },
+  {
+   "en": "The north laughed at him for ten years. Then the north flooded and he didn't. Then they stopped laughing.",
+   "ref": "story.CHAINS.sari.1.scene.3.2",
+   "who": "sari",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Sampung taon siyang pinagtawanan ng hilaga. Tapos binaha ang hilaga, at siya, hindi. Saka sila tumigil sa pagtawa."
+  },
+  {
+   "en": "The seed bed drinks again. Next season, red rice. Sensible.",
+   "ref": "story.CHAINS.sari.1.scene.4.2",
+   "who": "sari",
+   "mood": "happy",
+   "max": null,
+   "tr": "Umiinom na ulit ang punlaan. Sa susunod na panahon, pulang bigas. Matino."
+  },
+  {
+   "en": "Rice under glass. My mother would have called it witchcraft. I call it sensible. Same thing.",
+   "ref": "story.CHAINS.sari.2.scene.0.2",
+   "who": "sari",
+   "mood": "proud",
+   "max": null,
+   "tr": "Palay sa ilalim ng salamin. Kukulamin daw ang tawag diyan ng nanay ko. Ako, matino ang tawag ko. Pareho lang."
+  },
+  {
+   "en": "There's a letter in the rice tin. Santoso Coastal, a Pak Wiryo. A good price for two hectares and a dead man's ditch.",
+   "ref": "story.CHAINS.sari.2.scene.1.2",
+   "who": "sari",
+   "mood": "thinking",
+   "max": null,
+   "tr": "May liham sa lata ng bigas. Santoso Coastal, isang Pak Wiryo. Magandang presyo para sa dalawang ektarya at sa kanal ng isang patay."
+  },
+  {
+   "en": "Yos won't farm. Wati's in Pekanbaru. I was going to sign after this harvest. I was tired of being the last one.",
+   "ref": "story.CHAINS.sari.2.scene.2.2",
+   "who": "sari",
+   "mood": "crying",
+   "max": null,
+   "tr": "Ayaw magsaka ni Yos. Nasa Pekanbaru si Wati. Pipirma na sana ako pagkatapos ng anihang ito. Pagod na akong maging huli."
+  },
+  {
+   "en": "Then don't sign this harvest. Give me half the seed, and the paddy has two farmers.",
+   "ref": "story.CHAINS.sari.2.scene.3.2",
+   "who": "me",
+   "mood": "determined",
+   "max": null,
+   "tr": "Kung gano'n, huwag po muna kayong pumirma ngayong anihan. Ibigay ninyo sa akin ang kalahati ng binhi, at dalawa na ang magsasaka ng palayan."
+  },
+  {
+   "en": "You fly back to Jakarta. A farmer in Jakarta is a farmer with a very long ditch.",
+   "ref": "story.CHAINS.sari.2.scene.4.2",
+   "who": "sari",
+   "mood": "sad",
+   "max": null,
+   "tr": "Lilipad ka pabalik sa Jakarta. Ang magsasakang nasa Jakarta ay magsasakang may napakahabang kanal."
+  },
+  {
+   "en": "Then I'll dig a long ditch. Yuni can wire it. Half the seed, Bu.",
+   "ref": "story.CHAINS.sari.2.scene.5.2",
+   "who": "me",
+   "mood": "determined",
+   "max": null,
+   "tr": "E di maghuhukay ako ng mahabang kanal. Si Yuni ang bahala sa wiring. Kalahati ng binhi po, Bu."
+  },
+  {
+   "en": "Half the sack is yours. His rice goes on after both of us. The letter stays in the tin. Unanswered.",
+   "ref": "story.CHAINS.sari.2.scene.6.2",
+   "who": "sari",
+   "mood": "proud",
+   "max": null,
+   "tr": "Sa iyo ang kalahati ng sako. Magpapatuloy ang palay niya kahit wala na tayong dalawa. Mananatili ang liham sa lata. Walang sagot."
+  },
+  {
+   "en": "Yos, shoes off. There's no engine in a paddy. Only you, and your mother, and her friend from Jakarta.",
+   "ref": "story.CHAINS.sari.3.scene.0.2",
+   "who": "sari",
+   "mood": "determined",
+   "max": null,
+   "tr": "Yos, hubad ang sapatos. Walang makina sa palayan. Ikaw lang, ang nanay mo, at ang kaibigan niyang taga-Jakarta."
+  },
+  {
+   "en": "He's planting faster than both of us. And crooked.",
+   "ref": "story.CHAINS.sari.3.scene.1.2",
+   "who": "me",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Mas mabilis pa siyang magtanim kaysa sa ating dalawa. At paliko-liko."
+  },
+  {
+   "en": "His father planted exactly like that. Crooked on purpose. He just didn't know it was on purpose.",
+   "ref": "story.CHAINS.sari.3.scene.2.2",
+   "who": "sari",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Ganyang-ganyan magtanim ang tatay niya. Sinasadyang paliko-liko. Hindi lang niya alam na sinasadya niya."
+  },
+  {
+   "en": "My mother's planting song. I haven't sung it in this paddy since the funeral.",
+   "ref": "story.CHAINS.sari.3.scene.3.2",
+   "who": "sari",
+   "mood": "sad",
+   "max": null,
+   "tr": "Ang awit ng nanay ko sa pagtatanim. Hindi ko pa ito nakakanta sa palayang ito mula noong libing."
+  },
+  {
+   "en": "Yos knows the words. Of course he does. He was on my back when I sang it.",
+   "ref": "story.CHAINS.sari.3.scene.4.2",
+   "who": "sari",
+   "mood": "happy",
+   "max": null,
+   "tr": "Alam ni Yos ang mga titik. Siyempre. Nasa likod ko siya noong kinakanta ko ito."
+  },
+  {
+   "en": "He's staying through harvest, with Rani and Natan. Not forever. Through harvest is enough.",
+   "ref": "story.CHAINS.sari.3.scene.5.2",
+   "who": "sari",
+   "mood": "proud",
+   "max": null,
+   "tr": "Mananatili siya hanggang anihan, kasama sina Rani at Natan. Hindi habambuhay. Sapat na ang hanggang anihan."
+  },
+  {
+   "en": "And the letter in the tin? Natan drew a duck on the back of it. It's a better letter now.",
+   "ref": "story.CHAINS.sari.3.scene.6.2",
+   "who": "sari",
+   "mood": "thinking",
+   "max": null,
+   "tr": "At ang liham sa lata? Dinrowingan ni Natan ng pato ang likod nito. Mas magandang liham na ngayon."
+  },
+  {
+   "en": "Take the hoe. It hung on the nail beside his hat. One of them should go back to work.",
+   "ref": "story.CHAINS.sari.3.scene.7.2",
+   "who": "sari",
+   "mood": "happy",
+   "max": null,
+   "tr": "Kunin mo ang asarol. Nakasabit iyan sa pako sa tabi ng sombrero niya. Dapat may isa sa kanilang bumalik sa trabaho."
+  },
+  {
+   "en": "Silent hives",
+   "ref": "story.CHAINS.darto.0.title",
+   "who": "darto",
+   "mood": null,
+   "max": null,
+   "tr": "Tahimik na bahay-pukyutan"
+  },
+  {
+   "en": "Flowers for every season",
+   "ref": "story.CHAINS.darto.1.title",
+   "who": "darto",
+   "mood": null,
+   "max": null,
+   "tr": "Bulaklak sa bawat panahon"
+  },
+  {
+   "en": "Madu Nur",
+   "ref": "story.CHAINS.darto.3.title",
+   "who": "darto",
+   "mood": null,
+   "max": null,
+   "tr": "Madu Nur"
+  },
+  {
+   "en": "Half my hives have gone quiet. Twelve years on a palm plantation in Sabah, I came home for the bees, and now they're dying. Bring a neem spray, lah?",
+   "ref": "story.CHAINS.darto.0.ask",
+   "who": "darto",
+   "mood": null,
+   "max": null,
+   "tr": "Tumahimik na ang kalahati ng mga bahay-pukyutan ko. Labindalawang taon sa isang palm plantation sa Sabah, umuwi ako para sa mga bubuyog, at ngayon namamatay sila. Magdala ka ng neem spray, lah?"
+  },
+  {
+   "en": "Bees starve between seasons. Grow tomatoes and melons: their flowers carry my bees through the dry months.",
+   "ref": "story.CHAINS.darto.1.ask",
+   "who": "darto",
+   "mood": null,
+   "max": null,
+   "tr": "Nagugutom ang bubuyog sa pagitan ng mga panahon. Magtanim ka ng kamatis at melon: ang mga bulaklak nila ang bubuhay sa mga bubuyog ko sa tag-init."
+  },
+  {
+   "en": "The hives hum again. Come for the first honey, and bring three mangoes: the bees love the blossom and I love the fruit.",
+   "ref": "story.CHAINS.darto.2.ask",
+   "who": "darto",
+   "mood": null,
+   "max": null,
+   "tr": "Umuugong na ulit ang mga bahay-pukyutan. Halika para sa unang pulot, at magdala ka ng tatlong mangga: gusto ng bubuyog ang bulaklak, at gusto ko ang bunga."
+  },
+  {
+   "en": "Nur finishes her practicum this week. I want to give her a jar with her name on it, and tell her something. Bring milk for Salma's kue and mangoes, and stand next to me so I don't run away, lah.",
+   "ref": "story.CHAINS.darto.3.ask",
+   "who": "darto",
+   "mood": null,
+   "max": null,
+   "tr": "Tatapusin na ni Nur ang practicum niya ngayong linggo. Gusto ko siyang bigyan ng garapon na may pangalan niya, at may sasabihin ako sa kanya. Magdala ka ng gatas para sa kue ni Salma at mangga, at tumayo ka sa tabi ko para hindi ako tumakbo, lah."
+  },
+  {
+   "en": "Listen. A good hive hums like a fridge. This one whispers.",
+   "ref": "story.CHAINS.darto.0.scene.0.2",
+   "who": "darto",
+   "mood": "sad",
+   "max": null,
+   "tr": "Makinig ka. Ang malusog na bahay-pukyutan, umuugong na parang ref. Ito, bumubulong."
+  },
+  {
+   "en": "Mites. Look at the brood cells. Neem first, then we watch.",
+   "ref": "story.CHAINS.darto.0.scene.1.2",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Mites po. Tingnan ninyo ang mga brood cell. Neem muna, tapos babantayan natin."
+  },
+  {
+   "en": "Bismillah. Steady, steady. Don't breathe on them. They hate garlic and Jakarta.",
+   "ref": "story.CHAINS.darto.0.scene.2.2",
+   "who": "darto",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Bismillah. Dahan-dahan, dahan-dahan. Huwag mo silang hingahan. Ayaw nila sa bawang at sa Jakarta."
+  },
+  {
+   "en": "Hear that? Louder already. Like a family that's stopped sulking.",
+   "ref": "story.CHAINS.darto.0.scene.3.2",
+   "who": "darto",
+   "mood": "happy",
+   "max": null,
+   "tr": "Naririnig mo? Lumalakas na. Parang pamilyang tumigil na sa pagtatampo."
+  },
+  {
+   "en": "On the plantation there were no bees at all, just spray. I swore I'd never let mine go quiet.",
+   "ref": "story.CHAINS.darto.0.scene.4.2",
+   "who": "darto",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Sa plantation, walang bubuyog kahit isa, puro spray. Nanumpa akong hindi ko hahayaang tumahimik ang akin."
+  },
+  {
+   "en": "They've found your greenhouse. Every vent, a little traffic jam of bees.",
+   "ref": "story.CHAINS.darto.1.scene.0.2",
+   "who": "darto",
+   "mood": "starstruck",
+   "max": null,
+   "tr": "Natagpuan na nila ang greenhouse mo. Bawat vent, may maliit na trapik ng bubuyog."
+  },
+  {
+   "en": "Your bees have better attendance than I do.",
+   "ref": "story.CHAINS.darto.1.scene.1.2",
+   "who": "me",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Mas maganda pa po ang attendance ng mga bubuyog ninyo kaysa sa akin."
+  },
+  {
+   "en": "Even Bu Sari's ducks stopped chasing them. Professional courtesy.",
+   "ref": "story.CHAINS.darto.1.scene.2.2",
+   "who": "darto",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Kahit ang mga pato ni Bu Sari, tumigil na sa paghabol sa kanila. Respeto sa kapwa propesyonal."
+  },
+  {
+   "en": "Your grandfather planted the big mango by his step the year he came home from Medan. My bees still visit it first.",
+   "ref": "story.CHAINS.darto.1.scene.3.2",
+   "who": "darto",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Itinanim ng lolo mo ang malaking mangga sa tabi ng baitang niya noong taong umuwi siya galing Medan. Iyon pa rin ang unang dinadalaw ng mga bubuyog ko."
+  },
+  {
+   "en": "Your tomatoes set fruit, my bees eat. Better contract than any I signed in Sabah.",
+   "ref": "story.CHAINS.darto.1.scene.4.2",
+   "who": "darto",
+   "mood": "happy",
+   "max": null,
+   "tr": "Namumunga ang kamatis mo, kumakain ang bubuyog ko. Mas magandang kontrata kaysa sa lahat ng pinirmahan ko sa Sabah."
+  },
+  {
+   "en": "First honey from hives that nearly died. Bismillah. Taste. That's your flowers in there.",
+   "ref": "story.CHAINS.darto.2.scene.0.2",
+   "who": "darto",
+   "mood": "proud",
+   "max": null,
+   "tr": "Unang pulot mula sa mga bahay-pukyutang muntik nang mamatay. Bismillah. Tikman mo. Mga bulaklak mo ang nandiyan."
+  },
+  {
+   "en": "It tastes like the whole coast.",
+   "ref": "story.CHAINS.darto.2.scene.1.2",
+   "who": "me",
+   "mood": "starstruck",
+   "max": null,
+   "tr": "Lasang buong baybayin po."
+  },
+  {
+   "en": "I hoped Nur would come up for this. She had a shift. She always has a shift.",
+   "ref": "story.CHAINS.darto.2.scene.2.2",
+   "who": "darto",
+   "mood": "sad",
+   "max": null,
+   "tr": "Umasa akong aakyat si Nur para dito. May shift siya. Lagi siyang may shift."
+  },
+  {
+   "en": "Your grandfather got the first jar every year. He'd hold it to the light like a doctor with an X-ray.",
+   "ref": "story.CHAINS.darto.2.scene.3.2",
+   "who": "darto",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Sa lolo mo ang unang garapon taon-taon. Itinataas niya ito sa liwanag na parang doktor na may hawak na X-ray."
+  },
+  {
+   "en": "So you get the first jar now. Steady, steady. Don't drop it. That's a year of bees.",
+   "ref": "story.CHAINS.darto.2.scene.4.2",
+   "who": "darto",
+   "mood": "happy",
+   "max": null,
+   "tr": "Kaya ikaw na ang may unang garapon ngayon. Dahan-dahan, dahan-dahan. Huwag mong mabitawan. Isang taon ng bubuyog 'yan."
+  },
+  {
+   "en": "Bismillah. Nur, sit. Your Pak has a confession. dr. Rina, you stay too. You're a witness.",
+   "ref": "story.CHAINS.darto.3.scene.0.2",
+   "who": "darto",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Bismillah. Nur, umupo ka. May ikukumpisal ang Pak mo. dr. Rina, dito rin po kayo. Saksi kayo."
+  },
+  {
+   "en": "I didn't come home for the bees. My permit ran out. They sent me home through Nunukan with a plastic bag.",
+   "ref": "story.CHAINS.darto.3.scene.1.2",
+   "who": "darto",
+   "mood": "sad",
+   "max": null,
+   "tr": "Hindi ako umuwi para sa mga bubuyog. Nag-expire ang permit ko. Pinauwi nila ako via Nunukan, dala ang isang plastic bag."
+  },
+  {
+   "en": "The bees were the only thing I could think of that would stay if I looked after it.",
+   "ref": "story.CHAINS.darto.3.scene.2.2",
+   "who": "darto",
+   "mood": "crying",
+   "max": null,
+   "tr": "Ang mga bubuyog lang ang naisip kong bagay na mananatili kung aalagaan ko."
+  },
+  {
+   "en": "She's reading the label on the jar. 'Madu Nur, Molaö.' She reads it twice.",
+   "ref": "story.CHAINS.darto.3.scene.3.2",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Binabasa niya ang label sa garapon. 'Madu Nur, Molaö.' Dalawang beses niyang binasa."
+  },
+  {
+   "en": "She said 'Bapak'. Not 'Pak'. You heard it. You're a witness. dr. Rina is a witness. Two witnesses.",
+   "ref": "story.CHAINS.darto.3.scene.4.2",
+   "who": "darto",
+   "mood": "starstruck",
+   "max": null,
+   "tr": "'Bapak' ang sinabi niya. Hindi 'Pak'. Narinig mo. Saksi ka. Saksi si dr. Rina. Dalawang saksi."
+  },
+  {
+   "en": "Take the smoker. I made it in Sabah out of a milk-powder tin. I'm finished carrying Sabah around.",
+   "ref": "story.CHAINS.darto.3.scene.5.2",
+   "who": "darto",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Kunin mo ang pampausok. Ginawa ko iyan sa Sabah mula sa lata ng gatas na pulbos. Tapos na akong magbitbit ng Sabah."
+  },
+  {
+   "en": "Steady, steady. Everything's steady now. Alhamdulillah.",
+   "ref": "story.CHAINS.darto.3.scene.6.2",
+   "who": "darto",
+   "mood": "happy",
+   "max": null,
+   "tr": "Dahan-dahan, dahan-dahan. Panatag na ang lahat ngayon. Alhamdulillah."
+  },
+  {
+   "en": "The old pump",
+   "ref": "story.CHAINS.yuni.0.title",
+   "who": "yuni",
+   "mood": null,
+   "max": null,
+   "tr": "Ang lumang bomba"
+  },
+  {
+   "en": "The offer from Batam",
+   "ref": "story.CHAINS.yuni.2.title",
+   "who": "yuni",
+   "mood": null,
+   "max": null,
+   "tr": "Ang alok mula sa Batam"
+  },
+  {
+   "en": "Gea Listrik",
+   "ref": "story.CHAINS.yuni.3.title",
+   "who": "yuni",
+   "mood": null,
+   "max": null,
+   "tr": "Gea Listrik"
+  },
+  {
+   "en": "Your grandpa's borehole pump trips again. I wired it at nineteen, my very first job. Bring a coil of cable and I'll show you what I did wrong back then.",
+   "ref": "story.CHAINS.yuni.0.ask",
+   "who": "yuni",
+   "mood": null,
+   "max": null,
+   "tr": "Nagti-trip na naman ang borehole pump ng lolo mo. Ako ang nag-wiring niyan noong labinsiyam ako, ang pinakauna kong trabaho. Magdala ka ng isang rolyo ng cable at ipapakita ko sa iyo kung ano ang mali kong ginawa noon."
+  },
+  {
+   "en": "He bought two PLCs, you know. The spare is in your farmhouse somewhere. Build a second greenhouse and we'll put it to work.",
+   "ref": "story.CHAINS.yuni.1.ask",
+   "who": "yuni",
+   "mood": null,
+   "max": null,
+   "tr": "Dalawang PLC ang binili niya, alam mo ba? Nasa farmhouse mo ang ekstra, kung saan man. Magtayo ka ng pangalawang greenhouse at paandarin natin ito."
+  },
+  {
+   "en": "Ferry sent me a job. Batam, a shipyard, four times the money. I can't even think about it unless someone watches Mama's foot. Get to know dr. Rina, and help me buy Mama a glucose meter?",
+   "ref": "story.CHAINS.yuni.2.ask",
+   "who": "yuni",
+   "mood": null,
+   "max": null,
+   "tr": "May trabahong ipinadala sa akin si Ferry. Batam, shipyard, apat na beses ang sweldo. Hindi ko man lang ito maisip hangga't walang nagbabantay sa paa ni Mama. Kilalanin mo si dr. Rina, at tulungan mo akong bilhan si Mama ng glucose meter?"
+  },
+  {
+   "en": "I'm opening a proper bengkel. Real sign, real licence, real prices. Be my first paying customer? Bring two cables and wool for the ribbon-cutter's shawl.",
+   "ref": "story.CHAINS.yuni.3.ask",
+   "who": "yuni",
+   "mood": null,
+   "max": null,
+   "tr": "Magbubukas na ako ng totoong bengkel. Totoong karatula, totoong lisensya, totoong presyo. Ikaw ang una kong paying customer? Magdala ka ng dalawang cable at lana para sa balabal ng gugupit ng ribbon."
+  },
+  {
+   "en": "Look at that joint. Nineteen-year-old me thought tape was a connector.",
+   "ref": "story.CHAINS.yuni.0.scene.0.2",
+   "who": "yuni",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Tingnan mo ang dugtong na 'yan. Akala ng labinsiyam na taong ako, connector ang tape."
+  },
+  {
+   "en": "Okay, so: SMK in Gawalo, then this pump, then three years of polytechnic in Medan. Then Mama's foot got bad and I came home.",
+   "ref": "story.CHAINS.yuni.0.scene.1.2",
+   "who": "yuni",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Okay, so: SMK sa Gawalo, tapos itong bomba, tapos tatlong taon ng polytechnic sa Medan. Tapos lumala ang paa ni Mama at umuwi ako."
+  },
+  {
+   "en": "He wrote 'Yuni: good hands, better head' in the margin of his notebook.",
+   "ref": "story.CHAINS.yuni.0.scene.2.2",
+   "who": "me",
+   "mood": "happy",
+   "max": null,
+   "tr": "Isinulat niya ang 'Yuni: magaling ang kamay, mas magaling ang ulo' sa gilid ng kuwaderno niya."
+  },
+  {
+   "en": "He did? Oh. Give me a minute. The pump can wait. It's waited eleven years.",
+   "ref": "story.CHAINS.yuni.0.scene.3.2",
+   "who": "yuni",
+   "mood": "crying",
+   "max": null,
+   "tr": "Talaga? Ay. Sandali lang. Makapaghihintay ang bomba. Labing-isang taon na itong naghihintay."
+  },
+  {
+   "en": "There. New cable, proper lugs, no tape. Nineteen-year-old me is embarrassed. Thirty-year-old me is fine.",
+   "ref": "story.CHAINS.yuni.0.scene.4.2",
+   "who": "yuni",
+   "mood": "proud",
+   "max": null,
+   "tr": "Ayan. Bagong cable, maayos na lug, walang tape. Nahihiya ang labinsiyam na taong ako. Ayos lang ang treinta anyos na ako."
+  },
+  {
+   "en": "Under the bed, in a rice sack, wrapped in a sarung. Very Pak Alidar.",
+   "ref": "story.CHAINS.yuni.1.scene.0.2",
+   "who": "yuni",
+   "mood": "starstruck",
+   "max": null,
+   "tr": "Sa ilalim ng kama, sa sako ng bigas, nakabalot sa sarung. Pak Alidar na Pak Alidar."
+  },
+  {
+   "en": "He made me label every terminal in letters this big. He said it was for you. I thought he was joking.",
+   "ref": "story.CHAINS.yuni.1.scene.1.2",
+   "who": "yuni",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Pinalagyan niya ako ng label sa bawat terminal, ganito kalaki ang mga letra. Para raw sa iyo. Akala ko nagbibiro siya."
+  },
+  {
+   "en": "For me? I was in Jakarta. I didn't even answer his calls.",
+   "ref": "story.CHAINS.yuni.1.scene.2.2",
+   "who": "me",
+   "mood": "shocked",
+   "max": null,
+   "tr": "Para sa akin? Nasa Jakarta ako. Hindi ko nga sinasagot ang mga tawag niya."
+  },
+  {
+   "en": "Same program as GH-1, copied across. Two greenhouses, one brain each. Copy?",
+   "ref": "story.CHAINS.yuni.1.scene.3.2",
+   "who": "yuni",
+   "mood": "proud",
+   "max": null,
+   "tr": "Parehong program ng GH-1, kinopya lang. Dalawang greenhouse, tig-isang utak. Copy?"
+  },
+  {
+   "en": "He planned for a second greenhouse in 2019. And for a grandchild who reads big letters.",
+   "ref": "story.CHAINS.yuni.1.scene.4.2",
+   "who": "me",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Nagplano siya para sa pangalawang greenhouse noong 2019. At para sa apong nagbabasa ng malalaking letra."
+  },
+  {
+   "en": "dr. Rina will come twice a week. The meter beeps if Mama cheats with kue. Mama says it's a spy.",
+   "ref": "story.CHAINS.yuni.2.scene.0.2",
+   "who": "yuni",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Dadalaw si dr. Rina dalawang beses kada linggo. Tumutunog ang meter kapag nandaraya si Mama sa kue. Espiya raw ito, sabi ni Mama."
+  },
+  {
+   "en": "So I could go now. Big switchboards. Clean cabinets. Nobody's grandfather's pencil.",
+   "ref": "story.CHAINS.yuni.2.scene.1.2",
+   "who": "yuni",
+   "mood": "sad",
+   "max": null,
+   "tr": "Kaya puwede na akong umalis. Malalaking switchboard. Malilinis na cabinet. Walang lapis ng lolo ng kahit sino."
+  },
+  {
+   "en": "...Are you going?",
+   "ref": "story.CHAINS.yuni.2.scene.2.2",
+   "who": "me",
+   "mood": "nervous",
+   "max": null,
+   "tr": "...Aalis ka ba?"
+  },
+  {
+   "en": "Okay, so: I told Ferry Batam's panels are too clean. Nothing to fix. Also my mother is here, and my mangoes.",
+   "ref": "story.CHAINS.yuni.2.scene.3.2",
+   "who": "yuni",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Okay, so: sinabi ko kay Ferry na masyadong malinis ang mga panel sa Batam. Walang aayusin. Saka nandito ang nanay ko, at ang mga mangga ko."
+  },
+  {
+   "en": "When you go back to Jakarta, I'll keep your machines. Every wire. That's a promise.",
+   "ref": "story.CHAINS.yuni.2.scene.4.2",
+   "who": "yuni",
+   "mood": "proud",
+   "max": null,
+   "tr": "Pagbalik mo sa Jakarta, ako ang mag-aalaga sa mga makina mo. Bawat wire. Pangako 'yan."
+  },
+  {
+   "en": "I'll pay you. In money. Not mangoes.",
+   "ref": "story.CHAINS.yuni.2.scene.5.2",
+   "who": "me",
+   "mood": "happy",
+   "max": null,
+   "tr": "Babayaran kita. Ng pera. Hindi ng mangga."
+  },
+  {
+   "en": "Both. I've got used to the mangoes.",
+   "ref": "story.CHAINS.yuni.2.scene.6.2",
+   "who": "yuni",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Pareho. Nasanay na ako sa mangga."
+  },
+  {
+   "en": "'Gea Listrik. Licensed.' Mama cut the ribbon with my wire strippers. In her new shawl.",
+   "ref": "story.CHAINS.yuni.3.scene.0.2",
+   "who": "yuni",
+   "mood": "proud",
+   "max": null,
+   "tr": "'Gea Listrik. Lisensyado.' Ginupit ni Mama ang ribbon gamit ang wire stripper ko. Suot ang bago niyang balabal."
+  },
+  {
+   "en": "Five hundred. Full price. First customer.",
+   "ref": "story.CHAINS.yuni.3.scene.1.2",
+   "who": "me",
+   "mood": "happy",
+   "max": null,
+   "tr": "Limang daan. Buong presyo. Unang customer."
+  },
+  {
+   "en": "I'll frame it. No, I'll spend it. Okay, so: I'll frame the receipt.",
+   "ref": "story.CHAINS.yuni.3.scene.2.2",
+   "who": "yuni",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Ipa-frame ko 'to. Hindi, gagastusin ko. Okay, so: ang resibo ang ipa-frame ko."
+  },
+  {
+   "en": "This is yours. Your grandpa's invoice, 2019. One sack of mangoes, and one for Mama.",
+   "ref": "story.CHAINS.yuni.3.scene.3.2",
+   "who": "yuni",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Sa iyo ito. Ang invoice ng lolo mo, 2019. Isang sakong mangga, at isa para kay Mama."
+  },
+  {
+   "en": "He wrote 'PAID IN FULL'. It wasn't. It was worth so much more. Give me a minute.",
+   "ref": "story.CHAINS.yuni.3.scene.4.2",
+   "who": "yuni",
+   "mood": "crying",
+   "max": null,
+   "tr": "Isinulat niya ang 'BAYAD NA NANG BUO'. Hindi totoo. Mas higit pa ang halaga nito. Sandali lang."
+  },
+  {
+   "en": "Status: sign up, lights on, Mama walking to church on her own feet. All green.",
+   "ref": "story.CHAINS.yuni.3.scene.5.2",
+   "who": "yuni",
+   "mood": "happy",
+   "max": null,
+   "tr": "Status: nakakabit ang karatula, bukas ang ilaw, naglalakad si Mama papuntang simbahan gamit ang sarili niyang mga paa. All green."
+  },
+  {
+   "en": "Grandpa's story",
+   "ref": "story.CHAINS.faogoli.0.title",
+   "who": "faogoli",
+   "mood": null,
+   "max": null,
+   "tr": "Ang kuwento ni Lolo"
+  },
+  {
+   "en": "The Ulayang feast",
+   "ref": "story.CHAINS.faogoli.1.title",
+   "who": "faogoli",
+   "mood": null,
+   "max": null,
+   "tr": "Ang handaan sa Ulayang"
+  },
+  {
+   "en": "Nando's stone",
+   "ref": "story.CHAINS.faogoli.3.title",
+   "who": "faogoli",
+   "mood": null,
+   "max": null,
+   "tr": "Ang bato ni Nando"
+  },
+  {
+   "en": "Sit. Listen first. You should know who your grandfather was in this village before you decide what to sell.",
+   "ref": "story.CHAINS.faogoli.0.ask",
+   "who": "faogoli",
+   "mood": null,
+   "max": null,
+   "tr": "Umupo ka. Makinig ka muna. Dapat mong malaman kung sino ang lolo mo sa baryong ito bago ka magpasya kung ano ang ipagbibili."
+  },
+  {
+   "en": "At Hari Ulayang the young ones carry their stones, and the village feasts. Bring two mangoes from the big tree for the cooks, as your grandfather would have.",
+   "ref": "story.CHAINS.faogoli.1.ask",
+   "who": "faogoli",
+   "mood": null,
+   "max": null,
+   "tr": "Sa Hari Ulayang, pinapasan ng mga kabataan ang kanilang bato, at nagdiriwang ang baryo. Magdala ka ng dalawang mangga mula sa malaking puno para sa mga tagaluto, gaya ng gagawin ng lolo mo."
+  },
+  {
+   "en": "When Molaö has tied its year's knot, I'll tie one for your farm. Reach level 6 and come to me after the Ladunö.",
+   "ref": "story.CHAINS.faogoli.2.ask",
+   "who": "faogoli",
+   "mood": null,
+   "max": null,
+   "tr": "Kapag naitali na ng Molaö ang buhol ng taon nito, magtatali ako ng isa para sa bukid mo. Umabot ka sa level 6 at lumapit ka sa akin pagkatapos ng Ladunö."
+  },
+  {
+   "en": "Nando missed his stone at seventeen, weighing octopus with his father. He wants to carry it late, on the next feast day. Bring fish and eggs for the one pot, and stand where he can see you.",
+   "ref": "story.CHAINS.faogoli.3.ask",
+   "who": "faogoli",
+   "mood": null,
+   "max": null,
+   "tr": "Hindi nakapasan ng bato si Nando noong labimpito siya, dahil nagtitimbang sila ng pugita ng kanyang ama. Gusto niyang pasanin ito nang huli, sa susunod na araw ng pista. Magdala ka ng isda at itlog para sa iisang kaldero, at tumayo ka kung saan ka niya makikita."
+  },
+  {
+   "en": "Alidar carried his stone up the Löwatö in 1971, home from Medan. The biggest anyone had tried. It wouldn't go on.",
+   "ref": "story.CHAINS.faogoli.0.scene.0.2",
+   "who": "faogoli",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Pinasan ni Alidar ang kanyang bato paakyat sa Löwatö noong 1971, pag-uwi galing Medan. Ang pinakamalaking sinubukan ninuman. Ayaw itong umakyat."
+  },
+  {
+   "en": "So he built a lever from a coconut trunk and two ropes, and a great deal of shouting. I held one rope. I still have the burn.",
+   "ref": "story.CHAINS.faogoli.0.scene.1.2",
+   "who": "faogoli",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Kaya gumawa siya ng pingga mula sa puno ng niyog at dalawang lubid, at napakaraming sigawan. Ako ang humawak sa isang lubid. Nasa akin pa ang paso."
+  },
+  {
+   "en": "His promise, out loud, to the whole square: that nobody in Molaö would carry water uphill if he could help it.",
+   "ref": "story.CHAINS.faogoli.0.scene.2.2",
+   "who": "faogoli",
+   "mood": "proud",
+   "max": null,
+   "tr": "Ang pangako niya, malakas, sa buong plaza: na walang taga-Molaö na magpapasan ng tubig paakyat kung makakatulong siya."
+  },
+  {
+   "en": "The spring line. The pump. The PLC. He was still keeping it.",
+   "ref": "story.CHAINS.faogoli.0.scene.3.2",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Ang linya ng bukal. Ang bomba. Ang PLC. Tinutupad pa rin niya iyon."
+  },
+  {
+   "en": "Aminah was visiting from Gawalo. She said he showed off. She married him anyway.",
+   "ref": "story.CHAINS.faogoli.0.scene.4.2",
+   "who": "faogoli",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Bumibisita si Aminah mula sa Gawalo. Nagpapasikat daw siya. Pinakasalan pa rin niya."
+  },
+  {
+   "en": "Here. A photograph: him at the Löwatö, stone on his shoulder. Keep it in the farmhouse, where he can see the kettle.",
+   "ref": "story.CHAINS.faogoli.0.scene.5.2",
+   "who": "faogoli",
+   "mood": "happy",
+   "max": null,
+   "tr": "Heto. Isang litrato: siya sa Löwatö, bato sa balikat. Itago mo sa farmhouse, kung saan niya matatanaw ang takure."
+  },
+  {
+   "en": "The kites, the stones, the feast. And the Mendrofa farm brought mangoes from his tree. Like old times.",
+   "ref": "story.CHAINS.faogoli.1.scene.0.2",
+   "who": "faogoli",
+   "mood": "proud",
+   "max": null,
+   "tr": "Ang mga saranggola, ang mga bato, ang handaan. At nagdala ng mangga mula sa puno niya ang bukid ng mga Mendrofa. Gaya ng dati."
+  },
+  {
+   "en": "One pot for everyone: fish, rice, löma. Pak Imam's table and the church ladies' table, side by side. Nobody minds.",
+   "ref": "story.CHAINS.faogoli.1.scene.1.2",
+   "who": "faogoli",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Iisang kaldero para sa lahat: isda, kanin, löma. Ang mesa ni Pak Imam at ang mesa ng mga babae ng simbahan, magkatabi. Walang nagrereklamo."
+  },
+  {
+   "en": "Should I carry a stone?",
+   "ref": "story.CHAINS.faogoli.1.scene.2.2",
+   "who": "me",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Magpapasan po ba ako ng bato?"
+  },
+  {
+   "en": "Your grandfather would say yes. Your grandmother would say: after lunch.",
+   "ref": "story.CHAINS.faogoli.1.scene.3.2",
+   "who": "faogoli",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Oo ang sasabihin ng lolo mo. Ang sasabihin ng lola mo: pagkatapos ng tanghalian."
+  },
+  {
+   "en": "Then the Olayo. I made a verse about your crooked rows. The ring answered louder than for the pumpkin.",
+   "ref": "story.CHAINS.faogoli.1.scene.4.2",
+   "who": "faogoli",
+   "mood": "happy",
+   "max": null,
+   "tr": "Pagkatapos, ang Olayo. Gumawa ako ng berso tungkol sa mga baluktot mong hanay. Mas malakas sumagot ang bilog kaysa noong para sa kalabasa."
+  },
+  {
+   "en": "Pendeta Lase and Pak Imam each prayed at home this morning. Here, I only tie the knot. The Mendrofa farm has its own now.",
+   "ref": "story.CHAINS.faogoli.2.scene.0.2",
+   "who": "faogoli",
+   "mood": "proud",
+   "max": null,
+   "tr": "Nagdasal sina Pendeta Lase at Pak Imam, kanya-kanya sa bahay, kaninang umaga. Dito, nagtatali lang ako ng buhol. May sarili na ngayon ang bukid ng mga Mendrofa."
+  },
+  {
+   "en": "You belong to Molaö now, wherever you live.",
+   "ref": "story.CHAINS.faogoli.2.scene.1.2",
+   "who": "faogoli",
+   "mood": "happy",
+   "max": null,
+   "tr": "Taga-Molaö ka na ngayon, saan ka man tumira."
+  },
+  {
+   "en": "Seventh from the end. A small knot. His thumb finds it straight away.",
+   "ref": "story.CHAINS.faogoli.2.scene.2.2",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Ikapito mula sa dulo. Isang maliit na buhol. Agad itong nahanap ng hinlalaki niya."
+  },
+  {
+   "en": "We don't untie a knot. If you're ever wrong, you come back and tie a better one after it. I know. I did, this year.",
+   "ref": "story.CHAINS.faogoli.2.scene.3.2",
+   "who": "faogoli",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Hindi tayo nagkakalag ng buhol. Kung magkamali ka man, babalik ka at magtatali ng mas mahusay na buhol pagkatapos nito. Alam ko. Ginawa ko ngayong taon."
+  },
+  {
+   "en": "Take this: your grandfather's red Löwatö jacket from 1971, and a durian seed from the tree he planted for your grandmother.",
+   "ref": "story.CHAINS.faogoli.2.scene.4.2",
+   "who": "faogoli",
+   "mood": "proud",
+   "max": null,
+   "tr": "Kunin mo ito: ang pulang dyaket ng lolo mo sa Löwatö mula 1971, at isang buto ng durian mula sa punong itinanim niya para sa lola mo."
+  },
+  {
+   "en": "Look at him. Nineteen, and the stone is the size of a goat. His grandmother says I chose it. I did.",
+   "ref": "story.CHAINS.faogoli.3.scene.0.2",
+   "who": "faogoli",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Tingnan mo siya. Labinsiyam, at kasinlaki ng kambing ang bato. Ako raw ang pumili, sabi ng lola niya. Ako nga."
+  },
+  {
+   "en": "Sungai Maö to the square. Then the promise, out loud. Short. Molaö is listening, and so is Ita Zebua.",
+   "ref": "story.CHAINS.faogoli.3.scene.1.2",
+   "who": "faogoli",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Mula Sungai Maö hanggang plaza. Pagkatapos, ang pangako, malakas. Maikli. Nakikinig ang Molaö, at pati si Ita Zebua."
+  },
+  {
+   "en": "'I'll keep the stories. Slowly. With the pauses in.' He said it without his phone.",
+   "ref": "story.CHAINS.faogoli.3.scene.2.2",
+   "who": "me",
+   "mood": "happy",
+   "max": null,
+   "tr": "'Iingatan ko ang mga kuwento. Dahan-dahan. Kasama ang mga patlang.' Sinabi niya iyon nang walang telepono."
+  },
+  {
+   "en": "And who will remind you? ...That was my question. My voice went. Say it for me, cucu. Ask him.",
+   "ref": "story.CHAINS.faogoli.3.scene.3.2",
+   "who": "faogoli",
+   "mood": "crying",
+   "max": null,
+   "tr": "At sino ang magpapaalala sa iyo? ...Iyon ang tanong ko. Nawala ang boses ko. Sabihin mo para sa akin, cucu. Tanungin mo siya."
+  },
+  {
+   "en": "And who will remind you, Nando? ...Ita says she will. So do I. From Jakarta, every Hari Ulayang, by phone.",
+   "ref": "story.CHAINS.faogoli.3.scene.4.2",
+   "who": "me",
+   "mood": "determined",
+   "max": null,
+   "tr": "At sino ang magpapaalala sa iyo, Nando? ...Si Ita raw. Ako rin. Mula sa Jakarta, tuwing Hari Ulayang, sa telepono."
+  },
+  {
+   "en": "A phone. Fine. A phone can carry a reminder. Just not a story.",
+   "ref": "story.CHAINS.faogoli.3.scene.5.2",
+   "who": "faogoli",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Telepono. Sige. Kayang magdala ng paalala ang telepono. Pero hindi ng kuwento."
+  },
+  {
+   "en": "Take the kentongan beater. Whoever holds it may call Molaö. If it must be called when I'm gone, you call it. Phone Nando. He'll strike it.",
+   "ref": "story.CHAINS.faogoli.3.scene.6.2",
+   "who": "faogoli",
+   "mood": "proud",
+   "max": null,
+   "tr": "Kunin mo ang pamalo ng kentongan. Ang may hawak nito ay maaaring tumawag sa Molaö. Kung kailangan itong tawagin kapag wala na ako, ikaw ang tatawag. Tawagan mo si Nando. Siya ang papalo."
+  },
+  {
+   "en": "A letter to Batam",
+   "ref": "story.CHAINS.yasokhi.0.title",
+   "who": "yasokhi",
+   "mood": null,
+   "max": null,
+   "tr": "Isang liham sa Batam"
+  },
+  {
+   "en": "The school play",
+   "ref": "story.CHAINS.yasokhi.1.title",
+   "who": "yasokhi",
+   "mood": null,
+   "max": null,
+   "tr": "Ang dula sa paaralan"
+  },
+  {
+   "en": "Ferry comes home",
+   "ref": "story.CHAINS.yasokhi.2.title",
+   "who": "yasokhi",
+   "mood": null,
+   "max": null,
+   "tr": "Umuwi si Ferry"
+  },
+  {
+   "en": "Fifty years",
+   "ref": "story.CHAINS.yasokhi.3.title",
+   "who": "yasokhi",
+   "mood": null,
+   "max": null,
+   "tr": "Limampung taon"
+  },
+  {
+   "en": "Our son Ferry works in the shipyards in Batam. He doesn't write. Would you post a letter for us? Ina wrote it. I added one line. The stamps are 50 coins.",
+   "ref": "story.CHAINS.yasokhi.0.ask",
+   "who": "yasokhi",
+   "mood": null,
+   "max": null,
+   "tr": "Nagtatrabaho sa shipyard sa Batam ang anak naming si Ferry. Hindi siya sumusulat. Puwede mo bang ihulog ang liham namin? Si Ina ang sumulat. Nagdagdag ako ng isang linya. 50 coins ang selyo."
+  },
+  {
+   "en": "Rozi and Lina are in the school play, 'The farmer and the clever machine'. They need costumes. Two bags of wool, for the sheep?",
+   "ref": "story.CHAINS.yasokhi.1.ask",
+   "who": "yasokhi",
+   "mood": null,
+   "max": null,
+   "tr": "Kasali sina Rozi at Lina sa dula sa paaralan, 'Ang magsasaka at ang matalinong makina'. Kailangan nila ng costume. Dalawang supot ng lana, para sa tupa?"
+  },
+  {
+   "en": "Ferry wrote back! He's coming for the holiday. Bring three fish for the homecoming meal? Ina is already cooking for twenty. There will be six.",
+   "ref": "story.CHAINS.yasokhi.2.ask",
+   "who": "yasokhi",
+   "mood": null,
+   "max": null,
+   "tr": "Sumagot si Ferry! Uuwi siya sa holiday. Magdala ka ng tatlong isda para sa handaan ng pagsalubong? Nagluluto na si Ina para sa dalawampu. Anim lang kami."
+  },
+  {
+   "en": "Fifty years married on Sunday. Ferry's still here, Yasokhi's coming, Kiel's ferry is in. One table, for once. And Ama has a tin he won't open. Help me cook, and help him.",
+   "ref": "story.CHAINS.yasokhi.3.ask",
+   "who": "yasokhi",
+   "mood": null,
+   "max": null,
+   "tr": "Limampung taong kasal sa Linggo. Nandito pa si Ferry, darating si Yasokhi, dumaong na ang ferry ni Kiel. Iisang mesa, sa wakas. At may lata si Ama na ayaw niyang buksan. Tulungan mo akong magluto, at tulungan mo siya."
+  },
+  {
+   "en": "Three years. Yasokhi comes every Saturday on the bus. Ferry, never.",
+   "ref": "story.CHAINS.yasokhi.0.scene.0.2",
+   "who": "ina_yasokhi",
+   "mood": "sad",
+   "max": null,
+   "tr": "Tatlong taon. Tuwing Sabado dumarating si Yasokhi sakay ng bus. Si Ferry, kahit kailan, hindi."
+  },
+  {
+   "en": "Write that the roof leaks. He always fixed the roof. ...Don't write that I said so.",
+   "ref": "story.CHAINS.yasokhi.0.scene.1.2",
+   "who": "yasokhi",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Isulat mo na tumutulo ang bubong. Siya lagi ang nag-aayos ng bubong. ...Huwag mong isulat na ako ang nagsabi."
+  },
+  {
+   "en": "That was your one line, Pak. 'The roof leaks.' Fifty years married and that's his love letter.",
+   "ref": "story.CHAINS.yasokhi.0.scene.2.2",
+   "who": "ina_yasokhi",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Iyan na ang isang linya mo, Pak. 'Tumutulo ang bubong.' Limampung taong kasal, at iyan ang liham ng pag-ibig niya."
+  },
+  {
+   "en": "Posted. Pak Ndruru says it'll be in Batam in a week.",
+   "ref": "story.CHAINS.yasokhi.0.scene.3.2",
+   "who": "me",
+   "mood": "happy",
+   "max": null,
+   "tr": "Naihulog ko na po. Sabi ni Pak Ndruru, nasa Batam na raw ito sa loob ng isang linggo."
+  },
+  {
+   "en": "In my day a letter to Batam took a month and came back with a fish in it. Hadia duria? Nothing. Good.",
+   "ref": "story.CHAINS.yasokhi.0.scene.4.2",
+   "who": "yasokhi",
+   "mood": "proud",
+   "max": null,
+   "tr": "Noong panahon ko, isang buwan bago makarating sa Batam ang liham at bumabalik pang may isda. Hadia duria? Wala. Mabuti."
+  },
+  {
+   "en": "I'm the sheep! Rozi is the machine. He keeps beeping at people.",
+   "ref": "story.CHAINS.yasokhi.1.scene.0.2",
+   "who": "lina",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Ako ang tupa! Si Rozi ang makina. Panay ang beep niya sa mga tao."
+  },
+  {
+   "en": "Beep. Watering. Beep. This week I'm going to be a machine.",
+   "ref": "story.CHAINS.yasokhi.1.scene.1.2",
+   "who": "rozi",
+   "mood": "proud",
+   "max": null,
+   "tr": "Beep. Nagdidilig. Beep. Ngayong linggo, makina ako."
+  },
+  {
+   "en": "And who do you think the farmer is? They dressed up as you. Muddy trousers, phone in the pocket.",
+   "ref": "story.CHAINS.yasokhi.1.scene.2.2",
+   "who": "ina_yasokhi",
+   "mood": "happy",
+   "max": null,
+   "tr": "At sino sa tingin mo ang magsasaka? Ikaw ang ginaya nila. Maputik na pantalon, telepono sa bulsa."
+  },
+  {
+   "en": "I don't look at my phone that much. ...Fine. I do.",
+   "ref": "story.CHAINS.yasokhi.1.scene.3.2",
+   "who": "me",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Hindi naman po ako laging nakatingin sa telepono. ...Sige na. Oo na."
+  },
+  {
+   "en": "In my day school plays had a real buffalo. It ate the scenery. This was better. Don't tell my day.",
+   "ref": "story.CHAINS.yasokhi.1.scene.4.2",
+   "who": "yasokhi",
+   "mood": "proud",
+   "max": null,
+   "tr": "Noong panahon ko, may totoong kalabaw sa dula sa paaralan. Kinain nito ang tanawin. Mas maganda ito. Huwag mong sabihin sa panahon ko."
+  },
+  {
+   "en": "He came on the morning bus. He fixed the roof before he took his shoes off.",
+   "ref": "story.CHAINS.yasokhi.2.scene.0.2",
+   "who": "ina_yasokhi",
+   "mood": "crying",
+   "max": null,
+   "tr": "Dumating siya sa bus sa umaga. Inayos niya ang bubong bago pa siya naghubad ng sapatos."
+  },
+  {
+   "en": "He hasn't said a word to me. He fixed my roof. That is a word, I suppose.",
+   "ref": "story.CHAINS.yasokhi.2.scene.1.2",
+   "who": "yasokhi",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Wala pa siyang sinasabi sa akin kahit isang salita. Inayos niya ang bubong ko. Salita na rin iyon, siguro."
+  },
+  {
+   "en": "He told me he read about the PLC farm in a newspaper in Batam. Molaö, in a Batam newspaper. He kept the page.",
+   "ref": "story.CHAINS.yasokhi.2.scene.2.2",
+   "who": "ina_yasokhi",
+   "mood": "proud",
+   "max": null,
+   "tr": "Sabi niya, nabasa niya sa isang dyaryo sa Batam ang tungkol sa PLC farm. Ang Molaö, nasa dyaryo ng Batam. Itinago niya ang pahina."
+  },
+  {
+   "en": "Ama Yasokhi keeps looking at the new roof. Then at Ferry. Then at the roof.",
+   "ref": "story.CHAINS.yasokhi.2.scene.3.2",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Paulit-ulit na tinitingnan ni Ama Yasokhi ang bagong bubong. Tapos si Ferry. Tapos ang bubong."
+  },
+  {
+   "en": "Here, a photo of all of us. You're in it. You're family now. Sit, sit. Manga ita!",
+   "ref": "story.CHAINS.yasokhi.2.scene.4.2",
+   "who": "ina_yasokhi",
+   "mood": "happy",
+   "max": null,
+   "tr": "Heto, litrato nating lahat. Kasama ka. Pamilya ka na ngayon. Upo, upo. Manga ita!"
+  },
+  {
+   "en": "Manga ita! Fifty years. Not five plates: nine. Nella came too. Sit, sit, everybody sit.",
+   "ref": "story.CHAINS.yasokhi.3.scene.0.2",
+   "who": "ina_yasokhi",
+   "mood": "happy",
+   "max": null,
+   "tr": "Manga ita! Limampung taon. Hindi limang plato: siyam. Dumating din si Nella. Upo, upo, umupo ang lahat."
+  },
+  {
+   "en": "Ferry. Thirty-six letters. One a month. I never posted one. Here. The tin.",
+   "ref": "story.CHAINS.yasokhi.3.scene.1.2",
+   "who": "yasokhi",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Ferry. Tatlumpu't anim na liham. Isa kada buwan. Wala akong naihulog kahit isa. Heto. Ang lata."
+  },
+  {
+   "en": "And Pak Ndruru finally told me about the money with no name. I knew, Ferry. You slant your letters like your father.",
+   "ref": "story.CHAINS.yasokhi.3.scene.2.2",
+   "who": "ina_yasokhi",
+   "mood": "thinking",
+   "max": null,
+   "tr": "At sa wakas, sinabi rin sa akin ni Pak Ndruru ang tungkol sa perang walang pangalan. Alam ko, Ferry. Pahilig kang sumulat, gaya ng tatay mo."
+  },
+  {
+   "en": "He read the first one aloud. My own letter, to me. Fifty years married and I've never been so embarrassed.",
+   "ref": "story.CHAINS.yasokhi.3.scene.3.2",
+   "who": "yasokhi",
+   "mood": "crying",
+   "max": null,
+   "tr": "Binasa niya nang malakas ang una. Ang sarili kong liham, para sa akin. Limampung taong kasal at ngayon lang ako napahiya nang ganito."
+  },
+  {
+   "en": "A field is not sold. But a carpenter can build a house on it. With his son. If his son will hold the other end.",
+   "ref": "story.CHAINS.yasokhi.3.scene.4.2",
+   "who": "yasokhi",
+   "mood": "determined",
+   "max": null,
+   "tr": "Hindi ipinagbibili ang bukid. Pero puwedeng magtayo ng bahay roon ang isang karpintero. Kasama ang anak niya. Kung hahawakan ng anak niya ang kabilang dulo."
+  },
+  {
+   "en": "Ferry took a pinch of soil and a seed out of his pocket. His Kawöla. Three years in Batam. He planted it by the new posts.",
+   "ref": "story.CHAINS.yasokhi.3.scene.5.2",
+   "who": "me",
+   "mood": "happy",
+   "max": null,
+   "tr": "Kumuha si Ferry ng isang kurot na lupa at isang buto mula sa bulsa niya. Ang Kawöla niya. Tatlong taon sa Batam. Itinanim niya ito sa tabi ng mga bagong poste."
+  },
+  {
+   "en": "Say 'aaa', everybody. The table's heartbeat is very fast but happy.",
+   "ref": "story.CHAINS.yasokhi.3.scene.6.2",
+   "who": "lina",
+   "mood": "happy",
+   "max": null,
+   "tr": "Sabihin ninyong 'aaa', lahat. Napakabilis ng tibok ng puso ng mesa, pero masaya."
+  },
+  {
+   "en": "Take the string. My kite string, 1978. The kite is always new; the string holds. Like this table.",
+   "ref": "story.CHAINS.yasokhi.3.scene.7.2",
+   "who": "yasokhi",
+   "mood": "proud",
+   "max": null,
+   "tr": "Kunin mo ang pisi. Ang pisi ng saranggola ko, 1978. Laging bago ang saranggola; ang pisi, matibay pa rin. Gaya ng mesang ito."
+  },
+  {
+   "en": "This week I'm going to be a postman. Beep.",
+   "ref": "story.CHAINS.yasokhi.3.scene.8.2",
+   "who": "rozi",
+   "mood": "proud",
+   "max": null,
+   "tr": "Ngayong linggo, kartero ako. Beep."
+  },
+  {
+   "en": "The engine that coughs",
+   "ref": "story.CHAINS.dodo.0.title",
+   "who": "dodo",
+   "mood": null,
+   "max": null,
+   "tr": "Ang makinang inuubo"
+  },
+  {
+   "en": "Out past the reef",
+   "ref": "story.CHAINS.dodo.1.title",
+   "who": "dodo",
+   "mood": null,
+   "max": null,
+   "tr": "Lampas sa bahura"
+  },
+  {
+   "en": "The captain's first catch",
+   "ref": "story.CHAINS.dodo.2.title",
+   "who": "dodo",
+   "mood": null,
+   "max": null,
+   "tr": "Ang unang huli ng kapitan"
+  },
+  {
+   "en": "Swimming lessons",
+   "ref": "story.CHAINS.dodo.3.title",
+   "who": "dodo",
+   "mood": null,
+   "max": null,
+   "tr": "Aralin sa paglangoy"
+  },
+  {
+   "en": "My boat's engine coughs like an old man. Little Dodo says you're good with machines. Bring a pipe kit?",
+   "ref": "story.CHAINS.dodo.0.ask",
+   "who": "dodo",
+   "mood": null,
+   "max": null,
+   "tr": "Inuubo ang makina ng bangka ko na parang matanda. Sabi ni Munting Dodo, magaling ka raw sa makina. Magdala ka ng pipe kit?"
+  },
+  {
+   "en": "Little Dodo wants to take the boat past Karang Hitam himself. Come with us, so his mother stops worrying. When you're at level 4.",
+   "ref": "story.CHAINS.dodo.1.ask",
+   "who": "dodo",
+   "mood": null,
+   "max": null,
+   "tr": "Gustong dalhin ni Munting Dodo ang bangka nang mag-isa lampas sa Karang Hitam. Sumama ka sa amin, para tumigil na sa pag-aalala ang nanay niya. Kapag level 4 ka na."
+  },
+  {
+   "en": "Dodo's first catch from his own little boat. The first catch is never sold: he carries it to the oldest on our street who can't fish any more. Do you have a pond? You'll see why.",
+   "ref": "story.CHAINS.dodo.2.ask",
+   "who": "dodo",
+   "mood": null,
+   "max": null,
+   "tr": "Ang unang huli ni Dodo mula sa sarili niyang maliit na bangka. Hindi kailanman ipinagbibili ang unang huli: dinadala niya ito sa pinakamatanda sa kalye namin na hindi na makapangisda. May palaisdaan ka ba? Malalaman mo kung bakit."
+  },
+  {
+   "en": "Your pond, at dawn. Bring nobody. Bring three eggs and two mangoes for after. Dodo is going to teach me something. I need a witness who laughs quietly.",
+   "ref": "story.CHAINS.dodo.3.ask",
+   "who": "dodo",
+   "mood": null,
+   "max": null,
+   "tr": "Sa palaisdaan mo, pagbukang-liwayway. Huwag kang magsama ng kahit sino. Magdala ka ng tatlong itlog at dalawang mangga para mamaya. May ituturo sa akin si Dodo. Kailangan ko ng saksing tahimik tumawa."
+  },
+  {
+   "en": "Hear that? Cough, cough, then nothing. Like Pak Imam on the third verse.",
+   "ref": "story.CHAINS.dodo.0.scene.0.2",
+   "who": "dodo",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Naririnig mo? Ubo, ubo, tapos wala. Parang si Pak Imam sa ikatlong berso."
+  },
+  {
+   "en": "The fuel line's split. New hose, new clamp. Try it.",
+   "ref": "story.CHAINS.dodo.0.scene.1.2",
+   "who": "me",
+   "mood": "happy",
+   "max": null,
+   "tr": "Bitak po ang fuel line. Bagong hose, bagong clamp. Subukan ninyo."
+  },
+  {
+   "en": "It purrs! Papa, it purrs!",
+   "ref": "story.CHAINS.dodo.0.scene.2.2",
+   "who": "dodo_kid",
+   "mood": "starstruck",
+   "max": null,
+   "tr": "Umuugong na parang pusa! Papa, parang pusa na!"
+  },
+  {
+   "en": "Your grandfather rebuilt this engine on his kitchen floor. Your grandmother stepped over pistons for a month.",
+   "ref": "story.CHAINS.dodo.0.scene.3.2",
+   "who": "dodo",
+   "mood": "proud",
+   "max": null,
+   "tr": "Binuo ulit ng lolo mo ang makinang ito sa sahig ng kusina niya. Isang buwang humahakbang ang lola mo sa ibabaw ng mga piston."
+  },
+  {
+   "en": "Take some fish. And don't tell Halimah it was this simple. She married a man who fixes things.",
+   "ref": "story.CHAINS.dodo.0.scene.4.2",
+   "who": "dodo",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Kumuha ka ng isda. At huwag mong sabihin kay Halimah na ganito lang kasimple. Ang pinakasalan niya ay lalaking nag-aayos ng mga bagay."
+  },
+  {
+   "en": "Dodo. The vest. Wear the vest.",
+   "ref": "story.CHAINS.dodo.1.scene.0.2",
+   "who": "dodo",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Dodo. Ang vest. Isuot mo ang vest."
+  },
+  {
+   "en": "Papa, you're wearing two.",
+   "ref": "story.CHAINS.dodo.1.scene.1.2",
+   "who": "dodo_kid",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Papa, dalawa ang suot mo."
+  },
+  {
+   "en": "Left of the black rock, then straight. Papa, stop pointing. Siap, Kapten, I know.",
+   "ref": "story.CHAINS.dodo.1.scene.2.2",
+   "who": "dodo_kid",
+   "mood": "determined",
+   "max": null,
+   "tr": "Sa kaliwa ng itim na bato, tapos diretso. Papa, tigilan mo ang pagturo. Siap, Kapten, alam ko."
+  },
+  {
+   "en": "He didn't need me. Not once. The sea decides, and today it decided he's ready.",
+   "ref": "story.CHAINS.dodo.1.scene.3.2",
+   "who": "dodo",
+   "mood": "proud",
+   "max": null,
+   "tr": "Hindi niya ako kinailangan. Kahit minsan. Ang dagat ang nagpapasya, at ngayon, nagpasya itong handa na siya."
+  },
+  {
+   "en": "I needed a bucket, once or twice.",
+   "ref": "story.CHAINS.dodo.1.scene.4.2",
+   "who": "me",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Ako, kinailangan ko po ng timba, isa o dalawang beses."
+  },
+  {
+   "en": "Twice is good for a farmer. Halimah needed four, the first time. Don't tell her I counted.",
+   "ref": "story.CHAINS.dodo.1.scene.5.2",
+   "who": "dodo",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Mabuti na ang dalawa para sa magsasaka. Apat ang kinailangan ni Halimah noong una. Huwag mong sabihin sa kanya na binilang ko."
+  },
+  {
+   "en": "Twelve fish! From my boat! I'm not even cleaning them. That's the rule, Papa said.",
+   "ref": "story.CHAINS.dodo.2.scene.0.2",
+   "who": "dodo_kid",
+   "mood": "proud",
+   "max": null,
+   "tr": "Labindalawang isda! Mula sa bangka ko! Hindi ko pa nga sila nililinis. 'Yan ang patakaran, sabi ni Papa."
+  },
+  {
+   "en": "Up from the jetty, wet, to Pak Usman. Ninety. He mends nets with his toes now. He taught my father.",
+   "ref": "story.CHAINS.dodo.2.scene.1.2",
+   "who": "dodo",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Mula sa pantalan, basa pa, paakyat kay Pak Usman. Nobenta na siya. Nag-aayos siya ng lambat gamit ang mga daliri sa paa ngayon. Siya ang nagturo sa tatay ko."
+  },
+  {
+   "en": "Pak Usman, these are yours. My first catch. The Odulö. ...Is that how you say it?",
+   "ref": "story.CHAINS.dodo.2.scene.2.2",
+   "who": "dodo_kid",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Pak Usman, sa inyo po ang mga ito. Ang una kong huli. Ang Odulö. ...Ganoon po ba ang pagbigkas?"
+  },
+  {
+   "en": "He gave the boy one thing back, like you're meant to: a net knot for the boat, and advice.",
+   "ref": "story.CHAINS.dodo.2.scene.3.2",
+   "who": "dodo",
+   "mood": "proud",
+   "max": null,
+   "tr": "Binigyan niya ang bata ng isang bagay pabalik, gaya ng nararapat: isang buhol ng lambat para sa bangka, at payo."
+  },
+  {
+   "en": "He said he can't eat twelve fish. Six in the Mendrofa pond to grow, and bring him one a week. Forever.",
+   "ref": "story.CHAINS.dodo.2.scene.4.2",
+   "who": "dodo_kid",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Hindi raw niya kayang kainin ang labindalawang isda. Anim sa palaisdaan ng mga Mendrofa para lumaki, at dalhan ko raw siya ng isa kada linggo. Habambuhay."
+  },
+  {
+   "en": "Your pond's good water. Make it bigger, put a jetty on it, and people would pay to fish there. An empang.",
+   "ref": "story.CHAINS.dodo.2.scene.5.2",
+   "who": "dodo",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Maganda ang tubig ng palaisdaan mo. Palakihin mo, lagyan ng pantalan, at magbabayad ang mga tao para mangisda roon. Isang empang."
+  },
+  {
+   "en": "A fishing spot for the whole coast. I'll write that in the notebook.",
+   "ref": "story.CHAINS.dodo.2.scene.6.2",
+   "who": "me",
+   "mood": "starstruck",
+   "max": null,
+   "tr": "Isang pangisdaan para sa buong baybayin. Isusulat ko po iyan sa kuwaderno."
+  },
+  {
+   "en": "Thirty years on the water. I can swim four strokes. Five, if a shark is watching.",
+   "ref": "story.CHAINS.dodo.3.scene.0.2",
+   "who": "dodo",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Tatlumpung taon sa dagat. Apat na kampay lang ang kaya kong languyin. Lima, kung may pating na nanonood."
+  },
+  {
+   "en": "Kick from the hips, Papa. You're splashing the fish. They're Pak Usman's fish.",
+   "ref": "story.CHAINS.dodo.3.scene.1.2",
+   "who": "dodo_kid",
+   "mood": "determined",
+   "max": null,
+   "tr": "Sipa mula sa balakang, Papa. Natatalsikan mo ang mga isda. Kay Pak Usman ang mga isdang 'yan."
+  },
+  {
+   "en": "He let go. He let go of me. I'm... doing it?",
+   "ref": "story.CHAINS.dodo.3.scene.2.2",
+   "who": "dodo",
+   "mood": "shocked",
+   "max": null,
+   "tr": "Binitawan niya ako. Binitawan niya ako. Ako ay... lumalangoy?"
+  },
+  {
+   "en": "Siap, Kapten! Twelve strokes! New record!",
+   "ref": "story.CHAINS.dodo.3.scene.3.2",
+   "who": "dodo_kid",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Siap, Kapten! Labindalawang kampay! Bagong record!"
+  },
+  {
+   "en": "Most of the old men never learned. I swore my son would swim. I forgot to swear it for me.",
+   "ref": "story.CHAINS.dodo.3.scene.4.2",
+   "who": "dodo",
+   "mood": "crying",
+   "max": null,
+   "tr": "Karamihan sa matatanda, hindi natutong lumangoy. Nanumpa akong matututo ang anak ko. Nakalimutan kong manumpa para sa sarili ko."
+  },
+  {
+   "en": "Don't tell Halimah. No. Tell Halimah. Tell her twelve. Alhamdulillah.",
+   "ref": "story.CHAINS.dodo.3.scene.5.2",
+   "who": "dodo",
+   "mood": "happy",
+   "max": null,
+   "tr": "Huwag mong sabihin kay Halimah. Hindi. Sabihin mo kay Halimah. Sabihin mong labindalawa. Alhamdulillah."
+  },
+  {
+   "en": "Pak Usman's knot, the one from my Odulö. I tied you one. For your jetty. Or for Papa.",
+   "ref": "story.CHAINS.dodo.3.scene.6.2",
+   "who": "dodo_kid",
+   "mood": "proud",
+   "max": null,
+   "tr": "Ang buhol ni Pak Usman, 'yung mula sa Odulö ko. Ipinagtali ko po kayo ng isa. Para sa pantalan ninyo. O para kay Papa."
+  },
+  {
+   "en": "A sick calf",
+   "ref": "story.CHAINS.zebua.0.title",
+   "who": "zebua",
+   "mood": null,
+   "max": null,
+   "tr": "Isang may-sakit na guya"
+  },
+  {
+   "en": "The vet exam",
+   "ref": "story.CHAINS.zebua.1.title",
+   "who": "zebua",
+   "mood": null,
+   "max": null,
+   "tr": "Ang vet exam"
+  },
+  {
+   "en": "The scholarship",
+   "ref": "story.CHAINS.zebua.2.title",
+   "who": "zebua",
+   "mood": null,
+   "max": null,
+   "tr": "Ang scholarship"
+  },
+  {
+   "en": "Ear tag number one",
+   "ref": "story.CHAINS.zebua.3.title",
+   "who": "zebua",
+   "mood": null,
+   "max": null,
+   "tr": "Ear tag numero uno"
+  },
+  {
+   "en": "One of our calves won't stand. Mama says wait, vets cost money. I don't want to wait. Do you have a vet kit?",
+   "ref": "story.CHAINS.zebua.0.ask",
+   "who": "zebua",
+   "mood": null,
+   "max": null,
+   "tr": "Ayaw tumayo ng isa sa mga guya namin. Maghintay raw, sabi ni Mama, magastos ang beterinaryo. Ayokong maghintay. May vet kit ka ba?"
+  },
+  {
+   "en": "The entrance exam is next month. I need to practise on all kinds of animals. Keep two kinds of animals on your farm and let me visit?",
+   "ref": "story.CHAINS.zebua.1.ask",
+   "who": "zebua",
+   "mood": null,
+   "max": null,
+   "tr": "Sa susunod na buwan na ang entrance exam. Kailangan kong mag-practice sa iba't ibang klase ng hayop. Mag-alaga ka ng dalawang klase ng hayop sa bukid mo at padalawin mo ako?"
+  },
+  {
+   "en": "I passed! But the first term's fees are 1,500 coins. The village is collecting. Would you add your share?",
+   "ref": "story.CHAINS.zebua.2.ask",
+   "who": "zebua",
+   "mood": null,
+   "max": null,
+   "tr": "Pumasa ako! Pero 1,500 coins ang bayad sa unang term. Nag-aambagan ang baryo. Magbibigay ka ba ng parte mo?"
+  },
+  {
+   "en": "I'm home for the break, and your cow is due. The calf's turned wrong. dr. Rina holds the torch, you hold the cow. Bring two vet kits.",
+   "ref": "story.CHAINS.zebua.3.ask",
+   "who": "zebua",
+   "mood": null,
+   "max": null,
+   "tr": "Nakauwi ako para sa bakasyon, at manganganak na ang baka mo. Mali ang pwesto ng guya. Si dr. Rina ang hahawak ng flashlight, ikaw ang hahawak ng baka. Magdala ka ng dalawang vet kit."
+  },
+  {
+   "en": "Hold her head. Gently. Like that. Talk to her. No, not about Jakarta.",
+   "ref": "story.CHAINS.zebua.0.scene.0.2",
+   "who": "ita",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Hawakan mo ang ulo niya. Dahan-dahan. Ganyan. Kausapin mo siya. Hindi, hindi tungkol sa Jakarta."
+  },
+  {
+   "en": "Debora says wait. Debora is usually right. Ita is usually righter.",
+   "ref": "story.CHAINS.zebua.0.scene.1.2",
+   "who": "zebua",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Maghintay raw, sabi ni Debora. Kadalasan, tama si Debora. Kadalasan, mas tama si Ita."
+  },
+  {
+   "en": "Seventy-two... seventy-four. Temperature's up. Shot here. Hold still, girl.",
+   "ref": "story.CHAINS.zebua.0.scene.2.2",
+   "who": "ita",
+   "mood": "determined",
+   "max": null,
+   "tr": "Pitumpu't dalawa... pitumpu't apat. Mataas ang temperatura. Iniksyon dito. Huwag kang gagalaw, girl."
+  },
+  {
+   "en": "She's standing! Look at her wobble.",
+   "ref": "story.CHAINS.zebua.0.scene.3.2",
+   "who": "ita",
+   "mood": "happy",
+   "max": null,
+   "tr": "Nakatayo na siya! Tingnan mo, pasuray-suray."
+  },
+  {
+   "en": "Ita wants to be a vet. Real school, in Medan. We'll see. Hm. We'll see.",
+   "ref": "story.CHAINS.zebua.0.scene.4.2",
+   "who": "zebua",
+   "mood": "proud",
+   "max": null,
+   "tr": "Gustong maging beterinaryo ni Ita. Totoong paaralan, sa Medan. Tingnan natin. Hm. Tingnan natin."
+  },
+  {
+   "en": "Heart rate, temperature, teeth. Your animals are very patient.",
+   "ref": "story.CHAINS.zebua.1.scene.0.2",
+   "who": "ita",
+   "mood": "determined",
+   "max": null,
+   "tr": "Heart rate, temperatura, ngipin. Napakapasensyoso ng mga hayop mo."
+  },
+  {
+   "en": "Except the hens. The hens are not patient.",
+   "ref": "story.CHAINS.zebua.1.scene.1.2",
+   "who": "ita",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Maliban sa mga inahin. Hindi pasensyosa ang mga inahin."
+  },
+  {
+   "en": "Hm. She practised on me last night. Said I'm 'overweight but cooperative'.",
+   "ref": "story.CHAINS.zebua.1.scene.2.2",
+   "who": "zebua",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Hm. Sa akin siya nag-practice kagabi. 'Overweight pero kooperatibo' raw ako."
+  },
+  {
+   "en": "You'll pass. You talk to them like Grandpa talked to his tomatoes.",
+   "ref": "story.CHAINS.zebua.1.scene.3.2",
+   "who": "me",
+   "mood": "happy",
+   "max": null,
+   "tr": "Papasa ka. Kinakausap mo sila gaya ng pagkausap ni Lolo sa mga kamatis niya."
+  },
+  {
+   "en": "dr. Rina says the exam is just animals who can't talk and examiners who won't. I can do both.",
+   "ref": "story.CHAINS.zebua.1.scene.4.2",
+   "who": "ita",
+   "mood": "proud",
+   "max": null,
+   "tr": "Sabi ni dr. Rina, ang exam ay mga hayop na hindi makapagsalita at mga examiner na ayaw magsalita. Kaya ko pareho."
+  },
+  {
+   "en": "The whole village. Even Koh Hendra, and he never gives anything away. Apparently.",
+   "ref": "story.CHAINS.zebua.2.scene.0.2",
+   "who": "ita",
+   "mood": "crying",
+   "max": null,
+   "tr": "Ang buong baryo. Pati si Koh Hendra, na hindi namimigay ng kahit ano. Daw."
+  },
+  {
+   "en": "Debora sold Tuti. The big sow. Twenty years of piglets. She said a sow can't read, but Ita can.",
+   "ref": "story.CHAINS.zebua.2.scene.1.2",
+   "who": "zebua",
+   "mood": "sad",
+   "max": null,
+   "tr": "Ibinenta ni Debora si Tuti. Ang malaking inahing baboy. Dalawampung taon ng biik. Hindi raw marunong magbasa ang inahing baboy, pero si Ita, marunong."
+  },
+  {
+   "en": "Our girl, a vet. Hm. I said it out loud. Now it's true.",
+   "ref": "story.CHAINS.zebua.2.scene.2.2",
+   "who": "zebua",
+   "mood": "proud",
+   "max": null,
+   "tr": "Ang anak namin, beterinaryo. Hm. Sinabi ko nang malakas. Totoo na ngayon."
+  },
+  {
+   "en": "Every holiday I'll look after your animals. In term, Yoel runs my rota and I check him by video. He hates it.",
+   "ref": "story.CHAINS.zebua.2.scene.3.2",
+   "who": "ita",
+   "mood": "determined",
+   "max": null,
+   "tr": "Tuwing bakasyon, aalagaan ko ang mga hayop mo. Kapag may klase, si Yoel ang hahawak ng rota ko at iche-check ko siya sa video. Galit siya roon."
+  },
+  {
+   "en": "And when I qualify, every day. That's a promise. Write it down. In pen.",
+   "ref": "story.CHAINS.zebua.2.scene.4.2",
+   "who": "ita",
+   "mood": "proud",
+   "max": null,
+   "tr": "At kapag lisensyado na ako, araw-araw. Pangako 'yan. Isulat mo. Sa ballpen."
+  },
+  {
+   "en": "In pen. Like a vet.",
+   "ref": "story.CHAINS.zebua.2.scene.5.2",
+   "who": "me",
+   "mood": "happy",
+   "max": null,
+   "tr": "Sa ballpen. Parang vet."
+  },
+  {
+   "en": "Hold her head. Talk to her. Not about Jakarta, she doesn't care about Jakarta.",
+   "ref": "story.CHAINS.zebua.3.scene.0.2",
+   "who": "ita",
+   "mood": "determined",
+   "max": null,
+   "tr": "Hawakan mo ang ulo niya. Kausapin mo siya. Hindi tungkol sa Jakarta, wala siyang pakialam sa Jakarta."
+  },
+  {
+   "en": "Back legs first. I've done this on a plastic cow. Plastic cows don't kick.",
+   "ref": "story.CHAINS.zebua.3.scene.1.2",
+   "who": "ita",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Hulihang paa muna. Nagawa ko na ito sa plastik na baka. Hindi naninipa ang plastik na baka."
+  },
+  {
+   "en": "She's breathing. dr. Rina, she's breathing!",
+   "ref": "story.CHAINS.zebua.3.scene.2.2",
+   "who": "ita",
+   "mood": "happy",
+   "max": null,
+   "tr": "Humihinga siya. dr. Rina, humihinga siya!"
+  },
+  {
+   "en": "Hm. I'm not crying. The barn is dusty.",
+   "ref": "story.CHAINS.zebua.3.scene.3.2",
+   "who": "zebua",
+   "mood": "crying",
+   "max": null,
+   "tr": "Hm. Hindi ako umiiyak. Maalikabok lang ang kamalig."
+  },
+  {
+   "en": "She read me the vet books every night since she was eight. Now she writes in them.",
+   "ref": "story.CHAINS.zebua.3.scene.4.2",
+   "who": "zebua",
+   "mood": "proud",
+   "max": null,
+   "tr": "Binabasahan niya ako ng mga libro ng beterinaryo gabi-gabi mula noong walong taon siya. Ngayon, siya na ang nagsusulat sa mga iyon."
+  },
+  {
+   "en": "Ear tag number one. Her name's yours. Don't argue, it's in pen.",
+   "ref": "story.CHAINS.zebua.3.scene.5.2",
+   "who": "ita",
+   "mood": "proud",
+   "max": null,
+   "tr": "Ear tag numero uno. Pangalan mo ang pangalan niya. Huwag ka nang kumontra, naka-ballpen na."
+  },
+  {
+   "en": "The lost shipment",
+   "ref": "story.CHAINS.hendra.0.title",
+   "who": "hendra",
+   "mood": null,
+   "max": null,
+   "tr": "Ang nawawalang padala"
+  },
+  {
+   "en": "The price war",
+   "ref": "story.CHAINS.hendra.1.title",
+   "who": "hendra",
+   "mood": null,
+   "max": null,
+   "tr": "Ang price war"
+  },
+  {
+   "en": "Partners",
+   "ref": "story.CHAINS.hendra.2.title",
+   "who": "hendra",
+   "mood": null,
+   "max": null,
+   "tr": "Mga partner"
+  },
+  {
+   "en": "Akong's abacus",
+   "ref": "story.CHAINS.hendra.3.title",
+   "who": "hendra",
+   "mood": null,
+   "max": null,
+   "tr": "Ang sempoa ni Akong"
+  },
+  {
+   "en": "A crate of seed packets went missing between Gawalo and Molaö. Pak Halawa might know. Get friendly with him and ask? Very urgent. Moderately urgent.",
+   "ref": "story.CHAINS.hendra.0.ask",
+   "who": "hendra",
+   "mood": null,
+   "max": null,
+   "tr": "May nawawalang kahon ng seed packet sa pagitan ng Gawalo at Molaö. Baka alam ni Pak Halawa. Kaibiganin mo siya at magtanong? Napaka-urgent. Medyo urgent."
+  },
+  {
+   "en": "A big supplier in Gawalo is undercutting me. Local produce is my answer. Three eggs and two milk for my shelf?",
+   "ref": "story.CHAINS.hendra.1.ask",
+   "who": "hendra",
+   "mood": null,
+   "max": null,
+   "tr": "May malaking supplier sa Gawalo na binabarat ako sa presyo. Lokal na produkto ang sagot ko. Tatlong itlog at dalawang gatas para sa istante ko?"
+  },
+  {
+   "en": "Grow your farm to level 6 and I'll make you a partner in my seed business. Not a real partner. A seed partner. Very interesting.",
+   "ref": "story.CHAINS.hendra.2.ask",
+   "who": "hendra",
+   "mood": null,
+   "max": null,
+   "tr": "Palakihin mo ang bukid mo hanggang level 6 at gagawin kitang partner sa negosyo ko ng binhi. Hindi totoong partner. Seed partner. Napaka-interesting."
+  },
+  {
+   "en": "Imlek is coming. I want to close a book. Not the shop, a book. Come after hours with two truffles for the table, and bring Ina Mawar to laugh at me.",
+   "ref": "story.CHAINS.hendra.3.ask",
+   "who": "hendra",
+   "mood": null,
+   "max": null,
+   "tr": "Malapit na ang Imlek. Gusto kong magsara ng isang libro. Hindi ang tindahan, isang libro. Pumunta ka pagkasara, magdala ng dalawang truffle para sa mesa, at isama mo si Ina Mawar para pagtawanan ako."
+  },
+  {
+   "en": "That crate? Under my driver's seat. It was raining, I kept it dry. Nobody asked for it.",
+   "ref": "story.CHAINS.hendra.0.scene.0.2",
+   "who": "halawa",
+   "mood": "laugh",
+   "max": null,
+   "tr": "'Yung kahon? Nasa ilalim ng upuan ko sa manibela. Umuulan noon, pinanatili kong tuyo. Walang naghanap."
+  },
+  {
+   "en": "Three weeks! Three weeks I phoned Gawalo, and it was under a seat in Molaö.",
+   "ref": "story.CHAINS.hendra.0.scene.1.2",
+   "who": "hendra",
+   "mood": "shocked",
+   "max": null,
+   "tr": "Tatlong linggo! Tatlong linggo akong tumatawag sa Gawalo, at nasa ilalim lang pala ng upuan sa Molaö."
+  },
+  {
+   "en": "Three generations of trading and the best warehouse in Molaö is a bus seat.",
+   "ref": "story.CHAINS.hendra.0.scene.2.2",
+   "who": "hendra",
+   "mood": "happy",
+   "max": null,
+   "tr": "Tatlong henerasyon ng pangangalakal, at ang pinakamagandang bodega sa Molaö ay upuan ng bus."
+  },
+  {
+   "en": "My grandfather came up from Gawalo in 1958 with one cart. Now look. Ten shelves and a fridge.",
+   "ref": "story.CHAINS.hendra.0.scene.3.2",
+   "who": "hendra",
+   "mood": "proud",
+   "max": null,
+   "tr": "Dumating ang lolo ko mula Gawalo noong 1958, may isang kariton. Ngayon, tingnan mo. Sampung istante at isang ref."
+  },
+  {
+   "en": "Pak Halawa, storage fee? ...No? Very interesting. Free storage. I'll write it in.",
+   "ref": "story.CHAINS.hendra.0.scene.4.2",
+   "who": "hendra",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Pak Halawa, storage fee? ...Wala? Napaka-interesting. Libreng storage. Isusulat ko."
+  },
+  {
+   "en": "The city brings cheap eggs. I bring eggs from a farm with a PLC. Guess which sells.",
+   "ref": "story.CHAINS.hendra.1.scene.0.2",
+   "who": "hendra",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Murang itlog ang dala ng lungsod. Ako, itlog mula sa bukid na may PLC. Hulaan mo kung alin ang mabenta."
+  },
+  {
+   "en": "And the supplier is courting Pak Budi's resort. Cheap eggs in, Molaö out. Not on my shelf.",
+   "ref": "story.CHAINS.hendra.1.scene.1.2",
+   "who": "hendra",
+   "mood": "nervous",
+   "max": null,
+   "tr": "At nililigawan ng supplier ang resort ni Pak Budi. Murang itlog papasok, Molaö palabas. Hindi sa istante ko."
+  },
+  {
+   "en": "'PLC eggs.' You wrote that on the sign.",
+   "ref": "story.CHAINS.hendra.1.scene.2.2",
+   "who": "me",
+   "mood": "laugh",
+   "max": null,
+   "tr": "'PLC eggs.' Isinulat mo talaga 'yan sa karatula."
+  },
+  {
+   "en": "Marketing. Ci Ling says it's lying. It's not lying. The PLC watered the grass the hens walked on.",
+   "ref": "story.CHAINS.hendra.1.scene.3.2",
+   "who": "hendra",
+   "mood": "proud",
+   "max": null,
+   "tr": "Marketing. Pagsisinungaling daw, sabi ni Ci Ling. Hindi pagsisinungaling. Ang PLC ang nagdilig ng damong nilakaran ng mga manok."
+  },
+  {
+   "en": "Sold out by noon. Here: two market days on me. Friends' price. Almost free.",
+   "ref": "story.CHAINS.hendra.1.scene.4.2",
+   "who": "hendra",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Ubos bago magtanghali. Heto: dalawang araw ng palengke, sagot ko. Presyong kaibigan. Halos libre."
+  },
+  {
+   "en": "A counter just for seeds, with the rare ones from the city at the front. For partners, cost price.",
+   "ref": "story.CHAINS.hendra.2.scene.0.2",
+   "who": "hendra",
+   "mood": "proud",
+   "max": null,
+   "tr": "Isang counter para lang sa binhi, nasa harap ang mga bihira mula sa lungsod. Para sa mga partner, presyong puhunan."
+  },
+  {
+   "en": "Koh Hendra, giving something at cost price?",
+   "ref": "story.CHAINS.hendra.2.scene.1.2",
+   "who": "me",
+   "mood": "starstruck",
+   "max": null,
+   "tr": "Koh Hendra, nagbibigay ng kahit ano sa presyong puhunan?"
+  },
+  {
+   "en": "Pak Budi offered me 'exclusive supplier'. My exclusives are the people who owe me money. Which is everybody.",
+   "ref": "story.CHAINS.hendra.2.scene.2.2",
+   "who": "hendra",
+   "mood": "determined",
+   "max": null,
+   "tr": "Inalok ako ni Pak Budi na maging 'exclusive supplier'. Ang mga exclusive ko ay ang mga taong may utang sa akin. Ibig sabihin, lahat."
+  },
+  {
+   "en": "So I said no. Then I said it again, louder, so Ina Mawar could hear it across the pasar.",
+   "ref": "story.CHAINS.hendra.2.scene.3.2",
+   "who": "hendra",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Kaya hindi ang sagot ko. Tapos inulit ko, mas malakas, para marinig ni Ina Mawar mula sa kabilang dulo ng pasar."
+  },
+  {
+   "en": "Don't tell anyone about the cost price. My reputation.",
+   "ref": "story.CHAINS.hendra.2.scene.4.2",
+   "who": "hendra",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Huwag mong ipagsasabi ang tungkol sa presyong puhunan. Ang reputasyon ko."
+  },
+  {
+   "en": "The bon book. Twenty years of rice on credit. Kerosene. School shoes. Nobody paid. I never asked.",
+   "ref": "story.CHAINS.hendra.3.scene.0.2",
+   "who": "hendra",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Ang listahan ng utang. Dalawampung taon ng bigas na pautang. Gaas. Sapatos pang-eskuwela. Walang nagbayad. Hindi ako naningil."
+  },
+  {
+   "en": "Koh! Half the market owes you, and you let me call you stingy for twenty years?",
+   "ref": "story.CHAINS.hendra.3.scene.1.2",
+   "who": "mawar",
+   "mood": "shocked",
+   "max": null,
+   "tr": "Koh! Kalahati ng palengke may utang sa iyo, at hinayaan mo akong tawagin kang kuripot nang dalawampung taon?"
+  },
+  {
+   "en": "Good for business. Nobody borrows from a generous man. They borrow from a stingy one and feel clever.",
+   "ref": "story.CHAINS.hendra.3.scene.2.2",
+   "who": "hendra",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Maganda sa negosyo. Walang umuutang sa taong galante. Sa kuripot sila umuutang, para pakiramdam nila ang tatalino nila."
+  },
+  {
+   "en": "After the big quake your grandfather paid a month ahead for the village. 'Put it in your little book.' He knew.",
+   "ref": "story.CHAINS.hendra.3.scene.3.2",
+   "who": "hendra",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Pagkatapos ng malakas na lindol, nagbayad nang isang buwang abante ang lolo mo para sa buong baryo. 'Isulat mo sa maliit mong libro.' Alam niya."
+  },
+  {
+   "en": "New year, clean ledger. Ci Ling says I can forgive it all if I stop pretending. Very interesting deal. Accepted.",
+   "ref": "story.CHAINS.hendra.3.scene.4.2",
+   "who": "hendra",
+   "mood": "determined",
+   "max": null,
+   "tr": "Bagong taon, malinis na ledger. Puwede ko raw patawarin lahat, sabi ni Ci Ling, kung titigil na ako sa pagkukunwari. Napaka-interesting na deal. Tinatanggap ko."
+  },
+  {
+   "en": "Kevin wants an app. You get the abacus. You know how to count what matters.",
+   "ref": "story.CHAINS.hendra.3.scene.5.2",
+   "who": "hendra",
+   "mood": "proud",
+   "max": null,
+   "tr": "App ang gusto ni Kevin. Sa iyo ang sempoa. Marunong kang magbilang ng mahalaga."
+  },
+  {
+   "en": "I'm still telling everyone you're stingy.",
+   "ref": "story.CHAINS.hendra.3.scene.6.2",
+   "who": "mawar",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Sasabihin ko pa rin sa lahat na kuripot ka."
+  },
+  {
+   "en": "Please. My reputation.",
+   "ref": "story.CHAINS.hendra.3.scene.7.2",
+   "who": "hendra",
+   "mood": "happy",
+   "max": null,
+   "tr": "Sige lang, pakiusap. Para sa reputasyon ko."
+  },
+  {
+   "en": "Who's buying?",
+   "ref": "story.CHAINS.mawar.0.title",
+   "who": "mawar",
+   "mood": null,
+   "max": null,
+   "tr": "Sino ang bumibili?"
+  },
+  {
+   "en": "The resort man",
+   "ref": "story.CHAINS.mawar.1.title",
+   "who": "mawar",
+   "mood": null,
+   "max": null,
+   "tr": "Ang taga-resort"
+  },
+  {
+   "en": "The seed trail",
+   "ref": "story.CHAINS.mawar.2.title",
+   "who": "mawar",
+   "mood": null,
+   "max": null,
+   "tr": "Ang bakas ng binhi"
+  },
+  {
+   "en": "Read it to me",
+   "ref": "story.CHAINS.mawar.3.title",
+   "who": "mawar",
+   "mood": null,
+   "max": null,
+   "tr": "Basahin mo sa akin"
+  },
+  {
+   "en": "Every price in Pasar Molaö goes through my ears. Bring me two eggs and I'll tell you who's buying what.",
+   "ref": "story.CHAINS.mawar.0.ask",
+   "who": "mawar",
+   "mood": null,
+   "max": null,
+   "tr": "Bawat presyo sa Pasar Molaö, dumadaan sa tainga ko. Dalhan mo ako ng dalawang itlog at sasabihin ko sa iyo kung sino ang bumibili ng ano."
+  },
+  {
+   "en": "That Jakarta man asks everyone the price of things. Pak Budi. Get to know him: I want to know what he's up to.",
+   "ref": "story.CHAINS.mawar.1.ask",
+   "who": "mawar",
+   "mood": null,
+   "max": null,
+   "tr": "'Yung taga-Jakarta, tinatanong ang lahat ng presyo ng kung anu-ano. Si Pak Budi. Kilalanin mo siya: gusto kong malaman kung ano ang binabalak niya."
+  },
+  {
+   "en": "I heard about old seeds nobody wants. Reach level 5 and I'll tell you where.",
+   "ref": "story.CHAINS.mawar.2.ask",
+   "who": "mawar",
+   "mood": null,
+   "max": null,
+   "tr": "May nabalitaan akong lumang binhi na walang may gusto. Umabot ka sa level 5 at sasabihin ko kung saan."
+  },
+  {
+   "en": "Close the stall with me tonight. Bring your eyes. Mine are fine for prices.",
+   "ref": "story.CHAINS.mawar.3.ask",
+   "who": "mawar",
+   "mood": null,
+   "max": null,
+   "tr": "Samahan mo akong magsara ng puwesto mamayang gabi. Dalhin mo ang mga mata mo. Ang akin, ayos lang para sa presyo."
+  },
+  {
+   "en": "Chili's up on Thursdays, the Talewu women pickle. Mangoes drop after rain. Eggs never drop. Eggs are loyal.",
+   "ref": "story.CHAINS.mawar.0.scene.0.2",
+   "who": "mawar",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Tumataas ang sili tuwing Huwebes, nag-aatsara ang mga babae ng Talewu. Bumababa ang mangga pagkatapos ng ulan. Ang itlog, hindi bumababa. Tapat ang itlog."
+  },
+  {
+   "en": "And your grandfather? Always sold early, always went home at noon for his nap.",
+   "ref": "story.CHAINS.mawar.0.scene.1.2",
+   "who": "mawar",
+   "mood": "thinking",
+   "max": null,
+   "tr": "At ang lolo mo? Laging maagang nakakabenta, laging umuuwi nang tanghali para umidlip."
+  },
+  {
+   "en": "Mondays he bought one boiled egg 'for the bus'. Exact coins, wrapped in a torn page from his notebook.",
+   "ref": "story.CHAINS.mawar.0.scene.2.2",
+   "who": "mawar",
+   "mood": "happy",
+   "max": null,
+   "tr": "Tuwing Lunes, bumibili siya ng isang nilagang itlog 'para sa bus'. Eksaktong barya, nakabalot sa punit na pahina ng kuwaderno niya."
+  },
+  {
+   "en": "I kept one wrapper. Look. Half a drawing. Six years I've stared at it. It's not a price, that much I know.",
+   "ref": "story.CHAINS.mawar.0.scene.3.2",
+   "who": "mawar",
+   "mood": "proud",
+   "max": null,
+   "tr": "Itinago ko ang isang balot. Tingnan mo. Kalahating drawing. Anim na taon ko na itong tinititigan. Hindi ito presyo, 'yan lang ang alam ko."
+  },
+  {
+   "en": "It's a rung of the GH-1 program: the pump interlock. Grandpa paid for an egg with my favourite page.",
+   "ref": "story.CHAINS.mawar.0.scene.4.2",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Isang rung po ito ng GH-1 program: ang pump interlock. Ipinambayad ni Lolo sa itlog ang paborito kong pahina."
+  },
+  {
+   "en": "He asked me how much for the market. The whole market. Like Pasar Molaö was a bag of chilies.",
+   "ref": "story.CHAINS.mawar.1.scene.0.2",
+   "who": "mawar",
+   "mood": "shocked",
+   "max": null,
+   "tr": "Tinanong niya ako kung magkano ang palengke. Ang buong palengke. Na parang supot ng sili ang Pasar Molaö."
+  },
+  {
+   "en": "Ina, I think he asked how much it costs to rent a stall.",
+   "ref": "story.CHAINS.mawar.1.scene.1.2",
+   "who": "me",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Ina, sa tingin ko po, tinanong niya kung magkano ang upa sa isang puwesto."
+  },
+  {
+   "en": "Same thing, in a Jakarta mouth. First the rent, then a roof, then a kiosk row with a fence round it.",
+   "ref": "story.CHAINS.mawar.1.scene.2.2",
+   "who": "mawar",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Pareho lang 'yan, sa bibig ng taga-Jakarta. Una ang upa, tapos bubong, tapos hilera ng kiosk na may bakod sa paligid."
+  },
+  {
+   "en": "Thirty years this tarp has stood on this spot. Yanus put the poles in. Eleven years gone, and they still stand.",
+   "ref": "story.CHAINS.mawar.1.scene.3.2",
+   "who": "mawar",
+   "mood": "sad",
+   "max": null,
+   "tr": "Tatlumpung taon nang nakatayo ang trapal na ito sa puwestong ito. Si Yanus ang nagbaon ng mga poste. Labing-isang taon na siyang wala, at nakatayo pa rin ang mga ito."
+  },
+  {
+   "en": "So we keep our eyes open. The market hears everything, and I hear the market.",
+   "ref": "story.CHAINS.mawar.1.scene.4.2",
+   "who": "mawar",
+   "mood": "determined",
+   "max": null,
+   "tr": "Kaya magmamasid tayo. Naririnig ng palengke ang lahat, at naririnig ko ang palengke."
+  },
+  {
+   "en": "Pak Budi asks questions the way Ina Mawar sells eggs: cheerfully, and to everyone.",
+   "ref": "story.CHAINS.mawar.1.scene.5.2",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Nagtatanong si Pak Budi gaya ng pagbebenta ni Ina Mawar ng itlog: masaya, at sa lahat."
+  },
+  {
+   "en": "The old agriculture office in Gawalo keeps seeds from the 1980s. Island rice, beans, and vanilla someone planted when the price went mad.",
+   "ref": "story.CHAINS.mawar.2.scene.0.2",
+   "who": "mawar",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Ang lumang opisina ng agrikultura sa Gawalo, may tagong binhi mula pa noong 1980s. Palay ng isla, mga bins, at banilyang itinanim ng kung sino noong nabaliw ang presyo."
+  },
+  {
+   "en": "Start with the vanilla. It pays for the rest. Rice is for love, vanilla is for school fees.",
+   "ref": "story.CHAINS.mawar.2.scene.1.2",
+   "who": "mawar",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Unahin mo ang banilya. Ito ang magbabayad sa iba. Ang palay ay para sa pag-ibig, ang banilya ay para sa matrikula."
+  },
+  {
+   "en": "How do you know what's in a seed store nobody visits?",
+   "ref": "story.CHAINS.mawar.2.scene.2.2",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Paano po ninyo nalalaman ang laman ng bodega ng binhi na walang dumadalaw?"
+  },
+  {
+   "en": "The man there reads me the labels over the phone. My eyes are for prices. Anyway.",
+   "ref": "story.CHAINS.mawar.2.scene.3.2",
+   "who": "mawar",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Binabasa sa akin ng lalaki roon ang mga label sa telepono. Ang mga mata ko ay para sa presyo. Basta."
+  },
+  {
+   "en": "Nobody goes. You would. You've got the face of somebody who'd go.",
+   "ref": "story.CHAINS.mawar.2.scene.4.2",
+   "who": "mawar",
+   "mood": "happy",
+   "max": null,
+   "tr": "Walang pumupunta. Ikaw, pupunta ka. Mukha kang taong pupunta."
+  },
+  {
+   "en": "Six letters. One every Natal, in my cash tin. I know the first word. Elisabet. Nobody calls me that.",
+   "ref": "story.CHAINS.mawar.3.scene.0.2",
+   "who": "mawar",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Anim na liham. Isa tuwing Natal, sa lata ng pera ko. Alam ko ang unang salita. Elisabet. Walang tumatawag sa akin nang ganyan."
+  },
+  {
+   "en": "'Elisabet. Your stall is the first thing I look for on my round, and the last thing I think of at night.'",
+   "ref": "story.CHAINS.mawar.3.scene.1.2",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": "'Elisabet. Ang puwesto mo ang unang hinahanap ko sa aking ruta, at ang huling naiisip ko sa gabi.'"
+  },
+  {
+   "en": "You knew, that day with the price list. You kept quiet. That's rarer than eggs.",
+   "ref": "story.CHAINS.mawar.3.scene.2.2",
+   "who": "mawar",
+   "mood": "sad",
+   "max": null,
+   "tr": "Alam mo na, noong araw ng listahan ng presyo. Nanahimik ka. Mas bihira pa 'yan kaysa itlog."
+  },
+  {
+   "en": "Six years. And I thought he was writing to complain about the price of onions.",
+   "ref": "story.CHAINS.mawar.3.scene.3.2",
+   "who": "mawar",
+   "mood": "crying",
+   "max": null,
+   "tr": "Anim na taon. At akala ko, sumusulat siya para magreklamo sa presyo ng sibuyas."
+  },
+  {
+   "en": "Don't you dare tell the market I cried. I'll tell them you squeezed tomatoes.",
+   "ref": "story.CHAINS.mawar.3.scene.4.2",
+   "who": "mawar",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Subukan mong sabihin sa palengke na umiyak ako. Sasabihin kong pinipisil mo ang mga kamatis."
+  },
+  {
+   "en": "Write this. 'Filemon. I couldn't read your letters. Now I have. The answer to all six: ask me out loud.'",
+   "ref": "story.CHAINS.mawar.3.scene.5.2",
+   "who": "mawar",
+   "mood": "determined",
+   "max": null,
+   "tr": "Isulat mo ito. 'Filemon. Hindi ko mabasa ang mga liham mo. Ngayon, nabasa ko na. Ang sagot sa anim: tanungin mo ako nang malakas.'"
+  },
+  {
+   "en": "Seal it. Give it to him. And take the scarf: red, so I can always find you in a crowd.",
+   "ref": "story.CHAINS.mawar.3.scene.6.2",
+   "who": "mawar",
+   "mood": "happy",
+   "max": null,
+   "tr": "Selyuhan mo. Ibigay mo sa kanya. At kunin mo ang bandana: pula, para lagi kitang mahanap sa gitna ng maraming tao."
+  }
+ ]
+}

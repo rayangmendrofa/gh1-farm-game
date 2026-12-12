@@ -1,0 +1,3073 @@
+{
+ "_meta": {
+  "chunk": "T4",
+  "lang": "fil",
+  "source_rev": "1c03b37"
+ },
+ "entries": [
+  {
+   "en": "Good mooorning, Molaö! Jeremi Gulö, forty years a radio voice in Medan, now farming the windy hill. Call me Bang Jeremi. Nobody does.",
+   "ref": "talk_road.POOLS.jeremy.greet.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Magandang umaaaga, Molaö! Si Jeremi Gulö ito, apatnapung taong boses sa radyo sa Medan, ngayon ay nagsasaka sa mahanging burol. Tawagin n'yo akong Bang Jeremi. Walang tumatawag."
+  },
+  {
+   "en": "Ah! A new voice on the frequency! Jeremi Gulö, the hill with the enormous tractor. Yes, she's mine. No, she doesn't fit.",
+   "ref": "talk_road.POOLS.jeremy.greet.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ah! May bagong boses sa frequency! Jeremi Gulö, ng burol na may napakalaking traktora. Oo, akin siya. Hindi, hindi siya kasya."
+  },
+  {
+   "en": "Good aaafternoon, farmer! Today's listener of the day: you. Prize: nothing. Congratulations.",
+   "ref": "talk_road.POOLS.jeremy.greet.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Magandang haaapon, magsasaka! Listener of the day natin ngayon: ikaw. Premyo: wala. Congratulations."
+  },
+  {
+   "en": "My co-host! Pull up a crate. Si Gajah is resting. By resting I mean stuck.",
+   "ref": "talk_road.POOLS.jeremy.greet.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang co-host ko! Kumuha ka ng kahon at umupo. Nagpapahinga ang Si Gajah. Ang ibig kong sabihin, naipit."
+  },
+  {
+   "en": "Ah, you. The elders call me Ama Daniel, the sheep call me nothing, and you call me by my name. Stay a while.",
+   "ref": "talk_road.POOLS.jeremy.greet.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ah, ikaw. Ama Daniel ang tawag sa akin ng matatanda, walang tawag sa akin ang mga tupa, at ikaw, pangalan ko ang tawag mo. Dito ka muna."
+  },
+  {
+   "en": "Ya'ahowu, my friend! I practised that all morning. Pak Halawa says I still say it like a man from Medan.",
+   "ref": "talk_road.POOLS.jeremy.greet.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ya'ahowu, kaibigan! Buong umaga ko 'yang pinraktis. Sabi ni Pak Halawa, para pa rin daw akong taga-Medan kung bumigkas."
+  },
+  {
+   "en": "You know, on air I always pictured one listener. Now I know what they look like. Muddier than I imagined.",
+   "ref": "talk_road.POOLS.jeremy.greet.3.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Alam mo, sa ere, lagi akong may iniisip na iisang tagapakinig. Ngayon alam ko na ang itsura niya. Mas maputik kaysa inakala ko."
+  },
+  {
+   "en": "Come up the hill, the wind's good and the kopi's better. No segments today. Just two people talking.",
+   "ref": "talk_road.POOLS.jeremy.greet.3.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Akyat ka sa burol, maganda ang hangin at mas maganda ang kopi. Walang segment ngayon. Dalawang taong nag-uusap lang."
+  },
+  {
+   "en": "Bu Lusi says I bought the tractor first and the farm second. She's the accountant. She's right, and she's written it down.",
+   "ref": "talk_road.POOLS.jeremy.chat.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sabi ni Bu Lusi, inuna ko raw ang traktora bago ang bukid. Siya ang accountant. Tama siya, at nakasulat pa."
+  },
+  {
+   "en": "I named her Si Gajah, the Elephant. She doesn't fit anywhere either. We understand each other.",
+   "ref": "talk_road.POOLS.jeremy.chat.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pinangalanan ko siyang Si Gajah, ang Elepante. Hindi rin siya kasya kahit saan. Nagkakaintindihan kami."
+  },
+  {
+   "en": "Si Gajah has three gears: slow, slower, and through the hedge.",
+   "ref": "talk_road.POOLS.jeremy.chat.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Si Gajah: tatlong gear. Mabagal, mas mabagal, at diretso sa bakod."
+  },
+  {
+   "en": "Somebody at the market called me 'the Medan man'. I was born two hundred metres from that market. Bah!",
+   "ref": "talk_road.POOLS.jeremy.chat.3",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "May tumawag sa akin sa palengke na 'ang taga-Medan'. Dalawandaang metro mula sa palengkeng iyon ako ipinanganak. Bah!"
+  },
+  {
+   "en": "Voice exercises at half past five, aimed at the sheep. They've stopped running away. I'm choosing to call it respect.",
+   "ref": "talk_road.POOLS.jeremy.chat.4",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Voice exercises nang alas-singko y medya, nakaharap sa mga tupa. Hindi na sila tumatakbo palayo. Respeto ang tawag ko riyan."
+  },
+  {
+   "en": "Kak Yuni says it's 'Kak', not 'Mbak'. Forty years in Medan, the word just falls out. She's very patient. Then she isn't.",
+   "ref": "talk_road.POOLS.jeremy.chat.5",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sabi ni Kak Yuni, 'Kak' daw, hindi 'Mbak'. Apatnapung taon sa Medan, kusang lumalabas ang salita. Napakapasensiyosa niya. Hanggang hindi na."
+  },
+  {
+   "en": "Pak Halawa still calls me Remi, like in SD. Fifty years, and the man has never once used my stage name.",
+   "ref": "talk_road.POOLS.jeremy.chat.6",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Remi pa rin ang tawag sa akin ni Pak Halawa, gaya noong SD. Limampung taon, at ni minsan hindi niya ginamit ang stage name ko."
+  },
+  {
+   "en": "On the radio you never let it go quiet. Dead air, we called it. Up here the silence is full of crickets. I'm learning to leave it.",
+   "ref": "talk_road.POOLS.jeremy.chat.7",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sa radyo, hindi mo hinahayaang tumahimik. Dead air ang tawag namin diyan. Dito sa itaas, puno ng kuliglig ang katahimikan. Natututo akong hayaan ito."
+  },
+  {
+   "en": "Advice from a beginner: measure the gate before you buy the tractor. Then measure it again. Then buy a smaller tractor.",
+   "ref": "talk_road.POOLS.jeremy.chat.8",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Payo ng baguhan: sukatin mo ang gate bago ka bumili ng traktora. Sukatin mo ulit. Saka bumili ng mas maliit na traktora."
+  },
+  {
+   "en": "My farm shop has two shelves and a bell. I narrate every sale. Ina Mawar says it frightens customers. They come back, Ina.",
+   "ref": "talk_road.POOLS.jeremy.chat.9",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dalawang istante at isang kampana ang farm shop ko. Isinasalaysay ko ang bawat benta. Sabi ni Ina Mawar, natatakot daw ang mga customer. Bumabalik naman sila, Ina."
+  },
+  {
+   "en": "dr. Rina says wear a hat. I say a broadcaster's hair is his signal. She has a stethoscope, so she wins.",
+   "ref": "talk_road.POOLS.jeremy.chat.10",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sabi ni dr. Rina, magsumbrero raw ako. Sabi ko, ang buhok ng broadcaster ang signal niya. May stethoscope siya, kaya siya ang panalo."
+  },
+  {
+   "en": "Pak Darto told me wrong-season potatoes are a lesson, not a crop. I've had a very educational year.",
+   "ref": "talk_road.POOLS.jeremy.chat.11",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sabi ni Pak Darto, ang patatas na itinanim sa maling panahon ay leksiyon, hindi ani. Napakarami kong natutunan ngayong taon."
+  },
+  {
+   "en": "Weather for Molaö: wet. Outlook: wetter. Back to you, sheep.",
+   "ref": "talk_road.POOLS.jeremy.lines.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Panahon sa Molaö: basa. Outlook: mas basa. Balik sa inyo, mga tupa."
+  },
+  {
+   "en": "A storm! On air I'd play something soothing. Up here I've put Si Gajah in the shed and I'm talking to the roof.",
+   "ref": "talk_road.POOLS.jeremy.lines.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bagyo! Sa ere, magpapatugtog ako ng nakakakalma. Dito, ipinasok ko ang Si Gajah sa shed at kinakausap ko ang bubong."
+  },
+  {
+   "en": "Clear skies over Bukit Angin. You can see Talewu lighthouse from my gate. What's left of my gate.",
+   "ref": "talk_road.POOLS.jeremy.lines.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Maaliwalas ang langit sa Bukit Angin. Tanaw ang parola ng Talewu mula sa gate ko. Sa natitira sa gate ko."
+  },
+  {
+   "en": "Thirty-four degrees, and dr. Rina is watching from the road. Fine. A hat. For the ratings.",
+   "ref": "talk_road.POOLS.jeremy.lines.3.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tatlumpu't apat na digri, at nakabantay si dr. Rina mula sa kalsada. Sige na. Sumbrero. Para sa ratings."
+  },
+  {
+   "en": "Rain on the tin roof. On air I'd have called it applause. With you sitting here, I'll just call it rain.",
+   "ref": "talk_road.POOLS.jeremy.lines.4.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ulan sa bubong na yero. Sa ere, palakpakan ang itatawag ko riyan. Pero ngayong nakaupo ka rito, ulan na lang."
+  },
+  {
+   "en": "Kemarau on the hill. The grass goes gold and the sheep go looking for greener opinions.",
+   "ref": "talk_road.POOLS.jeremy.lines.5.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kemarau (tag-init) sa burol. Nagiging ginto ang damo at naghahanap ang mga tupa ng mas luntiang opinyon."
+  },
+  {
+   "en": "In Medan the dry season was traffic and dust. Here it's dust and Pak Halawa's bus throwing it at me. I missed it.",
+   "ref": "talk_road.POOLS.jeremy.lines.6.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sa Medan, trapiko at alikabok ang tag-init. Dito, alikabok at ang bus ni Pak Halawa na ibinabato ito sa akin. Na-miss ko 'yon."
+  },
+  {
+   "en": "Pancaroba. The wind turns round, and so does Si Gajah, without asking me first.",
+   "ref": "talk_road.POOLS.jeremy.lines.7.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pancaroba. Umiikot ang hangin, at gayundin ang Si Gajah, nang hindi muna ako tinatanong."
+  },
+  {
+   "en": "The first sea winds! Bukit Angin earns its name. I've weighed down the farm shop with two rocks and myself.",
+   "ref": "talk_road.POOLS.jeremy.lines.8.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang unang hangin mula sa dagat! Karapat-dapat sa pangalan ang Bukit Angin. Pinabigatan ko ang farm shop ng dalawang bato at ng sarili ko."
+  },
+  {
+   "en": "Wet season. Si Gajah sinks a hand's width a day. By the end of the rains she'll be a monument.",
+   "ref": "talk_road.POOLS.jeremy.lines.9.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tag-ulan. Isang dangkal bawat araw lumulubog ang Si Gajah. Pagtapos ng ulan, monumento na siya."
+  },
+  {
+   "en": "The mud up here eats sandals. I've lost three. Pak Ndruru says he'll deliver them if they ever turn up.",
+   "ref": "talk_road.POOLS.jeremy.lines.10.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kumakain ng tsinelas ang putik dito. Tatlo na ang nawala sa akin. Sabi ni Pak Ndruru, ihahatid daw niya kapag lumitaw."
+  },
+  {
+   "en": "The rain's packing up. The hill smells green and my sheep look almost clean. Almost.",
+   "ref": "talk_road.POOLS.jeremy.lines.11.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nag-iimpake na ang ulan. Amoy-luntian ang burol at halos malinis na ang mga tupa ko. Halos."
+  },
+  {
+   "en": "Half sun, half shower, all mud. Like the weather segment the night our weatherman fell asleep.",
+   "ref": "talk_road.POOLS.jeremy.lines.12.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kalahating araw, kalahating ambon, buong putik. Parang weather segment noong gabing nakatulog ang weatherman namin."
+  },
+  {
+   "en": "Hari Sowaya! The Olayo contest at the market. Ina Mawar will win. I'll come second, loudly.",
+   "ref": "talk_road.POOLS.jeremy.lines.13.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hari Sowaya! Ang Olayo contest sa palengke. Mananalo si Ina Mawar. Pangalawa ako, nang malakas."
+  },
+  {
+   "en": "Full-basket day. My basket holds two eggs and one very proud cucumber. It's about taking part.",
+   "ref": "talk_road.POOLS.jeremy.lines.14.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Araw ng punong basket. Dalawang itlog at isang napakayabang na pipino ang laman ng basket ko. Ang mahalaga, sumali."
+  },
+  {
+   "en": "Hari Ulayang, and every kite goes up from MY hill. Forty years I pictured it. Today I'm holding the strings.",
+   "ref": "talk_road.POOLS.jeremy.lines.15.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hari Ulayang, at lahat ng saranggola ay lumilipad mula sa burol KO. Apatnapung taon ko 'yang inisip. Ngayon, ako ang may hawak ng pisi."
+  },
+  {
+   "en": "The young ones carry their stones to the Löwatö today. I never carried mine. At seventeen I was on a boat.",
+   "ref": "talk_road.POOLS.jeremy.lines.16.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dinadala ngayon ng mga kabataan ang kanilang bato sa Löwatö. Hindi ko nadala ang akin. Disisiyete ako noon, nasa barko na."
+  },
+  {
+   "en": "Hari Sowuli. The morning is for the ones we lost this year. I'll be quiet. You'll see. I can be quiet.",
+   "ref": "talk_road.POOLS.jeremy.lines.17.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hari Sowuli. Para sa mga nawala ngayong taon ang umaga. Tatahimik ako. Makikita mo. Kaya kong tumahimik."
+  },
+  {
+   "en": "Pekan Talewu! I'm reading the Odulö names out on the jetty. Ama Faogöli says no megaphone. It's broadcast quality, Ama.",
+   "ref": "talk_road.POOLS.jeremy.lines.18.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pekan Talewu! Ako ang babasa ng mga pangalan sa Odulö sa pantalan. Sabi ni Ama Faogöli, bawal ang megaphone. Broadcast quality po ito, Ama."
+  },
+  {
+   "en": "Malam Sinaru. Forty years my mother put out a lamp for me, facing the sea. This year nobody needs one for me. Strange.",
+   "ref": "talk_road.POOLS.jeremy.lines.19.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Malam Sinaru. Apatnapung taon, nagsisindi ang nanay ko ng lampara para sa akin, nakaharap sa dagat. Ngayong taon, wala nang kailangang magsindi para sa akin. Kakaiba."
+  },
+  {
+   "en": "One lamp for Bu Lusi in Medan, one for Daniel, two small ones for the grandchildren. My porch looks like a studio.",
+   "ref": "talk_road.POOLS.jeremy.lines.20.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Isang lampara para kay Bu Lusi sa Medan, isa para kay Daniel, dalawang maliliit para sa mga apo. Mukhang studio na ang balkonahe ko."
+  },
+  {
+   "en": "Good evening, Molaö, this is... nobody. Habit. Forty years of night shows. I still can't sleep before two.",
+   "ref": "talk_road.POOLS.jeremy.lines.21.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Magandang gabi, Molaö, ito si... wala. Nakasanayan. Apatnapung taon ng night show. Hindi pa rin ako makatulog bago mag-alas-dos."
+  },
+  {
+   "en": "Old cassettes on the porch. Want to hear 1987? It was a good year. My hair was in it.",
+   "ref": "talk_road.POOLS.jeremy.lines.22.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lumang cassette sa balkonahe. Gusto mong marinig ang 1987? Magandang taon 'yon. Kasama roon ang buhok ko."
+  },
+  {
+   "en": "Good mooorning, Molaö! Voice exercises done. The sheep applauded. One of them, anyway. Possibly a cough.",
+   "ref": "talk_road.POOLS.jeremy.lines.23.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Magandang umaaaga, Molaö! Tapos na ang voice exercises. Pumalakpak ang mga tupa. Isa sa kanila, kahit papaano. Baka ubo lang."
+  },
+  {
+   "en": "The gate's wide enough now. One gatepost short, but Si Gajah comes and goes like a lady. Thank you, co-host.",
+   "ref": "talk_road.POOLS.jeremy.lines.24.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sapat na ang lapad ng gate. Kulang ng isang poste, pero labas-pasok ang Si Gajah na parang donya. Salamat, co-host."
+  },
+  {
+   "en": "I hung the broken gatepost over the shop door. A trophy. Bu Lusi calls it evidence.",
+   "ref": "talk_road.POOLS.jeremy.lines.25.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Isinabit ko ang sirang poste ng gate sa ibabaw ng pinto ng shop. Tropeo. Ebidensiya ang tawag ni Bu Lusi."
+  },
+  {
+   "en": "Fence first, then buy things. I painted it on the shed. In big letters. Above the new thing I bought.",
+   "ref": "talk_road.POOLS.jeremy.lines.26.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bakod muna, saka bumili. Ipininta ko 'yan sa shed. Malalaking letra. Sa itaas ng bagong binili ko."
+  },
+  {
+   "en": "The sheep stay in now. I count them every morning. Twelve. The first audience I've ever been able to count.",
+   "ref": "talk_road.POOLS.jeremy.lines.27.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nasa loob na ang mga tupa. Binibilang ko sila tuwing umaga. Labindalawa. Ang unang audience na nabilang ko talaga."
+  },
+  {
+   "en": "Did you play the record? Loudly? Good. That was the last song my station played with a person at the desk.",
+   "ref": "talk_road.POOLS.jeremy.lines.28.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pinatugtog mo ba ang plaka? Malakas? Mabuti. 'Yon ang huling kantang pinatugtog ng istasyon ko na may taong nasa mesa."
+  },
+  {
+   "en": "No restaurant. Fine. Next time I'll ask before I announce. Ama Faogöli nearly fainted at the novelty.",
+   "ref": "talk_road.POOLS.jeremy.lines.29.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Walang restaurant. Sige. Sa susunod, magtatanong muna ako bago mag-anunsiyo. Muntik nang mahimatay si Ama Faogöli sa kabaguhan."
+  },
+  {
+   "en": "Your greenhouse waters itself now, on sunshine. Bah! On air the only thing that ran on sunshine was my breakfast show.",
+   "ref": "talk_road.POOLS.jeremy.lines.30.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kusa nang nagdidilig ang greenhouse mo, gamit ang araw. Bah! Sa ere, ang tanging tumatakbo sa sikat ng araw ay ang breakfast show ko."
+  },
+  {
+   "en": "More land! And Pak Budi circling it in a rental car. I sold his kind adverts for forty years. Count your fingers after.",
+   "ref": "talk_road.POOLS.jeremy.lines.31.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dagdag na lupa! At umiikot si Pak Budi diyan sakay ng rental car. Apatnapung taon akong nagbenta ng ads sa mga katulad niya. Bilangin mo ang mga daliri mo pagkatapos."
+  },
+  {
+   "en": "Half of Molaö came out for your grandmother. I didn't even need the megaphone. Well. I brought it.",
+   "ref": "talk_road.POOLS.jeremy.lines.32.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lumabas ang kalahati ng Molaö para sa Nenek mo. Hindi ko na kinailangan ang megaphone. Well. Dinala ko pa rin."
+  },
+  {
+   "en": "A farm that ran itself through a storm. Impressive. Also, between us, a little frightening. I know what machines replace.",
+   "ref": "talk_road.POOLS.jeremy.lines.33.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bukid na kusang tumakbo sa gitna ng bagyo. Kahanga-hanga. Pero, sa atin lang, medyo nakakatakot. Alam ko kung ano ang pinapalitan ng makina."
+  },
+  {
+   "en": "If the farm runs itself, someone should still talk to it at night. Leave me the night shift. I'm qualified.",
+   "ref": "talk_road.POOLS.jeremy.lines.34.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kung kusang tumatakbo ang bukid, dapat may kumakausap pa rin dito sa gabi. Akin na ang night shift. Kuwalipikado ako."
+  },
+  {
+   "en": "Yuni, Ita and Halawa to keep the farm. Good picks. Remi will run it like a timetable and love every minute.",
+   "ref": "talk_road.POOLS.jeremy.lines.35.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sina Yuni, Ita at Halawa ang mag-iingat ng bukid. Magagaling na pili. Patatakbuhin 'yan ni Remi na parang timetable at mamahalin niya bawat minuto."
+  },
+  {
+   "en": "My mother died in 1999 while I was on air. The show didn't stop. I read the weather. I've never told anyone up here.",
+   "ref": "talk_road.POOLS.jeremy.lines.36.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Namatay ang nanay ko noong 1999 habang nasa ere ako. Hindi tumigil ang show. Binasa ko ang weather. Wala pa akong pinagsabihan dito."
+  },
+  {
+   "en": "Every June a text came in to my request line: 'For Aminah. Any song.' Eight Junes. Funny, what you keep.",
+   "ref": "talk_road.POOLS.jeremy.lines.37.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tuwing Hunyo, may text na dumarating sa request line ko: 'Para kay Aminah. Kahit anong kanta.' Walong Hunyo. Nakakatawa kung ano ang hindi mo nakakalimutan."
+  },
+  {
+   "en": "You're back! Molaö, we have a guest in the studio! Sit. The farm's fine. I drive past it every morning, slowly, waving.",
+   "ref": "talk_road.POOLS.jeremy.lines.38.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bumalik ka! Molaö, may guest tayo sa studio! Upo. Ayos ang bukid. Dinadaanan ko tuwing umaga, dahan-dahan, kumakaway."
+  },
+  {
+   "en": "You asked me why I bought her. Nobody else asked. So people could see me. It's easier to say the second time.",
+   "ref": "talk_road.POOLS.jeremy.lines.39.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tinanong mo kung bakit ko siya binili. Walang ibang nagtanong. Para makita ako ng tao. Mas madaling sabihin sa pangalawang beses."
+  },
+  {
+   "en": "'Ambitious,' you said. I told Bu Lusi. She said 'expensive' is also a word. I prefer yours.",
+   "ref": "talk_road.POOLS.jeremy.lines.40.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "'Ambisyosa,' sabi mo. Sinabi ko kay Bu Lusi. Sabi niya, salita rin daw ang 'magastos'. Mas gusto ko 'yung sa 'yo."
+  },
+  {
+   "en": "'Molaö's only just starting to remember you.' I wrote it on a cassette label. It's on the shelf by my bed.",
+   "ref": "talk_road.POOLS.jeremy.lines.41.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "'Ngayon pa lang nagsisimulang maalala kayo ng Molaö.' Isinulat ko 'yan sa label ng cassette. Nasa istante sa tabi ng kama ko."
+  },
+  {
+   "en": "Wet day. I keep hearing you: forty years doesn't just go. It helps, on days like this.",
+   "ref": "talk_road.POOLS.jeremy.lines.42.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Maulan na araw. Paulit-ulit kong naririnig ang sinabi mo: hindi basta nawawala ang apatnapung taon. Nakakatulong, sa mga araw na ganito."
+  },
+  {
+   "en": "Five watts, Kak Yuni says. The harbour, the school, Fanuwö on a good day. I've started writing a first sentence.",
+   "ref": "talk_road.POOLS.jeremy.lines.43.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Limang watts, sabi ni Kak Yuni. Ang daungan, ang paaralan, ang Fanuwö kapag maganda ang panahon. Sinimulan ko nang isulat ang unang pangungusap."
+  },
+  {
+   "en": "Time for each other, you said. I took Pak Halawa a cassette. He pretended to hate it. He kept it.",
+   "ref": "talk_road.POOLS.jeremy.lines.44.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Panahon para sa isa't isa, sabi mo. Dinalhan ko si Pak Halawa ng cassette. Nagkunwari siyang ayaw niya. Itinago niya."
+  },
+  {
+   "en": "Milk for my kopi, truffles for my vanity! You've studied the talent. Saohagölö! Did I say that right? Don't tell Remi.",
+   "ref": "talk_road.POOLS.jeremy.love",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Gatas para sa kopi ko, truffles para sa banidad ko! Pinag-aralan mo ang talent. Saohagölö! Tama ba ang bigkas ko? 'Wag mong sabihin kay Remi."
+  },
+  {
+   "en": "A present! Ladies and gentlemen, the farmer is generous. I'll ring the shop bell in your honour.",
+   "ref": "talk_road.POOLS.jeremy.like",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Regalo! Mga binibini at ginoo, mapagbigay ang magsasaka. Patutunugin ko ang kampana ng shop bilang parangal sa 'yo."
+  },
+  {
+   "en": "Oysters. Bah. They look like ears. Forty years I worried about ears. Take it back, gently.",
+   "ref": "talk_road.POOLS.jeremy.dislike",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Talaba. Bah. Parang tainga. Apatnapung taon akong nag-alala sa tainga. Ibalik mo, nang dahan-dahan."
+  },
+  {
+   "en": "The radio",
+   "ref": "talk_road.POOLS.jeremy.topics.radio.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang radyo"
+  },
+  {
+   "en": "Forty years on the night show in Medan. Truck drivers, nurses, lonely students. I talked to all of them and knew none.",
+   "ref": "talk_road.POOLS.jeremy.topics.you.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Apatnapung taon sa night show sa Medan. Mga trak driver, nurse, malulungkot na estudyante. Kinausap ko silang lahat at wala akong nakilala ni isa."
+  },
+  {
+   "en": "I left Molaö at seventeen on the boat from Gawalo. Came home at sixty-two with a tractor. Some men buy a sports car.",
+   "ref": "talk_road.POOLS.jeremy.topics.you.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Umalis ako sa Molaö nang disisiyete, sakay ng barko mula Gawalo. Umuwi ako nang animnapu't dalawa, may traktora. May mga lalaking sports car ang binibili."
+  },
+  {
+   "en": "My son Daniel works in advertising and thinks his father has lost his mind. He's half right. The good half.",
+   "ref": "talk_road.POOLS.jeremy.topics.you.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nasa advertising ang anak kong si Daniel at akala niya nasiraan na ng bait ang tatay niya. Kalahati ang tama niya. Ang magandang kalahati."
+  },
+  {
+   "en": "Pak Zebua named a calf Jeremi. The finest honour of my career, and I once interviewed a governor's cousin.",
+   "ref": "talk_road.POOLS.jeremy.topics.news.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pinangalanan ni Pak Zebua ang isang guya na Jeremi. Pinakamataas na parangal sa karera ko, at minsan na akong nag-interview ng pinsan ng gobernador."
+  },
+  {
+   "en": "Pak Ndruru brought my cassette parcel and stayed an hour. He sang along. Terrible bass. Wonderful listener.",
+   "ref": "talk_road.POOLS.jeremy.topics.news.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dinala ni Pak Ndruru ang parcel kong cassette at nagtagal nang isang oras. Sumabay siyang kumanta. Pangit ang bass. Napakahusay na tagapakinig."
+  },
+  {
+   "en": "Koh Hendra wants me to record an advert for his shop. I've asked to be paid in truffles. Negotiations continue.",
+   "ref": "talk_road.POOLS.jeremy.topics.news.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Gusto ni Koh Hendra na mag-record ako ng advert para sa tindahan niya. Truffles ang hiningi kong bayad. Tuloy ang negosasyon."
+  },
+  {
+   "en": "On air you learn the gaps matter. Leave three seconds of silence and every listener leans in. Farming's the same. Wait.",
+   "ref": "talk_road.POOLS.jeremy.topics.radio.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sa ere, matututunan mong mahalaga ang mga puwang. Mag-iwan ka ng tatlong segundong katahimikan at lalapit ang bawat tagapakinig. Ganoon din ang pagsasaka. Maghintay."
+  },
+  {
+   "en": "My last night, I played the final record and said 'Jeremi, off air.' Then a machine read the time. I left before the news.",
+   "ref": "talk_road.POOLS.jeremy.topics.radio.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Huling gabi ko, pinatugtog ko ang huling plaka at sinabing 'Jeremi, off air.' Tapos isang makina ang nagbasa ng oras. Umalis ako bago ang balita."
+  },
+  {
+   "en": "Kak Yuni says she could build a little transmitter. Five watts. Don't say it near me. I'll get excited and buy a tower.",
+   "ref": "talk_road.POOLS.jeremy.topics.radio.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sabi ni Kak Yuni, kaya raw niyang gumawa ng maliit na transmitter. Limang watts. 'Wag n'yong babanggitin sa harap ko. Maeexcite ako at bibili ng tore."
+  },
+  {
+   "en": "The farm shop needs {what} by day {day}. I announced the special before I checked the shelf. And Bang Jeremi... has made an error.",
+   "ref": "talk_road.POOLS.jeremy.ask",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kailangan ng farm shop ng {what} pagsapit ng araw {day}. In-anunsiyo ko ang special bago ko tiningnan ang istante. At si Bang Jeremi... ay nagkamali."
+  },
+  {
+   "en": "Ladies and gentlemen, they delivered! Molaö's finest neighbour. I'll announce it from the hill. Jeremi, off air.",
+   "ref": "talk_road.POOLS.jeremy.thanks",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mga binibini at ginoo, naihatid nila! Ang pinakamahusay na kapitbahay ng Molaö. Iaanunsiyo ko mula sa burol. Jeremi, off air."
+  },
+  {
+   "en": "You hold the choke while Pak Jeremi turns the key. Si Gajah coughs, roars and drives straight through his hedge. He narrates it as a triumph.",
+   "ref": "talk_road.POOLS.jeremy.act",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ikaw ang may hawak ng choke habang pinipihit ni Pak Jeremi ang susi. Umubo ang Si Gajah, umungal, at dumiretso sa bakod niya. Ikinukuwento niya ito na parang tagumpay."
+  },
+  {
+   "en": "Mofanö ita! Halawa. Ama Natal, if you're from here. I drive the blue bus: Sinalu, Fanuwö, Molaö, Talewu, round again.",
+   "ref": "talk_road.POOLS.halawa.greet.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mofanö ita! Halawa. Ama Natal, kung taga-rito ka. Ako ang nagmamaneho ng asul na bus: Sinalu, Fanuwö, Molaö, Talewu, ikot ulit."
+  },
+  {
+   "en": "Alidar's grandchild. Same squint at a timetable. Front seat's taken. Ina Yasokhi. She won't move.",
+   "ref": "talk_road.POOLS.halawa.greet.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Apo ni Alidar. Parehong nanliliit ang mata sa timetable. May nakaupo na sa harap. Si Ina Yasokhi. Hindi siya aalis."
+  },
+  {
+   "en": "Morning. Bus is on time. Don't get used to it.",
+   "ref": "talk_road.POOLS.halawa.greet.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Umaga. On time ang bus. 'Wag kang masanay."
+  },
+  {
+   "en": "On you get, farmer. Hold the rail at pothole twelve.",
+   "ref": "talk_road.POOLS.halawa.greet.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sakay na, magsasaka. Kumapit ka sa barandilya pagdating sa lubak numero 12."
+  },
+  {
+   "en": "There's my regular. I'd save you a seat, but Ina Yasokhi would hear about it.",
+   "ref": "talk_road.POOLS.halawa.greet.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ayan ang suki ko. Ipagrereserba sana kita ng upuan, pero mababalitaan ni Ina Yasokhi."
+  },
+  {
+   "en": "Tiit-tiit-tiit. That one was for you. The bridge only gets two.",
+   "ref": "talk_road.POOLS.halawa.greet.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tiit-tiit-tiit. Para sa 'yo 'yon. Dalawa lang ang sa tulay."
+  },
+  {
+   "en": "Sit up front. Not as a passenger. As the one who tells me when I'm being stubborn.",
+   "ref": "talk_road.POOLS.halawa.greet.3.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Umupo ka sa harap. Hindi bilang pasahero. Bilang taong magsasabi sa akin kapag matigas ang ulo ko."
+  },
+  {
+   "en": "Next stop: your porch, for coffee. Unscheduled. Don't tell Ina Natal I can do unscheduled.",
+   "ref": "talk_road.POOLS.halawa.greet.3.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Susunod na hintuan: balkonahe mo, para magkape. Wala sa schedule. 'Wag mong sabihin kay Ina Natal na kaya ko ang wala sa schedule."
+  },
+  {
+   "en": "Thirty-five potholes from Molaö to Talewu. All named. Number twelve, by the bridge, is Pak Gubernur. He promised to fix it.",
+   "ref": "talk_road.POOLS.halawa.chat.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tatlumpu't limang lubak mula Molaö hanggang Talewu. Lahat may pangalan. Ang numero 12, sa tabi ng tulay, ay si Pak Gubernur. Nangako siyang aayusin."
+  },
+  {
+   "en": "The bus waits for no one. Except Ina Yasokhi. Everyone waits for Ina Yasokhi. Even the sun.",
+   "ref": "talk_road.POOLS.halawa.chat.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Walang hinihintay ang bus. Maliban kay Ina Yasokhi. Lahat naghihintay kay Ina Yasokhi. Pati ang araw."
+  },
+  {
+   "en": "You flag a bus to ask the time? It's bus o'clock. On or off.",
+   "ref": "talk_road.POOLS.halawa.chat.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pinapara mo ang bus para magtanong ng oras? Oras na ng bus. Sakay o baba."
+  },
+  {
+   "en": "Ina Natal runs the bus from her phone at the terminal, between fried bananas. I just drive where the phone says.",
+   "ref": "talk_road.POOLS.halawa.chat.3",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pinapatakbo ni Ina Natal ang bus mula sa phone niya sa terminal, sa pagitan ng pritong saging. Nagmamaneho lang ako kung saan sabihin ng phone."
+  },
+  {
+   "en": "Bapak called the stops for ten years, from that step by the door. Some mornings I still wait for his voice at the bridge.",
+   "ref": "talk_road.POOLS.halawa.chat.4",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Si Bapak ang tumatawag ng mga hintuan nang sampung taon, mula sa baitang na 'yan sa tabi ng pinto. May mga umagang hinihintay ko pa rin ang boses niya sa tulay."
+  },
+  {
+   "en": "Remi left on the boat at seventeen. I stayed and drove. He got a microphone, I got a horn. Mine's louder.",
+   "ref": "talk_road.POOLS.halawa.chat.5",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Umalis si Remi sakay ng barko nang disisiyete. Nagpaiwan ako at nagmaneho. Mikropono ang napunta sa kanya, busina sa akin. Mas malakas ang akin."
+  },
+  {
+   "en": "Pak Ndruru says the post is never late. The post is late. The bus is on time. Draw your conclusions.",
+   "ref": "talk_road.POOLS.halawa.chat.6",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sabi ni Pak Ndruru, hindi kailanman huli ang koreo. Huli ang koreo. On time ang bus. Kayo na ang humusga."
+  },
+  {
+   "en": "Fridays I wait outside the mosque in Talewu after Jumat. The old men walk slow. So does the bus. We suit each other.",
+   "ref": "talk_road.POOLS.halawa.chat.7",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tuwing Biyernes, naghihintay ako sa labas ng mosque sa Talewu pagkatapos ng Jumat. Mabagal maglakad ang matatanda. Mabagal din ang bus. Bagay kami."
+  },
+  {
+   "en": "Rain? Free ride for anyone wet. Which is everyone. Don't tell Ina Natal.",
+   "ref": "talk_road.POOLS.halawa.chat.8",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ulan? Libreng sakay ang sinumang basa. Ibig sabihin, lahat. 'Wag n'yong sabihin kay Ina Natal."
+  },
+  {
+   "en": "A farm's just a bus route that grows. Same stops every day, and somebody's always late.",
+   "ref": "talk_road.POOLS.halawa.chat.9",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang bukid ay bus route lang na lumalaki. Parehong hintuan araw-araw, at laging may nahuhuli."
+  },
+  {
+   "en": "Best stretch: Talewu at sunset. Worst: behind Pak Jeremi's tractor, uphill, with a full load of chickens.",
+   "ref": "talk_road.POOLS.halawa.chat.10",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pinakamagandang bahagi: Talewu sa paglubog ng araw. Pinakamasama: sa likod ng traktora ni Pak Jeremi, paakyat, punong-puno ng manok."
+  },
+  {
+   "en": "Koh Hendra counts his till twice. I count my passengers twice. Two careful men on one bad road.",
+   "ref": "talk_road.POOLS.halawa.chat.11",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dalawang beses binibilang ni Koh Hendra ang kaha niya. Dalawang beses kong binibilang ang pasahero ko. Dalawang maingat na lalaki sa iisang pangit na daan."
+  },
+  {
+   "en": "Rain. Wipers on, speed down, anyone wet rides free. Next stop: dry.",
+   "ref": "talk_road.POOLS.halawa.lines.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ulan. Wiper on, bagal, libre ang basa. Susunod na hintuan: tuyo."
+  },
+  {
+   "en": "Storm. Bus stays at the terminal. Thirty years, never lost a passenger. Not starting today.",
+   "ref": "talk_road.POOLS.halawa.lines.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bagyo. Nasa terminal lang ang bus. Tatlumpung taon, wala pa akong nawalang pasahero. Hindi ako magsisimula ngayon."
+  },
+  {
+   "en": "Clear day. From the top of the hill you can see the banyan at Sinalu. Bapak called it the green umbrella.",
+   "ref": "talk_road.POOLS.halawa.lines.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Maaliwalas. Mula sa tuktok ng burol, tanaw ang balete sa Sinalu. Berdeng payong ang tawag doon ni Bapak."
+  },
+  {
+   "en": "Hot. Windows down. Ina Natal's fried bananas on the dashboard keep warm by themselves.",
+   "ref": "talk_road.POOLS.halawa.lines.3.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mainit. Bukas ang mga bintana. Kusang nananatiling mainit ang pritong saging ni Ina Natal sa dashboard."
+  },
+  {
+   "en": "You're wet. You ride free. You'd ride free dry, too. That's not policy. That's you.",
+   "ref": "talk_road.POOLS.halawa.lines.4.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Basa ka. Libre ang sakay mo. Libre ka rin kahit tuyo. Hindi 'yon patakaran. Ikaw 'yon."
+  },
+  {
+   "en": "Dry season. Dust on the road, dust on the seats, dust in my coffee. Good driving, though.",
+   "ref": "talk_road.POOLS.halawa.lines.5.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tag-init. Alikabok sa daan, alikabok sa upuan, alikabok sa kape ko. Pero maganda ang biyahe."
+  },
+  {
+   "en": "Kemarau. The paddies at Fanuwö go quiet. My mother's frogs take a holiday. I never get one.",
+   "ref": "talk_road.POOLS.halawa.lines.6.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kemarau (tag-init). Tumatahimik ang palayan sa Fanuwö. Nagbabakasyon ang mga palaka ng nanay ko. Ako, hindi kailanman."
+  },
+  {
+   "en": "Pancaroba. Sun at one stop, rain at the next. I keep an umbrella by the door for the ones who don't believe me.",
+   "ref": "talk_road.POOLS.halawa.lines.7.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pancaroba. Araw sa isang hintuan, ulan sa kasunod. May payong ako sa tabi ng pinto para sa mga ayaw maniwala sa akin."
+  },
+  {
+   "en": "Wind's turning. Kites next week. The kids will want the windows open. Kids always want the windows open.",
+   "ref": "talk_road.POOLS.halawa.lines.8.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Umiikot ang hangin. Saranggola na sa susunod na linggo. Gugustuhin ng mga bata na nakabukas ang bintana. Laging gusto ng mga bata na nakabukas ang bintana."
+  },
+  {
+   "en": "Wet season. The ford at Fanuwö comes up to the hubcaps. Everyone lifts their feet. Nobody complains. Except Ina Yasokhi.",
+   "ref": "talk_road.POOLS.halawa.lines.9.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tag-ulan. Umaabot hanggang hubcap ang tawiran sa Fanuwö. Itinataas ng lahat ang paa. Walang nagrereklamo. Maliban kay Ina Yasokhi."
+  },
+  {
+   "en": "Mud on the south road. The Monday run to Gawalo takes an hour longer. I sing the bass line of every hymn I know. Twice.",
+   "ref": "talk_road.POOLS.halawa.lines.10.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Putik sa south road. Isang oras na mas matagal ang biyaheng Lunes papuntang Gawalo. Kinakanta ko ang bass line ng bawat himnong alam ko. Dalawang beses."
+  },
+  {
+   "en": "Rains are leaving. The road dries in patches. Like a bad haircut.",
+   "ref": "talk_road.POOLS.halawa.lines.11.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Paalis na ang ulan. Patse-patse ang tuyo ng daan. Parang pangit na gupit."
+  },
+  {
+   "en": "End of the wet. Time to wash the bus properly. Once for me, once for Ina Natal's inspection.",
+   "ref": "talk_road.POOLS.halawa.lines.12.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tapos na ang tag-ulan. Oras na para hugasan nang maayos ang bus. Isang beses para sa akin, isang beses para sa inspeksiyon ni Ina Natal."
+  },
+  {
+   "en": "Hari Sowaya. First bus is all baskets. The biggest pumpkin rides in the front seat. Ina Yasokhi is not pleased.",
+   "ref": "talk_road.POOLS.halawa.lines.13.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hari Sowaya. Puro basket ang unang bus. Ang pinakamalaking kalabasa, nakaupo sa harap. Hindi natutuwa si Ina Yasokhi."
+  },
+  {
+   "en": "Hari Ulayang. Half the coast walks up Remi's hill. I park at the bottom. I'm not driving up that.",
+   "ref": "talk_road.POOLS.halawa.lines.14.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hari Ulayang. Kalahati ng baybayin, umaakyat sa burol ni Remi. Sa ibaba ako pumaparada. Hindi ko aakyatin 'yon."
+  },
+  {
+   "en": "Kids carrying stones for the Löwatö ride free today. Heavy promise, light fare. My rule.",
+   "ref": "talk_road.POOLS.halawa.lines.15.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Libreng sakay ngayon ang mga batang may dalang bato para sa Löwatö. Mabigat na pangako, magaan na pasahe. Patakaran ko."
+  },
+  {
+   "en": "Hari Sowuli. In the morning I drive the seedlings out to the river rows. The bus smells of mango leaves for a week.",
+   "ref": "talk_road.POOLS.halawa.lines.16.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hari Sowuli. Sa umaga, inihahatid ko ang mga punla sa mga hilera sa ilog. Isang linggong amoy-dahon ng mangga ang bus."
+  },
+  {
+   "en": "Pekan Talewu. Every family on the coast wants the five o'clock bus. I added a second run. Ina Natal added a second price.",
+   "ref": "talk_road.POOLS.halawa.lines.17.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pekan Talewu. Lahat ng pamilya sa baybayin, gusto ang bus na alas-singko. Nagdagdag ako ng pangalawang biyahe. Nagdagdag si Ina Natal ng pangalawang presyo."
+  },
+  {
+   "en": "Malam Sinaru. Last bus at ten. Ten means whenever Ina Yasokhi is ready.",
+   "ref": "talk_road.POOLS.halawa.lines.18.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Malam Sinaru. Huling bus, alas-diyes. Ang ibig sabihin ng alas-diyes: kung kailan handa si Ina Yasokhi."
+  },
+  {
+   "en": "One lamp on our porch for Natal in Pekanbaru. Ina Natal lights it. I check it. Twice.",
+   "ref": "talk_road.POOLS.halawa.lines.19.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Isang lampara sa balkonahe namin para kay Natal sa Pekanbaru. Si Ina Natal ang nagsisindi. Ako ang nagtsetsek. Dalawang beses."
+  },
+  {
+   "en": "Washing the bus. She's older than you and in better shape. Don't tell her I said older.",
+   "ref": "talk_road.POOLS.halawa.lines.20.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Naghuhugas ng bus. Mas matanda siya sa 'yo at mas maayos ang kondisyon. 'Wag mong sabihin sa kanya na sinabi kong matanda."
+  },
+  {
+   "en": "Terminal's empty. I sit in the driver's seat a minute before I go home. Just to hear the engine tick.",
+   "ref": "talk_road.POOLS.halawa.lines.21.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Walang tao sa terminal. Umuupo ako sa driver's seat nang isang minuto bago umuwi. Para lang marinig ang tiktak ng makina."
+  },
+  {
+   "en": "Five o'clock run done. Fish-women out to Talewu, Ina Mawar's crates back. Now coffee.",
+   "ref": "talk_road.POOLS.halawa.lines.22.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tapos na ang biyaheng alas-singko. Mga tindera ng isda papuntang Talewu, mga kahon ni Ina Mawar pabalik. Kape na."
+  },
+  {
+   "en": "Your grandfather sat behind me every Monday. Seeds out to Gawalo, Nenek's cake back. Held the tin on his knees like eggs.",
+   "ref": "talk_road.POOLS.halawa.lines.23.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Umuupo ang lolo mo sa likod ko tuwing Lunes. Binhi papuntang Gawalo, keyk ni Nenek pabalik. Hawak niya ang lata sa tuhod na parang itlog."
+  },
+  {
+   "en": "Once he made the bus wait twenty minutes at Fanuwö to fix a stranger's pump. Everyone got off to watch. Best late I ever ran.",
+   "ref": "talk_road.POOLS.halawa.lines.24.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Minsan, pinaghintay niya ang bus nang dalawampung minuto sa Fanuwö para ayusin ang bomba ng isang estranghero. Bumaba ang lahat para manood. Pinakamagandang pagkahuli ko."
+  },
+  {
+   "en": "The whole coast waved. Ten thousand loops, one goodbye. Then Monday came and I was at the wheel. Retiring is slower than it looks.",
+   "ref": "talk_road.POOLS.halawa.lines.25.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kumaway ang buong baybayin. Sampung libong ikot, isang paalam. Tapos dumating ang Lunes at nasa manibela na naman ako. Mas mabagal ang pagreretiro kaysa sa itsura nito."
+  },
+  {
+   "en": "You rode the whole route with me. Sinalu to Talewu. I didn't say it then. Saohagölö. There. Now don't mention it.",
+   "ref": "talk_road.POOLS.halawa.lines.26.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sinamahan mo ako sa buong ruta. Sinalu hanggang Talewu. Hindi ko nasabi noon. Saohagölö. Ayan. Ngayon, 'wag mo nang babanggitin."
+  },
+  {
+   "en": "Your manager, reporting. Timetables, deliveries, people. A farm's just a bus route that grows.",
+   "ref": "talk_road.POOLS.halawa.lines.27.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang manager mo, nag-uulat. Timetable, delivery, tao. Ang bukid ay bus route lang na lumalaki."
+  },
+  {
+   "en": "Practising the motorbike? Let the clutch out slow, like a bus door. And use the horn. Three times. People like to know.",
+   "ref": "talk_road.POOLS.halawa.lines.28.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nagpapraktis ng motor? Dahan-dahang bitawan ang clutch, parang pinto ng bus. At gamitin ang busina. Tatlong beses. Gusto ng tao na alam nila."
+  },
+  {
+   "en": "Your greenhouse waters itself. Alidar talked about that on my bus for years, Monday after Monday. I thought it was a story.",
+   "ref": "talk_road.POOLS.halawa.lines.29.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kusa nang nagdidilig ang greenhouse mo. Ikinukuwento 'yan ni Alidar sa bus ko nang ilang taon, Lunes-Lunes. Akala ko kuwento lang."
+  },
+  {
+   "en": "Pak Budi asked me how much the bus costs. Not the fare. The bus. I told him she's married.",
+   "ref": "talk_road.POOLS.halawa.lines.30.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tinanong ako ni Pak Budi kung magkano ang bus. Hindi ang pasahe. Ang bus. Sabi ko, may asawa na siya."
+  },
+  {
+   "en": "Nenek Aminah rode out on my bus. Front seat. She didn't pay. She never has. She never will. That's settled.",
+   "ref": "talk_road.POOLS.halawa.lines.31.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sumakay si Nenek Aminah sa bus ko palabas. Sa harap. Hindi siya nagbayad. Hindi kailanman. Hindi kailanman magbabayad. Tapos ang usapan."
+  },
+  {
+   "en": "Storm night, and your farm ran itself. I drove past at five. Lights on, vents shut, nobody about. Didn't like it. Then I did.",
+   "ref": "talk_road.POOLS.halawa.lines.32.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Gabi ng bagyo, at kusang tumakbo ang bukid mo. Dumaan ako nang alas-singko. Bukas ang ilaw, sarado ang vents, walang tao. Hindi ko nagustuhan. Tapos nagustuhan ko."
+  },
+  {
+   "en": "So. I'm a keeper. Ina Natal laughed for a full minute. Then she sewed me a lanyard for the farm keys.",
+   "ref": "talk_road.POOLS.halawa.lines.33.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "So. Tagapag-ingat na pala ako. Isang buong minutong tumawa si Ina Natal. Tapos tinahian niya ako ng lanyard para sa susi ng bukid."
+  },
+  {
+   "en": "Not the bus keys. The farm keys. Those I'll take from you. And those I'll give back, every time you come home.",
+   "ref": "talk_road.POOLS.halawa.lines.34.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hindi ang susi ng bus. Ang susi ng bukid. 'Yan, tatanggapin ko sa 'yo. At 'yan, ibabalik ko, tuwing uuwi ka."
+  },
+  {
+   "en": "Two years ago I filled in my retirement form. Then Natal said he wasn't coming home. I tore it up. Don't tell him why.",
+   "ref": "talk_road.POOLS.halawa.lines.35.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dalawang taon na ang nakaraan, pinunan ko ang retirement form ko. Tapos sinabi ni Natal na hindi siya uuwi. Pinunit ko. 'Wag mong sabihin sa kanya kung bakit."
+  },
+  {
+   "en": "Mesra sees your Nenek at the RSUD every month. Sugar's good, knees are bad. She asks about you before she asks about me.",
+   "ref": "talk_road.POOLS.halawa.lines.36.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nakikita ni Mesra ang Nenek mo sa RSUD buwan-buwan. Maayos ang asukal, masama ang tuhod. Ikaw ang kinukumusta niya bago ako."
+  },
+  {
+   "en": "Mofanö ita, visitor! Farm's on time. The robot picked thirty-eight kilos Tuesday. It's all in my weekly report. You read it?",
+   "ref": "talk_road.POOLS.halawa.lines.37.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mofanö ita, bisita! On time ang bukid. Tatlumpu't walong kilo ang napitas ng robot noong Martes. Nasa weekly report ko lahat. Nabasa mo?"
+  },
+  {
+   "en": "You said it straight: Natal only comes home if I let go of the wheel. Nobody says things straight to me. Thank you. I think.",
+   "ref": "talk_road.POOLS.halawa.lines.38.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Diretsahan mong sinabi: uuwi lang si Natal kung bibitawan ko ang manibela. Walang nagsasabi sa akin nang diretsahan. Salamat. Siguro."
+  },
+  {
+   "en": "Monday I stopped at the RSUD. Watched Mesra through the glass in her white shoes. Didn't go in. Next time. Next stop.",
+   "ref": "talk_road.POOLS.halawa.lines.39.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Noong Lunes, huminto ako sa RSUD. Pinanood ko si Mesra sa salamin, naka-puting sapatos. Hindi ako pumasok. Sa susunod. Susunod na hintuan."
+  },
+  {
+   "en": "Somewhere I never had a stop, you said. I looked at the map. That's most places. Ina Natal is already packing.",
+   "ref": "talk_road.POOLS.halawa.lines.40.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Isang lugar na hindi ko kailanman naging hintuan, sabi mo. Tiningnan ko ang mapa. Halos lahat pala ng lugar. Nag-iimpake na si Ina Natal."
+  },
+  {
+   "en": "You kept your word. Still riding. Jakarta people usually buy a motorbike by the third week.",
+   "ref": "talk_road.POOLS.halawa.lines.41.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tinupad mo ang salita mo. Sumasakay ka pa rin. Ang mga taga-Jakarta, bumibili na ng motor pagdating ng ikatlong linggo."
+  },
+  {
+   "en": "You said 'probably'. So I watch the road for a new motorbike with your face on it. Not yet. Good.",
+   "ref": "talk_road.POOLS.halawa.lines.42.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "'Siguro,' sabi mo. Kaya binabantayan ko ang daan para sa bagong motor na may mukha mo. Wala pa. Mabuti."
+  },
+  {
+   "en": "A farm kept on time, you said. I've been thinking about it. Don't say it again. I'm still thinking.",
+   "ref": "talk_road.POOLS.halawa.lines.43.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bukid na nasa oras, sabi mo. Pinag-iisipan ko. 'Wag mo nang uulitin. Nag-iisip pa ako."
+  },
+  {
+   "en": "For the route! Ina Natal will say you're spoiling me. Let her talk. I'll eat it at the Fanuwö stop, where nobody's looking.",
+   "ref": "talk_road.POOLS.halawa.love",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Para sa ruta! Sasabihin ni Ina Natal na ini-spoil mo ako. Hayaan mo siya. Kakainin ko 'to sa hintuan sa Fanuwö, kung saan walang nakatingin."
+  },
+  {
+   "en": "For me? Thank you. It rides up front, next to Ina Yasokhi's basket.",
+   "ref": "talk_road.POOLS.halawa.like",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Para sa akin? Salamat. Sasakay 'to sa harap, katabi ng basket ni Ina Yasokhi."
+  },
+  {
+   "en": "Milk? On a bumpy road? I've cleaned that seat once. Once. Take it home.",
+   "ref": "talk_road.POOLS.halawa.dislike",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Gatas? Sa lubak-lubak na daan? Minsan ko nang nilinis ang upuang 'yan. Minsan. Iuwi mo."
+  },
+  {
+   "en": "Si Biru",
+   "ref": "talk_road.POOLS.halawa.topics.bus.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Si Biru"
+  },
+  {
+   "en": "Born in Fanuwö, beside the paddies. The frogs there sing louder than our choir. I sing bass, so I'd know.",
+   "ref": "talk_road.POOLS.halawa.topics.you.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ipinanganak sa Fanuwö, sa tabi ng palayan. Mas malakas kumanta ang mga palaka roon kaysa sa koro namin. Bass ako, kaya alam ko."
+  },
+  {
+   "en": "The cap was my father's. He ran a boat out of Talewu, then rode with me as kernet and called every stop. I never let him drive.",
+   "ref": "talk_road.POOLS.halawa.topics.you.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sa tatay ko ang cap. May bangka siya sa Talewu, tapos sumama sa akin bilang kernet (konduktor) at tinatawag ang bawat hintuan. Hindi ko siya kailanman pinagmaneho."
+  },
+  {
+   "en": "Natal drives trucks in Pekanbaru. Mesra's a nurse in Gawalo. Both on the road all day. Wonder where they got that.",
+   "ref": "talk_road.POOLS.halawa.topics.you.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nagmamaneho ng trak si Natal sa Pekanbaru. Nurse si Mesra sa Gawalo. Parehong nasa daan buong araw. Saan kaya nila nakuha 'yon."
+  },
+  {
+   "en": "Someone brought a goat on the bus. It paid the fare. In goat. Ina Natal kept the receipt.",
+   "ref": "talk_road.POOLS.halawa.topics.news.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "May nagdala ng kambing sa bus. Nagbayad ito ng pasahe. Bayad-kambing. Itinago ni Ina Natal ang resibo."
+  },
+  {
+   "en": "Bu Guru Ernita asked if Natal's coming home soon. Just asking, she said. Three times. Just asking.",
+   "ref": "talk_road.POOLS.halawa.topics.news.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tinanong ni Bu Guru Ernita kung uuwi na si Natal. Nagtatanong lang daw. Tatlong beses. Nagtatanong lang."
+  },
+  {
+   "en": "Ama Dodo says the catfish are biting at the river mouth. Every fisherman on my bus says so. That's how you know it's false.",
+   "ref": "talk_road.POOLS.halawa.topics.news.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sabi ni Ama Dodo, kumakagat daw ang hito sa bukana ng ilog. Ganyan ang sabi ng bawat mangingisda sa bus ko. Kaya alam mong hindi totoo."
+  },
+  {
+   "en": "Si Biru. Blue, 1996, second-hand from Medan. Four hundred thousand kilometres and one wedding in the back seat.",
+   "ref": "talk_road.POOLS.halawa.topics.bus.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Si Biru. Asul, 1996, segunda-mano mula Medan. Apat na raang libong kilometro at isang kasal sa likurang upuan."
+  },
+  {
+   "en": "Every horn means something. Two at the bridge, for luck. Three for hello. One long one: the goat's on the road again.",
+   "ref": "talk_road.POOLS.halawa.topics.bus.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "May kahulugan ang bawat busina. Dalawa sa tulay, pampasuwerte. Tatlo, hello. Isang mahaba: nasa daan na naman ang kambing."
+  },
+  {
+   "en": "Your grandfather once fixed her fuel pump with a strip of inner tube and a prayer. My inner tube. His prayer. Ran a month.",
+   "ref": "talk_road.POOLS.halawa.topics.bus.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Minsan, inayos ng lolo mo ang fuel pump niya gamit ang piraso ng interior at isang dasal. Interior ko. Dasal niya. Tumagal nang isang buwan."
+  },
+  {
+   "en": "Ina Natal wants {what} by day {day} for her stall at the terminal. Help me keep the peace? Bring it to the mango tree.",
+   "ref": "talk_road.POOLS.halawa.ask",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Gusto ni Ina Natal ng {what} pagsapit ng araw {day} para sa puwesto niya sa terminal. Tulungan mo akong panatilihin ang kapayapaan? Dalhin mo sa puno ng mangga."
+  },
+  {
+   "en": "On time. Good. Ina Natal says thank you. I say it too, quieter. Ride free this week.",
+   "ref": "talk_road.POOLS.halawa.thanks",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nasa oras. Mabuti. Salamat daw, sabi ni Ina Natal. Ako rin, mas mahina. Libre ang sakay mo ngayong linggo."
+  },
+  {
+   "en": "You ride up front and call every stop from his father's old step. Pak Halawa honks three times at the bridge and says your 'Talewu!' needs more bass.",
+   "ref": "talk_road.POOLS.halawa.act",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sumasakay ka sa harap at tinatawag ang bawat hintuan mula sa lumang baitang ng tatay niya. Tatlong beses bumubusina si Pak Halawa sa tulay at sinasabing kulang sa bass ang 'Talewu!' mo."
+  },
+  {
+   "en": "Mendrofa, farm, Molaö! An address occupied again. Pak Ndruru, Pos Molaö. If it has a stamp, I've carried it.",
+   "ref": "talk_road.POOLS.ndruru.greet.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mendrofa, bukid, Molaö! May nakatira na ulit sa address. Pak Ndruru, Pos Molaö. Kung may selyo, nadala ko na."
+  },
+  {
+   "en": "You're the new name on the Mendrofa box. Good. I hate delivering to an empty house. The letters get lonely.",
+   "ref": "talk_road.POOLS.ndruru.greet.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ikaw ang bagong pangalan sa kahon ng Mendrofa. Mabuti. Ayokong maghatid sa bakanteng bahay. Nalulungkot ang mga liham."
+  },
+  {
+   "en": "Mendrofa, farm, Molaö! Nothing for you today. I came anyway. Route efficiency.",
+   "ref": "talk_road.POOLS.ndruru.greet.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mendrofa, bukid, Molaö! Wala kang sulat ngayon. Dumaan pa rin ako. Route efficiency."
+  },
+  {
+   "en": "Morning! A letter from your Nenek? Not today. Tomorrow, maybe. She writes like the post was invented for her.",
+   "ref": "talk_road.POOLS.ndruru.greet.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Umaga! Liham mula sa Nenek mo? Hindi ngayon. Bukas, siguro. Sumusulat siya na parang inimbento ang koreo para sa kanya."
+  },
+  {
+   "en": "Top of my round! I saved you the best gossip, and a stamp. The stamp's from Sabah. The gossip is local.",
+   "ref": "talk_road.POOLS.ndruru.greet.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tuktok ng ruta ko! Itinabi ko sa 'yo ang pinakamagandang tsismis, at isang selyo. Galing Sabah ang selyo. Lokal ang tsismis."
+  },
+  {
+   "en": "Hadia duria? Ha, I sound like Ina Mawar. Don't tell her. Actually, tell her. No. Don't.",
+   "ref": "talk_road.POOLS.ndruru.greet.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hadia duria? Ha, parang si Ina Mawar ako. 'Wag mong sabihin sa kanya. Sige, sabihin mo. Hindi. 'Wag."
+  },
+  {
+   "en": "Ah. I took the long way round to pass your gate. Don't log it. Strictly confidential.",
+   "ref": "talk_road.POOLS.ndruru.greet.3.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ah. Umikot ako para madaanan ang gate mo. 'Wag mong i-log. Strictly confidential."
+  },
+  {
+   "en": "Ya'ahowu, Mendrofa. Sit with me a minute. The post can wait. Write that down, it's never happened before.",
+   "ref": "talk_road.POOLS.ndruru.greet.3.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ya'ahowu, Mendrofa. Umupo ka muna sa tabi ko. Makakapaghintay ang koreo. Isulat mo 'yan, ngayon lang nangyari 'yan."
+  },
+  {
+   "en": "Twenty-two years on Si Tua. She coughs, I cough, we get there.",
+   "ref": "talk_road.POOLS.ndruru.chat.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dalawampu't dalawang taon sakay ng Si Tua. Umuubo siya, umuubo ako, nakakarating kami."
+  },
+  {
+   "en": "Your Nenek's handwriting is the neatest on the island. I can read it from the bike. At speed.",
+   "ref": "talk_road.POOLS.ndruru.chat.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang sulat-kamay ng Nenek mo ang pinakamaayos sa isla. Nababasa ko mula sa motor. Habang umaandar."
+  },
+  {
+   "en": "Never deliver to the Zebuas at milking time. Ita throws things. Accurately.",
+   "ref": "talk_road.POOLS.ndruru.chat.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Huwag maghahatid sa mga Zebua tuwing gatasan. Nambabato si Ita. Asintado."
+  },
+  {
+   "en": "I know who writes to whom. I never tell. Well. Rarely. Well. On Tuesdays.",
+   "ref": "talk_road.POOLS.ndruru.chat.3",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Alam ko kung sino ang sumusulat kanino. Hindi ko sinasabi. Well. Bihira. Well. Tuwing Martes."
+  },
+  {
+   "en": "'Behind the big mango tree, Molaö.' Sir, there are four hundred big mango trees. I have counted them. Personally.",
+   "ref": "talk_road.POOLS.ndruru.chat.4",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "'Sa likod ng malaking puno ng mangga, Molaö.' Sir, apat na raan ang malaking puno ng mangga. Binilang ko. Personal."
+  },
+  {
+   "en": "Strictly confidential: Pak Jeremi ordered a second megaphone. Tell nobody. Tell Ina Mawar.",
+   "ref": "talk_road.POOLS.ndruru.chat.5",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Strictly confidential: umorder si Pak Jeremi ng pangalawang megaphone. 'Wag mong sabihin kahit kanino. Sabihin mo kay Ina Mawar."
+  },
+  {
+   "en": "Everybody WhatsApps now. The post is online-shop parcels and your grandmother. I love them both. Mostly your grandmother.",
+   "ref": "talk_road.POOLS.ndruru.chat.6",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lahat nagwa-WhatsApp na ngayon. Ang koreo ay puro parcel ng online shop at ang Nenek mo. Mahal ko silang pareho. Lalo na ang Nenek mo."
+  },
+  {
+   "en": "Sara, dua, tölu... I count the post in our language. Counting in Indonesian feels like paying tax.",
+   "ref": "talk_road.POOLS.ndruru.chat.7",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sara, dua, tölu... Binibilang ko ang koreo sa sarili naming wika. Ang magbilang sa Indonesian ay parang nagbabayad ng buwis."
+  },
+  {
+   "en": "My nephew Faozi says he'll name his first boat Filemon. A boat, named for me. Ga'a says it'll sink from pride.",
+   "ref": "talk_road.POOLS.ndruru.chat.8",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sabi ng pamangkin kong si Faozi, papangalanan daw niya ang una niyang bangka na Filemon. Isang bangka, ipinangalan sa akin. Sabi ni Ga'a, lulubog daw ito sa yabang."
+  },
+  {
+   "en": "Ga'a Rosmini phones me every day from Talewu to ask if I've eaten. I'm fifty-two. I haven't.",
+   "ref": "talk_road.POOLS.ndruru.chat.9",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tinatawagan ako ni Ga'a Rosmini araw-araw mula sa Talewu para itanong kung kumain na ako. Singkuwenta'y dos na ako. Hindi pa."
+  },
+  {
+   "en": "I buy one onion at Ina Mawar's stall every afternoon. One. I have a great many onions, Mendrofa.",
+   "ref": "talk_road.POOLS.ndruru.chat.10",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bumibili ako ng isang sibuyas sa puwesto ni Ina Mawar tuwing hapon. Isa. Napakarami ko nang sibuyas, Mendrofa."
+  },
+  {
+   "en": "Kak Yuni says Si Tua is held together by stamps and hope. I've seen the inside. She's being generous about the hope.",
+   "ref": "talk_road.POOLS.ndruru.chat.11",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sabi ni Kak Yuni, selyo at pag-asa lang ang bumubuo sa Si Tua. Nakita ko na ang loob. Mapagbigay pa siya tungkol sa pag-asa."
+  },
+  {
+   "en": "The post is in rice sacks. I am in a rice sack. Everything's dry except the postman.",
+   "ref": "talk_road.POOLS.ndruru.lines.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nasa sako ng bigas ang koreo. Nasa sako ng bigas ako. Tuyo ang lahat maliban sa kartero."
+  },
+  {
+   "en": "Storm. Si Tua stays in. A letter that waits a day is still a letter. A wet one is soup.",
+   "ref": "talk_road.POOLS.ndruru.lines.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bagyo. Nasa loob ang Si Tua. Ang liham na naghintay nang isang araw ay liham pa rin. Ang basang liham ay sabaw."
+  },
+  {
+   "en": "Clear day! Letters dry, stamps stick, dogs sleep. Postman's weather.",
+   "ref": "talk_road.POOLS.ndruru.lines.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Maaliwalas! Tuyo ang liham, dumidikit ang selyo, tulog ang mga aso. Panahon ng kartero."
+  },
+  {
+   "en": "Hot. The stamps curl up like little leaves. I keep them inside my shirt. Very official.",
+   "ref": "talk_road.POOLS.ndruru.lines.3.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mainit. Kumukulot ang mga selyo na parang maliliit na dahon. Itinatago ko sa loob ng damit ko. Napaka-opisyal."
+  },
+  {
+   "en": "Rain! Come under the post office awning. Room for two and the parcels. Strictly confidential awning.",
+   "ref": "talk_road.POOLS.ndruru.lines.4.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ulan! Silong ka sa awning ng post office. Kasya ang dalawa at ang mga parcel. Strictly confidential na awning."
+  },
+  {
+   "en": "Dry roads, fast round. I'm home by one and don't know what to do with myself. So I write letters.",
+   "ref": "talk_road.POOLS.ndruru.lines.5.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tuyong daan, mabilis na ruta. Nasa bahay na ako pagsapit ng ala-una at hindi ko alam ang gagawin sa sarili ko. Kaya sumusulat ako ng liham."
+  },
+  {
+   "en": "Kemarau. The dust on the Fanuwö road gets into the envelopes. Everybody's letters arrive a little beige.",
+   "ref": "talk_road.POOLS.ndruru.lines.6.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kemarau (tag-init). Pumapasok sa mga sobre ang alikabok ng daan sa Fanuwö. Medyo kulay-beige na dumarating ang liham ng lahat."
+  },
+  {
+   "en": "Pancaroba. Sun on the way out, rain on the way back. I pack two of everything, including socks.",
+   "ref": "talk_road.POOLS.ndruru.lines.7.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pancaroba. Araw sa pag-alis, ulan sa pagbalik. Dalawa ang dala ko sa lahat, pati medyas."
+  },
+  {
+   "en": "Kite season coming. Everyone orders string from Gawalo. Forty-one parcels of string. The bag hums.",
+   "ref": "talk_road.POOLS.ndruru.lines.8.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Malapit na ang panahon ng saranggola. Lahat umoorder ng pisi mula Gawalo. Apatnapu't isang parcel ng pisi. Humuhuni ang bag."
+  },
+  {
+   "en": "Wet season. The river at Fanuwö gets ideas. I know exactly how high it gets. Never mind how.",
+   "ref": "talk_road.POOLS.ndruru.lines.9.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tag-ulan. Nagkakaroon ng mga ideya ang ilog sa Fanuwö. Alam ko kung gaano ito kataas umabot. 'Wag mo nang itanong kung paano."
+  },
+  {
+   "en": "Rain on the round. I knock, they open, I drip. Ina Yasokhi gives me ginger tea. That's why her house is first.",
+   "ref": "talk_road.POOLS.ndruru.lines.10.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ulan habang nasa ruta. Kumakatok ako, nagbubukas sila, tumutulo ako. Binibigyan ako ni Ina Yasokhi ng salabat. Kaya siya ang una sa ruta."
+  },
+  {
+   "en": "The rains are leaving. Si Tua's spark plug breathes again. So do I.",
+   "ref": "talk_road.POOLS.ndruru.lines.11.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Paalis na ang ulan. Nakakahinga na ulit ang spark plug ng Si Tua. Ako rin."
+  },
+  {
+   "en": "End of the wet. Everyone posts their harbour-fair orders at once. Sara, dua, tölu... I lose count at sixty.",
+   "ref": "talk_road.POOLS.ndruru.lines.12.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tapos na ang tag-ulan. Sabay-sabay ipinapadala ng lahat ang order nila para sa harbour fair. Sara, dua, tölu... nawawala ako sa bilang pagdating ng animnapu."
+  },
+  {
+   "en": "Hari Sowaya! Cake tins going out in every direction. Gawalo smells of the north coast for a week.",
+   "ref": "talk_road.POOLS.ndruru.lines.13.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hari Sowaya! Mga lata ng keyk papunta sa lahat ng direksiyon. Isang linggong amoy-hilagang baybayin ang Gawalo."
+  },
+  {
+   "en": "Hari Ulayang. Kite string, kite paper, and a parcel for Pak Jeremi labelled MEGAPHONE. I didn't look. It's labelled.",
+   "ref": "talk_road.POOLS.ndruru.lines.14.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hari Ulayang. Pisi ng saranggola, papel ng saranggola, at isang parcel para kay Pak Jeremi na may label na MEGAPHONE. Hindi ko tiningnan. May label kasi."
+  },
+  {
+   "en": "Hari Sowuli. Morning, I carry a seedling like everyone. Afternoon, letters from the ones who couldn't come home.",
+   "ref": "talk_road.POOLS.ndruru.lines.15.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hari Sowuli. Sa umaga, may dala akong punla gaya ng lahat. Sa hapon, mga liham mula sa mga hindi nakauwi."
+  },
+  {
+   "en": "Pekan Talewu! My sister's stall, my nephew's boat, two hundred parcels for the harbour. My home crowd!",
+   "ref": "talk_road.POOLS.ndruru.lines.16.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pekan Talewu! Ang puwesto ng kapatid ko, ang bangka ng pamangkin ko, dalawandaang parcel para sa daungan. Home crowd ko!"
+  },
+  {
+   "en": "Malam Sinaru cards. Sara, dua, tölu... two hundred and six. My best night of the year.",
+   "ref": "talk_road.POOLS.ndruru.lines.17.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mga card ng Malam Sinaru. Sara, dua, tölu... dalawandaan at anim. Pinakamagandang gabi ko sa buong taon."
+  },
+  {
+   "en": "Lamps for the ones away. Every porch I pass, I know who it's for. Batam, Medan, Sabah. I've carried all their letters.",
+   "ref": "talk_road.POOLS.ndruru.lines.18.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mga lampara para sa malalayo. Bawat balkonaheng nadadaanan ko, alam ko kung para kanino. Batam, Medan, Sabah. Nadala ko na ang lahat ng liham nila."
+  },
+  {
+   "en": "Evening. I write letters at night. To whom? Strictly confidential. Mostly my sister. Mostly.",
+   "ref": "talk_road.POOLS.ndruru.lines.19.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Gabi. Sumusulat ako ng liham sa gabi. Para kanino? Strictly confidential. Kadalasan, sa kapatid ko. Kadalasan."
+  },
+  {
+   "en": "Can't sleep. When you carry words all day, some of them follow you home.",
+   "ref": "talk_road.POOLS.ndruru.lines.20.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hindi makatulog. Kapag buong araw kang may bitbit na salita, may ilang sumusunod sa 'yo pauwi."
+  },
+  {
+   "en": "Six o'clock, sorting. Sara, dua, tölu... anything for you? No. Something for Ina Mawar. No, not that kind.",
+   "ref": "talk_road.POOLS.ndruru.lines.21.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Alas-sais, nag-uuri. Sara, dua, tölu... may para sa 'yo? Wala. May para kay Ina Mawar. Hindi, hindi 'yong ganoon."
+  },
+  {
+   "en": "Did the cake tin go back full? It must go back full. Your Nenek counts. So do I. Professionally.",
+   "ref": "talk_road.POOLS.ndruru.lines.22.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bumalik bang puno ang lata ng keyk? Dapat bumalik nang puno. Nagbibilang ang Nenek mo. Ako rin. Propesyonal."
+  },
+  {
+   "en": "Every parcel from A. Telaumbanua, Gawalo, is a cake tin, and every tin has a note. I've never read a note. Not on purpose.",
+   "ref": "talk_road.POOLS.ndruru.lines.23.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bawat parcel mula kay A. Telaumbanua, Gawalo, ay lata ng keyk, at bawat lata may sulat. Hindi ko pa nabasa ang kahit isa. Hindi sinasadya."
+  },
+  {
+   "en": "About the river. You saw nothing. That letter you held, 'Elisabet'. If anyone asks, it was a seed catalogue.",
+   "ref": "talk_road.POOLS.ndruru.lines.24.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tungkol sa ilog. Wala kang nakita. 'Yong liham na hinawakan mo, 'Elisabet'. Kung may magtanong, seed catalogue 'yon."
+  },
+  {
+   "en": "Six letters. One every Christmas, into her cash tin, by my own hand. No answer. In the post business, that's an answer.",
+   "ref": "talk_road.POOLS.ndruru.lines.25.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Anim na liham. Isa bawat Pasko, sa cash tin niya, sa sarili kong kamay. Walang sagot. Sa negosyo ng koreo, sagot na 'yon."
+  },
+  {
+   "en": "Si Tua starts first kick now! Kak Yuni says it was the calibration. I say it was you. We're both right.",
+   "ref": "talk_road.POOLS.ndruru.lines.26.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Isang sipa lang, umaandar na ang Si Tua! Sabi ni Kak Yuni, dahil sa calibration. Sabi ko, dahil sa 'yo. Pareho kaming tama."
+  },
+  {
+   "en": "The post is on time every day this week. Pak Halawa checked. He's furious. Best week of my career.",
+   "ref": "talk_road.POOLS.ndruru.lines.27.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "On time ang koreo araw-araw ngayong linggo. Tiningnan ni Pak Halawa. Galit na galit siya. Pinakamagandang linggo ng karera ko."
+  },
+  {
+   "en": "So that's what was in the box. Thirty-four kilometres from Gawalo on my back, and now it waters plants. Worth every pothole.",
+   "ref": "talk_road.POOLS.ndruru.lines.28.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kaya pala 'yon ang laman ng kahon. Tatlumpu't apat na kilometro mula Gawalo sa likod ko, at ngayon nagdidilig na ng halaman. Sulit ang bawat lubak."
+  },
+  {
+   "en": "A man in city shoes asked which houses get bank letters. I said the post is private. He tipped me. I posted the tip back.",
+   "ref": "talk_road.POOLS.ndruru.lines.29.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "May lalaking naka-sapatos-pang-lungsod na nagtanong kung aling bahay ang tumatanggap ng sulat mula sa bangko. Sabi ko, pribado ang koreo. Binigyan niya ako ng tip. Ipinadala ko pabalik ang tip."
+  },
+  {
+   "en": "Your Nenek came in person! I nearly saluted. Years of that handwriting, and there she was, holding a cake tin.",
+   "ref": "talk_road.POOLS.ndruru.lines.30.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Personal na dumating ang Nenek mo! Muntik na akong sumaludo. Ilang taon ng sulat-kamay na 'yon, at nandoon siya, may hawak na lata ng keyk."
+  },
+  {
+   "en": "Your farm keeps its own time now. I'm almost jealous. Si Tua keeps hers too. Roughly. Within the day.",
+   "ref": "talk_road.POOLS.ndruru.lines.31.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "May sariling oras na ang bukid mo. Halos naiinggit ako. May sarili ring oras ang Si Tua. Humigit-kumulang. Sa loob ng araw."
+  },
+  {
+   "en": "Kak Yuni, Ita, Pak Halawa. I've changed the book: 'Mendrofa, farm, Molaö, care of three good people.' Very official.",
+   "ref": "talk_road.POOLS.ndruru.lines.32.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kak Yuni, Ita, Pak Halawa. Binago ko ang libro: 'Mendrofa, bukid, Molaö, sa pangangalaga ng tatlong mabubuting tao.' Napaka-opisyal."
+  },
+  {
+   "en": "A money order comes to a house by the river every month with no name on it. I know whose slant that is. I never tell.",
+   "ref": "talk_road.POOLS.ndruru.lines.33.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "May money order na dumarating buwan-buwan sa isang bahay sa tabi ng ilog, walang pangalan. Alam ko kung kaninong pahilig na sulat 'yon. Hindi ko sinasabi."
+  },
+  {
+   "en": "Fifty-two and still Pak. I'd made my peace with it. Then you came, and some days I feel like somebody's Ama anyway.",
+   "ref": "talk_road.POOLS.ndruru.lines.34.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Singkuwenta'y dos at Pak pa rin. Tanggap ko na. Tapos dumating ka, at may mga araw na pakiramdam ko Ama pa rin ako ng kung sino."
+  },
+  {
+   "en": "If I ever ask her out loud, will you stand next to me? Close. So I don't run. Postmen are very fast.",
+   "ref": "talk_road.POOLS.ndruru.lines.35.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kung tatanungin ko siya nang harapan, tatayo ka ba sa tabi ko? Malapit. Para hindi ako tumakbo. Napakabilis ng mga kartero."
+  },
+  {
+   "en": "Mendrofa, farm, Molaö! Occupied again, for a week at least. I kept your box polished. There's a stack. Mostly your Nenek.",
+   "ref": "talk_road.POOLS.ndruru.lines.36.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mendrofa, bukid, Molaö! May nakatira ulit, kahit isang linggo man lang. Pinakintab ko ang kahon mo. May tambak. Karamihan galing sa Nenek mo."
+  },
+  {
+   "en": "You said you'd write me a letter. I check my own box every day now. No pressure. Some pressure.",
+   "ref": "talk_road.POOLS.ndruru.lines.37.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sabi mo susulatan mo ako. Tinitingnan ko na ang sarili kong kahon araw-araw. Walang pressure. Kaunting pressure."
+  },
+  {
+   "en": "A letter in your hand to A. Telaumbanua, Gawalo! I gave it the best stamp. The one with the bird.",
+   "ref": "talk_road.POOLS.ndruru.lines.38.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Liham na sulat-kamay mo para kay A. Telaumbanua, Gawalo! Binigyan ko ng pinakamagandang selyo. 'Yong may ibon."
+  },
+  {
+   "en": "Not until I've asked out loud, you said. I practise in the mirror. The mirror says yes. The mirror isn't the problem.",
+   "ref": "talk_road.POOLS.ndruru.lines.39.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hindi hangga't hindi ko natatanong nang harapan, sabi mo. Nagpapraktis ako sa salamin. Oo ang sabi ng salamin. Hindi ang salamin ang problema."
+  },
+  {
+   "en": "Maybe she never read them, you said. I keep thinking. She reads prices beautifully. Prices are numbers.",
+   "ref": "talk_road.POOLS.ndruru.lines.40.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Baka hindi niya nabasa, sabi mo. Paulit-ulit kong iniisip. Napakagaling niyang magbasa ng presyo. Numero ang presyo."
+  },
+  {
+   "en": "Faozi calls me Ama now. Just Ama. Ga'a pretends to be annoyed. She made his Kawöla anyway.",
+   "ref": "talk_road.POOLS.ndruru.lines.41.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ama na ang tawag sa akin ni Faozi. Ama lang. Nagkukunwaring naiinis si Ga'a. Ginawan pa rin niya siya ng Kawöla."
+  },
+  {
+   "en": "Faozi's first letter from Batam! Two pages, terrible spelling, all by hand. I delivered it to myself. Twice.",
+   "ref": "talk_road.POOLS.ndruru.lines.42.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Unang liham ni Faozi mula Batam! Dalawang pahina, pangit ang spelling, sulat-kamay lahat. Inihatid ko sa sarili ko. Dalawang beses."
+  },
+  {
+   "en": "Postman's wages! Kopi susu for the round, mangoes for the cake tin. You've read my address perfectly.",
+   "ref": "talk_road.POOLS.ndruru.love",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sahod ng kartero! Kopi susu para sa ruta, mangga para sa lata ng keyk. Nabasa mo nang perpekto ang address ko."
+  },
+  {
+   "en": "For me? Signed for, received in good order. I'll log it under 'kindness, local'.",
+   "ref": "talk_road.POOLS.ndruru.like",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Para sa akin? Pinirmahan, natanggap nang maayos. Ilalagay ko sa log sa ilalim ng 'kabaitan, lokal'."
+  },
+  {
+   "en": "Wool. It sheds in the bag. Every letter arrives with a beard. Thank you, truly. Somewhere else.",
+   "ref": "talk_road.POOLS.ndruru.dislike",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lana. Nalalagas sa bag. Bawat liham dumarating na may balbas. Salamat, talaga. Sa ibang lugar na lang."
+  },
+  {
+   "en": "The post",
+   "ref": "talk_road.POOLS.ndruru.topics.post.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang koreo"
+  },
+  {
+   "en": "Born in Talewu, harbour side. My father mended nets, my mother sold them back to him. I chose paper. It doesn't smell.",
+   "ref": "talk_road.POOLS.ndruru.topics.you.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ipinanganak sa Talewu, sa may daungan. Nag-aayos ng lambat ang tatay ko, ibinebenta naman ito ng nanay ko pabalik sa kanya. Papel ang pinili ko. Hindi nangangamoy."
+  },
+  {
+   "en": "Twenty-two years on the round. I know every door from Sinalu to Talewu, and which dogs mean it.",
+   "ref": "talk_road.POOLS.ndruru.topics.you.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dalawampu't dalawang taon sa ruta. Kilala ko ang bawat pinto mula Sinalu hanggang Talewu, at kung aling aso ang seryoso."
+  },
+  {
+   "en": "No wife, no children, so no 'Ama'. Just Pak. Ga'a Rosmini says I married the post. The post never writes back.",
+   "ref": "talk_road.POOLS.ndruru.topics.you.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Walang asawa, walang anak, kaya walang 'Ama'. Pak lang. Sabi ni Ga'a Rosmini, ang koreo raw ang pinakasalan ko. Hindi kailanman sumusulat pabalik ang koreo."
+  },
+  {
+   "en": "Strictly confidential: Koh Hendra posted a parcel to himself to time us. Two days. He's lodged a complaint. With me.",
+   "ref": "talk_road.POOLS.ndruru.topics.news.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Strictly confidential: nagpadala si Koh Hendra ng parcel sa sarili niya para orasan kami. Dalawang araw. Nagsampa siya ng reklamo. Sa akin."
+  },
+  {
+   "en": "Pendeta Lase's new hymn books came. Three hundred. My back sang every one of them.",
+   "ref": "talk_road.POOLS.ndruru.topics.news.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dumating ang mga bagong himnaryo ni Pendeta Lase. Tatlong daan. Kinanta ng likod ko ang bawat isa."
+  },
+  {
+   "en": "Bu Guru Ernita's class writes to a school in Tanjung Faya. The southern kids write back in capitals. The north is offended.",
+   "ref": "talk_road.POOLS.ndruru.topics.news.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sumusulat ang klase ni Bu Guru Ernita sa isang paaralan sa Tanjung Faya. Puro capital letters ang sagot ng mga bata sa timog. Na-offend ang hilaga."
+  },
+  {
+   "en": "A letter is the only thing you can hold that someone else held first. That's why I carry them by hand.",
+   "ref": "talk_road.POOLS.ndruru.topics.post.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang liham lang ang bagay na mahahawakan mo na may ibang humawak muna. Kaya inihahatid ko sila nang mano-mano."
+  },
+  {
+   "en": "In 2019 I strapped a box to my back in Gawalo. Your grandfather opened it on the porch and hugged it. Nobody hugs a parcel.",
+   "ref": "talk_road.POOLS.ndruru.topics.post.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Noong 2019, nagtali ako ng kahon sa likod ko sa Gawalo. Binuksan ito ng lolo mo sa balkonahe at niyakap. Walang yumayakap sa parcel."
+  },
+  {
+   "en": "Pos says the round might fold into Talewu one day. One van, once a week. A van doesn't know whose pension to read aloud.",
+   "ref": "talk_road.POOLS.ndruru.topics.post.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sabi ng Pos, baka isama na ang ruta sa Talewu balang-araw. Isang van, isang beses isang linggo. Hindi alam ng van kung kaninong pensiyon ang babasahin nang malakas."
+  },
+  {
+   "en": "Ga'a Rosmini in Talewu wants {what} by day {day}. She'll pay, and she'll stop phoning me. Strictly confidential: mostly that.",
+   "ref": "talk_road.POOLS.ndruru.ask",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Gusto ni Ga'a Rosmini sa Talewu ng {what} pagsapit ng araw {day}. Magbabayad siya, at titigil na siya sa pagtawag sa akin. Strictly confidential: 'yon talaga ang dahilan."
+  },
+  {
+   "en": "Delivered! Faster than the post. Don't tell anyone I said that. Especially Pak Halawa.",
+   "ref": "talk_road.POOLS.ndruru.thanks",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Naihatid! Mas mabilis pa sa koreo. 'Wag mong sasabihin kahit kanino na sinabi ko 'yan. Lalo na kay Pak Halawa."
+  },
+  {
+   "en": "You sort the post with Pak Ndruru: Molaö, Talewu, Fanuwö, and a parcel for the Mendrofa farm. He counts under his breath and winks at the last one.",
+   "ref": "talk_road.POOLS.ndruru.act",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nag-uuri ka ng koreo kasama si Pak Ndruru: Molaö, Talewu, Fanuwö, at isang parcel para sa bukid ng Mendrofa. Nagbibilang siya nang pabulong at kumikindat sa huli."
+  },
+  {
+   "en": "Be honest with me, co-host. Is Si Gajah too big?",
+   "ref": "talk_road.CHOICES.jeremy_toobig.line",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Magsabi ka ng totoo, co-host. Masyado bang malaki ang Si Gajah?"
+  },
+  {
+   "en": "She's ambitious. Like you.",
+   "ref": "talk_road.CHOICES.jeremy_toobig.opts.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ambisyosa siya, gaya n'yo."
+  },
+  {
+   "en": "Not if we move the village.",
+   "ref": "talk_road.CHOICES.jeremy_toobig.opts.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hindi, kung ililipat natin ang baryo."
+  },
+  {
+   "en": "Yes. Why did you really buy her?",
+   "ref": "talk_road.CHOICES.jeremy_toobig.opts.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Opo. Bakit n'yo ba talaga siya binili?"
+  },
+  {
+   "en": "She's not too big, Pak. She's ambitious. Like her owner.",
+   "ref": "talk_road.CHOICES.jeremy_toobig.opts.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hindi po siya masyadong malaki, Pak. Ambisyosa po siya. Gaya ng may-ari."
+  },
+  {
+   "en": "Not too big at all. We just need to move the village a bit.",
+   "ref": "talk_road.CHOICES.jeremy_toobig.opts.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hindi po talaga. Kailangan lang nating ilipat nang kaunti ang baryo."
+  },
+  {
+   "en": "Yes, Pak. Far too big. Why did you really buy her?",
+   "ref": "talk_road.CHOICES.jeremy_toobig.opts.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Opo, Pak. Sobrang laki. Bakit n'yo po ba talaga siya binili?"
+  },
+  {
+   "en": "Ambitious! Did you hear that, sheep? Ambitious. That's going on the shop sign.",
+   "ref": "talk_road.CHOICES.jeremy_toobig.opts.0.2.0.1",
+   "who": "proud",
+   "mood": null,
+   "max": null,
+   "tr": "Ambisyosa! Narinig n'yo 'yon, mga tupa? Ambisyosa. Ilalagay ko 'yan sa karatula ng shop."
+  },
+  {
+   "en": "Ha! I'll propose it at the next meeting. Ama Faogöli will love it. He'll say no, but he'll love it.",
+   "ref": "talk_road.CHOICES.jeremy_toobig.opts.1.2.0.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": "Ha! Imumungkahi ko 'yan sa susunod na pulong. Matutuwa si Ama Faogöli. Hindi ang sagot niya, pero matutuwa siya."
+  },
+  {
+   "en": "Why. Nobody asks why. They ask how much.",
+   "ref": "talk_road.CHOICES.jeremy_toobig.opts.2.2.0.1",
+   "who": "thinking",
+   "mood": null,
+   "max": null,
+   "tr": "Bakit. Walang nagtatanong ng bakit. Magkano ang tanong nila."
+  },
+  {
+   "en": "Forty years I was a voice in a box. I wanted something people could see coming from a kilometre away.",
+   "ref": "talk_road.CHOICES.jeremy_toobig.opts.2.2.1.1",
+   "who": "sad",
+   "mood": null,
+   "max": null,
+   "tr": "Apatnapung taon akong boses sa loob ng kahon. Gusto ko ng isang bagay na makikita ng tao mula isang kilometro ang layo."
+  },
+  {
+   "en": "Do you think Medan has forgotten me already? A year and a half off air. That's a long time in radio.",
+   "ref": "talk_road.CHOICES.jeremy_medan.line",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sa tingin mo, nakalimutan na ako ng Medan? Isang taon at kalahati nang off air. Matagal 'yon sa radyo."
+  },
+  {
+   "en": "Forty years doesn't just go.",
+   "ref": "talk_road.CHOICES.jeremy_medan.opts.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hindi basta nawawala ang 40 taon."
+  },
+  {
+   "en": "Medan's still recovering.",
+   "ref": "talk_road.CHOICES.jeremy_medan.opts.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nagpapagaling pa ang Medan."
+  },
+  {
+   "en": "Maybe. But Molaö's just started.",
+   "ref": "talk_road.CHOICES.jeremy_medan.opts.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Siguro. Pero kasisimula pa lang ng Molaö."
+  },
+  {
+   "en": "Forty years of your voice doesn't just go, Pak. Somebody's still humming you.",
+   "ref": "talk_road.CHOICES.jeremy_medan.opts.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hindi po basta nawawala ang apatnapung taon ng boses n'yo, Pak. May humuhuni pa rin sa inyo."
+  },
+  {
+   "en": "Medan's still recovering from your singing. Give it time.",
+   "ref": "talk_road.CHOICES.jeremy_medan.opts.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nagpapagaling pa po ang Medan mula sa pagkanta n'yo. Bigyan n'yo ng panahon."
+  },
+  {
+   "en": "Maybe Medan has. But Molaö is only just starting to remember you.",
+   "ref": "talk_road.CHOICES.jeremy_medan.opts.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Baka nga po nakalimutan na kayo ng Medan. Pero ngayon pa lang nagsisimulang maalala kayo ng Molaö."
+  },
+  {
+   "en": "Humming me. I like that. I'll take humming.",
+   "ref": "talk_road.CHOICES.jeremy_medan.opts.0.2.0.1",
+   "who": "happy",
+   "mood": null,
+   "max": null,
+   "tr": "Humuhuni sa akin. Gusto ko 'yan. Tatanggapin ko ang huni."
+  },
+  {
+   "en": "Bah! My singing was a public service. It got the truck drivers home early.",
+   "ref": "talk_road.CHOICES.jeremy_medan.opts.1.2.0.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": "Bah! Serbisyo publiko ang pagkanta ko. Napapauwi nang maaga ang mga trak driver."
+  },
+  {
+   "en": "Oh. Well. Nobody's said that to me before.",
+   "ref": "talk_road.CHOICES.jeremy_medan.opts.2.2.0.1",
+   "who": "shocked",
+   "mood": null,
+   "max": null,
+   "tr": "Oh. Well. Wala pang nagsabi sa akin ng ganyan."
+  },
+  {
+   "en": "A smaller audience. Better reception. I think I'd like that programme.",
+   "ref": "talk_road.CHOICES.jeremy_medan.opts.2.2.1.1",
+   "who": "thinking",
+   "mood": null,
+   "max": null,
+   "tr": "Mas maliit na audience. Mas malinaw na reception. Parang gusto ko ang programang 'yan."
+  },
+  {
+   "en": "Can I tell you something? The station didn't retire me. They bought a computer that plays songs and never coughs.",
+   "ref": "talk_road.CHOICES.jeremy_machine.line",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "May sasabihin ako sa 'yo. Hindi ako basta pinagretiro ng istasyon. Bumili sila ng computer na nagpapatugtog ng kanta at hindi kailanman umuubo."
+  },
+  {
+   "en": "The farm runs so people have time.",
+   "ref": "talk_road.CHOICES.jeremy_machine.opts.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Para may panahon ang mga tao."
+  },
+  {
+   "en": "No computer could drive Si Gajah.",
+   "ref": "talk_road.CHOICES.jeremy_machine.opts.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hindi kaya ng computer ang Si Gajah."
+  },
+  {
+   "en": "Then do what it can't.",
+   "ref": "talk_road.CHOICES.jeremy_machine.opts.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Gawin n'yo ang hindi nito kaya."
+  },
+  {
+   "en": "My farm runs itself so the people have time for each other. That's the point, Pak.",
+   "ref": "talk_road.CHOICES.jeremy_machine.opts.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kusang tumatakbo ang bukid ko para may panahon ang mga tao sa isa't isa. 'Yon po ang punto, Pak."
+  },
+  {
+   "en": "Don't worry. No computer could ever drive Si Gajah.",
+   "ref": "talk_road.CHOICES.jeremy_machine.opts.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "'Wag po kayong mag-alala. Walang computer na makakapagmaneho sa Si Gajah."
+  },
+  {
+   "en": "Then do what a machine can't. Talk to people who want to hear you.",
+   "ref": "talk_road.CHOICES.jeremy_machine.opts.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kung gano'n, gawin n'yo po ang hindi kaya ng makina. Kausapin ang mga taong gustong makarinig sa inyo."
+  },
+  {
+   "en": "Time for each other. Your grandfather said something like that once, on the back of a motorbike. I didn't listen.",
+   "ref": "talk_road.CHOICES.jeremy_machine.opts.0.2.0.1",
+   "who": "thinking",
+   "mood": null,
+   "max": null,
+   "tr": "Panahon para sa isa't isa. Ganyan din ang minsang sinabi ng lolo mo, sa likod ng motor. Hindi ako nakinig."
+  },
+  {
+   "en": "True! She'd eat it. She ate a fence post last week. Technology is no match for her.",
+   "ref": "talk_road.CHOICES.jeremy_machine.opts.1.2.0.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": "Totoo! Kakainin niya. Kumain siya ng poste ng bakod noong isang linggo. Walang laban ang teknolohiya sa kanya."
+  },
+  {
+   "en": "What a machine can't. A voice that knows your name. Five watts, Kak Yuni said. Five watts would do it.",
+   "ref": "talk_road.CHOICES.jeremy_machine.opts.2.2.0.1",
+   "who": "determined",
+   "mood": null,
+   "max": null,
+   "tr": "Ang hindi kaya ng makina. Boses na alam ang pangalan mo. Limang watts, sabi ni Kak Yuni. Sapat na ang limang watts."
+  },
+  {
+   "en": "Jeremi... back on air. Eventually. Don't tell anyone yet. Tell Pak Ndruru, so everyone knows.",
+   "ref": "talk_road.CHOICES.jeremy_machine.opts.2.2.1.1",
+   "who": "proud",
+   "mood": null,
+   "max": null,
+   "tr": "Si Jeremi... balik sa ere. Balang-araw. 'Wag mo munang sabihin kahit kanino. Sabihin mo kay Pak Ndruru, para malaman ng lahat."
+  },
+  {
+   "en": "Jakarta people ride the bus once, then buy a motorbike. You'll be the same?",
+   "ref": "talk_road.CHOICES.halawa_motorbike.line",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Isang beses lang sumasakay ng bus ang mga taga-Jakarta, tapos bibili na ng motor. Ganoon ka rin ba?"
+  },
+  {
+   "en": "I'll ride till you throw me off.",
+   "ref": "talk_road.CHOICES.halawa_motorbike.opts.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sasakay ako hanggang ibaba n'yo ako."
+  },
+  {
+   "en": "Only if it has your horn.",
+   "ref": "talk_road.CHOICES.halawa_motorbike.opts.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kung may busina lang na gaya ng sa inyo."
+  },
+  {
+   "en": "Probably. I like my own hours.",
+   "ref": "talk_road.CHOICES.halawa_motorbike.opts.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Siguro po. Gusto ko ang sarili kong oras."
+  },
+  {
+   "en": "I'll ride your bus until you throw me off, Pak.",
+   "ref": "talk_road.CHOICES.halawa_motorbike.opts.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sasakay po ako sa bus n'yo hanggang ibaba n'yo ako, Pak."
+  },
+  {
+   "en": "Only if the motorbike comes with a horn like yours.",
+   "ref": "talk_road.CHOICES.halawa_motorbike.opts.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kung may kasamang businang gaya ng sa inyo ang motor, saka lang po."
+  },
+  {
+   "en": "Honestly? Probably. I like keeping my own hours.",
+   "ref": "talk_road.CHOICES.halawa_motorbike.opts.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sa totoo lang po? Siguro. Gusto kong hawak ko ang sarili kong oras."
+  },
+  {
+   "en": "Hm. Front seat, then. Behind Ina Yasokhi. Best I can do.",
+   "ref": "talk_road.CHOICES.halawa_motorbike.opts.0.2.0.1",
+   "who": "happy",
+   "mood": null,
+   "max": null,
+   "tr": "Hm. Sa harap ka, kung gano'n. Sa likod ni Ina Yasokhi. 'Yan na ang pinakamaganda kong maibibigay."
+  },
+  {
+   "en": "Tiit-tiit-tiit. That horn costs more than a motorbike, farmer. It has a family.",
+   "ref": "talk_road.CHOICES.halawa_motorbike.opts.1.2.0.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": "Tiit-tiit-tiit. Mas mahal pa sa motor ang businang 'yan, magsasaka. May pamilya 'yan."
+  },
+  {
+   "en": "Honest. Good. Honest passengers I can work with. Liars I drop at Sinalu.",
+   "ref": "talk_road.CHOICES.halawa_motorbike.opts.2.2.0.1",
+   "who": "thinking",
+   "mood": null,
+   "max": null,
+   "tr": "Tapat. Mabuti. Kaya kong makisama sa tapat na pasahero. Ang sinungaling, ibinababa ko sa Sinalu."
+  },
+  {
+   "en": "Ina Natal says I should retire properly now. Retire? Me? What would I do, sit?",
+   "ref": "talk_road.CHOICES.halawa_retire.line",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sabi ni Ina Natal, dapat daw talagang magretiro na ako. Magretiro? Ako? Ano'ng gagawin ko, uupo?"
+  },
+  {
+   "en": "You'd keep a farm on time.",
+   "ref": "talk_road.CHOICES.halawa_retire.opts.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Panatilihin n'yong nasa oras ang isang bukid."
+  },
+  {
+   "en": "Ride Natal's bus and complain.",
+   "ref": "talk_road.CHOICES.halawa_retire.opts.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sumakay sa bus ni Natal at magreklamo."
+  },
+  {
+   "en": "Natal comes home if you let go.",
+   "ref": "talk_road.CHOICES.halawa_retire.opts.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Uuwi si Natal kung bibitaw kayo."
+  },
+  {
+   "en": "You could keep a farm on time, Pak. Mine needs it.",
+   "ref": "talk_road.CHOICES.halawa_retire.opts.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kaya n'yo pong panatilihing nasa oras ang isang bukid, Pak. Kailangan 'yon ng akin."
+  },
+  {
+   "en": "Ride someone else's bus and complain about the driving.",
+   "ref": "talk_road.CHOICES.halawa_retire.opts.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sumakay sa bus ng iba at magreklamo sa pagmamaneho nila."
+  },
+  {
+   "en": "Natal only comes home if you let go of the wheel, Pak.",
+   "ref": "talk_road.CHOICES.halawa_retire.opts.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Uuwi lang po si Natal kung bibitawan n'yo ang manibela, Pak."
+  },
+  {
+   "en": "A farm. Timetables, deliveries, people. Hm. Don't say it again. I'll start thinking about it.",
+   "ref": "talk_road.CHOICES.halawa_retire.opts.0.2.0.1",
+   "who": "thinking",
+   "mood": null,
+   "max": null,
+   "tr": "Isang bukid. Timetable, delivery, tao. Hm. 'Wag mo nang uulitin. Mapapaisip na ako niyan."
+  },
+  {
+   "en": "That's not retirement. That's every passenger I ever had.",
+   "ref": "talk_road.CHOICES.halawa_retire.opts.1.2.0.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": "Hindi 'yan pagreretiro. 'Yan ang bawat pasaherong naisakay ko."
+  },
+  {
+   "en": "That's... Who told you that?",
+   "ref": "talk_road.CHOICES.halawa_retire.opts.2.2.0.1",
+   "who": "shocked",
+   "mood": null,
+   "max": null,
+   "tr": "'Yan ay... Sino'ng nagsabi sa 'yo niyan?"
+  },
+  {
+   "en": "Nobody told you. You worked it out. Bus drivers aren't the only ones who read the road.",
+   "ref": "talk_road.CHOICES.halawa_retire.opts.2.2.1.1",
+   "who": "sad",
+   "mood": null,
+   "max": null,
+   "tr": "Walang nagsabi sa 'yo. Ikaw mismo ang nakaalam. Hindi lang mga drayber ng bus ang marunong bumasa ng daan."
+  },
+  {
+   "en": "Ina Natal says I need a holiday. Where does a bus driver go on holiday?",
+   "ref": "talk_road.CHOICES.halawa_holiday.line",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sabi ni Ina Natal, kailangan ko raw magbakasyon. Saan ba nagbabakasyon ang drayber ng bus?"
+  },
+  {
+   "en": "Somewhere you never had a stop.",
+   "ref": "talk_road.CHOICES.halawa_holiday.opts.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sa lugar na hindi n'yo naging hintuan."
+  },
+  {
+   "en": "Ride a bus in Medan and judge.",
+   "ref": "talk_road.CHOICES.halawa_holiday.opts.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sumakay ng bus sa Medan at manghusga."
+  },
+  {
+   "en": "Gawalo. Go and watch Mesra work.",
+   "ref": "talk_road.CHOICES.halawa_holiday.opts.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sa Gawalo. Panoorin si Mesra sa trabaho."
+  },
+  {
+   "en": "Somewhere you never had a stop. Somewhere off the route.",
+   "ref": "talk_road.CHOICES.halawa_holiday.opts.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sa lugar na hindi n'yo kailanman naging hintuan. Sa labas ng ruta."
+  },
+  {
+   "en": "Ride a bus in Medan and criticise the driver.",
+   "ref": "talk_road.CHOICES.halawa_holiday.opts.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sumakay ng bus sa Medan at punahin ang drayber."
+  },
+  {
+   "en": "Gawalo. Go and watch Mesra at work. She'd like that.",
+   "ref": "talk_road.CHOICES.halawa_holiday.opts.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sa Gawalo po. Panoorin n'yo si Mesra habang nagtatrabaho. Matutuwa siya."
+  },
+  {
+   "en": "Somewhere with no stop. Ha. I'll hate it for two days, then I'll like it. Ina Natal will like it at once.",
+   "ref": "talk_road.CHOICES.halawa_holiday.opts.0.2.0.1",
+   "who": "happy",
+   "mood": null,
+   "max": null,
+   "tr": "Lugar na walang hintuan. Ha. Dalawang araw kong kaiinisan, tapos magugustuhan ko. Si Ina Natal, magugustuhan agad."
+  },
+  {
+   "en": "That's not a holiday, that's a research trip. Ina Natal would leave me there.",
+   "ref": "talk_road.CHOICES.halawa_holiday.opts.1.2.0.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": "Hindi bakasyon 'yan, research trip 'yan. Iiwan ako roon ni Ina Natal."
+  },
+  {
+   "en": "Mesra. In her white shoes. I drive past the RSUD every Monday and never stop.",
+   "ref": "talk_road.CHOICES.halawa_holiday.opts.2.2.0.1",
+   "who": "sad",
+   "mood": null,
+   "max": null,
+   "tr": "Si Mesra. Naka-puting sapatos. Dinadaanan ko ang RSUD tuwing Lunes at hindi ako humihinto kailanman."
+  },
+  {
+   "en": "Next stop: RSUD. Don't look at me like that.",
+   "ref": "talk_road.CHOICES.halawa_holiday.opts.2.2.1.1",
+   "who": "determined",
+   "mood": null,
+   "max": null,
+   "tr": "Susunod na hintuan: RSUD. 'Wag mo akong tingnan nang ganyan."
+  },
+  {
+   "en": "Nobody your age writes letters, Mendrofa. You send little blue ticks. Where's the handwriting in that?",
+   "ref": "talk_road.CHOICES.ndruru_letters.line",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Wala nang sumusulat ng liham sa edad mo, Mendrofa. Maliliit na asul na tsek ang ipinapadala n'yo. Nasaan ang sulat-kamay diyan?"
+  },
+  {
+   "en": "I'll write you one.",
+   "ref": "talk_road.CHOICES.ndruru_letters.opts.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Susulatan ko po kayo."
+  },
+  {
+   "en": "Emails never fall in rivers.",
+   "ref": "talk_road.CHOICES.ndruru_letters.opts.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hindi nahuhulog sa ilog ang email."
+  },
+  {
+   "en": "I should write to Nenek.",
+   "ref": "talk_road.CHOICES.ndruru_letters.opts.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dapat sumulat ako kay Nenek."
+  },
+  {
+   "en": "Then I'll write you one. A real one, with a stamp.",
+   "ref": "talk_road.CHOICES.ndruru_letters.opts.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kung gano'n, susulatan ko po kayo. Totoong liham, may selyo."
+  },
+  {
+   "en": "Emails are just letters that never fall in a river.",
+   "ref": "talk_road.CHOICES.ndruru_letters.opts.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang email ay liham lang na hindi kailanman nahuhulog sa ilog."
+  },
+  {
+   "en": "Honestly? I should be writing to Nenek, not texting her.",
+   "ref": "talk_road.CHOICES.ndruru_letters.opts.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sa totoo lang po? Dapat sinusulatan ko si Nenek, hindi tine-text."
+  },
+  {
+   "en": "A letter. Addressed to me. I'll have to deliver it to myself. I'll do it properly.",
+   "ref": "talk_road.CHOICES.ndruru_letters.opts.0.2.0.1",
+   "who": "starstruck",
+   "mood": null,
+   "max": null,
+   "tr": "Isang liham. Para sa akin. Kailangan kong ihatid sa sarili ko. Gagawin ko nang maayos."
+  },
+  {
+   "en": "Or get delivered by a handsome man. Weigh it up, Mendrofa.",
+   "ref": "talk_road.CHOICES.ndruru_letters.opts.1.2.0.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": "O kaya magpahatid sa isang guwapong lalaki. Timbangin mo, Mendrofa."
+  },
+  {
+   "en": "Yes. Yes, you should. She checks her box before breakfast. I know. I see the curtain move.",
+   "ref": "talk_road.CHOICES.ndruru_letters.opts.2.2.0.1",
+   "who": "happy",
+   "mood": null,
+   "max": null,
+   "tr": "Oo. Oo, dapat lang. Tinitingnan niya ang kahon niya bago mag-almusal. Alam ko. Nakikita kong gumagalaw ang kurtina."
+  },
+  {
+   "en": "Six letters, six Christmases, no answer. Should I give up on her, Mendrofa?",
+   "ref": "talk_road.CHOICES.ndruru_giveup.line",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Anim na liham, anim na Pasko, walang sagot. Susuko na ba ako sa kanya, Mendrofa?"
+  },
+  {
+   "en": "Not until you've asked out loud.",
+   "ref": "talk_road.CHOICES.ndruru_giveup.opts.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hindi hangga't hindi n'yo natatanong nang harapan."
+  },
+  {
+   "en": "Send the seventh registered.",
+   "ref": "talk_road.CHOICES.ndruru_giveup.opts.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ipadala ang ikapito nang registered."
+  },
+  {
+   "en": "Maybe she never read them.",
+   "ref": "talk_road.CHOICES.ndruru_giveup.opts.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Baka hindi niya nabasa."
+  },
+  {
+   "en": "Not until you've asked her out loud. Paper's easy to ignore.",
+   "ref": "talk_road.CHOICES.ndruru_giveup.opts.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hindi po hangga't hindi n'yo siya natatanong nang harapan. Madaling balewalain ang papel."
+  },
+  {
+   "en": "Send the seventh one registered post. She'll have to sign.",
+   "ref": "talk_road.CHOICES.ndruru_giveup.opts.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ipadala n'yo po ang ikapito nang registered mail. Kailangan niyang pumirma."
+  },
+  {
+   "en": "Maybe she never read them, Pak. Have you thought of that?",
+   "ref": "talk_road.CHOICES.ndruru_giveup.opts.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Baka po hindi niya nabasa ang mga 'yon, Pak. Naisip n'yo na ba 'yon?"
+  },
+  {
+   "en": "Out loud. With my mouth. In front of the onions.",
+   "ref": "talk_road.CHOICES.ndruru_giveup.opts.0.2.0.1",
+   "who": "nervous",
+   "mood": null,
+   "max": null,
+   "tr": "Nang harapan. Gamit ang bibig ko. Sa harap ng mga sibuyas."
+  },
+  {
+   "en": "Fine. Not yet. I'm not asking yet, but I'm not giving up either.",
+   "ref": "talk_road.CHOICES.ndruru_giveup.opts.0.2.1.1",
+   "who": "determined",
+   "mood": null,
+   "max": null,
+   "tr": "Sige. Hindi pa. Hindi pa ako magtatanong, pero hindi rin ako susuko."
+  },
+  {
+   "en": "Ha! Proof of delivery! Romance, with a receipt. Ga'a would never let me hear the end of it.",
+   "ref": "talk_road.CHOICES.ndruru_giveup.opts.1.2.0.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": "Ha! Proof of delivery! Pag-ibig, may resibo. Hindi ako patatahimikin ni Ga'a diyan."
+  },
+  {
+   "en": "Never read them? Who doesn't read a letter?",
+   "ref": "talk_road.CHOICES.ndruru_giveup.opts.2.2.0.1",
+   "who": "shocked",
+   "mood": null,
+   "max": null,
+   "tr": "Hindi nabasa? Sino'ng hindi nagbabasa ng liham?"
+  },
+  {
+   "en": "She reads prices faster than anyone on the coast. Words, she always hands to someone else. Oh.",
+   "ref": "talk_road.CHOICES.ndruru_giveup.opts.2.2.1.1",
+   "who": "thinking",
+   "mood": null,
+   "max": null,
+   "tr": "Mas mabilis siyang magbasa ng presyo kaysa kanino man sa baybayin. Ang mga salita, lagi niyang ipinapaabot sa iba. Oh."
+  },
+  {
+   "en": "My nephew Faozi wants to go to Batam for work. He asked me, not his mother. Me! What does an uncle say?",
+   "ref": "talk_road.CHOICES.ndruru_nephew.line",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Gusto ng pamangkin kong si Faozi na pumunta sa Batam para magtrabaho. Ako ang tinanong niya, hindi ang nanay niya. Ako! Ano'ng sasabihin ng isang tiyuhin?"
+  },
+  {
+   "en": "Tell him to go, and to write.",
+   "ref": "talk_road.CHOICES.ndruru_nephew.opts.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sabihin n'yong umalis siya at sumulat."
+  },
+  {
+   "en": "Batam has no postman like you.",
+   "ref": "talk_road.CHOICES.ndruru_nephew.opts.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Walang kartero sa Batam na tulad n'yo."
+  },
+  {
+   "en": "He asked you. You're his Ama.",
+   "ref": "talk_road.CHOICES.ndruru_nephew.opts.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kayo ang tinanong. Kayo ang Ama niya."
+  },
+  {
+   "en": "Tell him to go. And to write to you every month. By hand.",
+   "ref": "talk_road.CHOICES.ndruru_nephew.opts.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sabihin n'yo pong umalis siya. At sumulat sa inyo buwan-buwan. Sulat-kamay."
+  },
+  {
+   "en": "Tell him Batam doesn't have a postman half as handsome.",
+   "ref": "talk_road.CHOICES.ndruru_nephew.opts.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sabihin n'yo pong walang kartero sa Batam na kalahati man lang ng kaguwapuhan n'yo."
+  },
+  {
+   "en": "He asked you, not his mother. Pak, that's what an Ama is for.",
+   "ref": "talk_road.CHOICES.ndruru_nephew.opts.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kayo po ang tinanong niya, hindi ang nanay niya. Pak, 'yan ang silbi ng isang Ama."
+  },
+  {
+   "en": "Go, and write. Yes. I'll give him stamps. A whole sheet. Pre-licked. No. Not pre-licked.",
+   "ref": "talk_road.CHOICES.ndruru_nephew.opts.0.2.0.1",
+   "who": "happy",
+   "mood": null,
+   "max": null,
+   "tr": "Umalis, at sumulat. Oo. Bibigyan ko siya ng selyo. Isang buong sheet. Dinilaan na. Hindi. Hindi pa dinilaan."
+  },
+  {
+   "en": "True, and he knows it. But he's young. He thinks handsome grows anywhere.",
+   "ref": "talk_road.CHOICES.ndruru_nephew.opts.1.2.0.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": "Totoo, at alam niya 'yon. Pero bata pa siya. Akala niya kahit saan tumutubo ang kaguwapuhan."
+  },
+  {
+   "en": "Don't. Don't say that at the post office. People will think the letters are sad.",
+   "ref": "talk_road.CHOICES.ndruru_nephew.opts.2.2.0.1",
+   "who": "crying",
+   "mood": null,
+   "max": null,
+   "tr": "'Wag. 'Wag mong sasabihin 'yan sa post office. Iisipin ng mga tao na malungkot ang mga liham."
+  },
+  {
+   "en": "He asked me. Then I'll tell him: go, Ga'a will make you a Kawöla, and you bring it home.",
+   "ref": "talk_road.CHOICES.ndruru_nephew.opts.2.2.1.1",
+   "who": "proud",
+   "mood": null,
+   "max": null,
+   "tr": "Ako ang tinanong niya. Kung gano'n, sasabihin ko: umalis ka, gagawan ka ni Ga'a ng Kawöla, at iuuwi mo 'yon."
+  },
+  {
+   "en": "Pak Halawa! Did you hear my weather report this morning? From the hill?",
+   "ref": "talk_road.BANTER.jeremy_halawa_remi.lines.0.2",
+   "who": "jeremy",
+   "mood": "proud",
+   "max": null,
+   "tr": "Pak Halawa! Narinig mo ba ang weather report ko kaninang umaga? Mula sa burol?"
+  },
+  {
+   "en": "Heard it from Fanuwö, Remi. With the bus windows shut.",
+   "ref": "talk_road.BANTER.jeremy_halawa_remi.lines.1.2",
+   "who": "halawa",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Narinig ko mula sa Fanuwö, Remi. Nakasara ang bintana ng bus."
+  },
+  {
+   "en": "Bang Jeremi, please. Forty years of professional broadcasting.",
+   "ref": "talk_road.BANTER.jeremy_halawa_remi.lines.2.2",
+   "who": "jeremy",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Bang Jeremi, please. Apatnapung taon ng propesyonal na pagbo-broadcast."
+  },
+  {
+   "en": "Fifty years ago you cried because a goat ate your exercise book. Remi.",
+   "ref": "talk_road.BANTER.jeremy_halawa_remi.lines.3.2",
+   "who": "halawa",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Limampung taon na ang nakaraan, umiyak ka dahil kinain ng kambing ang notebook mo. Remi."
+  },
+  {
+   "en": "It was a very good exercise book.",
+   "ref": "talk_road.BANTER.jeremy_halawa_remi.lines.4.2",
+   "who": "jeremy",
+   "mood": "sad",
+   "max": null,
+   "tr": "Napakagandang notebook 'yon."
+  },
+  {
+   "en": "Good mooorning, Ama Faogöli! Bang Jeremi, at your service.",
+   "ref": "talk_road.BANTER.jeremy_faogoli_name.lines.0.2",
+   "who": "jeremy",
+   "mood": "proud",
+   "max": null,
+   "tr": "Magandang umaaaga, Ama Faogöli! Bang Jeremi, sa inyong serbisyo."
+  },
+  {
+   "en": "Good morning, Ama Daniel.",
+   "ref": "talk_road.BANTER.jeremy_faogoli_name.lines.1.2",
+   "who": "faogoli",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Magandang umaga, Ama Daniel."
+  },
+  {
+   "en": "Ama, in Medan a hundred thousand people called me Bang Jeremi.",
+   "ref": "talk_road.BANTER.jeremy_faogoli_name.lines.2.2",
+   "who": "jeremy",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Ama, sa Medan, isang daang libong tao ang tumatawag sa akin ng Bang Jeremi."
+  },
+  {
+   "en": "And here, one son calls you Bapak. Which is the bigger audience?",
+   "ref": "talk_road.BANTER.jeremy_faogoli_name.lines.3.2",
+   "who": "faogoli",
+   "mood": "happy",
+   "max": null,
+   "tr": "At dito, isang anak ang tumatawag sa iyo ng Bapak. Alin ang mas malaking madla?"
+  },
+  {
+   "en": "I'm going to need a quiet minute with that one, Ama.",
+   "ref": "talk_road.BANTER.jeremy_faogoli_name.lines.4.2",
+   "who": "jeremy",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Kakailanganin ko po ng tahimik na sandali para diyan, Ama."
+  },
+  {
+   "en": "dr. Rina! A new bruise for your collection. Si Gajah's left mirror. Very artistic.",
+   "ref": "talk_road.BANTER.jeremy_rina_hat.lines.0.2",
+   "who": "jeremy",
+   "mood": "proud",
+   "max": null,
+   "tr": "dr. Rina! Bagong yupi para sa koleksiyon mo. Ang kaliwang salamin ng Si Gajah. Napaka-artistic."
+  },
+  {
+   "en": "Sit. And where is your hat, Pak Jeremi?",
+   "ref": "talk_road.BANTER.jeremy_rina_hat.lines.1.2",
+   "who": "rina",
+   "mood": "determined",
+   "max": null,
+   "tr": "Upo. At nasaan ang sumbrero n'yo, Pak Jeremi?"
+  },
+  {
+   "en": "A broadcaster's hair is his signal, Dokter.",
+   "ref": "talk_road.BANTER.jeremy_rina_hat.lines.2.2",
+   "who": "jeremy",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Ang buhok ng broadcaster ang signal niya, Dokter."
+  },
+  {
+   "en": "Then your signal is getting sunburnt. Hat, or I phone Bu Lusi.",
+   "ref": "talk_road.BANTER.jeremy_rina_hat.lines.3.2",
+   "who": "rina",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Kung gano'n, nasusunog sa araw ang signal n'yo. Sumbrero, o tatawagan ko si Bu Lusi."
+  },
+  {
+   "en": "You wouldn't. ...You have her number. Of course you have her number.",
+   "ref": "talk_road.BANTER.jeremy_rina_hat.lines.4.2",
+   "who": "jeremy",
+   "mood": "shocked",
+   "max": null,
+   "tr": "Hindi mo gagawin 'yan. ...May number ka niya. Siyempre may number ka niya."
+  },
+  {
+   "en": "Pak Ndruru. The post was late today.",
+   "ref": "talk_road.BANTER.halawa_ndruru_late.lines.0.2",
+   "who": "halawa",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Pak Ndruru. Huli ang koreo ngayon."
+  },
+  {
+   "en": "Delayed by rain, Pak. Strictly the weather's fault.",
+   "ref": "talk_road.BANTER.halawa_ndruru_late.lines.1.2",
+   "who": "ndruru",
+   "mood": "determined",
+   "max": null,
+   "tr": "Naantala ng ulan, Pak. Strictly kasalanan ng panahon."
+  },
+  {
+   "en": "Bus was on time. Same rain.",
+   "ref": "talk_road.BANTER.halawa_ndruru_late.lines.2.2",
+   "who": "halawa",
+   "mood": "thinking",
+   "max": null,
+   "tr": "On time ang bus. Parehong ulan."
+  },
+  {
+   "en": "The bus doesn't have to read every address twice.",
+   "ref": "talk_road.BANTER.halawa_ndruru_late.lines.3.2",
+   "who": "ndruru",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Hindi kailangang basahin ng bus nang dalawang beses ang bawat address."
+  },
+  {
+   "en": "The bus reads thirty-five potholes. Draw your conclusions.",
+   "ref": "talk_road.BANTER.halawa_ndruru_late.lines.4.2",
+   "who": "halawa",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Tatlumpu't limang lubak ang binabasa ng bus. Kayo na ang humusga."
+  },
+  {
+   "en": "Pak Budi. You're in Ina Yasokhi's seat.",
+   "ref": "talk_road.BANTER.halawa_budi_seat.lines.0.2",
+   "who": "halawa",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Pak Budi. Nasa upuan kayo ni Ina Yasokhi."
+  },
+  {
+   "en": "Then I'll pay for two seats. Business class, eh?",
+   "ref": "talk_road.BANTER.halawa_budi_seat.lines.1.2",
+   "who": "budi",
+   "mood": "happy",
+   "max": null,
+   "tr": "Kung gano'n, magbabayad ako para sa dalawang upuan. Business class, 'di ba?"
+  },
+  {
+   "en": "No business class. There's the roof.",
+   "ref": "talk_road.BANTER.halawa_budi_seat.lines.2.2",
+   "who": "halawa",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Walang business class. Ayan ang bubong."
+  },
+  {
+   "en": "You're joking. ...You're not joking.",
+   "ref": "talk_road.BANTER.halawa_budi_seat.lines.3.2",
+   "who": "budi",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Nagbibiro kayo. ...Hindi kayo nagbibiro."
+  },
+  {
+   "en": "Ina Yasokhi gets on at the next stop. I'd pick the roof.",
+   "ref": "talk_road.BANTER.halawa_budi_seat.lines.4.2",
+   "who": "halawa",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Sa susunod na hintuan sasakay si Ina Yasokhi. Ako, bubong ang pipiliin ko."
+  },
+  {
+   "en": "One onion, please, Ina Mawar. Your best one.",
+   "ref": "talk_road.BANTER.ndruru_mawar_onion.lines.0.2",
+   "who": "ndruru",
+   "mood": "happy",
+   "max": null,
+   "tr": "Isang sibuyas po, Ina Mawar. 'Yong pinakamaganda."
+  },
+  {
+   "en": "One onion. Every day for a year, Pak Ndruru. What do you do with them?",
+   "ref": "talk_road.BANTER.ndruru_mawar_onion.lines.1.2",
+   "who": "mawar",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Isang sibuyas. Araw-araw nang isang taon, Pak Ndruru. Ano'ng ginagawa mo sa mga 'yan?"
+  },
+  {
+   "en": "I make a very large soup. Strictly confidential soup.",
+   "ref": "talk_road.BANTER.ndruru_mawar_onion.lines.2.2",
+   "who": "ndruru",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Gumagawa ako ng napakalaking sopas. Strictly confidential na sopas."
+  },
+  {
+   "en": "Three hundred and sixty-five onions is a lot of soup.",
+   "ref": "talk_road.BANTER.ndruru_mawar_onion.lines.3.2",
+   "who": "mawar",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Maraming sopas ang tatlong daan at animnapu't limang sibuyas."
+  },
+  {
+   "en": "It's a very slow soup.",
+   "ref": "talk_road.BANTER.ndruru_mawar_onion.lines.4.2",
+   "who": "ndruru",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Napakabagal na sopas kasi."
+  },
+  {
+   "en": "Gulö, hill, Molaö! A parcel, rattling. Labelled 'cassettes, fragile, do not drop'.",
+   "ref": "talk_road.BANTER.ndruru_jeremy_parcel.lines.0.2",
+   "who": "ndruru",
+   "mood": "proud",
+   "max": null,
+   "tr": "Gulö, burol, Molaö! Isang parcel, kumakalansing. May label na 'cassettes, fragile, huwag ihulog'."
+  },
+  {
+   "en": "My 1987 collection, from Medan! Pak, you're a hero of broadcasting.",
+   "ref": "talk_road.BANTER.ndruru_jeremy_parcel.lines.1.2",
+   "who": "jeremy",
+   "mood": "starstruck",
+   "max": null,
+   "tr": "Ang 1987 collection ko, mula Medan! Pak, bayani kayo ng broadcasting."
+  },
+  {
+   "en": "I may have dropped it once. Only at Pak Gubernur.",
+   "ref": "talk_road.BANTER.ndruru_jeremy_parcel.lines.2.2",
+   "who": "ndruru",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Baka naihulog ko nang isang beses. Doon lang sa Pak Gubernur."
+  },
+  {
+   "en": "Pak Gubernur! That pothole has ruined more careers than any election.",
+   "ref": "talk_road.BANTER.ndruru_jeremy_parcel.lines.3.2",
+   "who": "jeremy",
+   "mood": "shocked",
+   "max": null,
+   "tr": "Pak Gubernur! Mas maraming karerang sinira ng lubak na 'yan kaysa sa kahit anong eleksiyon."
+  },
+  {
+   "en": "Strictly confidential: I listened to one on the way. You were very good at night.",
+   "ref": "talk_road.BANTER.ndruru_jeremy_parcel.lines.4.2",
+   "who": "ndruru",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Strictly confidential: pinakinggan ko ang isa habang nasa daan. Ang galing n'yo sa gabi."
+  },
+  {
+   "en": "Pendeta, honestly. Was my bass flat on Sunday?",
+   "ref": "talk_road.BANTER.ndruru_lase_bass.lines.0.2",
+   "who": "ndruru",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Pendeta, sa totoo lang po. Flat po ba ang bass ko noong Linggo?"
+  },
+  {
+   "en": "Pak Ndruru, it was faithful. Faithful to a note of its own.",
+   "ref": "talk_road.BANTER.ndruru_lase_bass.lines.1.2",
+   "who": "lase",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Pak Ndruru, tapat ito. Tapat sa sarili nitong nota."
+  },
+  {
+   "en": "Pak Halawa says I sing like a parcel falling down the stairs.",
+   "ref": "talk_road.BANTER.ndruru_lase_bass.lines.2.2",
+   "who": "ndruru",
+   "mood": "sad",
+   "max": null,
+   "tr": "Sabi ni Pak Halawa, kumakanta raw ako na parang parcel na nahuhulog sa hagdan."
+  },
+  {
+   "en": "Pak Halawa stands right next to you. He's why you can't hear yourself.",
+   "ref": "talk_road.BANTER.ndruru_lase_bass.lines.3.2",
+   "who": "lase",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Katabi mismo ninyo si Pak Halawa. Siya ang dahilan kung bakit hindi ninyo marinig ang sarili ninyo."
+  },
+  {
+   "en": "So I'm flat and he's loud. That's a choir!",
+   "ref": "talk_road.BANTER.ndruru_lase_bass.lines.4.2",
+   "who": "ndruru",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Kaya flat ako at malakas siya. 'Yan ang koro!"
+  },
+  {
+   "en": "Pak Darto. You ride my bus every Friday and you never sit down.",
+   "ref": "talk_road.BANTER.halawa_darto_return.lines.0.2",
+   "who": "halawa",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Pak Darto. Tuwing Biyernes kayong sumasakay sa bus ko at hindi kayo umuupo kailanman."
+  },
+  {
+   "en": "Twelve years on a plantation truck, Pak. Standing is how I ride, lah.",
+   "ref": "talk_road.BANTER.halawa_darto_return.lines.1.2",
+   "who": "darto",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Labindalawang taon sa trak ng plantasyon, Pak. Nakatayo talaga ako kung sumakay, lah."
+  },
+  {
+   "en": "I drove you to the Gawalo ferry when you left. Front seat. You cried at Fanuwö.",
+   "ref": "talk_road.BANTER.halawa_darto_return.lines.2.2",
+   "who": "halawa",
+   "mood": "happy",
+   "max": null,
+   "tr": "Ako ang naghatid sa inyo sa ferry ng Gawalo noong umalis kayo. Sa harap. Umiyak kayo sa Fanuwö."
+  },
+  {
+   "en": "That was dust. Fanuwö is very dusty.",
+   "ref": "talk_road.BANTER.halawa_darto_return.lines.3.2",
+   "who": "darto",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Alikabok 'yon. Napakaalikabok sa Fanuwö."
+  },
+  {
+   "en": "It was the wet season. Sit down, Darto. You're home. The bus says so.",
+   "ref": "talk_road.BANTER.halawa_darto_return.lines.4.2",
+   "who": "halawa",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Tag-ulan noon. Umupo ka, Darto. Nakauwi ka na. Sabi ng bus."
+  }
+ ]
+}

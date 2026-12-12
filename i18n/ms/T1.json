@@ -1,0 +1,3176 @@
+{
+ "_meta": {
+  "chunk": "T1",
+  "lang": "ms",
+  "source_rev": "1c03b37"
+ },
+ "entries": [
+  {
+   "en": "Eh, the computer-greenhouse child. I'm Bu Sari, red rice past the road. Sit, the shade's free.",
+   "ref": "talk_neighbours.POOLS.sari.greet.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Eh, budak rumah-hijau-komputer tu. Saya Bu Sari, padi merah seberang jalan. Duduk, teduh ni percuma."
+  },
+  {
+   "en": "You're Alidar's grandchild. Same walk. I'm Sari: the paddy east of the road is mine, and the ducks.",
+   "ref": "talk_neighbours.POOLS.sari.greet.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kamu cucu Alidar. Cara jalan pun sama. Saya Sari: sawah sebelah timur jalan tu saya punya, itik-itik pun."
+  },
+  {
+   "en": "Eh, there you are. Did you eat? Don't lie, I can tell.",
+   "ref": "talk_neighbours.POOLS.sari.greet.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Eh, sampai pun. Dah makan? Jangan tipu, saya tahu."
+  },
+  {
+   "en": "Back again? Good. The ducks have been asking. Well. Quacking.",
+   "ref": "talk_neighbours.POOLS.sari.greet.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Datang lagi? Bagus. Itik-itik asyik bertanya. Yalah. Berkuek."
+  },
+  {
+   "en": "My favourite neighbour who isn't a duck. Sit, I brought coffee and advice.",
+   "ref": "talk_neighbours.POOLS.sari.greet.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Jiran kesayangan saya yang bukan itik. Duduk, saya bawa kopi dan nasihat."
+  },
+  {
+   "en": "Eh, eh, eh, your collar. Come here. There. Sensible.",
+   "ref": "talk_neighbours.POOLS.sari.greet.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Eh, eh, eh, kolar kamu. Mari sini. Ha, macam tu. Bijak."
+  },
+  {
+   "en": "Nak! I kept you the good spot in the pondok. I had to move a duck.",
+   "ref": "talk_neighbours.POOLS.sari.greet.3.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nak! Saya simpan tempat paling elok di pondok untuk kamu. Terpaksa halau seekor itik."
+  },
+  {
+   "en": "Ya'ahowu, nak. Some days you're the only good news on this road.",
+   "ref": "talk_neighbours.POOLS.sari.greet.3.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ya'ahowu, nak. Ada hari kamu saja berita baik di jalan ni."
+  },
+  {
+   "en": "My husband says... said. Said. A paddy is a bank that pays in mud.",
+   "ref": "talk_neighbours.POOLS.sari.chat.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Suami saya kata... pernah kata. Pernah. Sawah padi tu bank yang bayar dengan lumpur."
+  },
+  {
+   "en": "Pak Darto says his bees are honest. They took my sugar and didn't leave a note.",
+   "ref": "talk_neighbours.POOLS.sari.chat.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pak Darto kata lebah dia jujur. Lebah dia ambil gula saya, nota pun tak tinggal."
+  },
+  {
+   "en": "Ina Mawar says my ducks are fat. Ina Mawar should have a look at Ina Mawar's chickens.",
+   "ref": "talk_neighbours.POOLS.sari.chat.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ina Mawar kata itik saya gemuk. Ina Mawar patut tengok ayam Ina Mawar."
+  },
+  {
+   "en": "Crooked on purpose is engineering. Crooked by accident is Jakarta. Which are your rows?",
+   "ref": "talk_neighbours.POOLS.sari.chat.3",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bengkok sengaja, itu kejuruteraan. Bengkok tak sengaja, itu Jakarta. Barisan kamu yang mana satu?"
+  },
+  {
+   "en": "Pendeta Lase asked me to sing quieter. I asked him to preach shorter. We're both still waiting.",
+   "ref": "talk_neighbours.POOLS.sari.chat.4",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pendeta Lase minta saya menyanyi perlahan sikit. Saya minta dia berceramah pendek sikit. Dua-dua masih menunggu."
+  },
+  {
+   "en": "Ina Yasokhi is the only one who still says Pak Sarumaha's name out loud. I go there to hear it.",
+   "ref": "talk_neighbours.POOLS.sari.chat.5",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ina Yasokhi seorang saja yang masih sebut nama Pak Sarumaha kuat-kuat. Saya pergi sana nak dengar nama tu."
+  },
+  {
+   "en": "Water in by six. After six the sun drinks it before the rice does.",
+   "ref": "talk_neighbours.POOLS.sari.chat.6",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Air masuk sebelum pukul enam. Lepas pukul enam, matahari minum dulu sebelum padi sempat."
+  },
+  {
+   "en": "Wati phones from Pekanbaru every Sunday. Yos phones when his motorbike's broken. I know which one loves engines.",
+   "ref": "talk_neighbours.POOLS.sari.chat.7",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Wati telefon dari Pekanbaru setiap Ahad. Yos telefon bila motosikal dia rosak. Saya tahu siapa yang sayang enjin."
+  },
+  {
+   "en": "Sit in the pondok a minute. The weeds will still be here. Weeds are loyal.",
+   "ref": "talk_neighbours.POOLS.sari.chat.8",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Duduk di pondok sekejap. Rumput tu tetap ada. Rumput memang setia."
+  },
+  {
+   "en": "Your grandfather took the chain off his own bicycle for our pump. I still have the bicycle. It goes nowhere, proudly.",
+   "ref": "talk_neighbours.POOLS.sari.chat.9",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kakek kamu tanggalkan rantai basikal dia sendiri untuk pam kami. Basikal tu masih ada. Tak ke mana-mana, dengan bangga."
+  },
+  {
+   "en": "Ducks walking in a line is the most sensible thing in this village. Second is me.",
+   "ref": "talk_neighbours.POOLS.sari.chat.10",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Itik berjalan sebaris, itulah benda paling bijak di kampung ni. Yang kedua, saya."
+  },
+  {
+   "en": "Pak Jeremi backed Si Gajah into my ditch. He called it 'a segment'. I called it eighty coins.",
+   "ref": "talk_neighbours.POOLS.sari.chat.11",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pak Jeremi undur Si Gajah masuk parit saya. Dia panggil 'satu segmen'. Saya panggil lapan puluh syiling."
+  },
+  {
+   "en": "Rain on the zinc. My mother said it's the sky counting seedlings.",
+   "ref": "talk_neighbours.POOLS.sari.lines.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hujan atas zink. Kata emak saya, itu langit tengah kira anak benih."
+  },
+  {
+   "en": "Storm coming in sideways. The ducks are in my kitchen. Don't tell Pendeta Lase.",
+   "ref": "talk_neighbours.POOLS.sari.lines.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ribut datang menyenget. Itik-itik ada dalam dapur saya. Jangan beritahu Pendeta Lase."
+  },
+  {
+   "en": "Clear sky. The six o'clock red will be good tonight. Come and look, it's free.",
+   "ref": "talk_neighbours.POOLS.sari.lines.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Langit cerah. Merah pukul enam nanti mesti cantik. Datang tengok, percuma."
+  },
+  {
+   "en": "Heat like this, you rest at noon. In the pondok. That's not a suggestion, nak.",
+   "ref": "talk_neighbours.POOLS.sari.lines.3.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Panas macam ni, tengah hari kita rehat. Di pondok. Itu bukan cadangan, nak."
+  },
+  {
+   "en": "Rain days he mended sacks under the lumbung and sang off-key. I sing his part now. Also off-key.",
+   "ref": "talk_neighbours.POOLS.sari.lines.4.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hari hujan dia jahit guni bawah lumbung sambil menyanyi sumbang. Sekarang saya nyanyi bahagian dia. Sumbang juga."
+  },
+  {
+   "en": "Kemarau. The paddy cracks like an old heel. Water at six, complain at seven.",
+   "ref": "talk_neighbours.POOLS.sari.lines.5.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kemarau. Sawah merekah macam tumit tua. Air pukul enam, merungut pukul tujuh."
+  },
+  {
+   "en": "Dry season. The ducks walk slower. So do I. Sensible creatures, ducks.",
+   "ref": "talk_neighbours.POOLS.sari.lines.6.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Musim kering. Itik jalan lambat. Saya pun. Makhluk bijak, itik ni."
+  },
+  {
+   "en": "Pancaroba. Clouds every afternoon, rain maybe. The sky is thinking about it, like you.",
+   "ref": "talk_neighbours.POOLS.sari.lines.7.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pancaroba. Awan setiap petang, hujan mungkin. Langit tengah fikir-fikir, macam kamu."
+  },
+  {
+   "en": "Rains are coming. Dig your drains out now. A sour bed in the wet is a whole season gone.",
+   "ref": "talk_neighbours.POOLS.sari.lines.8.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hujan dah nak datang. Korek longkang kamu sekarang. Batas masam masa musim hujan, satu musim melayang."
+  },
+  {
+   "en": "Wet season. The paddy is a mirror. I see the sky in it, and my own old face. I prefer the sky.",
+   "ref": "talk_neighbours.POOLS.sari.lines.9.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Musim hujan. Sawah jadi cermin. Saya nampak langit di situ, dan muka tua saya sendiri. Saya lebih suka langit."
+  },
+  {
+   "en": "Planting weather. My back knows before the calendar does. My back is never wrong.",
+   "ref": "talk_neighbours.POOLS.sari.lines.10.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Musim menanam. Belakang saya tahu dulu sebelum kalendar. Belakang saya tak pernah salah."
+  },
+  {
+   "en": "Rains ending. The rice goes gold if you leave it alone. Leaving it alone is the hard part.",
+   "ref": "talk_neighbours.POOLS.sari.lines.11.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hujan dah nak reda. Padi jadi emas kalau dibiarkan. Membiarkan tu yang susah."
+  },
+  {
+   "en": "Pancaroba again. The wind turns round and the ducks get ideas.",
+   "ref": "talk_neighbours.POOLS.sari.lines.12.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pancaroba lagi. Angin berpusing, itik pun mula ada idea."
+  },
+  {
+   "en": "Hari Sowaya. Everyone brings a pumpkin to the pasar. I bring red rice. Pumpkins don't win.",
+   "ref": "talk_neighbours.POOLS.sari.lines.13.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hari Sowaya. Semua orang bawa labu ke pasar. Saya bawa padi merah. Labu tak menang."
+  },
+  {
+   "en": "Hari Ulayang. Yos carried his stone up the Löwatö at seventeen. Complained the whole way. Kept the promise.",
+   "ref": "talk_neighbours.POOLS.sari.lines.14.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hari Ulayang. Yos pikul batu dia naik Löwatö masa umur tujuh belas. Merungut sepanjang jalan. Tunaikan janji juga."
+  },
+  {
+   "en": "Hari Sowuli. Shoes off, sleeves up, and sing, even if you sing like Pak Jeremi.",
+   "ref": "talk_neighbours.POOLS.sari.lines.15.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hari Sowuli. Buka kasut, sinsing lengan, dan menyanyi, walaupun suara macam Pak Jeremi."
+  },
+  {
+   "en": "We planted a mango for Pak Sarumaha in the Sowuli rows. It fruits now. Strangers eat it. He'd like that.",
+   "ref": "talk_neighbours.POOLS.sari.lines.16.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kami tanam pokok mangga untuk Pak Sarumaha di barisan Sowuli. Sekarang dah berbuah. Orang asing yang makan. Dia mesti suka."
+  },
+  {
+   "en": "Pekan Talewu. I sell duck eggs on the jetty. The fishermen's wives haggle like it's war. I win.",
+   "ref": "talk_neighbours.POOLS.sari.lines.17.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pekan Talewu. Saya jual telur itik di jeti. Isteri nelayan tawar-menawar macam berperang. Saya menang."
+  },
+  {
+   "en": "Malam Sinaru. Two lamps on my porch: Wati in Pekanbaru, Yos in Gawalo. Yos says Gawalo's close. Still a lamp.",
+   "ref": "talk_neighbours.POOLS.sari.lines.18.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Malam Sinaru. Dua pelita di beranda saya: Wati di Pekanbaru, Yos di Gawalo. Kata Yos, Gawalo dekat. Tetap dapat satu pelita."
+  },
+  {
+   "en": "Still up? The radio's playing old songs. My husband said all the good ones are about rain.",
+   "ref": "talk_neighbours.POOLS.sari.lines.19.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Belum tidur? Radio tengah main lagu lama. Kata suami saya, semua lagu yang bagus pasal hujan."
+  },
+  {
+   "en": "Porch, radio, a phone that doesn't ring. Sit a minute. It rings less when there's company.",
+   "ref": "talk_neighbours.POOLS.sari.lines.20.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Beranda, radio, telefon yang tak berdering. Duduk sekejap. Kurang terasa sunyinya bila ada teman."
+  },
+  {
+   "en": "Up at five, water in by six, gossip by seven. Walk with me, the gossip's better early.",
+   "ref": "talk_neighbours.POOLS.sari.lines.21.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bangun pukul lima, air masuk pukul enam, bergosip pukul tujuh. Jalan dengan saya, gosip pagi lebih sedap."
+  },
+  {
+   "en": "The tin's on the shelf beside his hat. The mice look at it and weep.",
+   "ref": "talk_neighbours.POOLS.sari.lines.22.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tin tu atas rak sebelah topi dia. Tikus pandang tin tu dan menangis."
+  },
+  {
+   "en": "I counted the red rice again last night. Still all there. Old women count things.",
+   "ref": "talk_neighbours.POOLS.sari.lines.23.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Saya kira padi merah tu lagi semalam. Masih cukup. Mak cik tua memang suka mengira."
+  },
+  {
+   "en": "Seed bed's drinking. Your drippers and his crooked ditch, working together. Like a marriage.",
+   "ref": "talk_neighbours.POOLS.sari.lines.24.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Batas semaian tengah minum. Penitis kamu dan parit bengkok dia, bekerja bersama. Macam suami isteri."
+  },
+  {
+   "en": "Bu Guru Ernita stopped at the ditch and said 'that's a southern ditch'. She knew. I nearly hugged her.",
+   "ref": "talk_neighbours.POOLS.sari.lines.25.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bu Guru Ernita singgah di parit dan kata 'itu parit orang selatan'. Dia tahu. Hampir saya peluk dia."
+  },
+  {
+   "en": "Half the red rice is yours now. Don't you dare lose it in Jakarta.",
+   "ref": "talk_neighbours.POOLS.sari.lines.26.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Separuh padi merah tu kamu punya sekarang. Jangan berani hilangkan di Jakarta."
+  },
+  {
+   "en": "Rice under glass. My mother would call it witchcraft. I call it sensible. Same thing, really.",
+   "ref": "talk_neighbours.POOLS.sari.lines.27.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Padi bawah kaca. Emak saya mesti kata sihir. Saya kata bijak. Sama saja, sebenarnya."
+  },
+  {
+   "en": "Yuni says your greenhouse waters by the sun now. My husband did that too. He called it 'looking up'.",
+   "ref": "talk_neighbours.POOLS.sari.lines.28.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Yuni kata rumah hijau kamu siram ikut matahari sekarang. Suami saya pun buat macam tu. Dia panggil 'tengok ke atas'."
+  },
+  {
+   "en": "Pak Budi gave you his card too? I keep mine in the rice tin. Never mind why.",
+   "ref": "talk_neighbours.POOLS.sari.lines.29.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pak Budi bagi kad dia pada kamu juga? Saya simpan kad saya dalam tin beras. Tak payah tanya kenapa."
+  },
+  {
+   "en": "I told your Nenek you bring me eggs. She told the whole terminal. I forgot to say I bring YOU advice.",
+   "ref": "talk_neighbours.POOLS.sari.lines.30.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Saya beritahu Nenek kamu yang kamu bawa telur untuk saya. Dia cerita satu terminal. Saya lupa cakap saya yang bagi KAMU nasihat."
+  },
+  {
+   "en": "A robot picking at dawn, on its own? My husband would have given it a name and a hat.",
+   "ref": "talk_neighbours.POOLS.sari.lines.31.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Robot memetik awal pagi, sendiri? Suami saya mesti bagi dia nama dan topi."
+  },
+  {
+   "en": "So Yuni, little Ita and Pak Halawa keep your farm. Nobody asked me. Good, I'm busy. ...Ask me anyway.",
+   "ref": "talk_neighbours.POOLS.sari.lines.32.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Jadi Yuni, Ita kecil dan Pak Halawa jaga ladang kamu. Tak ada siapa tanya saya. Bagus, saya sibuk. ...Tanyalah juga."
+  },
+  {
+   "en": "His hat's still on the nail. I tell everyone it's for the sun. You're the first one I've told it isn't.",
+   "ref": "talk_neighbours.POOLS.sari.lines.33.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Topi dia masih tergantung di paku. Saya cakap pada semua orang itu untuk panas. Kamu orang pertama yang saya beritahu, bukan sebab itu."
+  },
+  {
+   "en": "Wati says, 'Mama, you've adopted another one.' I said: sensible. She laughed for a whole minute.",
+   "ref": "talk_neighbours.POOLS.sari.lines.34.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kata Wati, 'Mama, Mama ambil anak angkat lagi seorang.' Saya kata: bijak. Dia ketawa satu minit penuh."
+  },
+  {
+   "en": "The farm watered itself at six without you. I checked. Sensible. ...I still look for you on the road.",
+   "ref": "talk_neighbours.POOLS.sari.lines.35.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ladang siram sendiri pukul enam tanpa kamu. Saya periksa. Bijak. ...Saya masih cari kamu di jalan."
+  },
+  {
+   "en": "I told you about the noon. I haven't told Wati that much. Rest when the sun's on top. For me.",
+   "ref": "talk_neighbours.POOLS.sari.lines.36.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Saya dah cerita pasal tengah hari tu. Pada Wati pun saya tak cerita sebanyak tu. Rehat bila matahari tegak di atas kepala. Demi saya."
+  },
+  {
+   "en": "You rested at noon yesterday. I saw you in the shade. Sensible.",
+   "ref": "talk_neighbours.POOLS.sari.lines.37.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kamu rehat tengah hari semalam. Saya nampak kamu di tempat teduh. Bijak."
+  },
+  {
+   "en": "A straight ditch somewhere, and him grumbling at it. I think of that when it rains now. It helps.",
+   "ref": "talk_neighbours.POOLS.sari.lines.38.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Parit lurus entah di mana, dan dia merungut tengok parit tu. Itu yang saya teringat bila hujan sekarang. Ia menolong."
+  },
+  {
+   "en": "You said you didn't know if he can see us. Everyone else is so sure. You were the only honest one.",
+   "ref": "talk_neighbours.POOLS.sari.lines.39.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kamu kata kamu tak tahu dia boleh nampak kita atau tidak. Orang lain semua yakin sangat. Kamu seorang saja yang jujur."
+  },
+  {
+   "en": "Rain again. If he can see, he's counting my crooked rows. Eh, eh, eh. Let him count.",
+   "ref": "talk_neighbours.POOLS.sari.lines.40.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hujan lagi. Kalau dia boleh nampak, dia tengah kira barisan bengkok saya. Eh, eh, eh. Biarlah dia kira."
+  },
+  {
+   "en": "The board of directors met this morning. They voted against Pak Budi. Unanimous. Quack.",
+   "ref": "talk_neighbours.POOLS.sari.lines.41.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lembaga pengarah bermesyuarat pagi tadi. Mereka undi menentang Pak Budi. Sebulat suara. Kuek."
+  },
+  {
+   "en": "Two farmers on this paddy, I told Pak Budi. He wrote it down. I hope he underlined it.",
+   "ref": "talk_neighbours.POOLS.sari.lines.42.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dua petani di sawah ni, saya cakap pada Pak Budi. Dia tulis. Harap dia garis bawah."
+  },
+  {
+   "en": "'It's your land, Bu.' Nobody says that to a widow. They say what they'd do. Thank you.",
+   "ref": "talk_neighbours.POOLS.sari.lines.43.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "'Ini tanah Bu sendiri.' Tak ada orang cakap macam tu pada balu. Mereka cakap apa yang mereka akan buat. Terima kasih."
+  },
+  {
+   "en": "Oh, now that's a real present. The thing I actually cook. You pay attention. Sensible child.",
+   "ref": "talk_neighbours.POOLS.sari.love",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Oh, ini baru hadiah betul. Benda yang saya memang masak. Kamu perhati. Budak bijak."
+  },
+  {
+   "en": "For me? You shouldn't have. ...But you did, so give it here before you change your mind.",
+   "ref": "talk_neighbours.POOLS.sari.like",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Untuk saya? Susah-susah saja. ...Tapi dah bagi, jadi bak sini sebelum kamu ubah fikiran."
+  },
+  {
+   "en": "City mushroom. Tastes of air-conditioning. The ducks can have it, they've no taste.",
+   "ref": "talk_neighbours.POOLS.sari.dislike",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Cendawan bandar. Rasa macam penghawa dingin. Bagi itik sajalah, itik tak tahu rasa."
+  },
+  {
+   "en": "About you",
+   "ref": "talk_neighbours.POOLS.sari.topics.you.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pasal kamu",
+   "also": [
+    "talk_neighbours.POOLS.darto.topics.you.0",
+    "talk_neighbours.POOLS.yuni.topics.you.0",
+    "talk_elders.POOLS.faogoli.topics.you.0",
+    "talk_elders.POOLS.yasokhi.topics.you.0",
+    "talk_elders.POOLS.dodo.topics.you.0",
+    "talk_market.POOLS.zebua.topics.you.0",
+    "talk_market.POOLS.hendra.topics.you.0",
+    "talk_market.POOLS.mawar.topics.you.0",
+    "talk_road.POOLS.jeremy.topics.you.0",
+    "talk_road.POOLS.halawa.topics.you.0",
+    "talk_road.POOLS.ndruru.topics.you.0",
+    "talk_faith.POOLS.lase.topics.you.0",
+    "talk_faith.POOLS.zalukhu.topics.you.0",
+    "talk_faith.POOLS.ernita.topics.you.0",
+    "talk_outsiders.POOLS.rina.topics.you.0",
+    "talk_outsiders.POOLS.budi.topics.you.0"
+   ]
+  },
+  {
+   "en": "Village news",
+   "ref": "talk_neighbours.POOLS.sari.topics.news.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Berita kampung",
+   "also": [
+    "talk_neighbours.POOLS.darto.topics.news.0",
+    "talk_neighbours.POOLS.yuni.topics.news.0",
+    "talk_elders.POOLS.faogoli.topics.news.0",
+    "talk_elders.POOLS.yasokhi.topics.news.0",
+    "talk_elders.POOLS.dodo.topics.news.0",
+    "talk_market.POOLS.zebua.topics.news.0",
+    "talk_market.POOLS.hendra.topics.news.0",
+    "talk_market.POOLS.mawar.topics.news.0",
+    "talk_road.POOLS.jeremy.topics.news.0",
+    "talk_road.POOLS.halawa.topics.news.0",
+    "talk_road.POOLS.ndruru.topics.news.0",
+    "talk_faith.POOLS.lase.topics.news.0",
+    "talk_faith.POOLS.zalukhu.topics.news.0",
+    "talk_faith.POOLS.ernita.topics.news.0",
+    "talk_outsiders.POOLS.rina.topics.news.0",
+    "talk_outsiders.POOLS.budi.topics.news.0"
+   ]
+  },
+  {
+   "en": "Pak Sarumaha",
+   "ref": "talk_neighbours.POOLS.sari.topics.husband.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pak Sarumaha"
+  },
+  {
+   "en": "Born Sari Harefa, here in Molaö. Married a southerner who dug crooked ditches. Best decision I ever made.",
+   "ref": "talk_neighbours.POOLS.sari.topics.you.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lahir Sari Harefa, di Molaö ni. Kahwin dengan orang selatan yang gali parit bengkok. Keputusan terbaik saya."
+  },
+  {
+   "en": "Up at five, water in by six, gossip at Ina Mawar's by seven. At noon I rest. I don't argue with noon.",
+   "ref": "talk_neighbours.POOLS.sari.topics.you.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bangun pukul lima, air masuk pukul enam, bergosip di tempat Ina Mawar pukul tujuh. Tengah hari saya rehat. Saya tak bertekak dengan tengah hari."
+  },
+  {
+   "en": "Wati's a nurse in Pekanbaru, Yos fixes motorbikes in Gawalo. Neither one farms. I'm not bitter. I'm loud.",
+   "ref": "talk_neighbours.POOLS.sari.topics.you.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Wati jururawat di Pekanbaru, Yos baiki motosikal di Gawalo. Dua-dua tak bertani. Saya tak berdendam. Saya cuma kuat suara."
+  },
+  {
+   "en": "Pak Darto's bees got into Ina Mawar's sugar sacks. She chased them as far as the bus. The bus won.",
+   "ref": "talk_neighbours.POOLS.sari.topics.news.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lebah Pak Darto masuk guni gula Ina Mawar. Dia kejar lebah tu sampai ke bas. Bas menang."
+  },
+  {
+   "en": "Ama Faogöli says three of the young ones will carry their stones at Hari Ulayang. I'm watching, not carrying.",
+   "ref": "talk_neighbours.POOLS.sari.topics.news.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ama Faogöli kata tiga orang muda akan pikul batu mereka masa Hari Ulayang. Saya tengok saja, tak pikul."
+  },
+  {
+   "en": "Bu Guru Ernita says in the south they leap off the stones into the sea. Show-offs. I married one.",
+   "ref": "talk_neighbours.POOLS.sari.topics.news.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bu Guru Ernita kata di selatan mereka terjun dari batu ke laut. Suka menunjuk. Saya kahwin dengan seorang."
+  },
+  {
+   "en": "He came north in 1988 with a road crew and red rice in a cigarette tin. Met me at the well. Stayed.",
+   "ref": "talk_neighbours.POOLS.sari.topics.husband.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dia datang ke utara tahun 1988 dengan kru jalan raya dan padi merah dalam tin rokok. Jumpa saya di perigi. Terus tinggal."
+  },
+  {
+   "en": "He dug the ditches crooked, the southern way, so the water slows down. The north laughed. The north had floods.",
+   "ref": "talk_neighbours.POOLS.sari.topics.husband.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dia gali parit bengkok, cara orang selatan, supaya air mengalir perlahan. Orang utara ketawa. Orang utara kena banjir."
+  },
+  {
+   "en": "He died in the paddy, at noon, three years ago. That's why I rest at noon. That's all, nak.",
+   "ref": "talk_neighbours.POOLS.sari.topics.husband.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dia meninggal di sawah, tengah hari, tiga tahun lalu. Sebab tu saya rehat tengah hari. Itu saja, nak."
+  },
+  {
+   "en": "Eh, nak. I need {what} by day {day}. I won't ask twice. I'll just say loudly that nobody helped.",
+   "ref": "talk_neighbours.POOLS.sari.ask",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Eh, nak. Saya perlukan {what} sebelum hari {day}. Saya tak minta dua kali. Saya cuma akan cakap kuat-kuat yang tak ada siapa tolong."
+  },
+  {
+   "en": "You came through. Sensible child. Come by the paddy, there's a bag of rice with your name on it.",
+   "ref": "talk_neighbours.POOLS.sari.thanks",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kamu tunaikan. Budak bijak. Singgah di sawah, ada seguni beras tertulis nama kamu."
+  },
+  {
+   "en": "You wade into the paddy behind Bu Sari, pushing seedlings into the mud. Your rows are crooked. 'Eh, eh, eh,' she says, and leaves them.",
+   "ref": "talk_neighbours.POOLS.sari.act",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Awak meranduk sawah di belakang Bu Sari, menekan anak benih ke dalam lumpur. Barisan awak bengkok. 'Eh, eh, eh,' katanya, dan dibiarkan saja."
+  },
+  {
+   "en": "Oi! Pak Darto, the hives up the hill. Steady, steady, walk slow. The bees are checking your passport.",
+   "ref": "talk_neighbours.POOLS.darto.greet.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Oi! Pak Darto, sarang lebah atas bukit. Perlahan, perlahan, jalan lambat-lambat. Lebah tengah periksa pasport kamu."
+  },
+  {
+   "en": "You're Alidar's Jakarta one. Nice shoes, lah. Wrong shoes. I'm Darto: mangoes, bees, too much talking.",
+   "ref": "talk_neighbours.POOLS.darto.greet.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kamu cucu Alidar yang dari Jakarta. Kasut cantik, lah. Kasut salah. Saya Darto: mangga, lebah, banyak sangat cakap."
+  },
+  {
+   "en": "Neighbour! The bees remember you. That's good. Mostly good.",
+   "ref": "talk_neighbours.POOLS.darto.greet.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Jiran! Lebah ingat kamu. Bagus tu. Kebanyakannya bagus."
+  },
+  {
+   "en": "Assalamualaikum, boss! You smell of tomato flowers. The bees approve.",
+   "ref": "talk_neighbours.POOLS.darto.greet.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Assalamualaikum, bos! Kamu bau bunga tomato. Lebah setuju."
+  },
+  {
+   "en": "Ah, the bees' favourite! They said hello first. I'm only the translator.",
+   "ref": "talk_neighbours.POOLS.darto.greet.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ah, kesayangan lebah! Mereka tegur dulu. Saya cuma jurubahasa."
+  },
+  {
+   "en": "Ah, you. Sit lah. Salma sent kue, and I only ate half. Well. Half of half.",
+   "ref": "talk_neighbours.POOLS.darto.greet.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ah, kamu. Duduk lah. Salma kirim kue, saya makan separuh saja. Yalah. Separuh daripada separuh."
+  },
+  {
+   "en": "Family! Come, come. The bees agree, and they're never wrong.",
+   "ref": "talk_neighbours.POOLS.darto.greet.3.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Keluarga! Mari, mari. Lebah setuju, dan lebah tak pernah salah."
+  },
+  {
+   "en": "There's my witness. Everything steady at your place? Here too, Alhamdulillah.",
+   "ref": "talk_neighbours.POOLS.darto.greet.3.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Itu pun saksi saya. Semua elok di tempat kamu? Di sini pun, Alhamdulillah."
+  },
+  {
+   "en": "Bees are honest. They tell you exactly when you've been stupid, and exactly where.",
+   "ref": "talk_neighbours.POOLS.darto.chat.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lebah ni jujur. Dia beritahu tepat bila kamu bodoh, dan tepat di mana."
+  },
+  {
+   "en": "Steady, steady. A bee only stings when you hurry. People too, lah.",
+   "ref": "talk_neighbours.POOLS.darto.chat.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Perlahan, perlahan. Lebah cuma sengat bila kamu tergesa-gesa. Manusia pun sama, lah."
+  },
+  {
+   "en": "Twelve years in Sabah they thought I was Javanese. Never corrected them. Got the better bunk.",
+   "ref": "talk_neighbours.POOLS.darto.chat.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dua belas tahun di Sabah orang ingat saya orang Jawa. Tak pernah betulkan. Dapat katil yang lebih elok."
+  },
+  {
+   "en": "Koh Hendra wants my honey in tiny jars with ribbons. Honey for a family needs a jar for a family.",
+   "ref": "talk_neighbours.POOLS.darto.chat.3",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Koh Hendra nak madu saya dalam balang kecil berreben. Madu untuk keluarga perlu balang untuk keluarga."
+  },
+  {
+   "en": "Bu Sari's ducks chase my bees, my bees sting her ducks. We agreed to blame the ducks.",
+   "ref": "talk_neighbours.POOLS.darto.chat.4",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Itik Bu Sari kejar lebah saya, lebah saya sengat itik dia. Kami setuju salahkan itik."
+  },
+  {
+   "en": "Every Friday after prayers Ama Dodo and I argue: bees or fish, which is stupider. Fish. Fish can't make honey.",
+   "ref": "talk_neighbours.POOLS.darto.chat.5",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Setiap Jumaat lepas solat, Ama Dodo dan saya bertekak: lebah atau ikan, mana lebih bodoh. Ikan. Ikan tak boleh buat madu."
+  },
+  {
+   "en": "My cousin Zebua is over the fence. Same grandfather, one fence, one stream. We keep all three mended.",
+   "ref": "talk_neighbours.POOLS.darto.chat.6",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sepupu saya Zebua di sebelah pagar. Satu datuk, satu pagar, satu anak sungai. Ketiga-tiganya kami jaga elok-elok."
+  },
+  {
+   "en": "Don't swat! She was only reading your shirt. Now she's telling the others you're rude, lah.",
+   "ref": "talk_neighbours.POOLS.darto.chat.7",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Jangan tepis! Dia cuma baca baju kamu. Sekarang dia cerita pada yang lain kamu biadab, lah."
+  },
+  {
+   "en": "A mango eaten over the sink is the best mango. Salma says it's the worst. She's right about everything else.",
+   "ref": "talk_neighbours.POOLS.darto.chat.8",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mangga yang dimakan atas sinki, itulah mangga paling sedap. Kata Salma itu paling teruk. Dalam hal lain dia selalu betul."
+  },
+  {
+   "en": "Fikri's team lost six-nil. He says the referee was a bee. I'm not responsible for that bee.",
+   "ref": "talk_neighbours.POOLS.darto.chat.9",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pasukan Fikri kalah enam-kosong. Kata dia pengadil tu seekor lebah. Saya tak bertanggungjawab atas lebah tu."
+  },
+  {
+   "en": "I send honey to the Puskesmas 'for the clinic'. dr. Rina knows what it means. It means: be kind to my Nur.",
+   "ref": "talk_neighbours.POOLS.darto.chat.10",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Saya hantar madu ke Puskesmas 'untuk klinik'. dr. Rina tahu maksudnya. Maksudnya: berbaik-baiklah dengan Nur saya."
+  },
+  {
+   "en": "People call honey sugar water. Alamak. Sugar water didn't fly four kilometres for you.",
+   "ref": "talk_neighbours.POOLS.darto.chat.11",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Orang kata madu tu air gula. Alamak. Air gula tak terbang empat kilometer untuk kamu."
+  },
+  {
+   "en": "Rain. The bees stay home and argue. Like any family, lah.",
+   "ref": "talk_neighbours.POOLS.darto.lines.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hujan. Lebah duduk rumah dan bertekak. Macam keluarga lain, lah."
+  },
+  {
+   "en": "Storm. I strapped the hive lids down with Bu Sari's old sarongs. Don't tell her. She'll tell you.",
+   "ref": "talk_neighbours.POOLS.darto.lines.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ribut. Saya ikat tudung sarang dengan kain sarung lama Bu Sari. Jangan beritahu dia. Nanti dia beritahu kamu."
+  },
+  {
+   "en": "Clear morning, flowers open, bees out by seven. Everybody at work except me. Perfect.",
+   "ref": "talk_neighbours.POOLS.darto.lines.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pagi cerah, bunga kembang, lebah keluar pukul tujuh. Semua bekerja kecuali saya. Sempurna."
+  },
+  {
+   "en": "Hot, alamak. The bees fan the hive with their wings. Your greenhouse has fans too. Copycat.",
+   "ref": "talk_neighbours.POOLS.darto.lines.3.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Panas, alamak. Lebah kipas sarang dengan sayap. Rumah hijau kamu pun ada kipas. Peniru."
+  },
+  {
+   "en": "Rain days in Sabah I counted the days home. Rain days here I count bees. Better maths.",
+   "ref": "talk_neighbours.POOLS.darto.lines.4.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hari hujan di Sabah saya kira hari nak balik. Hari hujan di sini saya kira lebah. Matematik yang lebih baik."
+  },
+  {
+   "en": "Kemarau. The mango trees are thinking about flowering. A dry spell first, then they decide.",
+   "ref": "talk_neighbours.POOLS.darto.lines.5.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kemarau. Pokok mangga tengah fikir nak berbunga. Kering sekejap dulu, baru dia buat keputusan."
+  },
+  {
+   "en": "Dry months. Salma's kue sells fastest at the harbour when it's hot. Everyone's thirsty for sweet.",
+   "ref": "talk_neighbours.POOLS.darto.lines.6.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bulan-bulan kering. Kue Salma paling laku di pelabuhan bila panas. Semua orang dahagakan yang manis."
+  },
+  {
+   "en": "Season's turning. The bees smell the rain before I see it. They're never wrong. I am, often.",
+   "ref": "talk_neighbours.POOLS.darto.lines.7.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Musim bertukar. Lebah bau hujan sebelum saya nampak. Lebah tak pernah salah. Saya, selalu."
+  },
+  {
+   "en": "Pancaroba, lah. Wet wind, dry ground. The bees are confused and so is my knee.",
+   "ref": "talk_neighbours.POOLS.darto.lines.8.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pancaroba, lah. Angin basah, tanah kering. Lebah keliru, lutut saya pun."
+  },
+  {
+   "en": "Wet season. I build hive frames in the shed while Fikri explains offside to me. Two hours. Still don't understand.",
+   "ref": "talk_neighbours.POOLS.darto.lines.9.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Musim hujan. Saya buat bingkai sarang di bangsal sambil Fikri terangkan ofsaid pada saya. Dua jam. Masih tak faham."
+  },
+  {
+   "en": "Rain all week. The bees and I are both stuck at home, being family.",
+   "ref": "talk_neighbours.POOLS.darto.lines.10.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hujan seminggu. Lebah dan saya sama-sama terperap di rumah, jadi keluarga."
+  },
+  {
+   "en": "Rains ending. Mango flowers next. Steady, steady, here they come.",
+   "ref": "talk_neighbours.POOLS.darto.lines.11.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hujan nak reda. Lepas ni bunga mangga. Perlahan, perlahan, itu dia datang."
+  },
+  {
+   "en": "In Sabah there were no seasons, only more palm oil. Here the world changes its shirt. I like that.",
+   "ref": "talk_neighbours.POOLS.darto.lines.12.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Di Sabah tak ada musim, cuma lebih banyak kelapa sawit. Di sini dunia tukar baju. Saya suka."
+  },
+  {
+   "en": "Hari Sowaya! Everything flowers, everyone eats, and my bees work overtime with no union.",
+   "ref": "talk_neighbours.POOLS.darto.lines.13.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hari Sowaya! Semua berbunga, semua makan, dan lebah saya kerja lebih masa tanpa kesatuan."
+  },
+  {
+   "en": "Hari Ulayang. When I came back, Ama Faogöli said I could carry a stone. I said not yet. Still not yet.",
+   "ref": "talk_neighbours.POOLS.darto.lines.14.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hari Ulayang. Masa saya balik, Ama Faogöli kata saya boleh pikul batu. Saya kata belum lagi. Masih belum."
+  },
+  {
+   "en": "This year I carry the stone. My promise: no hive of mine goes quiet. And who will remind me? You, lah.",
+   "ref": "talk_neighbours.POOLS.darto.lines.15.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tahun ni saya pikul batu. Janji saya: tak ada sarang saya yang senyap. Siapa nak ingatkan saya? Kamu, lah."
+  },
+  {
+   "en": "Hari Sowuli. When your family plants for Pak Alidar, I bring the mango seedling. Already chosen. Don't argue.",
+   "ref": "talk_neighbours.POOLS.darto.lines.16.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hari Sowuli. Bila keluarga kamu menanam untuk Pak Alidar, saya bawa anak pokok mangga. Dah pilih pun. Jangan bertekak."
+  },
+  {
+   "en": "Pekan Talewu! I was born on that jetty, more or less. Salma's kue lapis is gone by ten. Run.",
+   "ref": "talk_neighbours.POOLS.darto.lines.17.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pekan Talewu! Saya lahir di jeti tu, lebih kurang. Kue lapis Salma habis pukul sepuluh. Lari."
+  },
+  {
+   "en": "Malam Sinaru. Twelve years Salma put a lamp out for me. Tonight I sit beside it. Strange, this side of the light.",
+   "ref": "talk_neighbours.POOLS.darto.lines.18.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Malam Sinaru. Dua belas tahun Salma pasang pelita untuk saya. Malam ni saya duduk di sebelahnya. Pelik, di sebelah sini cahaya."
+  },
+  {
+   "en": "Night, lah. The bees are asleep. I'm listening to them sleep. Don't laugh.",
+   "ref": "talk_neighbours.POOLS.darto.lines.19.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Malam, lah. Lebah dah tidur. Saya tengah dengar mereka tidur. Jangan ketawa."
+  },
+  {
+   "en": "Malaysian football on the radio. They lost. I lost twelve years there. We understand each other.",
+   "ref": "talk_neighbours.POOLS.darto.lines.20.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bola sepak Malaysia di radio. Kalah. Saya hilang dua belas tahun di sana. Kami saling faham."
+  },
+  {
+   "en": "Before Subuh I'm at the hives. Bees are calm before the sun. So am I. After the sun, nobody is.",
+   "ref": "talk_neighbours.POOLS.darto.lines.21.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sebelum Subuh saya dah di sarang lebah. Lebah tenang sebelum matahari terbit. Saya pun. Lepas matahari naik, tak ada siapa tenang."
+  },
+  {
+   "en": "The neem worked, boss. The hives hum like a fridge again. A cheap fridge, but humming.",
+   "ref": "talk_neighbours.POOLS.darto.lines.22.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mambu tu menjadi, bos. Sarang berdengung macam peti sejuk lagi. Peti sejuk murah, tapi berdengung."
+  },
+  {
+   "en": "'Came home for the bees.' Everyone likes that story. It's a good story. Steady, steady.",
+   "ref": "talk_neighbours.POOLS.darto.lines.23.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "'Balik kampung sebab lebah.' Semua orang suka cerita tu. Cerita yang bagus. Perlahan, perlahan."
+  },
+  {
+   "en": "Your greenhouse vents are the bees' favourite warung now. They queue, lah. Very polite queue.",
+   "ref": "talk_neighbours.POOLS.darto.lines.24.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lubang angin rumah hijau kamu dah jadi warung kegemaran lebah. Mereka beratur, lah. Beratur sopan sangat."
+  },
+  {
+   "en": "The contract with your tomatoes still holds. Best contract I ever signed. The last one had a stamp and lied.",
+   "ref": "talk_neighbours.POOLS.darto.lines.25.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kontrak dengan tomato kamu masih kukuh. Kontrak terbaik yang pernah saya tandatangan. Yang sebelum tu ada cop, dan menipu."
+  },
+  {
+   "en": "First jar to you, like your grandfather. Second jar I left on Nur's bed. She said 'thank you, Pak'. Like a guest.",
+   "ref": "talk_neighbours.POOLS.darto.lines.26.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Balang pertama untuk kamu, macam Kakek kamu. Balang kedua saya letak atas katil Nur. Dia kata 'terima kasih, Pak'. Macam tetamu."
+  },
+  {
+   "en": "The honey sold out at Koh Hendra's in one morning. Big jars. Family jars. I won.",
+   "ref": "talk_neighbours.POOLS.darto.lines.27.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Madu habis dijual di kedai Koh Hendra dalam satu pagi. Balang besar. Balang keluarga. Saya menang."
+  },
+  {
+   "en": "Your greenhouse waters by the sun now? Bees have had a sun sensor for a million years. No PLC, lah.",
+   "ref": "talk_neighbours.POOLS.darto.lines.28.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Rumah hijau kamu siram ikut matahari sekarang? Lebah dah ada penderia matahari sejak sejuta tahun. Tak ada PLC, lah."
+  },
+  {
+   "en": "Chickens on the west field, fish in the low one. Tell the chickens the bees were here first.",
+   "ref": "talk_neighbours.POOLS.darto.lines.29.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ayam di ladang barat, ikan di ladang rendah. Beritahu ayam, lebah sampai sini dulu."
+  },
+  {
+   "en": "Ibu Aminah came up! She asked if I eat properly. I lied to a grandmother. Astaghfirullah.",
+   "ref": "talk_neighbours.POOLS.darto.lines.30.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ibu Aminah datang! Dia tanya saya makan elok ke tidak. Saya menipu seorang nenek. Astaghfirullah."
+  },
+  {
+   "en": "The robot passed my hives at dawn and didn't swat once. Better manners than half the village.",
+   "ref": "talk_neighbours.POOLS.darto.lines.31.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Robot tu lalu sebelah sarang saya awal pagi dan tak menepis sekali pun. Lebih beradab daripada separuh kampung."
+  },
+  {
+   "en": "Three keepers for your farm. And the bees, as unpaid consultants. Put that in the notebook.",
+   "ref": "talk_neighbours.POOLS.darto.lines.32.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tiga penjaga untuk ladang kamu. Dan lebah, sebagai perunding tak bergaji. Tulis dalam buku nota tu."
+  },
+  {
+   "en": "On the plantation I was the sprayer. Twelve years of spray. The bees... let's say I owe them.",
+   "ref": "talk_neighbours.POOLS.darto.lines.33.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Di ladang sawit dulu saya tukang sembur. Dua belas tahun menyembur. Lebah... katakanlah saya berhutang dengan mereka."
+  },
+  {
+   "en": "Your grandfather never asked me about Malaysia. You don't either. Same family. Steady, steady.",
+   "ref": "talk_neighbours.POOLS.darto.lines.34.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kakek kamu tak pernah tanya saya pasal Malaysia. Kamu pun tak. Satu keluarga. Perlahan, perlahan."
+  },
+  {
+   "en": "The farm hums like a good hive now, even with you in Jakarta. Come back for first honey, lah. Every year.",
+   "ref": "talk_neighbours.POOLS.darto.lines.35.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ladang berdengung macam sarang yang elok sekarang, walaupun kamu di Jakarta. Baliklah masa madu pertama, lah. Setiap tahun."
+  },
+  {
+   "en": "You were the second person not to ask why I came back. The first was your grandfather.",
+   "ref": "talk_neighbours.POOLS.darto.lines.36.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kamu orang kedua yang tak tanya kenapa saya balik. Yang pertama, Kakek kamu."
+  },
+  {
+   "en": "'When you want to tell me,' you said. I'm nearly wanting. Nearly, lah.",
+   "ref": "talk_neighbours.POOLS.darto.lines.37.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "'Bila Pak nak cerita,' kata kamu. Saya dah hampir nak. Hampir, lah."
+  },
+  {
+   "en": "The bees still haven't told you? Discreet. I raised them well.",
+   "ref": "talk_neighbours.POOLS.darto.lines.38.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lebah masih belum beritahu kamu? Pandai simpan rahsia. Saya didik mereka elok-elok."
+  },
+  {
+   "en": "'Time, not honey.' I found ten minutes. She let me walk her to the clinic. Ten whole minutes.",
+   "ref": "talk_neighbours.POOLS.darto.lines.39.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "'Masa, bukan madu.' Saya jumpa sepuluh minit. Dia bagi saya temankan dia jalan ke klinik. Sepuluh minit penuh."
+  },
+  {
+   "en": "I called her Bu Nurhayati. She called me Pak Sudarto. We both laughed. First time this year.",
+   "ref": "talk_neighbours.POOLS.darto.lines.40.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Saya panggil dia Bu Nurhayati. Dia panggil saya Pak Sudarto. Kami dua-dua ketawa. Kali pertama tahun ni."
+  },
+  {
+   "en": "Guests leave, you said. I'm still here at night. Nur noticed. She didn't say. She noticed.",
+   "ref": "talk_neighbours.POOLS.darto.lines.41.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tetamu akan pergi, kata kamu. Saya masih di sini waktu malam. Nur perasan. Dia tak cakap. Dia perasan."
+  },
+  {
+   "en": "You still swatting? No? Good. The bees forgave you. They told me. Honest people get forgiven.",
+   "ref": "talk_neighbours.POOLS.darto.lines.42.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kamu masih menepis? Tak? Bagus. Lebah dah maafkan kamu. Mereka beritahu saya. Orang jujur dapat kemaafan."
+  },
+  {
+   "en": "Saohagölö, boss! This goes straight to Salma's kitchen. Then, insya Allah, straight to me.",
+   "ref": "talk_neighbours.POOLS.darto.love",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Saohagölö, bos! Ini terus ke dapur Salma. Lepas tu, insya Allah, terus ke saya."
+  },
+  {
+   "en": "For me? Steady, steady, I'll cry, and the bees will think I'm weak.",
+   "ref": "talk_neighbours.POOLS.darto.like",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Untuk saya? Perlahan, perlahan, nanti saya menangis, dan lebah ingat saya lemah."
+  },
+  {
+   "en": "Wool? On this island, boss? I sweated twelve years in Sabah. My skin says no thank you.",
+   "ref": "talk_neighbours.POOLS.darto.dislike",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bulu biri-biri? Di pulau ni, bos? Saya berpeluh dua belas tahun di Sabah. Kulit saya kata tak apalah, terima kasih."
+  },
+  {
+   "en": "The name",
+   "ref": "talk_neighbours.POOLS.darto.topics.name.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nama tu"
+  },
+  {
+   "en": "Sudarto, from Talewu harbour. The old people say Ama Nur, after my daughter. Fifty-two and still learning.",
+   "ref": "talk_neighbours.POOLS.darto.topics.you.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sudarto, dari pelabuhan Talewu. Orang tua-tua panggil Ama Nur, ikut nama anak perempuan saya. Lima puluh dua tahun dan masih belajar."
+  },
+  {
+   "en": "Up before Subuh, bees at dawn, mangoes after, nap after Zuhur. A very serious schedule.",
+   "ref": "talk_neighbours.POOLS.darto.topics.you.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bangun sebelum Subuh, lebah waktu pagi, mangga lepas tu, tidur lepas Zuhur. Jadual yang sangat serius."
+  },
+  {
+   "en": "Twelve years on a plantation in Sabah. Now I own a hill and a few thousand bees. Upgrade, lah.",
+   "ref": "talk_neighbours.POOLS.darto.topics.you.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dua belas tahun di ladang sawit di Sabah. Sekarang saya ada sebuah bukit dan beberapa ribu lebah. Naik taraf, lah."
+  },
+  {
+   "en": "Yuni rewired my honey shed. Now the lights hum louder than the bees. The bees are jealous.",
+   "ref": "talk_neighbours.POOLS.darto.topics.news.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Yuni pasang semula wayar bangsal madu saya. Sekarang lampu berdengung lebih kuat daripada lebah. Lebah cemburu."
+  },
+  {
+   "en": "Someone left the paddy gate open and Bu Sari's ducks toured the village. Very thorough ducks.",
+   "ref": "talk_neighbours.POOLS.darto.topics.news.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ada orang biar pintu sawah terbuka, dan itik Bu Sari melawat satu kampung. Itik yang sangat teliti."
+  },
+  {
+   "en": "Ama Dodo says honey is only flowers that gave up. I said fish is only water that got lost. Friday will be loud.",
+   "ref": "talk_neighbours.POOLS.darto.topics.news.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ama Dodo kata madu tu cuma bunga yang dah putus asa. Saya kata ikan tu cuma air yang sesat. Jumaat nanti bising."
+  },
+  {
+   "en": "My father crewed a copra boat. The skipper was from Java and taught him to read. So: Sudarto. Thank you, skipper.",
+   "ref": "talk_neighbours.POOLS.darto.topics.name.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ayah saya kelasi bot kopra. Tekongnya orang Jawa dan ajar dia membaca. Jadi: Sudarto. Terima kasih, tekong."
+  },
+  {
+   "en": "Born in Talewu with a Javanese name. In Sabah they thought I was Javanese. Here they think I'm Malaysian.",
+   "ref": "talk_neighbours.POOLS.darto.topics.name.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lahir di Talewu dengan nama Jawa. Di Sabah orang ingat saya orang Jawa. Di sini orang ingat saya orang Malaysia."
+  },
+  {
+   "en": "The old people say Ama Nur. I like that one best. It means she's real, and she's mine.",
+   "ref": "talk_neighbours.POOLS.darto.topics.name.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Orang tua-tua panggil Ama Nur. Itu yang paling saya suka. Maknanya dia wujud, dan dia saya punya."
+  },
+  {
+   "en": "Boss, small favour lah. Salma needs {what} by day {day}. If I come home empty, I sleep with the bees.",
+   "ref": "talk_neighbours.POOLS.darto.ask",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bos, tolong sikit lah. Salma perlukan {what} sebelum hari {day}. Kalau saya balik tangan kosong, saya tidur dengan lebah."
+  },
+  {
+   "en": "Alhamdulillah! Salma says you're the good kind of neighbour. She never says that about me.",
+   "ref": "talk_neighbours.POOLS.darto.thanks",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Alhamdulillah! Kata Salma kamu jiran yang baik. Pasal saya dia tak pernah cakap macam tu."
+  },
+  {
+   "en": "Pak Darto lifts a frame of honeycomb into the sun and you taste it straight from the comb. 'Steady,' he says, and sends you home with a jar.",
+   "ref": "talk_neighbours.POOLS.darto.act",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pak Darto angkat sebingkai sarang madu ke bawah matahari dan awak rasa madunya terus dari sarang. 'Perlahan,' katanya, dan hantar awak balik dengan sebalang madu."
+  },
+  {
+   "en": "Yuni, electrician. Kak Yuni if you're under twelve. I hear your greenhouse runs on a real PLC. Can I see the cabinet?",
+   "ref": "talk_neighbours.POOLS.yuni.greet.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Yuni, juruelektrik. Kak Yuni kalau awak bawah dua belas tahun. Saya dengar rumah hijau awak guna PLC betul. Boleh saya tengok kabinetnya?"
+  },
+  {
+   "en": "So you're the one running Pak Alidar's cabinet. Yuni. Anything with a wire, I'm the one they call.",
+   "ref": "talk_neighbours.POOLS.yuni.greet.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Jadi awaklah yang jalankan kabinet Pak Alidar. Yuni. Apa-apa yang ada wayar, sayalah yang orang panggil."
+  },
+  {
+   "en": "Mendrofa! Status report. Anything smoking that shouldn't be?",
+   "ref": "talk_neighbours.POOLS.yuni.greet.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mendrofa! Laporan status. Ada apa-apa yang berasap padahal tak patut?"
+  },
+  {
+   "en": "Hi again. Any trips on the pump? Don't say 'I don't know'. Say 'I'll check'.",
+   "ref": "talk_neighbours.POOLS.yuni.greet.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hai lagi. Ada trip pada pam? Jangan cakap 'tak tahu'. Cakap 'saya periksa'."
+  },
+  {
+   "en": "Best cabinet on the coast and its best client, same farm. Efficient.",
+   "ref": "talk_neighbours.POOLS.yuni.greet.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kabinet terbaik di pantai ni dan pelanggan terbaiknya, ladang yang sama. Cekap."
+  },
+  {
+   "en": "Mendrofa. Okay, so— I've got news, coffee and a crimping tool. Pick two.",
+   "ref": "talk_neighbours.POOLS.yuni.greet.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mendrofa. Okey, jadi— saya ada berita, kopi dan playar krimp. Pilih dua."
+  },
+  {
+   "en": "Partner! Business partner. Also the other kind. Friend. Copy?",
+   "ref": "talk_neighbours.POOLS.yuni.greet.3.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Rakan kongsi! Rakan niaga. Juga jenis yang satu lagi. Kawan. Copy?"
+  },
+  {
+   "en": "Hey, you. Everything green? Good. Then sit. I'm off the clock for once.",
+   "ref": "talk_neighbours.POOLS.yuni.greet.3.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hei, awak. Semua hijau? Bagus. Duduklah. Sekali ni saya tak bertugas."
+  },
+  {
+   "en": "Okay, so— tape is not a connector. Tape is a promise you'll have a fire later.",
+   "ref": "talk_neighbours.POOLS.yuni.chat.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Okey, jadi— pita bukan penyambung. Pita tu janji yang awak akan ada kebakaran nanti."
+  },
+  {
+   "en": "Pak Jeremi called me Mbak again. His doorbell now plays a march. A long one. Copy?",
+   "ref": "talk_neighbours.POOLS.yuni.chat.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pak Jeremi panggil saya Mbak lagi. Loceng pintu dia sekarang main lagu perbarisan. Yang panjang. Copy?"
+  },
+  {
+   "en": "dr. Rina keeps Mama's foot, I keep her vaccine fridge at four degrees. Best trade on the coast.",
+   "ref": "talk_neighbours.POOLS.yuni.chat.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "dr. Rina jaga kaki Mama, saya jaga peti sejuk vaksin dia pada empat darjah. Tukaran terbaik di pantai ni."
+  },
+  {
+   "en": "Half the village calls me when the lights flicker. The other half calls when they don't, to ask why.",
+   "ref": "talk_neighbours.POOLS.yuni.chat.3",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Separuh kampung telefon saya bila lampu berkelip. Separuh lagi telefon bila lampu tak berkelip, nak tanya kenapa."
+  },
+  {
+   "en": "Ferry sends me photos of Batam switchboards. Huge, clean, labelled. He does it to make me jealous. It works.",
+   "ref": "talk_neighbours.POOLS.yuni.chat.4",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ferry hantar gambar papan suis Batam. Besar, bersih, berlabel. Dia buat sebab nak saya cemburu. Menjadi."
+  },
+  {
+   "en": "I undercharge. I know. Mama knows. The whole coast knows. The coast is very happy about it.",
+   "ref": "talk_neighbours.POOLS.yuni.chat.5",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Saya caj murah sangat. Saya tahu. Mama tahu. Satu pantai tahu. Satu pantai gembira sangat."
+  },
+  {
+   "en": "Don't hit a panel. It's not a vending machine. It's a very patient machine that remembers.",
+   "ref": "talk_neighbours.POOLS.yuni.chat.6",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Jangan pukul panel. Itu bukan mesin layan diri. Itu mesin yang sangat sabar, dan dia ingat."
+  },
+  {
+   "en": "Pendeta Lase gave me his leftover roofing for the bengkel. It only leaks during sermons.",
+   "ref": "talk_neighbours.POOLS.yuni.chat.7",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pendeta Lase bagi lebihan atap dia untuk bengkel saya. Bocor masa dia berceramah saja."
+  },
+  {
+   "en": "Your grandpa read me his ladder diagram rung by rung at his kitchen table. Pencil. Mango stains. Perfect logic.",
+   "ref": "talk_neighbours.POOLS.yuni.chat.8",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kakek awak baca rajah tangga dia satu-satu anak tangga di meja dapur. Pensel. Kesan mangga. Logik sempurna."
+  },
+  {
+   "en": "A whole street lighting up at once. Best sound in the world. Yes, light has a sound. Shh.",
+   "ref": "talk_neighbours.POOLS.yuni.chat.9",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Satu jalan menyala serentak. Bunyi paling sedap di dunia. Ya, cahaya ada bunyi. Syy."
+  },
+  {
+   "en": "Okay, so— a heart's like a breaker. Overload it, it trips. Reset slowly. Then find what caused it.",
+   "ref": "talk_neighbours.POOLS.yuni.chat.10",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Okey, jadi— hati macam pemutus litar. Bebankan sangat, dia trip. Set semula perlahan-lahan. Lepas tu cari puncanya."
+  },
+  {
+   "en": "Pak Ndruru wants a headlight on the post bike. For safety, he says. For reading postcards, I say.",
+   "ref": "talk_neighbours.POOLS.yuni.chat.11",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pak Ndruru nak lampu depan pada basikal pos. Untuk keselamatan, katanya. Untuk baca poskad, kata saya."
+  },
+  {
+   "en": "Rain plus 220 volts is a date I'm not going on. Indoor cabinets today.",
+   "ref": "talk_neighbours.POOLS.yuni.lines.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hujan campur 220 volt, itu janji temu yang saya tak pergi. Hari ni kabinet dalam rumah saja."
+  },
+  {
+   "en": "Storm night. Half the coast will call me at three a.m. to say 'it flickered'. Yes. It flickered.",
+   "ref": "talk_neighbours.POOLS.yuni.lines.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Malam ribut. Separuh pantai akan telefon saya pukul tiga pagi nak cakap 'tadi berkelip'. Ya. Tadi berkelip."
+  },
+  {
+   "en": "Clear sky. Your solar panels are printing money. Small money. Still money.",
+   "ref": "talk_neighbours.POOLS.yuni.lines.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Langit cerah. Panel solar awak tengah cetak wang. Wang kecil. Wang juga."
+  },
+  {
+   "en": "In this heat, check your cabinet fan. Hot electronics make bad decisions. Like hot people.",
+   "ref": "talk_neighbours.POOLS.yuni.lines.3.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Panas macam ni, periksa kipas kabinet awak. Elektronik yang panas buat keputusan buruk. Macam orang panas baran."
+  },
+  {
+   "en": "If your power goes tonight, call me first. Not Pak Jeremi. He'll try to help.",
+   "ref": "talk_neighbours.POOLS.yuni.lines.4.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kalau elektrik awak terputus malam ni, telefon saya dulu. Bukan Pak Jeremi. Dia akan cuba tolong."
+  },
+  {
+   "en": "Dry season is dust season. Dust in a cabinet is the real enemy. Blow it out, don't wipe it in.",
+   "ref": "talk_neighbours.POOLS.yuni.lines.5.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Musim kering ialah musim habuk. Habuk dalam kabinet, itulah musuh sebenar. Tiup keluar, jangan lap masuk."
+  },
+  {
+   "en": "Kemarau. Every pump on the coast runs all day. So does my phone.",
+   "ref": "talk_neighbours.POOLS.yuni.lines.6.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kemarau. Setiap pam di pantai ni jalan sepanjang hari. Telefon saya pun."
+  },
+  {
+   "en": "Pancaroba means lightning. Check your earthing. Okay, so— I'll check your earthing.",
+   "ref": "talk_neighbours.POOLS.yuni.lines.7.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pancaroba maknanya kilat. Periksa pembumian awak. Okey, jadi— saya yang periksa pembumian awak."
+  },
+  {
+   "en": "Thunder season. Mama unplugs the TV, then the rice cooker, then tries to unplug me.",
+   "ref": "talk_neighbours.POOLS.yuni.lines.8.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Musim guruh. Mama cabut plag TV, lepas tu periuk nasi, lepas tu cuba cabut plag saya."
+  },
+  {
+   "en": "Wet season. Damp gets into every terminal. I live on silica gel and coffee.",
+   "ref": "talk_neighbours.POOLS.yuni.lines.9.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Musim hujan. Lembap masuk setiap terminal. Saya hidup dengan gel silika dan kopi."
+  },
+  {
+   "en": "The church roof leaks over the third pew. I fixed it. Then Pendeta fixed it. Now it leaks twice.",
+   "ref": "talk_neighbours.POOLS.yuni.lines.10.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bumbung gereja bocor atas bangku ketiga. Saya baiki. Lepas tu Pendeta baiki. Sekarang bocor dua kali."
+  },
+  {
+   "en": "Rains ending. Time to tighten every terminal the damp loosened. My favourite chore. Really.",
+   "ref": "talk_neighbours.POOLS.yuni.lines.11.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hujan nak reda. Masa untuk ketatkan setiap terminal yang dilonggarkan lembap. Kerja kegemaran saya. Betul."
+  },
+  {
+   "en": "Ferry sent another Batam switchboard photo. Very clean. I'm not jealous. I'm not.",
+   "ref": "talk_neighbours.POOLS.yuni.lines.12.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ferry hantar lagi gambar papan suis Batam. Bersih sangat. Saya tak cemburu. Tak."
+  },
+  {
+   "en": "Hari Sowaya. I judge the pumpkin contest because nobody else dares. Biggest wins. Physics, not politics.",
+   "ref": "talk_neighbours.POOLS.yuni.lines.13.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hari Sowaya. Saya hakim pertandingan labu sebab tak ada orang lain berani. Paling besar menang. Fizik, bukan politik."
+  },
+  {
+   "en": "Hari Ulayang. Kites and power lines. I spend the whole day shouting 'not there!' at children.",
+   "ref": "talk_neighbours.POOLS.yuni.lines.14.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hari Ulayang. Layang-layang dan talian elektrik. Sepanjang hari saya menjerit 'bukan situ!' pada budak-budak."
+  },
+  {
+   "en": "Hari Sowuli. I'll plant your field this afternoon. Then I'll check your cabinet. I can't help it.",
+   "ref": "talk_neighbours.POOLS.yuni.lines.15.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hari Sowuli. Petang ni saya tanam ladang awak. Lepas tu saya periksa kabinet awak. Tak boleh tahan."
+  },
+  {
+   "en": "Pekan Talewu. I fix the harbour lamp every year before the fair. I think it breaks on purpose.",
+   "ref": "talk_neighbours.POOLS.yuni.lines.16.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pekan Talewu. Setiap tahun saya baiki lampu pelabuhan sebelum pesta. Saya rasa dia rosak dengan sengaja."
+  },
+  {
+   "en": "Malam Sinaru. Two hundred lamps and not one of them needs me. I love it.",
+   "ref": "talk_neighbours.POOLS.yuni.lines.17.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Malam Sinaru. Dua ratus pelita dan satu pun tak perlukan saya. Seronoknya."
+  },
+  {
+   "en": "Mama still puts out a lamp for Bapak. Batam, since 2008. I put it on a timer so she sleeps.",
+   "ref": "talk_neighbours.POOLS.yuni.lines.18.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mama masih pasang pelita untuk Bapak. Batam, sejak 2008. Saya pasang pemasa supaya dia boleh tidur."
+  },
+  {
+   "en": "Midnight in the bengkel. If I stop now I'll dream in wiring diagrams. I'll dream in them anyway.",
+   "ref": "talk_neighbours.POOLS.yuni.lines.19.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tengah malam di bengkel. Kalau berhenti sekarang saya mimpi rajah pendawaian. Tak berhenti pun mimpi juga."
+  },
+  {
+   "en": "Night calls are always 'it flickered'. Tonight it's you. What flickered?",
+   "ref": "talk_neighbours.POOLS.yuni.lines.20.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Panggilan malam selalu 'tadi berkelip'. Malam ni awak pula. Apa yang berkelip?"
+  },
+  {
+   "en": "Mama's foot dressed, coffee in, ladder strapped on sideways. Morning status: go.",
+   "ref": "talk_neighbours.POOLS.yuni.lines.21.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kaki Mama dah berbalut, kopi dah masuk, tangga diikat melintang. Status pagi: jalan."
+  },
+  {
+   "en": "'Good hands, better head.' I wrote it inside my toolbox lid. Tell anyone and I'll deny it in writing.",
+   "ref": "talk_neighbours.POOLS.yuni.lines.22.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "'Tangan baik, kepala lebih baik.' Saya tulis dalam penutup kotak alat saya. Beritahu sesiapa, saya nafikan secara bertulis."
+  },
+  {
+   "en": "The pump hasn't tripped since. Nineteen-year-old me sends her apologies.",
+   "ref": "talk_neighbours.POOLS.yuni.lines.23.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pam tak trip lagi sejak itu. Saya yang umur sembilan belas tahun minta maaf."
+  },
+  {
+   "en": "Two greenhouses, one brain each. I fall asleep counting their scan cycles.",
+   "ref": "talk_neighbours.POOLS.yuni.lines.24.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dua rumah hijau, setiap satu ada satu otak. Saya tertidur kira kitaran imbasan mereka."
+  },
+  {
+   "en": "A spare PLC in a rice sack, wrapped in a sarong. Who does that? A genius. A very untidy genius.",
+   "ref": "talk_neighbours.POOLS.yuni.lines.25.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "PLC simpanan dalam guni beras, dibalut kain sarung. Siapa buat macam tu? Genius. Genius yang sangat bersepah."
+  },
+  {
+   "en": "Rozi still asks if the greenhouse dreams. I told him yes: of rain, on a schedule.",
+   "ref": "talk_neighbours.POOLS.yuni.lines.26.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Rozi masih tanya rumah hijau tu bermimpi ke tidak. Saya kata ya: mimpi hujan, ikut jadual."
+  },
+  {
+   "en": "Every wire, I said. I meant every wire. Even the ugly ones behind the pump.",
+   "ref": "talk_neighbours.POOLS.yuni.lines.27.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Setiap wayar, kata saya. Maksud saya setiap wayar. Yang hodoh di belakang pam pun."
+  },
+  {
+   "en": "Four beds on the light-sum. His program, my typing, your hands. Status: all green.",
+   "ref": "talk_neighbours.POOLS.yuni.lines.28.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Empat batas ikut jumlah cahaya. Program dia, taipan saya, tangan awak. Status: semua hijau."
+  },
+  {
+   "en": "A fish pond means a pump. A pump means me. Business is good, Mendrofa.",
+   "ref": "talk_neighbours.POOLS.yuni.lines.29.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kolam ikan maknanya pam. Pam maknanya saya. Niaga baik, Mendrofa."
+  },
+  {
+   "en": "Your Nenek called me 'the girl with the screwdriver'. Upgrade from 'the girl who blacked out the street'.",
+   "ref": "talk_neighbours.POOLS.yuni.lines.30.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nenek awak panggil saya 'budak perempuan bawa pemutar skru'. Naik taraf daripada 'budak perempuan yang gelapkan satu jalan'."
+  },
+  {
+   "en": "Storm night and nothing tripped. I sat up with my phone waiting for your call. You didn't call. Best night ever.",
+   "ref": "talk_neighbours.POOLS.yuni.lines.31.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Malam ribut dan tak ada apa yang trip. Saya berjaga pegang telefon tunggu awak telefon. Awak tak telefon. Malam terbaik."
+  },
+  {
+   "en": "I said every wire in front of Ita and Pak Halawa. Witnesses. That makes it a contract, Mendrofa.",
+   "ref": "talk_neighbours.POOLS.yuni.lines.32.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Saya kata setiap wayar depan Ita dan Pak Halawa. Saksi. Jadi itu kontrak, Mendrofa."
+  },
+  {
+   "en": "Mama asked who I'm always messaging about pumps. I said a client. She said 'mm-hm'. Mothers carry multimeters.",
+   "ref": "talk_neighbours.POOLS.yuni.lines.33.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mama tanya siapa yang saya selalu mesej pasal pam. Saya kata pelanggan. Dia kata 'mm-hm'. Emak-emak memang ada multimeter."
+  },
+  {
+   "en": "Your grandpa said the machine is honest, it'll tell you. People are slower. Okay, so— you matter. Logged.",
+   "ref": "talk_neighbours.POOLS.yuni.lines.34.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kakek awak kata mesin tu jujur, dia akan beritahu awak. Manusia lebih lambat. Okey, jadi— awak penting. Direkod."
+  },
+  {
+   "en": "Daily report, as promised: sensors fine, pumps fine, me fine. Come home soon, client. The cabinet misses you.",
+   "ref": "talk_neighbours.POOLS.yuni.lines.35.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Laporan harian, macam dijanji: penderia okey, pam okey, saya okey. Baliklah cepat, pelanggan. Kabinet rindu awak."
+  },
+  {
+   "en": "You said you need me. Copy. I wrote it in the maintenance log. Under 'critical'.",
+   "ref": "talk_neighbours.POOLS.yuni.lines.36.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Awak kata awak perlukan saya. Copy. Saya tulis dalam log penyelenggaraan. Bawah 'kritikal'."
+  },
+  {
+   "en": "'Go where you feel useful,' you said. Turns out it's here. Annoying, honestly.",
+   "ref": "talk_neighbours.POOLS.yuni.lines.37.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "'Pergi ke tempat awak rasa berguna,' kata awak. Rupanya di sini. Menyakitkan hati, betul."
+  },
+  {
+   "en": "I priced it: you, the PLC and two sacks of mangoes to Batam. The mangoes cost the most.",
+   "ref": "talk_neighbours.POOLS.yuni.lines.38.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Saya dah kira harga: awak, PLC dan dua guni mangga ke Batam. Mangga paling mahal."
+  },
+  {
+   "en": "Bapak left for Batam in 2008. When you start at zero, 'mostly' is a lot. That's what I meant.",
+   "ref": "talk_neighbours.POOLS.yuni.lines.39.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bapak pergi Batam tahun 2008. Bila mula dari kosong, 'kebanyakannya' tu dah banyak. Itu maksud saya."
+  },
+  {
+   "en": "You were right. She knew. She always knows. I told her the truth over rice. She just passed me more rice.",
+   "ref": "talk_neighbours.POOLS.yuni.lines.40.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Awak betul. Dia tahu. Dia memang selalu tahu. Saya cerita perkara sebenar masa makan nasi. Dia cuma hulur nasi lagi."
+  },
+  {
+   "en": "Ran the diagnostic again. Still 'inconclusive'. Still mantap.",
+   "ref": "talk_neighbours.POOLS.yuni.lines.41.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Jalankan diagnostik lagi. Masih 'tak muktamad'. Masih mantap."
+  },
+  {
+   "en": "Checked your fan wire again. Proper connector, still. I'm proud of you. It's weird.",
+   "ref": "talk_neighbours.POOLS.yuni.lines.42.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Periksa wayar kipas awak lagi. Penyambung betul, masih. Saya bangga dengan awak. Pelik rasanya."
+  },
+  {
+   "en": "For me? Okay, so— this is for Mama's cold feet or for my stomach, and both answers are correct. Thank you.",
+   "ref": "talk_neighbours.POOLS.yuni.love",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Untuk saya? Okey, jadi— ini untuk kaki sejuk Mama atau untuk perut saya, dan dua-dua jawapan betul. Terima kasih."
+  },
+  {
+   "en": "Oh! Thank you. Logged under 'nice client'. That's a real category now. You're in it alone.",
+   "ref": "talk_neighbours.POOLS.yuni.like",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Oh! Terima kasih. Direkod bawah 'pelanggan baik'. Itu kategori betul sekarang. Awak seorang saja dalamnya."
+  },
+  {
+   "en": "Milk. Lactose and I broke up. It wasn't mutual. Mama will drink it, though.",
+   "ref": "talk_neighbours.POOLS.yuni.dislike",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Susu. Laktosa dan saya dah putus. Bukan atas persetujuan bersama. Tapi Mama akan minum."
+  },
+  {
+   "en": "Mama",
+   "ref": "talk_neighbours.POOLS.yuni.topics.mama.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mama"
+  },
+  {
+   "en": "Yuniarti Gea. Molaö born, electrical SMK in Gawalo, polytechnic in Medan. Then home, for Mama's foot.",
+   "ref": "talk_neighbours.POOLS.yuni.topics.you.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Yuniarti Gea. Lahir di Molaö, SMK elektrik di Gawalo, politeknik di Medan. Lepas tu balik, sebab kaki Mama."
+  },
+  {
+   "en": "I rewired our porch lamp at twelve. The street went dark, then came back brighter. My first paid job was your grandpa's pump.",
+   "ref": "talk_neighbours.POOLS.yuni.topics.you.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Saya pasang semula wayar lampu beranda kami masa umur dua belas. Satu jalan gelap, lepas tu menyala lebih terang. Kerja berbayar pertama saya, pam Kakek awak."
+  },
+  {
+   "en": "I want a sign. 'Gea Listrik.' Real prices, paid in money, not mangoes. Okay. Sometimes mangoes.",
+   "ref": "talk_neighbours.POOLS.yuni.topics.you.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Saya nak papan tanda. 'Gea Listrik.' Harga betul, bayar dengan wang, bukan mangga. Okey. Kadang-kadang mangga."
+  },
+  {
+   "en": "New street lamps by the terminal. I picked the warm bulbs. Ina Mawar says she looks ten years younger.",
+   "ref": "talk_neighbours.POOLS.yuni.topics.news.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lampu jalan baru dekat terminal. Saya pilih mentol warna hangat. Ina Mawar kata dia nampak sepuluh tahun lebih muda."
+  },
+  {
+   "en": "Pak Halawa's bus radio only plays one station now. He says it's the best one. It's the only one.",
+   "ref": "talk_neighbours.POOLS.yuni.topics.news.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Radio bas Pak Halawa sekarang main satu stesen saja. Kata dia itu yang terbaik. Itu saja yang ada."
+  },
+  {
+   "en": "Pak Jeremi wants Si Gajah's horn to play a song. I said one tune. He picked a very long tune.",
+   "ref": "talk_neighbours.POOLS.yuni.topics.news.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pak Jeremi nak hon Si Gajah main lagu. Saya kata satu lagu. Dia pilih lagu yang sangat panjang."
+  },
+  {
+   "en": "Mama cooked for the school twenty-six years. Now her foot won't heal and she's furious at the chair.",
+   "ref": "talk_neighbours.POOLS.yuni.topics.mama.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mama masak untuk sekolah dua puluh enam tahun. Sekarang kaki dia tak sembuh-sembuh dan dia marah betul pada kerusi."
+  },
+  {
+   "en": "dr. Rina dresses it twice a week, I do the other days. Mama calls us the day shift and the night shift.",
+   "ref": "talk_neighbours.POOLS.yuni.topics.mama.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "dr. Rina balut dua kali seminggu, saya buat hari-hari lain. Mama panggil kami syif siang dan syif malam."
+  },
+  {
+   "en": "Bapak went to Batam in 2008 and stayed. We don't say his name at dinner. Mama still sets his lamp out.",
+   "ref": "talk_neighbours.POOLS.yuni.topics.mama.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bapak pergi Batam tahun 2008 dan terus tinggal. Kami tak sebut nama dia masa makan malam. Mama masih pasang pelita dia."
+  },
+  {
+   "en": "Okay, so— a client wants {what} by day {day}. I'll pass on what they pay. Every coin, I checked.",
+   "ref": "talk_neighbours.POOLS.yuni.ask",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Okey, jadi— ada pelanggan nak {what} sebelum hari {day}. Saya serahkan apa yang dia bayar. Setiap syiling, saya dah periksa."
+  },
+  {
+   "en": "Delivered. Copy. You're the only supplier on this coast who turns up on time.",
+   "ref": "talk_neighbours.POOLS.yuni.thanks",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dah hantar. Copy. Awak satu-satunya pembekal di pantai ni yang sampai tepat masa."
+  },
+  {
+   "en": "You hold the ladder while Yuni rewires the street lamp. 'Phase, neutral, earth. Done. Copy, partner.'",
+   "ref": "talk_neighbours.POOLS.yuni.act",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Awak pegang tangga sementara Yuni pasang semula wayar lampu jalan. 'Fasa, neutral, bumi. Siap. Copy, rakan kongsi.'"
+  },
+  {
+   "en": "You were out in your beds at noon again. In this sun. Why do you do that?",
+   "ref": "talk_neighbours.CHOICES.sari_noon.line",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kamu di batas lagi tengah hari tadi. Dalam panas macam ni. Kenapa kamu buat macam tu?"
+  },
+  {
+   "en": "Sorry. I'll rest at noon.",
+   "ref": "talk_neighbours.CHOICES.sari_noon.opts.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Maaf. Saya akan rehat tengah hari."
+  },
+  {
+   "en": "Jakarta noon has air-con.",
+   "ref": "talk_neighbours.CHOICES.sari_noon.opts.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tengah hari Jakarta ada penghawa dingin."
+  },
+  {
+   "en": "Why does it bother you so much?",
+   "ref": "talk_neighbours.CHOICES.sari_noon.opts.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kenapa Bu risau sangat?"
+  },
+  {
+   "en": "Sorry, Bu. From now on I'll rest in the shade at noon.",
+   "ref": "talk_neighbours.CHOICES.sari_noon.opts.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Maaf, Bu. Mulai sekarang saya rehat di tempat teduh waktu tengah hari."
+  },
+  {
+   "en": "I'm from Jakarta. Our noon comes with air-conditioning.",
+   "ref": "talk_neighbours.CHOICES.sari_noon.opts.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Saya orang Jakarta. Tengah hari kami siap dengan penghawa dingin."
+  },
+  {
+   "en": "Why does it bother you so much, Bu?",
+   "ref": "talk_neighbours.CHOICES.sari_noon.opts.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kenapa Bu risau sangat pasal itu?"
+  },
+  {
+   "en": "Sensible. That's all I wanted. Now sit, there's tea.",
+   "ref": "talk_neighbours.CHOICES.sari_noon.opts.0.2.0.1",
+   "who": "happy",
+   "mood": null,
+   "max": null,
+   "tr": "Bijak. Itu saja yang saya mahu. Sekarang duduk, ada teh."
+  },
+  {
+   "en": "Then go and buy some. Eh, eh, eh. Sit down before you fall down.",
+   "ref": "talk_neighbours.CHOICES.sari_noon.opts.1.2.0.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": "Pergilah beli. Eh, eh, eh. Duduk sebelum kamu tumbang."
+  },
+  {
+   "en": "He died in that paddy. At noon. Three years ago.",
+   "ref": "talk_neighbours.CHOICES.sari_noon.opts.2.2.0.1",
+   "who": "sad",
+   "mood": null,
+   "max": null,
+   "tr": "Dia meninggal di sawah tu. Tengah hari. Tiga tahun lalu."
+  },
+  {
+   "en": "So. Rest at noon, nak. Not for you. For me.",
+   "ref": "talk_neighbours.CHOICES.sari_noon.opts.2.2.1.1",
+   "who": "thinking",
+   "mood": null,
+   "max": null,
+   "tr": "Jadi. Rehat tengah hari, nak. Bukan untuk kamu. Untuk saya."
+  },
+  {
+   "en": "Do you think he can see the paddy from where he is? My husband, I mean.",
+   "ref": "talk_neighbours.CHOICES.sari_can_he_see.line",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kamu rasa dia boleh nampak sawah ni dari tempat dia sekarang? Suami saya, maksud saya."
+  },
+  {
+   "en": "He'd see a straight ditch and grumble.",
+   "ref": "talk_neighbours.CHOICES.sari_can_he_see.opts.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dia akan nampak parit lurus dan merungut."
+  },
+  {
+   "en": "If he can, he's correcting your rows.",
+   "ref": "talk_neighbours.CHOICES.sari_can_he_see.opts.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kalau boleh, dia tengah betulkan barisan Bu."
+  },
+  {
+   "en": "I don't know. Grandpa never said.",
+   "ref": "talk_neighbours.CHOICES.sari_can_he_see.opts.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Entahlah. Kakek tak pernah cakap."
+  },
+  {
+   "en": "I think he'd see a straight ditch somewhere and grumble.",
+   "ref": "talk_neighbours.CHOICES.sari_can_he_see.opts.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Saya rasa dia akan nampak parit lurus entah di mana dan merungut."
+  },
+  {
+   "en": "If he can, he's correcting your rows right now.",
+   "ref": "talk_neighbours.CHOICES.sari_can_he_see.opts.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kalau boleh, dia tengah betulkan barisan Bu sekarang ni."
+  },
+  {
+   "en": "I don't know. Grandpa didn't tell me before he went, either.",
+   "ref": "talk_neighbours.CHOICES.sari_can_he_see.opts.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Entahlah. Kakek pun tak beritahu saya sebelum dia pergi."
+  },
+  {
+   "en": "He would! He'd be down here with a spade.",
+   "ref": "talk_neighbours.CHOICES.sari_can_he_see.opts.0.2.0.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": "Betul! Dia mesti turun sini bawa penyodok."
+  },
+  {
+   "en": "Oh. Look at me. Laughing and crying, like a sky in pancaroba.",
+   "ref": "talk_neighbours.CHOICES.sari_can_he_see.opts.0.2.1.1",
+   "who": "crying",
+   "mood": null,
+   "max": null,
+   "tr": "Oh. Tengoklah saya. Ketawa dan menangis, macam langit masa pancaroba."
+  },
+  {
+   "en": "Eh, eh, eh. He would. He'd use a stick.",
+   "ref": "talk_neighbours.CHOICES.sari_can_he_see.opts.1.2.0.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": "Eh, eh, eh. Betul. Dia guna kayu."
+  },
+  {
+   "en": "No. They don't, do they.",
+   "ref": "talk_neighbours.CHOICES.sari_can_he_see.opts.2.2.0.1",
+   "who": "thinking",
+   "mood": null,
+   "max": null,
+   "tr": "Tak. Mereka memang tak cakap, kan."
+  },
+  {
+   "en": "Give me your hand a minute. There. That's enough.",
+   "ref": "talk_neighbours.CHOICES.sari_can_he_see.opts.2.2.1.1",
+   "who": "sad",
+   "mood": null,
+   "max": null,
+   "tr": "Bagi tangan kamu sekejap. Ha. Dah cukup."
+  },
+  {
+   "en": "Pak Budi stopped at my gate. Asked if I'd 'thought about it'. Smiling, with his little silver card box.",
+   "ref": "talk_neighbours.CHOICES.sari_budi_asked.line",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pak Budi singgah di pagar saya. Tanya saya dah 'fikirkan' ke belum. Sambil senyum, dengan kotak kad perak kecil dia."
+  },
+  {
+   "en": "Tell him the paddy has two farmers.",
+   "ref": "talk_neighbours.CHOICES.sari_budi_asked.opts.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Beritahu dia sawah ni ada dua petani."
+  },
+  {
+   "en": "Tell him the ducks are the board.",
+   "ref": "talk_neighbours.CHOICES.sari_budi_asked.opts.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Beritahu dia itik-itik tu lembaga pengarah."
+  },
+  {
+   "en": "It's your land. I'll help either way.",
+   "ref": "talk_neighbours.CHOICES.sari_budi_asked.opts.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ini tanah Bu. Saya tetap tolong, apa pun keputusannya."
+  },
+  {
+   "en": "Tell him the paddy has a second farmer now.",
+   "ref": "talk_neighbours.CHOICES.sari_budi_asked.opts.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Beritahu dia sawah ni dah ada petani kedua."
+  },
+  {
+   "en": "Tell him the ducks are the board of directors. They vote no.",
+   "ref": "talk_neighbours.CHOICES.sari_budi_asked.opts.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Beritahu dia itik-itik tu lembaga pengarah. Mereka undi tidak."
+  },
+  {
+   "en": "It's your land, Bu. Whatever you decide, I'll still help you.",
+   "ref": "talk_neighbours.CHOICES.sari_budi_asked.opts.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ini tanah Bu. Apa pun Bu putuskan, saya tetap tolong."
+  },
+  {
+   "en": "Two farmers. Yes. I'll say it exactly like that, and I'll stand very straight.",
+   "ref": "talk_neighbours.CHOICES.sari_budi_asked.opts.0.2.0.1",
+   "who": "proud",
+   "mood": null,
+   "max": null,
+   "tr": "Dua petani. Ya. Saya akan cakap tepat macam tu, dan saya akan berdiri tegak sangat."
+  },
+  {
+   "en": "The board of directors! Quack! Oh, he'd write that down, too.",
+   "ref": "talk_neighbours.CHOICES.sari_budi_asked.opts.1.2.0.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": "Lembaga pengarah! Kuek! Oh, yang itu pun dia mesti tulis."
+  },
+  {
+   "en": "Sensible. Wrong, maybe, but sensible.",
+   "ref": "talk_neighbours.CHOICES.sari_budi_asked.opts.2.2.0.1",
+   "who": "thinking",
+   "mood": null,
+   "max": null,
+   "tr": "Bijak. Salah, mungkin, tapi bijak."
+  },
+  {
+   "en": "Nobody's said 'your land' to me since the funeral.",
+   "ref": "talk_neighbours.CHOICES.sari_budi_asked.opts.2.2.1.1",
+   "who": "happy",
+   "mood": null,
+   "max": null,
+   "tr": "Tak ada orang sebut 'tanah Bu' pada saya sejak hari pengebumian."
+  },
+  {
+   "en": "Your arm. That's a sting. Be honest, boss. Did you swat her?",
+   "ref": "talk_neighbours.CHOICES.darto_sting.line",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lengan kamu. Itu kena sengat. Cakap jujur, bos. Kamu tepis dia ke?"
+  },
+  {
+   "en": "No. I said sorry to her.",
+   "ref": "talk_neighbours.CHOICES.darto_sting.opts.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tak. Saya minta maaf pada dia."
+  },
+  {
+   "en": "I swatted diplomatically.",
+   "ref": "talk_neighbours.CHOICES.darto_sting.opts.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Saya tepis secara diplomatik."
+  },
+  {
+   "en": "Yes. I panicked. It hurt.",
+   "ref": "talk_neighbours.CHOICES.darto_sting.opts.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ya. Saya panik. Sakit."
+  },
+  {
+   "en": "No! I stood still and apologised to her.",
+   "ref": "talk_neighbours.CHOICES.darto_sting.opts.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tak! Saya berdiri diam dan minta maaf pada dia."
+  },
+  {
+   "en": "I swatted. But gently. Diplomatically.",
+   "ref": "talk_neighbours.CHOICES.darto_sting.opts.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Saya tepis. Tapi lembut. Secara diplomatik."
+  },
+  {
+   "en": "Yes. I panicked and swatted. It really hurt.",
+   "ref": "talk_neighbours.CHOICES.darto_sting.opts.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ya. Saya panik dan tepis. Sakit betul."
+  },
+  {
+   "en": "Apologised! Good. Very good. She'll tell the others you have manners.",
+   "ref": "talk_neighbours.CHOICES.darto_sting.opts.0.2.0.1",
+   "who": "happy",
+   "mood": null,
+   "max": null,
+   "tr": "Minta maaf! Bagus. Bagus sangat. Dia akan beritahu yang lain kamu ada adab."
+  },
+  {
+   "en": "There is no diplomatic swat, boss. Now she's filed a complaint.",
+   "ref": "talk_neighbours.CHOICES.darto_sting.opts.1.2.0.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": "Tak ada tepisan diplomatik, bos. Sekarang dia dah buat aduan rasmi."
+  },
+  {
+   "en": "Honest! Good. Bees forgive honest people. I do too.",
+   "ref": "talk_neighbours.CHOICES.darto_sting.opts.2.2.0.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": "Jujur! Bagus. Lebah maafkan orang jujur. Saya pun."
+  },
+  {
+   "en": "Here, mud on it. Steady, steady.",
+   "ref": "talk_neighbours.CHOICES.darto_sting.opts.2.2.1.1",
+   "who": "happy",
+   "mood": null,
+   "max": null,
+   "tr": "Nah, sapu lumpur. Perlahan, perlahan."
+  },
+  {
+   "en": "Everyone asks why I came back from Sabah. The bees, I say. You want to ask too?",
+   "ref": "talk_neighbours.CHOICES.darto_why_back.line",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Semua orang tanya kenapa saya balik dari Sabah. Sebab lebah, kata saya. Kamu nak tanya juga?"
+  },
+  {
+   "en": "No. You're here. That's enough.",
+   "ref": "talk_neighbours.CHOICES.darto_why_back.opts.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tak. Pak ada di sini. Itu dah cukup."
+  },
+  {
+   "en": "Only if the bees tell me first.",
+   "ref": "talk_neighbours.CHOICES.darto_why_back.opts.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kalau lebah beritahu saya dulu, baru saya tanya.",
+   "also": [
+    "talk_neighbours.CHOICES.darto_why_back.opts.1.1"
+   ]
+  },
+  {
+   "en": "A bit. When you want to tell me.",
+   "ref": "talk_neighbours.CHOICES.darto_why_back.opts.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sikit. Bila Pak nak cerita."
+  },
+  {
+   "en": "No. You're here now. That's enough for me.",
+   "ref": "talk_neighbours.CHOICES.darto_why_back.opts.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tak. Pak dah ada di sini. Itu dah cukup bagi saya."
+  },
+  {
+   "en": "Honestly? A bit. When you want to tell me, I'll listen.",
+   "ref": "talk_neighbours.CHOICES.darto_why_back.opts.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Jujurnya? Sikit. Bila Pak nak cerita, saya dengar."
+  },
+  {
+   "en": "You're here. Yes.",
+   "ref": "talk_neighbours.CHOICES.darto_why_back.opts.0.2.0.1",
+   "who": "sad",
+   "mood": null,
+   "max": null,
+   "tr": "Saya ada di sini. Ya."
+  },
+  {
+   "en": "Your grandfather said almost the same. Almost the same words.",
+   "ref": "talk_neighbours.CHOICES.darto_why_back.opts.0.2.1.1",
+   "who": "happy",
+   "mood": null,
+   "max": null,
+   "tr": "Kakek kamu cakap hampir sama. Hampir sama perkataannya."
+  },
+  {
+   "en": "They know. They're discreet. Best employees on the island.",
+   "ref": "talk_neighbours.CHOICES.darto_why_back.opts.1.2.0.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": "Mereka tahu. Mereka pandai simpan rahsia. Pekerja terbaik di pulau ni."
+  },
+  {
+   "en": "When I want. Hm. That's a fair price.",
+   "ref": "talk_neighbours.CHOICES.darto_why_back.opts.2.2.0.1",
+   "who": "thinking",
+   "mood": null,
+   "max": null,
+   "tr": "Bila saya nak. Hm. Harga yang adil."
+  },
+  {
+   "en": "One day, then. Not today. One day.",
+   "ref": "talk_neighbours.CHOICES.darto_why_back.opts.2.2.1.1",
+   "who": "nervous",
+   "mood": null,
+   "max": null,
+   "tr": "Satu hari nanti, kalau macam tu. Bukan hari ni. Satu hari nanti."
+  },
+  {
+   "en": "I took Nur an umbrella at the clinic. She said 'thank you, Pak'. Polite. Like I'm the neighbour.",
+   "ref": "talk_neighbours.CHOICES.darto_umbrella.line",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Saya hantar payung untuk Nur di klinik. Dia kata 'terima kasih, Pak'. Sopan. Macam saya ni jiran."
+  },
+  {
+   "en": "Keep showing up. Guests leave.",
+   "ref": "talk_neighbours.CHOICES.darto_umbrella.opts.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Terus datang. Tetamu akan pergi."
+  },
+  {
+   "en": "Call her Bu Nurhayati back.",
+   "ref": "talk_neighbours.CHOICES.darto_umbrella.opts.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Panggil dia Bu Nurhayati balik."
+  },
+  {
+   "en": "Twelve years is long. Give her time.",
+   "ref": "talk_neighbours.CHOICES.darto_umbrella.opts.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dua belas tahun tu lama. Bagi dia masa."
+  },
+  {
+   "en": "Keep showing up. Guests leave. You don't.",
+   "ref": "talk_neighbours.CHOICES.darto_umbrella.opts.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Terus datang. Tetamu akan pergi. Pak tidak."
+  },
+  {
+   "en": "Call her 'Bu Nurhayati' back until she cracks.",
+   "ref": "talk_neighbours.CHOICES.darto_umbrella.opts.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Panggil dia 'Bu Nurhayati' balik sampai dia tak tahan."
+  },
+  {
+   "en": "Twelve years is long, Pak. She may need time more than honey.",
+   "ref": "talk_neighbours.CHOICES.darto_umbrella.opts.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dua belas tahun tu lama, Pak. Mungkin dia perlukan masa lebih daripada madu."
+  },
+  {
+   "en": "Guests leave. I don't. Steady, steady. I can do that.",
+   "ref": "talk_neighbours.CHOICES.darto_umbrella.opts.0.2.0.1",
+   "who": "thinking",
+   "mood": null,
+   "max": null,
+   "tr": "Tetamu pergi. Saya tidak. Perlahan, perlahan. Itu saya boleh buat."
+  },
+  {
+   "en": "She'd win. She has her mother's face. That face never cracks.",
+   "ref": "talk_neighbours.CHOICES.darto_umbrella.opts.1.2.0.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": "Dia akan menang. Muka dia macam muka emak dia. Muka tu tak pernah retak."
+  },
+  {
+   "en": "...That stings worse than the bees.",
+   "ref": "talk_neighbours.CHOICES.darto_umbrella.opts.2.2.0.1",
+   "who": "sad",
+   "mood": null,
+   "max": null,
+   "tr": "...Itu lebih pedih daripada sengat lebah."
+  },
+  {
+   "en": "Honey is what I have. Time, I'll find.",
+   "ref": "talk_neighbours.CHOICES.darto_umbrella.opts.2.2.1.1",
+   "who": "determined",
+   "mood": null,
+   "max": null,
+   "tr": "Madu, itu yang saya ada. Masa, saya akan cari."
+  },
+  {
+   "en": "Okay, so— straight question. Is there any tape inside your cabinet? Any at all?",
+   "ref": "talk_neighbours.CHOICES.yuni_tape.line",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Okey, jadi— soalan terus. Ada pita dalam kabinet awak? Sikit pun?"
+  },
+  {
+   "en": "Never. I'm scared of you.",
+   "ref": "talk_neighbours.CHOICES.yuni_tape.opts.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tak pernah. Saya takut dengan awak."
+  },
+  {
+   "en": "Only emotionally.",
+   "ref": "talk_neighbours.CHOICES.yuni_tape.opts.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Cuma secara emosi."
+  },
+  {
+   "en": "Once. The fan wire. Yesterday.",
+   "ref": "talk_neighbours.CHOICES.yuni_tape.opts.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sekali. Wayar kipas. Semalam."
+  },
+  {
+   "en": "Never. I'm far too scared of you.",
+   "ref": "talk_neighbours.CHOICES.yuni_tape.opts.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tak pernah. Saya terlalu takut dengan awak."
+  },
+  {
+   "en": "Only emotionally. I'm holding it together with tape.",
+   "ref": "talk_neighbours.CHOICES.yuni_tape.opts.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Cuma secara emosi. Saya bertahan dengan pita."
+  },
+  {
+   "en": "Yes. Once. The fan wire. Yesterday. Sorry.",
+   "ref": "talk_neighbours.CHOICES.yuni_tape.opts.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ya. Sekali. Wayar kipas. Semalam. Maaf."
+  },
+  {
+   "en": "Good. Healthy fear. Keep it.",
+   "ref": "talk_neighbours.CHOICES.yuni_tape.opts.0.2.0.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": "Bagus. Takut yang sihat. Simpan."
+  },
+  {
+   "en": "Copy. That I can't fix. Coffee, maybe.",
+   "ref": "talk_neighbours.CHOICES.yuni_tape.opts.1.2.0.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": "Copy. Yang tu saya tak boleh baiki. Kopi, mungkin."
+  },
+  {
+   "en": "Yesterday?!",
+   "ref": "talk_neighbours.CHOICES.yuni_tape.opts.2.2.0.1",
+   "who": "shocked",
+   "mood": null,
+   "max": null,
+   "tr": "Semalam?!"
+  },
+  {
+   "en": "...Thank you for telling me. Most people hide it. Show me. Now.",
+   "ref": "talk_neighbours.CHOICES.yuni_tape.opts.2.2.1.1",
+   "who": "proud",
+   "mood": null,
+   "max": null,
+   "tr": "...Terima kasih sebab beritahu. Kebanyakan orang sorok. Tunjuk saya. Sekarang."
+  },
+  {
+   "en": "Mama asked me if I'm happy. Out of nowhere, over rice. What kind of question is that?",
+   "ref": "talk_neighbours.CHOICES.yuni_mama_happy.line",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mama tanya saya bahagia ke tidak. Tiba-tiba, masa makan nasi. Soalan jenis apa tu?"
+  },
+  {
+   "en": "The kind mothers ask when they know.",
+   "ref": "talk_neighbours.CHOICES.yuni_mama_happy.opts.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Jenis yang emak tanya bila dia dah tahu."
+  },
+  {
+   "en": "A diagnostic. Run the test.",
+   "ref": "talk_neighbours.CHOICES.yuni_mama_happy.opts.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Diagnostik. Jalankan ujian."
+  },
+  {
+   "en": "Are you?",
+   "ref": "talk_neighbours.CHOICES.yuni_mama_happy.opts.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Awak bahagia?"
+  },
+  {
+   "en": "It's the kind mothers ask when they already know.",
+   "ref": "talk_neighbours.CHOICES.yuni_mama_happy.opts.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Itu jenis soalan emak tanya bila dia dah tahu."
+  },
+  {
+   "en": "A diagnostic. Run the test on yourself.",
+   "ref": "talk_neighbours.CHOICES.yuni_mama_happy.opts.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Diagnostik. Jalankan ujian pada diri awak."
+  },
+  {
+   "en": "Well. Are you?",
+   "ref": "talk_neighbours.CHOICES.yuni_mama_happy.opts.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Jadi. Awak bahagia?"
+  },
+  {
+   "en": "...Yeah. She does that. Reads me like a meter.",
+   "ref": "talk_neighbours.CHOICES.yuni_mama_happy.opts.0.2.0.1",
+   "who": "thinking",
+   "mood": null,
+   "max": null,
+   "tr": "...Ya. Dia memang macam tu. Baca saya macam meter."
+  },
+  {
+   "en": "Running. Result: inconclusive. Mantap.",
+   "ref": "talk_neighbours.CHOICES.yuni_mama_happy.opts.1.2.0.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": "Tengah jalan. Keputusan: tak muktamad. Mantap."
+  },
+  {
+   "en": "...Am I? Hang on. Running it.",
+   "ref": "talk_neighbours.CHOICES.yuni_mama_happy.opts.2.2.0.1",
+   "who": "nervous",
+   "mood": null,
+   "max": null,
+   "tr": "...Saya bahagia ke? Kejap. Tengah jalankan."
+  },
+  {
+   "en": "Mostly. Mostly is a lot, actually.",
+   "ref": "talk_neighbours.CHOICES.yuni_mama_happy.opts.2.2.1.1",
+   "who": "thinking",
+   "mood": null,
+   "max": null,
+   "tr": "Kebanyakannya. Kebanyakannya tu banyak, sebenarnya."
+  },
+  {
+   "en": "Ferry sent a job. Batam shipyard, four times the money. If you were me, would you go?",
+   "ref": "talk_neighbours.CHOICES.yuni_batam.line",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ferry hantar satu kerja. Limbungan kapal Batam, gaji empat kali ganda. Kalau awak jadi saya, awak pergi?"
+  },
+  {
+   "en": "Go where you feel useful.",
+   "ref": "talk_neighbours.CHOICES.yuni_batam.opts.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pergi ke tempat awak rasa berguna."
+  },
+  {
+   "en": "Only if you take me and the PLC.",
+   "ref": "talk_neighbours.CHOICES.yuni_batam.opts.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kalau awak bawa saya dan PLC sekali, baru pergi."
+  },
+  {
+   "en": "Stay. Selfishly, I need you.",
+   "ref": "talk_neighbours.CHOICES.yuni_batam.opts.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tinggal. Pentingkan diri, tapi saya perlukan awak."
+  },
+  {
+   "en": "Go where you feel useful. Molaö will survive.",
+   "ref": "talk_neighbours.CHOICES.yuni_batam.opts.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pergi ke tempat awak rasa berguna. Molaö takkan apa-apa."
+  },
+  {
+   "en": "Only if you take the PLC. And me. And the mangoes.",
+   "ref": "talk_neighbours.CHOICES.yuni_batam.opts.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kalau awak bawa PLC, baru pergi. Dan saya. Dan mangga."
+  },
+  {
+   "en": "Honestly? I'd want you to stay. Selfishly, I need you.",
+   "ref": "talk_neighbours.CHOICES.yuni_batam.opts.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Jujurnya? Saya nak awak tinggal. Pentingkan diri, tapi saya perlukan awak."
+  },
+  {
+   "en": "Where I feel useful. Okay. Copy. That's... a hard one, actually.",
+   "ref": "talk_neighbours.CHOICES.yuni_batam.opts.0.2.0.1",
+   "who": "thinking",
+   "mood": null,
+   "max": null,
+   "tr": "Tempat saya rasa berguna. Okey. Copy. Itu... susah juga, sebenarnya."
+  },
+  {
+   "en": "Excess baggage. Mostly mangoes.",
+   "ref": "talk_neighbours.CHOICES.yuni_batam.opts.1.2.0.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": "Bagasi berlebihan. Kebanyakannya mangga."
+  },
+  {
+   "en": "...Oh. That is not what I thought you would say.",
+   "ref": "talk_neighbours.CHOICES.yuni_batam.opts.2.2.0.1",
+   "who": "shocked",
+   "mood": null,
+   "max": null,
+   "tr": "...Oh. Itu bukan apa yang saya sangka awak nak cakap."
+  },
+  {
+   "en": "That's useful data. Logging it.",
+   "ref": "talk_neighbours.CHOICES.yuni_batam.opts.2.2.1.1",
+   "who": "happy",
+   "mood": null,
+   "max": null,
+   "tr": "Itu data berguna. Saya rekod."
+  },
+  {
+   "en": "Pak Darto. One of your bees stung my best duck. On the beak.",
+   "ref": "talk_neighbours.BANTER.sari_darto_ducks.lines.0.2",
+   "who": "sari",
+   "mood": "determined",
+   "max": null,
+   "tr": "Pak Darto. Seekor lebah awak sengat itik terbaik saya. Di paruh."
+  },
+  {
+   "en": "Alamak. Your duck was chasing her, Bu. She defended her honour, lah.",
+   "ref": "talk_neighbours.BANTER.sari_darto_ducks.lines.1.2",
+   "who": "darto",
+   "mood": "shocked",
+   "max": null,
+   "tr": "Alamak. Itik Bu yang kejar dia, Bu. Dia pertahankan maruah dia, lah."
+  },
+  {
+   "en": "My duck has no interest in your bee's honour.",
+   "ref": "talk_neighbours.BANTER.sari_darto_ducks.lines.2.2",
+   "who": "sari",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Itik saya langsung tak berminat dengan maruah lebah awak."
+  },
+  {
+   "en": "Then we agree, as usual. Blame the duck.",
+   "ref": "talk_neighbours.BANTER.sari_darto_ducks.lines.3.2",
+   "who": "darto",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Jadi kita setuju, macam biasa. Salahkan itik."
+  },
+  {
+   "en": "Blame the duck. Friday eggs still coming to Salma?",
+   "ref": "talk_neighbours.BANTER.sari_darto_ducks.lines.4.2",
+   "who": "sari",
+   "mood": "happy",
+   "max": null,
+   "tr": "Salahkan itik. Telur Jumaat masih sampai ke Salma?"
+  },
+  {
+   "en": "Friday eggs, Christmas honey. The animals can fight. We have a contract.",
+   "ref": "talk_neighbours.BANTER.sari_darto_ducks.lines.5.2",
+   "who": "darto",
+   "mood": "happy",
+   "max": null,
+   "tr": "Telur Jumaat, madu Natal. Biar binatang bergaduh. Kita ada kontrak."
+  },
+  {
+   "en": "Ina Mawar. Seven o'clock. You know what I'm here for.",
+   "ref": "talk_neighbours.BANTER.sari_mawar_seven.lines.0.2",
+   "who": "sari",
+   "mood": "happy",
+   "max": null,
+   "tr": "Ina Mawar. Pukul tujuh. Awak tahu saya datang nak apa."
+  },
+  {
+   "en": "Hadia duria? I'll tell you: chillies up, eggs down, Pak Jeremi's hedge flat again.",
+   "ref": "talk_neighbours.BANTER.sari_mawar_seven.lines.1.2",
+   "who": "mawar",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Hadia duria? Saya beritahu: cili naik, telur turun, pagar pokok Pak Jeremi rata lagi."
+  },
+  {
+   "en": "Eggs down? Whose eggs?",
+   "ref": "talk_neighbours.BANTER.sari_mawar_seven.lines.2.2",
+   "who": "sari",
+   "mood": "shocked",
+   "max": null,
+   "tr": "Telur turun? Telur siapa?"
+  },
+  {
+   "en": "Not yours, sayang. Never yours. ...But you didn't hear it from me.",
+   "ref": "talk_neighbours.BANTER.sari_mawar_seven.lines.3.2",
+   "who": "mawar",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Bukan telur awak, sayang. Tak pernah telur awak. ...Tapi bukan saya yang cakap, ya."
+  },
+  {
+   "en": "I heard it from you. I'll hear the rest from my ducks.",
+   "ref": "talk_neighbours.BANTER.sari_mawar_seven.lines.4.2",
+   "who": "sari",
+   "mood": "determined",
+   "max": null,
+   "tr": "Saya dengar daripada awak. Selebihnya saya dengar daripada itik saya."
+  },
+  {
+   "en": "Pendeta. You've got your 'small request' face on.",
+   "ref": "talk_neighbours.BANTER.sari_lase_choir.lines.0.2",
+   "who": "sari",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Pendeta. Muka 'permintaan kecil' dah keluar."
+  },
+  {
+   "en": "Bu Sari, for Sunday. Three things.",
+   "ref": "talk_neighbours.BANTER.sari_lase_choir.lines.1.2",
+   "who": "lase",
+   "mood": "happy",
+   "max": null,
+   "tr": "Bu Sari, untuk hari Ahad. Tiga perkara."
+  },
+  {
+   "en": "Softer in verse two. Softer in verse three. Breathe. And softer in the chorus.",
+   "ref": "talk_neighbours.BANTER.sari_lase_choir.lines.2.2",
+   "who": "lase",
+   "mood": "proud",
+   "max": null,
+   "tr": "Lebih lembut di rangkap dua. Lebih lembut di rangkap tiga. Bernafas. Dan lebih lembut di korus."
+  },
+  {
+   "en": "That's four things. And I have one: a shorter sermon.",
+   "ref": "talk_neighbours.BANTER.sari_lase_choir.lines.3.2",
+   "who": "sari",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Itu empat perkara. Dan saya ada satu: ceramah lebih pendek."
+  },
+  {
+   "en": "Amen to that. Neither of us will manage it.",
+   "ref": "talk_neighbours.BANTER.sari_lase_choir.lines.4.2",
+   "who": "lase",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Amin untuk itu. Dua-dua kita takkan berjaya."
+  },
+  {
+   "en": "Koh! Twenty jars of honey, the big ones. Family size.",
+   "ref": "talk_neighbours.BANTER.darto_hendra_jars.lines.0.2",
+   "who": "darto",
+   "mood": "happy",
+   "max": null,
+   "tr": "Koh! Dua puluh balang madu, yang besar. Saiz keluarga."
+  },
+  {
+   "en": "Very interesting. Now imagine with me: sixty tiny jars. Each with a ribbon.",
+   "ref": "talk_neighbours.BANTER.darto_hendra_jars.lines.1.2",
+   "who": "hendra",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Menarik sangat. Sekarang bayangkan dengan saya: enam puluh balang kecil. Setiap satu ada reben."
+  },
+  {
+   "en": "Sixty tiny jars is three times the washing up, Koh.",
+   "ref": "talk_neighbours.BANTER.darto_hendra_jars.lines.2.2",
+   "who": "darto",
+   "mood": "shocked",
+   "max": null,
+   "tr": "Enam puluh balang kecil tu tiga kali ganda basuh balang, Koh."
+  },
+  {
+   "en": "And three times the cuan. The city loves a ribbon.",
+   "ref": "talk_neighbours.BANTER.darto_hendra_jars.lines.3.2",
+   "who": "hendra",
+   "mood": "proud",
+   "max": null,
+   "tr": "Dan tiga kali ganda cuan. Orang bandar suka reben."
+  },
+  {
+   "en": "Ribbons are for presents. Honey is for breakfast. Big jars, lah.",
+   "ref": "talk_neighbours.BANTER.darto_hendra_jars.lines.4.2",
+   "who": "darto",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Reben untuk hadiah. Madu untuk sarapan. Balang besar, lah."
+  },
+  {
+   "en": "Haiya. Twenty big jars. Friends' price. Almost.",
+   "ref": "talk_neighbours.BANTER.darto_hendra_jars.lines.5.2",
+   "who": "hendra",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Haiya. Dua puluh balang besar. Harga kawan. Hampir."
+  },
+  {
+   "en": "Ama Dodo. Friday again. The question: bees or fish, which is stupider?",
+   "ref": "talk_neighbours.BANTER.darto_dodo_fish.lines.0.2",
+   "who": "darto",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Ama Dodo. Jumaat lagi. Soalannya: lebah atau ikan, mana lebih bodoh?"
+  },
+  {
+   "en": "Hm. A fish swims into a net. A bee dies stinging. The fish, at least, didn't mean it.",
+   "ref": "talk_neighbours.BANTER.darto_dodo_fish.lines.1.2",
+   "who": "dodo",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Hm. Ikan berenang masuk jaring. Lebah mati sebab menyengat. Ikan, sekurang-kurangnya, tak sengaja."
+  },
+  {
+   "en": "A bee makes honey. A fish makes... more fish.",
+   "ref": "talk_neighbours.BANTER.darto_dodo_fish.lines.2.2",
+   "who": "darto",
+   "mood": "determined",
+   "max": null,
+   "tr": "Lebah buat madu. Ikan buat... lebih banyak ikan."
+  },
+  {
+   "en": "More fish is the whole idea. The sea decides.",
+   "ref": "talk_neighbours.BANTER.darto_dodo_fish.lines.3.2",
+   "who": "dodo",
+   "mood": "proud",
+   "max": null,
+   "tr": "Lebih banyak ikan, itulah tujuannya. Laut yang tentukan."
+  },
+  {
+   "en": "Next Friday, then. Same question.",
+   "ref": "talk_neighbours.BANTER.darto_dodo_fish.lines.4.2",
+   "who": "darto",
+   "mood": "happy",
+   "max": null,
+   "tr": "Jumaat depan, kalau macam tu. Soalan sama."
+  },
+  {
+   "en": "Next Friday. Bring honey. I'll bring an argument this big.",
+   "ref": "talk_neighbours.BANTER.darto_dodo_fish.lines.5.2",
+   "who": "dodo",
+   "mood": "happy",
+   "max": null,
+   "tr": "Jumaat depan. Bawa madu. Saya bawa hujah sebesar ni."
+  },
+  {
+   "en": "dr. Rina! A small jar. For the clinic. Only for the clinic.",
+   "ref": "talk_neighbours.BANTER.darto_rina_clinic.lines.0.2",
+   "who": "darto",
+   "mood": "nervous",
+   "max": null,
+   "tr": "dr. Rina! Balang kecil. Untuk klinik. Untuk klinik saja."
+  },
+  {
+   "en": "Kek mana, Pak Darto? That's the fourth jar 'for the clinic' this month.",
+   "ref": "talk_neighbours.BANTER.darto_rina_clinic.lines.1.2",
+   "who": "rina",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Kek mana, Pak Darto? Itu balang keempat 'untuk klinik' bulan ni."
+  },
+  {
+   "en": "The clinic is very busy. There's a student there, working so hard. For example.",
+   "ref": "talk_neighbours.BANTER.darto_rina_clinic.lines.2.2",
+   "who": "darto",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Klinik sangat sibuk. Ada seorang pelajar di sana, kerja kuat sangat. Contohnya."
+  },
+  {
+   "en": "Nur is doing well. Quick hands, kind with the old ones. Take the jar home.",
+   "ref": "talk_neighbours.BANTER.darto_rina_clinic.lines.3.2",
+   "who": "rina",
+   "mood": "happy",
+   "max": null,
+   "tr": "Nur buat kerja dengan baik. Tangan cepat, baik dengan orang tua. Bawa balang tu balik."
+  },
+  {
+   "en": "Quick and kind. Steady, steady. ...Keep the jar, Doctor. I insist.",
+   "ref": "talk_neighbours.BANTER.darto_rina_clinic.lines.4.2",
+   "who": "darto",
+   "mood": "starstruck",
+   "max": null,
+   "tr": "Cepat dan baik. Perlahan, perlahan. ...Simpan balang tu, Doktor. Saya berkeras."
+  },
+  {
+   "en": "Pak Jeremi. You called. Something about Si Gajah's horn?",
+   "ref": "talk_neighbours.BANTER.yuni_jeremy_mbak.lines.0.2",
+   "who": "yuni",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Pak Jeremi. Pak telefon tadi. Pasal hon Si Gajah?"
+  },
+  {
+   "en": "Good mooorning, Mbak Yuni! The horn has gone silent! Tragic segment!",
+   "ref": "talk_neighbours.BANTER.yuni_jeremy_mbak.lines.1.2",
+   "who": "jeremy",
+   "mood": "starstruck",
+   "max": null,
+   "tr": "Selamaaat pagi, Mbak Yuni! Hon dah senyap! Segmen tragis!"
+  },
+  {
+   "en": "Kak, Pak Jeremi. Kak. Okay, so— it's silent because you wired it to the headlight.",
+   "ref": "talk_neighbours.BANTER.yuni_jeremy_mbak.lines.2.2",
+   "who": "yuni",
+   "mood": "determined",
+   "max": null,
+   "tr": "Kak, Pak Jeremi. Kak. Okey, jadi— hon tu senyap sebab Pak sambung wayarnya ke lampu depan."
+  },
+  {
+   "en": "A bold design choice, for the listeners at home.",
+   "ref": "talk_neighbours.BANTER.yuni_jeremy_mbak.lines.3.2",
+   "who": "jeremy",
+   "mood": "proud",
+   "max": null,
+   "tr": "Pilihan reka bentuk yang berani, untuk pendengar di rumah."
+  },
+  {
+   "en": "Now every time you honk, you blind a goat. Copy?",
+   "ref": "talk_neighbours.BANTER.yuni_jeremy_mbak.lines.4.2",
+   "who": "yuni",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Sekarang setiap kali Pak bunyikan hon, Pak butakan seekor kambing. Copy?"
+  },
+  {
+   "en": "Bah! And Bang Jeremi... has made an error. Jeremi, off air.",
+   "ref": "talk_neighbours.BANTER.yuni_jeremy_mbak.lines.5.2",
+   "who": "jeremy",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Bah! Dan Bang Jeremi... telah tersilap. Jeremi, tamat siaran."
+  },
+  {
+   "en": "dr. Rina, your vaccine fridge is holding four degrees. Steady as a rock.",
+   "ref": "talk_neighbours.BANTER.yuni_rina_fridge.lines.0.2",
+   "who": "yuni",
+   "mood": "happy",
+   "max": null,
+   "tr": "dr. Rina, peti sejuk vaksin Doktor kekal empat darjah. Teguh macam batu."
+  },
+  {
+   "en": "Kek mana, Yuni? Your mama walked to the gate yesterday. On her own.",
+   "ref": "talk_neighbours.BANTER.yuni_rina_fridge.lines.1.2",
+   "who": "rina",
+   "mood": "happy",
+   "max": null,
+   "tr": "Kek mana, Yuni? Mama awak jalan sampai ke pagar semalam. Sendiri."
+  },
+  {
+   "en": "On her own? Okay, so— she told me she was resting.",
+   "ref": "talk_neighbours.BANTER.yuni_rina_fridge.lines.2.2",
+   "who": "yuni",
+   "mood": "shocked",
+   "max": null,
+   "tr": "Sendiri? Okey, jadi— dia cakap pada saya dia berehat."
+  },
+  {
+   "en": "She lied. Mothers do. The foot's healing. Slowly.",
+   "ref": "talk_neighbours.BANTER.yuni_rina_fridge.lines.3.2",
+   "who": "rina",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Dia tipu. Emak memang macam tu. Kaki dia tengah sembuh. Perlahan-lahan."
+  },
+  {
+   "en": "I hate 'slowly'. ...I'll take 'slowly'.",
+   "ref": "talk_neighbours.BANTER.yuni_rina_fridge.lines.4.2",
+   "who": "yuni",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Saya benci 'perlahan-lahan'. ...Saya terima 'perlahan-lahan'."
+  },
+  {
+   "en": "You keep my fridge, I keep your mama. Best trade on the coast.",
+   "ref": "talk_neighbours.BANTER.yuni_rina_fridge.lines.5.2",
+   "who": "rina",
+   "mood": "proud",
+   "max": null,
+   "tr": "Awak jaga peti sejuk saya, saya jaga Mama awak. Tukaran terbaik di pantai ni."
+  },
+  {
+   "en": "Pak Ndruru, is that for me? You've got the 'strictly confidential' walk.",
+   "ref": "talk_neighbours.BANTER.yuni_ndruru_parcel.lines.0.2",
+   "who": "yuni",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Pak Ndruru, itu untuk saya ke? Pak jalan gaya 'sulit dan rahsia'."
+  },
+  {
+   "en": "Gea, Yuni, electrician, Molaö! From Batam. Strictly confidential.",
+   "ref": "talk_neighbours.BANTER.yuni_ndruru_parcel.lines.1.2",
+   "who": "ndruru",
+   "mood": "proud",
+   "max": null,
+   "tr": "Gea, Yuni, juruelektrik, Molaö! Dari Batam. Sulit dan rahsia."
+  },
+  {
+   "en": "It's from Ferry. It'll be another photo of a switchboard. Printed.",
+   "ref": "talk_neighbours.BANTER.yuni_ndruru_parcel.lines.2.2",
+   "who": "yuni",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Itu daripada Ferry. Mesti gambar papan suis lagi. Dicetak."
+  },
+  {
+   "en": "Three photos, by the weight. Very clean switchboards, I'd say.",
+   "ref": "talk_neighbours.BANTER.yuni_ndruru_parcel.lines.3.2",
+   "who": "ndruru",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Tiga keping gambar, ikut beratnya. Papan suis yang sangat bersih, saya rasa."
+  },
+  {
+   "en": "You can tell a switchboard by its weight?",
+   "ref": "talk_neighbours.BANTER.yuni_ndruru_parcel.lines.4.2",
+   "who": "yuni",
+   "mood": "shocked",
+   "max": null,
+   "tr": "Pak boleh kenal papan suis ikut berat?"
+  },
+  {
+   "en": "Twenty-two years of post. And thanks to your headlight I read every postcard now.",
+   "ref": "talk_neighbours.BANTER.yuni_ndruru_parcel.lines.5.2",
+   "who": "ndruru",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Dua puluh dua tahun jadi posmen. Dan terima kasih kepada lampu depan awak, sekarang saya baca setiap poskad."
+  }
+ ]
+}

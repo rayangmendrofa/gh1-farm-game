@@ -1,0 +1,1905 @@
+{
+ "_meta": {
+  "chunk": "T2a",
+  "lang": "id",
+  "source_rev": "1c03b37"
+ },
+ "entries": [
+  {
+   "en": "Ya'ahowu. I am Faogöli, the Sotali of Molaö: I keep the cord, the stories and the Löwatö. Sit. Drink the water first.",
+   "ref": "talk_elders.POOLS.faogoli.greet.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ya'ahowu. Aku Faogöli, Sotali dari Molaö: aku menjaga tali, cerita-cerita, dan Löwatö. Duduk. Minum airnya dulu."
+  },
+  {
+   "en": "You are Alidar's grandchild. Same forehead. He also stood there like that, deciding whether to listen.",
+   "ref": "talk_elders.POOLS.faogoli.greet.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kamu cucu Alidar. Dahinya sama. Dia juga dulu berdiri begitu, menimbang mau mendengar atau tidak."
+  },
+  {
+   "en": "Ah. The one who listens. Sit, the step is warm and the story is short. Medium.",
+   "ref": "talk_elders.POOLS.faogoli.greet.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ah. Si pendengar. Duduk, anak tangganya hangat dan ceritanya pendek. Sedang."
+  },
+  {
+   "en": "Good morning, cucu. Did you greet the Löwatö on your way? It noticed if you didn't.",
+   "ref": "talk_elders.POOLS.faogoli.greet.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Selamat pagi, cucu. Sudah menyapa Löwatö di jalan tadi? Ia tahu kalau kamu lupa."
+  },
+  {
+   "en": "Ah, cucu. Ina Faogöli asked if you'd eaten. I said yes, so now you must eat again to make me honest.",
+   "ref": "talk_elders.POOLS.faogoli.greet.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ah, cucu. Ina Faogöli bertanya apa kamu sudah makan. Kubilang sudah, jadi sekarang kamu harus makan lagi supaya aku tidak berbohong."
+  },
+  {
+   "en": "Sit by me. Not that side, that's the deaf ear. Good. Now I can pretend not to hear the important parts.",
+   "ref": "talk_elders.POOLS.faogoli.greet.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Duduk di sebelahku. Bukan sisi itu, itu telinga yang tuli. Baik. Sekarang aku bisa pura-pura tidak mendengar bagian yang penting."
+  },
+  {
+   "en": "Cucu. I was hoping it would be you on the road, and not a man with a clipboard.",
+   "ref": "talk_elders.POOLS.faogoli.greet.3.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Cucu. Aku berharap yang datang di jalan itu kamu, bukan orang yang membawa map."
+  },
+  {
+   "en": "Sit. No story today. Old men need someone to sit with more than they need to talk. That one is mine.",
+   "ref": "talk_elders.POOLS.faogoli.greet.3.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Duduk. Hari ini tidak ada cerita. Orang tua lebih butuh teman duduk daripada teman bicara. Yang itu pepatahku sendiri."
+  },
+  {
+   "en": "Every one of us carried a stone up the Löwatö and said a promise out loud. Your stone is that greenhouse. Mind you keep it.",
+   "ref": "talk_elders.POOLS.faogoli.chat.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Setiap dari kami pernah membawa batu ke atas Löwatö dan mengucapkan janji dengan lantang. Batumu adalah rumah kaca itu. Jagalah."
+  },
+  {
+   "en": "The old houses stand on posts and braces, so when the earth shakes the house dances. Build like that. That one is the ancestors', not mine.",
+   "ref": "talk_elders.POOLS.faogoli.chat.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Rumah-rumah tua berdiri di atas tiang dan penyangga, jadi saat bumi berguncang, rumahnya menari. Bangunlah seperti itu. Yang itu pepatah leluhur, bukan punyaku."
+  },
+  {
+   "en": "Ina Faogöli and I have argued since 1972 about which of us is deafer. Neither of us has heard the other's case.",
+   "ref": "talk_elders.POOLS.faogoli.chat.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ina Faogöli dan aku sudah bertengkar sejak 1972 soal siapa yang lebih tuli. Belum ada yang mendengar pembelaan pihak lain."
+  },
+  {
+   "en": "Fridays I walk to Talewu for tea with Pak Imam. Since before you were born. We have agreed on nothing and finished every pot.",
+   "ref": "talk_elders.POOLS.faogoli.chat.3",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Setiap Jumat aku berjalan ke Talewu minum teh dengan Pak Imam. Sejak sebelum kamu lahir. Kami tidak pernah sepakat apa pun, dan setiap teko selalu habis."
+  },
+  {
+   "en": "Bu Guru Ernita says in the south they leap from their stones into the sea. In the north we greet ours. Both get wet in the rain.",
+   "ref": "talk_elders.POOLS.faogoli.chat.4",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bu Guru Ernita bilang di selatan mereka melompat dari batu ke laut. Di utara kami menyapa batu kami. Keduanya sama-sama basah kalau hujan."
+  },
+  {
+   "en": "Pak Jeremi wants us to call him 'Bang Jeremi'. A man is called after his children. That is how we know he had some. Ama Daniel.",
+   "ref": "talk_elders.POOLS.faogoli.chat.5",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pak Jeremi ingin dipanggil 'Bang Jeremi'. Seorang lelaki dipanggil dengan nama anaknya. Dari situ kita tahu dia punya anak. Ama Daniel."
+  },
+  {
+   "en": "My grandson Nando plays guitar at every Olayo and looks at Ita Zebua between verses. The guitar is out of tune. So is he.",
+   "ref": "talk_elders.POOLS.faogoli.chat.6",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Cucuku Nando main gitar di setiap Olayo dan melirik Ita Zebua di antara bait. Gitarnya sumbang. Dia juga."
+  },
+  {
+   "en": "A farm is like a village: look after it a little every day, not a lot once. That one is mine. The ancestors were busy.",
+   "ref": "talk_elders.POOLS.faogoli.chat.7",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kebun itu seperti desa: rawat sedikit setiap hari, bukan banyak sekali-sekali. Yang itu pepatahku. Leluhur sedang sibuk."
+  },
+  {
+   "en": "One knot holds a boat; a hundred knots hold a village, as we say here. Tie small ones often. The big ones fray.",
+   "ref": "talk_elders.POOLS.faogoli.chat.8",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Satu simpul menahan perahu; seratus simpul menahan desa, begitu kata orang sini. Ikatlah yang kecil sering-sering. Yang besar cepat terurai."
+  },
+  {
+   "en": "My son weighs octopus at the Gawalo port and comes home once a month smelling of ice. Ina Faogöli makes him wash in the yard.",
+   "ref": "talk_elders.POOLS.faogoli.chat.9",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Anakku menimbang gurita di pelabuhan Gawalo dan pulang sebulan sekali dengan bau es. Ina Faogöli menyuruhnya mandi di halaman."
+  },
+  {
+   "en": "A phone call is not a greeting. If you want to greet me, come and stand where I can see your shoes.",
+   "ref": "talk_elders.POOLS.faogoli.chat.10",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Telepon bukan salam. Kalau mau menyapaku, datanglah dan berdiri di tempat aku bisa melihat sepatumu."
+  },
+  {
+   "en": "Pak Zebua answers everything with 'Hm'. In my grandfather's day that made a man a wise elder. Today it makes him a man with pigs.",
+   "ref": "talk_elders.POOLS.faogoli.chat.11",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pak Zebua menjawab apa saja dengan 'Hm'. Di zaman kakekku, itu menjadikan lelaki tetua yang bijak. Sekarang itu menjadikannya lelaki yang punya babi."
+  },
+  {
+   "en": "I told the rain it was late. It doesn't listen either. Like my grandson.",
+   "ref": "talk_elders.POOLS.faogoli.lines.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kubilang pada hujan bahwa ia terlambat. Ia juga tidak mendengar. Seperti cucuku."
+  },
+  {
+   "en": "Storm. Stay in, cucu. The Löwatö has stood through worse wind than this, and so has your grandfather's roof.",
+   "ref": "talk_elders.POOLS.faogoli.lines.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Badai. Tinggal di dalam, cucu. Löwatö sudah melewati angin yang lebih buruk dari ini, begitu juga atap kakekmu."
+  },
+  {
+   "en": "Clear sky. A good day to air the festival cloths. Ina Faogöli will make me hold one end for an hour.",
+   "ref": "talk_elders.POOLS.faogoli.lines.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Langit cerah. Hari yang baik untuk menjemur kain perayaan. Ina Faogöli akan menyuruhku memegang satu ujungnya selama sejam."
+  },
+  {
+   "en": "This heat. When I was young... no, it was hot then too. We just complained in the shade. Like this. Sit.",
+   "ref": "talk_elders.POOLS.faogoli.lines.3.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Panas ini. Waktu aku muda... tidak, dulu juga panas. Kami hanya mengeluh di tempat teduh. Seperti ini. Duduk."
+  },
+  {
+   "en": "Rain, and you came anyway. Your grandfather did that. Sit, Ina Faogöli is frying bakwan; rain makes her generous.",
+   "ref": "talk_elders.POOLS.faogoli.lines.4.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hujan, dan kamu tetap datang. Kakekmu juga begitu. Duduk, Ina Faogöli sedang menggoreng bakwan; hujan membuatnya murah hati."
+  },
+  {
+   "en": "Kemarau. The river shows its stones. The children hunt for the one Sowaya carried. It's on top of the Löwatö, I tell them.",
+   "ref": "talk_elders.POOLS.faogoli.lines.5.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kemarau. Sungai memperlihatkan batunya. Anak-anak mencari batu yang dulu dibawa Sowaya. Batu itu ada di puncak Löwatö, kataku pada mereka."
+  },
+  {
+   "en": "The dry season is for mending: roofs, nets, quarrels. Bring me your quarrels before the rain comes.",
+   "ref": "talk_elders.POOLS.faogoli.lines.6.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Musim kemarau untuk memperbaiki: atap, jala, pertengkaran. Bawa pertengkaranmu padaku sebelum hujan datang."
+  },
+  {
+   "en": "Pancaroba. The sea is louder in the mornings. If it roars, rain in two days. Write that in your notebook.",
+   "ref": "talk_elders.POOLS.faogoli.lines.7.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pancaroba. Laut lebih ribut di pagi hari. Kalau ia menderu, hujan dalam dua hari. Tulis itu di buku catatanmu."
+  },
+  {
+   "en": "The first winds are coming. Soon the kites, soon the stones. The young ones are already choosing promises they can't keep.",
+   "ref": "talk_elders.POOLS.faogoli.lines.8.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Angin pertama akan datang. Sebentar lagi layang-layang, sebentar lagi batu. Yang muda sudah memilih janji yang tidak bisa mereka tepati."
+  },
+  {
+   "en": "Hujan. The river wants its road back. We never built in it. That is all of Sowaya's story, if you're in a hurry.",
+   "ref": "talk_elders.POOLS.faogoli.lines.9.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hujan. Sungai ingin jalannya kembali. Kami tidak pernah membangun di sana. Itulah seluruh cerita Sowaya, kalau kamu sedang terburu-buru."
+  },
+  {
+   "en": "In the wet season the old knots in the cord swell. Feel. They hold tighter in the rain. So do people.",
+   "ref": "talk_elders.POOLS.faogoli.lines.10.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Di musim hujan, simpul-simpul tua di tali mengembang. Rabalah. Simpulnya makin erat saat hujan. Manusia juga."
+  },
+  {
+   "en": "The rains are leaving. Pekan Talewu soon. Pak Imam will sell me fish I don't need, and I'll buy it.",
+   "ref": "talk_elders.POOLS.faogoli.lines.11.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hujan mulai pergi. Sebentar lagi Pekan Talewu. Pak Imam akan menjual ikan yang tidak kubutuhkan, dan aku akan membelinya."
+  },
+  {
+   "en": "End of the rains. The paddies are full, the people are tired, and the cord has three new knots this year.",
+   "ref": "talk_elders.POOLS.faogoli.lines.12.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Akhir musim hujan. Sawah penuh, orang-orang lelah, dan tali punya tiga simpul baru tahun ini."
+  },
+  {
+   "en": "Hari Sowaya. Full baskets at the market and an Olayo for the biggest pumpkin. I make the verse. The pumpkin never laughs.",
+   "ref": "talk_elders.POOLS.faogoli.lines.13.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hari Sowaya. Keranjang penuh di pasar dan Olayo untuk labu terbesar. Aku yang membuat baitnya. Labunya tidak pernah tertawa."
+  },
+  {
+   "en": "Hari Ulayang. Kites over the Löwatö, three young ones with stones. I ask 'who will remind you?' and pray someone answers.",
+   "ref": "talk_elders.POOLS.faogoli.lines.14.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hari Ulayang. Layang-layang di atas Löwatö, tiga anak muda membawa batu. Aku bertanya 'siapa yang akan mengingatkanmu?' dan berdoa ada yang menjawab."
+  },
+  {
+   "en": "Stand near me when they carry. If a stone slips, you catch it. Your grandfather caught two. He told everyone four.",
+   "ref": "talk_elders.POOLS.faogoli.lines.15.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Berdirilah di dekatku saat mereka memikul batu. Kalau ada batu tergelincir, kamu yang menangkap. Kakekmu menangkap dua. Dia bilang pada semua orang empat."
+  },
+  {
+   "en": "Hari Sowuli. Quiet this morning: we plant for the ones we lost. Loud this afternoon: we plant everybody's fields.",
+   "ref": "talk_elders.POOLS.faogoli.lines.16.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hari Sowuli. Pagi ini sunyi: kami menanam untuk mereka yang telah pergi. Siang nanti ramai: kami menanami ladang semua orang."
+  },
+  {
+   "en": "Your grandfather's place in the Sowuli rows is still empty. We don't plant for someone until the family comes home. Well. Look who's home.",
+   "ref": "talk_elders.POOLS.faogoli.lines.17.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tempat kakekmu di barisan Sowuli masih kosong. Kami tidak menanam untuk seseorang sampai keluarganya pulang. Nah. Lihat siapa yang sudah pulang."
+  },
+  {
+   "en": "Pekan Talewu. I sit on the jetty and pretend to judge the painted boats. Ama Dodo's always wins. He pretends not to care.",
+   "ref": "talk_elders.POOLS.faogoli.lines.18.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pekan Talewu. Aku duduk di dermaga dan pura-pura menilai perahu-perahu yang dicat. Perahu Ama Dodo selalu menang. Dia pura-pura tidak peduli."
+  },
+  {
+   "en": "Malam Sinaru. One lamp for every one of ours who is away. Mine faces Gawalo, for my son. The island still answers.",
+   "ref": "talk_elders.POOLS.faogoli.lines.19.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Malam Sinaru. Satu pelita untuk setiap orang kita yang merantau. Pelitaku menghadap Gawalo, untuk anakku. Pulau ini masih menjawab."
+  },
+  {
+   "en": "Tonight we tie the year's knot. Sit on the mat with us. You won't hold the cord yet, but you'll see where your hand would go.",
+   "ref": "talk_elders.POOLS.faogoli.lines.20.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Malam ini kita mengikat simpul tahun ini. Duduklah di tikar bersama kami. Kamu belum memegang tali, tapi kamu akan melihat di mana tanganmu kelak."
+  },
+  {
+   "en": "Still walking at this hour? Go home, cucu. The stories are better in the morning, and so is my temper.",
+   "ref": "talk_elders.POOLS.faogoli.lines.21.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Masih berjalan selarut ini? Pulanglah, cucu. Cerita lebih bagus di pagi hari, begitu juga suasana hatiku."
+  },
+  {
+   "en": "At night I count the lamps along the coast. Fewer every year. Then one comes back. That's a good night.",
+   "ref": "talk_elders.POOLS.faogoli.lines.22.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Malam hari aku menghitung pelita di sepanjang pantai. Makin sedikit setiap tahun. Lalu satu kembali. Itu malam yang baik."
+  },
+  {
+   "en": "Morning. I've greeted every house already. You're the last. Don't be proud of it.",
+   "ref": "talk_elders.POOLS.faogoli.lines.23.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pagi. Aku sudah menyapa setiap rumah. Kamu yang terakhir. Jangan bangga."
+  },
+  {
+   "en": "You have his photograph now. Did you see the lever? A coconut trunk, two ropes and a lot of shouting. That was his engineering.",
+   "ref": "talk_elders.POOLS.faogoli.lines.24.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kamu sudah punya fotonya sekarang. Kamu lihat tuasnya? Sebatang kelapa, dua tali, dan banyak teriakan. Itulah teknik mesin kakekmu."
+  },
+  {
+   "en": "Since I told you about 1971, Ina Faogöli says I tell it to everyone again. As if I had ever stopped.",
+   "ref": "talk_elders.POOLS.faogoli.lines.25.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sejak aku bercerita tentang 1971 padamu, kata Ina Faogöli aku menceritakannya lagi ke semua orang. Seolah aku pernah berhenti."
+  },
+  {
+   "en": "The cooks still talk about your truffles at the Ulayang feast. They say the Mendrofa farm brought luck. I say it brought truffles. Luck is harder to grate.",
+   "ref": "talk_elders.POOLS.faogoli.lines.26.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Juru masak masih membicarakan trufelmu di pesta Ulayang. Kata mereka kebun Mendrofa membawa keberuntungan. Kataku, membawa trufel. Keberuntungan lebih susah diparut."
+  },
+  {
+   "en": "You asked if you should carry a stone. You're still asking with your face. Wait for the right promise.",
+   "ref": "talk_elders.POOLS.faogoli.lines.27.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kamu bertanya apakah kamu harus memikul batu. Wajahmu masih bertanya. Tunggulah janji yang tepat."
+  },
+  {
+   "en": "The Mendrofa farm has its knot in the cord now. When I hold it, my thumb finds yours. Seventh from the end.",
+   "ref": "talk_elders.POOLS.faogoli.lines.28.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kebun Mendrofa sekarang punya simpul di tali. Saat aku memegangnya, ibu jariku menemukan simpulmu. Ketujuh dari ujung."
+  },
+  {
+   "en": "Since the knot, you don't ask to sit on the Balai Desa mat. You just sit. Funny, what one knot does.",
+   "ref": "talk_elders.POOLS.faogoli.lines.29.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sejak simpul itu, kamu tidak lagi minta izin duduk di tikar Balai Desa. Kamu langsung duduk. Lucu, apa yang bisa dilakukan satu simpul."
+  },
+  {
+   "en": "Yuni tells me the sun waters your plants now. When I was a boy the sun only dried them. Progress.",
+   "ref": "talk_elders.POOLS.faogoli.lines.30.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Yuni bilang sekarang matahari yang menyiram tanamanmu. Waktu aku kecil, matahari hanya mengeringkannya. Kemajuan."
+  },
+  {
+   "en": "The resort man came to your gate and left with his money. Good. Don't sell the hill to buy the view. That one is the ancestors'.",
+   "ref": "talk_elders.POOLS.faogoli.lines.31.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Orang resor itu datang ke gerbangmu dan pergi membawa uangnya kembali. Bagus. Jangan jual bukitnya untuk membeli pemandangan. Yang itu pepatah leluhur."
+  },
+  {
+   "en": "Aminah came back to Molaö, even for a day. She stood at the Löwatö and touched his stone. I didn't watch. I watched.",
+   "ref": "talk_elders.POOLS.faogoli.lines.32.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Aminah kembali ke Molaö, walau hanya sehari. Dia berdiri di Löwatö dan menyentuh batunya. Aku tidak menonton. Aku menonton."
+  },
+  {
+   "en": "They say your farm ran through the storm with nobody touching it. Your grandfather drew that on a cigarette packet, years ago.",
+   "ref": "talk_elders.POOLS.faogoli.lines.33.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kata orang kebunmu tetap jalan sendiri selama badai tanpa disentuh siapa pun. Kakekmu menggambar itu di bungkus rokok, bertahun-tahun lalu."
+  },
+  {
+   "en": "Three keepers, and each said the promise out loud. That is how it is done here. You learned it without being told.",
+   "ref": "talk_elders.POOLS.faogoli.lines.34.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tiga penjaga, dan masing-masing mengucapkan janji dengan lantang. Begitulah caranya di sini. Kamu mempelajarinya tanpa diberi tahu."
+  },
+  {
+   "en": "When I go, the old words go into Nando's phone. A phone doesn't pause in the right places. You do. I noticed.",
+   "ref": "talk_elders.POOLS.faogoli.lines.35.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kalau aku pergi, kata-kata lama masuk ke ponsel Nando. Ponsel tidak berhenti di tempat yang tepat. Kamu iya. Aku memperhatikan."
+  },
+  {
+   "en": "Alidar and I were born the same dry season. I carried my stone first, I married first. He let me. Then he went first in this. Show-off.",
+   "ref": "talk_elders.POOLS.faogoli.lines.36.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Alidar dan aku lahir di musim kemarau yang sama. Aku memikul batuku lebih dulu, aku menikah lebih dulu. Dia mengalah. Lalu dia yang pergi lebih dulu dalam hal ini. Pamer."
+  },
+  {
+   "en": "You flew to Jakarta and the farm kept going. Good. A village is not where you stay. It's where somebody answers when you call.",
+   "ref": "talk_elders.POOLS.faogoli.lines.37.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kamu terbang ke Jakarta dan kebun tetap berjalan. Bagus. Desa bukan tempat kamu tinggal. Desa adalah tempat ada yang menjawab saat kamu memanggil."
+  },
+  {
+   "en": "Nando recorded the Sowaya story last night. Forty minutes. He says the phone is full now. Full of me.",
+   "ref": "talk_elders.POOLS.faogoli.lines.38.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nando merekam cerita Sowaya semalam. Empat puluh menit. Katanya ponselnya penuh sekarang. Penuh dengan aku."
+  },
+  {
+   "en": "Nando sat and listened last night, no phone. Then he asked me to tell it again so he could record it. Both. Good boy.",
+   "ref": "talk_elders.POOLS.faogoli.lines.39.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nando duduk dan mendengarkan semalam, tanpa ponsel. Lalu dia minta aku bercerita lagi supaya bisa direkam. Dua-duanya. Anak baik."
+  },
+  {
+   "en": "I told Nando the stories travel with him. He laughed and said he'll pack them carefully. Between his socks.",
+   "ref": "talk_elders.POOLS.faogoli.lines.40.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kubilang pada Nando bahwa cerita-cerita itu ikut bepergian bersamanya. Dia tertawa dan bilang akan mengemasnya dengan hati-hati. Di antara kaus kakinya."
+  },
+  {
+   "en": "I used your line on Nando: 'I left home too.' He knew it wasn't mine. He knew whose it was. He listened anyway.",
+   "ref": "talk_elders.POOLS.faogoli.lines.41.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kupakai kalimatmu pada Nando: 'Aku juga pernah meninggalkan rumah.' Dia tahu itu bukan kalimatku. Dia tahu milik siapa. Dia tetap mendengarkan."
+  },
+  {
+   "en": "Hari Ulayang. You said yes to a stone. I have not forgotten. Neither has my knee.",
+   "ref": "talk_elders.POOLS.faogoli.lines.42.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hari Ulayang. Kamu bilang ya untuk sebuah batu. Aku tidak lupa. Lututku juga tidak."
+  },
+  {
+   "en": "Still deciding what to promise? Good. Sowaya took a whole wet season to decide hers.",
+   "ref": "talk_elders.POOLS.faogoli.lines.43.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Masih menimbang janji apa? Bagus. Sowaya butuh satu musim hujan penuh untuk memutuskan janjinya."
+  },
+  {
+   "en": "You remembered what I like. Ina Faogöli will say you spoil me. Let her say it. She'll eat half.",
+   "ref": "talk_elders.POOLS.faogoli.love",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kamu ingat kesukaanku. Ina Faogöli akan bilang kamu memanjakanku. Biar dia bilang. Dia akan makan separuhnya."
+  },
+  {
+   "en": "A gift for an old man. Saohagölö. I'll set it beside the cord so it feels important.",
+   "ref": "talk_elders.POOLS.faogoli.like",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hadiah untuk orang tua. Saohagölö. Akan kuletakkan di samping tali supaya ia merasa penting."
+  },
+  {
+   "en": "Lion's mane? It looks like my hair did in 1966. I'm not eating my own youth, cucu. Give it to someone younger.",
+   "ref": "talk_elders.POOLS.faogoli.dislike",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Jamur surai singa? Mirip rambutku tahun 1966. Aku tidak akan memakan masa mudaku sendiri, cucu. Berikan pada yang lebih muda."
+  },
+  {
+   "en": "The cord",
+   "ref": "talk_elders.POOLS.faogoli.topics.cord.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tali itu"
+  },
+  {
+   "en": "As Sotali, I hold the cord more than I speak. That's the trick of looking wise. Also, I'm deaf in this ear.",
+   "ref": "talk_elders.POOLS.faogoli.topics.you.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sebagai Sotali, aku lebih banyak memegang tali daripada bicara. Itulah rahasianya supaya tampak bijak. Lagi pula, telingaku yang ini tuli."
+  },
+  {
+   "en": "I carried my stone up the Löwatö in 1966 and promised to keep the stories. My knees remember the stone. I remember the promise.",
+   "ref": "talk_elders.POOLS.faogoli.topics.you.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Aku memikul batuku ke atas Löwatö tahun 1966 dan berjanji menjaga cerita-cerita. Lututku ingat batunya. Aku ingat janjinya."
+  },
+  {
+   "en": "Ina Faogöli and I married in 1972. She finishes my stories. Sometimes she starts them too, and I just nod.",
+   "ref": "talk_elders.POOLS.faogoli.topics.you.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ina Faogöli dan aku menikah tahun 1972. Dia yang menyelesaikan ceritaku. Kadang dia juga yang memulainya, dan aku hanya mengangguk."
+  },
+  {
+   "en": "Three young ones will carry their stones at Hari Ulayang. One has changed his promise twice already. Kids.",
+   "ref": "talk_elders.POOLS.faogoli.topics.news.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tiga anak muda akan memikul batu mereka di Hari Ulayang. Satu sudah dua kali mengganti janjinya. Anak-anak."
+  },
+  {
+   "en": "Ama Daniel brought a megaphone to the Balai Desa. I told him to hold the cord like everyone else. He held it like a microphone.",
+   "ref": "talk_elders.POOLS.faogoli.topics.news.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ama Daniel membawa pengeras suara ke Balai Desa. Kusuruh dia memegang tali seperti yang lain. Dia memegangnya seperti mikrofon."
+  },
+  {
+   "en": "My grandson's porch lamp broke again. Third time this month. Kak Yuni came with her ladder. I am deaf, cucu, not blind.",
+   "ref": "talk_elders.POOLS.faogoli.topics.news.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lampu teras cucuku rusak lagi. Ketiga kalinya bulan ini. Kak Yuni datang dengan tangganya. Aku tuli, cucu, bukan buta."
+  },
+  {
+   "en": "The village cord has a knot for every agreement we ever made. The oldest are black with hands. You speak only while you hold it.",
+   "ref": "talk_elders.POOLS.faogoli.topics.cord.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tali desa punya satu simpul untuk setiap kesepakatan yang pernah kami buat. Yang tertua hitam oleh tangan. Kamu hanya boleh bicara selagi memegangnya."
+  },
+  {
+   "en": "We don't untie a knot. If we were wrong, we tie a better one after it. That is the hardest rule, and the best.",
+   "ref": "talk_elders.POOLS.faogoli.topics.cord.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kami tidak membuka simpul. Kalau kami keliru, kami mengikat simpul yang lebih baik sesudahnya. Itu aturan yang paling sulit, dan yang paling baik."
+  },
+  {
+   "en": "An outsider speaks only if one of us hands them the cord. Remember that. One day someone may decide whether to hand it to you.",
+   "ref": "talk_elders.POOLS.faogoli.topics.cord.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Orang luar hanya boleh bicara kalau salah satu dari kami menyerahkan tali kepadanya. Ingat itu. Suatu hari seseorang mungkin menimbang apakah akan menyerahkannya kepadamu."
+  },
+  {
+   "en": "The cooks for the next feast need {what} by day {day}. Can the Mendrofa farm carry its share, like before?",
+   "ref": "talk_elders.POOLS.faogoli.ask",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Juru masak untuk pesta berikutnya butuh {what} paling lambat hari ke-{day}. Bisakah kebun Mendrofa memikul bagiannya, seperti dulu?"
+  },
+  {
+   "en": "The village will remember this, and I will remind it. That's my job. Saohagölö, cucu.",
+   "ref": "talk_elders.POOLS.faogoli.thanks",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Desa akan mengingat ini, dan aku akan mengingatkannya. Itu tugasku. Saohagölö, cucu."
+  },
+  {
+   "en": "Ama Faogöli tells the story of Sowaya and the first stone of the Löwatö, and why nobody stands on the top one. It takes all afternoon. It is worth it.",
+   "ref": "talk_elders.POOLS.faogoli.act",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ama Faogöli menceritakan kisah Sowaya dan batu pertama Löwatö, dan mengapa tak seorang pun berdiri di batu paling atas. Butuh sepanjang sore. Sepadan."
+  },
+  {
+   "en": "Hadia duria? I'm Ama Yasokhi, the old carpenter by the river. You're Aminah's grandchild. Too thin. Ina! Too thin!",
+   "ref": "talk_elders.POOLS.yasokhi.greet.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hadia duria? Aku Ama Yasokhi, tukang kayu tua di tepi sungai. Kamu cucu Aminah. Kurus sekali. Ina! Kurus sekali!"
+  },
+  {
+   "en": "Come up, sit on the porch. I built it in 1977, it'll hold you. The grandchildren are at school, thank Lowalangi. I can hear myself think.",
+   "ref": "talk_elders.POOLS.yasokhi.greet.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Naik, duduk di teras. Kubangun tahun 1977, pasti kuat menahanmu. Cucu-cucu sedang sekolah, puji Lowalangi. Aku bisa mendengar pikiranku sendiri."
+  },
+  {
+   "en": "Hadia duria, farmer? Sit, Ina's tea is coming whether you want it or not.",
+   "ref": "talk_elders.POOLS.yasokhi.greet.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hadia duria, petani? Duduk, teh Ina datang, mau atau tidak."
+  },
+  {
+   "en": "Ah, you again. Good. Rozi's been beeping at the door since breakfast, waiting for you.",
+   "ref": "talk_elders.POOLS.yasokhi.greet.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ah, kamu lagi. Bagus. Rozi sudah bunyi bip-bip di pintu sejak sarapan, menunggumu."
+  },
+  {
+   "en": "There's our farmer! Ina sets a plate now when she hears your boots. Don't be late, she'll make me eat it.",
+   "ref": "talk_elders.POOLS.yasokhi.greet.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Itu dia petani kita! Ina sekarang menyiapkan piring begitu dengar bunyi sepatu botmu. Jangan telat, nanti aku yang disuruh makan."
+  },
+  {
+   "en": "Come up, come up. In my day a visitor brought news. You bring eggs. Better.",
+   "ref": "talk_elders.POOLS.yasokhi.greet.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Naik, naik. Di zamanku tamu membawa kabar. Kamu membawa telur. Lebih baik."
+  },
+  {
+   "en": "Sit there, the good chair. I made it for Ferry when he was ten. He'd forgive you. He forgives everyone but me.",
+   "ref": "talk_elders.POOLS.yasokhi.greet.3.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Duduk di situ, kursi yang bagus. Kubuat untuk Ferry waktu dia sepuluh tahun. Dia akan memaafkanmu. Dia memaafkan semua orang kecuali aku."
+  },
+  {
+   "en": "How are you? No, really. Old men ask for the news so they don't have to ask that. I'm asking.",
+   "ref": "talk_elders.POOLS.yasokhi.greet.3.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Apa kabar? Bukan, sungguhan. Orang tua menanyakan berita supaya tidak usah menanyakan itu. Aku menanyakannya."
+  },
+  {
+   "en": "In my day kites reached the clouds. Ina says the coconut tree, same as now. She wasn't looking properly.",
+   "ref": "talk_elders.POOLS.yasokhi.chat.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Di zamanku layang-layang sampai ke awan. Kata Ina sampai pohon kelapa, sama seperti sekarang. Dia tidak melihat dengan benar."
+  },
+  {
+   "en": "Over fifty years married, and Ina has never once been wrong. I check. Every year.",
+   "ref": "talk_elders.POOLS.yasokhi.chat.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lebih dari lima puluh tahun menikah, dan Ina belum pernah salah sekali pun. Aku memeriksanya. Setiap tahun."
+  },
+  {
+   "en": "Rozi's career this week is pilot. Last week, tractor. Not driving one: being one. Ina writes them on the fridge in pencil.",
+   "ref": "talk_elders.POOLS.yasokhi.chat.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Cita-cita Rozi minggu ini pilot. Minggu lalu traktor. Bukan menyetir traktor: jadi traktor. Ina menulisnya di kulkas pakai pensil."
+  },
+  {
+   "en": "Lina has wanted to be dr. Rina since she was four. She took my pulse at breakfast and said 'very old but still going'.",
+   "ref": "talk_elders.POOLS.yasokhi.chat.3",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lina ingin jadi dr. Rina sejak umur empat. Tadi pagi dia memeriksa nadiku dan bilang 'tua sekali tapi masih jalan'."
+  },
+  {
+   "en": "Our eldest, Yasokhi, is a midwife in Gawalo. Half the babies on this coast arrived in her hands. She still asks me to fix her sandals.",
+   "ref": "talk_elders.POOLS.yasokhi.chat.4",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Anak sulung kami, Yasokhi, bidan di Gawalo. Separuh bayi di pesisir ini lahir di tangannya. Dia masih minta aku memperbaiki sandalnya."
+  },
+  {
+   "en": "Plastic! On a roof! In my day we used ironwood and shame. Pak Zebua put plastic on his pig shed. I don't greet the shed.",
+   "ref": "talk_elders.POOLS.yasokhi.chat.5",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Plastik! Di atap! Di zamanku kami pakai kayu besi dan rasa malu. Pak Zebua memasang plastik di kandang babinya. Aku tidak menyapa kandang itu."
+  },
+  {
+   "en": "After the big quake your grandfather and I roofed each other's houses by torchlight. His was straighter. Don't tell Ina I said so.",
+   "ref": "talk_elders.POOLS.yasokhi.chat.6",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sesudah gempa besar, kakekmu dan aku saling memasang atap rumah dengan obor. Atapnya lebih lurus. Jangan bilang Ina aku mengaku begitu."
+  },
+  {
+   "en": "In my day we read the river: brown water means rain up the hill. Still true. Some things don't need a PLC.",
+   "ref": "talk_elders.POOLS.yasokhi.chat.7",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Di zamanku kami membaca sungai: air cokelat berarti hujan di hulu bukit. Masih benar. Ada hal yang tidak butuh PLC."
+  },
+  {
+   "en": "Pak Halawa waits for Ina at the stop, ten minutes, fifteen. The bus is his, but the front seat is hers. Everyone knows.",
+   "ref": "talk_elders.POOLS.yasokhi.chat.8",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pak Halawa menunggu Ina di halte, sepuluh menit, lima belas. Busnya milik dia, tapi kursi depannya milik Ina. Semua orang tahu."
+  },
+  {
+   "en": "Rozi and Lina's papa welds ships in Batam, their mama sews there. They call the children on Sundays. I sit near the phone and pretend to read.",
+   "ref": "talk_elders.POOLS.yasokhi.chat.9",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Papa Rozi dan Lina mengelas kapal di Batam, mama mereka menjahit di sana. Mereka menelepon anak-anak setiap Minggu. Aku duduk dekat telepon dan pura-pura membaca."
+  },
+  {
+   "en": "A carpenter learns one thing: measure twice. A grandfather learns another: the child will cut once anyway.",
+   "ref": "talk_elders.POOLS.yasokhi.chat.10",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tukang kayu belajar satu hal: ukur dua kali. Kakek belajar hal lain: anaknya tetap akan memotong sekali saja."
+  },
+  {
+   "en": "Ina makes ginger tea for the whole street when it rains. Ina Mawar sells the leftovers as medicine. Nobody has died. Proof!",
+   "ref": "talk_elders.POOLS.yasokhi.chat.11",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ina membuat teh jahe untuk satu jalan setiap hujan. Ina Mawar menjual sisanya sebagai obat. Belum ada yang mati. Terbukti!"
+  },
+  {
+   "en": "Bucket under the leak, bucket under the other leak. Ferry would have fixed it in the rain. That boy loved a wet roof.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ember di bawah bocor, ember di bawah bocor yang satunya. Ferry pasti sudah memperbaikinya di tengah hujan. Anak itu suka atap basah."
+  },
+  {
+   "en": "Storm. Ina has the children under the table with a lamp and a story. My story. She's telling it wrong.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Badai. Ina membawa anak-anak ke kolong meja dengan pelita dan cerita. Ceritaku. Dia menceritakannya salah."
+  },
+  {
+   "en": "Clear and windy. Kite weather. A red dot over the river is ours. A red dot in the tree is Rozi's.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Cerah dan berangin. Cuaca layang-layang. Titik merah di atas sungai itu punya kami. Titik merah di pohon itu punya Rozi."
+  },
+  {
+   "en": "Hot! In my day it was hotter. We roofed in it. Now I sit in it, which is harder: I can't blame the work.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.3.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Panas! Di zamanku lebih panas. Kami memasang atap di tengah panas. Sekarang aku cuma duduk di tengahnya, dan itu lebih berat: tidak bisa menyalahkan pekerjaan."
+  },
+  {
+   "en": "Rain, and no bucket. Ferry fixed the roof. I miss the bucket a little. I used to talk to it.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.4.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hujan, dan tidak ada ember. Ferry sudah memperbaiki atapnya. Aku sedikit rindu embernya. Dulu aku suka mengajaknya bicara."
+  },
+  {
+   "en": "Kemarau. The river's low, you can see the stones. Rozi wants to build a dam. I said carpenters don't build dams. He said: beep.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.5.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kemarau. Sungai surut, batunya kelihatan. Rozi mau membangun bendungan. Kubilang tukang kayu tidak membangun bendungan. Dia bilang: bip."
+  },
+  {
+   "en": "Dry season, good for timber. Wood cut in the wet sulks for years. Like a son.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.6.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Musim kemarau, bagus untuk kayu. Kayu yang ditebang di musim hujan merajuk bertahun-tahun. Seperti anak lelaki."
+  },
+  {
+   "en": "Pancaroba. The wind turns to the sea. Lina checks her kite string every hour, like a doctor with a pulse.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.7.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pancaroba. Angin berbalik ke laut. Lina memeriksa benang layangannya setiap jam, seperti dokter memeriksa nadi."
+  },
+  {
+   "en": "Rains coming. I was up the ladder fixing the gutter. Ina was at the bottom saying 'Elias' in that voice.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.8.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hujan mau datang. Aku di atas tangga memperbaiki talang. Ina di bawah menyebut 'Elias' dengan nada itu."
+  },
+  {
+   "en": "Hujan, hujan. The river's brown: rain up the hill, like I said. Write it down, nobody believes me.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.9.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hujan, hujan. Sungainya cokelat: hujan di hulu, seperti kataku. Tulis, tidak ada yang percaya padaku."
+  },
+  {
+   "en": "Wet season. The children do homework under Yuni's lamp at the end of the porch. Best light in Molaö.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.10.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Musim hujan. Anak-anak mengerjakan PR di bawah lampu Yuni di ujung teras. Lampu terbaik di Molaö."
+  },
+  {
+   "en": "The rains are going. Time to air the mattresses and the grudges. Ina does the mattresses. I keep the grudges. Bad deal.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.11.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hujan mulai pergi. Saatnya menjemur kasur dan dendam. Ina mengurus kasur. Aku menyimpan dendam. Pembagian yang rugi."
+  },
+  {
+   "en": "Rains ending. Soon the river path dries and the children walk to school with clean feet. For one day.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.12.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hujan hampir usai. Sebentar lagi jalan tepi sungai kering dan anak-anak berjalan ke sekolah dengan kaki bersih. Untuk sehari."
+  },
+  {
+   "en": "Hari Sowaya! Ina's taking her best eggs to the market. Last year she lost to a pumpkin. She's not over it.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.13.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hari Sowaya! Ina membawa telur terbaiknya ke pasar. Tahun lalu dia kalah dari labu. Dia belum bisa menerimanya."
+  },
+  {
+   "en": "Hari Ulayang! My kite string from 1978 on a brand-new kite. The kite is always new. The string holds.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.14.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hari Ulayang! Benang layanganku dari tahun 1978 di layangan yang masih baru. Layangannya selalu baru. Benangnya tetap kuat."
+  },
+  {
+   "en": "Watch the Löwatö today. In 1968 I carried a stone twice the size of anyone's. Ina says it was a normal stone. Ina wasn't there.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.15.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lihat Löwatö hari ini. Tahun 1968 aku memikul batu dua kali lebih besar dari punya siapa pun. Kata Ina itu batu biasa. Ina tidak ada di sana."
+  },
+  {
+   "en": "Hari Sowuli. Every year I plant a mango for my brother. He'd hate it. He liked durian. That's why I do it.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.16.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hari Sowuli. Setiap tahun aku menanam mangga untuk kakakku. Dia pasti benci. Dia suka durian. Justru itu aku menanamnya."
+  },
+  {
+   "en": "Pekan Talewu. Ina tells me which fish, which seller and which price. I carry the bag. Fifty years, same job.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.17.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pekan Talewu. Ina bilang ikan yang mana, penjual yang mana, dan harga berapa. Aku yang bawa tas. Lima puluh tahun, kerjaan sama."
+  },
+  {
+   "en": "Malam Sinaru. Lamps on the porch: one for Ferry, one for the children's mama, one for Yasokhi on night shift. Bright porch.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.18.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Malam Sinaru. Pelita di teras: satu untuk Ferry, satu untuk mama anak-anak, satu untuk Yasokhi yang jaga malam. Teras yang terang."
+  },
+  {
+   "en": "Malam Sinaru, and Ferry's here. Ina put his lamp out anyway. 'For practice,' she said.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.19.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Malam Sinaru, dan Ferry ada di sini. Ina tetap memasang pelitanya. 'Buat latihan,' katanya."
+  },
+  {
+   "en": "Can't sleep? Me neither. Old carpenters lie awake measuring the ceiling. It's still the same. I check.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.20.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tidak bisa tidur? Aku juga. Tukang kayu tua berbaring sambil mengukur langit-langit. Masih sama. Aku periksa."
+  },
+  {
+   "en": "Shh. Children asleep, Ina asleep. This is the only hour I can tell a story without being corrected.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.21.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sst. Anak-anak tidur, Ina tidur. Cuma jam segini aku bisa bercerita tanpa dikoreksi."
+  },
+  {
+   "en": "Morning! I walked the children to school. Rozi was a pilot the whole way. Lina listened to my heart at the gate.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.22.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pagi! Aku mengantar anak-anak ke sekolah. Rozi jadi pilot sepanjang jalan. Lina mendengarkan jantungku di gerbang."
+  },
+  {
+   "en": "You posted the letter. Ina counts the days on the calendar. I don't. Eleven days. I don't count.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.23.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kamu sudah mengirim suratnya. Ina menghitung hari di kalender. Aku tidak. Sebelas hari. Aku tidak menghitung."
+  },
+  {
+   "en": "Did I really say 'write that the roof leaks'? I meant 'come home'. A roof is easier to say.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.24.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Aku benar-benar bilang 'tulis bahwa atapnya bocor'? Maksudku 'pulanglah'. Atap lebih gampang diucapkan."
+  },
+  {
+   "en": "The school play! Rozi beeped for an hour. The child playing you had very crooked rows. 'Accurate,' Ina says.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.25.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Drama sekolah! Rozi bunyi bip-bip sejam. Anak yang memerankanmu barisan tanamannya bengkok sekali. 'Akurat,' kata Ina."
+  },
+  {
+   "en": "Lina sleeps in the sheep costume now. Your wool. So you're half the reason she's warm. Saohagölö.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.26.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lina sekarang tidur pakai kostum dombanya. Wolmu. Jadi kamu separuh alasan dia hangat. Saohagölö."
+  },
+  {
+   "en": "Ferry came home and fixed my roof without a word. That is a word, I suppose. A long one.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.27.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ferry pulang dan memperbaiki atapku tanpa sepatah kata. Itu juga kata, kurasa. Kata yang panjang."
+  },
+  {
+   "en": "Ferry and I talk now. About wood, mostly. Yesterday about rain. Next year, who knows, maybe about the field.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.28.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ferry dan aku sekarang bicara. Soal kayu, kebanyakan. Kemarin soal hujan. Tahun depan, siapa tahu, mungkin soal ladang."
+  },
+  {
+   "en": "They say the sun drives your pump now. In my day the sun drove me. Up the ladder, down the ladder.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.29.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kata orang sekarang matahari yang menjalankan pompamu. Di zamanku matahari yang menjalankan aku. Naik tangga, turun tangga."
+  },
+  {
+   "en": "Ferry wanted to sell. You came to sell. Then a city man stood at your gate with money, and you stayed. I'm still thinking about that.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.30.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ferry dulu mau menjual. Kamu datang untuk menjual. Lalu orang kota berdiri di gerbangmu membawa uang, dan kamu tetap tinggal. Aku masih memikirkannya."
+  },
+  {
+   "en": "Ina and Aminah sat on my porch and laughed like it was 1974. I sat inside. Not invited. Fifty years, still not invited.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.31.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ina dan Aminah duduk di terasku dan tertawa seperti tahun 1974. Aku duduk di dalam. Tidak diajak. Lima puluh tahun, masih tidak diajak."
+  },
+  {
+   "en": "A storm like that, and nobody up a ladder at your place. Your grandfather would have stayed up anyway, watching it not need him.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.32.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Badai sebesar itu, dan tidak ada yang naik tangga di tempatmu. Kakekmu pasti tetap begadang, menontonnya tidak butuh dia."
+  },
+  {
+   "en": "Three keepers! Wires, animals, the rest. In my day we'd have needed thirty men and a buffalo.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.33.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tiga penjaga! Kabel, hewan, sisanya. Di zamanku kami butuh tiga puluh orang dan seekor kerbau."
+  },
+  {
+   "en": "I made your grandfather a stool once, for his step. Did you find it? Sit on it. A stool is for sitting, not for missing someone.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.34.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Aku pernah membuatkan kakekmu bangku, untuk anak tangganya. Sudah ketemu? Duduklah di situ. Bangku itu untuk diduduki, bukan untuk merindukan orang."
+  },
+  {
+   "en": "I said 'too thin' the first day. You're still thin. But you're ours now. That's not about weight.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.35.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hari pertama aku bilang 'kurus sekali'. Kamu masih kurus. Tapi sekarang kamu bagian dari kami. Itu bukan soal berat badan."
+  },
+  {
+   "en": "Jakarta has you back. Ina still sets your plate on Sundays. I eat it. Someone has to, or she worries.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.36.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Jakarta mendapatkanmu kembali. Ina masih menyiapkan piringmu setiap Minggu. Aku yang makan. Harus ada yang makan, kalau tidak dia cemas."
+  },
+  {
+   "en": "'Louder than him.' I hear it every time I hammer. Every nail. Ferry, louder. Ferry, louder.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.37.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "'Lebih keras dari dia.' Aku mendengarnya setiap kali memalu. Setiap paku. Ferry, lebih keras. Ferry, lebih keras."
+  },
+  {
+   "en": "Nobody shouted you into staying. I've been trying it. Not shouting. My throat hurts from the effort.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.38.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tidak ada yang meneriakimu supaya tinggal. Aku sedang mencobanya. Tidak berteriak. Tenggorokanku sakit karena menahannya."
+  },
+  {
+   "en": "Ina has told the whole street you took her side. She saved you the big piece twice. Traitor. Eat it.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.39.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ina sudah bilang ke satu jalan bahwa kamu membelanya. Dua kali dia menyisihkan potongan besar untukmu. Pengkhianat. Makan."
+  },
+  {
+   "en": "Ferry reads the letters, one a night, with his finger, like me. He's at March. I wrote a lot about rain.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.40.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ferry membaca surat-suratnya, satu tiap malam, dengan jarinya, seperti aku. Dia sampai bulan Maret. Aku banyak menulis soal hujan."
+  },
+  {
+   "en": "I read Ferry the first letter. Out loud. Ina cried, Lina took my pulse, Rozi beeped. Ferry said: 'Again, Bapak.'",
+   "ref": "talk_elders.POOLS.yasokhi.lines.41.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kubacakan surat pertama untuk Ferry. Keras-keras. Ina menangis, Lina memeriksa nadiku, Rozi bunyi bip. Ferry bilang: 'Lagi, Bapak.'"
+  },
+  {
+   "en": "Ina will turn this into something and make you eat half of it. That's how a gift works in this house. Saohagölö.",
+   "ref": "talk_elders.POOLS.yasokhi.love",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ina akan mengolah ini jadi sesuatu dan menyuruhmu makan separuhnya. Begitulah hadiah bekerja di rumah ini. Saohagölö."
+  },
+  {
+   "en": "For us? Ina! The farmer brought something! ...She'll say it's too much. It isn't. Thank you.",
+   "ref": "talk_elders.POOLS.yasokhi.like",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Untuk kami? Ina! Petani bawa sesuatu! ...Dia pasti bilang ini terlalu banyak. Tidak kok. Terima kasih."
+  },
+  {
+   "en": "Mushrooms like this? Ina says too chewy, she's only got the teeth she's got. I agree with her. Out loud. For peace.",
+   "ref": "talk_elders.POOLS.yasokhi.dislike",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Jamur seperti ini? Kata Ina terlalu alot, giginya tinggal yang ada. Aku setuju dengannya. Keras-keras. Demi damai."
+  },
+  {
+   "en": "Ferry",
+   "ref": "talk_elders.POOLS.yasokhi.topics.ferry.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ferry"
+  },
+  {
+   "en": "Fifty years in this cottage. The river has moved more than we have. Ina says that's her line and she said it first.",
+   "ref": "talk_elders.POOLS.yasokhi.topics.you.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lima puluh tahun di pondok ini. Sungai sudah lebih banyak berpindah daripada kami. Kata Ina itu kalimatnya dan dia yang bilang duluan."
+  },
+  {
+   "en": "Forty years a carpenter. Every house on this road has a beam I swore at. They're all still standing.",
+   "ref": "talk_elders.POOLS.yasokhi.topics.you.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Empat puluh tahun jadi tukang kayu. Setiap rumah di jalan ini punya satu balok yang pernah kusumpahi. Semuanya masih berdiri."
+  },
+  {
+   "en": "Ina cooks, I taste. A fair division of labour. She says it isn't. That's also part of the division.",
+   "ref": "talk_elders.POOLS.yasokhi.topics.you.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ina memasak, aku mencicipi. Pembagian kerja yang adil. Katanya tidak adil. Itu juga bagian dari pembagiannya."
+  },
+  {
+   "en": "Lina gave Pak Halawa a check-up at the bus stop. She says his heart is 'loud, like the bus'. He was very proud.",
+   "ref": "talk_elders.POOLS.yasokhi.topics.news.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lina memeriksa kesehatan Pak Halawa di halte bus. Katanya jantungnya 'keras, seperti busnya'. Dia bangga sekali."
+  },
+  {
+   "en": "Rozi wants to drive Pak Jeremi's tractor. Pak Jeremi said yes. I said no. Ina said 'over my body'. Rozi said beep.",
+   "ref": "talk_elders.POOLS.yasokhi.topics.news.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Rozi mau menyetir traktor Pak Jeremi. Pak Jeremi bilang boleh. Aku bilang tidak. Ina bilang 'langkahi dulu mayatku'. Rozi bilang bip."
+  },
+  {
+   "en": "Pak Ndruru delivered a letter to the wrong house and stayed for tea. Then lunch. The letter was for him.",
+   "ref": "talk_elders.POOLS.yasokhi.topics.news.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pak Ndruru mengantar surat ke rumah yang salah dan tinggal untuk minum teh. Lalu makan siang. Suratnya untuk dia sendiri."
+  },
+  {
+   "en": "Ferry is our second. He wanted to sell the river field. I said a field is not sold. He said I loved it more than him.",
+   "ref": "talk_elders.POOLS.yasokhi.topics.ferry.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ferry anak kedua kami. Dia mau menjual ladang tepi sungai. Kubilang ladang tidak dijual. Dia bilang aku lebih sayang ladang itu daripada dia."
+  },
+  {
+   "en": "He welds ships in Batam. Three years now. He calls the children, not me. I sit by the phone with the paper upside down.",
+   "ref": "talk_elders.POOLS.yasokhi.topics.ferry.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dia mengelas kapal di Batam. Sudah tiga tahun. Dia menelepon anak-anak, bukan aku. Aku duduk dekat telepon dengan koran terbalik."
+  },
+  {
+   "en": "He used to fix the roof every rain without being asked. Now it leaks and I let it. I don't know why. Yes, I do.",
+   "ref": "talk_elders.POOLS.yasokhi.topics.ferry.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dulu dia memperbaiki atap setiap hujan tanpa disuruh. Sekarang atapnya bocor dan kubiarkan. Entah kenapa. Ya, aku tahu kenapa."
+  },
+  {
+   "en": "Ina wants to cook for the grandchildren: could you bring {what} by day {day}? In my day I'd fetch it myself. Knees.",
+   "ref": "talk_elders.POOLS.yasokhi.ask",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ina mau memasak untuk cucu-cucu: bisa bawakan {what} paling lambat hari ke-{day}? Di zamanku aku ambil sendiri. Lutut."
+  },
+  {
+   "en": "Bless you! Rozi, Lina, say thank you to the farmer! ...Louder. Rozi, in words, not beeps.",
+   "ref": "talk_elders.POOLS.yasokhi.thanks",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Diberkatilah kamu! Rozi, Lina, bilang terima kasih ke petani! ...Lebih keras. Rozi, pakai kata-kata, bukan bip."
+  },
+  {
+   "en": "Rozi holds the string, Lina runs, and the kite climbs on the sea breeze until it's a red dot over the river. Ina claps from the porch.",
+   "ref": "talk_elders.POOLS.yasokhi.act",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Rozi memegang benang, Lina berlari, dan layangan naik dibawa angin laut sampai jadi titik merah di atas sungai. Ina bertepuk tangan dari teras."
+  },
+  {
+   "en": "Ama Dodo, from the harbour. Dodo's father, so: Ama Dodo. The tax office has my other name. You'll want fish cheap.",
+   "ref": "talk_elders.POOLS.dodo.greet.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ama Dodo, dari pelabuhan. Ayahnya Dodo, jadi: Ama Dodo. Nama lainku ada di kantor pajak. Kamu pasti mau ikan murah."
+  },
+  {
+   "en": "Farmer. Sit on the jetty. The fish are thinking about it.",
+   "ref": "talk_elders.POOLS.dodo.greet.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Petani. Duduk di dermaga. Ikannya sedang menimbang-nimbang."
+  },
+  {
+   "en": "Ah, the farmer. The fish were biting today. Then Dodo sang.",
+   "ref": "talk_elders.POOLS.dodo.greet.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ah, si petani. Ikannya tadi mau makan umpan. Lalu Dodo bernyanyi."
+  },
+  {
+   "en": "Assalamualaikum, farmer. Mud on your hands. Good. Mud is honest. Like fish.",
+   "ref": "talk_elders.POOLS.dodo.greet.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Assalamualaikum, petani. Tanganmu berlumpur. Bagus. Lumpur itu jujur. Seperti ikan."
+  },
+  {
+   "en": "My friend. Sit, the evening is the best part. Halimah sent smoked fish. Six. I ate one. Five.",
+   "ref": "talk_elders.POOLS.dodo.greet.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sahabatku. Duduk, sore adalah bagian terbaik. Halimah mengirim ikan asap. Enam. Kumakan satu. Lima."
+  },
+  {
+   "en": "Farmer. Good. I need someone to agree with me about the weather. Dodo disagrees with everything now. He's twelve.",
+   "ref": "talk_elders.POOLS.dodo.greet.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Petani. Bagus. Aku butuh orang yang setuju denganku soal cuaca. Dodo sekarang membantah apa saja. Umurnya dua belas."
+  },
+  {
+   "en": "You. Sit. The sea is flat, nothing to say. That's the best kind of day, with the right person.",
+   "ref": "talk_elders.POOLS.dodo.greet.3.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kamu. Duduk. Laut datar, tidak ada yang perlu dibicarakan. Itu hari terbaik, dengan orang yang tepat."
+  },
+  {
+   "en": "There's always a seat for you on the Harapan Baru. Not the front. That's Dodo's. But a seat.",
+   "ref": "talk_elders.POOLS.dodo.greet.3.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Selalu ada tempat duduk untukmu di Harapan Baru. Bukan yang depan. Itu punya Dodo. Tapi ada tempat."
+  },
+  {
+   "en": "The sea decides. I just show up early so it can't say I wasn't there.",
+   "ref": "talk_elders.POOLS.dodo.chat.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Laut yang memutuskan. Aku hanya datang pagi-pagi supaya ia tidak bisa bilang aku tidak hadir."
+  },
+  {
+   "en": "Don't say 'seafood'. It's fish. Octopus. Crab. Nobody calls your kangkung 'landfood'.",
+   "ref": "talk_elders.POOLS.dodo.chat.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Jangan bilang 'hasil laut'. Itu ikan. Gurita. Kepiting. Tidak ada yang menyebut kangkungmu 'hasil darat'."
+  },
+  {
+   "en": "My boat is older than me in spirit. We don't discuss it.",
+   "ref": "talk_elders.POOLS.dodo.chat.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Perahuku lebih tua dariku dalam jiwa. Kami tidak membahasnya."
+  },
+  {
+   "en": "Halimah smokes fish behind the house and sells it next to Ina Mawar. Two loud women. One quiet fish.",
+   "ref": "talk_elders.POOLS.dodo.chat.3",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Halimah mengasap ikan di belakang rumah dan menjualnya di sebelah Ina Mawar. Dua perempuan ribut. Satu ikan pendiam."
+  },
+  {
+   "en": "Pak Imam prays before a trip, then blames the weather anyway. I blame the weather first. Saves time.",
+   "ref": "talk_elders.POOLS.dodo.chat.4",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pak Imam berdoa sebelum melaut, lalu tetap menyalahkan cuaca. Aku menyalahkan cuaca duluan. Hemat waktu."
+  },
+  {
+   "en": "Pak Darto says bees are smarter than fish. I say bees never fed a harbour. He brings honey to prove it. I eat it. Still wrong.",
+   "ref": "talk_elders.POOLS.dodo.chat.5",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pak Darto bilang lebah lebih pintar dari ikan. Kubilang lebah tidak pernah memberi makan satu pelabuhan. Dia bawa madu untuk membuktikannya. Kumakan. Tetap salah."
+  },
+  {
+   "en": "Talewu bay is calm, but past the point it's open ocean. Respect it. It won't respect you back.",
+   "ref": "talk_elders.POOLS.dodo.chat.6",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Teluk Talewu tenang, tapi lewat tanjung itu sudah samudra lepas. Hormati dia. Dia tidak akan balas menghormatimu."
+  },
+  {
+   "en": "Pak Halawa's father skippered the boat my father crewed. Now Halawa drives a bus. The sea let him go. Lucky man. Or not.",
+   "ref": "talk_elders.POOLS.dodo.chat.7",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ayah Pak Halawa jadi nakhoda perahu tempat ayahku jadi awak. Sekarang Halawa menyetir bus. Laut melepaskannya. Orang beruntung. Atau tidak."
+  },
+  {
+   "en": "Dodo worships Yuni's brother Dani. Dani crews the Sibolga run with an anchor drawn on his arm. In pen. I worship pens that wash off.",
+   "ref": "talk_elders.POOLS.dodo.chat.8",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dodo memuja Dani, saudara laki-laki Yuni. Dani jadi awak rute Sibolga dengan gambar jangkar di lengannya. Pakai pulpen. Aku memuja pulpen yang bisa dicuci."
+  },
+  {
+   "en": "The old story says the island called 'Olayo! Here!' to two lost fishermen. My version: a very loud goat. Faogöli won't let me tell it.",
+   "ref": "talk_elders.POOLS.dodo.chat.9",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Cerita lama bilang pulau ini memanggil 'Olayo! Di sini!' kepada dua nelayan yang tersesat. Versiku: seekor kambing yang sangat berisik. Faogöli tidak mengizinkanku menceritakannya."
+  },
+  {
+   "en": "Octopus goes on ice to Gawalo, then the ferry to Sibolga. The octopus travels more than I do. It's earned it.",
+   "ref": "talk_elders.POOLS.dodo.chat.10",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Gurita dibawa dengan es ke Gawalo, lalu naik feri ke Sibolga. Guritanya lebih banyak bepergian daripada aku. Ia pantas mendapatkannya."
+  },
+  {
+   "en": "Dodo's real name is Muhammad Ridho. As a baby he couldn't say Ridho. He said Dodo. Now the whole coast can't say it either.",
+   "ref": "talk_elders.POOLS.dodo.chat.11",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nama asli Dodo itu Muhammad Ridho. Waktu bayi dia tidak bisa bilang Ridho. Dia bilang Dodo. Sekarang satu pesisir juga tidak bisa bilang Ridho."
+  },
+  {
+   "en": "Rain. The fish don't mind. Halimah minds, for the smoking racks. So I mind.",
+   "ref": "talk_elders.POOLS.dodo.lines.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hujan. Ikan tidak keberatan. Halimah keberatan, karena rak pengasapannya. Jadi aku keberatan."
+  },
+  {
+   "en": "Storm. The sea decided no. Boats tied, nets in, Dodo sulking. Everything in its place.",
+   "ref": "talk_elders.POOLS.dodo.lines.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Badai. Laut bilang tidak. Perahu ditambat, jala masuk, Dodo merajuk. Semua di tempatnya."
+  },
+  {
+   "en": "Flat sea, clear sky. Alhamdulillah. No fish today, it's you, not the weather. I'll still blame the weather.",
+   "ref": "talk_elders.POOLS.dodo.lines.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Laut datar, langit cerah. Alhamdulillah. Hari ini tidak dapat ikan, itu salahmu, bukan cuaca. Aku tetap akan menyalahkan cuaca."
+  },
+  {
+   "en": "Hot. The fish go deep. I'd go deep too, if I could swim more than... if I wanted to.",
+   "ref": "talk_elders.POOLS.dodo.lines.3.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Panas. Ikannya turun ke dalam. Aku juga mau turun ke dalam, kalau aku bisa berenang lebih dari... kalau aku mau."
+  },
+  {
+   "en": "Can't sleep before a trip either? Lie still and listen. If the palms are quiet, we go. Tonight they're quiet. Come.",
+   "ref": "talk_elders.POOLS.dodo.lines.4.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tidak bisa tidur sebelum melaut juga? Berbaring diam dan dengarkan. Kalau pohon kelapa tenang, kita berangkat. Malam ini tenang. Ayo."
+  },
+  {
+   "en": "Dry season. Calm mornings, long days, octopus. My hands smell of it until the rains. Halimah sleeps facing the wall.",
+   "ref": "talk_elders.POOLS.dodo.lines.5.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Musim kemarau. Pagi tenang, hari panjang, gurita. Tanganku bau gurita sampai musim hujan. Halimah tidur menghadap tembok."
+  },
+  {
+   "en": "Kemarau. The river mouth goes shallow and the catfish crowd in. Don't tell anyone. Except you.",
+   "ref": "talk_elders.POOLS.dodo.lines.6.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kemarau. Muara sungai jadi dangkal dan ikan lele berkumpul di sana. Jangan bilang siapa-siapa. Kecuali kamu."
+  },
+  {
+   "en": "Pancaroba. The wind can't decide. Neither can the fish. Neither can I. We wait together.",
+   "ref": "talk_elders.POOLS.dodo.lines.7.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pancaroba. Angin tidak bisa memutuskan. Ikan juga tidak. Aku juga tidak. Kami menunggu bersama."
+  },
+  {
+   "en": "South-west swell coming. Soon it's home, nets, and arguing with the radio. The radio wins. It has a louder voice.",
+   "ref": "talk_elders.POOLS.dodo.lines.8.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Gelombang barat daya mau datang. Sebentar lagi di rumah saja, membetulkan jala, dan berdebat dengan radio. Radionya menang. Suaranya lebih keras."
+  },
+  {
+   "en": "Wet season. Half the days on the water, half on the harbour wall mending nets with Pak Imam. He talks, I knot.",
+   "ref": "talk_elders.POOLS.dodo.lines.9.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Musim hujan. Separuh hari di laut, separuh di tembok pelabuhan menambal jala bersama Pak Imam. Dia bicara, aku menyimpul."
+  },
+  {
+   "en": "Swell from the south-west. The sea said no. Halimah said good, fix the roof. The sea is easier to argue with.",
+   "ref": "talk_elders.POOLS.dodo.lines.10.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Gelombang dari barat daya. Laut bilang tidak. Halimah bilang bagus, perbaiki atap. Laut lebih gampang diajak berdebat."
+  },
+  {
+   "en": "Rains ending. Boats getting washed for Pekan Talewu. Dodo has painted our name three times. It's getting thicker.",
+   "ref": "talk_elders.POOLS.dodo.lines.11.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hujan hampir usai. Perahu-perahu dicuci untuk Pekan Talewu. Dodo sudah tiga kali mengecat nama kami. Hurufnya makin tebal."
+  },
+  {
+   "en": "End of the rains. The turtles come back to the beach soon. They don't need a ticket. Remember that.",
+   "ref": "talk_elders.POOLS.dodo.lines.12.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Akhir musim hujan. Sebentar lagi penyu kembali ke pantai. Mereka tidak butuh tiket. Ingat itu."
+  },
+  {
+   "en": "Hari Sowaya. Your market day, not mine. But Halimah sells smoked fish to the full baskets. Everybody eats fish on a farmer's day.",
+   "ref": "talk_elders.POOLS.dodo.lines.13.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hari Sowaya. Hari pasarmu, bukan hariku. Tapi Halimah menjual ikan asap ke keranjang-keranjang yang penuh. Semua orang makan ikan di hari petani."
+  },
+  {
+   "en": "Hari Ulayang. Dodo flew a kite off the boat once. Caught a gull. Let it go. The gull wasn't grateful.",
+   "ref": "talk_elders.POOLS.dodo.lines.14.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hari Ulayang. Dodo pernah menerbangkan layangan dari perahu. Dapat burung camar. Dilepas lagi. Camarnya tidak berterima kasih."
+  },
+  {
+   "en": "Hari Sowuli. I bring a coconut seedling every year. Fishermen plant coconuts. They float home if they have to.",
+   "ref": "talk_elders.POOLS.dodo.lines.15.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hari Sowuli. Setiap tahun aku membawa bibit kelapa. Nelayan menanam kelapa. Kalau perlu, kelapa bisa mengapung pulang."
+  },
+  {
+   "en": "Pekan Talewu. Our day. Boats shining, jetty full, and Ina Mawar selling my fish for more than I do. Next to my wife.",
+   "ref": "talk_elders.POOLS.dodo.lines.16.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pekan Talewu. Hari kami. Perahu mengilap, dermaga penuh, dan Ina Mawar menjual ikanku lebih mahal daripada aku. Di sebelah istriku."
+  },
+  {
+   "en": "This year they read the Odulö names on the jetty. One of them is Muhammad Ridho. My son. I'm fine. It's the diesel.",
+   "ref": "talk_elders.POOLS.dodo.lines.17.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tahun ini mereka membacakan nama-nama Odulö di dermaga. Salah satunya Muhammad Ridho. Anakku. Aku tidak apa-apa. Ini karena solar."
+  },
+  {
+   "en": "Malam Sinaru. Dodo wants to float his lamp from the boat. I said from the jetty. He heard 'boat'.",
+   "ref": "talk_elders.POOLS.dodo.lines.18.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Malam Sinaru. Dodo mau menghanyutkan pelitanya dari perahu. Kubilang dari dermaga. Yang dia dengar 'perahu'."
+  },
+  {
+   "en": "Night. I sleep early. The sea gets up at four, and it doesn't wait for anybody.",
+   "ref": "talk_elders.POOLS.dodo.lines.19.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Malam. Aku tidur cepat. Laut bangun jam empat, dan ia tidak menunggu siapa pun."
+  },
+  {
+   "en": "The lighthouse blinks, the boats knock together, Halimah snores. Talewu's lullaby. Don't tell her I said snores.",
+   "ref": "talk_elders.POOLS.dodo.lines.20.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mercusuar berkedip, perahu-perahu saling beradu, Halimah mendengkur. Nina bobo Talewu. Jangan bilang padanya aku bilang mendengkur."
+  },
+  {
+   "en": "Morning. Already back. Three octopus, one argument with Pak Imam. Alhamdulillah for both.",
+   "ref": "talk_elders.POOLS.dodo.lines.21.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pagi. Sudah pulang. Tiga gurita, satu debat dengan Pak Imam. Alhamdulillah untuk keduanya."
+  },
+  {
+   "en": "The engine purrs now. Your grandfather rebuilt it once on his kitchen floor. Your grandmother stepped over pistons for a month.",
+   "ref": "talk_elders.POOLS.dodo.lines.22.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mesinnya sekarang mendengkur halus. Kakekmu pernah membongkar dan merakitnya lagi di lantai dapur. Nenekmu melangkahi piston selama sebulan."
+  },
+  {
+   "en": "Halimah asked how the farmer fixed in an hour what coughed for a year. I said: the sea decides. She didn't accept that.",
+   "ref": "talk_elders.POOLS.dodo.lines.23.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Halimah bertanya bagaimana si petani memperbaiki dalam sejam apa yang terbatuk-batuk setahun. Kubilang: laut yang memutuskan. Dia tidak terima."
+  },
+  {
+   "en": "Past the reef, and he didn't need me. Not once. A father should be happy. I am. Leave me alone a minute.",
+   "ref": "talk_elders.POOLS.dodo.lines.24.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Melewati karang, dan dia tidak butuh aku. Sekali pun tidak. Seorang ayah harusnya senang. Aku senang. Tinggalkan aku sebentar."
+  },
+  {
+   "en": "You needed a bucket out there. Twice. Dodo told the whole harbour. They call you 'the bucket' now. With respect.",
+   "ref": "talk_elders.POOLS.dodo.lines.25.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kamu butuh ember di luar sana. Dua kali. Dodo cerita ke seluruh pelabuhan. Sekarang mereka memanggilmu 'si ember'. Dengan hormat."
+  },
+  {
+   "en": "Dodo's first catch as captain. The first fish went up the street uncleaned, to the oldest man who can't fish. Odulö. Proper.",
+   "ref": "talk_elders.POOLS.dodo.lines.26.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tangkapan pertama Dodo sebagai nakhoda. Ikan pertama dibawa ke atas jalan tanpa dibersihkan, untuk lelaki tertua yang sudah tidak bisa melaut. Odulö. Sebagaimana mestinya."
+  },
+  {
+   "en": "Six of his fish are in your pond. He visits them. He says hello to them. Twelve years old. Hello, to fish.",
+   "ref": "talk_elders.POOLS.dodo.lines.27.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Enam ikannya ada di kolammu. Dia menjenguk mereka. Dia menyapa mereka. Umur dua belas tahun. Menyapa ikan."
+  },
+  {
+   "en": "The sun runs your pump now, I hear. On the water the sun just runs me into the ground. Good for you.",
+   "ref": "talk_elders.POOLS.dodo.lines.28.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kudengar sekarang matahari yang menjalankan pompamu. Di laut, matahari cuma menjalankan aku sampai habis tenaga. Bagus untukmu."
+  },
+  {
+   "en": "Fifty thousand at your gate, and you said no. The harbour heard by dark. The harbour approves. Quietly.",
+   "ref": "talk_elders.POOLS.dodo.lines.29.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lima puluh ribu di gerbangmu, dan kamu bilang tidak. Sebelum gelap seluruh pelabuhan sudah dengar. Pelabuhan setuju. Diam-diam."
+  },
+  {
+   "en": "Your grandmother asked Halimah after the engine. She remembers the pistons. Forty-eight, she says. There are four.",
+   "ref": "talk_elders.POOLS.dodo.lines.30.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nenekmu bertanya pada Halimah soal mesin itu. Dia ingat pistonnya. Empat puluh delapan, katanya. Padahal ada empat."
+  },
+  {
+   "en": "Storm night, and your farm didn't need you. Like Dodo past the reef. Hard thing to watch. Good thing to have.",
+   "ref": "talk_elders.POOLS.dodo.lines.31.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Malam badai, dan kebunmu tidak butuh kamu. Seperti Dodo melewati karang. Berat untuk ditonton. Bagus untuk dimiliki."
+  },
+  {
+   "en": "Three keepers, promised out loud. On the water we'd say: crew. Pick crew like that and you can sleep.",
+   "ref": "talk_elders.POOLS.dodo.lines.32.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tiga penjaga, janji diucapkan dengan lantang. Di laut kami bilang: awak. Pilih awak seperti itu dan kamu bisa tidur."
+  },
+  {
+   "en": "Twenty-five years on the water. I can swim four strokes. Five if a shark is watching. Halimah knows. Now you. And the shark.",
+   "ref": "talk_elders.POOLS.dodo.lines.33.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dua puluh lima tahun di laut. Aku bisa berenang empat kayuhan. Lima kalau ada hiu yang menonton. Halimah tahu. Sekarang kamu. Dan hiunya."
+  },
+  {
+   "en": "Your grandfather prayed beside me at Jumat, third row. I keep his place empty. Pak Imam lets me. Some Fridays, you could sit there.",
+   "ref": "talk_elders.POOLS.dodo.lines.34.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kakekmu salat di sampingku waktu Jumat, baris ketiga. Tempatnya kubiarkan kosong. Pak Imam mengizinkan. Sesekali hari Jumat, kamu bisa duduk di situ."
+  },
+  {
+   "en": "Jakarta has you, the farm runs itself, and I have your fish. Every Friday, the first one, like with him. It waits in the ice.",
+   "ref": "talk_elders.POOLS.dodo.lines.35.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Jakarta memilikimu, kebun jalan sendiri, dan aku punya ikanmu. Setiap Jumat, ikan pertama, seperti untuk dia dulu. Menunggu di dalam es."
+  },
+  {
+   "en": "Wore the vest today. Dodo wore two. Halimah laughed so hard she dropped the smoked fish. Orange is still terrible.",
+   "ref": "talk_elders.POOLS.dodo.lines.36.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hari ini pakai rompinya. Dodo pakai dua. Halimah tertawa sampai menjatuhkan ikan asapnya. Oranye tetap jelek."
+  },
+  {
+   "en": "Calm water today. Perfect for... fishing. Stop looking at me like that, you and your questions.",
+   "ref": "talk_elders.POOLS.dodo.lines.37.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Airnya tenang hari ini. Pas untuk... memancing. Jangan menatapku begitu, kamu dan pertanyaan-pertanyaanmu."
+  },
+  {
+   "en": "I asked Dodo what he'd rather carry. He said the net. Then Aisyah. Then the net again. A good order.",
+   "ref": "talk_elders.POOLS.dodo.lines.38.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kutanya Dodo apa yang lebih ingin dia pikul. Dia bilang jala. Lalu Aisyah. Lalu jala lagi. Urutan yang baik."
+  },
+  {
+   "en": "I asked the harbour, like you said. Forty men, one argument, Pak Imam's tea. Nobody agrees yet. Everybody came.",
+   "ref": "talk_elders.POOLS.dodo.lines.39.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Aku bertanya pada pelabuhan, seperti katamu. Empat puluh orang, satu debat, teh Pak Imam. Belum ada yang sepakat. Semua datang."
+  },
+  {
+   "en": "Told Dodo: one season, and he calls every Friday. He's practising the call already. Into a coconut. 'Papa, I'm fine.'",
+   "ref": "talk_elders.POOLS.dodo.lines.40.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kubilang pada Dodo: satu musim, dan dia menelepon setiap Jumat. Dia sudah latihan meneleponnya. Ke sebutir kelapa. 'Papa, aku baik-baik saja.'"
+  },
+  {
+   "en": "My son is teaching the Pendeta to float. I watch from the boat and take notes. For a friend.",
+   "ref": "talk_elders.POOLS.dodo.lines.41.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Anakku mengajari Pendeta mengapung. Aku menonton dari perahu dan mencatat. Untuk seorang teman."
+  },
+  {
+   "en": "I told him I was scared. He hugged me on the jetty, smelling of bait. Everyone saw. I didn't mind. Don't tell them.",
+   "ref": "talk_elders.POOLS.dodo.lines.42.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kubilang padanya aku takut. Dia memelukku di dermaga, bau umpan. Semua orang lihat. Aku tidak keberatan. Jangan bilang mereka."
+  },
+  {
+   "en": "For me? Halimah will say I'm spoiled. I am. Alhamdulillah. Don't stop.",
+   "ref": "talk_elders.POOLS.dodo.love",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Untukku? Halimah akan bilang aku dimanja. Memang. Alhamdulillah. Jangan berhenti."
+  },
+  {
+   "en": "Thank you. In return, one fish story, true and small. Every fish story is small when it's true.",
+   "ref": "talk_elders.POOLS.dodo.like",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Terima kasih. Sebagai balasan, satu cerita ikan, benar dan kecil. Setiap cerita ikan itu kecil kalau benar."
+  },
+  {
+   "en": "Fish. You brought a fisherman fish. That's sand to the beach. ...Halimah will smoke it. Thank you. I think.",
+   "ref": "talk_elders.POOLS.dodo.dislike",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ikan. Kamu membawakan nelayan ikan. Itu seperti membawa garam ke laut. ...Halimah akan mengasapnya. Terima kasih. Kurasa."
+  },
+  {
+   "en": "The sea",
+   "ref": "talk_elders.POOLS.dodo.topics.sea.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Laut"
+  },
+  {
+   "en": "The sea pays, but only on its own days. A fisherman learns patience or goes hungry. I learned both.",
+   "ref": "talk_elders.POOLS.dodo.topics.you.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Laut membayar, tapi hanya di hari-harinya sendiri. Nelayan belajar sabar atau kelaparan. Aku belajar keduanya."
+  },
+  {
+   "en": "Halimah, Dodo, Aisyah, the Harapan Baru. In that order. Don't tell the boat.",
+   "ref": "talk_elders.POOLS.dodo.topics.you.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Halimah, Dodo, Aisyah, Harapan Baru. Dengan urutan itu. Jangan bilang ke perahunya."
+  },
+  {
+   "en": "I want Dodo to finish SMP and be a captain, not crew on another man's boat. His own name on the bow.",
+   "ref": "talk_elders.POOLS.dodo.topics.you.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Aku ingin Dodo lulus SMP dan jadi nakhoda, bukan awak di perahu orang lain. Namanya sendiri di haluan."
+  },
+  {
+   "en": "I threw a fish back yesterday. It looked sad. Pak Imam has told the whole harbour. A fisherman may have feelings, once a year.",
+   "ref": "talk_elders.POOLS.dodo.topics.news.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kemarin aku melepas lagi seekor ikan. Ia kelihatan sedih. Pak Imam sudah cerita ke seluruh pelabuhan. Nelayan boleh punya perasaan, setahun sekali."
+  },
+  {
+   "en": "There's a new yellow sail on the water. Very fancy, very slow. The fish laugh at it. I heard them.",
+   "ref": "talk_elders.POOLS.dodo.topics.news.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ada layar kuning baru di laut. Sangat mewah, sangat lambat. Ikan-ikan menertawakannya. Aku dengar."
+  },
+  {
+   "en": "Pak Darto says honey beats fish. I asked him to fry some honey. He's still thinking about it.",
+   "ref": "talk_elders.POOLS.dodo.topics.news.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pak Darto bilang madu mengalahkan ikan. Kusuruh dia menggoreng madu. Dia masih memikirkannya."
+  },
+  {
+   "en": "My father taught me the swell on the turtle beach. You stand in the water and feel which way it pulls. No book does that.",
+   "ref": "talk_elders.POOLS.dodo.topics.sea.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ayahku mengajariku membaca gelombang di pantai penyu. Kamu berdiri di air dan merasakan ke mana ia menarik. Buku tidak bisa begitu."
+  },
+  {
+   "en": "Every year the turtles come up that beach in the dark. Nobody invites them, nobody sells them tickets. That's how a beach should be.",
+   "ref": "talk_elders.POOLS.dodo.topics.sea.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Setiap tahun penyu naik ke pantai itu dalam gelap. Tidak ada yang mengundang, tidak ada yang menjual tiket. Begitulah seharusnya pantai."
+  },
+  {
+   "en": "The big quake took my father's boat and half the jetty. We built both again. The sea owes us nothing. We owe it attention.",
+   "ref": "talk_elders.POOLS.dodo.topics.sea.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Gempa besar merenggut perahu ayahku dan separuh dermaga. Kami membangun keduanya lagi. Laut tidak berutang apa pun pada kami. Kami berutang perhatian padanya."
+  },
+  {
+   "en": "A boat from Sibolga wants {what} by day {day}. Can you help a fisherman? I'll pay. In money, not fish. Probably.",
+   "ref": "talk_elders.POOLS.dodo.ask",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Perahu dari Sibolga minta {what} paling lambat hari ke-{day}. Bisa bantu seorang nelayan? Aku bayar. Pakai uang, bukan ikan. Mungkin."
+  },
+  {
+   "en": "Good. That's one I owe you. On the water we count, so I'll remember. Alhamdulillah.",
+   "ref": "talk_elders.POOLS.dodo.thanks",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bagus. Satu utangku padamu. Di laut kami menghitung, jadi aku akan ingat. Alhamdulillah."
+  },
+  {
+   "en": "You sit on the jetty with Ama Dodo and little Dodo. Two catfish later, Dodo declares himself captain of the jetty, and his father lets him.",
+   "ref": "talk_elders.POOLS.dodo.act",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kamu duduk di dermaga bersama Ama Dodo dan Dodo Kecil. Dua ekor lele kemudian, Dodo menyatakan dirinya nakhoda dermaga, dan ayahnya membiarkannya."
+  }
+ ]
+}

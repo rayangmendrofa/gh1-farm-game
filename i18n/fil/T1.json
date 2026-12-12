@@ -1,0 +1,3176 @@
+{
+ "_meta": {
+  "chunk": "T1",
+  "lang": "fil",
+  "source_rev": "1c03b37"
+ },
+ "entries": [
+  {
+   "en": "Eh, the computer-greenhouse child. I'm Bu Sari, red rice past the road. Sit, the shade's free.",
+   "ref": "talk_neighbours.POOLS.sari.greet.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Eh, ang batang may computer na greenhouse. Ako si Bu Sari, red rice sa lampas ng kalsada. Upo ka, libre ang lilim."
+  },
+  {
+   "en": "You're Alidar's grandchild. Same walk. I'm Sari: the paddy east of the road is mine, and the ducks.",
+   "ref": "talk_neighbours.POOLS.sari.greet.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Apo ka ni Alidar. Pareho kayo maglakad. Ako si Sari: akin ang palayan sa silangan ng kalsada, pati ang mga pato."
+  },
+  {
+   "en": "Eh, there you are. Did you eat? Don't lie, I can tell.",
+   "ref": "talk_neighbours.POOLS.sari.greet.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Eh, nandiyan ka na. Kumain ka na ba? Huwag kang magsinungaling, halata ko."
+  },
+  {
+   "en": "Back again? Good. The ducks have been asking. Well. Quacking.",
+   "ref": "talk_neighbours.POOLS.sari.greet.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bumalik ka? Mabuti. Hinahanap ka ng mga pato. Well. Kumakwak sila."
+  },
+  {
+   "en": "My favourite neighbour who isn't a duck. Sit, I brought coffee and advice.",
+   "ref": "talk_neighbours.POOLS.sari.greet.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang paborito kong kapitbahay na hindi pato. Upo, may dala akong kape at payo."
+  },
+  {
+   "en": "Eh, eh, eh, your collar. Come here. There. Sensible.",
+   "ref": "talk_neighbours.POOLS.sari.greet.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Eh, eh, eh, ang kuwelyo mo. Halika rito. Ayan. Matino."
+  },
+  {
+   "en": "Nak! I kept you the good spot in the pondok. I had to move a duck.",
+   "ref": "talk_neighbours.POOLS.sari.greet.3.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nak! Itinabi ko sa'yo ang magandang puwesto sa pondok. Kinailangan kong paalisin ang isang pato."
+  },
+  {
+   "en": "Ya'ahowu, nak. Some days you're the only good news on this road.",
+   "ref": "talk_neighbours.POOLS.sari.greet.3.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ya'ahowu, nak. May mga araw na ikaw lang ang magandang balita sa kalsadang ito."
+  },
+  {
+   "en": "My husband says... said. Said. A paddy is a bank that pays in mud.",
+   "ref": "talk_neighbours.POOLS.sari.chat.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sabi ng asawa ko... sabi niya noon. Noon. Ang palayan ay bangkong putik ang ibinabayad."
+  },
+  {
+   "en": "Pak Darto says his bees are honest. They took my sugar and didn't leave a note.",
+   "ref": "talk_neighbours.POOLS.sari.chat.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sabi ni Pak Darto, tapat daw ang mga bubuyog niya. Kinuha nila ang asukal ko at walang iniwang sulat."
+  },
+  {
+   "en": "Ina Mawar says my ducks are fat. Ina Mawar should have a look at Ina Mawar's chickens.",
+   "ref": "talk_neighbours.POOLS.sari.chat.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sabi ni Ina Mawar, mataba raw ang mga pato ko. Tingnan muna ni Ina Mawar ang mga manok ni Ina Mawar."
+  },
+  {
+   "en": "Crooked on purpose is engineering. Crooked by accident is Jakarta. Which are your rows?",
+   "ref": "talk_neighbours.POOLS.sari.chat.3",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang baluktot na sinadya ay engineering. Ang baluktot na aksidente ay Jakarta. Alin ang mga hanay mo?"
+  },
+  {
+   "en": "Pendeta Lase asked me to sing quieter. I asked him to preach shorter. We're both still waiting.",
+   "ref": "talk_neighbours.POOLS.sari.chat.4",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pinakiusapan ako ni Pendeta Lase na kumanta nang mas mahina. Pinakiusapan ko siyang magsermon nang mas maikli. Pareho pa kaming naghihintay."
+  },
+  {
+   "en": "Ina Yasokhi is the only one who still says Pak Sarumaha's name out loud. I go there to hear it.",
+   "ref": "talk_neighbours.POOLS.sari.chat.5",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Si Ina Yasokhi na lang ang bumabanggit pa nang malakas sa pangalan ni Pak Sarumaha. Pumupunta ako roon para marinig iyon."
+  },
+  {
+   "en": "Water in by six. After six the sun drinks it before the rice does.",
+   "ref": "talk_neighbours.POOLS.sari.chat.6",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Patubig bago mag-alas-sais. Pagkalampas ng alas-sais, iinumin na ng araw bago pa ng palay."
+  },
+  {
+   "en": "Wati phones from Pekanbaru every Sunday. Yos phones when his motorbike's broken. I know which one loves engines.",
+   "ref": "talk_neighbours.POOLS.sari.chat.7",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tumatawag si Wati mula Pekanbaru tuwing Linggo. Si Yos, kapag sira ang motor niya. Alam ko kung sino ang mahal ang makina."
+  },
+  {
+   "en": "Sit in the pondok a minute. The weeds will still be here. Weeds are loyal.",
+   "ref": "talk_neighbours.POOLS.sari.chat.8",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Umupo ka muna sa pondok. Nandito pa rin ang mga damo mamaya. Tapat ang mga damo."
+  },
+  {
+   "en": "Your grandfather took the chain off his own bicycle for our pump. I still have the bicycle. It goes nowhere, proudly.",
+   "ref": "talk_neighbours.POOLS.sari.chat.9",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tinanggal ng lolo mo ang kadena ng sarili niyang bisikleta para sa bomba namin. Nasa akin pa ang bisikleta. Walang pinupuntahan, pero proud."
+  },
+  {
+   "en": "Ducks walking in a line is the most sensible thing in this village. Second is me.",
+   "ref": "talk_neighbours.POOLS.sari.chat.10",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang mga patong naglalakad nang nakahanay ang pinakamatinong bagay sa baryong ito. Pangalawa ako."
+  },
+  {
+   "en": "Pak Jeremi backed Si Gajah into my ditch. He called it 'a segment'. I called it eighty coins.",
+   "ref": "talk_neighbours.POOLS.sari.chat.11",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Inatras ni Pak Jeremi ang Si Gajah sa kanal ko. 'Isang segment' daw. Sabi ko, otsenta coins."
+  },
+  {
+   "en": "Rain on the zinc. My mother said it's the sky counting seedlings.",
+   "ref": "talk_neighbours.POOLS.sari.lines.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ulan sa yero. Sabi ng nanay ko, binibilang daw ng langit ang mga punla."
+  },
+  {
+   "en": "Storm coming in sideways. The ducks are in my kitchen. Don't tell Pendeta Lase.",
+   "ref": "talk_neighbours.POOLS.sari.lines.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pahalang ang dating ng bagyo. Nasa kusina ko ang mga pato. Huwag mong sasabihin kay Pendeta Lase."
+  },
+  {
+   "en": "Clear sky. The six o'clock red will be good tonight. Come and look, it's free.",
+   "ref": "talk_neighbours.POOLS.sari.lines.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Maaliwalas. Maganda ang pula ng alas-sais mamaya. Halika, manood ka, libre."
+  },
+  {
+   "en": "Heat like this, you rest at noon. In the pondok. That's not a suggestion, nak.",
+   "ref": "talk_neighbours.POOLS.sari.lines.3.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ganitong init, nagpapahinga ka sa tanghali. Sa pondok. Hindi 'yan mungkahi, nak."
+  },
+  {
+   "en": "Rain days he mended sacks under the lumbung and sang off-key. I sing his part now. Also off-key.",
+   "ref": "talk_neighbours.POOLS.sari.lines.4.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kapag umuulan, nananahi siya ng sako sa ilalim ng lumbung at kumakantang sintunado. Ako na ang kumakanta ng parte niya. Sintunado rin."
+  },
+  {
+   "en": "Kemarau. The paddy cracks like an old heel. Water at six, complain at seven.",
+   "ref": "talk_neighbours.POOLS.sari.lines.5.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kemarau. Nagbibitak ang palayan na parang lumang sakong. Patubig nang alas-sais, reklamo nang alas-siyete."
+  },
+  {
+   "en": "Dry season. The ducks walk slower. So do I. Sensible creatures, ducks.",
+   "ref": "talk_neighbours.POOLS.sari.lines.6.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tag-init. Bumabagal maglakad ang mga pato. Ako rin. Matitinong nilalang, ang mga pato."
+  },
+  {
+   "en": "Pancaroba. Clouds every afternoon, rain maybe. The sky is thinking about it, like you.",
+   "ref": "talk_neighbours.POOLS.sari.lines.7.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pancaroba. Ulap tuwing hapon, baka umulan. Pinag-iisipan pa ng langit, gaya mo."
+  },
+  {
+   "en": "Rains are coming. Dig your drains out now. A sour bed in the wet is a whole season gone.",
+   "ref": "talk_neighbours.POOLS.sari.lines.8.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Paparating ang ulan. Hukayin mo na ang mga kanal mo. Ang maasim na taniman sa tag-ulan ay isang buong season na nawala."
+  },
+  {
+   "en": "Wet season. The paddy is a mirror. I see the sky in it, and my own old face. I prefer the sky.",
+   "ref": "talk_neighbours.POOLS.sari.lines.9.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tag-ulan. Salamin ang palayan. Nakikita ko roon ang langit, at ang luma kong mukha. Mas gusto ko ang langit."
+  },
+  {
+   "en": "Planting weather. My back knows before the calendar does. My back is never wrong.",
+   "ref": "talk_neighbours.POOLS.sari.lines.10.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Panahon ng tanim. Alam na ng likod ko bago pa ng kalendaryo. Hindi nagkakamali ang likod ko."
+  },
+  {
+   "en": "Rains ending. The rice goes gold if you leave it alone. Leaving it alone is the hard part.",
+   "ref": "talk_neighbours.POOLS.sari.lines.11.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Humuhupa ang ulan. Gumiginto ang palay kung pababayaan mo. Ang pagpapabaya ang mahirap."
+  },
+  {
+   "en": "Pancaroba again. The wind turns round and the ducks get ideas.",
+   "ref": "talk_neighbours.POOLS.sari.lines.12.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pancaroba ulit. Umiikot ang hangin at nag-iisip ng kalokohan ang mga pato."
+  },
+  {
+   "en": "Hari Sowaya. Everyone brings a pumpkin to the pasar. I bring red rice. Pumpkins don't win.",
+   "ref": "talk_neighbours.POOLS.sari.lines.13.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hari Sowaya. Lahat may dalang kalabasa sa pasar. Ako, red rice. Hindi nananalo ang kalabasa."
+  },
+  {
+   "en": "Hari Ulayang. Yos carried his stone up the Löwatö at seventeen. Complained the whole way. Kept the promise.",
+   "ref": "talk_neighbours.POOLS.sari.lines.14.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hari Ulayang. Binuhat ni Yos ang bato niya paakyat ng Löwatö noong disisiyete siya. Nagreklamo buong daan. Tinupad ang pangako."
+  },
+  {
+   "en": "Hari Sowuli. Shoes off, sleeves up, and sing, even if you sing like Pak Jeremi.",
+   "ref": "talk_neighbours.POOLS.sari.lines.15.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hari Sowuli. Hubad-sapatos, tupi-manggas, at kumanta, kahit kumanta ka pang parang si Pak Jeremi."
+  },
+  {
+   "en": "We planted a mango for Pak Sarumaha in the Sowuli rows. It fruits now. Strangers eat it. He'd like that.",
+   "ref": "talk_neighbours.POOLS.sari.lines.16.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nagtanim kami ng mangga para kay Pak Sarumaha sa mga hanay ng Sowuli. Namumunga na. Mga estranghero ang kumakain. Matutuwa siya."
+  },
+  {
+   "en": "Pekan Talewu. I sell duck eggs on the jetty. The fishermen's wives haggle like it's war. I win.",
+   "ref": "talk_neighbours.POOLS.sari.lines.17.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pekan Talewu. Nagbebenta ako ng itlog ng pato sa pantalan. Tumawad ang mga asawa ng mangingisda na parang giyera. Panalo ako."
+  },
+  {
+   "en": "Malam Sinaru. Two lamps on my porch: Wati in Pekanbaru, Yos in Gawalo. Yos says Gawalo's close. Still a lamp.",
+   "ref": "talk_neighbours.POOLS.sari.lines.18.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Malam Sinaru. Dalawang lampara sa balkonahe ko: si Wati sa Pekanbaru, si Yos sa Gawalo. Malapit lang daw ang Gawalo sabi ni Yos. Lampara pa rin."
+  },
+  {
+   "en": "Still up? The radio's playing old songs. My husband said all the good ones are about rain.",
+   "ref": "talk_neighbours.POOLS.sari.lines.19.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Gising ka pa? Mga lumang kanta ang tugtog sa radyo. Sabi ng asawa ko, tungkol sa ulan ang lahat ng magaganda."
+  },
+  {
+   "en": "Porch, radio, a phone that doesn't ring. Sit a minute. It rings less when there's company.",
+   "ref": "talk_neighbours.POOLS.sari.lines.20.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Balkonahe, radyo, teleponong hindi tumutunog. Upo ka muna. Hindi gaanong tumutunog kapag may kasama."
+  },
+  {
+   "en": "Up at five, water in by six, gossip by seven. Walk with me, the gossip's better early.",
+   "ref": "talk_neighbours.POOLS.sari.lines.21.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Gising nang alas-singko, patubig nang alas-sais, tsismis nang alas-siyete. Sabay tayo maglakad, mas masarap ang tsismis kapag maaga."
+  },
+  {
+   "en": "The tin's on the shelf beside his hat. The mice look at it and weep.",
+   "ref": "talk_neighbours.POOLS.sari.lines.22.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nasa estante ang lata, katabi ng sombrero niya. Tinitingnan ito ng mga daga at umiiyak."
+  },
+  {
+   "en": "I counted the red rice again last night. Still all there. Old women count things.",
+   "ref": "talk_neighbours.POOLS.sari.lines.23.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Binilang ko ulit ang red rice kagabi. Kumpleto pa. Nagbibilang ng mga bagay ang matatandang babae."
+  },
+  {
+   "en": "Seed bed's drinking. Your drippers and his crooked ditch, working together. Like a marriage.",
+   "ref": "talk_neighbours.POOLS.sari.lines.24.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Umiinom ang punlaan. Ang mga dripper mo at ang baluktot niyang kanal, nagtutulungan. Parang mag-asawa."
+  },
+  {
+   "en": "Bu Guru Ernita stopped at the ditch and said 'that's a southern ditch'. She knew. I nearly hugged her.",
+   "ref": "talk_neighbours.POOLS.sari.lines.25.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Huminto si Bu Guru Ernita sa kanal at nagsabing 'kanal 'yan ng taga-timog'. Alam niya. Muntik ko na siyang yakapin."
+  },
+  {
+   "en": "Half the red rice is yours now. Don't you dare lose it in Jakarta.",
+   "ref": "talk_neighbours.POOLS.sari.lines.26.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kalahati ng red rice ay sa'yo na. Huwag na huwag mong iwawala sa Jakarta."
+  },
+  {
+   "en": "Rice under glass. My mother would call it witchcraft. I call it sensible. Same thing, really.",
+   "ref": "talk_neighbours.POOLS.sari.lines.27.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Palay sa ilalim ng salamin. Kulam ang tawag diyan ng nanay ko. Matino ang tawag ko. Pareho lang, actually."
+  },
+  {
+   "en": "Yuni says your greenhouse waters by the sun now. My husband did that too. He called it 'looking up'.",
+   "ref": "talk_neighbours.POOLS.sari.lines.28.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sabi ni Yuni, sa araw na nakabatay ang patubig ng greenhouse mo. Ginawa rin 'yan ng asawa ko. 'Pagtingala' ang tawag niya."
+  },
+  {
+   "en": "Pak Budi gave you his card too? I keep mine in the rice tin. Never mind why.",
+   "ref": "talk_neighbours.POOLS.sari.lines.29.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Binigyan ka rin ni Pak Budi ng card niya? Nasa lata ng bigas ang akin. Huwag mo nang itanong kung bakit."
+  },
+  {
+   "en": "I told your Nenek you bring me eggs. She told the whole terminal. I forgot to say I bring YOU advice.",
+   "ref": "talk_neighbours.POOLS.sari.lines.30.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sinabi ko kay Nenek mo na dinadalhan mo ako ng itlog. Ikinuwento niya sa buong terminal. Nakalimutan kong sabihing AKO ang nagdadala sa'yo ng payo."
+  },
+  {
+   "en": "A robot picking at dawn, on its own? My husband would have given it a name and a hat.",
+   "ref": "talk_neighbours.POOLS.sari.lines.31.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Robot na namimitas sa madaling-araw, mag-isa? Bibigyan sana iyon ng asawa ko ng pangalan at sombrero."
+  },
+  {
+   "en": "So Yuni, little Ita and Pak Halawa keep your farm. Nobody asked me. Good, I'm busy. ...Ask me anyway.",
+   "ref": "talk_neighbours.POOLS.sari.lines.32.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kaya sina Yuni, ang batang si Ita at Pak Halawa ang mag-aalaga ng bukid mo. Walang nagtanong sa akin. Mabuti, busy ako. ...Tanungin mo pa rin ako."
+  },
+  {
+   "en": "His hat's still on the nail. I tell everyone it's for the sun. You're the first one I've told it isn't.",
+   "ref": "talk_neighbours.POOLS.sari.lines.33.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nakasabit pa rin ang sombrero niya sa pako. Sinasabi ko sa lahat na pang-araw iyon. Ikaw ang una kong sinabihan na hindi."
+  },
+  {
+   "en": "Wati says, 'Mama, you've adopted another one.' I said: sensible. She laughed for a whole minute.",
+   "ref": "talk_neighbours.POOLS.sari.lines.34.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sabi ni Wati, 'Mama, umampon ka na naman.' Sabi ko: matino. Isang buong minuto siyang tumawa."
+  },
+  {
+   "en": "The farm watered itself at six without you. I checked. Sensible. ...I still look for you on the road.",
+   "ref": "talk_neighbours.POOLS.sari.lines.35.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nagpatubig ang bukid nang alas-sais kahit wala ka. Tiningnan ko. Matino. ...Hinahanap pa rin kita sa kalsada."
+  },
+  {
+   "en": "I told you about the noon. I haven't told Wati that much. Rest when the sun's on top. For me.",
+   "ref": "talk_neighbours.POOLS.sari.lines.36.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ikinuwento ko sa'yo ang tungkol sa tanghali. Hindi ko pa nasasabi kay Wati nang ganoon. Magpahinga ka kapag nasa tuktok ang araw. Para sa akin."
+  },
+  {
+   "en": "You rested at noon yesterday. I saw you in the shade. Sensible.",
+   "ref": "talk_neighbours.POOLS.sari.lines.37.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nagpahinga ka sa tanghali kahapon. Nakita kita sa lilim. Matino."
+  },
+  {
+   "en": "A straight ditch somewhere, and him grumbling at it. I think of that when it rains now. It helps.",
+   "ref": "talk_neighbours.POOLS.sari.lines.38.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Isang tuwid na kanal sa kung saan, at siya, nagrereklamo rito. 'Yan ang naiisip ko ngayon kapag umuulan. Nakakatulong."
+  },
+  {
+   "en": "You said you didn't know if he can see us. Everyone else is so sure. You were the only honest one.",
+   "ref": "talk_neighbours.POOLS.sari.lines.39.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sabi mo hindi mo alam kung nakikita niya tayo. Sigurado ang lahat ng iba. Ikaw lang ang tapat."
+  },
+  {
+   "en": "Rain again. If he can see, he's counting my crooked rows. Eh, eh, eh. Let him count.",
+   "ref": "talk_neighbours.POOLS.sari.lines.40.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Umuulan na naman. Kung nakakakita siya, binibilang niya ang mga baluktot kong hanay. Eh, eh, eh. Hayaan mo siyang magbilang."
+  },
+  {
+   "en": "The board of directors met this morning. They voted against Pak Budi. Unanimous. Quack.",
+   "ref": "talk_neighbours.POOLS.sari.lines.41.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nagpulong ang board of directors kaninang umaga. Bumoto sila laban kay Pak Budi. Nagkakaisa. Kwak."
+  },
+  {
+   "en": "Two farmers on this paddy, I told Pak Budi. He wrote it down. I hope he underlined it.",
+   "ref": "talk_neighbours.POOLS.sari.lines.42.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dalawang magsasaka sa palayang ito, sabi ko kay Pak Budi. Isinulat niya. Sana sinalungguhitan niya."
+  },
+  {
+   "en": "'It's your land, Bu.' Nobody says that to a widow. They say what they'd do. Thank you.",
+   "ref": "talk_neighbours.POOLS.sari.lines.43.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "'Lupa n'yo po ito, Bu.' Walang nagsasabi niyan sa isang balo. Sinasabi nila kung ano ang gagawin nila. Salamat."
+  },
+  {
+   "en": "Oh, now that's a real present. The thing I actually cook. You pay attention. Sensible child.",
+   "ref": "talk_neighbours.POOLS.sari.love",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Oh, 'yan ang tunay na regalo. 'Yung talagang niluluto ko. Mapagmasid ka. Matinong bata."
+  },
+  {
+   "en": "For me? You shouldn't have. ...But you did, so give it here before you change your mind.",
+   "ref": "talk_neighbours.POOLS.sari.like",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Para sa akin? Hindi ka na sana nag-abala. ...Pero nag-abala ka, kaya akin na bago ka pa magbago ng isip."
+  },
+  {
+   "en": "City mushroom. Tastes of air-conditioning. The ducks can have it, they've no taste.",
+   "ref": "talk_neighbours.POOLS.sari.dislike",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kabuteng taga-lungsod. Lasang air-con. Sa mga pato na lang, wala naman silang panlasa."
+  },
+  {
+   "en": "About you",
+   "ref": "talk_neighbours.POOLS.sari.topics.you.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tungkol sa inyo",
+   "also": [
+    "talk_neighbours.POOLS.darto.topics.you.0",
+    "talk_neighbours.POOLS.yuni.topics.you.0",
+    "talk_elders.POOLS.faogoli.topics.you.0",
+    "talk_elders.POOLS.yasokhi.topics.you.0",
+    "talk_elders.POOLS.dodo.topics.you.0",
+    "talk_market.POOLS.zebua.topics.you.0",
+    "talk_market.POOLS.hendra.topics.you.0",
+    "talk_market.POOLS.mawar.topics.you.0",
+    "talk_road.POOLS.jeremy.topics.you.0",
+    "talk_road.POOLS.halawa.topics.you.0",
+    "talk_road.POOLS.ndruru.topics.you.0",
+    "talk_faith.POOLS.lase.topics.you.0",
+    "talk_faith.POOLS.zalukhu.topics.you.0",
+    "talk_faith.POOLS.ernita.topics.you.0",
+    "talk_outsiders.POOLS.rina.topics.you.0",
+    "talk_outsiders.POOLS.budi.topics.you.0"
+   ]
+  },
+  {
+   "en": "Village news",
+   "ref": "talk_neighbours.POOLS.sari.topics.news.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Balita sa baryo",
+   "also": [
+    "talk_neighbours.POOLS.darto.topics.news.0",
+    "talk_neighbours.POOLS.yuni.topics.news.0",
+    "talk_elders.POOLS.faogoli.topics.news.0",
+    "talk_elders.POOLS.yasokhi.topics.news.0",
+    "talk_elders.POOLS.dodo.topics.news.0",
+    "talk_market.POOLS.zebua.topics.news.0",
+    "talk_market.POOLS.hendra.topics.news.0",
+    "talk_market.POOLS.mawar.topics.news.0",
+    "talk_road.POOLS.jeremy.topics.news.0",
+    "talk_road.POOLS.halawa.topics.news.0",
+    "talk_road.POOLS.ndruru.topics.news.0",
+    "talk_faith.POOLS.lase.topics.news.0",
+    "talk_faith.POOLS.zalukhu.topics.news.0",
+    "talk_faith.POOLS.ernita.topics.news.0",
+    "talk_outsiders.POOLS.rina.topics.news.0",
+    "talk_outsiders.POOLS.budi.topics.news.0"
+   ]
+  },
+  {
+   "en": "Pak Sarumaha",
+   "ref": "talk_neighbours.POOLS.sari.topics.husband.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pak Sarumaha"
+  },
+  {
+   "en": "Born Sari Harefa, here in Molaö. Married a southerner who dug crooked ditches. Best decision I ever made.",
+   "ref": "talk_neighbours.POOLS.sari.topics.you.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ipinanganak na Sari Harefa, dito sa Molaö. Nagpakasal sa taga-timog na baluktot humukay ng kanal. Pinakamagandang desisyon ko."
+  },
+  {
+   "en": "Up at five, water in by six, gossip at Ina Mawar's by seven. At noon I rest. I don't argue with noon.",
+   "ref": "talk_neighbours.POOLS.sari.topics.you.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Gising nang alas-singko, patubig nang alas-sais, tsismis kina Ina Mawar nang alas-siyete. Sa tanghali, nagpapahinga ako. Hindi ako nakikipagtalo sa tanghali."
+  },
+  {
+   "en": "Wati's a nurse in Pekanbaru, Yos fixes motorbikes in Gawalo. Neither one farms. I'm not bitter. I'm loud.",
+   "ref": "talk_neighbours.POOLS.sari.topics.you.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nurse si Wati sa Pekanbaru, si Yos nag-aayos ng motor sa Gawalo. Walang nagsasaka sa kanila. Hindi ako mapait. Maingay lang."
+  },
+  {
+   "en": "Pak Darto's bees got into Ina Mawar's sugar sacks. She chased them as far as the bus. The bus won.",
+   "ref": "talk_neighbours.POOLS.sari.topics.news.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pinasok ng mga bubuyog ni Pak Darto ang mga sako ng asukal ni Ina Mawar. Hinabol niya sila hanggang sa bus. Panalo ang bus."
+  },
+  {
+   "en": "Ama Faogöli says three of the young ones will carry their stones at Hari Ulayang. I'm watching, not carrying.",
+   "ref": "talk_neighbours.POOLS.sari.topics.news.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sabi ni Ama Faogöli, tatlo sa mga kabataan ang magbubuhat ng bato nila sa Hari Ulayang. Nanonood ako, hindi nagbubuhat."
+  },
+  {
+   "en": "Bu Guru Ernita says in the south they leap off the stones into the sea. Show-offs. I married one.",
+   "ref": "talk_neighbours.POOLS.sari.topics.news.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sabi ni Bu Guru Ernita, sa timog daw tumatalon sila mula sa mga bato papunta sa dagat. Mga mayabang. Nagpakasal ako sa isa."
+  },
+  {
+   "en": "He came north in 1988 with a road crew and red rice in a cigarette tin. Met me at the well. Stayed.",
+   "ref": "talk_neighbours.POOLS.sari.topics.husband.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Umakyat siya pa-hilaga noong 1988 kasama ang road crew, may red rice sa lata ng sigarilyo. Nakilala ako sa balon. Nanatili."
+  },
+  {
+   "en": "He dug the ditches crooked, the southern way, so the water slows down. The north laughed. The north had floods.",
+   "ref": "talk_neighbours.POOLS.sari.topics.husband.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Baluktot niyang hinukay ang mga kanal, paraang taga-timog, para bumagal ang tubig. Pinagtawanan siya ng hilaga. Binaha ang hilaga."
+  },
+  {
+   "en": "He died in the paddy, at noon, three years ago. That's why I rest at noon. That's all, nak.",
+   "ref": "talk_neighbours.POOLS.sari.topics.husband.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Namatay siya sa palayan, sa tanghali, tatlong taon na ang nakalipas. Kaya ako nagpapahinga sa tanghali. 'Yon lang, nak."
+  },
+  {
+   "en": "Eh, nak. I need {what} by day {day}. I won't ask twice. I'll just say loudly that nobody helped.",
+   "ref": "talk_neighbours.POOLS.sari.ask",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Eh, nak. Kailangan ko ng {what} pagsapit ng araw {day}. Hindi ako magtatanong nang dalawang beses. Sasabihin ko lang nang malakas na walang tumulong."
+  },
+  {
+   "en": "You came through. Sensible child. Come by the paddy, there's a bag of rice with your name on it.",
+   "ref": "talk_neighbours.POOLS.sari.thanks",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tinupad mo. Matinong bata. Dumaan ka sa palayan, may isang sakong bigas na may pangalan mo."
+  },
+  {
+   "en": "You wade into the paddy behind Bu Sari, pushing seedlings into the mud. Your rows are crooked. 'Eh, eh, eh,' she says, and leaves them.",
+   "ref": "talk_neighbours.POOLS.sari.act",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lumusong ka sa palayan sa likod ni Bu Sari, ibinabaon ang mga punla sa putik. Baluktot ang mga hanay mo. 'Eh, eh, eh,' sabi niya, at hinayaan na lang."
+  },
+  {
+   "en": "Oi! Pak Darto, the hives up the hill. Steady, steady, walk slow. The bees are checking your passport.",
+   "ref": "talk_neighbours.POOLS.darto.greet.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Oi! Pak Darto, ang mga bahay-pukyutan sa burol. Dahan-dahan, dahan-dahan, maglakad nang mabagal. Tinitingnan ng mga bubuyog ang passport mo."
+  },
+  {
+   "en": "You're Alidar's Jakarta one. Nice shoes, lah. Wrong shoes. I'm Darto: mangoes, bees, too much talking.",
+   "ref": "talk_neighbours.POOLS.darto.greet.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ikaw 'yung taga-Jakarta ni Alidar. Ganda ng sapatos, lah. Maling sapatos. Ako si Darto: mangga, bubuyog, sobrang daldal."
+  },
+  {
+   "en": "Neighbour! The bees remember you. That's good. Mostly good.",
+   "ref": "talk_neighbours.POOLS.darto.greet.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kapitbahay! Naaalala ka ng mga bubuyog. Maganda 'yan. Kadalasan maganda."
+  },
+  {
+   "en": "Assalamualaikum, boss! You smell of tomato flowers. The bees approve.",
+   "ref": "talk_neighbours.POOLS.darto.greet.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Assalamualaikum, boss! Amoy bulaklak ng kamatis ka. Aprub sa mga bubuyog."
+  },
+  {
+   "en": "Ah, the bees' favourite! They said hello first. I'm only the translator.",
+   "ref": "talk_neighbours.POOLS.darto.greet.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ah, ang paborito ng mga bubuyog! Sila ang unang bumati. Tagasalin lang ako."
+  },
+  {
+   "en": "Ah, you. Sit lah. Salma sent kue, and I only ate half. Well. Half of half.",
+   "ref": "talk_neighbours.POOLS.darto.greet.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ah, ikaw. Upo lah. Nagpadala si Salma ng kue, at kalahati lang ang kinain ko. Well. Kalahati ng kalahati."
+  },
+  {
+   "en": "Family! Come, come. The bees agree, and they're never wrong.",
+   "ref": "talk_neighbours.POOLS.darto.greet.3.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pamilya! Halika, halika. Sang-ayon ang mga bubuyog, at hindi sila nagkakamali."
+  },
+  {
+   "en": "There's my witness. Everything steady at your place? Here too, Alhamdulillah.",
+   "ref": "talk_neighbours.POOLS.darto.greet.3.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nandiyan ang saksi ko. Ayos ba ang lahat sa inyo? Dito rin, Alhamdulillah."
+  },
+  {
+   "en": "Bees are honest. They tell you exactly when you've been stupid, and exactly where.",
+   "ref": "talk_neighbours.POOLS.darto.chat.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tapat ang mga bubuyog. Sasabihin nila sa'yo kung kailan ka nagpakatanga, at kung saan mismo."
+  },
+  {
+   "en": "Steady, steady. A bee only stings when you hurry. People too, lah.",
+   "ref": "talk_neighbours.POOLS.darto.chat.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dahan-dahan, dahan-dahan. Nangangagat lang ang bubuyog kapag nagmamadali ka. Ganoon din ang tao, lah."
+  },
+  {
+   "en": "Twelve years in Sabah they thought I was Javanese. Never corrected them. Got the better bunk.",
+   "ref": "talk_neighbours.POOLS.darto.chat.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Labindalawang taon sa Sabah, akala nila Javanese ako. Hindi ko itinama. Napunta sa akin ang mas magandang kama."
+  },
+  {
+   "en": "Koh Hendra wants my honey in tiny jars with ribbons. Honey for a family needs a jar for a family.",
+   "ref": "talk_neighbours.POOLS.darto.chat.3",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Gusto ni Koh Hendra na ilagay ang pulot ko sa maliliit na garapon na may ribbon. Ang pulot para sa pamilya, kailangan ng garapong pampamilya."
+  },
+  {
+   "en": "Bu Sari's ducks chase my bees, my bees sting her ducks. We agreed to blame the ducks.",
+   "ref": "talk_neighbours.POOLS.darto.chat.4",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hinahabol ng mga pato ni Bu Sari ang mga bubuyog ko, kinakagat ng mga bubuyog ko ang mga pato niya. Napagkasunduan naming sisihin ang mga pato."
+  },
+  {
+   "en": "Every Friday after prayers Ama Dodo and I argue: bees or fish, which is stupider. Fish. Fish can't make honey.",
+   "ref": "talk_neighbours.POOLS.darto.chat.5",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tuwing Biyernes pagkatapos ng dasal, nagtatalo kami ni Ama Dodo: bubuyog o isda, alin ang mas tanga. Isda. Hindi marunong gumawa ng pulot ang isda."
+  },
+  {
+   "en": "My cousin Zebua is over the fence. Same grandfather, one fence, one stream. We keep all three mended.",
+   "ref": "talk_neighbours.POOLS.darto.chat.6",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nasa kabila ng bakod ang pinsan kong si Zebua. Iisang lolo, isang bakod, isang sapa. Inaalagaan namin ang tatlo."
+  },
+  {
+   "en": "Don't swat! She was only reading your shirt. Now she's telling the others you're rude, lah.",
+   "ref": "talk_neighbours.POOLS.darto.chat.7",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Huwag mong hampasin! Binabasa lang niya ang damit mo. Ngayon sinasabi na niya sa iba na bastos ka, lah."
+  },
+  {
+   "en": "A mango eaten over the sink is the best mango. Salma says it's the worst. She's right about everything else.",
+   "ref": "talk_neighbours.POOLS.darto.chat.8",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang manggang kinain sa tapat ng lababo ang pinakamasarap na mangga. Sabi ni Salma, pinakapangit daw. Tama siya sa lahat ng iba pa."
+  },
+  {
+   "en": "Fikri's team lost six-nil. He says the referee was a bee. I'm not responsible for that bee.",
+   "ref": "talk_neighbours.POOLS.darto.chat.9",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Natalo ang team ni Fikri, six-nil. Bubuyog daw ang referee. Hindi ko pananagutan ang bubuyog na 'yon."
+  },
+  {
+   "en": "I send honey to the Puskesmas 'for the clinic'. dr. Rina knows what it means. It means: be kind to my Nur.",
+   "ref": "talk_neighbours.POOLS.darto.chat.10",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nagpapadala ako ng pulot sa Puskesmas 'para sa klinika'. Alam ni dr. Rina ang ibig sabihin. Ibig sabihin: maging mabait ka sa Nur ko."
+  },
+  {
+   "en": "People call honey sugar water. Alamak. Sugar water didn't fly four kilometres for you.",
+   "ref": "talk_neighbours.POOLS.darto.chat.11",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tubig na may asukal daw ang pulot. Alamak. Hindi lumipad nang apat na kilometro para sa'yo ang tubig na may asukal."
+  },
+  {
+   "en": "Rain. The bees stay home and argue. Like any family, lah.",
+   "ref": "talk_neighbours.POOLS.darto.lines.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ulan. Nasa bahay ang mga bubuyog at nagtatalo. Gaya ng kahit anong pamilya, lah."
+  },
+  {
+   "en": "Storm. I strapped the hive lids down with Bu Sari's old sarongs. Don't tell her. She'll tell you.",
+   "ref": "talk_neighbours.POOLS.darto.lines.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bagyo. Tinalian ko ang mga takip ng bahay-pukyutan gamit ang mga lumang sarong ni Bu Sari. Huwag mong sasabihin sa kanya. Siya ang magsasabi sa'yo."
+  },
+  {
+   "en": "Clear morning, flowers open, bees out by seven. Everybody at work except me. Perfect.",
+   "ref": "talk_neighbours.POOLS.darto.lines.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Maaliwalas na umaga, bukas ang mga bulaklak, labas na ang mga bubuyog nang alas-siyete. Lahat nagtatrabaho maliban sa akin. Perpekto."
+  },
+  {
+   "en": "Hot, alamak. The bees fan the hive with their wings. Your greenhouse has fans too. Copycat.",
+   "ref": "talk_neighbours.POOLS.darto.lines.3.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mainit, alamak. Pinapaypayan ng mga bubuyog ang bahay-pukyutan gamit ang pakpak. May mga fan din ang greenhouse mo. Gaya-gaya."
+  },
+  {
+   "en": "Rain days in Sabah I counted the days home. Rain days here I count bees. Better maths.",
+   "ref": "talk_neighbours.POOLS.darto.lines.4.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kapag umuulan sa Sabah, binibilang ko ang mga araw bago umuwi. Kapag umuulan dito, bubuyog ang binibilang ko. Mas magandang math."
+  },
+  {
+   "en": "Kemarau. The mango trees are thinking about flowering. A dry spell first, then they decide.",
+   "ref": "talk_neighbours.POOLS.darto.lines.5.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kemarau. Pinag-iisipan ng mga puno ng mangga kung mamumulaklak. Tagtuyot muna, saka sila magdedesisyon."
+  },
+  {
+   "en": "Dry months. Salma's kue sells fastest at the harbour when it's hot. Everyone's thirsty for sweet.",
+   "ref": "talk_neighbours.POOLS.darto.lines.6.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mga buwan ng tag-init. Pinakamabilis maubos ang kue ni Salma sa daungan kapag mainit. Lahat uhaw sa matamis."
+  },
+  {
+   "en": "Season's turning. The bees smell the rain before I see it. They're never wrong. I am, often.",
+   "ref": "talk_neighbours.POOLS.darto.lines.7.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nagbabago ang season. Naaamoy ng mga bubuyog ang ulan bago ko pa makita. Hindi sila nagkakamali. Ako, madalas."
+  },
+  {
+   "en": "Pancaroba, lah. Wet wind, dry ground. The bees are confused and so is my knee.",
+   "ref": "talk_neighbours.POOLS.darto.lines.8.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pancaroba, lah. Basang hangin, tuyong lupa. Nalilito ang mga bubuyog, pati ang tuhod ko."
+  },
+  {
+   "en": "Wet season. I build hive frames in the shed while Fikri explains offside to me. Two hours. Still don't understand.",
+   "ref": "talk_neighbours.POOLS.darto.lines.9.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tag-ulan. Gumagawa ako ng frame ng bahay-pukyutan sa kubo habang ipinapaliwanag sa akin ni Fikri ang offside. Dalawang oras. Hindi ko pa rin gets."
+  },
+  {
+   "en": "Rain all week. The bees and I are both stuck at home, being family.",
+   "ref": "talk_neighbours.POOLS.darto.lines.10.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Buong linggong ulan. Kami ng mga bubuyog, parehong naiipit sa bahay, nagpapamilya."
+  },
+  {
+   "en": "Rains ending. Mango flowers next. Steady, steady, here they come.",
+   "ref": "talk_neighbours.POOLS.darto.lines.11.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Humuhupa ang ulan. Bulaklak ng mangga na ang susunod. Dahan-dahan, dahan-dahan, heto na sila."
+  },
+  {
+   "en": "In Sabah there were no seasons, only more palm oil. Here the world changes its shirt. I like that.",
+   "ref": "talk_neighbours.POOLS.darto.lines.12.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sa Sabah walang season, puro palm oil lang. Dito, nagpapalit ng damit ang mundo. Gusto ko 'yon."
+  },
+  {
+   "en": "Hari Sowaya! Everything flowers, everyone eats, and my bees work overtime with no union.",
+   "ref": "talk_neighbours.POOLS.darto.lines.13.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hari Sowaya! Lahat namumulaklak, lahat kumakain, at nag-o-overtime ang mga bubuyog ko nang walang unyon."
+  },
+  {
+   "en": "Hari Ulayang. When I came back, Ama Faogöli said I could carry a stone. I said not yet. Still not yet.",
+   "ref": "talk_neighbours.POOLS.darto.lines.14.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hari Ulayang. Pagbalik ko, sabi ni Ama Faogöli puwede na akong magbuhat ng bato. Sabi ko, hindi pa. Hindi pa rin."
+  },
+  {
+   "en": "This year I carry the stone. My promise: no hive of mine goes quiet. And who will remind me? You, lah.",
+   "ref": "talk_neighbours.POOLS.darto.lines.15.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ngayong taon, magbubuhat ako ng bato. Pangako ko: walang bahay-pukyutan kong tatahimik. At sino ang magpapaalala sa akin? Ikaw, lah."
+  },
+  {
+   "en": "Hari Sowuli. When your family plants for Pak Alidar, I bring the mango seedling. Already chosen. Don't argue.",
+   "ref": "talk_neighbours.POOLS.darto.lines.16.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hari Sowuli. Kapag nagtanim ang pamilya mo para kay Pak Alidar, ako ang magdadala ng punla ng mangga. Napili ko na. Huwag ka nang kumontra."
+  },
+  {
+   "en": "Pekan Talewu! I was born on that jetty, more or less. Salma's kue lapis is gone by ten. Run.",
+   "ref": "talk_neighbours.POOLS.darto.lines.17.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pekan Talewu! Ipinanganak ako sa pantalang 'yon, halos. Ubos na ang kue lapis ni Salma pagdating ng alas-diyes. Takbo."
+  },
+  {
+   "en": "Malam Sinaru. Twelve years Salma put a lamp out for me. Tonight I sit beside it. Strange, this side of the light.",
+   "ref": "talk_neighbours.POOLS.darto.lines.18.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Malam Sinaru. Labindalawang taon nagtirik si Salma ng lampara para sa akin. Ngayong gabi, katabi ko ito. Kakaiba, sa panig na ito ng ilaw."
+  },
+  {
+   "en": "Night, lah. The bees are asleep. I'm listening to them sleep. Don't laugh.",
+   "ref": "talk_neighbours.POOLS.darto.lines.19.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Gabi na, lah. Tulog na ang mga bubuyog. Pinakikinggan ko silang matulog. Huwag kang tumawa."
+  },
+  {
+   "en": "Malaysian football on the radio. They lost. I lost twelve years there. We understand each other.",
+   "ref": "talk_neighbours.POOLS.darto.lines.20.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Malaysian football sa radyo. Natalo sila. Labindalawang taon ang natalo sa akin doon. Nagkakaintindihan kami."
+  },
+  {
+   "en": "Before Subuh I'm at the hives. Bees are calm before the sun. So am I. After the sun, nobody is.",
+   "ref": "talk_neighbours.POOLS.darto.lines.21.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bago mag-Subuh, nasa mga bahay-pukyutan na ako. Kalmado ang mga bubuyog bago sumikat ang araw. Ako rin. Pagsikat ng araw, wala nang kalmado."
+  },
+  {
+   "en": "The neem worked, boss. The hives hum like a fridge again. A cheap fridge, but humming.",
+   "ref": "talk_neighbours.POOLS.darto.lines.22.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Umubra ang neem, boss. Umuugong ulit ang mga bahay-pukyutan na parang ref. Murang ref, pero umuugong."
+  },
+  {
+   "en": "'Came home for the bees.' Everyone likes that story. It's a good story. Steady, steady.",
+   "ref": "talk_neighbours.POOLS.darto.lines.23.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "'Umuwi para sa mga bubuyog.' Gusto ng lahat ang kuwentong 'yan. Magandang kuwento. Dahan-dahan, dahan-dahan."
+  },
+  {
+   "en": "Your greenhouse vents are the bees' favourite warung now. They queue, lah. Very polite queue.",
+   "ref": "talk_neighbours.POOLS.darto.lines.24.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang mga vent ng greenhouse mo na ang paboritong warung ng mga bubuyog. Pumipila sila, lah. Napakagalang na pila."
+  },
+  {
+   "en": "The contract with your tomatoes still holds. Best contract I ever signed. The last one had a stamp and lied.",
+   "ref": "talk_neighbours.POOLS.darto.lines.25.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Valid pa rin ang kontrata sa mga kamatis mo. Pinakamagandang kontratang napirmahan ko. 'Yung huli, may tatak pero nagsinungaling."
+  },
+  {
+   "en": "First jar to you, like your grandfather. Second jar I left on Nur's bed. She said 'thank you, Pak'. Like a guest.",
+   "ref": "talk_neighbours.POOLS.darto.lines.26.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Unang garapon sa'yo, gaya ng lolo mo. Ang pangalawa, iniwan ko sa kama ni Nur. 'Salamat po, Pak,' sabi niya. Parang bisita."
+  },
+  {
+   "en": "The honey sold out at Koh Hendra's in one morning. Big jars. Family jars. I won.",
+   "ref": "talk_neighbours.POOLS.darto.lines.27.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Naubos ang pulot sa tindahan ni Koh Hendra sa isang umaga lang. Malalaking garapon. Pampamilya. Panalo ako."
+  },
+  {
+   "en": "Your greenhouse waters by the sun now? Bees have had a sun sensor for a million years. No PLC, lah.",
+   "ref": "talk_neighbours.POOLS.darto.lines.28.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sa araw na nakabatay ang patubig ng greenhouse mo? Isang milyong taon nang may sun sensor ang mga bubuyog. Walang PLC, lah."
+  },
+  {
+   "en": "Chickens on the west field, fish in the low one. Tell the chickens the bees were here first.",
+   "ref": "talk_neighbours.POOLS.darto.lines.29.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mga manok sa kanlurang bukid, isda sa mababa. Sabihin mo sa mga manok na naunang dumating ang mga bubuyog."
+  },
+  {
+   "en": "Ibu Aminah came up! She asked if I eat properly. I lied to a grandmother. Astaghfirullah.",
+   "ref": "talk_neighbours.POOLS.darto.lines.30.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Umakyat si Ibu Aminah! Tinanong niya kung kumakain ako nang maayos. Nagsinungaling ako sa isang lola. Astaghfirullah."
+  },
+  {
+   "en": "The robot passed my hives at dawn and didn't swat once. Better manners than half the village.",
+   "ref": "talk_neighbours.POOLS.darto.lines.31.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dumaan ang robot sa mga bahay-pukyutan ko kaninang madaling-araw at hindi nanghampas kahit isang beses. Mas magalang pa kaysa kalahati ng baryo."
+  },
+  {
+   "en": "Three keepers for your farm. And the bees, as unpaid consultants. Put that in the notebook.",
+   "ref": "talk_neighbours.POOLS.darto.lines.32.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tatlong tagapag-alaga ng bukid mo. At ang mga bubuyog, mga consultant na walang sahod. Isulat mo 'yan sa kuwaderno."
+  },
+  {
+   "en": "On the plantation I was the sprayer. Twelve years of spray. The bees... let's say I owe them.",
+   "ref": "talk_neighbours.POOLS.darto.lines.33.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sa plantasyon, ako ang tagaspray. Labindalawang taon ng spray. Ang mga bubuyog... sabihin na lang nating may utang ako sa kanila."
+  },
+  {
+   "en": "Your grandfather never asked me about Malaysia. You don't either. Same family. Steady, steady.",
+   "ref": "talk_neighbours.POOLS.darto.lines.34.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hindi ako tinanong ng lolo mo tungkol sa Malaysia. Ikaw rin, hindi. Iisang pamilya. Dahan-dahan, dahan-dahan."
+  },
+  {
+   "en": "The farm hums like a good hive now, even with you in Jakarta. Come back for first honey, lah. Every year.",
+   "ref": "talk_neighbours.POOLS.darto.lines.35.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Umuugong na ang bukid na parang magandang bahay-pukyutan, kahit nasa Jakarta ka. Bumalik ka para sa unang pulot, lah. Taon-taon."
+  },
+  {
+   "en": "You were the second person not to ask why I came back. The first was your grandfather.",
+   "ref": "talk_neighbours.POOLS.darto.lines.36.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ikaw ang pangalawang taong hindi nagtanong kung bakit ako bumalik. Ang una, ang lolo mo."
+  },
+  {
+   "en": "'When you want to tell me,' you said. I'm nearly wanting. Nearly, lah.",
+   "ref": "talk_neighbours.POOLS.darto.lines.37.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "'Kapag gusto n'yo na pong ikuwento,' sabi mo. Malapit na akong gustuhin. Malapit na, lah."
+  },
+  {
+   "en": "The bees still haven't told you? Discreet. I raised them well.",
+   "ref": "talk_neighbours.POOLS.darto.lines.38.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hindi pa rin sinasabi sa'yo ng mga bubuyog? Maingat sila. Pinalaki ko sila nang maayos."
+  },
+  {
+   "en": "'Time, not honey.' I found ten minutes. She let me walk her to the clinic. Ten whole minutes.",
+   "ref": "talk_neighbours.POOLS.darto.lines.39.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "'Oras, hindi pulot.' Nakahanap ako ng sampung minuto. Pinayagan niya akong ihatid siya sa klinika. Sampung buong minuto."
+  },
+  {
+   "en": "I called her Bu Nurhayati. She called me Pak Sudarto. We both laughed. First time this year.",
+   "ref": "talk_neighbours.POOLS.darto.lines.40.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tinawag ko siyang Bu Nurhayati. Tinawag niya akong Pak Sudarto. Pareho kaming natawa. Unang beses ngayong taon."
+  },
+  {
+   "en": "Guests leave, you said. I'm still here at night. Nur noticed. She didn't say. She noticed.",
+   "ref": "talk_neighbours.POOLS.darto.lines.41.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Umaalis ang bisita, sabi mo. Nandito pa rin ako tuwing gabi. Napansin ni Nur. Hindi siya nagsalita. Pero napansin niya."
+  },
+  {
+   "en": "You still swatting? No? Good. The bees forgave you. They told me. Honest people get forgiven.",
+   "ref": "talk_neighbours.POOLS.darto.lines.42.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nanghahampas ka pa rin? Hindi na? Mabuti. Pinatawad ka na ng mga bubuyog. Sinabi nila sa akin. Pinapatawad ang tapat."
+  },
+  {
+   "en": "Saohagölö, boss! This goes straight to Salma's kitchen. Then, insya Allah, straight to me.",
+   "ref": "talk_neighbours.POOLS.darto.love",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Saohagölö, boss! Diretso 'to sa kusina ni Salma. Tapos, insya Allah, diretso sa akin."
+  },
+  {
+   "en": "For me? Steady, steady, I'll cry, and the bees will think I'm weak.",
+   "ref": "talk_neighbours.POOLS.darto.like",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Para sa akin? Dahan-dahan, dahan-dahan, iiyak ako, at iisipin ng mga bubuyog na mahina ako."
+  },
+  {
+   "en": "Wool? On this island, boss? I sweated twelve years in Sabah. My skin says no thank you.",
+   "ref": "talk_neighbours.POOLS.darto.dislike",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lana? Sa islang ito, boss? Labindalawang taon akong pinagpawisan sa Sabah. Sabi ng balat ko, hindi, salamat."
+  },
+  {
+   "en": "The name",
+   "ref": "talk_neighbours.POOLS.darto.topics.name.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang pangalan"
+  },
+  {
+   "en": "Sudarto, from Talewu harbour. The old people say Ama Nur, after my daughter. Fifty-two and still learning.",
+   "ref": "talk_neighbours.POOLS.darto.topics.you.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sudarto, taga-daungan ng Talewu. Ama Nur ang tawag ng matatanda, mula sa anak kong babae. Singkuwenta'y dos at nag-aaral pa rin."
+  },
+  {
+   "en": "Up before Subuh, bees at dawn, mangoes after, nap after Zuhur. A very serious schedule.",
+   "ref": "talk_neighbours.POOLS.darto.topics.you.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Gising bago mag-Subuh, bubuyog sa madaling-araw, mangga pagkatapos, idlip pagkatapos ng Zuhur. Napakaseryosong schedule."
+  },
+  {
+   "en": "Twelve years on a plantation in Sabah. Now I own a hill and a few thousand bees. Upgrade, lah.",
+   "ref": "talk_neighbours.POOLS.darto.topics.you.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Labindalawang taon sa isang plantasyon sa Sabah. Ngayon may sarili akong burol at ilang libong bubuyog. Upgrade, lah."
+  },
+  {
+   "en": "Yuni rewired my honey shed. Now the lights hum louder than the bees. The bees are jealous.",
+   "ref": "talk_neighbours.POOLS.darto.topics.news.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Inayos ni Yuni ang wiring ng kubo ko ng pulot. Ngayon mas malakas umugong ang mga ilaw kaysa sa mga bubuyog. Nagseselos ang mga bubuyog."
+  },
+  {
+   "en": "Someone left the paddy gate open and Bu Sari's ducks toured the village. Very thorough ducks.",
+   "ref": "talk_neighbours.POOLS.darto.topics.news.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "May nag-iwang bukas sa tarangkahan ng palayan at nag-tour sa baryo ang mga pato ni Bu Sari. Napakadetalyadong mga pato."
+  },
+  {
+   "en": "Ama Dodo says honey is only flowers that gave up. I said fish is only water that got lost. Friday will be loud.",
+   "ref": "talk_neighbours.POOLS.darto.topics.news.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sabi ni Ama Dodo, ang pulot ay mga bulaklak lang na sumuko. Sabi ko, ang isda ay tubig lang na naligaw. Maingay ang Biyernes."
+  },
+  {
+   "en": "My father crewed a copra boat. The skipper was from Java and taught him to read. So: Sudarto. Thank you, skipper.",
+   "ref": "talk_neighbours.POOLS.darto.topics.name.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tripulante ang tatay ko sa bangkang may kopra. Taga-Java ang kapitan at tinuruan siyang magbasa. Kaya: Sudarto. Salamat, kapitan."
+  },
+  {
+   "en": "Born in Talewu with a Javanese name. In Sabah they thought I was Javanese. Here they think I'm Malaysian.",
+   "ref": "talk_neighbours.POOLS.darto.topics.name.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ipinanganak sa Talewu na may pangalang Javanese. Sa Sabah, akala nila Javanese ako. Dito, akala nila Malaysian ako."
+  },
+  {
+   "en": "The old people say Ama Nur. I like that one best. It means she's real, and she's mine.",
+   "ref": "talk_neighbours.POOLS.darto.topics.name.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ama Nur ang tawag ng matatanda. 'Yon ang pinakagusto ko. Ibig sabihin, totoo siya, at akin siya."
+  },
+  {
+   "en": "Boss, small favour lah. Salma needs {what} by day {day}. If I come home empty, I sleep with the bees.",
+   "ref": "talk_neighbours.POOLS.darto.ask",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Boss, maliit na pabor lah. Kailangan ni Salma ng {what} pagsapit ng araw {day}. Kapag umuwi akong walang dala, sa mga bubuyog ako matutulog."
+  },
+  {
+   "en": "Alhamdulillah! Salma says you're the good kind of neighbour. She never says that about me.",
+   "ref": "talk_neighbours.POOLS.darto.thanks",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Alhamdulillah! Sabi ni Salma, mabuting klase ka ng kapitbahay. Hindi niya 'yan sinasabi tungkol sa akin."
+  },
+  {
+   "en": "Pak Darto lifts a frame of honeycomb into the sun and you taste it straight from the comb. 'Steady,' he says, and sends you home with a jar.",
+   "ref": "talk_neighbours.POOLS.darto.act",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Itinaas ni Pak Darto sa araw ang isang frame ng pulot-pukyutan at tinikman mo ito diretso sa bahay-pukyutan. 'Dahan-dahan,' sabi niya, at pinauwi ka na may dalang garapon."
+  },
+  {
+   "en": "Yuni, electrician. Kak Yuni if you're under twelve. I hear your greenhouse runs on a real PLC. Can I see the cabinet?",
+   "ref": "talk_neighbours.POOLS.yuni.greet.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Yuni, electrician. Kak Yuni kung wala ka pang dose. Balita ko, totoong PLC ang nagpapatakbo ng greenhouse mo. Puwede ko bang makita ang cabinet?"
+  },
+  {
+   "en": "So you're the one running Pak Alidar's cabinet. Yuni. Anything with a wire, I'm the one they call.",
+   "ref": "talk_neighbours.POOLS.yuni.greet.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ikaw pala ang nagpapatakbo ng cabinet ni Pak Alidar. Yuni. Basta may wire, ako ang tinatawagan."
+  },
+  {
+   "en": "Mendrofa! Status report. Anything smoking that shouldn't be?",
+   "ref": "talk_neighbours.POOLS.yuni.greet.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mendrofa! Status report. May umuusok bang hindi dapat?"
+  },
+  {
+   "en": "Hi again. Any trips on the pump? Don't say 'I don't know'. Say 'I'll check'.",
+   "ref": "talk_neighbours.POOLS.yuni.greet.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hi ulit. May trip ba ang bomba? Huwag mong sabihing 'ewan ko'. Sabihin mong 'titingnan ko'."
+  },
+  {
+   "en": "Best cabinet on the coast and its best client, same farm. Efficient.",
+   "ref": "talk_neighbours.POOLS.yuni.greet.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pinakamagandang cabinet sa baybayin at ang pinakamagaling nitong client, iisang bukid. Efficient."
+  },
+  {
+   "en": "Mendrofa. Okay, so— I've got news, coffee and a crimping tool. Pick two.",
+   "ref": "talk_neighbours.POOLS.yuni.greet.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mendrofa. Okay, so— may balita ako, kape at crimping tool. Pumili ka ng dalawa."
+  },
+  {
+   "en": "Partner! Business partner. Also the other kind. Friend. Copy?",
+   "ref": "talk_neighbours.POOLS.yuni.greet.3.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Partner! Business partner. Pati 'yung isa pang klase. Kaibigan. Copy?"
+  },
+  {
+   "en": "Hey, you. Everything green? Good. Then sit. I'm off the clock for once.",
+   "ref": "talk_neighbours.POOLS.yuni.greet.3.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Uy, ikaw. Lahat green? Mabuti. Upo ka. Off duty ako, ngayon lang."
+  },
+  {
+   "en": "Okay, so— tape is not a connector. Tape is a promise you'll have a fire later.",
+   "ref": "talk_neighbours.POOLS.yuni.chat.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Okay, so— hindi connector ang tape. Ang tape ay pangakong magkakasunog ka balang araw."
+  },
+  {
+   "en": "Pak Jeremi called me Mbak again. His doorbell now plays a march. A long one. Copy?",
+   "ref": "talk_neighbours.POOLS.yuni.chat.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tinawag na naman akong Mbak ni Pak Jeremi. Martsa na ang tunog ng doorbell niya ngayon. Mahabang martsa. Copy?"
+  },
+  {
+   "en": "dr. Rina keeps Mama's foot, I keep her vaccine fridge at four degrees. Best trade on the coast.",
+   "ref": "talk_neighbours.POOLS.yuni.chat.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Si dr. Rina ang bahala sa paa ni Mama, ako sa vaccine ref niya sa apat na degrees. Pinakamagandang palitan sa baybayin."
+  },
+  {
+   "en": "Half the village calls me when the lights flicker. The other half calls when they don't, to ask why.",
+   "ref": "talk_neighbours.POOLS.yuni.chat.3",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kalahati ng baryo tumatawag sa akin kapag kumukurap ang ilaw. Ang kalahati, tumatawag kapag hindi, para magtanong kung bakit."
+  },
+  {
+   "en": "Ferry sends me photos of Batam switchboards. Huge, clean, labelled. He does it to make me jealous. It works.",
+   "ref": "talk_neighbours.POOLS.yuni.chat.4",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pinapadalhan ako ni Ferry ng litrato ng mga switchboard sa Batam. Malaki, malinis, may label. Ginagawa niya para mainggit ako. Umuubra."
+  },
+  {
+   "en": "I undercharge. I know. Mama knows. The whole coast knows. The coast is very happy about it.",
+   "ref": "talk_neighbours.POOLS.yuni.chat.5",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mababa akong maningil. Alam ko. Alam ni Mama. Alam ng buong baybayin. Masayang-masaya ang baybayin."
+  },
+  {
+   "en": "Don't hit a panel. It's not a vending machine. It's a very patient machine that remembers.",
+   "ref": "talk_neighbours.POOLS.yuni.chat.6",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Huwag mong hampasin ang panel. Hindi 'yan vending machine. Napakapasensyosong makina 'yan na hindi nakakalimot."
+  },
+  {
+   "en": "Pendeta Lase gave me his leftover roofing for the bengkel. It only leaks during sermons.",
+   "ref": "talk_neighbours.POOLS.yuni.chat.7",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ibinigay sa akin ni Pendeta Lase ang tira niyang yero para sa bengkel. Tumutulo lang kapag may sermon."
+  },
+  {
+   "en": "Your grandpa read me his ladder diagram rung by rung at his kitchen table. Pencil. Mango stains. Perfect logic.",
+   "ref": "talk_neighbours.POOLS.yuni.chat.8",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Binasa sa akin ng lolo mo ang ladder diagram niya, rung by rung, sa mesa ng kusina niya. Lapis. Mantsa ng mangga. Perpektong logic."
+  },
+  {
+   "en": "A whole street lighting up at once. Best sound in the world. Yes, light has a sound. Shh.",
+   "ref": "talk_neighbours.POOLS.yuni.chat.9",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Isang buong kalyeng sabay-sabay nagliliwanag. Pinakamagandang tunog sa mundo. Oo, may tunog ang ilaw. Shh."
+  },
+  {
+   "en": "Okay, so— a heart's like a breaker. Overload it, it trips. Reset slowly. Then find what caused it.",
+   "ref": "talk_neighbours.POOLS.yuni.chat.10",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Okay, so— ang puso ay parang breaker. I-overload mo, magti-trip. Mag-reset nang dahan-dahan. Tapos hanapin kung ano ang dahilan."
+  },
+  {
+   "en": "Pak Ndruru wants a headlight on the post bike. For safety, he says. For reading postcards, I say.",
+   "ref": "talk_neighbours.POOLS.yuni.chat.11",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Gusto ni Pak Ndruru ng headlight sa bisikleta ng koreo. Para raw sa safety. Para sa pagbabasa ng postcard, sabi ko."
+  },
+  {
+   "en": "Rain plus 220 volts is a date I'm not going on. Indoor cabinets today.",
+   "ref": "talk_neighbours.POOLS.yuni.lines.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ulan plus 220 volts ay date na hindi ko pupuntahan. Indoor cabinet lang ngayon."
+  },
+  {
+   "en": "Storm night. Half the coast will call me at three a.m. to say 'it flickered'. Yes. It flickered.",
+   "ref": "talk_neighbours.POOLS.yuni.lines.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Gabi ng bagyo. Kalahati ng baybayin tatawag sa akin nang alas-tres ng madaling-araw para sabihing 'kumurap'. Oo. Kumurap."
+  },
+  {
+   "en": "Clear sky. Your solar panels are printing money. Small money. Still money.",
+   "ref": "talk_neighbours.POOLS.yuni.lines.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Maaliwalas. Nagpi-print ng pera ang solar panels mo. Maliit na pera. Pera pa rin."
+  },
+  {
+   "en": "In this heat, check your cabinet fan. Hot electronics make bad decisions. Like hot people.",
+   "ref": "talk_neighbours.POOLS.yuni.lines.3.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sa ganitong init, tingnan mo ang fan ng cabinet mo. Masasamang desisyon ang ginagawa ng mainit na electronics. Gaya ng mainit na tao."
+  },
+  {
+   "en": "If your power goes tonight, call me first. Not Pak Jeremi. He'll try to help.",
+   "ref": "talk_neighbours.POOLS.yuni.lines.4.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kung mawalan ka ng kuryente mamaya, ako ang tawagan mo. Hindi si Pak Jeremi. Susubukan niyang tumulong."
+  },
+  {
+   "en": "Dry season is dust season. Dust in a cabinet is the real enemy. Blow it out, don't wipe it in.",
+   "ref": "talk_neighbours.POOLS.yuni.lines.5.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang tag-init ay season ng alikabok. Ang alikabok sa cabinet ang tunay na kalaban. Hipan mo palabas, huwag mong ipunas papasok."
+  },
+  {
+   "en": "Kemarau. Every pump on the coast runs all day. So does my phone.",
+   "ref": "talk_neighbours.POOLS.yuni.lines.6.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kemarau. Buong araw tumatakbo ang bawat bomba sa baybayin. Pati ang phone ko."
+  },
+  {
+   "en": "Pancaroba means lightning. Check your earthing. Okay, so— I'll check your earthing.",
+   "ref": "talk_neighbours.POOLS.yuni.lines.7.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pancaroba ibig sabihin kidlat. Tingnan mo ang earthing mo. Okay, so— ako na ang titingin sa earthing mo."
+  },
+  {
+   "en": "Thunder season. Mama unplugs the TV, then the rice cooker, then tries to unplug me.",
+   "ref": "talk_neighbours.POOLS.yuni.lines.8.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Season ng kulog. Binubunot ni Mama ang saksakan ng TV, tapos ng rice cooker, tapos sinusubukan akong bunutin."
+  },
+  {
+   "en": "Wet season. Damp gets into every terminal. I live on silica gel and coffee.",
+   "ref": "talk_neighbours.POOLS.yuni.lines.9.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tag-ulan. Pumapasok ang halumigmig sa bawat terminal. Silica gel at kape ang buhay ko."
+  },
+  {
+   "en": "The church roof leaks over the third pew. I fixed it. Then Pendeta fixed it. Now it leaks twice.",
+   "ref": "talk_neighbours.POOLS.yuni.lines.10.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tumutulo ang bubong ng simbahan sa ikatlong upuan. Inayos ko. Tapos inayos ni Pendeta. Ngayon dalawa na ang tulo."
+  },
+  {
+   "en": "Rains ending. Time to tighten every terminal the damp loosened. My favourite chore. Really.",
+   "ref": "talk_neighbours.POOLS.yuni.lines.11.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Humuhupa ang ulan. Oras nang higpitan ang bawat terminal na niluwagan ng halumigmig. Paborito kong gawain. Totoo."
+  },
+  {
+   "en": "Ferry sent another Batam switchboard photo. Very clean. I'm not jealous. I'm not.",
+   "ref": "talk_neighbours.POOLS.yuni.lines.12.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nagpadala na naman si Ferry ng litrato ng switchboard sa Batam. Napakalinis. Hindi ako naiinggit. Hindi."
+  },
+  {
+   "en": "Hari Sowaya. I judge the pumpkin contest because nobody else dares. Biggest wins. Physics, not politics.",
+   "ref": "talk_neighbours.POOLS.yuni.lines.13.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hari Sowaya. Ako ang hurado sa contest ng kalabasa kasi walang ibang naglalakas-loob. Pinakamalaki ang panalo. Physics, hindi pulitika."
+  },
+  {
+   "en": "Hari Ulayang. Kites and power lines. I spend the whole day shouting 'not there!' at children.",
+   "ref": "talk_neighbours.POOLS.yuni.lines.14.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hari Ulayang. Saranggola at mga linya ng kuryente. Buong araw akong sumisigaw ng 'hindi diyan!' sa mga bata."
+  },
+  {
+   "en": "Hari Sowuli. I'll plant your field this afternoon. Then I'll check your cabinet. I can't help it.",
+   "ref": "talk_neighbours.POOLS.yuni.lines.15.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hari Sowuli. Itatanim ko ang bukid mo mamayang hapon. Tapos titingnan ko ang cabinet mo. Hindi ko mapigilan."
+  },
+  {
+   "en": "Pekan Talewu. I fix the harbour lamp every year before the fair. I think it breaks on purpose.",
+   "ref": "talk_neighbours.POOLS.yuni.lines.16.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pekan Talewu. Taon-taon kong inaayos ang lampara ng daungan bago ang perya. Sa tingin ko, sinasadya nitong masira."
+  },
+  {
+   "en": "Malam Sinaru. Two hundred lamps and not one of them needs me. I love it.",
+   "ref": "talk_neighbours.POOLS.yuni.lines.17.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Malam Sinaru. Dalawang daang lampara at wala ni isang nangangailangan sa akin. Gustung-gusto ko."
+  },
+  {
+   "en": "Mama still puts out a lamp for Bapak. Batam, since 2008. I put it on a timer so she sleeps.",
+   "ref": "talk_neighbours.POOLS.yuni.lines.18.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nagtitirik pa rin si Mama ng lampara para kay Bapak. Batam, mula 2008. Nilagyan ko ng timer para makatulog siya."
+  },
+  {
+   "en": "Midnight in the bengkel. If I stop now I'll dream in wiring diagrams. I'll dream in them anyway.",
+   "ref": "talk_neighbours.POOLS.yuni.lines.19.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hatinggabi sa bengkel. Kapag tumigil ako ngayon, mananaginip ako ng wiring diagram. Mananaginip pa rin ako ng mga 'yon."
+  },
+  {
+   "en": "Night calls are always 'it flickered'. Tonight it's you. What flickered?",
+   "ref": "talk_neighbours.POOLS.yuni.lines.20.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang mga tawag sa gabi, laging 'kumurap'. Ngayong gabi, ikaw. Ano'ng kumurap?"
+  },
+  {
+   "en": "Mama's foot dressed, coffee in, ladder strapped on sideways. Morning status: go.",
+   "ref": "talk_neighbours.POOLS.yuni.lines.21.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nabendahan na ang paa ni Mama, nakapagkape na, nakatali nang patagilid ang hagdan. Morning status: go."
+  },
+  {
+   "en": "'Good hands, better head.' I wrote it inside my toolbox lid. Tell anyone and I'll deny it in writing.",
+   "ref": "talk_neighbours.POOLS.yuni.lines.22.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "'Magaling na kamay, mas magaling na ulo.' Isinulat ko sa loob ng takip ng toolbox ko. Ipagsabi mo at itatanggi ko nang nakasulat."
+  },
+  {
+   "en": "The pump hasn't tripped since. Nineteen-year-old me sends her apologies.",
+   "ref": "talk_neighbours.POOLS.yuni.lines.23.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hindi na nag-trip ang bomba mula noon. Humihingi ng paumanhin ang ako noong disinuwebe."
+  },
+  {
+   "en": "Two greenhouses, one brain each. I fall asleep counting their scan cycles.",
+   "ref": "talk_neighbours.POOLS.yuni.lines.24.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dalawang greenhouse, tig-isang utak. Nakakatulog ako habang binibilang ang mga scan cycle nila."
+  },
+  {
+   "en": "A spare PLC in a rice sack, wrapped in a sarong. Who does that? A genius. A very untidy genius.",
+   "ref": "talk_neighbours.POOLS.yuni.lines.25.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Isang reserbang PLC sa sako ng bigas, nakabalot sa sarong. Sino'ng gumagawa niyan? Isang henyo. Napakakalat na henyo."
+  },
+  {
+   "en": "Rozi still asks if the greenhouse dreams. I told him yes: of rain, on a schedule.",
+   "ref": "talk_neighbours.POOLS.yuni.lines.26.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tinatanong pa rin ni Rozi kung nananaginip ang greenhouse. Sabi ko oo: ng ulan, naka-schedule."
+  },
+  {
+   "en": "Every wire, I said. I meant every wire. Even the ugly ones behind the pump.",
+   "ref": "talk_neighbours.POOLS.yuni.lines.27.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bawat wire, sabi ko. Bawat wire talaga. Pati 'yung mga pangit sa likod ng bomba."
+  },
+  {
+   "en": "Four beds on the light-sum. His program, my typing, your hands. Status: all green.",
+   "ref": "talk_neighbours.POOLS.yuni.lines.28.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Apat na taniman sa light-sum. Programa niya, typing ko, mga kamay mo. Status: all green."
+  },
+  {
+   "en": "A fish pond means a pump. A pump means me. Business is good, Mendrofa.",
+   "ref": "talk_neighbours.POOLS.yuni.lines.29.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang fishpond ibig sabihin bomba. Ang bomba ibig sabihin ako. Maganda ang negosyo, Mendrofa."
+  },
+  {
+   "en": "Your Nenek called me 'the girl with the screwdriver'. Upgrade from 'the girl who blacked out the street'.",
+   "ref": "talk_neighbours.POOLS.yuni.lines.30.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tinawag akong 'ang babaeng may distornilyador' ng Nenek mo. Upgrade mula sa 'ang babaeng nagpadilim sa kalye'."
+  },
+  {
+   "en": "Storm night and nothing tripped. I sat up with my phone waiting for your call. You didn't call. Best night ever.",
+   "ref": "talk_neighbours.POOLS.yuni.lines.31.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Gabi ng bagyo at walang nag-trip. Gising ako, hawak ang phone, hinihintay ang tawag mo. Hindi ka tumawag. Pinakamagandang gabi."
+  },
+  {
+   "en": "I said every wire in front of Ita and Pak Halawa. Witnesses. That makes it a contract, Mendrofa.",
+   "ref": "talk_neighbours.POOLS.yuni.lines.32.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sinabi kong bawat wire sa harap nina Ita at Pak Halawa. May saksi. Kontrata na 'yan, Mendrofa."
+  },
+  {
+   "en": "Mama asked who I'm always messaging about pumps. I said a client. She said 'mm-hm'. Mothers carry multimeters.",
+   "ref": "talk_neighbours.POOLS.yuni.lines.33.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tinanong ni Mama kung sino ang lagi kong mine-message tungkol sa bomba. Sabi ko, client. Sabi niya, 'mm-hm'. May dalang multimeter ang mga nanay."
+  },
+  {
+   "en": "Your grandpa said the machine is honest, it'll tell you. People are slower. Okay, so— you matter. Logged.",
+   "ref": "talk_neighbours.POOLS.yuni.lines.34.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sabi ng lolo mo, tapat ang makina, sasabihin nito sa'yo. Mas mabagal ang tao. Okay, so— mahalaga ka. Logged."
+  },
+  {
+   "en": "Daily report, as promised: sensors fine, pumps fine, me fine. Come home soon, client. The cabinet misses you.",
+   "ref": "talk_neighbours.POOLS.yuni.lines.35.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Daily report, gaya ng pangako: ayos ang sensors, ayos ang mga bomba, ayos ako. Umuwi ka agad, client. Nami-miss ka ng cabinet."
+  },
+  {
+   "en": "You said you need me. Copy. I wrote it in the maintenance log. Under 'critical'.",
+   "ref": "talk_neighbours.POOLS.yuni.lines.36.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sabi mo kailangan mo ako. Copy. Isinulat ko sa maintenance log. Sa ilalim ng 'critical'."
+  },
+  {
+   "en": "'Go where you feel useful,' you said. Turns out it's here. Annoying, honestly.",
+   "ref": "talk_neighbours.POOLS.yuni.lines.37.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "'Pumunta ka kung saan ka may silbi,' sabi mo. Dito pala. Nakakainis, totoo lang."
+  },
+  {
+   "en": "I priced it: you, the PLC and two sacks of mangoes to Batam. The mangoes cost the most.",
+   "ref": "talk_neighbours.POOLS.yuni.lines.38.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kinuwenta ko: ikaw, ang PLC at dalawang sakong mangga papuntang Batam. Ang mangga ang pinakamahal."
+  },
+  {
+   "en": "Bapak left for Batam in 2008. When you start at zero, 'mostly' is a lot. That's what I meant.",
+   "ref": "talk_neighbours.POOLS.yuni.lines.39.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Umalis si Bapak papuntang Batam noong 2008. Kapag nagsimula ka sa zero, malaki na ang 'halos'. 'Yon ang ibig kong sabihin."
+  },
+  {
+   "en": "You were right. She knew. She always knows. I told her the truth over rice. She just passed me more rice.",
+   "ref": "talk_neighbours.POOLS.yuni.lines.40.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tama ka. Alam niya. Lagi niyang alam. Sinabi ko sa kanya ang totoo habang kumakain. Inabutan lang niya ako ng dagdag na kanin."
+  },
+  {
+   "en": "Ran the diagnostic again. Still 'inconclusive'. Still mantap.",
+   "ref": "talk_neighbours.POOLS.yuni.lines.41.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pinatakbo ko ulit ang diagnostic. 'Inconclusive' pa rin. Mantap pa rin."
+  },
+  {
+   "en": "Checked your fan wire again. Proper connector, still. I'm proud of you. It's weird.",
+   "ref": "talk_neighbours.POOLS.yuni.lines.42.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tiningnan ko ulit ang fan wire mo. Tamang connector pa rin. Proud ako sa'yo. Ang weird."
+  },
+  {
+   "en": "For me? Okay, so— this is for Mama's cold feet or for my stomach, and both answers are correct. Thank you.",
+   "ref": "talk_neighbours.POOLS.yuni.love",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Para sa akin? Okay, so— para ba 'to sa malamig na paa ni Mama o sa tiyan ko, at parehong tama ang sagot. Salamat."
+  },
+  {
+   "en": "Oh! Thank you. Logged under 'nice client'. That's a real category now. You're in it alone.",
+   "ref": "talk_neighbours.POOLS.yuni.like",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Oh! Salamat. Logged sa ilalim ng 'mabait na client'. Totoong category na 'yan. Ikaw lang ang laman."
+  },
+  {
+   "en": "Milk. Lactose and I broke up. It wasn't mutual. Mama will drink it, though.",
+   "ref": "talk_neighbours.POOLS.yuni.dislike",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Gatas. Naghiwalay na kami ng lactose. Hindi mutual. Iinumin naman ni Mama."
+  },
+  {
+   "en": "Mama",
+   "ref": "talk_neighbours.POOLS.yuni.topics.mama.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mama"
+  },
+  {
+   "en": "Yuniarti Gea. Molaö born, electrical SMK in Gawalo, polytechnic in Medan. Then home, for Mama's foot.",
+   "ref": "talk_neighbours.POOLS.yuni.topics.you.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Yuniarti Gea. Ipinanganak sa Molaö, electrical SMK sa Gawalo, polytechnic sa Medan. Tapos umuwi, para sa paa ni Mama."
+  },
+  {
+   "en": "I rewired our porch lamp at twelve. The street went dark, then came back brighter. My first paid job was your grandpa's pump.",
+   "ref": "talk_neighbours.POOLS.yuni.topics.you.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ni-rewire ko ang lampara ng balkonahe namin noong dose ako. Dumilim ang kalye, tapos bumalik nang mas maliwanag. Ang una kong bayad na trabaho ay ang bomba ng lolo mo."
+  },
+  {
+   "en": "I want a sign. 'Gea Listrik.' Real prices, paid in money, not mangoes. Okay. Sometimes mangoes.",
+   "ref": "talk_neighbours.POOLS.yuni.topics.you.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Gusto ko ng karatula. 'Gea Listrik.' Totoong presyo, bayad sa pera, hindi sa mangga. Okay. Minsan mangga."
+  },
+  {
+   "en": "New street lamps by the terminal. I picked the warm bulbs. Ina Mawar says she looks ten years younger.",
+   "ref": "talk_neighbours.POOLS.yuni.topics.news.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bagong street lamps sa tabi ng terminal. Ako ang pumili ng warm na bombilya. Sabi ni Ina Mawar, mukha raw siyang sampung taong mas bata."
+  },
+  {
+   "en": "Pak Halawa's bus radio only plays one station now. He says it's the best one. It's the only one.",
+   "ref": "talk_neighbours.POOLS.yuni.topics.news.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Isang istasyon na lang ang tumutugtog sa radyo ng bus ni Pak Halawa. Pinakamaganda raw 'yon. 'Yon lang kasi ang meron."
+  },
+  {
+   "en": "Pak Jeremi wants Si Gajah's horn to play a song. I said one tune. He picked a very long tune.",
+   "ref": "talk_neighbours.POOLS.yuni.topics.news.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Gusto ni Pak Jeremi na kumanta ang busina ng Si Gajah. Sabi ko, isang tono lang. Pumili siya ng napakahabang tono."
+  },
+  {
+   "en": "Mama cooked for the school twenty-six years. Now her foot won't heal and she's furious at the chair.",
+   "ref": "talk_neighbours.POOLS.yuni.topics.mama.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dalawampu't anim na taong nagluto si Mama para sa eskuwelahan. Ngayon ayaw gumaling ng paa niya at galit na galit siya sa upuan."
+  },
+  {
+   "en": "dr. Rina dresses it twice a week, I do the other days. Mama calls us the day shift and the night shift.",
+   "ref": "talk_neighbours.POOLS.yuni.topics.mama.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dalawang beses sa isang linggo binebendahan ni dr. Rina, ako sa ibang araw. Day shift at night shift ang tawag sa amin ni Mama."
+  },
+  {
+   "en": "Bapak went to Batam in 2008 and stayed. We don't say his name at dinner. Mama still sets his lamp out.",
+   "ref": "talk_neighbours.POOLS.yuni.topics.mama.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pumunta si Bapak sa Batam noong 2008 at doon na tumira. Hindi namin binabanggit ang pangalan niya sa hapunan. Nagtitirik pa rin si Mama ng lampara niya."
+  },
+  {
+   "en": "Okay, so— a client wants {what} by day {day}. I'll pass on what they pay. Every coin, I checked.",
+   "ref": "talk_neighbours.POOLS.yuni.ask",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Okay, so— may client na gusto ng {what} pagsapit ng araw {day}. Ipapasa ko sa'yo ang bayad nila. Bawat coin, tiningnan ko."
+  },
+  {
+   "en": "Delivered. Copy. You're the only supplier on this coast who turns up on time.",
+   "ref": "talk_neighbours.POOLS.yuni.thanks",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Delivered. Copy. Ikaw lang ang supplier sa baybaying ito na dumarating sa oras."
+  },
+  {
+   "en": "You hold the ladder while Yuni rewires the street lamp. 'Phase, neutral, earth. Done. Copy, partner.'",
+   "ref": "talk_neighbours.POOLS.yuni.act",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hinahawakan mo ang hagdan habang ni-rewire ni Yuni ang street lamp. 'Phase, neutral, earth. Tapos. Copy, partner.'"
+  },
+  {
+   "en": "You were out in your beds at noon again. In this sun. Why do you do that?",
+   "ref": "talk_neighbours.CHOICES.sari_noon.line",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nasa taniman ka na naman nang tanghali. Sa ganitong araw. Bakit mo ginagawa 'yan?"
+  },
+  {
+   "en": "Sorry. I'll rest at noon.",
+   "ref": "talk_neighbours.CHOICES.sari_noon.opts.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sorry po. Magpapahinga na ako sa tanghali."
+  },
+  {
+   "en": "Jakarta noon has air-con.",
+   "ref": "talk_neighbours.CHOICES.sari_noon.opts.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "May air-con po ang tanghali sa Jakarta."
+  },
+  {
+   "en": "Why does it bother you so much?",
+   "ref": "talk_neighbours.CHOICES.sari_noon.opts.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bakit po kayo naaabala nang ganyan?"
+  },
+  {
+   "en": "Sorry, Bu. From now on I'll rest in the shade at noon.",
+   "ref": "talk_neighbours.CHOICES.sari_noon.opts.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sorry po, Bu. Simula ngayon, magpapahinga na ako sa lilim tuwing tanghali."
+  },
+  {
+   "en": "I'm from Jakarta. Our noon comes with air-conditioning.",
+   "ref": "talk_neighbours.CHOICES.sari_noon.opts.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Taga-Jakarta po ako. May kasamang air-con ang tanghali namin."
+  },
+  {
+   "en": "Why does it bother you so much, Bu?",
+   "ref": "talk_neighbours.CHOICES.sari_noon.opts.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bakit po kayo naaabala nang ganyan, Bu?"
+  },
+  {
+   "en": "Sensible. That's all I wanted. Now sit, there's tea.",
+   "ref": "talk_neighbours.CHOICES.sari_noon.opts.0.2.0.1",
+   "who": "happy",
+   "mood": null,
+   "max": null,
+   "tr": "Matino. 'Yon lang ang gusto ko. Ngayon upo, may tsaa."
+  },
+  {
+   "en": "Then go and buy some. Eh, eh, eh. Sit down before you fall down.",
+   "ref": "talk_neighbours.CHOICES.sari_noon.opts.1.2.0.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": "E di bumili ka. Eh, eh, eh. Umupo ka bago ka bumagsak."
+  },
+  {
+   "en": "He died in that paddy. At noon. Three years ago.",
+   "ref": "talk_neighbours.CHOICES.sari_noon.opts.2.2.0.1",
+   "who": "sad",
+   "mood": null,
+   "max": null,
+   "tr": "Namatay siya sa palayang 'yan. Sa tanghali. Tatlong taon na ang nakalipas."
+  },
+  {
+   "en": "So. Rest at noon, nak. Not for you. For me.",
+   "ref": "talk_neighbours.CHOICES.sari_noon.opts.2.2.1.1",
+   "who": "thinking",
+   "mood": null,
+   "max": null,
+   "tr": "Kaya. Magpahinga ka sa tanghali, nak. Hindi para sa'yo. Para sa akin."
+  },
+  {
+   "en": "Do you think he can see the paddy from where he is? My husband, I mean.",
+   "ref": "talk_neighbours.CHOICES.sari_can_he_see.line",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sa tingin mo, nakikita niya ang palayan mula sa kinaroroonan niya? Ang asawa ko, ibig kong sabihin."
+  },
+  {
+   "en": "He'd see a straight ditch and grumble.",
+   "ref": "talk_neighbours.CHOICES.sari_can_he_see.opts.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Makakakita po siya ng tuwid na kanal at magrereklamo."
+  },
+  {
+   "en": "If he can, he's correcting your rows.",
+   "ref": "talk_neighbours.CHOICES.sari_can_he_see.opts.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kung kaya niya, itinatama na niya ang mga hanay n'yo."
+  },
+  {
+   "en": "I don't know. Grandpa never said.",
+   "ref": "talk_neighbours.CHOICES.sari_can_he_see.opts.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hindi ko po alam. Walang sinabi si Lolo."
+  },
+  {
+   "en": "I think he'd see a straight ditch somewhere and grumble.",
+   "ref": "talk_neighbours.CHOICES.sari_can_he_see.opts.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sa tingin ko po, makakakita siya ng tuwid na kanal sa kung saan at magrereklamo."
+  },
+  {
+   "en": "If he can, he's correcting your rows right now.",
+   "ref": "talk_neighbours.CHOICES.sari_can_he_see.opts.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kung kaya niya, itinatama na niya ang mga hanay n'yo ngayon mismo."
+  },
+  {
+   "en": "I don't know. Grandpa didn't tell me before he went, either.",
+   "ref": "talk_neighbours.CHOICES.sari_can_he_see.opts.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hindi ko po alam. Hindi rin sinabi sa akin ni Lolo bago siya umalis."
+  },
+  {
+   "en": "He would! He'd be down here with a spade.",
+   "ref": "talk_neighbours.CHOICES.sari_can_he_see.opts.0.2.0.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": "Oo nga! Bababa siya rito na may pala."
+  },
+  {
+   "en": "Oh. Look at me. Laughing and crying, like a sky in pancaroba.",
+   "ref": "talk_neighbours.CHOICES.sari_can_he_see.opts.0.2.1.1",
+   "who": "crying",
+   "mood": null,
+   "max": null,
+   "tr": "Oh. Tingnan mo ako. Tumatawa't umiiyak, parang langit sa pancaroba."
+  },
+  {
+   "en": "Eh, eh, eh. He would. He'd use a stick.",
+   "ref": "talk_neighbours.CHOICES.sari_can_he_see.opts.1.2.0.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": "Eh, eh, eh. Oo nga. Patpat ang gagamitin niya."
+  },
+  {
+   "en": "No. They don't, do they.",
+   "ref": "talk_neighbours.CHOICES.sari_can_he_see.opts.2.2.0.1",
+   "who": "thinking",
+   "mood": null,
+   "max": null,
+   "tr": "Hindi nga. Hindi sila nagsasabi, 'no?"
+  },
+  {
+   "en": "Give me your hand a minute. There. That's enough.",
+   "ref": "talk_neighbours.CHOICES.sari_can_he_see.opts.2.2.1.1",
+   "who": "sad",
+   "mood": null,
+   "max": null,
+   "tr": "Akin na ang kamay mo sandali. Ayan. Tama na."
+  },
+  {
+   "en": "Pak Budi stopped at my gate. Asked if I'd 'thought about it'. Smiling, with his little silver card box.",
+   "ref": "talk_neighbours.CHOICES.sari_budi_asked.line",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Huminto si Pak Budi sa tarangkahan ko. Tinanong kung 'napag-isipan ko na'. Nakangiti, hawak ang maliit niyang silver na lalagyan ng card."
+  },
+  {
+   "en": "Tell him the paddy has two farmers.",
+   "ref": "talk_neighbours.CHOICES.sari_budi_asked.opts.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sabihin n'yo pong dalawa ang magsasaka ng palayan."
+  },
+  {
+   "en": "Tell him the ducks are the board.",
+   "ref": "talk_neighbours.CHOICES.sari_budi_asked.opts.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sabihin n'yo pong ang mga pato ang board."
+  },
+  {
+   "en": "It's your land. I'll help either way.",
+   "ref": "talk_neighbours.CHOICES.sari_budi_asked.opts.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lupa n'yo po 'yan. Tutulong ako kahit ano pa."
+  },
+  {
+   "en": "Tell him the paddy has a second farmer now.",
+   "ref": "talk_neighbours.CHOICES.sari_budi_asked.opts.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sabihin n'yo pong may pangalawang magsasaka na ang palayan."
+  },
+  {
+   "en": "Tell him the ducks are the board of directors. They vote no.",
+   "ref": "talk_neighbours.CHOICES.sari_budi_asked.opts.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sabihin n'yo pong ang mga pato ang board of directors. 'Hindi' ang boto nila."
+  },
+  {
+   "en": "It's your land, Bu. Whatever you decide, I'll still help you.",
+   "ref": "talk_neighbours.CHOICES.sari_budi_asked.opts.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lupa n'yo po 'yan, Bu. Kahit ano'ng pasya n'yo, tutulong pa rin ako."
+  },
+  {
+   "en": "Two farmers. Yes. I'll say it exactly like that, and I'll stand very straight.",
+   "ref": "talk_neighbours.CHOICES.sari_budi_asked.opts.0.2.0.1",
+   "who": "proud",
+   "mood": null,
+   "max": null,
+   "tr": "Dalawang magsasaka. Oo. Ganyan mismo ang sasabihin ko, at tatayo ako nang napakatuwid."
+  },
+  {
+   "en": "The board of directors! Quack! Oh, he'd write that down, too.",
+   "ref": "talk_neighbours.CHOICES.sari_budi_asked.opts.1.2.0.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": "Ang board of directors! Kwak! Oh, isusulat din niya 'yan."
+  },
+  {
+   "en": "Sensible. Wrong, maybe, but sensible.",
+   "ref": "talk_neighbours.CHOICES.sari_budi_asked.opts.2.2.0.1",
+   "who": "thinking",
+   "mood": null,
+   "max": null,
+   "tr": "Matino. Mali siguro, pero matino."
+  },
+  {
+   "en": "Nobody's said 'your land' to me since the funeral.",
+   "ref": "talk_neighbours.CHOICES.sari_budi_asked.opts.2.2.1.1",
+   "who": "happy",
+   "mood": null,
+   "max": null,
+   "tr": "Wala nang nagsabi sa akin ng 'lupa mo' mula noong libing."
+  },
+  {
+   "en": "Your arm. That's a sting. Be honest, boss. Did you swat her?",
+   "ref": "talk_neighbours.CHOICES.darto_sting.line",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang braso mo. Kagat 'yan. Magsabi ka ng totoo, boss. Hinampas mo ba siya?"
+  },
+  {
+   "en": "No. I said sorry to her.",
+   "ref": "talk_neighbours.CHOICES.darto_sting.opts.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hindi po. Nag-sorry ako sa kanya."
+  },
+  {
+   "en": "I swatted diplomatically.",
+   "ref": "talk_neighbours.CHOICES.darto_sting.opts.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hinampas ko po, pero diplomatiko."
+  },
+  {
+   "en": "Yes. I panicked. It hurt.",
+   "ref": "talk_neighbours.CHOICES.darto_sting.opts.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Opo. Nataranta ako. Masakit."
+  },
+  {
+   "en": "No! I stood still and apologised to her.",
+   "ref": "talk_neighbours.CHOICES.darto_sting.opts.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hindi po! Hindi ako gumalaw at humingi ako ng tawad sa kanya."
+  },
+  {
+   "en": "I swatted. But gently. Diplomatically.",
+   "ref": "talk_neighbours.CHOICES.darto_sting.opts.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hinampas ko po. Pero marahan. Diplomatiko."
+  },
+  {
+   "en": "Yes. I panicked and swatted. It really hurt.",
+   "ref": "talk_neighbours.CHOICES.darto_sting.opts.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Opo. Nataranta ako at nahampas ko. Ang sakit talaga."
+  },
+  {
+   "en": "Apologised! Good. Very good. She'll tell the others you have manners.",
+   "ref": "talk_neighbours.CHOICES.darto_sting.opts.0.2.0.1",
+   "who": "happy",
+   "mood": null,
+   "max": null,
+   "tr": "Humingi ng tawad! Mabuti. Napakabuti. Sasabihin niya sa iba na may modo ka."
+  },
+  {
+   "en": "There is no diplomatic swat, boss. Now she's filed a complaint.",
+   "ref": "talk_neighbours.CHOICES.darto_sting.opts.1.2.0.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": "Walang diplomatikong hampas, boss. Ngayon nag-file na siya ng reklamo."
+  },
+  {
+   "en": "Honest! Good. Bees forgive honest people. I do too.",
+   "ref": "talk_neighbours.CHOICES.darto_sting.opts.2.2.0.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": "Tapat! Mabuti. Pinapatawad ng bubuyog ang tapat. Ako rin."
+  },
+  {
+   "en": "Here, mud on it. Steady, steady.",
+   "ref": "talk_neighbours.CHOICES.darto_sting.opts.2.2.1.1",
+   "who": "happy",
+   "mood": null,
+   "max": null,
+   "tr": "Heto, lagyan ng putik. Dahan-dahan, dahan-dahan."
+  },
+  {
+   "en": "Everyone asks why I came back from Sabah. The bees, I say. You want to ask too?",
+   "ref": "talk_neighbours.CHOICES.darto_why_back.line",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tinatanong ng lahat kung bakit ako bumalik mula Sabah. Dahil sa bubuyog, sabi ko. Gusto mo ring magtanong?"
+  },
+  {
+   "en": "No. You're here. That's enough.",
+   "ref": "talk_neighbours.CHOICES.darto_why_back.opts.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hindi po. Nandito kayo. Sapat na 'yon."
+  },
+  {
+   "en": "Only if the bees tell me first.",
+   "ref": "talk_neighbours.CHOICES.darto_why_back.opts.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kung sasabihin muna po sa akin ng mga bubuyog.",
+   "also": [
+    "talk_neighbours.CHOICES.darto_why_back.opts.1.1"
+   ]
+  },
+  {
+   "en": "A bit. When you want to tell me.",
+   "ref": "talk_neighbours.CHOICES.darto_why_back.opts.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Medyo po. Kapag gusto n'yo nang ikuwento."
+  },
+  {
+   "en": "No. You're here now. That's enough for me.",
+   "ref": "talk_neighbours.CHOICES.darto_why_back.opts.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hindi po. Nandito na kayo. Sapat na 'yon sa akin."
+  },
+  {
+   "en": "Honestly? A bit. When you want to tell me, I'll listen.",
+   "ref": "talk_neighbours.CHOICES.darto_why_back.opts.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sa totoo lang po? Medyo. Kapag gusto n'yo nang ikuwento, makikinig ako."
+  },
+  {
+   "en": "You're here. Yes.",
+   "ref": "talk_neighbours.CHOICES.darto_why_back.opts.0.2.0.1",
+   "who": "sad",
+   "mood": null,
+   "max": null,
+   "tr": "Nandito ako. Oo."
+  },
+  {
+   "en": "Your grandfather said almost the same. Almost the same words.",
+   "ref": "talk_neighbours.CHOICES.darto_why_back.opts.0.2.1.1",
+   "who": "happy",
+   "mood": null,
+   "max": null,
+   "tr": "Halos ganyan din ang sinabi ng lolo mo. Halos parehong-pareho ang mga salita."
+  },
+  {
+   "en": "They know. They're discreet. Best employees on the island.",
+   "ref": "talk_neighbours.CHOICES.darto_why_back.opts.1.2.0.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": "Alam nila. Maingat sila. Pinakamagagaling na empleyado sa isla."
+  },
+  {
+   "en": "When I want. Hm. That's a fair price.",
+   "ref": "talk_neighbours.CHOICES.darto_why_back.opts.2.2.0.1",
+   "who": "thinking",
+   "mood": null,
+   "max": null,
+   "tr": "Kapag gusto ko. Hm. Patas na presyo 'yan."
+  },
+  {
+   "en": "One day, then. Not today. One day.",
+   "ref": "talk_neighbours.CHOICES.darto_why_back.opts.2.2.1.1",
+   "who": "nervous",
+   "mood": null,
+   "max": null,
+   "tr": "Balang araw, kung gano'n. Hindi ngayon. Balang araw."
+  },
+  {
+   "en": "I took Nur an umbrella at the clinic. She said 'thank you, Pak'. Polite. Like I'm the neighbour.",
+   "ref": "talk_neighbours.CHOICES.darto_umbrella.line",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dinalhan ko si Nur ng payong sa klinika. 'Salamat po, Pak,' sabi niya. Magalang. Parang kapitbahay lang ako."
+  },
+  {
+   "en": "Keep showing up. Guests leave.",
+   "ref": "talk_neighbours.CHOICES.darto_umbrella.opts.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Patuloy lang po kayong dumating. Umaalis ang bisita."
+  },
+  {
+   "en": "Call her Bu Nurhayati back.",
+   "ref": "talk_neighbours.CHOICES.darto_umbrella.opts.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tawagin n'yo rin po siyang Bu Nurhayati."
+  },
+  {
+   "en": "Twelve years is long. Give her time.",
+   "ref": "talk_neighbours.CHOICES.darto_umbrella.opts.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Matagal po ang labindalawang taon. Bigyan n'yo siya ng oras."
+  },
+  {
+   "en": "Keep showing up. Guests leave. You don't.",
+   "ref": "talk_neighbours.CHOICES.darto_umbrella.opts.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Patuloy lang po kayong dumating. Umaalis ang bisita. Kayo, hindi."
+  },
+  {
+   "en": "Call her 'Bu Nurhayati' back until she cracks.",
+   "ref": "talk_neighbours.CHOICES.darto_umbrella.opts.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tawagin n'yo rin po siyang 'Bu Nurhayati' hanggang sa matawa siya."
+  },
+  {
+   "en": "Twelve years is long, Pak. She may need time more than honey.",
+   "ref": "talk_neighbours.CHOICES.darto_umbrella.opts.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Matagal po ang labindalawang taon, Pak. Baka mas kailangan niya ng oras kaysa pulot."
+  },
+  {
+   "en": "Guests leave. I don't. Steady, steady. I can do that.",
+   "ref": "talk_neighbours.CHOICES.darto_umbrella.opts.0.2.0.1",
+   "who": "thinking",
+   "mood": null,
+   "max": null,
+   "tr": "Umaalis ang bisita. Ako, hindi. Dahan-dahan, dahan-dahan. Kaya ko 'yan."
+  },
+  {
+   "en": "She'd win. She has her mother's face. That face never cracks.",
+   "ref": "talk_neighbours.CHOICES.darto_umbrella.opts.1.2.0.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": "Mananalo siya. Mukha ng nanay niya ang mukha niya. Hindi natitinag ang mukhang 'yon."
+  },
+  {
+   "en": "...That stings worse than the bees.",
+   "ref": "talk_neighbours.CHOICES.darto_umbrella.opts.2.2.0.1",
+   "who": "sad",
+   "mood": null,
+   "max": null,
+   "tr": "...Mas masakit 'yan kaysa kagat ng bubuyog."
+  },
+  {
+   "en": "Honey is what I have. Time, I'll find.",
+   "ref": "talk_neighbours.CHOICES.darto_umbrella.opts.2.2.1.1",
+   "who": "determined",
+   "mood": null,
+   "max": null,
+   "tr": "Pulot ang meron ako. Oras, hahanapin ko."
+  },
+  {
+   "en": "Okay, so— straight question. Is there any tape inside your cabinet? Any at all?",
+   "ref": "talk_neighbours.CHOICES.yuni_tape.line",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Okay, so— diretsong tanong. May tape ba sa loob ng cabinet mo? Kahit kaunti?"
+  },
+  {
+   "en": "Never. I'm scared of you.",
+   "ref": "talk_neighbours.CHOICES.yuni_tape.opts.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Wala. Takot ako sa'yo."
+  },
+  {
+   "en": "Only emotionally.",
+   "ref": "talk_neighbours.CHOICES.yuni_tape.opts.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Emotionally lang."
+  },
+  {
+   "en": "Once. The fan wire. Yesterday.",
+   "ref": "talk_neighbours.CHOICES.yuni_tape.opts.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Isang beses. Fan wire. Kahapon."
+  },
+  {
+   "en": "Never. I'm far too scared of you.",
+   "ref": "talk_neighbours.CHOICES.yuni_tape.opts.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Wala kahit kailan. Sobrang takot ako sa'yo."
+  },
+  {
+   "en": "Only emotionally. I'm holding it together with tape.",
+   "ref": "talk_neighbours.CHOICES.yuni_tape.opts.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Emotionally lang. Tape lang ang bumubuo sa akin."
+  },
+  {
+   "en": "Yes. Once. The fan wire. Yesterday. Sorry.",
+   "ref": "talk_neighbours.CHOICES.yuni_tape.opts.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Oo. Isang beses. Fan wire. Kahapon. Sorry."
+  },
+  {
+   "en": "Good. Healthy fear. Keep it.",
+   "ref": "talk_neighbours.CHOICES.yuni_tape.opts.0.2.0.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": "Mabuti. Healthy na takot. Ingatan mo."
+  },
+  {
+   "en": "Copy. That I can't fix. Coffee, maybe.",
+   "ref": "talk_neighbours.CHOICES.yuni_tape.opts.1.2.0.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": "Copy. 'Yan, hindi ko kayang ayusin. Kape, siguro."
+  },
+  {
+   "en": "Yesterday?!",
+   "ref": "talk_neighbours.CHOICES.yuni_tape.opts.2.2.0.1",
+   "who": "shocked",
+   "mood": null,
+   "max": null,
+   "tr": "Kahapon?!"
+  },
+  {
+   "en": "...Thank you for telling me. Most people hide it. Show me. Now.",
+   "ref": "talk_neighbours.CHOICES.yuni_tape.opts.2.2.1.1",
+   "who": "proud",
+   "mood": null,
+   "max": null,
+   "tr": "...Salamat sa pagsabi. Itinatago ng karamihan. Ipakita mo. Ngayon na."
+  },
+  {
+   "en": "Mama asked me if I'm happy. Out of nowhere, over rice. What kind of question is that?",
+   "ref": "talk_neighbours.CHOICES.yuni_mama_happy.line",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tinanong ako ni Mama kung masaya ako. Bigla na lang, habang kumakain. Anong klaseng tanong 'yon?"
+  },
+  {
+   "en": "The kind mothers ask when they know.",
+   "ref": "talk_neighbours.CHOICES.yuni_mama_happy.opts.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "'Yung klaseng tinatanong ng nanay kapag alam niya."
+  },
+  {
+   "en": "A diagnostic. Run the test.",
+   "ref": "talk_neighbours.CHOICES.yuni_mama_happy.opts.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Diagnostic. Patakbuhin mo ang test."
+  },
+  {
+   "en": "Are you?",
+   "ref": "talk_neighbours.CHOICES.yuni_mama_happy.opts.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Masaya ka ba?"
+  },
+  {
+   "en": "It's the kind mothers ask when they already know.",
+   "ref": "talk_neighbours.CHOICES.yuni_mama_happy.opts.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "'Yan 'yung klaseng tinatanong ng nanay kapag alam na niya."
+  },
+  {
+   "en": "A diagnostic. Run the test on yourself.",
+   "ref": "talk_neighbours.CHOICES.yuni_mama_happy.opts.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Diagnostic. Patakbuhin mo ang test sa sarili mo."
+  },
+  {
+   "en": "Well. Are you?",
+   "ref": "talk_neighbours.CHOICES.yuni_mama_happy.opts.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "So. Masaya ka ba?"
+  },
+  {
+   "en": "...Yeah. She does that. Reads me like a meter.",
+   "ref": "talk_neighbours.CHOICES.yuni_mama_happy.opts.0.2.0.1",
+   "who": "thinking",
+   "mood": null,
+   "max": null,
+   "tr": "...Oo. Ganyan siya. Binabasa niya ako na parang metro."
+  },
+  {
+   "en": "Running. Result: inconclusive. Mantap.",
+   "ref": "talk_neighbours.CHOICES.yuni_mama_happy.opts.1.2.0.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": "Tumatakbo. Resulta: inconclusive. Mantap."
+  },
+  {
+   "en": "...Am I? Hang on. Running it.",
+   "ref": "talk_neighbours.CHOICES.yuni_mama_happy.opts.2.2.0.1",
+   "who": "nervous",
+   "mood": null,
+   "max": null,
+   "tr": "...Masaya ba ako? Teka. Pinapatakbo ko."
+  },
+  {
+   "en": "Mostly. Mostly is a lot, actually.",
+   "ref": "talk_neighbours.CHOICES.yuni_mama_happy.opts.2.2.1.1",
+   "who": "thinking",
+   "mood": null,
+   "max": null,
+   "tr": "Halos. Malaki na ang halos, actually."
+  },
+  {
+   "en": "Ferry sent a job. Batam shipyard, four times the money. If you were me, would you go?",
+   "ref": "talk_neighbours.CHOICES.yuni_batam.line",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "May ipinasang trabaho si Ferry. Shipyard sa Batam, apat na beses ang sahod. Kung ikaw ako, pupunta ka ba?"
+  },
+  {
+   "en": "Go where you feel useful.",
+   "ref": "talk_neighbours.CHOICES.yuni_batam.opts.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pumunta ka kung saan ka may silbi."
+  },
+  {
+   "en": "Only if you take me and the PLC.",
+   "ref": "talk_neighbours.CHOICES.yuni_batam.opts.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kung isasama mo lang ako at ang PLC."
+  },
+  {
+   "en": "Stay. Selfishly, I need you.",
+   "ref": "talk_neighbours.CHOICES.yuni_batam.opts.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dito ka lang. Makasarili, pero kailangan kita."
+  },
+  {
+   "en": "Go where you feel useful. Molaö will survive.",
+   "ref": "talk_neighbours.CHOICES.yuni_batam.opts.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pumunta ka kung saan ka may silbi. Kakayanin ng Molaö."
+  },
+  {
+   "en": "Only if you take the PLC. And me. And the mangoes.",
+   "ref": "talk_neighbours.CHOICES.yuni_batam.opts.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kung isasama mo lang ang PLC. At ako. At ang mga mangga."
+  },
+  {
+   "en": "Honestly? I'd want you to stay. Selfishly, I need you.",
+   "ref": "talk_neighbours.CHOICES.yuni_batam.opts.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Totoo lang? Gusto kong dito ka lang. Makasarili, pero kailangan kita."
+  },
+  {
+   "en": "Where I feel useful. Okay. Copy. That's... a hard one, actually.",
+   "ref": "talk_neighbours.CHOICES.yuni_batam.opts.0.2.0.1",
+   "who": "thinking",
+   "mood": null,
+   "max": null,
+   "tr": "Kung saan ako may silbi. Okay. Copy. 'Yan ay... mahirap, actually."
+  },
+  {
+   "en": "Excess baggage. Mostly mangoes.",
+   "ref": "talk_neighbours.CHOICES.yuni_batam.opts.1.2.0.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": "Excess baggage. Karamihan mangga."
+  },
+  {
+   "en": "...Oh. That is not what I thought you would say.",
+   "ref": "talk_neighbours.CHOICES.yuni_batam.opts.2.2.0.1",
+   "who": "shocked",
+   "mood": null,
+   "max": null,
+   "tr": "...Oh. Hindi 'yan ang inaasahan kong sasabihin mo."
+  },
+  {
+   "en": "That's useful data. Logging it.",
+   "ref": "talk_neighbours.CHOICES.yuni_batam.opts.2.2.1.1",
+   "who": "happy",
+   "mood": null,
+   "max": null,
+   "tr": "Useful na data 'yan. Ilo-log ko."
+  },
+  {
+   "en": "Pak Darto. One of your bees stung my best duck. On the beak.",
+   "ref": "talk_neighbours.BANTER.sari_darto_ducks.lines.0.2",
+   "who": "sari",
+   "mood": "determined",
+   "max": null,
+   "tr": "Pak Darto. Kinagat ng isa sa mga bubuyog mo ang pinakamagaling kong pato. Sa tuka."
+  },
+  {
+   "en": "Alamak. Your duck was chasing her, Bu. She defended her honour, lah.",
+   "ref": "talk_neighbours.BANTER.sari_darto_ducks.lines.1.2",
+   "who": "darto",
+   "mood": "shocked",
+   "max": null,
+   "tr": "Alamak. Hinahabol siya ng pato n'yo, Bu. Ipinagtanggol lang niya ang dangal niya, lah."
+  },
+  {
+   "en": "My duck has no interest in your bee's honour.",
+   "ref": "talk_neighbours.BANTER.sari_darto_ducks.lines.2.2",
+   "who": "sari",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Walang pakialam ang pato ko sa dangal ng bubuyog mo."
+  },
+  {
+   "en": "Then we agree, as usual. Blame the duck.",
+   "ref": "talk_neighbours.BANTER.sari_darto_ducks.lines.3.2",
+   "who": "darto",
+   "mood": "laugh",
+   "max": null,
+   "tr": "E di magkasundo tayo, gaya ng dati. Sisihin ang pato."
+  },
+  {
+   "en": "Blame the duck. Friday eggs still coming to Salma?",
+   "ref": "talk_neighbours.BANTER.sari_darto_ducks.lines.4.2",
+   "who": "sari",
+   "mood": "happy",
+   "max": null,
+   "tr": "Sisihin ang pato. Tuloy pa rin ba ang itlog tuwing Biyernes kay Salma?"
+  },
+  {
+   "en": "Friday eggs, Christmas honey. The animals can fight. We have a contract.",
+   "ref": "talk_neighbours.BANTER.sari_darto_ducks.lines.5.2",
+   "who": "darto",
+   "mood": "happy",
+   "max": null,
+   "tr": "Itlog tuwing Biyernes, pulot tuwing Pasko. Mag-away man ang mga hayop. May kontrata tayo."
+  },
+  {
+   "en": "Ina Mawar. Seven o'clock. You know what I'm here for.",
+   "ref": "talk_neighbours.BANTER.sari_mawar_seven.lines.0.2",
+   "who": "sari",
+   "mood": "happy",
+   "max": null,
+   "tr": "Ina Mawar. Alas-siyete. Alam mo na kung bakit ako nandito."
+  },
+  {
+   "en": "Hadia duria? I'll tell you: chillies up, eggs down, Pak Jeremi's hedge flat again.",
+   "ref": "talk_neighbours.BANTER.sari_mawar_seven.lines.1.2",
+   "who": "mawar",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Hadia duria? Sasabihin ko sa'yo: taas ang sili, baba ang itlog, patag na naman ang halamang-bakod ni Pak Jeremi."
+  },
+  {
+   "en": "Eggs down? Whose eggs?",
+   "ref": "talk_neighbours.BANTER.sari_mawar_seven.lines.2.2",
+   "who": "sari",
+   "mood": "shocked",
+   "max": null,
+   "tr": "Baba ang itlog? Kaninong itlog?"
+  },
+  {
+   "en": "Not yours, sayang. Never yours. ...But you didn't hear it from me.",
+   "ref": "talk_neighbours.BANTER.sari_mawar_seven.lines.3.2",
+   "who": "mawar",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Hindi sa'yo, sayang. Kailanman hindi sa'yo. ...Pero hindi sa akin galing 'yan, ha."
+  },
+  {
+   "en": "I heard it from you. I'll hear the rest from my ducks.",
+   "ref": "talk_neighbours.BANTER.sari_mawar_seven.lines.4.2",
+   "who": "sari",
+   "mood": "determined",
+   "max": null,
+   "tr": "Sa'yo ko narinig. Sa mga pato ko na lang aalamin ang iba."
+  },
+  {
+   "en": "Pendeta. You've got your 'small request' face on.",
+   "ref": "talk_neighbours.BANTER.sari_lase_choir.lines.0.2",
+   "who": "sari",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Pendeta. Suot n'yo na naman ang mukhang 'maliit na pakiusap'."
+  },
+  {
+   "en": "Bu Sari, for Sunday. Three things.",
+   "ref": "talk_neighbours.BANTER.sari_lase_choir.lines.1.2",
+   "who": "lase",
+   "mood": "happy",
+   "max": null,
+   "tr": "Bu Sari, para sa Linggo. Tatlong bagay."
+  },
+  {
+   "en": "Softer in verse two. Softer in verse three. Breathe. And softer in the chorus.",
+   "ref": "talk_neighbours.BANTER.sari_lase_choir.lines.2.2",
+   "who": "lase",
+   "mood": "proud",
+   "max": null,
+   "tr": "Mas mahina sa ikalawang verse. Mas mahina sa ikatlong verse. Huminga. At mas mahina sa chorus."
+  },
+  {
+   "en": "That's four things. And I have one: a shorter sermon.",
+   "ref": "talk_neighbours.BANTER.sari_lase_choir.lines.3.2",
+   "who": "sari",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Apat na bagay 'yan. At may isa ako: mas maikling sermon."
+  },
+  {
+   "en": "Amen to that. Neither of us will manage it.",
+   "ref": "talk_neighbours.BANTER.sari_lase_choir.lines.4.2",
+   "who": "lase",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Amen diyan. Walang isa man sa atin ang magtatagumpay."
+  },
+  {
+   "en": "Koh! Twenty jars of honey, the big ones. Family size.",
+   "ref": "talk_neighbours.BANTER.darto_hendra_jars.lines.0.2",
+   "who": "darto",
+   "mood": "happy",
+   "max": null,
+   "tr": "Koh! Dalawampung garapon ng pulot, 'yung malalaki. Pampamilya."
+  },
+  {
+   "en": "Very interesting. Now imagine with me: sixty tiny jars. Each with a ribbon.",
+   "ref": "talk_neighbours.BANTER.darto_hendra_jars.lines.1.2",
+   "who": "hendra",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Napaka-interesting. Ngayon, isipin mo kasama ko: animnapung maliliit na garapon. Bawat isa may ribbon."
+  },
+  {
+   "en": "Sixty tiny jars is three times the washing up, Koh.",
+   "ref": "talk_neighbours.BANTER.darto_hendra_jars.lines.2.2",
+   "who": "darto",
+   "mood": "shocked",
+   "max": null,
+   "tr": "Ang animnapung maliit na garapon ay tatlong beses na hugasin, Koh."
+  },
+  {
+   "en": "And three times the cuan. The city loves a ribbon.",
+   "ref": "talk_neighbours.BANTER.darto_hendra_jars.lines.3.2",
+   "who": "hendra",
+   "mood": "proud",
+   "max": null,
+   "tr": "At tatlong beses ang cuan. Mahal ng lungsod ang ribbon."
+  },
+  {
+   "en": "Ribbons are for presents. Honey is for breakfast. Big jars, lah.",
+   "ref": "talk_neighbours.BANTER.darto_hendra_jars.lines.4.2",
+   "who": "darto",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Ang ribbon ay para sa regalo. Ang pulot ay para sa almusal. Malalaking garapon, lah."
+  },
+  {
+   "en": "Haiya. Twenty big jars. Friends' price. Almost.",
+   "ref": "talk_neighbours.BANTER.darto_hendra_jars.lines.5.2",
+   "who": "hendra",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Haiya. Dalawampung malaking garapon. Presyong kaibigan. Halos."
+  },
+  {
+   "en": "Ama Dodo. Friday again. The question: bees or fish, which is stupider?",
+   "ref": "talk_neighbours.BANTER.darto_dodo_fish.lines.0.2",
+   "who": "darto",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Ama Dodo. Biyernes na naman. Ang tanong: bubuyog o isda, alin ang mas tanga?"
+  },
+  {
+   "en": "Hm. A fish swims into a net. A bee dies stinging. The fish, at least, didn't mean it.",
+   "ref": "talk_neighbours.BANTER.darto_dodo_fish.lines.1.2",
+   "who": "dodo",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Hm. Lumalangoy ang isda papasok sa lambat. Namamatay ang bubuyog sa pagkagat. Ang isda, kahit papaano, hindi sinadya."
+  },
+  {
+   "en": "A bee makes honey. A fish makes... more fish.",
+   "ref": "talk_neighbours.BANTER.darto_dodo_fish.lines.2.2",
+   "who": "darto",
+   "mood": "determined",
+   "max": null,
+   "tr": "Gumagawa ng pulot ang bubuyog. Ang isda, gumagawa ng... mas maraming isda."
+  },
+  {
+   "en": "More fish is the whole idea. The sea decides.",
+   "ref": "talk_neighbours.BANTER.darto_dodo_fish.lines.3.2",
+   "who": "dodo",
+   "mood": "proud",
+   "max": null,
+   "tr": "Ang mas maraming isda ang buong punto. Dagat ang magpapasya."
+  },
+  {
+   "en": "Next Friday, then. Same question.",
+   "ref": "talk_neighbours.BANTER.darto_dodo_fish.lines.4.2",
+   "who": "darto",
+   "mood": "happy",
+   "max": null,
+   "tr": "Sa susunod na Biyernes, kung gano'n. Parehong tanong."
+  },
+  {
+   "en": "Next Friday. Bring honey. I'll bring an argument this big.",
+   "ref": "talk_neighbours.BANTER.darto_dodo_fish.lines.5.2",
+   "who": "dodo",
+   "mood": "happy",
+   "max": null,
+   "tr": "Sa susunod na Biyernes. Magdala ka ng pulot. Magdadala ako ng argumentong ganito kalaki."
+  },
+  {
+   "en": "dr. Rina! A small jar. For the clinic. Only for the clinic.",
+   "ref": "talk_neighbours.BANTER.darto_rina_clinic.lines.0.2",
+   "who": "darto",
+   "mood": "nervous",
+   "max": null,
+   "tr": "dr. Rina! Maliit na garapon. Para sa klinika. Para lang sa klinika."
+  },
+  {
+   "en": "Kek mana, Pak Darto? That's the fourth jar 'for the clinic' this month.",
+   "ref": "talk_neighbours.BANTER.darto_rina_clinic.lines.1.2",
+   "who": "rina",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Kek mana, Pak Darto? Pang-apat na garapon na 'yan 'para sa klinika' ngayong buwan."
+  },
+  {
+   "en": "The clinic is very busy. There's a student there, working so hard. For example.",
+   "ref": "talk_neighbours.BANTER.darto_rina_clinic.lines.2.2",
+   "who": "darto",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Napaka-busy ng klinika. May estudyante roon, sobrang sipag. Halimbawa lang."
+  },
+  {
+   "en": "Nur is doing well. Quick hands, kind with the old ones. Take the jar home.",
+   "ref": "talk_neighbours.BANTER.darto_rina_clinic.lines.3.2",
+   "who": "rina",
+   "mood": "happy",
+   "max": null,
+   "tr": "Mahusay si Nur. Mabilis ang kamay, mabait sa matatanda. Iuwi n'yo na ang garapon."
+  },
+  {
+   "en": "Quick and kind. Steady, steady. ...Keep the jar, Doctor. I insist.",
+   "ref": "talk_neighbours.BANTER.darto_rina_clinic.lines.4.2",
+   "who": "darto",
+   "mood": "starstruck",
+   "max": null,
+   "tr": "Mabilis at mabait. Dahan-dahan, dahan-dahan. ...Sa inyo na ang garapon, Dok. Pinipilit ko."
+  },
+  {
+   "en": "Pak Jeremi. You called. Something about Si Gajah's horn?",
+   "ref": "talk_neighbours.BANTER.yuni_jeremy_mbak.lines.0.2",
+   "who": "yuni",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Pak Jeremi. Tumawag po kayo. Tungkol sa busina ng Si Gajah?"
+  },
+  {
+   "en": "Good mooorning, Mbak Yuni! The horn has gone silent! Tragic segment!",
+   "ref": "talk_neighbours.BANTER.yuni_jeremy_mbak.lines.1.2",
+   "who": "jeremy",
+   "mood": "starstruck",
+   "max": null,
+   "tr": "Magandang umagaaa, Mbak Yuni! Natahimik ang busina! Trahedyang segment!"
+  },
+  {
+   "en": "Kak, Pak Jeremi. Kak. Okay, so— it's silent because you wired it to the headlight.",
+   "ref": "talk_neighbours.BANTER.yuni_jeremy_mbak.lines.2.2",
+   "who": "yuni",
+   "mood": "determined",
+   "max": null,
+   "tr": "Kak, Pak Jeremi. Kak. Okay, so— tahimik 'yan kasi ikinabit n'yo sa headlight."
+  },
+  {
+   "en": "A bold design choice, for the listeners at home.",
+   "ref": "talk_neighbours.BANTER.yuni_jeremy_mbak.lines.3.2",
+   "who": "jeremy",
+   "mood": "proud",
+   "max": null,
+   "tr": "Isang matapang na design choice, para sa mga nakikinig sa bahay."
+  },
+  {
+   "en": "Now every time you honk, you blind a goat. Copy?",
+   "ref": "talk_neighbours.BANTER.yuni_jeremy_mbak.lines.4.2",
+   "who": "yuni",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Ngayon, tuwing bubusina kayo, nabubulag ang isang kambing. Copy?"
+  },
+  {
+   "en": "Bah! And Bang Jeremi... has made an error. Jeremi, off air.",
+   "ref": "talk_neighbours.BANTER.yuni_jeremy_mbak.lines.5.2",
+   "who": "jeremy",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Bah! At si Bang Jeremi... ay nagkamali. Jeremi, off air."
+  },
+  {
+   "en": "dr. Rina, your vaccine fridge is holding four degrees. Steady as a rock.",
+   "ref": "talk_neighbours.BANTER.yuni_rina_fridge.lines.0.2",
+   "who": "yuni",
+   "mood": "happy",
+   "max": null,
+   "tr": "dr. Rina, nasa apat na degrees ang vaccine ref n'yo. Matatag na parang bato."
+  },
+  {
+   "en": "Kek mana, Yuni? Your mama walked to the gate yesterday. On her own.",
+   "ref": "talk_neighbours.BANTER.yuni_rina_fridge.lines.1.2",
+   "who": "rina",
+   "mood": "happy",
+   "max": null,
+   "tr": "Kek mana, Yuni? Naglakad ang mama mo hanggang tarangkahan kahapon. Mag-isa."
+  },
+  {
+   "en": "On her own? Okay, so— she told me she was resting.",
+   "ref": "talk_neighbours.BANTER.yuni_rina_fridge.lines.2.2",
+   "who": "yuni",
+   "mood": "shocked",
+   "max": null,
+   "tr": "Mag-isa? Okay, so— sabi niya sa akin nagpapahinga siya."
+  },
+  {
+   "en": "She lied. Mothers do. The foot's healing. Slowly.",
+   "ref": "talk_neighbours.BANTER.yuni_rina_fridge.lines.3.2",
+   "who": "rina",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Nagsinungaling siya. Ganyan ang mga nanay. Gumagaling ang paa. Dahan-dahan."
+  },
+  {
+   "en": "I hate 'slowly'. ...I'll take 'slowly'.",
+   "ref": "talk_neighbours.BANTER.yuni_rina_fridge.lines.4.2",
+   "who": "yuni",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Ayoko ng 'dahan-dahan'. ...Sige, tatanggapin ko ang 'dahan-dahan'."
+  },
+  {
+   "en": "You keep my fridge, I keep your mama. Best trade on the coast.",
+   "ref": "talk_neighbours.BANTER.yuni_rina_fridge.lines.5.2",
+   "who": "rina",
+   "mood": "proud",
+   "max": null,
+   "tr": "Ikaw sa ref ko, ako sa mama mo. Pinakamagandang palitan sa baybayin."
+  },
+  {
+   "en": "Pak Ndruru, is that for me? You've got the 'strictly confidential' walk.",
+   "ref": "talk_neighbours.BANTER.yuni_ndruru_parcel.lines.0.2",
+   "who": "yuni",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Pak Ndruru, para sa akin po ba 'yan? 'Strictly confidential' ang lakad n'yo."
+  },
+  {
+   "en": "Gea, Yuni, electrician, Molaö! From Batam. Strictly confidential.",
+   "ref": "talk_neighbours.BANTER.yuni_ndruru_parcel.lines.1.2",
+   "who": "ndruru",
+   "mood": "proud",
+   "max": null,
+   "tr": "Gea, Yuni, electrician, Molaö! Mula sa Batam. Strictly confidential."
+  },
+  {
+   "en": "It's from Ferry. It'll be another photo of a switchboard. Printed.",
+   "ref": "talk_neighbours.BANTER.yuni_ndruru_parcel.lines.2.2",
+   "who": "yuni",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Galing kay Ferry 'yan. Litrato na naman 'yan ng switchboard. Naka-print."
+  },
+  {
+   "en": "Three photos, by the weight. Very clean switchboards, I'd say.",
+   "ref": "talk_neighbours.BANTER.yuni_ndruru_parcel.lines.3.2",
+   "who": "ndruru",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Tatlong litrato, sa bigat. Napakalinis na mga switchboard, sa tingin ko."
+  },
+  {
+   "en": "You can tell a switchboard by its weight?",
+   "ref": "talk_neighbours.BANTER.yuni_ndruru_parcel.lines.4.2",
+   "who": "yuni",
+   "mood": "shocked",
+   "max": null,
+   "tr": "Nalalaman n'yo ang switchboard sa bigat?"
+  },
+  {
+   "en": "Twenty-two years of post. And thanks to your headlight I read every postcard now.",
+   "ref": "talk_neighbours.BANTER.yuni_ndruru_parcel.lines.5.2",
+   "who": "ndruru",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Dalawampu't dalawang taon sa koreo. At salamat sa headlight mo, nababasa ko na ang bawat postcard."
+  }
+ ]
+}

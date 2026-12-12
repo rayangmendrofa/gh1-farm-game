@@ -51,12 +51,31 @@
     9: "###/#.#/###/..#/##.", "!": "#/#/#/./#", "?": "##./..#/.#./.../.#.", ".": "./././././#", "'": "#/#/././.", "-": ".../.../###/.../...", "<": "..#/.#./#../.#./..#", ">": "#../.#./..#/.#./#..", "/": "..#/..#/.#./#../#..", ":": "./#/./#/.",
   };
   const GL = {}; for (const k in FONT) GL[k] = FONT[k].split("/");
-  const tw = s => [...s.toUpperCase()].reduce((a, ch) => a + (GL[ch] ? GL[ch][0].length : 2) + 1, -1);
+  const EN = I18N.lang === "en", up = s => (EN ? s : I18N.clean(s)).toUpperCase();
+  const spells = s => EN || [...up(s)].every(ch => ch === " " || GL[ch]);
+  const SCRIPT = {};
+  const SK = 3;                                      // letters the 5-pixel font lacks (Thai): written at 3x, and a game pixel is on when
+  function scriptImg(s, col) {                       // 2 of its 9 sub-pixels are, so thin strokes, tone marks, ! and · survive at 7 px
+    const k = s + "|" + col; if (SCRIPT[k]) return SCRIPT[k];   // made once per string and colour (only hoisted labels come here)
+    const font = `${7 * SK}px ${I18N.SCRIPT_STACK}`, m = canvas2(1, 1).getContext("2d"); m.font = font;
+    const w = Math.max(1, Math.ceil(m.measureText(s).width / SK)), big = canvas2(w * SK, 10 * SK), q = big.getContext("2d");
+    q.font = font; q.fillStyle = "#000"; q.fillText(s, 0, 7 * SK);
+    const a = q.getImageData(0, 0, w * SK, 10 * SK).data, c = canvas2(w, 10), cq = c.getContext("2d");
+    cq.fillStyle = col;
+    for (let y = 0; y < 10; y++) for (let x0 = 0; x0 < w; x0++) {
+      let n = 0;
+      for (let j = 0; j < SK; j++) for (let i = 0; i < SK; i++) n += a[((y * SK + j) * w * SK + x0 * SK + i) * 4 + 3] >= 115;
+      if (n >= 2) cq.fillRect(x0, y, 1, 1);
+    }
+    return SCRIPT[k] = c;
+  }
+  const tw = s => spells(s) ? [...up(s)].reduce((a, ch) => a + (GL[ch] ? GL[ch][0].length : 2) + 1, -1) : scriptImg(s, INK).width;
   const txt = (s, x0, y0, col, sh = null) => {      // a tiny 5-pixel-high font, with an optional drop shadow
     const b = Math.round(y0);
+    if (!spells(s)) { for (const pass of sh ? [sh, col] : [col]) { const d = pass === col ? 0 : 1; x.drawImage(scriptImg(s, pass), Math.round(x0) + d, b - 2 + d); } return; }
     for (const pass of sh ? [sh, col] : [col]) {
       let a = Math.round(x0); const d = pass === col ? 0 : 1;
-      for (const ch of s.toUpperCase()) {
+      for (const ch of up(s)) {
         const g = GL[ch]; if (!g) { a += 3; continue; }
         g.forEach((row, j) => { for (let i = 0; i < row.length; i++) if (row[i] === "#") r(a + i + d, b + j + d, 1, 1, pass); });
         a += g[0].length + 1;
@@ -78,7 +97,16 @@
     if (fw > 0) { r(a, b, fw, h, col); r(a, b, fw, 1, L(col, 0.5)); if (h > 2) r(a, b + h - 1, fw, 1, D(col, 0.3)); }
   };
   const plate = (a, b, w, h) => { alpha(0.55, () => r(a, b, w, h, "#10131c")); r(a, b, w, 1, "#ffffff22"); };
-  const hint = (s, a, b) => { const w = tw(s) + 6; plate(a, b, w, 9); txt(s, a + 3, b + 2, "#fff4c0", INK); };
+  const hint = (s, a, b) => { const w = tw(s) + 6; if (!EN) a = Math.max(1, Math.min(a, W - 1 - w)); plate(a, b, w, 9); txt(s, a + 3, b + 2, "#fff4c0", INK); };   // a longer translation stays on the picture
+  // the canvas words, looked up once (the language is fixed for a page load)
+  const LB = {
+    nextRow: t("NEXT ROW"), getReady: t("GET READY"), bees: t("BEES"), tapPuff: t("TAP: PUFF"), holdLift: t("HOLD: LIFT"), wiring: t("WIRING"),
+    holdLeft: t("< HOLD LEFT"), holdRight: t("HOLD RIGHT >"), wind: t("WIND"), reelIn: t("HOLD: REEL IN"), catch: t("CATCH"), waitBite: t("WAIT FOR THE BITE..."),
+    tapNow: t("TAP NOW!"), moo: t("MOO"), pump: t("PUMP"), key: t("KEY"), tapPump: t("TAP LEFT: PUMP"), tapKey: t("TAP RIGHT: KEY"), city: t("CITY"), local: t("LOCAL"),
+    brake: t("HOLD TO BRAKE AT THE SIGN"), flag: t("TAP WHEN A RED FLAG IS IN THE RING"), lane: t("TAP A LINE, OR UP / DOWN"), mend: t("TAP A HOLE TO MEND IT"),
+    off: t("OFF"), on: t("ON"), waa: t("WAA"), slide: t("HOLD LEFT / RIGHT TO SLIDE"), pour: t("HOLD TO POUR, STOP BEFORE THE LINE"),
+  };
+  LB.cityLocal = `< ${LB.city}    ${LB.local} >`;
   const sparkle = (sx, sy, t, col = "#fff4c0") => { const k = Math.floor(t / 90) % 3; r(sx, sy - 1 - k, 1, 3 + k * 2, col); r(sx - 1 - k, sy, 3 + k * 2, 1, col); r(sx, sy, 1, 1, "#ffffff"); };
 
   // ------------------------------------------------------------------ little pictures: goods, symbols, catfish (16 x 16, outlined, kept)
@@ -255,13 +283,13 @@
         for (const p of R.sari) if (!p.done && s.mx + 12 >= p.x) { p.done = true; s.sariT = t; }
         for (const p of R.spots) if (!p.done && !p.miss && s.mx > p.x + 7) {
           p.miss = true; s.misses++;
-          if (s.misses >= 4 || s.misses + s.off >= 7) return lose("Too many gaps in the rows. Bu Sari will have to fill them in.");
-          mistake("Missed a peg: that leaves a gap in the row.");
+          if (s.misses >= 4 || s.misses + s.off >= 7) return lose(I18N.t("Too many gaps in the rows. Bu Sari will have to fill them in."));
+          mistake(I18N.t("Missed a peg: that leaves a gap in the row."));
         }
         if (s.mx > 184) { s.row++; if (s.row >= 3) return win(); s.mx = 8; s.v += 6; s.pause = 0.8; }
       }
       const n = s.rows.reduce((a, R) => a + R.spots.filter(p => p.done).length, 0);
-      status(`Row <b>${Math.min(3, s.row + 1)} / 3</b> · planted <b>${n} / 18</b> · dead straight ${s.straight}`);
+      status(I18N.t("Row <b>{row} / 3</b> · planted <b>{n} / 18</b> · dead straight {k}", {row: Math.min(3, s.row + 1), n, k: s.straight}));
     },
     press(s, t) {
       if (s.pause > 0 || s.row >= 3) return;
@@ -273,8 +301,8 @@
         SFX.plop(); s.rip.push({x: p.x, y: R.y, t, a: 0});
       } else {
         SFX.splash(); s.rip.push({x: Math.round(s.mx), y: R.y, t, a: 0}); s.off++;
-        if (s.misses + s.off >= 7) return lose("The rows came out a mess. Bu Sari laughs and replants them.");
-        mistake("Off the mark: plant right on the pegs.");
+        if (s.misses + s.off >= 7) return lose(I18N.t("The rows came out a mess. Bu Sari laughs and replants them."));
+        mistake(I18N.t("Off the mark: plant right on the pegs."));
       }
     },
     down(s, px, py, t) { this.press(s, t); },
@@ -303,7 +331,7 @@
         if (k === s.row && s.pause <= 0) { const mx = Math.round(s.mx); alpha(0.35, () => r(mx - 2, R.y + 4, 6, 1, "#000000")); r(mx - 2, R.y + 3, 5, 1, "#f2c14e"); r(mx - 1, R.y + 2, 3, 1, "#f2c14e"); r(mx, R.y + 1, 1, 1, "#fff4c0"); }
       });
       for (const q of s.rip) alpha((1 - q.a) * 0.7, () => { x.strokeStyle = "#e8f6f4"; x.lineWidth = 1; x.beginPath(); x.ellipse(q.x + 0.5, q.y + 0.5, 2 + q.a * 9, 1 + q.a * 3, 0, 0, 7); x.stroke(); });
-      if (s.pause > 0 && s.row < 3) hint(s.row ? "NEXT ROW" : "GET READY", 70, 4);
+      if (s.pause > 0 && s.row < 3) hint(s.row ? LB.nextRow : LB.getReady, 70, 4);
     },
   };
 
@@ -354,12 +382,12 @@
       s.smoke = s.smoke.filter(q => q.a < 1.6);
       if (s.ag >= 1) {
         s.stings++; s.stingT = t; s.ag = 0.55; s.lift = Math.max(0, s.lift - 0.4); s.lifting = false;
-        if (s.stings >= 3) return lose("Three stings! The bees chased you off. Smoke them before you lift.");
-        mistake("Ouch, a sting! Puff some smoke before you lift.");
+        if (s.stings >= 3) return lose(I18N.t("Three stings! The bees chased you off. Smoke them before you lift."));
+        mistake(I18N.t("Ouch, a sting! Puff some smoke before you lift."));
       }
       if (s.lift >= 1) { s.got++; s.lift = 0; s.fly = t; SFX.coin(); if (s.got >= s.need) return win(); }
-      const mood = s.ag < 0.45 ? `<span class="ok">calm</span>` : s.ag < 0.75 ? "buzzing" : `<b class="bad">angry!</b>`;
-      status(`Frames <b>${s.got} / ${s.need}</b> · bees ${mood}${s.calm > 0 ? " · smoked" : ""}`);
+      const mood = s.ag < 0.45 ? `<span class="ok">${I18N.t("calm")}</span>` : s.ag < 0.75 ? I18N.t("buzzing") : `<b class="bad">${I18N.t("angry!")}</b>`;
+      status(I18N.t("Frames <b>{n} / {of}</b> · bees {mood}", {n: s.got, of: s.need, mood}) + (s.calm > 0 ? " · " + I18N.t("smoked") : ""));
     },
     down(s, px, py, t) { if (px < 90) this.puff(s, t); else s.lifting = true; },
     up(s) { s.lifting = false; },
@@ -403,8 +431,8 @@
         const bx = Math.round(cx + Math.cos(b.a) * R), by = Math.round(cy + Math.sin(b.a * 1.3 + b.ph) * R * 0.5 + Math.sin(t / 150 + b.ph));
         r(bx, by, 2, 1, "#f2c14e"); r(bx + (b.sp > 0 ? 1 : 0), by, 1, 1, "#2a2216"); if ((t / 40 + i) % 2 < 1) alpha(0.8, () => r(bx, by - 1, 1, 1, "#ffffff"));
       }
-      plate(4, 3, 58, 12); txt("BEES", 7, 6, "#fff4c0", INK); bar(26, 7, 32, 3, s.ag, mix("#43a047", "#e0574b", s.ag));
-      hint("TAP: PUFF", 52, 104); hint("HOLD: LIFT", 112, 104);
+      plate(4, 3, 58, 12); txt(LB.bees, 7, 6, "#fff4c0", INK); bar(26, 7, 32, 3, s.ag, mix("#43a047", "#e0574b", s.ag));
+      hint(LB.tapPuff, 52, 104); hint(LB.holdLift, 112, 104);
       if (t - s.stingT < 220) alpha(0.22, () => r(0, 0, W, H, "#e0574b"));
     },
   };
@@ -441,8 +469,8 @@
       const a = Math.abs(s.th);
       if (a >= 1) {
         s.falls++; s.th = 0; s.drift = 0; s.target = 0.1; s.prog = Math.max(0, s.prog - 0.12); s.wobT = t;
-        if (s.falls >= 3) return lose("Yuni climbed down: the ladder was too wobbly today.");
-        mistake("Whoa! The ladder tipped and Yuni grabbed the pole.");
+        if (s.falls >= 3) return lose(I18N.t("Yuni climbed down: the ladder was too wobbly today."));
+        mistake(I18N.t("Whoa! The ladder tipped and Yuni grabbed the pole."));
       } else if (a < 0.35) {
         s.prog += dt / 14;
         if (Math.random() < dt * 14) s.sparks.push({x: 0, y: 0, vx: (Math.random() - 0.5) * 50, vy: -Math.random() * 40, a: 0});
@@ -450,7 +478,7 @@
       for (const p of s.sparks) { p.a += dt; p.x += p.vx * dt; p.y += p.vy * dt; p.vy += 120 * dt; }
       s.sparks = s.sparks.filter(p => p.a < 0.5);
       if (s.prog >= 1) return win();
-      status(`Wiring <b>${Math.round(s.prog * 100)} %</b> · ${a < 0.35 ? `<span class="ok">steady</span>` : `<b class="bad">wobbling: lean it ${s.th > 0 ? "left ←" : "right →"}</b>`}`);
+      status(I18N.t("Wiring <b>{n} %</b> · {state}", {n: Math.round(s.prog * 100), state: a < 0.35 ? `<span class="ok">${I18N.t("steady")}</span>` : `<b class="bad">${s.th > 0 ? I18N.t("wobbling: lean it left ←") : I18N.t("wobbling: lean it right →")}</b>`}));
     },
     down(s, px) { s.push = px < W / 2 ? -1 : 1; },
     move(s, px) { if (s.push) s.push = px < W / 2 ? -1 : 1; },
@@ -487,8 +515,8 @@
       r(11, 7, 52, 4, "#9ad06a"); r(11, 7, 52, 1, "#c8f0a0"); alpha(0.45, () => { r(11, 7, 8, 4, "#e0574b"); r(55, 7, 8, 4, "#e0574b"); });
       r(37 - 9, 6, 1, 6, "#2a4a1a"); r(37 + 9, 6, 1, 6, "#2a4a1a");
       const bxp = 37 + clamp(s.th, -1, 1) * 23; oval(bxp, 9, 3, 1.6, "#f4fbf0"); r(bxp - 2, 8, 2, 1, "#ffffff");
-      plate(122, 3, 66, 12); txt("WIRING", 125, 6, "#fff4c0", INK); bar(152, 7, 32, 3, s.prog, "#f2c14e");
-      hint("< HOLD LEFT", 4, 101); hint("HOLD RIGHT >", 188 - tw("HOLD RIGHT >") - 6, 101);
+      plate(122, 3, 66, 12); txt(LB.wiring, 125, 6, "#fff4c0", INK); bar(152, 7, 32, 3, s.prog, "#f2c14e");
+      hint(LB.holdLeft, 4, 101); hint(LB.holdRight, 188 - tw(LB.holdRight) - 6, 101);
       if (t - s.wobT < 220) alpha(0.22, () => r(0, 0, W, H, "#e0574b"));
     },
   };
@@ -532,8 +560,8 @@
         if (s.i >= s.len) { s.phase = "input"; s.pos = 0; }
         else { const k = s.seq[s.i++]; s.lit = k; s.litT = t; s.tm = 0.8; SFX.note(k); }
       }
-      const word = s.phase === "input" ? `your turn: <b>${s.pos} / ${s.len}</b>` : s.phase === "show" ? "listen…" : "he takes a breath…";
-      status(`Story <b>${s.len - 2} / 3</b> · ${word}`);
+      const word = s.phase === "input" ? I18N.t("your turn: <b>{n} / {of}</b>", {n: s.pos, of: s.len}) : s.phase === "show" ? I18N.t("listen…") : I18N.t("he takes a breath…");
+      status(I18N.t("Story <b>{n} / 3</b> · {word}", {n: s.len - 2, word}));
     },
     pick(s, k, t) {
       if (s.phase !== "input") return;
@@ -547,8 +575,8 @@
         }
       } else {
         s.wrong++;
-        if (s.wrong >= 3) return lose("The story got muddled. Ama Faogöli will tell it again another day.");
-        mistake("That's not how it went. Listen again…"); s.phase = "wait"; s.tm = 1.2;
+        if (s.wrong >= 3) return lose(I18N.t("The story got muddled. Ama Faogöli will tell it again another day."));
+        mistake(I18N.t("That's not how it went. Listen again…")); s.phase = "wait"; s.tm = 1.2;
       }
     },
     down(s, px, py, t) { const i = Math.floor((px - 5) / 31); if (py > 76 && i >= 0 && i < 6 && px - 5 - i * 31 < 29) this.pick(s, i, t); },
@@ -607,11 +635,11 @@
       s.fill = clamp(s.fill + (s.inb ? dt / 13 : -dt * 0.04), 0, 1);
       if (s.h <= 0.03 || s.h >= 0.97) {
         const low = s.h < 0.5; s.bad++; s.badT = t; s.h = low ? 0.4 : 0.75; s.v = 0;
-        if (s.bad >= 3) return lose("The kite took one tumble too many. Try again with a lighter touch.");
-        mistake(low ? "The kite dipped into the grass! Rozi ran to relaunch it." : "Too high: the line nearly snapped!");
+        if (s.bad >= 3) return lose(I18N.t("The kite took one tumble too many. Try again with a lighter touch."));
+        mistake(low ? I18N.t("The kite dipped into the grass! Rozi ran to relaunch it.") : I18N.t("Too high: the line nearly snapped!"));
       }
       if (s.fill >= 1) return win();
-      status(`Kite in the wind <b>${Math.round(s.fill * 100)} %</b> · ${s.inb ? `<span class="ok">flying high!</span>` : s.h < lo ? "too low: reel in" : "too high: let out line"}`);
+      status(I18N.t("Kite in the wind <b>{n} %</b> · {state}", {n: Math.round(s.fill * 100), state: s.inb ? `<span class="ok">${I18N.t("flying high!")}</span>` : s.h < lo ? I18N.t("too low: reel in") : I18N.t("too high: let out line")}));
     },
     down(s) { s.hold = true; }, up(s) { s.hold = false; },
     key(s, k) { if (fire(k) || k === "ArrowUp" || k === "w") s.hold = true; },
@@ -640,8 +668,8 @@
       spr("rozi", 64, 107 - (ch ? 1 : 0), "down", ch ? "lift" : "idle", 0, 0.75);
       spr("lina", 78, 106 - (s.inb && !ch ? 1 : 0), "down", s.inb && !ch ? "lift" : "idle", 0, 0.75);
       if (s.inb && Math.floor(t / 600) % 2) { sparkle(60, 80, t); sparkle(82, 78, t + 200); }
-      plate(122, 3, 66, 12); txt("WIND", 125, 6, "#fff4c0", INK); bar(144, 7, 40, 3, s.fill, "#7fe08a");
-      hint("HOLD: REEL IN", 120, 101);
+      plate(122, 3, 66, 12); txt(LB.wind, 125, 6, "#fff4c0", INK); bar(144, 7, 40, 3, s.fill, "#7fe08a");
+      hint(LB.reelIn, 120, 101);
       if (t - s.badT < 220) alpha(0.2, () => r(0, 0, W, H, "#e0574b"));
     },
   };
@@ -662,7 +690,7 @@
   const FISH = {
     init() { return {phase: "wait", tm: 1.6 + Math.random() * 1.6, got: 0, esc: 0, zone: 50, zv: 0, f: 72, ft: 72, fsp: 30, prog: 0.3, hold: false, caughtT: -9, biteT: -9, missT: -9, inz: false}; },
     strike(s, t) {
-      if (s.phase === "wait") { mistake("Too soon: wait for the float to bob."); s.tm = 1.4 + Math.random() * 1.5; SFX.splash(); }
+      if (s.phase === "wait") { mistake(I18N.t("Too soon: wait for the float to bob.")); s.tm = 1.4 + Math.random() * 1.5; SFX.splash(); }
       else if (s.phase === "bite") { s.phase = "reel"; s.prog = 0.3; s.zone = 55; s.zv = 0; s.f = 72; s.ft = 40 + Math.random() * 64; S2.ok(); }
     },
     update(s, dt, t) {
@@ -679,13 +707,13 @@
         if (s.prog >= 1) { s.got++; s.phase = "caught"; s.tm = 1.1; s.caughtT = t; SFX.splash(); S2.ok(); if (s.got >= 2) return win(); }
         else if (s.prog <= 0) {
           s.esc++; s.phase = "wait"; s.tm = 1.8 + Math.random();
-          if (s.esc >= 3) return lose("Three catfish got away. Ama Dodo laughs: they're clever ones!");
-          mistake("It wriggled off the hook!");
+          if (s.esc >= 3) return lose(I18N.t("Three catfish got away. Ama Dodo laughs: they're clever ones!"));
+          mistake(I18N.t("It wriggled off the hook!"));
         }
       } else if ((s.tm -= dt) <= 0) { s.phase = "wait"; s.tm = 1.4 + Math.random() * 1.4; }
-      const say = {wait: t - s.missT < 1500 ? "It nibbled and swam off. Watch the float…" : "Watching the float…", bite: `<b class="ok">A bite! Strike now!</b>`,
-                   reel: `Reel it in: <b>${Math.round(s.prog * 100)} %</b>${s.inz ? "" : " · keep the net on it!"}`, caught: `<b class="ok">Got one!</b>`}[s.phase];
-      status(`Catfish <b>${s.got} / 2</b> · ${say}`);
+      const say = s.phase === "wait" ? (t - s.missT < 1500 ? I18N.t("It nibbled and swam off. Watch the float…") : I18N.t("Watching the float…")) : s.phase === "bite" ? `<b class="ok">${I18N.t("A bite! Strike now!")}</b>`
+                : s.phase === "reel" ? I18N.t("Reel it in: <b>{n} %</b>", {n: Math.round(s.prog * 100)}) + (s.inz ? "" : " · " + I18N.t("keep the net on it!")) : s.phase === "caught" ? `<b class="ok">${I18N.t("Got one!")}</b>` : undefined;
+      status(I18N.t("Catfish <b>{n} / 2</b> · {say}", {n: s.got, say}));
     },
     down(s, px, py, t) { s.hold = true; if (s.phase !== "reel") this.strike(s, t); },
     up(s) { s.hold = false; },
@@ -722,7 +750,7 @@
         }
       }
       if (s.phase === "caught") { const u = (t - s.caughtT) / 1100, fy = 56 - Math.abs(Math.sin(u * Math.PI * 3)) * 10; ico("catfish", 72, fy); sparkle(66, 44, t); sparkle(80, 48, t + 150); }
-      plate(3, 3, 44, 14); txt("CATCH", 6, 7, "#fff4c0", INK);
+      plate(3, 3, 44, 14); txt(LB.catch, 6, 7, "#fff4c0", INK);
       for (let k = 0; k < 2; k++) { if (k < s.got) ico("catfish", 31 + k * 9, 10); else r(28 + k * 9, 9, 6, 2, "#ffffff33"); }
       if (reel) {
         box(18, 91, 156, 16, "#c9a36a"); for (let a = 26; a < 172; a += 24) { r(a, 91, 2, 16, "#a8804a"); r(a, 91, 1, 16, "#e8c890"); }
@@ -734,8 +762,8 @@
         r(zx, 93, 34, 1, "#fff4c0"); r(zx, 104, 34, 1, "#fff4c0"); r(zx, 93, 1, 12, "#fff4c0"); r(zx + 33, 93, 1, 12, "#fff4c0");
         ico("catfish", 24 + s.f, 99 + Math.round(Math.sin(t / 80)));
         bar(18, 86, 156, 2, s.prog, "#f2c14e");
-      } else if (s.phase === "wait") hint("WAIT FOR THE BITE...", 94, 102);
-      else if (s.phase === "bite") hint("TAP NOW!", 130, 102);
+      } else if (s.phase === "wait") hint(LB.waitBite, 94, 102);
+      else if (s.phase === "bite") hint(LB.tapNow, 130, 102);
     },
   };
 
@@ -768,8 +796,9 @@
       if (n > s.beatN && n >= 0) { s.beatN = n; SFX.beat(); }
       s.shift *= Math.pow(0.03, dt); s.still += dt;
       if (s.lv >= 0.8 && s.still > 1.2) return win();
-      const next = Math.max(0, Math.ceil(((t - s.t0) / 1000 - 1.2) / this.P - 0.32)) % 2 ? "right" : "left";
-      status(s.lv >= 0.8 ? `Bucket <b class="ok">${Math.round(s.lv * 100)} %</b> · that's enough: stop now!` : `Bucket <b>${Math.round(s.lv * 100)} %</b> · next: <b>${next}</b>${s.shifts ? ` · Bunga is restless (${s.shifts}/4)` : ""}`);
+      const next = Math.max(0, Math.ceil(((t - s.t0) / 1000 - 1.2) / this.P - 0.32)) % 2 ? I18N.t("right") : I18N.t("left"), pc = Math.round(s.lv * 100);
+      status(s.lv >= 0.8 ? I18N.t("Bucket {v} · that's enough: stop now!", {v: `<b class="ok">${I18N.t("{n} %", {n: pc})}</b>`})
+                         : I18N.t("Bucket <b>{n} %</b> · next: <b>{side}</b>", {n: pc, side: next}) + (s.shifts ? " · " + I18N.t("Bunga is restless ({n}/4)", {n: s.shifts}) : ""));
     },
     press(s, side, t) {
       if (s.t0 == null) return;
@@ -779,11 +808,11 @@
       if (d <= 0.21 && !s.used[n] && side === n % 2) {
         s.used[n] = true; s.sq = t; s.side = side; const perfect = d < 0.08; if (perfect) s.perfT = t;
         s.lv += perfect ? 0.065 : 0.052; SFX.squirt();
-        if (s.lv > 0.95) { s.lv = 0.72; s.spillT = t; mistake("Too much! It slopped over the top."); }
+        if (s.lv > 0.95) { s.lv = 0.72; s.spillT = t; mistake(I18N.t("Too much! It slopped over the top.")); }
       } else {
         s.shifts++; s.shift = side ? 5 : -5; s.shiftT = t; s.badT = t; SFX.moo();
-        if (s.shifts >= 4) return lose("Bunga kicked the bucket over! Keep to the beat next time.");
-        mistake(side !== n % 2 && d <= 0.21 && !s.used[n] ? "Wrong side: Bunga shifted her feet." : "Off the beat: Bunga shifted her feet.");
+        if (s.shifts >= 4) return lose(I18N.t("Bunga kicked the bucket over! Keep to the beat next time."));
+        mistake(side !== n % 2 && d <= 0.21 && !s.used[n] ? I18N.t("Wrong side: Bunga shifted her feet.") : I18N.t("Off the beat: Bunga shifted her feet."));
       }
     },
     down(s, px, py, t) { this.press(s, px < W / 2 ? 0 : 1, t); },
@@ -822,7 +851,7 @@
       oval(hx - 8, hy + 6 + chew * 0.5, 6, 4.5, "#4a3328"); oval(hx - 9, hy + 4, 3, 1.4, "#6a5040"); r(hx - 12, hy + 5, 1, 1, INK); r(hx - 7, hy + 5, 1, 1, INK);
       r(hx - 2, hy - 2, 2, 2, INK); r(hx - 2, hy - 2, 1, 1, "#ffffff");
       r(hx + 2, hy - 5, 1, 11, "#6a5040"); r(hx - 2, hy + 6, 3, 3, "#c9a14a"); r(hx - 2, hy + 6, 1, 1, "#f6dc90");          // the halter
-      if (t - s.shiftT < 900) { bubble(36 + o, 30 + lift, 24, 11, 46 + o); txt("MOO", 30 + o, 22 + lift, "#5a3a2a"); }
+      if (t - s.shiftT < 900) { bubble(36 + o, 30 + lift, 24, 11, 46 + o); txt(LB.moo, 30 + o, 22 + lift, "#5a3a2a"); }
     },
     draw(s, t) {
       x.drawImage(mk("barn", paintBarn), 0, 0);
@@ -881,19 +910,20 @@
     for (let k = 0; k < 6; k++) { const a = spin + k * 1.047; r(cx + Math.cos(a) * rim * 0.65, cy + Math.sin(a) * rim * 0.65, 1, 1, "#8a6a10"); }
     oval(cx, cy, 1.5, 1.5, "#5a4a10"); ring(cx, cy, R0 - 0.5, "#ffffff", Math.PI * 1.1, Math.PI * 1.45, 1);
   };
+  const SAY = {pump: t("PUMP IT!"), flooded: t("FLOODED!"), ooh: t("OOH!"), nearly: t("NEARLY!"), brilliant: t("BRILLIANT!"), blimey: t("BLIMEY!")};
   const TRAC = {
     BANDS: [[0.45, 0.6], [0.58, 0.72], [0.7, 0.82]],
     nv(s, t) { return clamp(s.n + (s.n > 0.08 && !s.run ? 0.045 * Math.sin(t / 140) : 0), 0, 1.05); },     // the needle flutters a little
-    init() { return {n: 0.1, stage: 0, bad: 0, pumpT: -9, keyT: -9, puffs: [], shake: 0, run: false, say: "PUMP IT!", sayT: performance.now() + 2500, bangT: -9, cool: 0}; },
+    init() { return {n: 0.1, stage: 0, bad: 0, pumpT: -9, keyT: -9, puffs: [], shake: 0, run: false, say: SAY.pump, sayT: performance.now() + 2500, bangT: -9, cool: 0}; },
     smoke(s, k, col, big = 1) { for (let i = 0; i < k; i++) s.puffs.push({x: 105 + Math.random() * 3, y: 15, vx: (Math.random() - 0.35) * 20 * big, vy: -12 - Math.random() * 16 * big, r: 2 + Math.random() * 2 * big, a: 0, col}); },
     say(s, w, t) { s.say = w; s.sayT = t; },
     pump(s, t) {
       if (s.run || s.cool > 0) return;
       s.n += 0.08; s.pumpT = t; S2.tick();
       if (s.n > 1) {
-        s.n = 0; s.bad++; s.bangT = t; this.smoke(s, 14, "#2a2a2a", 1.6); this.say(s, "FLOODED!", t); SFX.bang();
-        if (s.bad >= 4) return lose("The battery's flat. Pak Jeremi says he'll push-start her tomorrow.");
-        mistake("Flooded it! Too much choke.");
+        s.n = 0; s.bad++; s.bangT = t; this.smoke(s, 14, "#2a2a2a", 1.6); this.say(s, SAY.flooded, t); SFX.bang();
+        if (s.bad >= 4) return lose(I18N.t("The battery's flat. Pak Jeremi says he'll push-start her tomorrow."));
+        mistake(I18N.t("Flooded it! Too much choke."));
       }
     },
     crank(s, t) {
@@ -901,13 +931,13 @@
       s.keyT = t; const [g0, g1] = this.BANDS[s.stage], v = this.nv(s, t);
       if (v >= g0 && v <= g1) {
         s.stage++; s.shake = 0.6; SFX.crank(); this.smoke(s, 5 + s.stage * 3, "#9aa0a6");
-        this.say(s, ["", "OOH!", "NEARLY!", "BRILLIANT!"][s.stage], t); s.n = 0; s.cool = s.stage < 3 ? 1.4 : 0;
+        this.say(s, ["", SAY.ooh, SAY.nearly, SAY.brilliant][s.stage], t); s.n = 0; s.cool = s.stage < 3 ? 1.4 : 0;
         if (s.stage >= 3) { s.run = true; SFX.roar(); return win(); }
       } else {
-        s.bad++; s.bangT = t; s.shake = 0.3; SFX.bang(); this.smoke(s, 10, "#3a3a3a", 1.3); this.say(s, "BLIMEY!", t);
+        s.bad++; s.bangT = t; s.shake = 0.3; SFX.bang(); this.smoke(s, 10, "#3a3a3a", 1.3); this.say(s, SAY.blimey, t);
         const low = v < g0; s.n = Math.max(0, s.n - 0.2);
-        if (s.bad >= 4) return lose("The battery's flat. Pak Jeremi says he'll push-start her tomorrow.");
-        mistake(low ? "Not enough choke yet: it just coughed." : "Too rich: BANG! Turn the key a little sooner.");
+        if (s.bad >= 4) return lose(I18N.t("The battery's flat. Pak Jeremi says he'll push-start her tomorrow."));
+        mistake(low ? I18N.t("Not enough choke yet: it just coughed.") : I18N.t("Too rich: BANG! Turn the key a little sooner."));
       }
     },
     update(s, dt, t) {
@@ -917,7 +947,7 @@
       for (const p of s.puffs) { p.a += dt; p.x += p.vx * dt; p.y += p.vy * dt; p.r += dt * 6; p.vy *= 0.98; }
       s.puffs = s.puffs.filter(p => p.a < 2);
       const [g0, g1] = this.BANDS[Math.min(2, s.stage)], v = this.nv(s, t), inb = v >= g0 && v <= g1;
-      status(`Cranks <b>${s.stage} / 3</b> · ${s.cool > 0 ? "she coughs and splutters… wait" : inb ? `<b class="ok">in the green: turn the key!</b>` : s.n < g0 ? "pump the choke" : "too much: let it settle"}`);
+      status(I18N.t("Cranks <b>{n} / 3</b> · {state}", {n: s.stage, state: s.cool > 0 ? I18N.t("she coughs and splutters… wait") : inb ? `<b class="ok">${I18N.t("in the green: turn the key!")}</b>` : s.n < g0 ? I18N.t("pump the choke") : I18N.t("too much: let it settle")}));
     },
     down(s, px, py, t) { if (px < W / 2) this.pump(s, t); else this.crank(s, t); },
     key(s, k, t) { if (k === "ArrowUp" || k === "p" || k === "w" || isL(k)) this.pump(s, t); else if (fire(k) || k === "k" || isR(k)) this.crank(s, t); },
@@ -946,7 +976,7 @@
       wheel(84, 94, 13, 6, t, spin * 2);
       for (const p of s.puffs) alpha((1 - p.a / 2) * 0.75, () => { oval(p.x, p.y, p.r, p.r * 0.85, p.col); oval(p.x - p.r * 0.3, p.y - p.r * 0.3, p.r * 0.45, p.r * 0.35, L(p.col, 0.35)); });
       if (t - s.bangT < 250) { alpha(0.5, () => oval(105, 14, 10, 7, "#fff0a0")); for (let k = 0; k < 8; k++) r(105 + (Math.random() - 0.5) * 24, 14 + (Math.random() - 0.5) * 16, 2, 2, k % 2 ? "#ffffff" : "#f2c14e"); }
-      const cheer = run || (t - s.sayT < 900 && s.say !== "BLIMEY!" && s.say !== "FLOODED!" && s.say !== "PUMP IT!");
+      const cheer = run || (t - s.sayT < 900 && s.say !== SAY.blimey && s.say !== SAY.flooded && s.say !== SAY.pump);
       spr("jeremy", 28, 104, "right", cheer ? (Math.floor(t / 250) % 2 ? "lift" : "idle") : t - s.bangT < 600 ? "crouch" : "idle", 0);
       if (t < s.sayT + 1800 || run) { const w = tw(s.say) + 8; bubble(Math.max(w / 2 + 2, 28), 72, w, 11, 30); txt(s.say, Math.max(w / 2 + 2, 28) - w / 2 + 4, 64, "#c8403a"); }
       // the dashboard: choke, gauge, key
@@ -958,16 +988,17 @@
       line(gx, gy, gx + Math.cos(na) * 11, gy + Math.sin(na) * 11, "#1d232a", 2); oval(gx, gy, 2, 2, "#c8403a"); glass(gx, gy, 13.5, 0.4);
       for (let k = 0; k < 3; k++) oval(28 + k * 5 - 8, 39, 1.5, 1.5, k < s.stage ? "#7fe08a" : "#1d3a20");
       const pl = t - s.pumpT < 140 ? 4 : 0;
-      r(48, 14 + pl, 2, 12 - pl, "#c3c9ce"); box(45, 11 + pl, 8, 4, "#c8403a"); r(46, 12 + pl, 6, 1, "#ff9a8a"); r(45, 26, 8, 2, "#1d232a"); txt("PUMP", 40, 31, "#f4f1e6");
+      r(48, 14 + pl, 2, 12 - pl, "#c3c9ce"); box(45, 11 + pl, 8, 4, "#c8403a"); r(46, 12 + pl, 6, 1, "#ff9a8a"); r(45, 26, 8, 2, "#1d232a"); txt(LB.pump, 40, 31, "#f4f1e6");
       oval(67, 20, 5, 5, "#1d232a"); oval(67, 20, 4, 4, "#8a939c"); const ka = t - s.keyT < 250 ? 0.9 : 0;
-      x.save(); x.translate(67, 20); x.rotate(ka); box(-1, -7, 3, 9, "#e8c35a"); box(-3, -11, 7, 5, "#e8c35a"); r(-1, -10, 2, 1, "#3a3f46"); x.restore(); txt("KEY", 62, 31, "#f4f1e6");
-      hint("TAP LEFT: PUMP", 3, 102); hint("TAP RIGHT: KEY", 128, 102);
+      x.save(); x.translate(67, 20); x.rotate(ka); box(-1, -7, 3, 9, "#e8c35a"); box(-3, -11, 7, 5, "#e8c35a"); r(-1, -10, 2, 1, "#3a3f46"); x.restore(); txt(LB.key, 62, 31, "#f4f1e6");
+      hint(LB.tapPump, 3, 102); hint(LB.tapKey, 128, 102);
     },
   };
 
   // ================================================================== 9. stock: city goods to the left crate, local goods to the right
   const CITY = ["paint", "radio", "tea"], LOCAL = ["fish", "egg", "mango", "chilli"];
-  const GNAME = {paint: "Paint", radio: "A radio", tea: "Tea", fish: "Fish", egg: "Eggs", mango: "Mangoes", chilli: "Chillies", banana: "bananas", coconut: "a coconut"};
+  const GNAME = {paint: t("Paint"), radio: t("A radio"), tea: t("Tea"), fish: t("Fish"), egg: t("Eggs"), mango: t("Mangoes"), chilli: t("Chillies"), banana: t("bananas"), coconut: t("a coconut")};
+  const GFRONT = {paint: t("Paint"), radio: t("radio"), tea: t("Tea"), fish: t("Fish"), egg: t("Eggs"), mango: t("Mangoes"), chilli: t("Chillies"), banana: t("bananas"), coconut: t("a coconut")};   // the item at the front of the belt
   const paintShop = ({R, grad, noise, rn}) => {
     grad(0, 74, "#efe4c8", "#ddd0b0"); noise(8, 0, 0, W, 74);
     const goods = ["#c8403a", "#3a6fd8", "#f2c14e", "#4f9a3a", "#e8963c", "#f4f1e6", "#8a5a9a", "#2a2f36"];
@@ -993,7 +1024,7 @@
       s.done++;
       if (ok) { s.okT = t; return; }
       s.bad++; s.badT = t;
-      if (s.bad >= 4) return lose("Too many mix-ups: Koh Hendra will have to count it all again.");
+      if (s.bad >= 4) return lose(I18N.t("Too many mix-ups: Koh Hendra will have to count it all again."));
       mistake(msg);
     },
     sort(s, side, t) {
@@ -1002,19 +1033,19 @@
       s.belt.splice(s.belt.indexOf(it), 1);
       const city = CITY.includes(it.k), ok = (side === 0) === city;
       s.fly.push({k: it.k, x0: it.x, x1: side ? 139 : 47, t0: t, ok, side}); s.lastSide = side; SFX.pop();
-      this.tally(s, ok, `${GNAME[it.k]}: that's ${city ? "city" : "local"} stock, it goes ${city ? "left" : "right"}.`, t);
+      this.tally(s, ok, city ? I18N.t("{item}: that's city stock, it goes left.", {item: GNAME[it.k]}) : I18N.t("{item}: that's local stock, it goes right.", {item: GNAME[it.k]}), t);
     },
     update(s, dt, t) {
       if (s.queue.length && (s.spawnT -= dt) <= 0) { s.belt.push({k: s.queue.shift(), x: s.done || s.belt.length ? -10 : 40}); s.spawnT = Math.max(1.05, 1.6 - s.done * 0.05); }
       s.v = 22 + s.done * 1.2;
       for (const it of s.belt) it.x += s.v * dt;
-      for (const it of s.belt.filter(q => q.x > 152)) { s.belt.splice(s.belt.indexOf(it), 1); s.fall.push({k: it.k, t0: t}); this.tally(s, false, "Dropped one off the end of the belt!", t); if (s.bad >= 4) return; }
+      for (const it of s.belt.filter(q => q.x > 152)) { s.belt.splice(s.belt.indexOf(it), 1); s.fall.push({k: it.k, t0: t}); this.tally(s, false, I18N.t("Dropped one off the end of the belt!"), t); if (s.bad >= 4) return; }
       for (const f of s.fly) if (t - f.t0 >= 400 && !f.landed) { f.landed = true; if (f.ok) (f.side ? s.inL : s.inC).push(f.k); }
       s.fly = s.fly.filter(f => t - f.t0 < (f.ok ? 400 : 900)); s.fall = s.fall.filter(f => t - f.t0 < 900);
       const g = s.gk; if (g.stop > 0) g.stop -= dt; else { g.x += g.d * dt * 9; if (Math.random() < dt * 0.4) g.stop = 1 + Math.random(); if (g.x < 10 || g.x > 180) g.d *= -1; }
       if (s.done >= s.n && !s.fly.length) return win();
       const front = s.belt.reduce((a, b) => !a || b.x > a.x ? b : a, null);
-      status(`Sorted <b>${s.done} / ${s.n}</b>${front && front.x >= 4 ? ` · front: <b>${GNAME[front.k].replace("A ", "")}</b>` : ""}`);
+      status(I18N.t("Sorted <b>{n} / {of}</b>", {n: s.done, of: s.n}) + (front && front.x >= 4 ? " · " + I18N.t("front: <b>{item}</b>", {item: GFRONT[front.k]}) : ""));
     },
     down(s, px, py, t) { this.sort(s, px < W / 2 ? 0 : 1, t); },
     key(s, k, t) { if (isL(k)) this.sort(s, 0, t); else if (isR(k)) this.sort(s, 1, t); },
@@ -1043,8 +1074,8 @@
       const front = s.belt.reduce((a, b) => !a || b.x > a.x ? b : a, null);
       for (const it of s.belt) { shadow(it.x, 47, 6, 1.5, 0.35); ico(it.k, it.x, 40); }
       if (front && front.x >= 4) brackets(Math.round(front.x) - 10, 30, 20, 18, t);
-      this.crate(16, s.inC, "#3f6fae", "CITY", false);
-      this.crate(110, s.inL, "#c9a36a", "LOCAL", true);
+      this.crate(16, s.inC, "#3f6fae", LB.city, false);
+      this.crate(110, s.inL, "#c9a36a", LB.local, true);
       for (const f of s.fly) {
         const u = Math.min(1, (t - f.t0) / 400), fx = f.x0 + (f.x1 - f.x0) * u, fy = 40 + (80 - 40) * u - Math.sin(u * Math.PI) * 22;
         if (u < 1) ico(f.k, fx, fy);
@@ -1053,15 +1084,15 @@
       for (const f of s.fall) { const v = (t - f.t0) / 900; alpha(1 - v, () => ico(f.k, 156 + v * 10, Math.min(104, 44 + v * v * 120))); }
       if (t - s.okT < 300) sparkle(s.lastSide ? 141 : 47, 76, t);
       if (t - s.badT < 250) alpha(0.2, () => r(0, 0, W, H, "#e0574b"));
-      hint("< CITY    LOCAL >", 96 - (tw("< CITY    LOCAL >") + 6) / 2, 70);
+      hint(LB.cityLocal, 96 - (tw(LB.cityLocal) + 6) / 2, 70);
     },
   };
 
   // ================================================================== 10. stall: Ina Mawar's stall at Pasar Molaö
   const GOODS = ["mango", "chilli", "banana", "egg", "fish", "coconut"];
-  const GWANT = {mango: "mangoes", chilli: "chillies", banana: "bananas", egg: "eggs", fish: "fish", coconut: "a coconut"};
+  const GWANT = {mango: t("mangoes"), chilli: t("chillies"), banana: t("bananas"), egg: t("eggs"), fish: t("fish"), coconut: t("a coconut")};
   const CUST = ["yuni", "darto", "faogoli", "halawa", "jeremy", "hendra", "ina_yasokhi", "sari", "ita", "lina", "rozi", "zebua", "dodo", "yasokhi"];
-  const NM = {ina_yasokhi: "Ina Yasokhi", lina: "Lina", rozi: "Rozi", ita: "Ita", dodo_kid: "little Dodo"};
+  const NM = {ina_yasokhi: "Ina Yasokhi", lina: "Lina", rozi: "Rozi", ita: "Ita", dodo_kid: t("little Dodo")};
   const nm = id => { const n = typeof npcName === "function" ? npcName(id) : id; return n && n !== id ? n : NM[id] || id[0].toUpperCase() + id.slice(1); };
   const paintMarket = ({R, E, grad, noise, blobs, pebbles, rn}) => {
     grad(0, 48, "#a8d4ec", "#e8f0e8");
@@ -1090,16 +1121,16 @@
       if (c.state === "in") { c.x += 46 * dt; if (c.x >= 24) { c.x = 24; c.state = "wait"; } }
       else if (c.state === "wait") {
         c.pat -= dt / c.max;
-        if (c.pat <= 0) { c.state = "out"; c.mood = -1; c.outT = t; s.lost++; if (s.lost >= 3) return lose("Three customers gave up waiting. Ina Mawar will mind the stall herself."); mistake(`${nm(c.who)} got tired of waiting.`); }
+        if (c.pat <= 0) { c.state = "out"; c.mood = -1; c.outT = t; s.lost++; if (s.lost >= 3) return lose(I18N.t("Three customers gave up waiting. Ina Mawar will mind the stall herself.")); mistake(I18N.t("{name} got tired of waiting.", {name: nm(c.who)})); }
       } else if (t - c.outT > 500) { c.x -= 50 * dt; if (c.x < -18) { if (s.served >= s.need) return win(); this.next(s); } }
       s.fly = s.fly.filter(f => t - f.t0 < 450);
-      status(`Served <b>${s.served} / ${s.need}</b>${c.state === "wait" ? ` · ${esc(nm(c.who))} wants <b>${GWANT[GOODS[c.want]]}</b>` : ""}`);
+      status(I18N.t("Served <b>{n} / {of}</b>", {n: s.served, of: s.need}) + (c.state === "wait" ? " · " + I18N.t("{name} wants <b>{item}</b>", {name: esc(nm(c.who)), item: GWANT[GOODS[c.want]]}) : ""));
     },
     pick(s, k, t) {
       const c = s.c; s.last = k; s.pickT = t; s.cur = k;
       if (!c || c.state !== "wait" || t - s.badT < 450) return;
       if (k === c.want) { s.served++; c.state = "out"; c.mood = 1; c.outT = t; s.fly.push({k, t0: t}); SFX.coin(); }
-      else { c.pat -= 0.25; s.badT = t; mistake(`Not ${GWANT[GOODS[k]]}: they asked for ${GWANT[GOODS[c.want]]}.`); }
+      else { c.pat -= 0.25; s.badT = t; mistake(I18N.t("Not {item}: they asked for {want}.", {item: GWANT[GOODS[k]], want: GWANT[GOODS[c.want]]})); }
     },
     down(s, px, py, t) { const i = Math.round((px - 58) / 20); if (i >= 0 && i < 6 && Math.abs(px - 58 - i * 20) <= 10 && py > 40 && py < 86) this.pick(s, i, t); },
     key(s, k, t) {
@@ -1200,11 +1231,11 @@
           const d = st.X - (s.pos + 96);
           if (s.v === 0 && Math.abs(d) <= 40) {
             st.state = "served"; s.dwell = 1.6; SFX.ding();
-            if (Math.abs(d) <= 6) S2.ok(); else mistake(d > 0 ? "A bit early: they had to walk up to the door." : "A bit late: they had to walk back to the door.");
+            if (Math.abs(d) <= 6) S2.ok(); else mistake(d > 0 ? I18N.t("A bit early: they had to walk up to the door.") : I18N.t("A bit late: they had to walk back to the door."));
           } else if (d < -40) {
             st.state = "missed"; s.missed++;
-            if (s.missed >= 2) return lose("You drove past two stops. Pak Halawa takes the wheel back, laughing.");
-            mistake(`You drove past the ${st.name} stop!`);
+            if (s.missed >= 2) return lose(I18N.t("You drove past two stops. Pak Halawa takes the wheel back, laughing."));
+            mistake(I18N.t("You drove past the {stop} stop!", {stop: st.name}));
             if (!s.stops.some(q => q.state === "wait")) return win();
           }
         }
@@ -1212,7 +1243,7 @@
       for (const p of s.puffs) { p.a += dt; p.x -= (s.v * 0.4 + 8) * dt; p.y -= 6 * dt; p.r += dt * 3; }
       s.puffs = s.puffs.filter(p => p.a < 1.2);
       const nx = s.stops.find(q => q.state === "wait");
-      status(nx ? `Next stop: <b>${nx.name}</b> · ${Math.max(0, Math.round((nx.X - s.pos - 96) / 4))} m${s.dwell > 0 ? " · passengers boarding" : s.v === 0 ? " · let go to drive on" : ""}` : "Last stop!");
+      status(nx ? I18N.t("Next stop: <b>{stop}</b> · {m} m", {stop: nx.name, m: I18N.num(Math.max(0, Math.round((nx.X - s.pos - 96) / 4)))}) + (s.dwell > 0 ? " · " + I18N.t("passengers boarding") : s.v === 0 ? " · " + I18N.t("let go to drive on") : "") : I18N.t("Last stop!"));
     },
     down(s) { if (s.dwell <= 0) { s.brake = true; } }, up(s) { s.brake = false; },
     key(s, k) { if ((fire(k) || k === "ArrowDown" || k === "s" || k === "b") && s.dwell <= 0) s.brake = true; },
@@ -1276,7 +1307,7 @@
       plate(4, 3, 184, 9); r(10, 7, 172, 1, "#f4f1e6");
       s.stops.forEach(q => { const px = 10 + q.X / 1300 * 172; r(px - 1, 5, 3, 5, q.state === "served" ? "#7fe08a" : q.state === "missed" ? "#e0574b" : "#f4f1e6"); });
       const bp = 10 + Math.min(1, (s.pos + 96) / 1300) * 172; r(bp - 2, 5, 5, 4, "#f08a24"); r(bp - 2, 5, 5, 1, "#ffc080");
-      if (s.pos < 60) hint("HOLD TO BRAKE AT THE SIGN", 52, 14);
+      if (s.pos < 60) hint(LB.brake, 52, 14);
     },
   };
 
@@ -1291,20 +1322,20 @@
       s.pos += 44 * dt;
       for (const h of s.houses) if (h.want && !h.got && !h.gone && h.X + 22 - s.pos < 30) {
         h.gone = true; s.miss++;
-        if (s.miss >= 3) return lose("Three houses went without their post. Pak Ndruru sighs and turns the bike round.");
-        mistake("You rode past a red flag: someone's letter is still in the bag!");
+        if (s.miss >= 3) return lose(I18N.t("Three houses went without their post. Pak Ndruru sighs and turns the bike round."));
+        mistake(I18N.t("You rode past a red flag: someone's letter is still in the bag!"));
       }
       s.fly = s.fly.filter(f => t - f.t0 < 500);
       if (s.got >= s.need) return win();
-      if (s.houses[s.houses.length - 1].X + 22 - s.pos < 0) return lose("The round's over and the bag's still heavy. Try again tomorrow.");
-      status(`Letters delivered <b>${s.got} / ${s.need}</b> · toss when a box with its <span class="ok">red flag up</span> is in the ring`);
+      if (s.houses[s.houses.length - 1].X + 22 - s.pos < 0) return lose(I18N.t("The round's over and the bag's still heavy. Try again tomorrow."));
+      status(I18N.t("Letters delivered <b>{n} / {of}</b> · toss when a box with its {flag} is in the ring", {n: s.got, of: s.need, flag: `<span class="ok">${I18N.t("red flag up")}</span>`}));
     },
     toss(s, t) {
       if (t - s.badT < 300) return;
       const h = s.houses.find(q => Math.abs(q.X + 22 - s.pos - 62) <= 9);
       s.fly.push({t0: t, tx: h ? h.X + 22 - s.pos : 70});
-      if (!h) { s.badT = t; return mistake("Into the ditch! Wait until a box is in the ring."); }
-      if (!h.want || h.got) { s.badT = t; s.miss++; if (s.miss >= 3) return lose("Too many letters in the wrong boxes. Pak Ndruru will sort it out himself."); return mistake(h.got ? "They've had their post." : "No flag up: there's nothing for that house."); }
+      if (!h) { s.badT = t; return mistake(I18N.t("Into the ditch! Wait until a box is in the ring.")); }
+      if (!h.want || h.got) { s.badT = t; s.miss++; if (s.miss >= 3) return lose(I18N.t("Too many letters in the wrong boxes. Pak Ndruru will sort it out himself.")); return mistake(h.got ? I18N.t("They've had their post.") : I18N.t("No flag up: there's nothing for that house.")); }
       h.got = true; s.got++; SFX.pop();
     },
     down(s, px, py, t) { this.toss(s, t); },
@@ -1329,7 +1360,7 @@
       box(28, by - 8, 26, 5, "#e8963c"); r(28, by - 8, 26, 1, "#ffc080"); box(24, by - 11, 9, 7, "#c8553d"); r(26, by - 10, 5, 1, "#f4f1e6");
       spr("ndruru", 42, by - 3, "right", "idle", 0, 1, 0);
       for (const f of s.fly) { const a = (t - f.t0) / 500, lx = 44 + (f.tx - 44) * a, ly = by - 20 - Math.sin(a * Math.PI) * 18 + a * 4; r(lx - 2, ly - 1, 5, 3, "#f4f1e6"); r(lx - 2, ly - 1, 5, 1, "#c8403a"); }
-      if (s.pos < 80) hint("TAP WHEN A RED FLAG IS IN THE RING", 30, 14);
+      if (s.pos < 80) hint(LB.flag, 30, 14);
     },
   };
 
@@ -1354,10 +1385,10 @@
       s.el += dt;
       for (const n of s.notes) if (!n.done && s.el >= n.T) {
         if (n.lane === s.lane) { n.done = 1; s.sung++; s.flashT = t; SFX.note(n.lane * 2 + (s.sung % 2)); }
-        else { n.done = -1; s.missed++; if (s.missed >= 5) return lose("The choir lost the tune. Pendeta Lase laughs: 'Again, from the top.'"); mistake(n.lane > s.lane ? "Higher! The note was above you." : "Lower! The note was below you."); }
+        else { n.done = -1; s.missed++; if (s.missed >= 5) return lose(I18N.t("The choir lost the tune. Pendeta Lase laughs: 'Again, from the top.'")); mistake(n.lane > s.lane ? I18N.t("Higher! The note was above you.") : I18N.t("Lower! The note was below you.")); }
       }
       if (s.notes.every(n => n.done)) return win();
-      status(`Notes sung <b>${s.sung} / ${s.notes.length}</b> · missed ${s.missed} of 4 allowed`);
+      status(I18N.t("Notes sung <b>{n} / {of}</b> · missed {m} of 4 allowed", {n: s.sung, of: s.notes.length, m: s.missed}));
     },
     set(s, ln) { s.lane = clamp(ln, 0, 2); },
     down(s, px, py) { this.set(s, py < 38 ? 2 : py < 54 ? 1 : 0); },
@@ -1379,7 +1410,7 @@
       spr("lase", 176, 106, "down", beat ? "lift" : "idle", 0);
       [["sari", 70], ["mawar", 96], ["ina_yasokhi", 122]].forEach(([id, fx], i) => spr(id, fx, 108 - ((beat + i) % 2), "up", "idle", 0));
       spr("rozi", 18, 108, "up", "idle", 0, 0.75);
-      if (s.el < 2) hint("TAP A LINE, OR UP / DOWN", 58, 8);
+      if (s.el < 2) hint(LB.lane, 58, 8);
     },
   };
 
@@ -1395,12 +1426,12 @@
         s.holes[i] += dt / Math.max(2.6, 4.2 - s.el * 0.05);
         if (s.holes[i] < 1) continue;
         s.holes[i] = 0; s.torn++; SFX.splash();
-        if (s.torn >= 3) return lose("The net tore three times. Pak Imam smiles: 'Patience is half the knot.' Try again.");
-        mistake("A hole tore wide open: the fish swam through!");
+        if (s.torn >= 3) return lose(I18N.t("The net tore three times. Pak Imam smiles: 'Patience is half the knot.' Try again."));
+        mistake(I18N.t("A hole tore wide open: the fish swam through!"));
       }
       s.stitch = s.stitch.filter(q => t - q.t0 < 400);
       if (s.mended >= s.need) return win();
-      status(`Holes mended <b>${s.mended} / ${s.need}</b> · ${s.torn ? `${s.torn} torn` : "mend them while they're small"}`);
+      status(I18N.t("Holes mended <b>{n} / {of}</b> · {state}", {n: s.mended, of: s.need, state: s.torn ? I18N.t("{n} torn", {n: s.torn}) : I18N.t("mend them while they're small")}));
     },
     mend(s, i, t) {
       s.cur = i;
@@ -1426,7 +1457,7 @@
       });
       for (const q of s.stitch) { const [a, c] = this.SPOT[q.i]; for (let k = -3; k <= 3; k += 2) r(a + k, c - 2 + (k % 4 ? 0 : 2), 2, 1, "#f2c14e"); sparkle(a + 5, c - 5, t); }
       spr("zalukhu", 18, 104, "right", Math.floor(t / 300) % 2 ? "use" : "idle", 0);
-      if (s.el < 2) hint("TAP A HOLE TO MEND IT", 60, 92);
+      if (s.el < 2) hint(LB.mend, 60, 92);
     },
   };
 
@@ -1450,14 +1481,16 @@
       const q = s.q;
       if (q.ans >= 0) { if (t - s.showT > 900) { if (s.right >= s.need) return win(); this.next(s); } }
       else if ((q.left -= dt) <= 0) this.answer(s, -2, t);
-      status(`Right answers <b>${s.right} / ${s.need}</b> · <b>${q.g}</b>${q.g === "NOT" ? ": the lamp is the opposite of the switch" : q.g === "AND" ? ": lamp on only if both switches are on" : ": lamp on if either switch is on"}`);
+      const v = {n: s.right, of: s.need};
+      status(q.g === "NOT" ? I18N.t("Right answers <b>{n} / {of}</b> · <b>NOT</b>: the lamp is the opposite of the switch", v)
+           : q.g === "AND" ? I18N.t("Right answers <b>{n} / {of}</b> · <b>AND</b>: lamp on only if both switches are on", v) : I18N.t("Right answers <b>{n} / {of}</b> · <b>OR</b>: lamp on if either switch is on", v));
     },
     answer(s, v, t) {
       const q = s.q; if (q.ans >= 0) return;
       q.ans = v === -2 ? 1 - q.out : v; s.showT = t;
       if (q.ans === q.out) { s.right++; SFX.ding(); return; }
-      s.wrong++; if (s.wrong >= 3) return lose("Three wrong in front of the whole class! Bu Ernita gives you homework.");
-      mistake(v === -2 ? "Too slow: the bell rang!" : `Not quite: with ${q.g} the lamp ${q.out ? "lights" : "stays dark"}.`);
+      s.wrong++; if (s.wrong >= 3) return lose(I18N.t("Three wrong in front of the whole class! Bu Ernita gives you homework."));
+      mistake(v === -2 ? I18N.t("Too slow: the bell rang!") : q.out ? I18N.t("Not quite: with {gate} the lamp lights.", {gate: q.g}) : I18N.t("Not quite: with {gate} the lamp stays dark.", {gate: q.g}));
     },
     down(s, px, py, t) { this.answer(s, px < W / 2 ? 0 : 1, t); },
     key(s, k, t) { if (isL(k) || k === "0") this.answer(s, 0, t); else if (isR(k) || k === "1") this.answer(s, 1, t); },
@@ -1476,7 +1509,7 @@
       oval(146, 34, 8, 8, lit ? "#f2c14e" : "#3a4a3e"); ring(146, 34, 8, chalk, 0, 7, 1); if (lit) alpha(0.3, () => oval(146, 34, 14, 14, "#fff4c0"));
       if (q.ans < 0) txt("?", 145, 32, chalk);
       bar(30, 58, 132, 3, q.left / q.max, "#f2c14e");
-      for (const [cx, lab, v] of [[50, "OFF", 0], [142, "ON", 1]]) {                                       // the answer cards
+      for (const [cx, lab, v] of [[50, LB.off, 0], [142, LB.on, 1]]) {                                       // the answer cards
         const pick = q.ans === v; box(cx - 18, 74, 36, 16, pick ? (v === q.out ? "#7fe08a" : "#e0574b") : PAPER); txt(lab, cx - tw(lab) / 2, 80, INK);
       }
       spr("ernita", 176, 106, "left", q.ans >= 0 ? "lift" : "idle", 0);
@@ -1500,8 +1533,8 @@
       s.av += ((aim - s.ang) * 14 - s.av * 2.2) * dt; s.ang += s.av * dt;
       s.still = Math.abs(s.w - s.m) < 0.035 && Math.abs(s.ang) < 0.05 && !s.dir ? s.still + dt : 0;
       if (s.still > 1) { s.done++; SFX.ding(); if (s.done >= s.need) return win(); this.next(s); return; }
-      if ((s.left -= dt) <= 0) { s.miss++; if (s.miss >= 2) return lose("Two babies cried themselves out of the sling. dr. Rina takes over, gently."); mistake("The baby started crying: Ibu took her home unweighed."); this.next(s); }
-      status(`Babies weighed <b>${s.done} / ${s.need}</b> · ${Math.abs(s.ang) < 0.05 ? "level: hold it steady" : s.ang > 0 ? "the weight end is down: slide it in (left)" : "the baby end is down: slide it out (right)"}`);
+      if ((s.left -= dt) <= 0) { s.miss++; if (s.miss >= 2) return lose(I18N.t("Two babies cried themselves out of the sling. dr. Rina takes over, gently.")); mistake(I18N.t("The baby started crying: Ibu took her home unweighed.")); this.next(s); }
+      status(I18N.t("Babies weighed <b>{n} / {of}</b> · {state}", {n: s.done, of: s.need, state: Math.abs(s.ang) < 0.05 ? I18N.t("level: hold it steady") : s.ang > 0 ? I18N.t("the weight end is down: slide it in (left)") : I18N.t("the baby end is down: slide it out (right)")}));
     },
     down(s, px) { s.dir = px < W / 2 ? -1 : 1; }, up(s) { s.dir = 0; },
     key(s, k) { if (isL(k)) s.dir = -1; else if (isR(k)) s.dir = 1; },
@@ -1516,13 +1549,13 @@
       line(ha, hb, ha - 6 + sw, hb + 26, "#c8b890"); line(ha, hb, ha + 6 + sw, hb + 26, "#c8b890");
       oval(ha + sw, hb + 32, 12, 8, "#c8403a"); for (let k = -10; k < 10; k += 4) r(ha + sw + k, hb + 28, 2, 8, "#e8b830");
       oval(ha + sw, hb + 27, 4.5, 4, "#d8a070"); r(ha + sw - 2, hb + 26, 1, 1, INK); r(ha + sw + 1, hb + 26, 1, 1, INK);
-      if (s.left < 4 && Math.floor(t / 200) % 2) { r(ha + sw - 1, hb + 28, 3, 2, INK); txt("WAA", ha + sw - 26, hb + 18, "#c8403a"); }
+      if (s.left < 4 && Math.floor(t / 200) % 2) { r(ha + sw - 1, hb + 28, 3, 2, INK); txt(LB.waa, ha + sw - 26, hb + 18, "#c8403a"); }
       const [wa, wb] = at(10 + s.w * 70);                                                                 // the sliding weight
       line(wa, wb, wa, wb + 8, "#5d6672"); box(wa - 4, wb + 8, 9, 8, "#3a3f46"); r(wa - 3, wb + 9, 7, 1, "#6a7079");
       const lv = Math.abs(s.ang) < 0.05; r(px - 2, py - 7, 5, 3, lv ? "#7fe08a" : "#e0574b");
       bar(100, 104, 70, 3, s.left / 13, "#7fe08a"); bar(20, 104, 60, 3, s.still, "#f2c14e");
       spr("rina", 176, 100, "left", s.dir ? "use" : "idle", 0);
-      if (s.done === 0 && s.left > 9) hint("HOLD LEFT / RIGHT TO SLIDE", 52, 90);
+      if (s.done === 0 && s.left > 9) hint(LB.slide, 52, 90);
     },
   };
 
@@ -1545,10 +1578,10 @@
       const [lo, hi] = s.band;
       if (s.lvl > hi) {
         s.miss++; s.served = true; s.rest = 0; SFX.splash();
-        if (s.miss >= 2) return lose("Kopi all over Pak Budi's good trousers. Twice. He'll pour his own.");
-        mistake(s.lvl >= 1 ? "It spilled over the saucer!" : "Over the line: Pak Budi likes room for the sugar.");
+        if (s.miss >= 2) return lose(I18N.t("Kopi all over Pak Budi's good trousers. Twice. He'll pour his own."));
+        mistake(s.lvl >= 1 ? I18N.t("It spilled over the saucer!") : I18N.t("Over the line: Pak Budi likes room for the sugar."));
       } else if (s.rest > 0.6 && s.lvl >= lo) { s.served = true; s.rest = 0; SFX.coin(); }
-      status(`Glasses poured <b>${s.cup} / ${s.need}</b> · ${s.pour ? "pouring…" : s.froth > 0 ? "the froth is still rising" : s.lvl < lo ? "a bit more" : "just right"}`);
+      status(I18N.t("Glasses poured <b>{n} / {of}</b> · {state}", {n: s.cup, of: s.need, state: s.pour ? I18N.t("pouring…") : s.froth > 0 ? I18N.t("the froth is still rising") : s.lvl < lo ? I18N.t("a bit more") : I18N.t("just right")}));
     },
     down(s) { if (!s.served) s.pour = true; }, up(s) { s.pour = false; },
     key(s, k) { if (fire(k) || k === "ArrowDown" || k === "s") { if (!s.served) s.pour = true; } },
@@ -1573,29 +1606,29 @@
       spr("budi", 156, 104, "left", s.served && s.lvl <= hi ? "lift" : "idle", 0);
       spr("farmer", 64, 106, "right", s.pour ? "lift" : "idle", 0);
       if (s.served && s.lvl <= hi) txt("MANTAP!", 136, 56, "#f2c14e", INK);
-      if (s.cup === 0 && s.lvl === 0) hint("HOLD TO POUR, STOP BEFORE THE LINE", 22, 92);
+      if (s.cup === 0 && s.lvl === 0) hint(LB.pour, 22, 92);
     },
   };
 
   // ------------------------------------------------------------------ plug them into the frame
   const GAMES = {
-    rice: [["Plant the rice", "A marker runs along the row. Plant (tap, Space or E) just as it passes each peg, so the rows come out straight. Bu Sari plants the row beside you.", 40, 22], RICE],
-    honey: [["Take the honey", "Hold to lift a honeycomb frame (hold the hive side, or Space). Lifting stirs the bees: puff the smoker first (tap it, or S / ←) to calm them. Take 5 frames.", 40, 20], HONEY],
-    ladder: [["Steady the ladder", "Hold the ladder for Yuni. When it leans, push the other way (hold the left or right side, or ← / →). Keep the bubble in the middle while she wires the lamp.", 40, 22], LADDER],
-    story: [["Hear the old story", "Ama Faogöli tells a story, one picture at a time. Then tell it back in the same order (tap the stones, or keys 1–6). Each time it grows longer.", 55, 30], STORY],
-    kite: [["Fly the kite", "Hold to reel in and lift the kite (hold, Space or ↑); let go to let out line and lower it. Keep it in the wind band as the gusts move it.", 40, 18], KITE],
-    fishing: [["Catch catfish", "Wait for the float to bob, then strike (tap, Space or E). Then hold to pull the net right, let go to let it drift left: keep the catfish in it. Catch 2.", 55, 28], FISH],
-    milking: [["Milk the cow", "Squeeze in rhythm: left, right, left, right, on the beat (tap the left or right half, or ← / →). Fill the bucket to the line, then stop.", 40, 20], MILK],
-    tractor: [["Start the tractor", "Pump the choke (tap the left half, or ↑) to raise the needle, then turn the key (tap the right half, or Space) while it's in the green. Three good cranks start her. Don't flood it!", 35, 16], TRAC],
-    stock: [["Sort the stock", "Sort the item at the front of the belt: city goods (paint, radios, tea) to the left crate, local goods (fish, eggs, mangoes, chillies) to the right. Tap a side, or ← / →.", 40, 24], STOCK],
-    stall: [["Mind the stall", "Each customer asks for something. Pick it from the stall (tap the tray, or keys 1–6) before they lose patience. Serve 6 customers.", 50, 30], STALL],
-    route: [["Drive the bus route", "Ride with Pak Halawa. Hold to brake (hold, Space or ↓) and stop with the bus door right at each bus-stop sign. Don't drive past anyone!", 50, 32], ROUTE],
-    post: [["Ride the post round", "Ride with Pak Ndruru. Toss a letter (tap, Space or →) when a letterbox with its red flag up is inside the ring. No flag, no post!", 45, 28], POST],
-    choir: [["Sing with the choir", "Notes scroll towards the red line. Move your voice to each note's line before it arrives (tap a line, ↑ / ↓, or keys 1–3).", 45, 26], CHOIR],
-    nets: [["Mend the nets", "Holes open in Pak Imam's net and grow. Mend each one (tap it, or arrows and Space) before it tears wide open. Mend 10.", 45, 28], NETS],
-    class: [["Help in the classroom", "Bu Guru Ernita draws a logic gate with its switches. Will the lamp light? Answer before the bell (tap OFF or ON, or ← / →). Get 8 right.", 55, 34], CLASS],
-    clinic: [["Weigh the babies", "The posyandu's hanging scale: slide the weight along the beam (hold the left or right side, or ← / →) until the beam hangs level, then hold it still. Weigh 5 babies.", 60, 40], CLINIC],
-    kopi: [["Pour the kopi", "Hold to pour (hold, Space or ↓). The froth keeps rising after you stop, so stop early: land between the yellow and white lines. Pour 4 glasses.", 40, 24], KOPI],
+    rice: [[t("Plant the rice"), t("A marker runs along the row. Plant (tap, Space or E) just as it passes each peg, so the rows come out straight. Bu Sari plants the row beside you."), 40, 22], RICE],
+    honey: [[t("Take the honey"), t("Hold to lift a honeycomb frame (hold the hive side, or Space). Lifting stirs the bees: puff the smoker first (tap it, or S / ←) to calm them. Take 5 frames."), 40, 20], HONEY],
+    ladder: [[t("Steady the ladder"), t("Hold the ladder for Yuni. When it leans, push the other way (hold the left or right side, or ← / →). Keep the bubble in the middle while she wires the lamp."), 40, 22], LADDER],
+    story: [[t("Hear the old story"), t("Ama Faogöli tells a story, one picture at a time. Then tell it back in the same order (tap the stones, or keys 1–6). Each time it grows longer."), 55, 30], STORY],
+    kite: [[t("Fly the kite"), t("Hold to reel in and lift the kite (hold, Space or ↑); let go to let out line and lower it. Keep it in the wind band as the gusts move it."), 40, 18], KITE],
+    fishing: [[t("Catch catfish"), t("Wait for the float to bob, then strike (tap, Space or E). Then hold to pull the net right, let go to let it drift left: keep the catfish in it. Catch 2."), 55, 28], FISH],
+    milking: [[t("Milk the cow"), t("Squeeze in rhythm: left, right, left, right, on the beat (tap the left or right half, or ← / →). Fill the bucket to the line, then stop."), 40, 20], MILK],
+    tractor: [[t("Start the tractor"), t("Pump the choke (tap the left half, or ↑) to raise the needle, then turn the key (tap the right half, or Space) while it's in the green. Three good cranks start her. Don't flood it!"), 35, 16], TRAC],
+    stock: [[t("Sort the stock"), t("Sort the item at the front of the belt: city goods (paint, radios, tea) to the left crate, local goods (fish, eggs, mangoes, chillies) to the right. Tap a side, or ← / →."), 40, 24], STOCK],
+    stall: [[t("Mind the stall"), t("Each customer asks for something. Pick it from the stall (tap the tray, or keys 1–6) before they lose patience. Serve 6 customers."), 50, 30], STALL],
+    route: [[t("Drive the bus route"), t("Ride with Pak Halawa. Hold to brake (hold, Space or ↓) and stop with the bus door right at each bus-stop sign. Don't drive past anyone!"), 50, 32], ROUTE],
+    post: [[t("Ride the post round"), t("Ride with Pak Ndruru. Toss a letter (tap, Space or →) when a letterbox with its red flag up is inside the ring. No flag, no post!"), 45, 28], POST],
+    choir: [[t("Sing with the choir"), t("Notes scroll towards the red line. Move your voice to each note's line before it arrives (tap a line, ↑ / ↓, or keys 1–3)."), 45, 26], CHOIR],
+    nets: [[t("Mend the nets"), t("Holes open in Pak Imam's net and grow. Mend each one (tap it, or arrows and Space) before it tears wide open. Mend 10."), 45, 28], NETS],
+    class: [[t("Help in the classroom"), t("Bu Guru Ernita draws a logic gate with its switches. Will the lamp light? Answer before the bell (tap OFF or ON, or ← / →). Get 8 right."), 55, 34], CLASS],
+    clinic: [[t("Weigh the babies"), t("The posyandu's hanging scale: slide the weight along the beam (hold the left or right side, or ← / →) until the beam hangs level, then hold it still. Weigh 5 babies."), 60, 40], CLINIC],
+    kopi: [[t("Pour the kopi"), t("Hold to pour (hold, Space or ↓). The froth keeps rising after you stop, so stop early: land between the yellow and white lines. Pour 4 glasses."), 40, 24], KOPI],
   };
   for (const [kind, [info, game]] of Object.entries(GAMES)) Games.register(kind, info, game);
   const HELP_KIND = {sari: "rice", darto: "honey", yuni: "ladder", faogoli: "story", yasokhi: "kite", dodo: "fishing", zebua: "milking", jeremy: "tractor", hendra: "stock", mawar: "stall", halawa: "route",

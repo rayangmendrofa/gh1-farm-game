@@ -41,7 +41,8 @@ const Cinema = (() => {
     for (let i = 0; i < 12; i++) { const a = (t / 4000 + hash(i)) % 1; g.globalAlpha = 0.5 * Math.sin(a * Math.PI); P(90 + hash(i + 3) * 50, 110 - a * 50, "#fff4c0"); }
     g.globalAlpha = 1;
   }
-  const LAST = ["A FARM THAT RUNS ITSELF,", "KEPT BY GOOD PEOPLE,", "SO THE FAMILY CAN", "COME HOME TO REST,", "NOT TO WORK.", "        - ALIDAR"];
+  // one sentence, its own line breaks (the translation chooses its lines); the signature is a name
+  const LAST = t("A FARM THAT RUNS ITSELF,\nKEPT BY GOOD PEOPLE,\nSO THE FAMILY CAN\nCOME HOME TO REST,\nNOT TO WORK.").split("\n").concat("        - ALIDAR");
   function page(t) {                    // the last page, the words appearing as you read them
     R(0, 0, W, H, "#3a2410"); R(30, 8, 260, 168, "#f1ecd8");
     for (let y = 26; y < 172; y += 14) R(36, y, 248, 1, "#c8c0a4");
@@ -86,7 +87,7 @@ const Cinema = (() => {
     el.innerHTML = `<div class="cineArt"><canvas width="${W}" height="${H}"></canvas>
         <div class="cineTitle"><div class="ctKick"></div><div class="ctBig"></div><div class="ctSub"></div></div><img class="ctFace" alt=""></div>
       <div class="cineCap"><canvas width="56" height="54"></canvas><div><div class="who"></div><div class="cineText"></div></div></div>
-      <button class="btn sm cineSkip">Skip ▸▸</button>`;
+      <button class="btn sm cineSkip">${esc(t("Skip ▸▸"))}</button>`;
     document.body.appendChild(el);
     cv = el.querySelector(".cineArt canvas"); face = el.querySelector(".cineCap canvas");
     el.addEventListener("pointerdown", e => { if (e.target.closest(".cineSkip")) return; tap(); });
@@ -115,7 +116,7 @@ const Cinema = (() => {
       r.ending = true; r.lines = null; r.until = performance.now() + (cd ? 4200 : 2400);
       el.classList.add("card"); el.querySelector(".ctKick").textContent = "";
       el.querySelector(".ctBig").textContent = cd ? String(cd[0]).toUpperCase() : "GH-1 FARM";
-      el.querySelector(".ctSub").textContent = cd ? cd.slice(1).join("\n") : "A farm that runs itself";
+      el.querySelector(".ctSub").textContent = cd ? cd.slice(1).join("\n") : t("A farm that runs itself");
       el.querySelector(".ctFace").hidden = true; return;
     }
     run = null; el.classList.add("out"); gap++;      // until the scene behind it starts, nothing else may open
@@ -136,7 +137,7 @@ const Cinema = (() => {
         for (let by = 0; by < H; by += 4) for (let bx = 0; bx < W; bx += 4) if (((bx / 4) * 7 + (by / 4) * 13) % 16 < n) x.drawImage(r.from, bx, by, 4, 4, bx, by, 4, 4);
       }
       const [who, m, line] = r.lines[r.i], n = Math.min(line.length, Math.floor((now - r.t0) / 24));
-      if (n !== r.shown) { r.shown = n; el.querySelector(".cineText").textContent = line.slice(0, n); el.querySelector(".cineCap .who").textContent = who === "me" ? "YOU" : (FACE_NAME[who] || npcName(who)).toUpperCase(); }
+      if (n !== r.shown) { r.shown = n; el.querySelector(".cineText").textContent = line.slice(0, n); el.querySelector(".cineCap .who").textContent = who === "me" ? W_YOU : (FACE_NAME[who] || npcName(who)).toUpperCase(); }
       drawFace(face, who, m, n < line.length && Math.floor(now / 110) % 2, now);
     } else {
       if (PANELS[r.where]) { stillAt = now - r.start + 3000; paintOn(cv, still); }   // the road, the airport, Grandpa's desk: a painted still
@@ -146,6 +147,7 @@ const Cinema = (() => {
     }
     requestAnimationFrame(loop);
   }
+  const W_YOU = t("YOU");                // the caption's name for the farmer
   function drawFace(c, who, m, talking, now) {
     const x = c.getContext("2d"); x.imageSmoothingEnabled = false; x.clearRect(0, 0, 56, 54);
     if (who === "me") { const sh = farmerSheet(m); if (sh.complete && sh.naturalWidth) x.drawImage(sh, 12, 0, 56, 54, 0, 0, 56, 54); }
@@ -202,7 +204,7 @@ const Cinema = (() => {
     if (e.key === " " || e.key === "Enter") {
       if (card) tap();
       else if (say.cur && say.shown < say.cur.text.length) say.t0 = -1e9;   // as the speech box's Next: finish the words first
-      else if (!Talk.waiting()) { if (say.queue.length) nextLine(); else { $("guide").classList.add("min"); $("sayHide").textContent = "Show farmer"; } }
+      else if (!Talk.waiting()) { if (say.queue.length) nextLine(); else { $("guide").classList.add("min"); $("sayHide").textContent = t("Show farmer"); } }
     } else if (e.key === "Escape") return;   // a window may still close
     e.preventDefault(); e.stopImmediatePropagation();
   }, true);

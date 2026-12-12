@@ -13,6 +13,7 @@ and the last shot of every bed, and calls ``reading(demo, asm, how)``.
 from __future__ import annotations
 
 from .faults import FAULT_INFO
+from .i18n import localize, tr
 from .plant import FAULTS
 
 OK, ODD, BAD = "ok", "odd", "bad"
@@ -49,8 +50,10 @@ ASSEMBLIES = {
     "wx": ("Weather mast", "climate", None, ("look", "meter", "plc")),
     "cab": ("PLC cabinet", "signals", None, ("look", "plc", "trend")),
 }
+ASSEMBLIES = localize("diagnose.ASSEMBLIES", ASSEMBLIES)
 METHODS = {"look": "Look", "listen": "Listen", "feel": "Feel", "meter": "Multimeter", "gauge": "Hand meters",
            "bucket": "Bucket test", "test": "Test run", "plc": "PLC I/O", "trend": "Trend"}
+METHODS = localize("diagnose.METHODS", METHODS)
 TOOL_OF = {"meter": "multimeter", "gauge": "hand_meters"}      # a method that needs a tool you buy
 LADDER = ("vent", "net")                                      # a close look at these needs the ladder
 # the set point a missing upgrade parks: an assembly is installed when its set point is not parked
@@ -92,6 +95,7 @@ MODES = {
            ("rain", "Rain contact wire broken"), ("wloop", "Wind ST-101 loop open")),
     "cab": (("estop", "E-stop pressed / safety circuit open"), ("clock", "I/O clock frozen"), ("stop", "PLC in STOP")),
 }
+MODES = localize("diagnose.MODES", MODES)
 
 MODES = {k: tuple(sorted(v, key=lambda m: m[1])) for k, v in MODES.items()}     # alphabetical: the order never hints
 
@@ -241,6 +245,7 @@ DIAG = {
                            "vents capped at 10 % on a sunny day, no alarm")),
 }
 assert set(DIAG) == set(FAULTS), set(DIAG) ^ set(FAULTS)
+DIAG = localize("diagnose.DIAG", DIAG)
 MODE_FAULT = {(v["asm"], v["mode"]): k for k, v in DIAG.items()}
 assert len(MODE_FAULT) == len(DIAG), "every (assembly, mode) names one fault"
 
@@ -248,9 +253,13 @@ AREA_HINT = {"water": "Start at the water side: the pump, the pipes and the beds
              "feed": "Start at the feed: the stock tanks, the dosing pumps and the analysers.",
              "climate": "Start with the climate gear: the sensors, the vent, the fans and the weather mast.",
              "signals": "Start at the PLC cabinet."}
-HOW_HINT = {"look": "Take a close look at", "listen": "Listen at", "feel": "Put a hand on", "meter": "Put the multimeter on",
-            "gauge": "Use the hand meters on", "bucket": "Do a bucket test on", "test": "Give a test run to",
-            "plc": "Read the PLC I/O for", "trend": "Read the trend for"}
+AREA_HINT = localize("diagnose.AREA_HINT", AREA_HINT)
+HOW_HINT = {"look": "Take a close look at {part}.", "listen": "Listen at {part}.", "feel": "Put a hand on {part}.",
+            "meter": "Put the multimeter on {part}.", "gauge": "Use the hand meters on {part}.",
+            "bucket": "Do a bucket test on {part}.", "test": "Give a test run to {part}.",
+            "plc": "Read the PLC I/O for {part}.", "trend": "Read the trend for {part}."}
+HOW_HINT_EN = HOW_HINT                         # the English templates, for a translation whose {part} does not fit
+HOW_HINT = localize("diagnose.HOW_HINT", HOW_HINT)
 
 # which assembly an active alarm points at (the HMI points there too); A17/A18 point at the flagged beds
 ALARM_ASM = {"A00": "cab", "A01": "cab", "A02": "t201", "A03": "xv201", "A04": "p201", "A05": "strainer", "A06": "main",
@@ -313,9 +322,9 @@ class _Ctx:
         _i, tag, lo, hi, unit, dec = AI[ch]
         ma = self.ma(ch)
         if ma < 3.6:
-            return BAD, f"{tag} {ma:.1f} mA: open loop (a live loop reads 4-20 mA)", {"tag": tag, "ma": round(ma, 1)}
+            return BAD, tr("{tag} {ma} mA: open loop (a live loop reads 4-20 mA)", tag=tag, ma=f"{ma:.1f}"), {"tag": tag, "ma": round(ma, 1)}
         val = lo + (ma - 4.0) / 16.0 * (hi - lo)
-        return OK, f"{tag} {ma:.1f} mA = {val:.{dec}f}{unit}", {"tag": tag, "ma": round(ma, 1), "val": round(val, dec)}
+        return OK, tr("{tag} {ma} mA = {val}{unit}", tag=tag, ma=f"{ma:.1f}", val=f"{val:.{dec}f}", unit=unit), {"tag": tag, "ma": round(ma, 1), "val": round(val, dec)}
 
     def eng(self, ch):
         """The PLC's value of a channel, or None when its loop is open."""
@@ -331,33 +340,33 @@ def _r(key, text, flag=OK, pending=False, **v):
 def _loops(c, asm, chans, extra=""):
     parts = [c.loop(ch) for ch in chans]
     flag = _worst(*(p[0] for p in parts))
-    txt = "Loop current at -A1: " + "; ".join(p[1] for p in parts) + "." + extra
+    txt = tr("Loop current at -A1: {loops}.", loops="; ".join(p[1] for p in parts)) + extra
     return _r(f"dg.{asm}.meter.{'open' if flag == BAD else 'live'}", txt, flag,
               loops=[p[2] for p in parts])
 
 
 def _motor_meter(c, key, q):
     if TRIP[key] in c.f:
-        return BAD, f"{q} tripped: 0 A on L1/L2/L3"
+        return BAD, tr("{q} tripped: 0 A on L1/L2/L3", q=q)
     if c.p.running[key]:
-        return OK, f"{q} set, {AMPS[key]} A per phase, balanced"
+        return OK, tr("{q} set, {amps} A per phase, balanced", q=q, amps=AMPS[key])
     if key == "p541" and "fog_inlet_low" in c.f and c.coil("p541"):
-        return OK, f"{q} set, not tripped; 0 A: the pump is not running though"
-    return OK, f"{q} set, 0 A (not running)"
+        return OK, tr("{q} set, not tripped; 0 A: the pump is not running though", q=q)
+    return OK, tr("{q} set, 0 A (not running)", q=q)
 
 
 def _hear(c, key, name):
     coil, run = c.coil(key), c.p.running[key]
     if coil and run:
-        return OK, f"{name} hums steadily (the PLC calls it)"
+        return OK, tr("{name} hums steadily (the PLC calls it)", name=name)
     if coil:
-        return BAD, f"{name} is silent although the PLC calls it"
-    return OK, f"{name} is quiet: not called"
+        return BAD, tr("{name} is silent although the PLC calls it", name=name)
+    return OK, tr("{name} is quiet: not called", name=name)
 
 
 def _need_shot(asm, what):
-    return _r(f"dg.{asm}.{what}.noshot", "No shot through here since the problem began. Start one (Irrigate now) "
-              "or give it a test run, then check again.", OK, True)
+    return _r(f"dg.{asm}.{what}.noshot", tr("No shot through here since the problem began. Start one (Irrigate "
+                                            "now) or give it a test run, then check again."), OK, True)
 
 
 def _zone(c, z):
@@ -377,51 +386,54 @@ def _band(dev, ok_lim, odd_lim):
 def _xv201_look(c):
     if c.coil("xv201"):
         if c.p.valve["xv201"] > 0.5 and "refill_fail" not in c.f:
-            return _r("dg.xv201.look.filling", "Water pours into T-201: the refill valve is open, as the PLC asks.")
-        return _r("dg.xv201.look.dry", "The PLC calls the refill valve (DO on) but no water comes in.", BAD)
-    return _r("dg.xv201.look.closed", "Refill valve closed, not called. Supply pipe full.")
+            return _r("dg.xv201.look.filling", tr("Water pours into T-201: the refill valve is open, as the PLC "
+                                                  "asks."))
+        return _r("dg.xv201.look.dry", tr("The PLC calls the refill valve (DO on) but no water comes in."), BAD)
+    return _r("dg.xv201.look.closed", tr("Refill valve closed, not called. Supply pipe full."))
 
 
 def _xv201_listen(c):
     if c.coil("xv201"):
         if "refill_fail" in c.f:
-            return _r("dg.xv201.listen.none", "No click from the solenoid when it is called.", ODD)
-        return _r("dg.xv201.listen.click", "A click, then water rushing into the tank.")
-    return _r("dg.xv201.listen.quiet", "Quiet: the valve is not called.")
+            return _r("dg.xv201.listen.none", tr("No click from the solenoid when it is called."), ODD)
+        return _r("dg.xv201.listen.click", tr("A click, then water rushing into the tank."))
+    return _r("dg.xv201.listen.quiet", tr("Quiet: the valve is not called."))
 
 
 def _xv201_meter(c):
     if "refill_fail" in c.f:
-        return _r("dg.xv201.meter.coil", "24 V reaches the coil when called, but the coil reads open circuit "
-                  "(a good one is about 30 Ω).", BAD)
-    return _r("dg.xv201.meter.ok", "Coil 31 Ω; 24 V across it when the PLC calls it.")
+        return _r("dg.xv201.meter.coil", tr("24 V reaches the coil when called, but the coil reads open circuit "
+                                            "(a good one is about 30 Ω)."), BAD)
+    return _r("dg.xv201.meter.ok", tr("Coil 31 Ω; 24 V across it when the PLC calls it."))
 
 
 def _xv201_plc(c):
-    return _r("dg.xv201.plc.io", f"DO XV201 {'on' if c.out['XV201'] else 'off'}; level {c.st['level']:.0f} %.")
+    return _r("dg.xv201.plc.io", tr("DO XV201 {state}; level {level} %.",
+                                    state=tr('on') if c.out['XV201'] else tr('off'), level=f"{c.st['level']:.0f}"))
 
 
 def _t201_look(c):
     lvl = c.p.level_pct
     plc = c.eng("lt201")
-    v = "no reading" if plc is None else f"{plc:.0f} %"
+    v = tr("no reading") if plc is None else f"{plc:.0f} %"
     flag = OK if plc is None or abs(lvl - plc) <= 10 else ODD
-    return _r("dg.t201.look.tube", f"Sight tube: {lvl:.0f} %. HMI level: {v}.", flag, tube=round(lvl), hmi=v)
+    return _r("dg.t201.look.tube", tr("Sight tube: {lvl} %. HMI level: {v}.", lvl=f"{lvl:.0f}", v=v), flag, tube=round(lvl), hmi=v)
 
 
 def _t201_plc(c):
     lsl, lvl = c.inp["LSL201_OK"], c.p.level_pct
     if not lsl and lvl > 10:
-        return _r("dg.t201.plc.lsl", f"LSL201_OK LED off (= dry) with {lvl:.0f} % in the tank.", BAD)
-    return _r("dg.t201.plc.ok", f"LSL201_OK LED {'on' if lsl else 'off'}; LT-201 {c.st['level']:.0f} %.")
+        return _r("dg.t201.plc.lsl", tr("LSL201_OK LED off (= dry) with {lvl} % in the tank.", lvl=f"{lvl:.0f}"), BAD)
+    return _r("dg.t201.plc.ok", tr("LSL201_OK LED {state}; LT-201 {level} %.",
+                                   state=tr('on') if lsl else tr('off'), level=f"{c.st['level']:.0f}"))
 
 
 def _p201_look(c):
     if c.coil("p201") and not c.p.running["p201"]:
-        return _r("dg.p201.look.still", "Contactor pulled in, but the shaft stands still.", BAD)
+        return _r("dg.p201.look.still", tr("Contactor pulled in, but the shaft stands still."), BAD)
     if c.p.running["p201"]:
-        return _r("dg.p201.look.turning", "Shaft turning, coupling guard warm.")
-    return _r("dg.p201.look.idle", "Shaft still: the pump is not called.")
+        return _r("dg.p201.look.turning", tr("Shaft turning, coupling guard warm."))
+    return _r("dg.p201.look.idle", tr("Shaft still: the pump is not called."))
 
 
 def _p201_listen(c):
@@ -432,10 +444,10 @@ def _p201_listen(c):
 def _p201_feel(c):
     p = c.p
     if p.running["p201"] and p.pump_spin > 0.9 and p.q_pump < 0.1:
-        return _r("dg.p201.feel.deadhead", "Motor hot, discharge pipe still: no water is moving.", ODD)
+        return _r("dg.p201.feel.deadhead", tr("Motor hot, discharge pipe still: no water is moving."), ODD)
     if p.running["p201"]:
-        return _r("dg.p201.feel.flow", "Light vibration, discharge pipe cold and trembling with flow.")
-    return _r("dg.p201.feel.cold", "Motor cool and still.")
+        return _r("dg.p201.feel.flow", tr("Light vibration, discharge pipe cold and trembling with flow."))
+    return _r("dg.p201.feel.cold", tr("Motor cool and still."))
 
 
 def _p201_meter(c):
@@ -446,53 +458,59 @@ def _p201_meter(c):
 def _p201_plc(c):
     dv = next(d for d in c.st["devices"] if d["key"] == "p201")
     if dv["discrepancy"] or "A04" in c.active:
-        return _r("dg.p201.plc.disc", "P201 feedback discrepancy: commanded, no running feedback (A04).", BAD)
-    return _r("dg.p201.plc.io", f"DO P201 {'on' if c.out['P201'] else 'off'}, DI P201_FB "
-              f"{'on' if c.inp['P201_FB'] else 'off'}: they agree.")
+        return _r("dg.p201.plc.disc", tr("P201 feedback discrepancy: commanded, no running feedback (A04)."), BAD)
+    return _r("dg.p201.plc.io", tr("DO P201 {state}, DI P201_FB {state2}: they agree.",
+                                   state=tr('on') if c.out['P201'] else tr('off'),
+                                   state2=tr('on') if c.inp['P201_FB'] else tr('off')))
 
 
 def _strainer_look(c):
     if "blocked_line" in c.f:
-        return _r("dg.strainer.look.caked", "Screen caked solid with sand and green algae.", BAD)
-    return _r("dg.strainer.look.clean", "Screen clean, header valves open.")
+        return _r("dg.strainer.look.caked", tr("Screen caked solid with sand and green algae."), BAD)
+    return _r("dg.strainer.look.clean", tr("Screen clean, header valves open."))
 
 
 def _strainer_gauge(c):
     p = c.p
     if not p.running["p201"]:
-        return _r("dg.strainer.gauge.noflow", "No flow: the ΔP gauge reads 0. Run the pump, then check again.", OK, True)
+        return _r("dg.strainer.gauge.noflow", tr("No flow: the ΔP gauge reads 0. Run the pump, then check again."), OK, True)
     if "blocked_line" in c.f:
-        return _r("dg.strainer.gauge.high", "ΔP across the strainer 1.4 bar (clean: under 0.3).", BAD)
-    return _r("dg.strainer.gauge.ok", "ΔP across the strainer 0.1 bar: clean.")
+        return _r("dg.strainer.gauge.high", tr("ΔP across the strainer 1.4 bar (clean: under 0.3)."), BAD)
+    return _r("dg.strainer.gauge.ok", tr("ΔP across the strainer 0.1 bar: clean."))
 
 
 def _strainer_plc(c):
     if "A05" in c.active:
-        return _r("dg.strainer.plc.a05", f"A05 active: PT-201 high ({c.st['press']:.1f} bar) with {c.st['flow']:.0f} L/h.", BAD)
-    return _r("dg.strainer.plc.ok", f"PT-201 {c.st['press']:.2f} bar, FT-201 {c.st['flow']:.0f} L/h.")
+        return _r("dg.strainer.plc.a05", tr("A05 active: PT-201 high ({press} bar) with {flow} L/h.",
+                                            press=f"{c.st['press']:.1f}", flow=f"{c.st['flow']:.0f}"), BAD)
+    return _r("dg.strainer.plc.ok", tr("PT-201 {press} bar, FT-201 {flow} L/h.",
+                                       press=f"{c.st['press']:.2f}", flow=f"{c.st['flow']:.0f}"))
 
 
 def _pt201_look(c):
     plc = c.eng("pt201")
-    v = "no reading" if plc is None else f"{plc:.2f} bar"
-    return _r("dg.pt201.look.gauge", f"Local gauge {c.p.press:.2f} bar; HMI {v}.", OK, gauge=round(c.p.press, 2), hmi=v)
+    v = tr("no reading") if plc is None else f"{plc:.2f} bar"
+    return _r("dg.pt201.look.gauge", tr("Local gauge {press} bar; HMI {v}.", press=f"{c.p.press:.2f}", v=v), OK, gauge=round(c.p.press, 2), hmi=v)
 
 
 def _pt201_gauge(c):
     plc = c.eng("pt201")
     if plc is None:
-        return _r("dg.pt201.gauge.none", f"Test gauge {c.p.press:.2f} bar; PT-201 sends nothing to compare.")
+        return _r("dg.pt201.gauge.none", tr("Test gauge {press} bar; PT-201 sends nothing to compare.",
+                                            press=f"{c.p.press:.2f}"))
     if c.d._calm < 4:                                     # the transmitter lags a moving needle: wait for it to settle
-        return _r("dg.pt201.gauge.settle", f"Test gauge {c.p.press:.2f} bar and still moving: check again once the "
-                  "pressure has settled.", OK, True)
+        return _r("dg.pt201.gauge.settle", tr("Test gauge {press} bar and still moving: check again once the "
+                                              "pressure has settled.",
+                                              press=f"{c.p.press:.2f}"), OK, True)
     d = c.p.press - plc
-    return _r("dg.pt201.gauge.cmp", f"Test gauge {c.p.press:.2f} bar, PT-201 {plc:.2f} bar.", _band(d, 0.3, 0.6))
+    return _r("dg.pt201.gauge.cmp", tr("Test gauge {press} bar, PT-201 {plc} bar.",
+                                       press=f"{c.p.press:.2f}", plc=f"{plc:.2f}"), _band(d, 0.3, 0.6))
 
 
 def _ft201_look(c):
     if "ft201_break" in c.f:
-        return _r("dg.ft201.look.dark", "The flowmeter's local display is dark.", BAD)
-    return _r("dg.ft201.look.lit", f"Local display {c.st['flow']:.0f} L/h, the same as the HMI.")
+        return _r("dg.ft201.look.dark", tr("The flowmeter's local display is dark."), BAD)
+    return _r("dg.ft201.look.lit", tr("Local display {flow} L/h, the same as the HMI.", flow=f"{c.st['flow']:.0f}"))
 
 
 def _ft201_gauge(c):
@@ -502,16 +520,19 @@ def _ft201_gauge(c):
         plc = sum(r[2] for r in s) / len(s)
     elif c.p.running["p201"] and c.p.pump_spin > 0.95 and c.eng("ft201") is not None:
         if c.d._calm < 4:                                 # FT-201 lags a changing flow: compare only once it holds still
-            return _r("dg.ft201.gauge.settle", f"Clamp-on {c.p.q_pump * 1000.0:.0f} L/h and still changing: check again "
-                      "once the flow has settled.", OK, True)
+            return _r("dg.ft201.gauge.settle", tr("Clamp-on {q} L/h and still changing: check again once the "
+                                                  "flow has settled.",
+                                                  q=f"{c.p.q_pump * 1000.0:.0f}"), OK, True)
         true, plc = c.p.q_pump * 1000.0, c.eng("ft201")
     else:
         return _need_shot("ft201", "gauge")
     if c.eng("ft201") is None:
-        return _r("dg.ft201.gauge.none", f"Clamp-on beside FT-201: {true:.0f} L/h; FT-201 sends nothing to compare.")
+        return _r("dg.ft201.gauge.none", tr("Clamp-on beside FT-201: {true} L/h; FT-201 sends nothing to compare.",
+                                            true=f"{true:.0f}"))
     dev = (plc - true) / max(true, 1.0)
-    return _r("dg.ft201.gauge.cmp", f"Clamp-on flowmeter beside FT-201: {true:.0f} L/h; FT-201 says {plc:.0f} L/h "
-              f"({dev * 100:+.0f} %).", _band(dev, 0.08, 0.14), true=round(true), plc=round(plc), dev=round(dev * 100))
+    return _r("dg.ft201.gauge.cmp", tr("Clamp-on flowmeter beside FT-201: {true} L/h; FT-201 says {plc} L/h "
+                                       "({dev} %).",
+                                       true=f"{true:.0f}", plc=f"{plc:.0f}", dev=f"{dev * 100:+.0f}"), _band(dev, 0.08, 0.14), true=round(true), plc=round(plc), dev=round(dev * 100))
 
 
 def _ft201_bucket(c):
@@ -520,8 +541,9 @@ def _ft201_bucket(c):
         return _need_shot("ft201", "bucket")
     z, r = s[-1]
     dev = (r[2] - r[1]) / max(r[1], 1.0)
-    return _r("dg.ft201.bucket.cmp", f"Bucket and stopwatch on bed {z + 1}: {r[1]:.0f} L/h; FT-201 said {r[2]:.0f} L/h "
-              f"meanwhile ({dev * 100:+.0f} %).", OK if abs(dev) < 0.1 else ODD, bed=z + 1, bucket=round(r[1]),
+    return _r("dg.ft201.bucket.cmp", tr("Bucket and stopwatch on bed {bed}: {q} L/h; FT-201 said {ft} L/h "
+                                        "meanwhile ({dev} %).",
+                                        bed=z + 1, q=f"{r[1]:.0f}", ft=f"{r[2]:.0f}", dev=f"{dev * 100:+.0f}"), OK if abs(dev) < 0.1 else ODD, bed=z + 1, bucket=round(r[1]),
               plc=round(r[2]))
 
 
@@ -535,7 +557,8 @@ def _ft201_trend(c):
     if not devs:
         return _need_shot("ft201", "trend")
     avg = sum(d for _z, d in devs) / len(devs)
-    txt = "Last shots, FT-201 against each bed's reference: " + ", ".join(f"bed {z + 1} {d * 100:+.0f} %" for z, d in devs) + "."
+    beds = ", ".join(tr("bed {bed} {dev} %", bed=z + 1, dev=f"{d * 100:+.0f}") for z, d in devs)
+    txt = tr("Last shots, FT-201 against each bed's reference: {beds}.", beds=beds)
     return _r("dg.ft201.trend.beds", txt, _band(avg, 0.1, 0.25), avg=round(avg * 100))
 
 
@@ -543,27 +566,33 @@ def _loop_plc(c, asm, ch, alarm):
     _i, tag, *_ = AI[ch]
     raw = c.vm[f"%IW{100 + AI[ch][0]}"]
     if alarm in c.active:
-        return _r(f"dg.{asm}.plc.alarm", f"{alarm} active: {tag} signal fault (raw {raw}).", BAD)
+        return _r(f"dg.{asm}.plc.alarm", tr("{alarm} active: {tag} signal fault (raw {raw}).",
+                                            alarm=alarm, tag=tag, raw=raw), BAD)
     v = c.eng(ch)
-    return _r(f"dg.{asm}.plc.ai", f"AI {tag} raw {raw} = {'-' if v is None else round(v, AI[ch][5])}{AI[ch][4]}.")
+    return _r(f"dg.{asm}.plc.ai", tr("AI {tag} raw {raw} = {what}{unit}.",
+                                     tag=tag, raw=raw, what='-' if v is None else round(v, AI[ch][5]),
+                                     unit=AI[ch][4]))
 
 
 def _main_look(c):
     if "burst_pipe" in c.f:
         if c.p.running["p201"]:
-            return _r("dg.main.look.spray", "Water sprays from a split in the main line, the ground around it soaked.", BAD)
-        return _r("dg.main.look.damp", "A damp, sunken patch along the buried main.", BAD)
-    return _r("dg.main.look.dry", "The ground along the main line is dry.")
+            return _r("dg.main.look.spray", tr("Water sprays from a split in the main line, the ground around it "
+                                               "soaked."), BAD)
+        return _r("dg.main.look.damp", tr("A damp, sunken patch along the buried main."), BAD)
+    return _r("dg.main.look.dry", tr("The ground along the main line is dry."))
 
 
 def _main_trend(c):
     flow, press = c.d.trend_avg(0), c.d.trend_avg(1)
     if flow is None or not c.p.running["p201"] and flow < 100:
-        return _r("dg.main.trend.idle", "No pumping in the last half hour to read.", OK, True)
+        return _r("dg.main.trend.idle", tr("No pumping in the last half hour to read."), OK, True)
     ref = max(_flow_ref(c, z) for z in range(4))
     if flow > 1.3 * ref and press < 1.5:
-        return _r("dg.main.trend.high", f"Flow {flow:.0f} L/h at only {press:.1f} bar: more than any bed takes.", BAD)
-    return _r("dg.main.trend.ok", f"Flow {flow:.0f} L/h at {press:.1f} bar: in line with the beds.")
+        return _r("dg.main.trend.high", tr("Flow {flow} L/h at only {press} bar: more than any bed takes.",
+                                           flow=f"{flow:.0f}", press=f"{press:.1f}"), BAD)
+    return _r("dg.main.trend.ok", tr("Flow {flow} L/h at {press} bar: in line with the beds.",
+                                     flow=f"{flow:.0f}", press=f"{press:.1f}"))
 
 
 def _xv301_flow(c):
@@ -578,37 +607,39 @@ def _xv301_flow(c):
 def _xv301_listen(c):
     q = _xv301_flow(c)
     if q is None:
-        return _r("dg.xv301.listen.nopress", "No pressure on the line: start a shot or a test run to listen.", OK, True)
+        return _r("dg.xv301.listen.nopress", tr("No pressure on the line: start a shot or a test run to listen."), OK, True)
     if q == "open":
-        return _r("dg.xv301.listen.open", "Water rushes back to the tank: XV-301 is open on purpose (DO on).")
+        return _r("dg.xv301.listen.open", tr("Water rushes back to the tank: XV-301 is open on purpose (DO on)."))
     if q > 100:
-        return _r("dg.xv301.listen.hiss", "A steady hiss through XV-301, though the PLC has it closed.", BAD)
-    return _r("dg.xv301.listen.quiet", "XV-301 closed and quiet.")
+        return _r("dg.xv301.listen.hiss", tr("A steady hiss through XV-301, though the PLC has it closed."), BAD)
+    return _r("dg.xv301.listen.quiet", tr("XV-301 closed and quiet."))
 
 
 def _xv301_feel(c):
     q = _xv301_flow(c)
     if q is None:
-        return _r("dg.xv301.feel.nopress", "The return pipe is still: no pressure on the line.", OK, True)
+        return _r("dg.xv301.feel.nopress", tr("The return pipe is still: no pressure on the line."), OK, True)
     if q == "open":
-        return _r("dg.xv301.feel.open", "Return pipe cold and trembling: XV-301 is open on purpose.")
+        return _r("dg.xv301.feel.open", tr("Return pipe cold and trembling: XV-301 is open on purpose."))
     if q > 100:
-        return _r("dg.xv301.feel.flow", "The return pipe is cold and trembles, as if water passes.", ODD)
-    return _r("dg.xv301.feel.still", "Return pipe at air temperature, still.")
+        return _r("dg.xv301.feel.flow", tr("The return pipe is cold and trembles, as if water passes."), ODD)
+    return _r("dg.xv301.feel.still", tr("Return pipe at air temperature, still."))
 
 
 def _xv301_gauge(c):
     q = _xv301_flow(c)
     if q is None:
-        return _r("dg.xv301.gauge.nopress", "Clamp-on on the return: nothing to measure without pressure. Run a shot.", OK, True)
+        return _r("dg.xv301.gauge.nopress", tr("Clamp-on on the return: nothing to measure without pressure. Run "
+                                               "a shot."), OK, True)
     if q == "open":
-        return _r("dg.xv301.gauge.open", f"Clamp-on on the return: {c.p.q_ret * 1000:.0f} L/h, XV-301 open on purpose.")
-    return _r("dg.xv301.gauge.cmp", f"Clamp-on on the return line: {q:.0f} L/h with XV-301 closed.",
+        return _r("dg.xv301.gauge.open", tr("Clamp-on on the return: {q} L/h, XV-301 open on purpose.",
+                                            q=f"{c.p.q_ret * 1000:.0f}"))
+    return _r("dg.xv301.gauge.cmp", tr("Clamp-on on the return line: {q} L/h with XV-301 closed.", q=f"{q:.0f}"),
               BAD if q > 100 else OK, q=round(q))
 
 
 def _xv301_plc(c):
-    return _r("dg.xv301.plc.io", f"DO XV301 {'on' if c.out['XV301'] else 'off'}.")
+    return _r("dg.xv301.plc.io", tr("DO XV301 {state}.", state=tr('on') if c.out['XV301'] else tr('off')))
 
 
 def _zone_look(z):
@@ -618,15 +649,15 @@ def _zone_look(z):
         f, p = c.f, c.p
         wet = p.q_zone[z] > 0.05
         if z == 3 and "z4_leak" in f:
-            return _r("dg.z4.look.lateral", "A lateral has come off its connector: " +
-                      ("water gushes out of the open end." if wet else "a puddle and soaked soil around it."), BAD)
+            return _r("dg.z4.look.lateral", tr("A lateral has come off its connector: water gushes out of the open end.") if wet
+                      else tr("A lateral has come off its connector: a puddle and soaked soil around it."), BAD)
         if z == 2 and "z3_clogged" in f:
-            return _r("dg.z3.look.crust", "White crust on many drippers; some barely wet.", BAD)
+            return _r("dg.z3.look.crust", tr("White crust on many drippers; some barely wet."), BAD)
         if z == 1 and "z2_partly_clogged" in f:
-            return _r("dg.z2.look.faint", "Faint white deposits on a few drippers; some plants droop at midday.", ODD)
+            return _r("dg.z2.look.faint", tr("Faint white deposits on a few drippers; some plants droop at midday."), ODD)
         if wet:
-            return _r(f"dg.{asm}.look.even", "Every dripper drips evenly.")
-        return _r(f"dg.{asm}.look.dry", "Drippers dry between shots, laterals all connected.")
+            return _r(f"dg.{asm}.look.even", tr("Every dripper drips evenly."))
+        return _r(f"dg.{asm}.look.dry", tr("Drippers dry between shots, laterals all connected."))
     return fn
 
 
@@ -639,8 +670,9 @@ def _zone_bucket(z):
             return _need_shot(asm, "bucket")
         ref = _flow_ref(c, z)
         dev = (r[1] - ref) / ref
-        return _r(f"dg.{asm}.bucket.cmp", f"Bucket test on bed {z + 1}: {r[1]:.0f} L/h against its reference "
-                  f"{ref:.0f} L/h ({dev * 100:+.0f} %).", _band(dev, 0.1, 0.25), bed=z + 1, q=round(r[1]),
+        return _r(f"dg.{asm}.bucket.cmp", tr("Bucket test on bed {bed}: {q} L/h against its reference {ref} L/h "
+                                             "({dev} %).",
+                                             bed=z + 1, q=f"{r[1]:.0f}", ref=f"{ref:.0f}", dev=f"{dev * 100:+.0f}"), _band(dev, 0.1, 0.25), bed=z + 1, q=round(r[1]),
                   ref=round(ref), dev=round(dev * 100))
     return fn
 
@@ -654,8 +686,9 @@ def _zone_trend(z):
             return _need_shot(asm, "trend")
         ref = _flow_ref(c, z)
         dev = (r[2] - ref) / ref
-        return _r(f"dg.{asm}.trend.cmp", f"Trend, last bed {z + 1} shot: FT-201 {r[2]:.0f} L/h against the "
-                  f"reference {ref:.0f} L/h ({dev * 100:+.0f} %).", _band(dev, 0.1, 0.25), q=round(r[2]),
+        return _r(f"dg.{asm}.trend.cmp", tr("Trend, last bed {bed} shot: FT-201 {ft} L/h against the reference "
+                                            "{ref} L/h ({dev} %).",
+                                            bed=z + 1, ft=f"{r[2]:.0f}", ref=f"{ref:.0f}", dev=f"{dev * 100:+.0f}"), _band(dev, 0.1, 0.25), q=round(r[2]),
                   dev=round(dev * 100))
     return fn
 
@@ -667,16 +700,18 @@ def _zone_plc(z):
         zd = c.st["zone_diag"][f"Z{z + 1}"]
         tag = f"XV40{z + 1}"
         if zd["flow_high"] or zd["flow_low"]:
-            return _r(f"dg.{asm}.plc.flag", f"Bed {z + 1} flagged flow {'high' if zd['flow_high'] else 'low'} "
-                      f"(more than 25 % off its reference).", BAD)
-        return _r(f"dg.{asm}.plc.io", f"DO {tag} {'on' if c.out[tag] else 'off'}; no flow flag on bed {z + 1}.")
+            return _r(f"dg.{asm}.plc.flag", tr("Bed {bed} flagged flow {what} (more than 25 % off its reference).",
+                                               bed=z + 1, what=tr('high') if zd['flow_high'] else tr('low')), BAD)
+        return _r(f"dg.{asm}.plc.io", tr("DO {tag} {state}; no flow flag on bed {bed}.",
+                                         tag=tag, state=tr('on') if c.out[tag] else tr('off'), bed=z + 1))
     return fn
 
 
 def _ft402_look(c):
     if "ft402_break" in c.f:
-        return _r("dg.ft402.look.fines", "The gutter sensor is packed with substrate fines, its cable pulled taut.", BAD)
-    return _r("dg.ft402.look.ok", "Drain gutter clear, sensor clean.")
+        return _r("dg.ft402.look.fines", tr("The gutter sensor is packed with substrate fines, its cable pulled "
+                                            "taut."), BAD)
+    return _r("dg.ft402.look.ok", tr("Drain gutter clear, sensor clean."))
 
 
 def _jug(c, k, asm, name, lsl):
@@ -686,26 +721,28 @@ def _jug(c, k, asm, name, lsl):
     empty = (k == "a" and "stock_a_empty" in c.f) or (k == "b" and "stock_b_empty" in c.f) or \
         (k == "acid" and "acid_empty" in c.f)
     if empty or frac < 0.05:
-        return _r(f"dg.{asm}.look.empty", f"{name} is empty: the suction lance sucks air.", BAD)
-    return _r(f"dg.{asm}.look.level", f"{name} {frac * 100:.0f} % full.", OK, pct=round(frac * 100))
+        return _r(f"dg.{asm}.look.empty", tr("{name} is empty: the suction lance sucks air.", name=name), BAD)
+    return _r(f"dg.{asm}.look.level", tr("{name} {pct} % full.", name=name, pct=f"{frac * 100:.0f}"), OK, pct=round(frac * 100))
 
 
 def _tk_plc(asm, tag):
     def fn(c):
         on = c.inp[tag]
-        return _r(f"dg.{asm}.plc.lsl", f"{tag} LED {'on (enough)' if on else 'off (low)'}.", OK if on else BAD)
+        return _r(f"dg.{asm}.plc.lsl", tr("{tag} LED {state}.",
+                                          tag=tag, state=tr('on (enough)') if on else tr('off (low)')), OK if on else BAD)
     return fn
 
 
 def _tka_gauge(c):
     ec = STOCK_EC * (0.5 if "stock_a_weak" in c.f else 1.0)
     dev = (ec - STOCK_EC) / STOCK_EC
-    return _r("dg.tka.gauge.dil", f"Diluted sample of stock A (1:100): {ec:.2f} mS/cm; the recipe gives "
-              f"{STOCK_EC:.2f}.", _band(dev, 0.1, 0.2), ec=round(ec, 2))
+    return _r("dg.tka.gauge.dil", tr("Diluted sample of stock A (1:100): {ec} mS/cm; the recipe gives {ref}.",
+                                     ec=f"{ec:.2f}", ref=f"{STOCK_EC:.2f}"), _band(dev, 0.1, 0.2), ec=round(ec, 2))
 
 
 def _tkb_gauge(c):
-    return _r("dg.tkb.gauge.dil", f"Diluted sample of stock B (1:100): {STOCK_EC:.2f} mS/cm, as the recipe gives.")
+    return _r("dg.tkb.gauge.dil", tr("Diluted sample of stock B (1:100): {ref} mS/cm, as the recipe gives.",
+                                     ref=f"{STOCK_EC:.2f}"))
 
 
 def _dosing_listen(c):
@@ -722,46 +759,55 @@ def _dosing_meter(c):
 def _dosing_plc(c):
     bad = [f"A{n}" for n in (14, 15, 16) if f"A{n}" in c.active]
     if bad:
-        return _r("dg.dosing.plc.disc", f"{', '.join(bad)}: dosing pump commanded with no running feedback.", BAD)
+        return _r("dg.dosing.plc.disc", tr("{alarms}: dosing pump commanded with no running feedback.",
+                                           alarms=', '.join(bad)), BAD)
     d = c.st
-    return _r("dg.dosing.plc.io", f"Dosing A {d['dose_a']:.0f} %, B {d['dose_b']:.0f} %, acid {d['dose_acid']:.0f} %; "
-              "feedbacks agree.")
+    return _r("dg.dosing.plc.io", tr("Dosing A {dose_a} %, B {dose_b} %, acid {dose_acid} %; feedbacks agree.",
+                                     dose_a=f"{d['dose_a']:.0f}", dose_b=f"{d['dose_b']:.0f}",
+                                     dose_acid=f"{d['dose_acid']:.0f}"))
 
 
 def _dosing_trend(c):
     u = c.d.usual
     a, b = c.d.trend_avg(5, dosing=True), c.d.trend_avg(6, dosing=True)
     if not u[3] or a is None or u[0] < 1:
-        return _r("dg.dosing.trend.nousual", "Not enough dosing in the trend to compare with the usual yet.", OK, True)
+        return _r("dg.dosing.trend.nousual", tr("Not enough dosing in the trend to compare with the usual yet."), OK, True)
     ra, rb = a / u[0], b / max(u[1], 0.1)
     r = (ra + rb) / 2
-    return _r("dg.dosing.trend.cmp", f"A/B dosing over the last half hour: {a:.0f} % / {b:.0f} %, against a usual "
-              f"{u[0]:.0f} % / {u[1]:.0f} % ({(r - 1) * 100:+.0f} %).", _band(r - 1, 0.12, 0.25), dev=round((r - 1) * 100))
+    return _r("dg.dosing.trend.cmp", tr("A/B dosing over the last half hour: {a} % / {b} %, against a usual "
+                                        "{usual_a} % / {usual_b} % ({dev} %).",
+                                        a=f"{a:.0f}", b=f"{b:.0f}", usual_a=f"{u[0]:.0f}", usual_b=f"{u[1]:.0f}",
+                                        dev=f"{(r - 1) * 100:+.0f}"), _band(r - 1, 0.12, 0.25), dev=round((r - 1) * 100))
 
 
 def _ait_look(c):
     shown = c.p.ec_true + (0.4 if "ec_reads_high" in c.f else 0.0)
     if "ec_break" in c.f:
-        return _r("dg.ait301.look.nosig", f"The analyser's own display reads {shown:.2f} mS/cm, but the HMI shows no value.", BAD)
-    return _r("dg.ait301.look.disp", f"Analyser display {shown:.2f} mS/cm, the same as the HMI.")
+        return _r("dg.ait301.look.nosig", tr("The analyser's own display reads {shown} mS/cm, but the HMI shows "
+                                             "no value.",
+                                             shown=f"{shown:.2f}"), BAD)
+    return _r("dg.ait301.look.disp", tr("Analyser display {shown} mS/cm, the same as the HMI.", shown=f"{shown:.2f}"))
 
 
 def _ait_gauge(c):
     plc = c.eng("ait301")
     pen = c.p.ec_true
     if plc is None:
-        return _r("dg.ait301.gauge.none", f"Hand EC pen at a dripper: {pen:.2f} mS/cm; AIT-301 sends nothing to compare.")
+        return _r("dg.ait301.gauge.none", tr("Hand EC pen at a dripper: {pen} mS/cm; AIT-301 sends nothing to "
+                                             "compare.",
+                                             pen=f"{pen:.2f}"))
     d = plc - pen
-    return _r("dg.ait301.gauge.cmp", f"Hand EC pen at a dripper: {pen:.2f} mS/cm; AIT-301 says {plc:.2f}.",
+    return _r("dg.ait301.gauge.cmp", tr("Hand EC pen at a dripper: {pen} mS/cm; AIT-301 says {plc}.",
+                                        pen=f"{pen:.2f}", plc=f"{plc:.2f}"),
               _band(d, 0.15, 0.3), pen=round(pen, 2), plc=round(plc, 2))
 
 
 def _ph_look(c):
     if "ph_a_break" in c.f:
-        return _r("dg.ph.look.acable", "Probe A's cable is chafed through where it rubs the frame.", BAD)
+        return _r("dg.ph.look.acable", tr("Probe A's cable is chafed through where it rubs the frame."), BAD)
     if "ph_b_break" in c.f:
-        return _r("dg.ph.look.bcable", "Probe B's cable hangs loose from its gland.", BAD)
-    return _r("dg.ph.look.ok", "Both probes wet in the flow cell, cables tidy.")
+        return _r("dg.ph.look.bcable", tr("Probe B's cable hangs loose from its gland."), BAD)
+    return _r("dg.ph.look.ok", tr("Both probes wet in the flow cell, cables tidy."))
 
 
 def _ph_gauge(c):
@@ -769,135 +815,147 @@ def _ph_gauge(c):
     a, b = c.eng("ait302"), c.eng("ait303")
     live = [(n, v) for n, v in (("A", a), ("B", b)) if v is not None]
     if not live:
-        return _r("dg.ph.gauge.none", f"Hand pH pen: {pen:.2f}; neither probe sends a value.")
+        return _r("dg.ph.gauge.none", tr("Hand pH pen: {pen}; neither probe sends a value.", pen=f"{pen:.2f}"))
     flag = _worst(*(_band(v - pen, 0.2, 0.4) for _n, v in live))
-    txt = f"Hand pH pen: {pen:.2f}. " + ", ".join(f"probe {n} {v:.2f}" for n, v in live) + "."
+    probes = ", ".join(tr("probe {probe} {ph}", probe=n, ph=f"{v:.2f}") for n, v in live)
+    txt = tr("Hand pH pen: {pen}. {probes}.", pen=f"{pen:.2f}", probes=probes)
     return _r("dg.ph.gauge.cmp", txt, flag, pen=round(pen, 2))
 
 
 def _ph_plc(c):
     if "A09" in c.active:
-        return _r("dg.ph.plc.a09", f"A09 active: probes disagree (A {c.st['ph_a']:.2f}, B {c.st['ph_b']:.2f}).", BAD)
+        return _r("dg.ph.plc.a09", tr("A09 active: probes disagree (A {ph_a}, B {ph_b}).",
+                                      ph_a=f"{c.st['ph_a']:.2f}", ph_b=f"{c.st['ph_b']:.2f}"), BAD)
     for al, tag in (("A24", "AIT-302"), ("A25", "AIT-303")):
         if al in c.active:
-            return _r("dg.ph.plc.alarm", f"{al} active: {tag} signal fault.", BAD)
-    return _r("dg.ph.plc.ai", f"pH A {c.st['ph_a']:.2f}, pH B {c.st['ph_b']:.2f}: they agree.")
+            return _r("dg.ph.plc.alarm", tr("{al} active: {tag} signal fault.", al=al, tag=tag), BAD)
+    return _r("dg.ph.plc.ai", tr("pH A {ph_a}, pH B {ph_b}: they agree.",
+                                 ph_a=f"{c.st['ph_a']:.2f}", ph_b=f"{c.st['ph_b']:.2f}"))
 
 
 def _sbox_look(c):
     if "tt501_break" in c.f:
-        return _r("dg.sbox.look.tcable", "The temperature sensor's cable has pulled out of its gland.", BAD)
+        return _r("dg.sbox.look.tcable", tr("The temperature sensor's cable has pulled out of its gland."), BAD)
     if "mt501_break" in c.f:
-        return _r("dg.sbox.look.hsensor", "The humidity sensor element is green with mould.", BAD)
-    return _r("dg.sbox.look.ok", "Box in the shade, aspiration fan spinning.")
+        return _r("dg.sbox.look.hsensor", tr("The humidity sensor element is green with mould."), BAD)
+    return _r("dg.sbox.look.ok", tr("Box in the shade, aspiration fan spinning."))
 
 
 def _sbox_feel(c):
     plc = c.eng("tt501")
     if plc is None:
-        return _r("dg.sbox.feel.none", f"The air feels about {c.p.t_in:.0f} °C; the HMI shows no temperature.")
+        return _r("dg.sbox.feel.none", tr("The air feels about {t} °C; the HMI shows no temperature.",
+                                          t=f"{c.p.t_in:.0f}"))
     d = c.p.t_in - plc
     if d > 2.0:
-        return _r("dg.sbox.feel.hot", f"The air feels hotter than the HMI's {plc:.0f} °C.", ODD)
-    return _r("dg.sbox.feel.ok", f"The air feels like the HMI's {plc:.0f} °C.")
+        return _r("dg.sbox.feel.hot", tr("The air feels hotter than the HMI's {plc} °C.", plc=f"{plc:.0f}"), ODD)
+    return _r("dg.sbox.feel.ok", tr("The air feels like the HMI's {plc} °C.", plc=f"{plc:.0f}"))
 
 
 def _sbox_gauge(c):
     t, h = c.eng("tt501"), c.eng("mt501")
     parts, flags = [], []
     if t is not None:
-        parts.append(f"reference thermometer {c.p.t_in:.1f} °C, TT-501 {t:.1f} °C")
+        parts.append(tr("reference thermometer {t} °C, TT-501 {t2} °C", t=f"{c.p.t_in:.1f}", t2=f"{t:.1f}"))
         flags.append(_band(c.p.t_in - t, 1.0, 2.0))
     if h is not None:
-        parts.append(f"hygrometer {c.p.rh_in:.0f} %, MT-501 {h:.0f} %")
+        parts.append(tr("hygrometer {rh} %, MT-501 {h} %", rh=f"{c.p.rh_in:.0f}", h=f"{h:.0f}"))
         flags.append(_band(c.p.rh_in - h, 5.0, 10.0))
     if not parts:
-        return _r("dg.sbox.gauge.none", "Neither TT-501 nor MT-501 sends a value to compare.")
-    return _r("dg.sbox.gauge.cmp", "In the box: " + "; ".join(parts) + ".", _worst(*flags))
+        return _r("dg.sbox.gauge.none", tr("Neither TT-501 nor MT-501 sends a value to compare."))
+    return _r("dg.sbox.gauge.cmp", tr("In the box: {readings}.", readings="; ".join(parts)), _worst(*flags))
 
 
 def _sbox_plc(c):
     for al, tag in (("A32", "TT-501"), ("A33", "MT-501")):
         if al in c.active:
-            return _r("dg.sbox.plc.alarm", f"{al} active: {tag} signal fault.", BAD)
-    return _r("dg.sbox.plc.ai", f"TT-501 {c.st['t_in']:.1f} °C, MT-501 {c.st['rh_in']:.0f} %; climate "
-              f"{c.st['clim_state_name']}.")
+            return _r("dg.sbox.plc.alarm", tr("{al} active: {tag} signal fault.", al=al, tag=tag), BAD)
+    return _r("dg.sbox.plc.ai", tr("TT-501 {t} °C, MT-501 {rh} %; climate {state}.",
+                                   t=f"{c.st['t_in']:.1f}", rh=f"{c.st['rh_in']:.0f}", state=c.st['clim_state_name']))
 
 
 def _sbox_trend(c):
     t_in, out = c.d.trend_avg(8), c.p.wx.t_out
     if t_in is None:
-        return _r("dg.sbox.trend.none", "Nothing in the trend yet.", OK, True)
+        return _r("dg.sbox.trend.none", tr("Nothing in the trend yet."), OK, True)
     if t_in < out - 2.0 and c.p.wx.rad > 300 and not c.p.running["p531"] and not c.p.running["p541"]:
-        return _r("dg.sbox.trend.cool", f"TT-501 averaged {t_in:.1f} °C, below the {out:.1f} °C outside, in full sun "
-                  "with no cooling running.", ODD)
-    return _r("dg.sbox.trend.ok", f"TT-501 averaged {t_in:.1f} °C over the last half hour; outside {out:.1f} °C.")
+        return _r("dg.sbox.trend.cool", tr("TT-501 averaged {t_in} °C, below the {out} °C outside, in full sun "
+                                           "with no cooling running.",
+                                           t_in=f"{t_in:.1f}", out=f"{out:.1f}"), ODD)
+    return _r("dg.sbox.trend.ok", tr("TT-501 averaged {t_in} °C over the last half hour; outside {out} °C.",
+                                     t_in=f"{t_in:.1f}", out=f"{out:.1f}"))
 
 
 def _at_look(c):
     if "at502_break" in c.f:
-        return _r("dg.at502.look.frozen", "The analyser display is on, but the HMI's CO2 value hasn't moved for ages.", BAD)
-    return _r("dg.at502.look.ok", f"Analyser display {c.p.co2:.0f} ppm, matches the HMI.")
+        return _r("dg.at502.look.frozen", tr("The analyser display is on, but the HMI's CO2 value hasn't moved "
+                                             "for ages."), BAD)
+    return _r("dg.at502.look.ok", tr("Analyser display {co2} ppm, matches the HMI.", co2=f"{c.p.co2:.0f}"))
 
 
 def _act_look(c, asm, stuck, pos, label):
     if not c.ladder:
-        return _r(f"dg.{asm}.look.ground", f"From the ground you can't see the drive. A ladder gets you up to it. "
-                  f"The {label} stands at {pos:.0f} %.", OK, True)
+        return _r(f"dg.{asm}.look.ground", tr("From the ground you can't see the drive. A ladder gets you up to "
+                                              "it. The {label} stands at {pos} %.",
+                                              label=label, pos=f"{pos:.0f}"), OK, True)
     if stuck in c.f:
-        txt = ("The rack has jumped a tooth and the coupling is sheared." if asm == "vent"
-               else "The fabric is snagged on a truss bolt and the pull wire has frayed.")
+        txt = (tr("The rack has jumped a tooth and the coupling is sheared.") if asm == "vent"
+               else tr("The fabric is snagged on a truss bolt and the pull wire has frayed."))
         return _r(f"dg.{asm}.look.jam", txt, BAD)
-    return _r(f"dg.{asm}.look.ok", f"Drive, rack and coupling sound; {label} at {pos:.0f} %.")
+    return _r(f"dg.{asm}.look.ok", tr("Drive, rack and coupling sound; {label} at {pos} %.",
+                                      label=label, pos=f"{pos:.0f}"))
 
 
 def _act_listen(c, asm, coils, overload, stuck, d, name):
     called = any(c.coil(k) for k in coils)
     if not called:
-        return _r(f"dg.{asm}.listen.quiet", f"{name} quiet: not called.")
+        return _r(f"dg.{asm}.listen.quiet", tr("{name} quiet: not called.", name=name))
     if overload in c.f:
-        return _r(f"dg.{asm}.listen.silent", f"{name} silent although the PLC calls it.", BAD)
+        return _r(f"dg.{asm}.listen.silent", tr("{name} silent although the PLC calls it.", name=name), BAD)
     if d and stuck in c.f:
-        return _r(f"dg.{asm}.listen.stall", f"{name} hums and strains, but nothing moves.", BAD)
+        return _r(f"dg.{asm}.listen.stall", tr("{name} hums and strains, but nothing moves.", name=name), BAD)
     if d:
-        return _r(f"dg.{asm}.listen.run", f"{name} runs and the drive ticks over.")
-    return _r(f"dg.{asm}.listen.limit", f"{name} stopped at its limit switch.")
+        return _r(f"dg.{asm}.listen.run", tr("{name} runs and the drive ticks over.", name=name))
+    return _r(f"dg.{asm}.listen.limit", tr("{name} stopped at its limit switch.", name=name))
 
 
 def _act_meter(c, asm, overload, stuck, d, q, extra=None):
     if overload in c.f:
-        f, t = BAD, f"{q} tripped: 0 A"
+        f, t = BAD, tr("{q} tripped: 0 A", q=q)
     elif d and stuck in c.f:
-        f, t = OK, f"{q} set; the motor draws 2.6 A (stalled, high)"
+        f, t = OK, tr("{q} set; the motor draws 2.6 A (stalled, high)", q=q)
     elif d:
-        f, t = OK, f"{q} set, 1.1 A per phase"
+        f, t = OK, tr("{q} set, 1.1 A per phase", q=q)
     else:
-        f, t = OK, f"{q} set, 0 A (not moving)"
+        f, t = OK, tr("{q} set, 0 A (not moving)", q=q)
     if extra:
         lf, lt, _v = c.loop(extra)
-        f, t = _worst(f, lf), f"{t}; loop at -A1: {lt}"
+        f, t = _worst(f, lf), tr("{t}; loop at -A1: {lt}", t=t, lt=lt)
     return _r(f"dg.{asm}.meter.{f}", t + ".", f)
 
 
 def _vent_plc(c):
-    for al, txt in (("A38", "motor protection tripped"), ("A36", "travel fault"), ("A35", "ZT-511 signal fault")):
+    for al, txt in (("A38", tr("motor protection tripped")), ("A36", tr("travel fault")), ("A35", tr("ZT-511 signal fault"))):
         if al in c.active:
-            return _r("dg.vent.plc.alarm", f"{al} active: {txt}.", BAD)
+            return _r("dg.vent.plc.alarm", tr("{al} active: {txt}.", al=al, txt=txt), BAD)
     if not c.inp["M511_OK"]:
-        return _r("dg.vent.plc.mok", "M511_OK LED off: motor protection open.", BAD)
+        return _r("dg.vent.plc.mok", tr("M511_OK LED off: motor protection open."), BAD)
     z = c.eng("zt511")
-    return _r("dg.vent.plc.io", f"ZT-511 {'-' if z is None else f'{z:.0f} %'}; ZSO511 {'on' if c.inp['ZSO511'] else 'off'}, "
-              f"ZSC511 {'on' if c.inp['ZSC511'] else 'off'}, M511_OK on.")
+    return _r("dg.vent.plc.io", tr("ZT-511 {what}; ZSO511 {state}, ZSC511 {state2}, M511_OK on.",
+                                   what='-' if z is None else f'{z:.0f} %',
+                                   state=tr('on') if c.inp['ZSO511'] else tr('off'),
+                                   state2=tr('on') if c.inp['ZSC511'] else tr('off')))
 
 
 def _net_plc(c):
-    for al, txt in (("A39", "motor protection tripped"), ("A37", "travel fault")):
+    for al, txt in (("A39", tr("motor protection tripped")), ("A37", tr("travel fault"))):
         if al in c.active:
-            return _r("dg.net.plc.alarm", f"{al} active: {txt}.", BAD)
+            return _r("dg.net.plc.alarm", tr("{al} active: {txt}.", al=al, txt=txt), BAD)
     if not c.inp["M521_OK"]:
-        return _r("dg.net.plc.mok", "M521_OK LED off: motor protection open.", BAD)
-    return _r("dg.net.plc.io", f"ZSO521 {'on' if c.inp['ZSO521'] else 'off'}, ZSC521 {'on' if c.inp['ZSC521'] else 'off'}, "
-              "M521_OK on.")
+        return _r("dg.net.plc.mok", tr("M521_OK LED off: motor protection open."), BAD)
+    return _r("dg.net.plc.io", tr("ZSO521 {state}, ZSC521 {state2}, M521_OK on.",
+                                  state=tr('on') if c.inp['ZSO521'] else tr('off'),
+                                  state2=tr('on') if c.inp['ZSC521'] else tr('off')))
 
 
 FANS = (("f601", "F-601"), ("f602", "F-602"), ("f603", "F-603"))
@@ -907,10 +965,10 @@ def _fans_look(c):
     parts, flags = [], []
     for k, n in FANS:
         if c.coil(k) and not c.p.running[k]:
-            parts.append(f"{n} still though called")
+            parts.append(tr("{n} still though called", n=n))
             flags.append(BAD)
         else:
-            parts.append(f"{n} {'spinning' if c.p.running[k] else 'still (not called)'}")
+            parts.append(tr("{n} spinning", n=n) if c.p.running[k] else tr("{n} still (not called)", n=n))
             flags.append(OK)
     return _r("dg.fans.look", "; ".join(parts) + ".", _worst(*flags))
 
@@ -929,16 +987,18 @@ def _fans_meter(c):
 def _fans_plc(c):
     bad = [f"A{n}" for n in (40, 41, 42) if f"A{n}" in c.active]
     if bad:
-        return _r("dg.fans.plc.disc", f"{', '.join(bad)}: fan commanded with no running feedback.", BAD)
-    return _r("dg.fans.plc.io", f"Fan stage {c.st['fan_stage']}; " + ", ".join(
-        f"{n} FB {'on' if c.inp[n.replace('-', '') + '_FB'] else 'off'}" for _k, n in FANS) + ".")
+        return _r("dg.fans.plc.disc", tr("{alarms}: fan commanded with no running feedback.", alarms=', '.join(bad)), BAD)
+    fbs = ", ".join(tr("{fan} FB {state}", fan=n, state=tr("on") if c.inp[n.replace("-", "") + "_FB"] else tr("off"))
+                    for _k, n in FANS)
+    return _r("dg.fans.plc.io", tr("Fan stage {stage}; {feedbacks}.", stage=c.st["fan_stage"], feedbacks=fbs))
 
 
 def _pad_look(c):
-    wet = "wet" if c.p.pad_wet > 0.5 else "dry"
+    wet = tr("wet") if c.p.pad_wet > 0.5 else tr("dry")
     if "pad_sump_low" in c.f:
-        return _r("dg.pad.look.sump", f"The sump is nearly empty and the float valve hangs stuck. Pads {wet}.", BAD)
-    return _r("dg.pad.look.ok", f"Sump full, float valve free. Pads {wet}.")
+        return _r("dg.pad.look.sump", tr("The sump is nearly empty and the float valve hangs stuck. Pads {wet}.",
+                                         wet=wet), BAD)
+    return _r("dg.pad.look.ok", tr("Sump full, float valve free. Pads {wet}.", wet=wet))
 
 
 def _pad_meter(c):
@@ -947,18 +1007,20 @@ def _pad_meter(c):
 
 
 def _pad_plc(c):
-    for al, txt in (("A43", "pad pump feedback discrepancy"), ("A44", "pad sump low")):
+    for al, txt in (("A43", tr("pad pump feedback discrepancy")), ("A44", tr("pad sump low"))):
         if al in c.active:
-            return _r("dg.pad.plc.alarm", f"{al} active: {txt}.", BAD)
-    return _r("dg.pad.plc.io", f"LSL531_OK {'on' if c.inp['LSL531_OK'] else 'off'}, P531 "
-              f"{'on' if c.out['P531'] else 'off'}, P531_FB {'on' if c.inp['P531_FB'] else 'off'}.",
+            return _r("dg.pad.plc.alarm", tr("{al} active: {txt}.", al=al, txt=txt), BAD)
+    return _r("dg.pad.plc.io", tr("LSL531_OK {state}, P531 {state2}, P531_FB {state3}.",
+                                  state=tr('on') if c.inp['LSL531_OK'] else tr('off'),
+                                  state2=tr('on') if c.out['P531'] else tr('off'),
+                                  state3=tr('on') if c.inp['P531_FB'] else tr('off')),
               OK if c.inp["LSL531_OK"] else BAD)
 
 
 def _fog_look(c):
     if "fog_inlet_low" in c.f:
-        return _r("dg.fog.look.filter", "The fine filter bowl before the pump is brown with silt.", ODD)
-    return _r("dg.fog.look.ok", "Fine filter clean, nozzles line dry.")
+        return _r("dg.fog.look.filter", tr("The fine filter bowl before the pump is brown with silt."), ODD)
+    return _r("dg.fog.look.ok", tr("Fine filter clean, nozzles line dry."))
 
 
 def _fog_listen(c):
@@ -973,71 +1035,80 @@ def _fog_meter(c):
 
 def _fog_gauge(c):
     if "fog_inlet_low" in c.f:
-        return _r("dg.fog.gauge.low", "Inlet pressure 0.3 bar (the pump needs over 1.5).", BAD)
-    return _r("dg.fog.gauge.ok", "Inlet pressure 2.6 bar.")
+        return _r("dg.fog.gauge.low", tr("Inlet pressure 0.3 bar (the pump needs over 1.5)."), BAD)
+    return _r("dg.fog.gauge.ok", tr("Inlet pressure 2.6 bar."))
 
 
 def _fog_plc(c):
     if "A45" in c.active:
-        return _r("dg.fog.plc.a45", "A45 active: P-541 commanded with no running feedback.", BAD)
-    return _r("dg.fog.plc.io", f"P541 {'on' if c.out['P541'] else 'off'}, P541_FB {'on' if c.inp['P541_FB'] else 'off'}.")
+        return _r("dg.fog.plc.a45", tr("A45 active: P-541 commanded with no running feedback."), BAD)
+    return _r("dg.fog.plc.io", tr("P541 {state}, P541_FB {state2}.",
+                                  state=tr('on') if c.out['P541'] else tr('off'),
+                                  state2=tr('on') if c.inp['P541_FB'] else tr('off')))
 
 
 def _wx_look(c):
     w = c.p.wx
-    sky = "rain falling" if w.rain else "the sky dry and the rain plate dry"
+    sky = tr("rain falling") if w.rain else tr("the sky dry and the rain plate dry")
     flag = ODD if not w.rain and not c.inp["RAIN_DRY"] else OK
-    return _r("dg.wx.look", f"Up the mast: {sky}; anemometer cups turning at about {w.wind:.0f} m/s; "
-              "pyranometer dome clean.", flag)
+    return _r("dg.wx.look", tr("Up the mast: {sky}; anemometer cups turning at about {wind} m/s; pyranometer "
+                               "dome clean.",
+                               sky=sky, wind=f"{w.wind:.0f}"), flag)
 
 
 def _wx_plc(c):
     rain_di, rain = c.inp["RAIN_DRY"], c.p.wx.rain
     st = c.st
-    vals = f"RT-101 {st['rad']:.0f} W/m², ST-101 {st['wind']:.1f} m/s, TT-101 {st['t_out']:.1f} °C"
+    vals = tr("RT-101 {rad} W/m², ST-101 {wind} m/s, TT-101 {t_out} °C",
+              rad=f"{st['rad']:.0f}", wind=f"{st['wind']:.1f}", t_out=f"{st['t_out']:.1f}")
     if not rain_di and not rain:
-        return _r("dg.wx.plc.rain", f"RAIN_DRY LED off (= rain) while it is dry outside. {vals}.", BAD)
-    return _r("dg.wx.plc.io", f"RAIN_DRY LED {'on (dry)' if rain_di else 'off (rain)'}, matching the sky. {vals}.")
+        return _r("dg.wx.plc.rain", tr("RAIN_DRY LED off (= rain) while it is dry outside. {vals}.", vals=vals), BAD)
+    return _r("dg.wx.plc.io", tr("RAIN_DRY LED {state}, matching the sky. {vals}.",
+                                 state=tr('on (dry)') if rain_di else tr('off (rain)'), vals=vals))
 
 
 def _cab_look(c):
     clock_ai = c.vm[f"%IW{100 + 15}"]
     lag = (c.p.clock_min - clock_ai) % 1440
     if c.p.estop:
-        return _r("dg.cab.look.estop", "The E-stop on the irrigation panel is latched in; -K0 LEDs dark.", BAD)
+        return _r("dg.cab.look.estop", tr("The E-stop on the irrigation panel is latched in; -K0 LEDs dark."), BAD)
     hm = f"{clock_ai // 60:02d}:{clock_ai % 60:02d}"
     if lag >= 2:
-        return _r("dg.cab.look.clock", f"HMI clock says {hm}; your watch says {c.p.clock_min // 60:02d}:"
-                  f"{c.p.clock_min % 60:02d}.", BAD, hmi=hm)
-    return _r("dg.cab.look.ok", f"E-stops out, -K0 LEDs green, HMI clock {hm} matches your watch.")
+        watch = f"{c.p.clock_min // 60:02d}:{c.p.clock_min % 60:02d}"
+        return _r("dg.cab.look.clock", tr("HMI clock says {hm}; your watch says {watch}.", hm=hm, watch=watch), BAD, hmi=hm)
+    return _r("dg.cab.look.ok", tr("E-stops out, -K0 LEDs green, HMI clock {hm} matches your watch.", hm=hm))
 
 
 def _cab_plc(c):
     if not c.inp["ESTOP_OK"]:
-        return _r("dg.cab.plc.estop", "ESTOP_OK LED off: safety circuit open; every DO off, red lamp lit.", BAD)
+        return _r("dg.cab.plc.estop", tr("ESTOP_OK LED off: safety circuit open; every DO off, red lamp lit."), BAD)
     on = [t for t in ("P201", "XV301", "XV401", "XV402", "XV403", "XV404", "P311", "P312", "P313") if c.out[t]]
-    al = ", ".join(c.active) or "none"
-    return _r("dg.cab.plc.io", f"ESTOP_OK on. Outputs on: {', '.join(on) or 'none'}. Active alarms: {al}.")
+    al = ", ".join(c.active) or tr("none")
+    return _r("dg.cab.plc.io", tr("ESTOP_OK on. Outputs on: {outputs}. Active alarms: {al}.",
+                                  outputs=', '.join(on) or tr('none'), al=al))
 
 
 def _cab_trend(c):
     d = c.d
     if d.trend_n < 3:
-        return _r("dg.cab.trend.none", "The trend has only just started.", OK, True)
+        return _r("dg.cab.trend.none", tr("The trend has only just started."), OK, True)
     clocks = d.trend_col(11)
     if len(set(clocks)) == 1 and d.trend_n >= 3:
-        return _r("dg.cab.trend.clock", f"CLOCK_MIN flat at {int(clocks[0])} for the last {d.trend_n} minutes.", BAD)
+        return _r("dg.cab.trend.clock", tr("CLOCK_MIN flat at {clock} for the last {n} minutes.",
+                                           clock=int(clocks[0]), n=d.trend_n), BAD)
     devs = _shots_vs_ref(c, 2)
     avg = sum(x for _z, x in devs) / len(devs) if devs else 0.0
-    txt = f"Last {d.trend_n} min: flow, pressure, EC and pH steady"
     if devs:
-        txt += f"; beds against their references {avg * 100:+.0f} % on average"
-    return _r("dg.cab.trend.ok", txt + ".", _band(avg, 0.1, 0.25))
+        txt = tr("Last {n} min: flow, pressure, EC and pH steady; beds against their references {avg} % on average.",
+                 n=d.trend_n, avg=f"{avg * 100:+.0f}")
+    else:
+        txt = tr("Last {n} min: flow, pressure, EC and pH steady.", n=d.trend_n)
+    return _r("dg.cab.trend.ok", txt, _band(avg, 0.1, 0.25))
 
 
 def _test_needed(asm):
     def fn(c):
-        return _r(f"dg.{asm}.test.ask", "Use Test run: the PLC runs it in MAN for 20 seconds, then back to AUTO.", OK, True)
+        return _r(f"dg.{asm}.test.ask", tr("Use Test run: the PLC runs it in MAN for 20 seconds, then back to AUTO."), OK, True)
     return fn
 
 
@@ -1058,11 +1129,12 @@ READ = {
     ("xv301", "plc"): _xv301_plc,
     ("ft402", "look"): _ft402_look, ("ft402", "meter"): lambda c: _loops(c, "ft402", ("ft402",)),
     ("ft402", "plc"): lambda c: _loop_plc(c, "ft402", "ft402", "A27"),
-    ("tka", "look"): lambda c: _jug(c, "a", "tka", "Stock tank A", "LSL311_OK"), ("tka", "gauge"): _tka_gauge,
+    ("tka", "look"): lambda c: _jug(c, "a", "tka", tr("Stock tank A"), "LSL311_OK"), ("tka", "gauge"): _tka_gauge,
     ("tka", "plc"): _tk_plc("tka", "LSL311_OK"),
-    ("tkb", "look"): lambda c: _jug(c, "b", "tkb", "Stock tank B", "LSL312_OK"), ("tkb", "gauge"): _tkb_gauge,
+    ("tkb", "look"): lambda c: _jug(c, "b", "tkb", tr("Stock tank B"), "LSL312_OK"), ("tkb", "gauge"): _tkb_gauge,
     ("tkb", "plc"): _tk_plc("tkb", "LSL312_OK"),
-    ("tkac", "look"): lambda c: _jug(c, "acid", "tkac", "The acid tank", "LSL313_OK"), ("tkac", "plc"): _tk_plc("tkac", "LSL313_OK"),
+    ("tkac", "look"): lambda c: _jug(c, "acid", "tkac", tr("The acid tank"), "LSL313_OK"),
+    ("tkac", "plc"): _tk_plc("tkac", "LSL313_OK"),
     ("dosing", "listen"): _dosing_listen, ("dosing", "meter"): _dosing_meter, ("dosing", "plc"): _dosing_plc,
     ("dosing", "trend"): _dosing_trend,
     ("ait301", "look"): _ait_look, ("ait301", "meter"): lambda c: _loops(c, "ait301", ("ait301",)),
@@ -1074,12 +1146,12 @@ READ = {
     ("sbox", "plc"): _sbox_plc, ("sbox", "trend"): _sbox_trend,
     ("at502", "look"): _at_look, ("at502", "meter"): lambda c: _loops(c, "at502", ("at502",)),
     ("at502", "plc"): lambda c: _loop_plc(c, "at502", "at502", "A34"),
-    ("vent", "look"): lambda c: _act_look(c, "vent", "vent_stuck", c.p.vent_pos, "vent"),
+    ("vent", "look"): lambda c: _act_look(c, "vent", "vent_stuck", c.p.vent_pos, tr("vent")),
     ("vent", "listen"): lambda c: _act_listen(c, "vent", ("m511o", "m511c"), "m511_overload", "vent_stuck",
                                               c.p.vent_dir, "M-511"),
     ("vent", "meter"): lambda c: _act_meter(c, "vent", "m511_overload", "vent_stuck", c.p.vent_dir, "-Q511", "zt511"),
     ("vent", "plc"): _vent_plc,
-    ("net", "look"): lambda c: _act_look(c, "net", "net_stuck", c.p.net_pos, "net"),
+    ("net", "look"): lambda c: _act_look(c, "net", "net_stuck", c.p.net_pos, tr("net")),
     ("net", "listen"): lambda c: _act_listen(c, "net", ("m521o", "m521c"), "m521_overload", "net_stuck",
                                              c.p.net_dir, "M-521"),
     ("net", "meter"): lambda c: _act_meter(c, "net", "m521_overload", "net_stuck", c.p.net_dir, "-Q521"),
@@ -1107,7 +1179,7 @@ for _a, (_n, _ar, _need, _ms) in ASSEMBLIES.items():
 def reading(demo, asm: str, how: str, ladder: bool = True) -> dict:
     """What inspecting ``asm`` by ``how`` shows right now."""
     if asm not in ASSEMBLIES or how not in ASSEMBLIES[asm][3]:
-        raise ValueError(f"can't {how} on {asm}")
+        raise ValueError(tr("can't {how} on {asm}", how=how, asm=asm))
     return READ[(asm, how)](_Ctx(demo, ladder))
 
 
@@ -1137,57 +1209,64 @@ def test_clue(demo, t: dict) -> dict:
     """The reading a finished test run leaves, from what was seen while it ran."""
     asm, p = t["asm"], demo.b.plant
     if t["estop"]:
-        return _r(f"dg.{asm}.test.estop", "No response at all: the safety circuit is open.", BAD)
+        return _r(f"dg.{asm}.test.estop", tr("No response at all: the safety circuit is open."), BAD)
     if asm == "p201":
         if not t["ran"].get("p201"):
-            return _r("dg.p201.test.nostart", "P-201 commanded in MAN for 20 s: no running feedback, shaft still.", BAD)
-        return _r("dg.p201.test.ok", f"P-201 started at once: {t['flow']:.0f} L/h at {t['press']:.1f} bar through the return.")
+            return _r("dg.p201.test.nostart", tr("P-201 commanded in MAN for 20 s: no running feedback, shaft still."), BAD)
+        return _r("dg.p201.test.ok", tr("P-201 started at once: {flow} L/h at {press} bar through the return.",
+                                        flow=f"{t['flow']:.0f}", press=f"{t['press']:.1f}"))
     if asm == "xv201":
         dv = p.tank_v - t["v0"]
         if dv < 3.0:
-            return _r("dg.xv201.test.nothing", "XV-201 opened in MAN for 20 s: the tank level did not rise.", BAD)
-        return _r("dg.xv201.test.ok", f"XV-201 opened in MAN: {dv:.0f} L came in over 20 s.")
+            return _r("dg.xv201.test.nothing", tr("XV-201 opened in MAN for 20 s: the tank level did not rise."), BAD)
+        return _r("dg.xv201.test.ok", tr("XV-201 opened in MAN: {dv} L came in over 20 s.", dv=f"{dv:.0f}"))
     if asm in ("xv301",) or asm.startswith("z"):
         if not t["ran"].get("p201"):
-            return _r(f"dg.{asm}.test.nostart", "P-201 did not start, so the test moved no water.", ODD)
+            return _r(f"dg.{asm}.test.nostart", tr("P-201 did not start, so the test moved no water."), ODD)
     if asm == "xv301":
         q = t["qret"]
-        return _r("dg.xv301.test.cmp", f"P-201 on bed 1 with XV-301 closed: up to {q:.0f} L/h still came back through the "
-                  "return line.", BAD if q > 100 else OK, q=round(q))
+        return _r("dg.xv301.test.cmp", tr("P-201 on bed 1 with XV-301 closed: up to {q} L/h still came back "
+                                          "through the return line.",
+                                          q=f"{q:.0f}"), BAD if q > 100 else OK, q=round(q))
     if asm == "main":
         if not t["ran"].get("p201"):
-            return _r("dg.main.test.nostart", "The pump did not start, so the line got no pressure.", ODD)
+            return _r("dg.main.test.nostart", tr("The pump did not start, so the line got no pressure."), ODD)
         ref = float(demo.b.vm["SP_FLOW_Z1"])
         if t["flow"] > 1.6 * ref and t["pmin"] < 1.5:
-            return _r("dg.main.test.loss", f"Pump on bed 1: {t['flow']:.0f} L/h at {t['pmin']:.1f} bar, far more than bed 1 "
-                      "takes.", BAD)
-        return _r("dg.main.test.ok", f"Pump on bed 1: {t['flow']:.0f} L/h at {t['press']:.1f} bar: the line holds.")
+            return _r("dg.main.test.loss", tr("Pump on bed 1: {flow} L/h at {press} bar, far more than bed 1 "
+                                              "takes.",
+                                              flow=f"{t['flow']:.0f}", press=f"{t['pmin']:.1f}"), BAD)
+        return _r("dg.main.test.ok", tr("Pump on bed 1: {flow} L/h at {press} bar: the line holds.",
+                                        flow=f"{t['flow']:.0f}", press=f"{t['press']:.1f}"))
     if asm.startswith("z"):
         z = int(asm[1]) - 1
         if not t["zq"]:
-            return _r(f"dg.{asm}.test.noflow", f"No water reached bed {z + 1} in the test.", ODD)
+            return _r(f"dg.{asm}.test.noflow", tr("No water reached bed {bed} in the test.", bed=z + 1), ODD)
         ref = float(demo.b.vm[f"SP_FLOW_Z{z + 1}"])
         dev = (t["zq"] - ref) / ref
-        return _r(f"dg.{asm}.test.cmp", f"Test shot on bed {z + 1}: {t['zq']:.0f} L/h at the drippers against "
-                  f"{ref:.0f} L/h ({dev * 100:+.0f} %).", _band(dev, 0.1, 0.25), dev=round(dev * 100))
+        return _r(f"dg.{asm}.test.cmp", tr("Test shot on bed {bed}: {q} L/h at the drippers against {ref} L/h "
+                                           "({dev} %).",
+                                           bed=z + 1, q=f"{t['zq']:.0f}", ref=f"{ref:.0f}", dev=f"{dev * 100:+.0f}"), _band(dev, 0.1, 0.25), dev=round(dev * 100))
     if asm == "dosing":
         pumps = (("p311", "P-311"), ("p312", "P-312"), ("p313", "P-313"))
         called = t.get("called") or {}
-        state = {k: "ran" if t["ran"].get(k) else "no feedback" if called.get(k) else "not called (interlock)"
+        state = {k: "ran" if t["ran"].get(k) else "nofb" if called.get(k) else "held"
                  for k, _n in pumps}                      # DO against feedback: a pump held off by an interlock is no trip
-        parts = [f"{n} {state[k]}" for k, n in pumps]
-        flag = BAD if "no feedback" in state.values() else ODD if "not called (interlock)" in state.values() else OK
-        return _r("dg.dosing.test", "Dosing in MAN with the pump on: " + ", ".join(parts) + ".", flag)
+        parts = [tr("{pump} ran", pump=n) if state[k] == "ran" else tr("{pump} no feedback", pump=n) if state[k] == "nofb"
+                 else tr("{pump} not called (interlock)", pump=n) for k, n in pumps]
+        flag = BAD if "nofb" in state.values() else ODD if "held" in state.values() else OK
+        return _r("dg.dosing.test", tr("Dosing in MAN with the pump on: {pumps}.", pumps=", ".join(parts)), flag)
     if asm in ("vent", "net"):
         moved = abs((p.vent_pos if asm == "vent" else p.net_pos) - t["pos0"])
         if moved < 2.0:
-            return _r(f"dg.{asm}.test.still", f"Driven in MAN for 20 s: it moved {moved:.0f} %.", BAD)
-        return _r(f"dg.{asm}.test.ok", f"Driven in MAN for 20 s: it travelled {moved:.0f} %.")
+            return _r(f"dg.{asm}.test.still", tr("Driven in MAN for 20 s: it moved {moved} %.", moved=f"{moved:.0f}"), BAD)
+        return _r(f"dg.{asm}.test.ok", tr("Driven in MAN for 20 s: it travelled {moved} %.", moved=f"{moved:.0f}"))
     keys = {"fans": [k for k, _n in FANS], "pad": ["p531"], "fog": ["p541"]}[asm]
     miss = [k.upper() for k in keys if not t["ran"].get(k)]
     if miss:
-        return _r(f"dg.{asm}.test.miss", f"Started in MAN: {', '.join(miss)} gave no running feedback.", BAD)
-    return _r(f"dg.{asm}.test.ok", "Started in MAN: every motor ran and gave its feedback.")
+        return _r(f"dg.{asm}.test.miss", tr("Started in MAN: {motors} gave no running feedback.",
+                                            motors=', '.join(miss)), BAD)
+    return _r(f"dg.{asm}.test.ok", tr("Started in MAN: every motor ran and gave its feedback."))
 
 
 # ------------------------------------------------------------------ choosing, hints and the score
@@ -1219,18 +1298,23 @@ def hint(fault: str, rung: int, clues) -> dict:
     if rung == 1:
         txt = AREA_HINT[ASSEMBLIES[asm][1]]
         if info["level"] == 3:
-            txt += " Nothing alarms on this one: compare a reading against something you trust."
+            txt += " " + tr("Nothing alarms on this one: compare a reading against something you trust.")
         return {"rung": 1, "k": f"dg.hint1.{ASSEMBLIES[asm][1]}", "v": {}, "text": txt}
     taken = {(c["asm"], c["how"]) for c in clues if not c.get("pending")}
     nxt = next((x for x in d["decisive"] if x not in taken), d["decisive"][0])
     if rung == 2:
-        txt = f"{HOW_HINT[nxt[1]]} {ASSEMBLIES[nxt[0]][0]}."
+        part = ASSEMBLIES[nxt[0]][0]
+        try:
+            txt = HOW_HINT[nxt[1]].format(part=part)
+        except (KeyError, IndexError, ValueError):       # a translation whose placeholder does not fit: the English
+            txt = HOW_HINT_EN[nxt[1]].format(part=part)
         if nxt[1] in ("listen", "gauge", "bucket") and nxt[0] in ("xv301", "ft201", "z1", "z2", "z3", "z4"):
-            txt += " It only shows while water is moving: run a shot or a test run first."
+            txt += " " + tr("It only shows while water is moving: run a shot or a test run first.")
         return {"rung": 2, "k": "dg.hint2", "v": {"asm": nxt[0], "how": nxt[1]}, "text": txt, "asm": nxt[0], "how": nxt[1]}
     cause, mech, sym = d["why"]
     sym = sym if sym[1:2].isupper() or sym[1:2].isdigit() else sym[0].lower() + sym[1:]   # keep tags like A18
-    txt = f"Think it through: {sym}. That happens when {mech}. Here, take my hand meters for one reading."
+    txt = tr("Think it through: {symptom}. That happens when {mechanism}. Here, take my hand meters for one reading.",
+             symptom=sym, mechanism=mech)
     return {"rung": 3, "k": "dg.hint3", "v": {"asm": asm}, "text": txt, "asm": asm, "lend": True}
 
 
@@ -1255,7 +1339,7 @@ def score(fault: str, clues, rung: int, attempts: int, evidence=()) -> dict:
     missed = [list(x) for x in d["decisive"] + d["support"] if x not in taken][:3]
     return {"n": n, "par": par, "eff": round(eff, 2), "rung_k": rung_k, "close_k": close_k, "ev_k": ev_k,
             "k": round(eff * rung_k * close_k * ev_k, 3), "stars": stars, "decisive_hit": bool(hit), "your_clues": hit,
-            "missed": [{"asm": a, "how": h, "text": f"{METHODS[h]} at {ASSEMBLIES[a][0]}"} for a, h in missed]}
+            "missed": [{"asm": a, "how": h, "text": tr("{method} at {part}", method=METHODS[h], part=ASSEMBLIES[a][0])} for a, h in missed]}
 
 
 def meta() -> dict:

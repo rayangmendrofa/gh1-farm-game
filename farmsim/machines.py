@@ -5,6 +5,8 @@ shed; each hired hand covers a whole area for a daily wage. When every area runs
 """
 from __future__ import annotations
 
+from .i18n import localize
+
 # machine: area, title, what it does, cost, level, what must come first (an upgrade, a machine, a pen or the mushroom house)
 # levels 6-9: the chores come off your hands one by one in the late game, and the seeder and truck are the last steps to hands off
 MACHINES = {
@@ -18,8 +20,10 @@ MACHINES = {
     "picker": ("mushroom", "Harvest trolley", "Picks ready mushrooms, takes out spent bags and sweeps the floor.", 4000, 8, ("kumbung",)),
     "truck": ("market", "Pickup truck and a market stall", "Sells the whole basket at the market every evening.", 12000, 9, ()),
 }
+MACHINES = localize("machines.MACHINES", MACHINES)
 AREAS = {"greenhouse": "Greenhouses", "ranch": "Ranch", "mushroom": "Mushroom house", "market": "Selling and the shed",
          "repairs": "Repairs"}
+AREAS = localize("machines.AREAS", AREAS)
 
 # hired hand: name, job, what they do, daily wage, the keepsake (their promise) that lets you hire them, areas they cover
 STAFF = {
@@ -29,6 +33,7 @@ STAFF = {
     "halawa": ("Pak Halawa", "Farm manager", "Keeps the shed stocked with seed, feed, sacks and neem, and sells the basket every evening.",
                150, "promise_halawa", ("market",)),
 }
+STAFF = localize("machines.STAFF", STAFF)
 
 SELL_HOUR = 18                   # the truck and the manager sell the basket at this hour
 LOW_TANK = 0.25                  # the float valves top up a tank below this share

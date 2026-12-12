@@ -1,0 +1,1211 @@
+{
+ "_meta": {
+  "chunk": "C4",
+  "lang": "en",
+  "source_rev": "1c03b37"
+ },
+ "entries": [
+  {
+   "en": "The fourth box",
+   "ref": "cuts_example.CUTS.darto_h4.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Shh. Don't move. They're deciding whether you're a person or a fence post.",
+   "ref": "cuts_example.CUTS.darto_h4.script.8.3",
+   "who": "darto",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "And if I'm a fence post?",
+   "ref": "cuts_example.CUTS.darto_h4.script.9.3",
+   "who": "me",
+   "mood": "nervous",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Then they ignore you. Fence posts have very peaceful lives.",
+   "ref": "cuts_example.CUTS.darto_h4.script.10.3",
+   "who": "darto",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Three of these boxes came up this hill on your grandfather's motorbike. I'd been back from Sabah a week, sand in my pockets.",
+   "ref": "cuts_example.CUTS.darto_h4.script.13.3",
+   "who": "darto",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "He never asked for a jar. Not one. I tried to pay him once and he looked at me like I'd insulted his mango tree.",
+   "ref": "cuts_example.CUTS.darto_h4.script.14.3",
+   "who": "darto",
+   "mood": "sad",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "That last box. There's nobody in it.",
+   "ref": "cuts_example.CUTS.darto_h4.script.19.3",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Built it myself, from Pak Jeremi's teak off-cuts. It's for the next one who comes home with sand in his pockets.",
+   "ref": "cuts_example.CUTS.darto_h4.script.21.3",
+   "who": "darto",
+   "mood": "proud",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "You can't pay back a man like that. You pass it along. So the box waits here, empty, until somebody needs it.",
+   "ref": "cuts_example.CUTS.darto_h4.script.22.3",
+   "who": "darto",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Bring me that stone for the lid. The wind up here takes lids to Sumatra.",
+   "ref": "cuts_example.CUTS.darto_h4.script.24.3",
+   "who": "darto",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Look at that. A scout, on your hat. Steady. They only sting people in a hurry, and you're not in a hurry. Are you?",
+   "ref": "cuts_example.CUTS.darto_h4.script.39.3",
+   "who": "darto",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Why is it on my hat?!",
+   "ref": "cuts_example.CUTS.darto_h4.script.40.3",
+   "who": "me",
+   "mood": "shocked",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Deciding. ...There. Not a fence post. A neighbour. Go home slowly, neighbour.",
+   "ref": "cuts_example.CUTS.darto_h4.script.41.3",
+   "who": "darto",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "One umbrella",
+   "ref": "cuts_example.CUTS.pair_lase_zalukhu_umbrella.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Three things about this roof. One: it leaks. Two: it leaks. Three, briefly...",
+   "ref": "cuts_example.CUTS.pair_lase_zalukhu_umbrella.script.4.3",
+   "who": "lase",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Three: you are counting the rain, Pendeta, when you could be standing out of it.",
+   "ref": "cuts_example.CUTS.pair_lase_zalukhu_umbrella.script.13.3",
+   "who": "zalukhu",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pak Imam! You walked up from the harbour in this?",
+   "ref": "cuts_example.CUTS.pair_lase_zalukhu_umbrella.script.15.3",
+   "who": "lase",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Bu Rahmah said the church roof sings louder than your choir when it rains. Go and look, she said. So I am looking.",
+   "ref": "cuts_example.CUTS.pair_lase_zalukhu_umbrella.script.17.3",
+   "who": "zalukhu",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "I saw one umbrella and two people from the road. Can I help?",
+   "ref": "cuts_example.CUTS.pair_lase_zalukhu_umbrella.script.26.3",
+   "who": "me",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "You can hold the bucket. It's a ministry. I've held it for sixteen wet seasons.",
+   "ref": "cuts_example.CUTS.pair_lase_zalukhu_umbrella.script.27.3",
+   "who": "lase",
+   "mood": "proud",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The mosque ladder is free on Thursday, after catur. If you lose gracefully, I'll even hold it for you.",
+   "ref": "cuts_example.CUTS.pair_lase_zalukhu_umbrella.script.31.3",
+   "who": "zalukhu",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "I never lose gracefully. I lose with dignity. It's a different thing entirely.",
+   "ref": "cuts_example.CUTS.pair_lase_zalukhu_umbrella.script.32.3",
+   "who": "lase",
+   "mood": "determined",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Your grandfather held that ladder for both of us: our dome in the dry season, your roof in the wet. He said a roof doesn't ask who is under it.",
+   "ref": "cuts_example.CUTS.pair_lase_zalukhu_umbrella.script.34.3",
+   "who": "zalukhu",
+   "mood": "sad",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Then he stayed for coffee and told us we were both wrong about something. Usually football.",
+   "ref": "cuts_example.CUTS.pair_lase_zalukhu_umbrella.script.35.3",
+   "who": "lase",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Thursday, then. I'll bring the coffee, and you can both be wrong.",
+   "ref": "cuts_example.CUTS.pair_lase_zalukhu_umbrella.script.37.3",
+   "who": "me",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The Sowaya verse",
+   "ref": "cuts_example.CUTS.fest_harvest.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hari Sowaya! Biggest basket gets a verse, smallest basket gets two. Ring up, ring up, the Mendrofa farm is late!",
+   "ref": "cuts_example.CUTS.fest_harvest.script.10.3",
+   "who": "mawar",
+   "mood": "proud",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Koh Hendra counts his change twice and his sugar three times / he'd charge the moon rent if it parked by his signs!",
+   "ref": "cuts_example.CUTS.fest_harvest.script.11.3",
+   "who": "mawar",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Slander. The moon has never once parked. ...Olayo.",
+   "ref": "cuts_example.CUTS.fest_harvest.script.27.3",
+   "who": "hendra",
+   "mood": "determined",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "My turn! Ahem. Good aaafternoon, Pasar Molaö, you're on the Sowaya frequency, and this verse goes out to...",
+   "ref": "cuts_example.CUTS.fest_harvest.script.28.3",
+   "who": "jeremy",
+   "mood": "starstruck",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Two lines, Pak Jeremi. Two. You've spent one on the weather and one on yourself.",
+   "ref": "cuts_example.CUTS.fest_harvest.script.33.3",
+   "who": "mawar",
+   "mood": "confused",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Rounding is theft. That verse was ninety-nine lines.",
+   "ref": "cuts_example.CUTS.fest_harvest.script.34.3",
+   "who": "hendra",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The gaps are the best part of radio. Nobody here appreciates a gap.",
+   "ref": "cuts_example.CUTS.fest_harvest.script.35.3",
+   "who": "jeremy",
+   "mood": "sad",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Then you, farmer. Two lines, true ones, about somebody in this ring. We're all listening. Especially me.",
+   "ref": "cuts_example.CUTS.fest_harvest.script.37.3",
+   "who": "mawar",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ina Mawar sells greens like she's reading the news / and all of Molaö buys them, since nobody dares refuse!",
+   "ref": "cuts_example.CUTS.fest_harvest.script.39.3",
+   "who": "me",
+   "mood": "nervous",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "OLAYO! Now that is a broadcast.",
+   "ref": "cuts_example.CUTS.fest_harvest.script.56.3",
+   "who": "jeremy",
+   "mood": "starstruck",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "True, short, and about me. Perfect. Your grandfather took three Sowayas to make one that good.",
+   "ref": "cuts_example.CUTS.fest_harvest.script.57.3",
+   "who": "mawar",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Smallest basket gets two verses, but the best verse gets the biggest basket. Market rules. Don't tell Koh Hendra.",
+   "ref": "cuts_example.CUTS.fest_harvest.script.69.3",
+   "who": "mawar",
+   "mood": "proud",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "I heard that. ...I'll allow it. Once.",
+   "ref": "cuts_example.CUTS.fest_harvest.script.70.3",
+   "who": "hendra",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The bass part",
+   "ref": "cuts_faith_outsiders.CUTS.lase_h4.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Lo-o-ord, hear our... no. Lower. Lo-o-o-ord... lower still. Where does a bass keep his voice? In his shoes?",
+   "ref": "cuts_faith_outsiders.CUTS.lase_h4.script.7.3",
+   "who": "lase",
+   "mood": "determined",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ah! You heard that. Three things. One: you heard nothing. Two: you heard even less than nothing. Three: sit down.",
+   "ref": "cuts_faith_outsiders.CUTS.lase_h4.script.15.3",
+   "who": "lase",
+   "mood": "shocked",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Was that the bass part, Pendeta? Or a prayer for one?",
+   "ref": "cuts_faith_outsiders.CUTS.lase_h4.script.16.3",
+   "who": "me",
+   "mood": "confused",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Both. Pak Halawa is our only bass, and his bus is late. Ina Debora sent the choir home and told me to find a bass by Sunday.",
+   "ref": "cuts_faith_outsiders.CUTS.lase_h4.script.17.3",
+   "who": "lase",
+   "mood": "sad",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Sixteen years I've held the hymn books so nobody hears me. Just once I'd like to... no. Not 'just'. Once. Once I'd like to be the voice underneath.",
+   "ref": "cuts_faith_outsiders.CUTS.lase_h4.script.20.3",
+   "who": "lase",
+   "mood": "nervous",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Sorry, Pendeta! Pak Gubernur held me up. Pothole twelve, by the bridge. He sends his regards. No apology.",
+   "ref": "cuts_faith_outsiders.CUTS.lase_h4.script.26.3",
+   "who": "halawa",
+   "mood": "nervous",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "You missed the whole choir. But not the Amen. I kept the Amen warm for a real bass.",
+   "ref": "cuts_faith_outsiders.CUTS.lase_h4.script.28.3",
+   "who": "lase",
+   "mood": "proud",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Then sing it with me, Pendeta. Low and slow, like parking a bus. All the way down to the kerb. Next stop: Amen.",
+   "ref": "cuts_faith_outsiders.CUTS.lase_h4.script.38.3",
+   "who": "halawa",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "...Amen. That was me! Under him, but me. Did you hear it? Tell me you heard it.",
+   "ref": "cuts_faith_outsiders.CUTS.lase_h4.script.44.3",
+   "who": "lase",
+   "mood": "starstruck",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "I heard two Amens. One of them was very low, and one of them was very brave.",
+   "ref": "cuts_faith_outsiders.CUTS.lase_h4.script.45.3",
+   "who": "me",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Three things. One: don't tell Ina Debora. Two: do tell Ina Debora. Three: I'll tell her myself on Sunday. Very low.",
+   "ref": "cuts_faith_outsiders.CUTS.lase_h4.script.46.3",
+   "who": "lase",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The far end",
+   "ref": "cuts_faith_outsiders.CUTS.lase_h7.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "dr. Rina's orders: walk to the harbour. The harbour, she says, is the destination. Here I am. In the harbour. Technically.",
+   "ref": "cuts_faith_outsiders.CUTS.lase_h7.script.7.3",
+   "who": "lase",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The jetty's part of the harbour too, Pendeta. The end of it especially.",
+   "ref": "cuts_faith_outsiders.CUTS.lase_h7.script.8.3",
+   "who": "me",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "...You've been talking to her. She has spies. She has a whole congregation of spies.",
+   "ref": "cuts_faith_outsiders.CUTS.lase_h7.script.10.3",
+   "who": "lase",
+   "mood": "shocked",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Talk to me about something. Anything. Tomatoes. Tell me about the moral life of tomatoes.",
+   "ref": "cuts_faith_outsiders.CUTS.lase_h7.script.25.3",
+   "who": "lase",
+   "mood": "nervous",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "They're doing fine. The ones by the door are a bit proud of themselves.",
+   "ref": "cuts_faith_outsiders.CUTS.lase_h7.script.26.3",
+   "who": "me",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Every Pekan Talewu I bless these boats from the foot of this jetty. Twenty-three boats. I know every name painted on every bow.",
+   "ref": "cuts_faith_outsiders.CUTS.lase_h7.script.33.3",
+   "who": "lase",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Look. The mosque, the road, Bu Rahmah's stall. And up on the hill, if you squint, my roof. Leaking, probably.",
+   "ref": "cuts_faith_outsiders.CUTS.lase_h7.script.36.3",
+   "who": "lase",
+   "mood": "starstruck",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Sixteen years I've blessed the boats. I never once saw what they look back at. It's us. Small, on the land, waving.",
+   "ref": "cuts_faith_outsiders.CUTS.lase_h7.script.37.3",
+   "who": "lase",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Three things about the sea. One: it is very large. Two: it is very deep. Three... I'll tell you the third one another day.",
+   "ref": "cuts_faith_outsiders.CUTS.lase_h7.script.40.3",
+   "who": "lase",
+   "mood": "nervous",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Same time tomorrow? Not the end. Halfway. Halfway is a very respectable place for a pastor.",
+   "ref": "cuts_faith_outsiders.CUTS.lase_h7.script.44.3",
+   "who": "lase",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "His minute",
+   "ref": "cuts_faith_outsiders.CUTS.zalukhu_h4.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pak Imam! I came to check the tap's still running clear. And the drain. And whatever else needs...",
+   "ref": "cuts_faith_outsiders.CUTS.zalukhu_h4.script.9.3",
+   "who": "me",
+   "mood": "wave_hat",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Molombase: sit, rest first. The tap is clear, the drain is a drain. Here. Dates, from Ilham's last parcel.",
+   "ref": "cuts_faith_outsiders.CUTS.zalukhu_h4.script.10.3",
+   "who": "zalukhu",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Slowly. A date has a stone in the middle. So does hurry. Bite too fast and you find it with your teeth.",
+   "ref": "cuts_faith_outsiders.CUTS.zalukhu_h4.script.14.3",
+   "who": "zalukhu",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "There. Four boats in, and you didn't stand up once. That's new.",
+   "ref": "cuts_faith_outsiders.CUTS.zalukhu_h4.script.30.3",
+   "who": "zalukhu",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "After Jumat your grandfather sat just there, where you are. Ten minutes, never eleven. Then up he got: 'The farm is waiting.'",
+   "ref": "cuts_faith_outsiders.CUTS.zalukhu_h4.script.31.3",
+   "who": "zalukhu",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "...That's about ten minutes. Should I go?",
+   "ref": "cuts_faith_outsiders.CUTS.zalukhu_h4.script.34.3",
+   "who": "me",
+   "mood": "sad",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Sit. He always left one minute early. Take his minute, child. He won't be needing it.",
+   "ref": "cuts_faith_outsiders.CUTS.zalukhu_h4.script.36.3",
+   "who": "zalukhu",
+   "mood": "sad",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "...Ow. Found the stone.",
+   "ref": "cuts_faith_outsiders.CUTS.zalukhu_h4.script.40.3",
+   "who": "me",
+   "mood": "nervous",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "With your teeth? Good. Now you know where hurry lives.",
+   "ref": "cuts_faith_outsiders.CUTS.zalukhu_h4.script.41.3",
+   "who": "zalukhu",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Two knots in a corner",
+   "ref": "cuts_faith_outsiders.CUTS.zalukhu_h7.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Subuh is prayed, the sea is still choosing its colour, and the net with the big hole has been waiting for you. Come.",
+   "ref": "cuts_faith_outsiders.CUTS.zalukhu_h7.script.6.3",
+   "who": "zalukhu",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ama Dodo's boy put a propeller through it. Mend it, and I'll watch. I won't help. Much.",
+   "ref": "cuts_faith_outsiders.CUTS.zalukhu_h7.script.10.3",
+   "who": "zalukhu",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "It slipped. Again. How do yours stay put?",
+   "ref": "cuts_faith_outsiders.CUTS.zalukhu_h7.script.14.3",
+   "who": "me",
+   "mood": "nervous",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Twice round, through, and pull like you mean it. Not like you're apologising to the string.",
+   "ref": "cuts_faith_outsiders.CUTS.zalukhu_h7.script.15.3",
+   "who": "zalukhu",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "There's a knot in this corner that isn't like the others. Old, and fat. Should I cut it out?",
+   "ref": "cuts_faith_outsiders.CUTS.zalukhu_h7.script.20.3",
+   "who": "me",
+   "mood": "confused",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "No. Your grandfather tied that one, the week we laid the pipe. 1990. He tied it like a wire in a plug. An electrician's knot.",
+   "ref": "cuts_faith_outsiders.CUTS.zalukhu_h7.script.23.3",
+   "who": "zalukhu",
+   "mood": "sad",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Wrong knot for a net. I told him so. It has held for thirty-six years. I stopped telling him.",
+   "ref": "cuts_faith_outsiders.CUTS.zalukhu_h7.script.24.3",
+   "who": "zalukhu",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Show me how he tied it.",
+   "ref": "cuts_faith_outsiders.CUTS.zalukhu_h7.script.26.3",
+   "who": "me",
+   "mood": "determined",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "It's wrong, you know. ...Twice round like a wire, through like a fish, and pull as if the whole harbour were watching.",
+   "ref": "cuts_faith_outsiders.CUTS.zalukhu_h7.script.28.3",
+   "who": "zalukhu",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A net is mostly holes, child. What matters is who tied the string between them. Now there are two of you in that corner.",
+   "ref": "cuts_faith_outsiders.CUTS.zalukhu_h7.script.32.3",
+   "who": "zalukhu",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Two farmers",
+   "ref": "cuts_faith_outsiders.CUTS.ernita_h4.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Böi. I can hear you breathing, Rozi Yasokhi. You breathe like a goat with a secret.",
+   "ref": "cuts_faith_outsiders.CUTS.ernita_h4.script.12.3",
+   "who": "ernita",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "It's not a secret, Bu Guru, it's a present! Lina, run!",
+   "ref": "cuts_faith_outsiders.CUTS.ernita_h4.script.13.3",
+   "who": "rozi",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Rozi and Lina just shot past me like they'd robbed a bank. Is everything all right?",
+   "ref": "cuts_faith_outsiders.CUTS.ernita_h4.script.23.3",
+   "who": "me",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "They robbed my evening. Twenty essays on 'My Best Day' to mark, and now a present. Let's see.",
+   "ref": "cuts_faith_outsiders.CUTS.ernita_h4.script.24.3",
+   "who": "ernita",
+   "mood": "proud",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "It's a drawing. Of you. Mostly of you.",
+   "ref": "cuts_faith_outsiders.CUTS.ernita_h4.script.32.3",
+   "who": "ernita",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Mostly? Who else is in it?",
+   "ref": "cuts_faith_outsiders.CUTS.ernita_h4.script.33.3",
+   "who": "me",
+   "mood": "confused",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Someone next to you, taller, in a hat. And a caption, in Lina's spelling: 'Our farmer and the old farmer. The old one is in charge of the sun.'",
+   "ref": "cuts_faith_outsiders.CUTS.ernita_h4.script.34.3",
+   "who": "ernita",
+   "mood": "sad",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "I'm sorry. I'll talk to them tomorrow. Children don't know where the edges are yet.",
+   "ref": "cuts_faith_outsiders.CUTS.ernita_h4.script.35.3",
+   "who": "ernita",
+   "mood": "nervous",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Don't. Pin it up. He argued with the sun for fifty years. Let him be in charge of it for once.",
+   "ref": "cuts_faith_outsiders.CUTS.ernita_h4.script.37.3",
+   "who": "me",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "There. Next to Ita's drawing of his pump. Your grandfather's on my wall twice now. He'd say that's once too many.",
+   "ref": "cuts_faith_outsiders.CUTS.ernita_h4.script.49.3",
+   "who": "ernita",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Who can tell me why a grown teacher cries at a drawing with no perspective? Nobody? Good. Go home. It's late.",
+   "ref": "cuts_faith_outsiders.CUTS.ernita_h4.script.51.3",
+   "who": "ernita",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Forty minutes",
+   "ref": "cuts_faith_outsiders.CUTS.ernita_h7.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Yes, Ma. No, Ma. The goats are fine, Ma. No, they haven't eaten the school fence. They've eaten a different fence.",
+   "ref": "cuts_faith_outsiders.CUTS.ernita_h7.script.7.3",
+   "who": "ernita",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "One minute. ...No, Ma, not you. You're never one minute. Somebody's brought eggs for the school lunch. Yes. The greenhouse one.",
+   "ref": "cuts_faith_outsiders.CUTS.ernita_h7.script.13.3",
+   "who": "ernita",
+   "mood": "nervous",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Soon, Ma. ...Yes, I said soon at Christmas. Soon is a longer word up here in the north. It has more letters.",
+   "ref": "cuts_faith_outsiders.CUTS.ernita_h7.script.17.3",
+   "who": "ernita",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "He's what? Since when? ...To a girl from the next village. The nice son. Your nice son, Ma. With the nice family.",
+   "ref": "cuts_faith_outsiders.CUTS.ernita_h7.script.27.3",
+   "who": "ernita",
+   "mood": "shocked",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "No, Ma, I'm not upset. ...No. ...I'm laughing because the line is bad. Yes. Next Sunday, four o'clock. Love you.",
+   "ref": "cuts_faith_outsiders.CUTS.ernita_h7.script.29.3",
+   "who": "ernita",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Forty minutes! Thirty-nine on the price of rice, and one on the nice son, who is now somebody else's nice son.",
+   "ref": "cuts_faith_outsiders.CUTS.ernita_h7.script.34.3",
+   "who": "ernita",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "You look like someone who just got out of a wedding.",
+   "ref": "cuts_faith_outsiders.CUTS.ernita_h7.script.36.3",
+   "who": "me",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "In the south we leap off stones. Apparently the nice sons leap too. Into other people's families. Bless him.",
+   "ref": "cuts_faith_outsiders.CUTS.ernita_h7.script.37.3",
+   "who": "ernita",
+   "mood": "proud",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Who can tell me why I'm not sad? ...Don't answer. Teachers only ask questions they already know the answer to.",
+   "ref": "cuts_faith_outsiders.CUTS.ernita_h7.script.44.3",
+   "who": "ernita",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Sitting down",
+   "ref": "cuts_faith_outsiders.CUTS.rina_h4.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Mm. Come in. Don't sit, the benches are for patients. Kek mana? Talk while I write. I'm on page forty.",
+   "ref": "cuts_faith_outsiders.CUTS.rina_h4.script.6.3",
+   "who": "rina",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "I brought dinner. Rice, two eggs from my hens, and greens Ina Mawar swore on her mother were fresh.",
+   "ref": "cuts_faith_outsiders.CUTS.rina_h4.script.11.3",
+   "who": "me",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Dinner? Who told you I... Ita. It was Ita, wasn't it. She translates everything, including me.",
+   "ref": "cuts_faith_outsiders.CUTS.rina_h4.script.13.3",
+   "who": "rina",
+   "mood": "shocked",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Fine. Hand it over. I'll eat here at the desk, five minutes. Standing is faster. Sitting is for patients.",
+   "ref": "cuts_faith_outsiders.CUTS.rina_h4.script.14.3",
+   "who": "rina",
+   "mood": "determined",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Doctor, I have a complaint. A pain, right here. Every time I see somebody eat standing up.",
+   "ref": "cuts_faith_outsiders.CUTS.rina_h4.script.20.3",
+   "who": "me",
+   "mood": "nervous",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "That's blackmail. I taught Pendeta Lase that one. I didn't know it was contagious.",
+   "ref": "cuts_faith_outsiders.CUTS.rina_h4.script.21.3",
+   "who": "rina",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Oh. Oh no. My feet just found out what time it is.",
+   "ref": "cuts_faith_outsiders.CUTS.rina_h4.script.33.3",
+   "who": "rina",
+   "mood": "sleepy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "I tell thirty people a day to sit down at noon. I've never once checked if it actually works.",
+   "ref": "cuts_faith_outsiders.CUTS.rina_h4.script.34.3",
+   "who": "rina",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "And? Does it work?",
+   "ref": "cuts_faith_outsiders.CUTS.rina_h4.script.36.3",
+   "who": "me",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "It works. Don't tell my patients. I'll never get any of them to stand up again.",
+   "ref": "cuts_faith_outsiders.CUTS.rina_h4.script.37.3",
+   "who": "rina",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Next Sunday",
+   "ref": "cuts_faith_outsiders.CUTS.rina_h7.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Kek mana. Don't say anything clever. I come here on Sundays to look at the sea.",
+   "ref": "cuts_faith_outsiders.CUTS.rina_h7.script.8.3",
+   "who": "rina",
+   "mood": "thinking",
+   "max": null,
+   "tr": "",
+   "also": [
+    "cuts_faith_outsiders.CUTS.rina_h7_door.script.8.3"
+   ]
+  },
+  {
+   "en": "You're facing the wrong way for the sea.",
+   "ref": "cuts_faith_outsiders.CUTS.rina_h7.script.9.3",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "...I know. That one. With the washing on the line. Small shirts. I counted them last Sunday: six.",
+   "ref": "cuts_faith_outsiders.CUTS.rina_h7.script.14.3",
+   "who": "rina",
+   "mood": "sad",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Papa's old ID card. Waruwu, Talewu, and a house number nobody here uses. He left in 1986. He said the water was the bluest in the world.",
+   "ref": "cuts_faith_outsiders.CUTS.rina_h7.script.17.3",
+   "who": "rina",
+   "mood": "sad",
+   "max": null,
+   "tr": "",
+   "also": [
+    "cuts_faith_outsiders.CUTS.rina_h7_door.script.17.3"
+   ]
+  },
+  {
+   "en": "Every Sunday I come to find out if I'm brave. So far, every Sunday, the answer is: next Sunday.",
+   "ref": "cuts_faith_outsiders.CUTS.rina_h7.script.18.3",
+   "who": "rina",
+   "mood": "thinking",
+   "max": null,
+   "tr": "",
+   "also": [
+    "cuts_faith_outsiders.CUTS.rina_h7_door.script.18.3"
+   ]
+  },
+  {
+   "en": "Ya'ahowu. ...Too loud? Too quiet. Ina Mawar says I say it like a prescription.",
+   "ref": "cuts_faith_outsiders.CUTS.rina_h7.script.30.3",
+   "who": "rina",
+   "mood": "nervous",
+   "max": null,
+   "tr": "",
+   "also": [
+    "cuts_faith_outsiders.CUTS.rina_h7_door.script.30.3"
+   ]
+  },
+  {
+   "en": "Next Sunday, then. I'll bring the kopi. You bring the rest.",
+   "ref": "cuts_faith_outsiders.CUTS.rina_h7.script.33.3",
+   "who": "me",
+   "mood": "happy",
+   "max": null,
+   "tr": "",
+   "also": [
+    "cuts_faith_outsiders.CUTS.rina_h7_door.script.33.3"
+   ]
+  },
+  {
+   "en": "Doctor's orders: two kopi, one each. The courage I'll have to borrow. You can put it on my file.",
+   "ref": "cuts_faith_outsiders.CUTS.rina_h7.script.34.3",
+   "who": "rina",
+   "mood": "laugh",
+   "max": null,
+   "tr": "",
+   "also": [
+    "cuts_faith_outsiders.CUTS.rina_h7_door.script.34.3"
+   ]
+  },
+  {
+   "en": "The thirteenth time",
+   "ref": "cuts_faith_outsiders.CUTS.rina_h7_door.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Third house past the well. You told me.",
+   "ref": "cuts_faith_outsiders.CUTS.rina_h7_door.script.9.3",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "...You remembered. Twelve times I've walked past it. This is thirteen. Today I sat down, at least. Look: small shirts on the line.",
+   "ref": "cuts_faith_outsiders.CUTS.rina_h7_door.script.14.3",
+   "who": "rina",
+   "mood": "sad",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The planting day",
+   "ref": "cuts_faith_outsiders.CUTS.budi_h4.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Nggih, Bu. Nggih. ...No, Bu, the rain here comes up from the south, not over the mountain. Everything is the other way round.",
+   "ref": "cuts_faith_outsiders.CUTS.budi_h4.script.5.3",
+   "who": "budi",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "...Nggih. I know which day it is. Bapak always soaked the seed today. You don't have to tell me, Bu. I remember.",
+   "ref": "cuts_faith_outsiders.CUTS.budi_h4.script.9.3",
+   "who": "budi",
+   "mood": "sad",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "They plant by a box here, Bu. A computer in a box. ...No, it doesn't know the old calendar. ...I'll ask it. Sugeng enjang, Bu.",
+   "ref": "cuts_faith_outsiders.CUTS.budi_h4.script.11.3",
+   "who": "budi",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Bos! Kopi? My treat. You heard nothing. That was a conference call. With a very senior client.",
+   "ref": "cuts_faith_outsiders.CUTS.budi_h4.script.16.3",
+   "who": "budi",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Your very senior client says today's the day for soaking seed?",
+   "ref": "cuts_faith_outsiders.CUTS.budi_h4.script.17.3",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Seventy-six, and she still plants by the stars and the old calendar. She asked me who your box asks.",
+   "ref": "cuts_faith_outsiders.CUTS.budi_h4.script.19.3",
+   "who": "budi",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "My grandfather. He wrote down when, and it still does what he said.",
+   "ref": "cuts_faith_outsiders.CUTS.budi_h4.script.20.3",
+   "who": "me",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Then your box and my mother agree with each other more than I agree with either. Drink. Quickly. Before I get sentimental. It's bad for business.",
+   "ref": "cuts_faith_outsiders.CUTS.budi_h4.script.27.3",
+   "who": "budi",
+   "mood": "nervous",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Reading water",
+   "ref": "cuts_faith_outsiders.CUTS.budi_h7.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Bos! Good news and bad news. Good news: I came to see you. Bad news: my car came too, and it's staying.",
+   "ref": "cuts_faith_outsiders.CUTS.budi_h7.script.10.3",
+   "who": "budi",
+   "mood": "nervous",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The drain under the gate's blocked. Till it's clear the whole hill runs onto the road. Bucket's there, if you want to help.",
+   "ref": "cuts_faith_outsiders.CUTS.budi_h7.script.11.3",
+   "who": "me",
+   "mood": "wipe_sweat",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "I'll supervise. I'm a development director. Directing is the job. Developing, occasionally.",
+   "ref": "cuts_faith_outsiders.CUTS.budi_h7.script.12.3",
+   "who": "budi",
+   "mood": "proud",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "You're fighting it. Don't fight water, Bos. Water is lazy, like a board of directors. Show it the easy way once and it goes.",
+   "ref": "cuts_faith_outsiders.CUTS.budi_h7.script.21.3",
+   "who": "budi",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Cut the mouth wider, here. Lift the silt out, don't push it. ...There. Listen. Hear that? It's going.",
+   "ref": "cuts_faith_outsiders.CUTS.budi_h7.script.41.3",
+   "who": "budi",
+   "mood": "determined",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pak Budi. You've done this before.",
+   "ref": "cuts_faith_outsiders.CUTS.budi_h7.script.43.3",
+   "who": "me",
+   "mood": "shocked",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "...I saw a video. On the internet. Very educational.",
+   "ref": "cuts_faith_outsiders.CUTS.budi_h7.script.48.3",
+   "who": "budi",
+   "mood": "nervous",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A video taught you to read water?",
+   "ref": "cuts_faith_outsiders.CUTS.budi_h7.script.49.3",
+   "who": "me",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Please don't tell Jakarta I can do that. And never, ever tell Klaten that I did.",
+   "ref": "cuts_faith_outsiders.CUTS.budi_h7.script.51.3",
+   "who": "budi",
+   "mood": "sad",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Keep the umbrella. I'm wet already. Win-win, Bos.",
+   "ref": "cuts_faith_outsiders.CUTS.budi_h7.script.53.3",
+   "who": "budi",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  }
+ ]
+}

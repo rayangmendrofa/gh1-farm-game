@@ -1,0 +1,1211 @@
+{
+ "_meta": {
+  "chunk": "C4",
+  "lang": "fil",
+  "source_rev": "1c03b37"
+ },
+ "entries": [
+  {
+   "en": "The fourth box",
+   "ref": "cuts_example.CUTS.darto_h4.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang ikaapat na kahon"
+  },
+  {
+   "en": "Shh. Don't move. They're deciding whether you're a person or a fence post.",
+   "ref": "cuts_example.CUTS.darto_h4.script.8.3",
+   "who": "darto",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Shh. Huwag kang gagalaw. Pinagpapasyahan nila kung tao ka o poste ng bakod."
+  },
+  {
+   "en": "And if I'm a fence post?",
+   "ref": "cuts_example.CUTS.darto_h4.script.9.3",
+   "who": "me",
+   "mood": "nervous",
+   "max": null,
+   "tr": "E paano po kung poste ako ng bakod?"
+  },
+  {
+   "en": "Then they ignore you. Fence posts have very peaceful lives.",
+   "ref": "cuts_example.CUTS.darto_h4.script.10.3",
+   "who": "darto",
+   "mood": "laugh",
+   "max": null,
+   "tr": "E di hindi ka nila papansinin. Napakapayapa ng buhay ng poste ng bakod."
+  },
+  {
+   "en": "Three of these boxes came up this hill on your grandfather's motorbike. I'd been back from Sabah a week, sand in my pockets.",
+   "ref": "cuts_example.CUTS.darto_h4.script.13.3",
+   "who": "darto",
+   "mood": "happy",
+   "max": null,
+   "tr": "Tatlo sa mga kahong ito ang inakyat sa burol na ito sakay ng motorsiklo ng lolo mo. Isang linggo pa lang akong nakabalik galing Sabah, may buhangin pa sa bulsa."
+  },
+  {
+   "en": "He never asked for a jar. Not one. I tried to pay him once and he looked at me like I'd insulted his mango tree.",
+   "ref": "cuts_example.CUTS.darto_h4.script.14.3",
+   "who": "darto",
+   "mood": "sad",
+   "max": null,
+   "tr": "Hindi siya kailanman humingi ng kahit isang garapon. Ni isa. Minsan sinubukan ko siyang bayaran, at tiningnan niya ako na parang ininsulto ko ang puno niya ng mangga."
+  },
+  {
+   "en": "That last box. There's nobody in it.",
+   "ref": "cuts_example.CUTS.darto_h4.script.19.3",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Iyong huling kahon po. Walang nakatira."
+  },
+  {
+   "en": "Built it myself, from Pak Jeremi's teak off-cuts. It's for the next one who comes home with sand in his pockets.",
+   "ref": "cuts_example.CUTS.darto_h4.script.21.3",
+   "who": "darto",
+   "mood": "proud",
+   "max": null,
+   "tr": "Ako mismo ang gumawa, mula sa mga tirang teak ni Pak Jeremi. Para iyan sa susunod na uuwing may buhangin sa bulsa."
+  },
+  {
+   "en": "You can't pay back a man like that. You pass it along. So the box waits here, empty, until somebody needs it.",
+   "ref": "cuts_example.CUTS.darto_h4.script.22.3",
+   "who": "darto",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Hindi mo mababayaran ang ganoong tao. Ipinapasa mo na lang. Kaya naghihintay dito ang kahon, walang laman, hanggang may mangailangan."
+  },
+  {
+   "en": "Bring me that stone for the lid. The wind up here takes lids to Sumatra.",
+   "ref": "cuts_example.CUTS.darto_h4.script.24.3",
+   "who": "darto",
+   "mood": "happy",
+   "max": null,
+   "tr": "Iabot mo sa akin 'yang bato para sa takip. Ang hangin dito sa itaas, tinatangay ang mga takip hanggang Sumatra."
+  },
+  {
+   "en": "Look at that. A scout, on your hat. Steady. They only sting people in a hurry, and you're not in a hurry. Are you?",
+   "ref": "cuts_example.CUTS.darto_h4.script.39.3",
+   "who": "darto",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Tingnan mo 'yan. Isang scout, nasa sumbrero mo. Dahan-dahan. Nanunusok lang sila ng taong nagmamadali, at hindi ka nagmamadali. Di ba?"
+  },
+  {
+   "en": "Why is it on my hat?!",
+   "ref": "cuts_example.CUTS.darto_h4.script.40.3",
+   "who": "me",
+   "mood": "shocked",
+   "max": null,
+   "tr": "Bakit po nasa sumbrero ko?!"
+  },
+  {
+   "en": "Deciding. ...There. Not a fence post. A neighbour. Go home slowly, neighbour.",
+   "ref": "cuts_example.CUTS.darto_h4.script.41.3",
+   "who": "darto",
+   "mood": "happy",
+   "max": null,
+   "tr": "Nagpapasya pa. ...Ayan. Hindi poste ng bakod. Kapitbahay. Umuwi ka nang dahan-dahan, kapitbahay."
+  },
+  {
+   "en": "One umbrella",
+   "ref": "cuts_example.CUTS.pair_lase_zalukhu_umbrella.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Iisang payong"
+  },
+  {
+   "en": "Three things about this roof. One: it leaks. Two: it leaks. Three, briefly...",
+   "ref": "cuts_example.CUTS.pair_lase_zalukhu_umbrella.script.4.3",
+   "who": "lase",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Tatlong bagay tungkol sa bubong na ito. Una: tumutulo. Ikalawa: tumutulo. Ikatlo, sa madaling salita..."
+  },
+  {
+   "en": "Three: you are counting the rain, Pendeta, when you could be standing out of it.",
+   "ref": "cuts_example.CUTS.pair_lase_zalukhu_umbrella.script.13.3",
+   "who": "zalukhu",
+   "mood": "happy",
+   "max": null,
+   "tr": "Ikatlo: binibilang ninyo ang ulan, Pendeta, gayong puwede naman kayong sumilong."
+  },
+  {
+   "en": "Pak Imam! You walked up from the harbour in this?",
+   "ref": "cuts_example.CUTS.pair_lase_zalukhu_umbrella.script.15.3",
+   "who": "lase",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Pak Imam! Inakyat ninyo mula sa daungan sa ganitong panahon?"
+  },
+  {
+   "en": "Bu Rahmah said the church roof sings louder than your choir when it rains. Go and look, she said. So I am looking.",
+   "ref": "cuts_example.CUTS.pair_lase_zalukhu_umbrella.script.17.3",
+   "who": "zalukhu",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Sabi ni Bu Rahmah, mas malakas pang kumanta ang bubong ng simbahan kaysa sa koro ninyo kapag umuulan. Puntahan mo at tingnan, sabi niya. Kaya heto, tumitingin ako."
+  },
+  {
+   "en": "I saw one umbrella and two people from the road. Can I help?",
+   "ref": "cuts_example.CUTS.pair_lase_zalukhu_umbrella.script.26.3",
+   "who": "me",
+   "mood": "happy",
+   "max": null,
+   "tr": "Natanaw ko po mula sa kalsada: isang payong, dalawang tao. Puwede po ba akong tumulong?"
+  },
+  {
+   "en": "You can hold the bucket. It's a ministry. I've held it for sixteen wet seasons.",
+   "ref": "cuts_example.CUTS.pair_lase_zalukhu_umbrella.script.27.3",
+   "who": "lase",
+   "mood": "proud",
+   "max": null,
+   "tr": "Puwede mong hawakan ang balde. Isa itong ministeryo. Labing-anim na tag-ulan ko na itong hawak."
+  },
+  {
+   "en": "The mosque ladder is free on Thursday, after catur. If you lose gracefully, I'll even hold it for you.",
+   "ref": "cuts_example.CUTS.pair_lase_zalukhu_umbrella.script.31.3",
+   "who": "zalukhu",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Bakante ang hagdan ng moske sa Huwebes, pagkatapos ng larong catur. Kung matatalo kayo nang maluwag sa loob, ako pa ang hahawak nito para sa inyo."
+  },
+  {
+   "en": "I never lose gracefully. I lose with dignity. It's a different thing entirely.",
+   "ref": "cuts_example.CUTS.pair_lase_zalukhu_umbrella.script.32.3",
+   "who": "lase",
+   "mood": "determined",
+   "max": null,
+   "tr": "Hindi ako natatalo nang maluwag sa loob. Natatalo ako nang may dignidad. Ibang-iba iyon."
+  },
+  {
+   "en": "Your grandfather held that ladder for both of us: our dome in the dry season, your roof in the wet. He said a roof doesn't ask who is under it.",
+   "ref": "cuts_example.CUTS.pair_lase_zalukhu_umbrella.script.34.3",
+   "who": "zalukhu",
+   "mood": "sad",
+   "max": null,
+   "tr": "Hinawakan ng lolo mo ang hagdang iyan para sa aming dalawa: ang simboryo namin tuwing tag-init, ang bubong ninyo tuwing tag-ulan. Sabi niya, hindi nagtatanong ang bubong kung sino ang nasa ilalim nito."
+  },
+  {
+   "en": "Then he stayed for coffee and told us we were both wrong about something. Usually football.",
+   "ref": "cuts_example.CUTS.pair_lase_zalukhu_umbrella.script.35.3",
+   "who": "lase",
+   "mood": "happy",
+   "max": null,
+   "tr": "Pagkatapos, nagpapaiwan siya para magkape at sinasabing pareho kaming mali sa isang bagay. Kadalasan, football."
+  },
+  {
+   "en": "Thursday, then. I'll bring the coffee, and you can both be wrong.",
+   "ref": "cuts_example.CUTS.pair_lase_zalukhu_umbrella.script.37.3",
+   "who": "me",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Sa Huwebes po, kung gayon. Ako ang magdadala ng kape, at puwede po kayong parehong magkamali."
+  },
+  {
+   "en": "The Sowaya verse",
+   "ref": "cuts_example.CUTS.fest_harvest.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang berso ng Sowaya"
+  },
+  {
+   "en": "Hari Sowaya! Biggest basket gets a verse, smallest basket gets two. Ring up, ring up, the Mendrofa farm is late!",
+   "ref": "cuts_example.CUTS.fest_harvest.script.10.3",
+   "who": "mawar",
+   "mood": "proud",
+   "max": null,
+   "tr": "Hari Sowaya! Ang pinakamalaking basket, isang berso; ang pinakamaliit, dalawa. Palibot, palibot, huli na ang bukid ng Mendrofa!"
+  },
+  {
+   "en": "Koh Hendra counts his change twice and his sugar three times / he'd charge the moon rent if it parked by his signs!",
+   "ref": "cuts_example.CUTS.fest_harvest.script.11.3",
+   "who": "mawar",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Si Koh Hendra, sukli'y binibilang nang makalawa, asukal nang tatlong ulit / pati buwan sisingilin ng upa 'pag sa karatula niya'y pumarada nang saglit!"
+  },
+  {
+   "en": "Slander. The moon has never once parked. ...Olayo.",
+   "ref": "cuts_example.CUTS.fest_harvest.script.27.3",
+   "who": "hendra",
+   "mood": "determined",
+   "max": null,
+   "tr": "Paninirang-puri. Ni minsan, hindi pumarada ang buwan. ...Olayo."
+  },
+  {
+   "en": "My turn! Ahem. Good aaafternoon, Pasar Molaö, you're on the Sowaya frequency, and this verse goes out to...",
+   "ref": "cuts_example.CUTS.fest_harvest.script.28.3",
+   "who": "jeremy",
+   "mood": "starstruck",
+   "max": null,
+   "tr": "Ako na! Ehem. Magandang haaapon, Pasar Molaö, nasa Sowaya frequency kayo, at ang bersong ito ay para kay..."
+  },
+  {
+   "en": "Two lines, Pak Jeremi. Two. You've spent one on the weather and one on yourself.",
+   "ref": "cuts_example.CUTS.fest_harvest.script.33.3",
+   "who": "mawar",
+   "mood": "confused",
+   "max": null,
+   "tr": "Dalawang linya, Pak Jeremi. Dalawa. Naubos mo na ang isa sa panahon at ang isa sa sarili mo."
+  },
+  {
+   "en": "Rounding is theft. That verse was ninety-nine lines.",
+   "ref": "cuts_example.CUTS.fest_harvest.script.34.3",
+   "who": "hendra",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Ang pag-round off ay pagnanakaw. Siyamnapu't siyam na linya ang bersong iyon."
+  },
+  {
+   "en": "The gaps are the best part of radio. Nobody here appreciates a gap.",
+   "ref": "cuts_example.CUTS.fest_harvest.script.35.3",
+   "who": "jeremy",
+   "mood": "sad",
+   "max": null,
+   "tr": "Ang mga patlang ang pinakamagandang bahagi ng radyo. Walang nakaka-appreciate ng patlang dito."
+  },
+  {
+   "en": "Then you, farmer. Two lines, true ones, about somebody in this ring. We're all listening. Especially me.",
+   "ref": "cuts_example.CUTS.fest_harvest.script.37.3",
+   "who": "mawar",
+   "mood": "happy",
+   "max": null,
+   "tr": "Ikaw naman, magsasaka. Dalawang linya, totoo, tungkol sa isang tao sa bilog na ito. Nakikinig kaming lahat. Lalo na ako."
+  },
+  {
+   "en": "Ina Mawar sells greens like she's reading the news / and all of Molaö buys them, since nobody dares refuse!",
+   "ref": "cuts_example.CUTS.fest_harvest.script.39.3",
+   "who": "me",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Si Ina Mawar, gulay kung ilako'y parang nag-uulat ng balita / binibili ng buong Molaö, kasi walang may lakas ng loob na tumanggi sa kanya!"
+  },
+  {
+   "en": "OLAYO! Now that is a broadcast.",
+   "ref": "cuts_example.CUTS.fest_harvest.script.56.3",
+   "who": "jeremy",
+   "mood": "starstruck",
+   "max": null,
+   "tr": "OLAYO! Ayan ang tunay na broadcast."
+  },
+  {
+   "en": "True, short, and about me. Perfect. Your grandfather took three Sowayas to make one that good.",
+   "ref": "cuts_example.CUTS.fest_harvest.script.57.3",
+   "who": "mawar",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Totoo, maikli, at tungkol sa akin. Perpekto. Tatlong Sowaya ang inabot ng lolo mo bago nakagawa ng ganyan kaganda."
+  },
+  {
+   "en": "Smallest basket gets two verses, but the best verse gets the biggest basket. Market rules. Don't tell Koh Hendra.",
+   "ref": "cuts_example.CUTS.fest_harvest.script.69.3",
+   "who": "mawar",
+   "mood": "proud",
+   "max": null,
+   "tr": "Dalawang berso ang pinakamaliit na basket, pero ang pinakamagandang berso ang nag-uuwi ng pinakamalaking basket. Patakaran ng palengke. Huwag ninyong sasabihin kay Koh Hendra."
+  },
+  {
+   "en": "I heard that. ...I'll allow it. Once.",
+   "ref": "cuts_example.CUTS.fest_harvest.script.70.3",
+   "who": "hendra",
+   "mood": "happy",
+   "max": null,
+   "tr": "Narinig ko 'yon. ...Sige, palalampasin ko. Ngayon lang."
+  },
+  {
+   "en": "The bass part",
+   "ref": "cuts_faith_outsiders.CUTS.lase_h4.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang bahaging bass"
+  },
+  {
+   "en": "Lo-o-ord, hear our... no. Lower. Lo-o-o-ord... lower still. Where does a bass keep his voice? In his shoes?",
+   "ref": "cuts_faith_outsiders.CUTS.lase_h4.script.7.3",
+   "who": "lase",
+   "mood": "determined",
+   "max": null,
+   "tr": "Pa-a-anginoon, dinggin mo ang aming... hindi. Mas mababa. Pa-a-a-anginoon... mas mababa pa. Saan ba itinatago ng bass ang boses niya? Sa sapatos?"
+  },
+  {
+   "en": "Ah! You heard that. Three things. One: you heard nothing. Two: you heard even less than nothing. Three: sit down.",
+   "ref": "cuts_faith_outsiders.CUTS.lase_h4.script.15.3",
+   "who": "lase",
+   "mood": "shocked",
+   "max": null,
+   "tr": "Ah! Narinig mo iyon. Tatlong bagay. Una: wala kang narinig. Ikalawa: mas kaunti pa sa wala ang narinig mo. Ikatlo: umupo ka."
+  },
+  {
+   "en": "Was that the bass part, Pendeta? Or a prayer for one?",
+   "ref": "cuts_faith_outsiders.CUTS.lase_h4.script.16.3",
+   "who": "me",
+   "mood": "confused",
+   "max": null,
+   "tr": "Iyon po ba ang bahaging bass, Pendeta? O panalangin para magkaroon ng isa?"
+  },
+  {
+   "en": "Both. Pak Halawa is our only bass, and his bus is late. Ina Debora sent the choir home and told me to find a bass by Sunday.",
+   "ref": "cuts_faith_outsiders.CUTS.lase_h4.script.17.3",
+   "who": "lase",
+   "mood": "sad",
+   "max": null,
+   "tr": "Pareho. Si Pak Halawa ang nag-iisa naming bass, at late ang bus niya. Pinauwi ni Ina Debora ang koro at sinabihan akong humanap ng bass bago mag-Linggo."
+  },
+  {
+   "en": "Sixteen years I've held the hymn books so nobody hears me. Just once I'd like to... no. Not 'just'. Once. Once I'd like to be the voice underneath.",
+   "ref": "cuts_faith_outsiders.CUTS.lase_h4.script.20.3",
+   "who": "lase",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Labing-anim na taon kong hawak ang mga himnaryo para walang makarinig sa akin. Minsan lang sana, gusto kong... hindi. Hindi 'lang'. Minsan. Minsan, gusto kong maging tinig sa ilalim."
+  },
+  {
+   "en": "Sorry, Pendeta! Pak Gubernur held me up. Pothole twelve, by the bridge. He sends his regards. No apology.",
+   "ref": "cuts_faith_outsiders.CUTS.lase_h4.script.26.3",
+   "who": "halawa",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Pasensya na, Pendeta! Pinaantala ako ni Pak Gubernur. Lubak numero dose, sa may tulay. Nagpapaabot siya ng pagbati. Pero walang paumanhin."
+  },
+  {
+   "en": "You missed the whole choir. But not the Amen. I kept the Amen warm for a real bass.",
+   "ref": "cuts_faith_outsiders.CUTS.lase_h4.script.28.3",
+   "who": "lase",
+   "mood": "proud",
+   "max": null,
+   "tr": "Hindi mo inabutan ang buong koro. Pero hindi ang Amen. Pinanatili kong mainit ang Amen para sa isang tunay na bass."
+  },
+  {
+   "en": "Then sing it with me, Pendeta. Low and slow, like parking a bus. All the way down to the kerb. Next stop: Amen.",
+   "ref": "cuts_faith_outsiders.CUTS.lase_h4.script.38.3",
+   "who": "halawa",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Kung gayon, kantahin natin, Pendeta. Mababa at mabagal, parang nagpaparada ng bus. Hanggang sa gilid ng bangketa. Susunod na hintuan: Amen."
+  },
+  {
+   "en": "...Amen. That was me! Under him, but me. Did you hear it? Tell me you heard it.",
+   "ref": "cuts_faith_outsiders.CUTS.lase_h4.script.44.3",
+   "who": "lase",
+   "mood": "starstruck",
+   "max": null,
+   "tr": "...Amen. Ako iyon! Sa ilalim niya, pero ako. Narinig mo ba? Sabihin mong narinig mo."
+  },
+  {
+   "en": "I heard two Amens. One of them was very low, and one of them was very brave.",
+   "ref": "cuts_faith_outsiders.CUTS.lase_h4.script.45.3",
+   "who": "me",
+   "mood": "happy",
+   "max": null,
+   "tr": "Dalawang Amen po ang narinig ko. Napakababa ng isa, at napakatapang ng isa."
+  },
+  {
+   "en": "Three things. One: don't tell Ina Debora. Two: do tell Ina Debora. Three: I'll tell her myself on Sunday. Very low.",
+   "ref": "cuts_faith_outsiders.CUTS.lase_h4.script.46.3",
+   "who": "lase",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Tatlong bagay. Una: huwag mong sasabihin kay Ina Debora. Ikalawa: sabihin mo kay Ina Debora. Ikatlo: ako na ang magsasabi sa kanya sa Linggo. Napakababa."
+  },
+  {
+   "en": "The far end",
+   "ref": "cuts_faith_outsiders.CUTS.lase_h7.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang pinakadulo"
+  },
+  {
+   "en": "dr. Rina's orders: walk to the harbour. The harbour, she says, is the destination. Here I am. In the harbour. Technically.",
+   "ref": "cuts_faith_outsiders.CUTS.lase_h7.script.7.3",
+   "who": "lase",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Utos ni dr. Rina: maglakad papunta sa daungan. Ang daungan daw ang destinasyon. Heto ako. Nasa daungan. Teknikal."
+  },
+  {
+   "en": "The jetty's part of the harbour too, Pendeta. The end of it especially.",
+   "ref": "cuts_faith_outsiders.CUTS.lase_h7.script.8.3",
+   "who": "me",
+   "mood": "happy",
+   "max": null,
+   "tr": "Bahagi rin po ng daungan ang pantalan, Pendeta. Lalo na ang dulo nito."
+  },
+  {
+   "en": "...You've been talking to her. She has spies. She has a whole congregation of spies.",
+   "ref": "cuts_faith_outsiders.CUTS.lase_h7.script.10.3",
+   "who": "lase",
+   "mood": "shocked",
+   "max": null,
+   "tr": "...Kinakausap mo siya. May mga espiya siya. Isang buong kongregasyon ng mga espiya."
+  },
+  {
+   "en": "Talk to me about something. Anything. Tomatoes. Tell me about the moral life of tomatoes.",
+   "ref": "cuts_faith_outsiders.CUTS.lase_h7.script.25.3",
+   "who": "lase",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Kausapin mo ako tungkol sa kahit ano. Kahit ano. Kamatis. Ikuwento mo sa akin ang moral na buhay ng mga kamatis."
+  },
+  {
+   "en": "They're doing fine. The ones by the door are a bit proud of themselves.",
+   "ref": "cuts_faith_outsiders.CUTS.lase_h7.script.26.3",
+   "who": "me",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Ayos naman po sila. Medyo mayabang na ang mga nasa tabi ng pinto."
+  },
+  {
+   "en": "Every Pekan Talewu I bless these boats from the foot of this jetty. Twenty-three boats. I know every name painted on every bow.",
+   "ref": "cuts_faith_outsiders.CUTS.lase_h7.script.33.3",
+   "who": "lase",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Tuwing Pekan Talewu, binabasbasan ko ang mga bangkang ito mula sa paanan ng pantalang ito. Dalawampu't tatlong bangka. Kilala ko ang bawat pangalang nakapinta sa bawat unahan."
+  },
+  {
+   "en": "Look. The mosque, the road, Bu Rahmah's stall. And up on the hill, if you squint, my roof. Leaking, probably.",
+   "ref": "cuts_faith_outsiders.CUTS.lase_h7.script.36.3",
+   "who": "lase",
+   "mood": "starstruck",
+   "max": null,
+   "tr": "Tingnan mo. Ang moske, ang kalsada, ang puwesto ni Bu Rahmah. At doon sa burol, kung maniningkit ka, ang bubong ko. Tumutulo, malamang."
+  },
+  {
+   "en": "Sixteen years I've blessed the boats. I never once saw what they look back at. It's us. Small, on the land, waving.",
+   "ref": "cuts_faith_outsiders.CUTS.lase_h7.script.37.3",
+   "who": "lase",
+   "mood": "happy",
+   "max": null,
+   "tr": "Labing-anim na taon kong binabasbasan ang mga bangka. Ni minsan hindi ko nakita kung ano ang tinatanaw nila pabalik. Tayo pala. Maliliit, nasa lupa, kumakaway."
+  },
+  {
+   "en": "Three things about the sea. One: it is very large. Two: it is very deep. Three... I'll tell you the third one another day.",
+   "ref": "cuts_faith_outsiders.CUTS.lase_h7.script.40.3",
+   "who": "lase",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Tatlong bagay tungkol sa dagat. Una: napakalaki nito. Ikalawa: napakalalim nito. Ikatlo... sa ibang araw ko na sasabihin ang ikatlo."
+  },
+  {
+   "en": "Same time tomorrow? Not the end. Halfway. Halfway is a very respectable place for a pastor.",
+   "ref": "cuts_faith_outsiders.CUTS.lase_h7.script.44.3",
+   "who": "lase",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Parehong oras bukas? Hindi sa dulo. Sa kalagitnaan. Napakarespetableng lugar ng kalagitnaan para sa isang pastor."
+  },
+  {
+   "en": "His minute",
+   "ref": "cuts_faith_outsiders.CUTS.zalukhu_h4.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang minuto niya"
+  },
+  {
+   "en": "Pak Imam! I came to check the tap's still running clear. And the drain. And whatever else needs...",
+   "ref": "cuts_faith_outsiders.CUTS.zalukhu_h4.script.9.3",
+   "who": "me",
+   "mood": "wave_hat",
+   "max": null,
+   "tr": "Pak Imam! Titingnan ko lang po kung malinaw pa ang tubig sa gripo. At ang kanal. At kung ano pa ang kailangang..."
+  },
+  {
+   "en": "Molombase: sit, rest first. The tap is clear, the drain is a drain. Here. Dates, from Ilham's last parcel.",
+   "ref": "cuts_faith_outsiders.CUTS.zalukhu_h4.script.10.3",
+   "who": "zalukhu",
+   "mood": "happy",
+   "max": null,
+   "tr": "Molombase: umupo ka, magpahinga muna. Malinaw ang gripo, kanal ang kanal. Heto. Datiles, mula sa huling padala ni Ilham."
+  },
+  {
+   "en": "Slowly. A date has a stone in the middle. So does hurry. Bite too fast and you find it with your teeth.",
+   "ref": "cuts_faith_outsiders.CUTS.zalukhu_h4.script.14.3",
+   "who": "zalukhu",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Dahan-dahan. May buto sa gitna ang datiles. Ganoon din ang pagmamadali. Kumagat ka nang mabilis at ngipin mo ang makakatuklas nito."
+  },
+  {
+   "en": "There. Four boats in, and you didn't stand up once. That's new.",
+   "ref": "cuts_faith_outsiders.CUTS.zalukhu_h4.script.30.3",
+   "who": "zalukhu",
+   "mood": "happy",
+   "max": null,
+   "tr": "Ayan. Apat na bangka na ang dumaong, at ni minsan hindi ka tumayo. Bago iyan."
+  },
+  {
+   "en": "After Jumat your grandfather sat just there, where you are. Ten minutes, never eleven. Then up he got: 'The farm is waiting.'",
+   "ref": "cuts_faith_outsiders.CUTS.zalukhu_h4.script.31.3",
+   "who": "zalukhu",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Pagkatapos ng Jumat, diyan umuupo ang lolo mo, kung nasaan ka ngayon. Sampung minuto, hindi kailanman labing-isa. Tapos tatayo siya: 'Naghihintay ang bukid.'"
+  },
+  {
+   "en": "...That's about ten minutes. Should I go?",
+   "ref": "cuts_faith_outsiders.CUTS.zalukhu_h4.script.34.3",
+   "who": "me",
+   "mood": "sad",
+   "max": null,
+   "tr": "...Mga sampung minuto na po 'yon. Aalis na po ba ako?"
+  },
+  {
+   "en": "Sit. He always left one minute early. Take his minute, child. He won't be needing it.",
+   "ref": "cuts_faith_outsiders.CUTS.zalukhu_h4.script.36.3",
+   "who": "zalukhu",
+   "mood": "sad",
+   "max": null,
+   "tr": "Umupo ka. Lagi siyang umaalis nang isang minutong maaga. Kunin mo ang minuto niya, anak. Hindi na niya iyon kailangan."
+  },
+  {
+   "en": "...Ow. Found the stone.",
+   "ref": "cuts_faith_outsiders.CUTS.zalukhu_h4.script.40.3",
+   "who": "me",
+   "mood": "nervous",
+   "max": null,
+   "tr": "...Aray. Nakita ko na ang buto."
+  },
+  {
+   "en": "With your teeth? Good. Now you know where hurry lives.",
+   "ref": "cuts_faith_outsiders.CUTS.zalukhu_h4.script.41.3",
+   "who": "zalukhu",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Sa ngipin mo? Mabuti. Alam mo na ngayon kung saan nakatira ang pagmamadali."
+  },
+  {
+   "en": "Two knots in a corner",
+   "ref": "cuts_faith_outsiders.CUTS.zalukhu_h7.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dalawang buhol sa isang sulok"
+  },
+  {
+   "en": "Subuh is prayed, the sea is still choosing its colour, and the net with the big hole has been waiting for you. Come.",
+   "ref": "cuts_faith_outsiders.CUTS.zalukhu_h7.script.6.3",
+   "who": "zalukhu",
+   "mood": "happy",
+   "max": null,
+   "tr": "Tapos na ang Subuh, pumipili pa ng kulay ang dagat, at kanina ka pa hinihintay ng lambat na may malaking butas. Halika."
+  },
+  {
+   "en": "Ama Dodo's boy put a propeller through it. Mend it, and I'll watch. I won't help. Much.",
+   "ref": "cuts_faith_outsiders.CUTS.zalukhu_h7.script.10.3",
+   "who": "zalukhu",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Pinadaanan ng propeller ng anak ni Ama Dodo. Tahiin mo, at manonood ako. Hindi ako tutulong. Masyado."
+  },
+  {
+   "en": "It slipped. Again. How do yours stay put?",
+   "ref": "cuts_faith_outsiders.CUTS.zalukhu_h7.script.14.3",
+   "who": "me",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Dumulas po. Ulit. Paano po hindi gumagalaw ang sa inyo?"
+  },
+  {
+   "en": "Twice round, through, and pull like you mean it. Not like you're apologising to the string.",
+   "ref": "cuts_faith_outsiders.CUTS.zalukhu_h7.script.15.3",
+   "who": "zalukhu",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Dalawang ikot, isuot, at hilahin mo nang buong loob. Hindi 'yung parang humihingi ka ng tawad sa tali."
+  },
+  {
+   "en": "There's a knot in this corner that isn't like the others. Old, and fat. Should I cut it out?",
+   "ref": "cuts_faith_outsiders.CUTS.zalukhu_h7.script.20.3",
+   "who": "me",
+   "mood": "confused",
+   "max": null,
+   "tr": "May buhol po sa sulok na ito na iba sa lahat. Luma, at mataba. Puputulin ko po ba?"
+  },
+  {
+   "en": "No. Your grandfather tied that one, the week we laid the pipe. 1990. He tied it like a wire in a plug. An electrician's knot.",
+   "ref": "cuts_faith_outsiders.CUTS.zalukhu_h7.script.23.3",
+   "who": "zalukhu",
+   "mood": "sad",
+   "max": null,
+   "tr": "Huwag. Ang lolo mo ang nagtali niyan, noong linggong inilatag namin ang tubo. 1990. Itinali niya iyon na parang wire sa saksakan. Buhol ng electrician."
+  },
+  {
+   "en": "Wrong knot for a net. I told him so. It has held for thirty-six years. I stopped telling him.",
+   "ref": "cuts_faith_outsiders.CUTS.zalukhu_h7.script.24.3",
+   "who": "zalukhu",
+   "mood": "happy",
+   "max": null,
+   "tr": "Maling buhol para sa lambat. Sinabi ko sa kanya. Tatlumpu't anim na taon na itong matibay. Tumigil na akong magsabi."
+  },
+  {
+   "en": "Show me how he tied it.",
+   "ref": "cuts_faith_outsiders.CUTS.zalukhu_h7.script.26.3",
+   "who": "me",
+   "mood": "determined",
+   "max": null,
+   "tr": "Ipakita n'yo po sa akin kung paano niya itinali."
+  },
+  {
+   "en": "It's wrong, you know. ...Twice round like a wire, through like a fish, and pull as if the whole harbour were watching.",
+   "ref": "cuts_faith_outsiders.CUTS.zalukhu_h7.script.28.3",
+   "who": "zalukhu",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Mali iyan, alam mo. ...Dalawang ikot na parang wire, isuot na parang isda, at hilahin na parang buong daungan ang nanonood."
+  },
+  {
+   "en": "A net is mostly holes, child. What matters is who tied the string between them. Now there are two of you in that corner.",
+   "ref": "cuts_faith_outsiders.CUTS.zalukhu_h7.script.32.3",
+   "who": "zalukhu",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Halos puro butas ang lambat, anak. Ang mahalaga ay kung sino ang nagtali ng sinulid sa pagitan ng mga ito. Ngayon, dalawa na kayo sa sulok na iyan."
+  },
+  {
+   "en": "Two farmers",
+   "ref": "cuts_faith_outsiders.CUTS.ernita_h4.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dalawang magsasaka"
+  },
+  {
+   "en": "Böi. I can hear you breathing, Rozi Yasokhi. You breathe like a goat with a secret.",
+   "ref": "cuts_faith_outsiders.CUTS.ernita_h4.script.12.3",
+   "who": "ernita",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Böi. Naririnig kitang huminga, Rozi Yasokhi. Humihinga ka na parang kambing na may sikreto."
+  },
+  {
+   "en": "It's not a secret, Bu Guru, it's a present! Lina, run!",
+   "ref": "cuts_faith_outsiders.CUTS.ernita_h4.script.13.3",
+   "who": "rozi",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Hindi po sikreto, Bu Guru, regalo po! Lina, takbo!"
+  },
+  {
+   "en": "Rozi and Lina just shot past me like they'd robbed a bank. Is everything all right?",
+   "ref": "cuts_faith_outsiders.CUTS.ernita_h4.script.23.3",
+   "who": "me",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Kumaripas po sina Rozi at Lina sa tabi ko na parang nanloob ng bangko. Ayos lang po ba ang lahat?"
+  },
+  {
+   "en": "They robbed my evening. Twenty essays on 'My Best Day' to mark, and now a present. Let's see.",
+   "ref": "cuts_faith_outsiders.CUTS.ernita_h4.script.24.3",
+   "who": "ernita",
+   "mood": "proud",
+   "max": null,
+   "tr": "Ninakaw nila ang gabi ko. Dalawampung sanaysay tungkol sa 'Ang Pinakamagandang Araw Ko' ang mamarkahan, at ngayon may regalo pa. Tingnan natin."
+  },
+  {
+   "en": "It's a drawing. Of you. Mostly of you.",
+   "ref": "cuts_faith_outsiders.CUTS.ernita_h4.script.32.3",
+   "who": "ernita",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Drowing ito. Ikaw ang nasa larawan. Halos ikaw."
+  },
+  {
+   "en": "Mostly? Who else is in it?",
+   "ref": "cuts_faith_outsiders.CUTS.ernita_h4.script.33.3",
+   "who": "me",
+   "mood": "confused",
+   "max": null,
+   "tr": "Halos po? Sino pa po ang nandiyan?"
+  },
+  {
+   "en": "Someone next to you, taller, in a hat. And a caption, in Lina's spelling: 'Our farmer and the old farmer. The old one is in charge of the sun.'",
+   "ref": "cuts_faith_outsiders.CUTS.ernita_h4.script.34.3",
+   "who": "ernita",
+   "mood": "sad",
+   "max": null,
+   "tr": "May isa sa tabi mo, mas matangkad, nakasumbrero. At may caption, sa baybay ni Lina: 'Ang magsasaka namen at ang matandang magsasaka. Ang matanda ang namamahala sa araw.'"
+  },
+  {
+   "en": "I'm sorry. I'll talk to them tomorrow. Children don't know where the edges are yet.",
+   "ref": "cuts_faith_outsiders.CUTS.ernita_h4.script.35.3",
+   "who": "ernita",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Pasensya na. Kakausapin ko sila bukas. Hindi pa alam ng mga bata kung nasaan ang hangganan."
+  },
+  {
+   "en": "Don't. Pin it up. He argued with the sun for fifty years. Let him be in charge of it for once.",
+   "ref": "cuts_faith_outsiders.CUTS.ernita_h4.script.37.3",
+   "who": "me",
+   "mood": "happy",
+   "max": null,
+   "tr": "Huwag po. Idikit n'yo po sa dingding. Limampung taon siyang nakipagtalo sa araw. Hayaan n'yo pong siya naman ang mamahala rito, kahit minsan."
+  },
+  {
+   "en": "There. Next to Ita's drawing of his pump. Your grandfather's on my wall twice now. He'd say that's once too many.",
+   "ref": "cuts_faith_outsiders.CUTS.ernita_h4.script.49.3",
+   "who": "ernita",
+   "mood": "happy",
+   "max": null,
+   "tr": "Ayan. Katabi ng drowing ni Ita ng bomba niya. Dalawang beses na ang lolo mo sa dingding ko. Sasabihin niyang sobra iyon nang isa."
+  },
+  {
+   "en": "Who can tell me why a grown teacher cries at a drawing with no perspective? Nobody? Good. Go home. It's late.",
+   "ref": "cuts_faith_outsiders.CUTS.ernita_h4.script.51.3",
+   "who": "ernita",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Sino ang makapagsasabi sa akin kung bakit umiiyak ang isang guro sa drowing na walang perspective? Wala? Mabuti. Umuwi na kayo. Gabi na."
+  },
+  {
+   "en": "Forty minutes",
+   "ref": "cuts_faith_outsiders.CUTS.ernita_h7.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Apatnapung minuto"
+  },
+  {
+   "en": "Yes, Ma. No, Ma. The goats are fine, Ma. No, they haven't eaten the school fence. They've eaten a different fence.",
+   "ref": "cuts_faith_outsiders.CUTS.ernita_h7.script.7.3",
+   "who": "ernita",
+   "mood": "happy",
+   "max": null,
+   "tr": "Opo, Ma. Hindi po, Ma. Ayos lang po ang mga kambing, Ma. Hindi po, hindi nila kinain ang bakod ng eskuwelahan. Ibang bakod ang kinain nila."
+  },
+  {
+   "en": "One minute. ...No, Ma, not you. You're never one minute. Somebody's brought eggs for the school lunch. Yes. The greenhouse one.",
+   "ref": "cuts_faith_outsiders.CUTS.ernita_h7.script.13.3",
+   "who": "ernita",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Sandali lang. ...Hindi po, Ma, hindi kayo. Hindi kayo kailanman 'sandali lang'. May nagdala ng itlog para sa tanghalian ng eskuwelahan. Opo. Iyong galing sa greenhouse."
+  },
+  {
+   "en": "Soon, Ma. ...Yes, I said soon at Christmas. Soon is a longer word up here in the north. It has more letters.",
+   "ref": "cuts_faith_outsiders.CUTS.ernita_h7.script.17.3",
+   "who": "ernita",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Malapit na po, Ma. ...Opo, 'malapit na' rin ang sinabi ko noong Pasko. Mas mahabang salita ang 'malapit na' dito sa hilaga. Mas marami itong letra."
+  },
+  {
+   "en": "He's what? Since when? ...To a girl from the next village. The nice son. Your nice son, Ma. With the nice family.",
+   "ref": "cuts_faith_outsiders.CUTS.ernita_h7.script.27.3",
+   "who": "ernita",
+   "mood": "shocked",
+   "max": null,
+   "tr": "Ano raw siya? Kailan pa? ...Sa isang dalaga mula sa kabilang baryo. Iyong mabait na anak. Iyong mabait n'yong anak, Ma. Na may mabait na pamilya."
+  },
+  {
+   "en": "No, Ma, I'm not upset. ...No. ...I'm laughing because the line is bad. Yes. Next Sunday, four o'clock. Love you.",
+   "ref": "cuts_faith_outsiders.CUTS.ernita_h7.script.29.3",
+   "who": "ernita",
+   "mood": "happy",
+   "max": null,
+   "tr": "Hindi po, Ma, hindi masama ang loob ko. ...Hindi po. ...Natatawa ako kasi pangit ang linya. Opo. Sa susunod na Linggo, alas-kuwatro. Mahal ko kayo."
+  },
+  {
+   "en": "Forty minutes! Thirty-nine on the price of rice, and one on the nice son, who is now somebody else's nice son.",
+   "ref": "cuts_faith_outsiders.CUTS.ernita_h7.script.34.3",
+   "who": "ernita",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Apatnapung minuto! Tatlumpu't siyam sa presyo ng bigas, at isa sa mabait na anak, na mabait na anak na ngayon ng iba."
+  },
+  {
+   "en": "You look like someone who just got out of a wedding.",
+   "ref": "cuts_faith_outsiders.CUTS.ernita_h7.script.36.3",
+   "who": "me",
+   "mood": "happy",
+   "max": null,
+   "tr": "Mukha po kayong nakatakas sa kasal."
+  },
+  {
+   "en": "In the south we leap off stones. Apparently the nice sons leap too. Into other people's families. Bless him.",
+   "ref": "cuts_faith_outsiders.CUTS.ernita_h7.script.37.3",
+   "who": "ernita",
+   "mood": "proud",
+   "max": null,
+   "tr": "Sa timog, tumatalon kami sa mga bato. Tumatalon din pala ang mga mabait na anak. Papasok sa pamilya ng iba. Pagpalain siya."
+  },
+  {
+   "en": "Who can tell me why I'm not sad? ...Don't answer. Teachers only ask questions they already know the answer to.",
+   "ref": "cuts_faith_outsiders.CUTS.ernita_h7.script.44.3",
+   "who": "ernita",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Sino ang makapagsasabi sa akin kung bakit hindi ako malungkot? ...Huwag sumagot. Ang guro, nagtatanong lang ng mga tanong na alam na niya ang sagot."
+  },
+  {
+   "en": "Sitting down",
+   "ref": "cuts_faith_outsiders.CUTS.rina_h4.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pag-upo"
+  },
+  {
+   "en": "Mm. Come in. Don't sit, the benches are for patients. Kek mana? Talk while I write. I'm on page forty.",
+   "ref": "cuts_faith_outsiders.CUTS.rina_h4.script.6.3",
+   "who": "rina",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Mm. Pasok. Huwag kang umupo, para sa pasyente ang mga bangko. Kek mana? Magkuwento ka habang nagsusulat ako. Nasa pahina apatnapu na ako."
+  },
+  {
+   "en": "I brought dinner. Rice, two eggs from my hens, and greens Ina Mawar swore on her mother were fresh.",
+   "ref": "cuts_faith_outsiders.CUTS.rina_h4.script.11.3",
+   "who": "me",
+   "mood": "happy",
+   "max": null,
+   "tr": "Nagdala ako ng hapunan. Kanin, dalawang itlog mula sa mga inahin ko, at gulay na isinumpa ni Ina Mawar sa nanay niya na sariwa."
+  },
+  {
+   "en": "Dinner? Who told you I... Ita. It was Ita, wasn't it. She translates everything, including me.",
+   "ref": "cuts_faith_outsiders.CUTS.rina_h4.script.13.3",
+   "who": "rina",
+   "mood": "shocked",
+   "max": null,
+   "tr": "Hapunan? Sino'ng nagsabi sa 'yong ako... Si Ita. Si Ita, 'no? Isinasalin niya ang lahat, pati ako."
+  },
+  {
+   "en": "Fine. Hand it over. I'll eat here at the desk, five minutes. Standing is faster. Sitting is for patients.",
+   "ref": "cuts_faith_outsiders.CUTS.rina_h4.script.14.3",
+   "who": "rina",
+   "mood": "determined",
+   "max": null,
+   "tr": "Sige. Iabot mo na. Dito na ako kakain sa mesa, limang minuto. Mas mabilis kung nakatayo. Pang-pasyente ang pag-upo."
+  },
+  {
+   "en": "Doctor, I have a complaint. A pain, right here. Every time I see somebody eat standing up.",
+   "ref": "cuts_faith_outsiders.CUTS.rina_h4.script.20.3",
+   "who": "me",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Dok, may reklamo ako. Masakit dito mismo. Tuwing may nakikita akong kumakain nang nakatayo."
+  },
+  {
+   "en": "That's blackmail. I taught Pendeta Lase that one. I didn't know it was contagious.",
+   "ref": "cuts_faith_outsiders.CUTS.rina_h4.script.21.3",
+   "who": "rina",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Blackmail 'yan. Ako ang nagturo niyan kay Pendeta Lase. Hindi ko alam na nakakahawa pala."
+  },
+  {
+   "en": "Oh. Oh no. My feet just found out what time it is.",
+   "ref": "cuts_faith_outsiders.CUTS.rina_h4.script.33.3",
+   "who": "rina",
+   "mood": "sleepy",
+   "max": null,
+   "tr": "Ay. Naku. Nalaman na ng mga paa ko kung anong oras na."
+  },
+  {
+   "en": "I tell thirty people a day to sit down at noon. I've never once checked if it actually works.",
+   "ref": "cuts_faith_outsiders.CUTS.rina_h4.script.34.3",
+   "who": "rina",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Tatlumpung tao araw-araw ang sinasabihan kong umupo pagsapit ng tanghali. Ni minsan hindi ko sinubukan kung talagang epektibo."
+  },
+  {
+   "en": "And? Does it work?",
+   "ref": "cuts_faith_outsiders.CUTS.rina_h4.script.36.3",
+   "who": "me",
+   "mood": "happy",
+   "max": null,
+   "tr": "O? Epektibo ba?"
+  },
+  {
+   "en": "It works. Don't tell my patients. I'll never get any of them to stand up again.",
+   "ref": "cuts_faith_outsiders.CUTS.rina_h4.script.37.3",
+   "who": "rina",
+   "mood": "happy",
+   "max": null,
+   "tr": "Epektibo. Huwag mong sasabihin sa mga pasyente ko. Wala na akong mapapatayo ni isa sa kanila."
+  },
+  {
+   "en": "Next Sunday",
+   "ref": "cuts_faith_outsiders.CUTS.rina_h7.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sa susunod na Linggo"
+  },
+  {
+   "en": "Kek mana. Don't say anything clever. I come here on Sundays to look at the sea.",
+   "ref": "cuts_faith_outsiders.CUTS.rina_h7.script.8.3",
+   "who": "rina",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Kek mana. Huwag kang magsabi ng kahit anong matalino. Pumupunta ako rito tuwing Linggo para tumingin sa dagat.",
+   "also": [
+    "cuts_faith_outsiders.CUTS.rina_h7_door.script.8.3"
+   ]
+  },
+  {
+   "en": "You're facing the wrong way for the sea.",
+   "ref": "cuts_faith_outsiders.CUTS.rina_h7.script.9.3",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Mali ang harap mo para sa dagat."
+  },
+  {
+   "en": "...I know. That one. With the washing on the line. Small shirts. I counted them last Sunday: six.",
+   "ref": "cuts_faith_outsiders.CUTS.rina_h7.script.14.3",
+   "who": "rina",
+   "mood": "sad",
+   "max": null,
+   "tr": "...Alam ko. Iyon. Iyong may sinampay. Maliliit na damit. Binilang ko noong nakaraang Linggo: anim."
+  },
+  {
+   "en": "Papa's old ID card. Waruwu, Talewu, and a house number nobody here uses. He left in 1986. He said the water was the bluest in the world.",
+   "ref": "cuts_faith_outsiders.CUTS.rina_h7.script.17.3",
+   "who": "rina",
+   "mood": "sad",
+   "max": null,
+   "tr": "Lumang ID ni Papa. Waruwu, Talewu, at numero ng bahay na walang gumagamit dito. Umalis siya noong 1986. Sabi niya, ang tubig dito ang pinakaasul sa buong mundo.",
+   "also": [
+    "cuts_faith_outsiders.CUTS.rina_h7_door.script.17.3"
+   ]
+  },
+  {
+   "en": "Every Sunday I come to find out if I'm brave. So far, every Sunday, the answer is: next Sunday.",
+   "ref": "cuts_faith_outsiders.CUTS.rina_h7.script.18.3",
+   "who": "rina",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Tuwing Linggo, pumupunta ako para alamin kung matapang ako. Sa ngayon, tuwing Linggo, ang sagot ay: sa susunod na Linggo.",
+   "also": [
+    "cuts_faith_outsiders.CUTS.rina_h7_door.script.18.3"
+   ]
+  },
+  {
+   "en": "Ya'ahowu. ...Too loud? Too quiet. Ina Mawar says I say it like a prescription.",
+   "ref": "cuts_faith_outsiders.CUTS.rina_h7.script.30.3",
+   "who": "rina",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Ya'ahowu. ...Masyadong malakas? Masyadong mahina. Sabi ni Ina Mawar, sinasabi ko raw iyon na parang reseta.",
+   "also": [
+    "cuts_faith_outsiders.CUTS.rina_h7_door.script.30.3"
+   ]
+  },
+  {
+   "en": "Next Sunday, then. I'll bring the kopi. You bring the rest.",
+   "ref": "cuts_faith_outsiders.CUTS.rina_h7.script.33.3",
+   "who": "me",
+   "mood": "happy",
+   "max": null,
+   "tr": "Sa susunod na Linggo, kung gayon. Ako ang magdadala ng kopi. Ikaw na ang bahala sa iba.",
+   "also": [
+    "cuts_faith_outsiders.CUTS.rina_h7_door.script.33.3"
+   ]
+  },
+  {
+   "en": "Doctor's orders: two kopi, one each. The courage I'll have to borrow. You can put it on my file.",
+   "ref": "cuts_faith_outsiders.CUTS.rina_h7.script.34.3",
+   "who": "rina",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Utos ng doktor: dalawang kopi, tig-isa tayo. Ang lakas ng loob, hihiramin ko na lang. Puwede mong ilista sa file ko.",
+   "also": [
+    "cuts_faith_outsiders.CUTS.rina_h7_door.script.34.3"
+   ]
+  },
+  {
+   "en": "The thirteenth time",
+   "ref": "cuts_faith_outsiders.CUTS.rina_h7_door.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang ikalabintatlong beses"
+  },
+  {
+   "en": "Third house past the well. You told me.",
+   "ref": "cuts_faith_outsiders.CUTS.rina_h7_door.script.9.3",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Ikatlong bahay paglampas ng balon. Sinabi mo sa akin."
+  },
+  {
+   "en": "...You remembered. Twelve times I've walked past it. This is thirteen. Today I sat down, at least. Look: small shirts on the line.",
+   "ref": "cuts_faith_outsiders.CUTS.rina_h7_door.script.14.3",
+   "who": "rina",
+   "mood": "sad",
+   "max": null,
+   "tr": "...Naalala mo. Labindalawang beses ko na itong nilampasan. Ikalabintatlo na ito. Ngayon, umupo man lang ako. Tingnan mo: maliliit na damit sa sampayan."
+  },
+  {
+   "en": "The planting day",
+   "ref": "cuts_faith_outsiders.CUTS.budi_h4.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang araw ng pagtatanim"
+  },
+  {
+   "en": "Nggih, Bu. Nggih. ...No, Bu, the rain here comes up from the south, not over the mountain. Everything is the other way round.",
+   "ref": "cuts_faith_outsiders.CUTS.budi_h4.script.5.3",
+   "who": "budi",
+   "mood": "happy",
+   "max": null,
+   "tr": "Nggih, Bu. Nggih. ...Hindi po, Bu, dito galing sa timog ang ulan, hindi sa ibabaw ng bundok. Baligtad ang lahat dito."
+  },
+  {
+   "en": "...Nggih. I know which day it is. Bapak always soaked the seed today. You don't have to tell me, Bu. I remember.",
+   "ref": "cuts_faith_outsiders.CUTS.budi_h4.script.9.3",
+   "who": "budi",
+   "mood": "sad",
+   "max": null,
+   "tr": "...Nggih. Alam ko po kung anong araw ngayon. Laging ibinababad ni Bapak ang binhi sa araw na ito. Hindi n'yo na po kailangang sabihin, Bu. Naaalala ko."
+  },
+  {
+   "en": "They plant by a box here, Bu. A computer in a box. ...No, it doesn't know the old calendar. ...I'll ask it. Sugeng enjang, Bu.",
+   "ref": "cuts_faith_outsiders.CUTS.budi_h4.script.11.3",
+   "who": "budi",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Dito po, nagtatanim sila ayon sa isang kahon, Bu. Computer sa loob ng kahon. ...Hindi po, hindi nito alam ang lumang kalendaryo. ...Tatanungin ko po. Sugeng enjang, Bu."
+  },
+  {
+   "en": "Bos! Kopi? My treat. You heard nothing. That was a conference call. With a very senior client.",
+   "ref": "cuts_faith_outsiders.CUTS.budi_h4.script.16.3",
+   "who": "budi",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Bos! Kopi? Libre ko. Wala kang narinig. Conference call 'yon. Sa isang napaka-senior na kliyente."
+  },
+  {
+   "en": "Your very senior client says today's the day for soaking seed?",
+   "ref": "cuts_faith_outsiders.CUTS.budi_h4.script.17.3",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Sabi po ng napaka-senior n'yong kliyente, ngayon ang araw ng pagbababad ng binhi?"
+  },
+  {
+   "en": "Seventy-six, and she still plants by the stars and the old calendar. She asked me who your box asks.",
+   "ref": "cuts_faith_outsiders.CUTS.budi_h4.script.19.3",
+   "who": "budi",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Pitumpu't anim na, at nagtatanim pa rin siya ayon sa mga bituin at sa lumang kalendaryo. Tinanong niya ako kung sino ang tinatanong ng kahon mo."
+  },
+  {
+   "en": "My grandfather. He wrote down when, and it still does what he said.",
+   "ref": "cuts_faith_outsiders.CUTS.budi_h4.script.20.3",
+   "who": "me",
+   "mood": "happy",
+   "max": null,
+   "tr": "Ang lolo ko po. Isinulat niya kung kailan, at sinusunod pa rin nito ang sinabi niya."
+  },
+  {
+   "en": "Then your box and my mother agree with each other more than I agree with either. Drink. Quickly. Before I get sentimental. It's bad for business.",
+   "ref": "cuts_faith_outsiders.CUTS.budi_h4.script.27.3",
+   "who": "budi",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Kung gayon, mas magkasundo pa ang kahon mo at ang nanay ko kaysa sa akin at sa kahit sino sa kanila. Inom. Bilis. Bago pa ako maging sentimental. Masama 'yon sa negosyo."
+  },
+  {
+   "en": "Reading water",
+   "ref": "cuts_faith_outsiders.CUTS.budi_h7.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pagbasa sa tubig"
+  },
+  {
+   "en": "Bos! Good news and bad news. Good news: I came to see you. Bad news: my car came too, and it's staying.",
+   "ref": "cuts_faith_outsiders.CUTS.budi_h7.script.10.3",
+   "who": "budi",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Bos! May good news at bad news. Good news: dinalaw kita. Bad news: sumama ang kotse ko, at ayaw na nitong umalis."
+  },
+  {
+   "en": "The drain under the gate's blocked. Till it's clear the whole hill runs onto the road. Bucket's there, if you want to help.",
+   "ref": "cuts_faith_outsiders.CUTS.budi_h7.script.11.3",
+   "who": "me",
+   "mood": "wipe_sweat",
+   "max": null,
+   "tr": "Barado po ang kanal sa ilalim ng gate. Hangga't hindi nalilinis, sa kalsada bumubuhos ang tubig ng buong burol. Nandiyan po ang balde, kung gusto n'yong tumulong."
+  },
+  {
+   "en": "I'll supervise. I'm a development director. Directing is the job. Developing, occasionally.",
+   "ref": "cuts_faith_outsiders.CUTS.budi_h7.script.12.3",
+   "who": "budi",
+   "mood": "proud",
+   "max": null,
+   "tr": "Magsu-supervise ako. Development director ako. Ang pagdi-direct ang trabaho. Ang pagde-develop, paminsan-minsan."
+  },
+  {
+   "en": "You're fighting it. Don't fight water, Bos. Water is lazy, like a board of directors. Show it the easy way once and it goes.",
+   "ref": "cuts_faith_outsiders.CUTS.budi_h7.script.21.3",
+   "who": "budi",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Nilalabanan mo. Huwag mong labanan ang tubig, Bos. Tamad ang tubig, parang board of directors. Ipakita mo nang isang beses ang madaling daan at susundan na niya."
+  },
+  {
+   "en": "Cut the mouth wider, here. Lift the silt out, don't push it. ...There. Listen. Hear that? It's going.",
+   "ref": "cuts_faith_outsiders.CUTS.budi_h7.script.41.3",
+   "who": "budi",
+   "mood": "determined",
+   "max": null,
+   "tr": "Palaparin mo ang bukana, dito. Hanguin mo ang banlik, huwag mong itulak. ...Ayan. Makinig ka. Naririnig mo? Umaagos na."
+  },
+  {
+   "en": "Pak Budi. You've done this before.",
+   "ref": "cuts_faith_outsiders.CUTS.budi_h7.script.43.3",
+   "who": "me",
+   "mood": "shocked",
+   "max": null,
+   "tr": "Pak Budi. Nagawa n'yo na po ito dati."
+  },
+  {
+   "en": "...I saw a video. On the internet. Very educational.",
+   "ref": "cuts_faith_outsiders.CUTS.budi_h7.script.48.3",
+   "who": "budi",
+   "mood": "nervous",
+   "max": null,
+   "tr": "...May napanood akong video. Sa internet. Napaka-educational."
+  },
+  {
+   "en": "A video taught you to read water?",
+   "ref": "cuts_faith_outsiders.CUTS.budi_h7.script.49.3",
+   "who": "me",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Video po ang nagturo sa inyong bumasa ng tubig?"
+  },
+  {
+   "en": "Please don't tell Jakarta I can do that. And never, ever tell Klaten that I did.",
+   "ref": "cuts_faith_outsiders.CUTS.budi_h7.script.51.3",
+   "who": "budi",
+   "mood": "sad",
+   "max": null,
+   "tr": "Pakiusap, huwag mong sasabihin sa Jakarta na kaya ko 'yon. At huwag na huwag mong sasabihin sa Klaten na ginawa ko."
+  },
+  {
+   "en": "Keep the umbrella. I'm wet already. Win-win, Bos.",
+   "ref": "cuts_faith_outsiders.CUTS.budi_h7.script.53.3",
+   "who": "budi",
+   "mood": "happy",
+   "max": null,
+   "tr": "Sa 'yo na ang payong. Basa na rin naman ako. Win-win, Bos."
+  }
+ ]
+}

@@ -28,6 +28,7 @@ SURE = ("hearts", "step", "chapter", "flag", "noflag", "ended")   # what the far
 TIERS = (0, 2, 6, 9)                                                # greeting tiers by hearts
 MAX_FLAGS, MAX_DONE, MAX_SEEN = 200, 400, 300                       # save caps
 
+from .i18n import tr  # noqa: E402
 from .talkdata import BANTER, CHOICES, DISLIKES, KIDS, POOLS  # noqa: E402  the words themselves
 from .cutscenes import CUTS  # noqa: E402  and the little plays
 from .cutscenes import flags as cut_flags  # noqa: E402
@@ -75,15 +76,15 @@ class Talk:
         if action == "choose":                           # you answered them: their reaction, a little friendship, maybe a flag
             c = CHOICES.get(node)
             if not c:
-                raise ValueError(f"no conversation {node!r}")
+                raise ValueError(tr("no conversation {node}", node=repr(node)))
             if node in self.talk["done"]:
-                raise ValueError("you've had that conversation")
+                raise ValueError(tr("you've had that conversation"))
             if c["who"] in self.away():                  # gone home: no chat, so no hearts either (as neighbour talk)
-                raise ValueError("they are away")
+                raise ValueError(tr("they are away"))
             if not holds(c["when"], self._talk_ctx(c["who"])):
-                raise ValueError("not now")
+                raise ValueError(tr("not now"))
             if not isinstance(pick, int) or not 0 <= pick < len(c["opts"]):
-                raise ValueError("pick one of the replies")
+                raise ValueError(tr("pick one of the replies"))
             _label, _say, _reply, pts, flag = c["opts"][pick]
             self.talk["done"].append(node)
             if flag and flag not in self.talk["flags"]:
@@ -96,20 +97,20 @@ class Talk:
         if action == "heard":                            # you walked past two neighbours talking
             b = BANTER.get(node)
             if not b:
-                raise ValueError(f"no exchange {node!r}")
+                raise ValueError(tr("no exchange {node}", node=repr(node)))
             if node not in self.talk["heard"]:
                 self.talk["heard"].append(node)
             return {"heard": node}
         if action == "cut":                              # a cutscene played: once only, its friendship and its flag
             c = CUTS.get(node)
             if not c or c["trigger"].startswith("story:"):
-                raise ValueError(f"no cutscene {node!r}")
+                raise ValueError(tr("no cutscene {node}", node=repr(node)))
             if node in self.talk["seen"]:
-                raise ValueError("you've seen that")
+                raise ValueError(tr("you've seen that"))
             if set(c["who"]) & self.away():               # someone in it has gone home: it can't play
-                raise ValueError("not now: someone in it is away")
+                raise ValueError(tr("not now: someone in it is away"))
             if not holds(c["when"], self._talk_ctx(c["who"][0])):
-                raise ValueError("not now")
+                raise ValueError(tr("not now"))
             self.talk["seen"].append(node)
             if c["flag"] and c["flag"] not in self.talk["flags"]:
                 self.talk["flags"].append(c["flag"])
@@ -117,7 +118,7 @@ class Talk:
                 if pts > 0:
                     self._befriend(who, pts)
             return {"seen": node, "flag": c["flag"], "pts": c["pts"]}
-        raise ValueError(f"unknown talk action {action!r}")
+        raise ValueError(tr("unknown talk action {action}", action=repr(action)))
 
     def _talk_save(self) -> dict:
         return {k: list(v) for k, v in self.talk.items()}

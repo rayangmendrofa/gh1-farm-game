@@ -2,6 +2,7 @@
 
 See cutscenes.py for the format. Staging first: a turned back, a pause, a shared umbrella say as much as a line.
 """
+from .i18n import localize
 
 CUTS = {
     # ---------------------------------------------------------------- a heart event: Pak Darto at 4 hearts
@@ -120,3 +121,4 @@ CUTS = {
         ),
     },
 }
+CUTS = localize("cuts_example.CUTS", CUTS)

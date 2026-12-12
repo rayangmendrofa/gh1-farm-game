@@ -1,0 +1,1957 @@
+{
+ "_meta": {
+  "chunk": "S4",
+  "lang": "fil",
+  "source_rev": "1c03b37"
+ },
+ "entries": [
+  {
+   "en": "Week {n}. Vents opened {hh_mm}. Robot picked {kg} kg. {bit}. Ina Ahmad slept on the step from Zuhur to Asr and I didn't wake her. Si Biru on time. Halawa.",
+   "ref": "story.H1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Linggo {n}. Binuksan ang mga vent nang {hh_mm}. Pumitas ang robot ng {kg} kg. {bit}. Nakatulog si Ina Ahmad sa baitang mula Zuhur hanggang Asr at hindi ko siya ginising. On time si Si Biru. Halawa."
+  },
+  {
+   "en": "Yuni swore at one relay",
+   "ref": "story.H1_BITS.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Minura ni Yuni ang isang relay"
+  },
+  {
+   "en": "Ita's calf got out, twice",
+   "ref": "story.H1_BITS.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dalawang beses nakawala ang guya ni Ita"
+  },
+  {
+   "en": "dr. Rina wore a hat",
+   "ref": "story.H1_BITS.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nagsumbrero si dr. Rina"
+  },
+  {
+   "en": "Strike the kentongan",
+   "ref": "story.CHOICES.kentongan.options.0.label",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hampasin ang kentongan"
+  },
+  {
+   "en": "Alioke! When the spring stops, it stops for all of Molaö. Ropes and torches, everyone!",
+   "ref": "story.CHOICES.kentongan.options.0.after.0.2",
+   "who": "faogoli",
+   "mood": "determined",
+   "max": null,
+   "tr": "Alioke! Kapag tumigil ang bukal, tumitigil ito para sa buong Molaö. Lubid at sulo, lahat kayo!"
+  },
+  {
+   "en": "Torches on the hill path: Darto, Bu Sari, Pendeta Lase still in his choir shirt, Pak Imam with a crowbar. Then headlights. Pak Budi.",
+   "ref": "story.CHOICES.kentongan.options.0.after.1.2",
+   "who": "me",
+   "mood": "shocked",
+   "max": null,
+   "tr": "Mga sulo sa daan sa burol: si Darto, si Bu Sari, si Pendeta Lase na naka-choir shirt pa, si Pak Imam na may bareta. Tapos, mga headlight. Si Pak Budi."
+  },
+  {
+   "en": "My site generator. Don't thank me. My father lost a whole harvest to a night like this. Where do you want it?",
+   "ref": "story.CHOICES.kentongan.options.0.after.2.2",
+   "who": "budi",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Generator ito ng site namin. Huwag ka nang magpasalamat. Isang buong ani ang nawala sa tatay ko sa ganitong gabi. Saan mo ito gustong ilagay?"
+  },
+  {
+   "en": "Generator on the pump, PLC on the battery. Hold the torch steady. Lift the lid. There.",
+   "ref": "story.CHOICES.kentongan.options.0.after.3.2",
+   "who": "yuni",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Generator sa bomba, PLC sa baterya. Huwag mong igalaw ang flashlight. Iangat ang takip. Ayan."
+  },
+  {
+   "en": "Taped inside the lid, in a plastic sleeve: a paper from RSUD Gawalo, 2021. His name. A word in English I had to read twice.",
+   "ref": "story.CHOICES.kentongan.options.0.after.4.2",
+   "who": "me",
+   "mood": "shocked",
+   "max": null,
+   "tr": "Nakadikit sa loob ng takip, nasa plastic sleeve: isang papel mula sa RSUD Gawalo, 2021. Pangalan niya. Isang salitang Ingles na dalawang beses kong binasa."
+  },
+  {
+   "en": "Your Nenek was meant to tell you first. He made us both promise. 'They'll come to nurse me. I want them to come to rest.'",
+   "ref": "story.CHOICES.kentongan.options.0.after.5.2",
+   "who": "yuni",
+   "mood": "sad",
+   "max": null,
+   "tr": "Si Nenek mo dapat ang unang magsasabi sa iyo. Pinapangako niya kaming dalawa. 'Pupunta sila para alagaan ako. Gusto kong pumunta sila para magpahinga.'"
+  },
+  {
+   "en": "It wasn't the coffee. It was his hands. That's why it had to run itself.",
+   "ref": "story.CHOICES.kentongan.options.0.after.6.2",
+   "who": "me",
+   "mood": "sad",
+   "max": null,
+   "tr": "Hindi pala ang kape. Ang mga kamay niya. Kaya kailangang kusa itong tumakbo."
+  },
+  {
+   "en": "Sit on the mat",
+   "ref": "story.CHOICES.sit.options.0.label",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Umupo sa banig"
+  },
+  {
+   "en": "I'll pay it back myself.",
+   "ref": "story.CHOICES.deposit.options.0.label",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ako mismo ang magbabayad nito."
+  },
+  {
+   "en": "Ask Molaö to help.",
+   "ref": "story.CHOICES.deposit.options.1.label",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Humingi ng tulong sa Molaö."
+  },
+  {
+   "en": "Then carry it straight-backed. A debt paid quietly is also good manners.",
+   "ref": "story.CHOICES.deposit.options.0.after.0.2",
+   "who": "faogoli",
+   "mood": "proud",
+   "max": null,
+   "tr": "Kung gayon, pasanin mo nang nakatuwid ang likod. Ang utang na tahimik na binayaran ay magandang asal din."
+  },
+  {
+   "en": "Gotong royong. Everyone carries a little and nobody's back breaks.",
+   "ref": "story.CHOICES.deposit.options.1.after.0.2",
+   "who": "faogoli",
+   "mood": "proud",
+   "max": null,
+   "tr": "Gotong royong. Bawat isa'y nagpapasan nang kaunti, at walang nababaliang likod."
+  },
+  {
+   "en": "My name goes at the top of the door. And gotong royong has a long memory, cucu. You'll see.",
+   "ref": "story.CHOICES.deposit.options.1.after.1.2",
+   "who": "sari",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Sa itaas ng pinto ang pangalan ko. At mahaba ang alaala ng gotong royong, cucu. Makikita mo."
+  },
+  {
+   "en": "How do I settle Papa's tanda jadi?",
+   "ref": "story.CHOICES.deposit.prompt.2",
+   "who": "me",
+   "mood": "determined",
+   "max": null,
+   "tr": "Paano ko aayusin ang tanda jadi ni Papa?"
+  },
+  {
+   "en": "It's my family's debt, and my front door. The farm will pay it, every rupiah.",
+   "ref": "story.CHOICES.deposit.options.0.line.2",
+   "who": "me",
+   "mood": "determined",
+   "max": null,
+   "tr": "Utang ito ng pamilya ko, at pintuan ko. Babayaran ito ng bukid, hanggang sa huling rupiah."
+  },
+  {
+   "en": "Ama Faogöli, I can't carry this alone. Will Molaö help me?",
+   "ref": "story.CHOICES.deposit.options.1.line.2",
+   "who": "me",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Ama Faogöli, hindi ko po ito kayang pasanin nang mag-isa. Tutulungan po ba ako ng Molaö?"
+  },
+  {
+   "en": "Take Molaö's name back.",
+   "ref": "story.CHOICES.ladunoe.options.0.label",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bawiin ang pangalan ng Molaö."
+  },
+  {
+   "en": "Pass the cord to Pak Budi.",
+   "ref": "story.CHOICES.ladunoe.options.1.label",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Iabot ang lubid kay Pak Budi."
+  },
+  {
+   "en": "Grandpa carried a stone so nobody here carries water uphill. Put a pool on that pipe and the boats carry it. Take our name back.",
+   "ref": "story.CHOICES.ladunoe.options.0.line.2",
+   "who": "me",
+   "mood": "determined",
+   "max": null,
+   "tr": "Nagpasan si Lolo ng bato para walang sinuman dito ang magbuhat ng tubig paakyat. Lagyan ninyo ng pool ang tubong iyan, at ang mga bangka ang magpapasan nito. Bawiin natin ang ating pangalan."
+  },
+  {
+   "en": "Pak Budi has asked me all year. He's never asked you. Here, Pak. Hold it, and ask Molaö.",
+   "ref": "story.CHOICES.ladunoe.options.1.line.2",
+   "who": "me",
+   "mood": "determined",
+   "max": null,
+   "tr": "Buong taon akong tinatanong ni Pak Budi. Kahit minsan, hindi niya kayo tinanong. Heto po, Pak. Hawakan ninyo, at tanungin ninyo ang Molaö."
+  },
+  {
+   "en": "Under the jambu",
+   "ref": "story.BEATS.0.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sa ilalim ng jambu"
+  },
+  {
+   "en": "A low mound under the jambu tree, beside his father's. A plain stone. Someone has swept around it this morning.",
+   "ref": "story.BEATS.0.lines.0.2",
+   "who": "me",
+   "mood": "sad",
+   "max": null,
+   "tr": "Isang mababang puntod sa ilalim ng puno ng jambu, katabi ng sa kanyang ama. Simpleng bato. May nagwalis sa paligid nito kaninang umaga."
+  },
+  {
+   "en": "Assalamualaikum, Grandpa. I don't know the rest of the words. I'm sorry I came so late.",
+   "ref": "story.BEATS.0.lines.1.2",
+   "who": "me",
+   "mood": "crying",
+   "max": null,
+   "tr": "Assalamualaikum, Lolo. Hindi ko po alam ang kasunod na mga salita. Patawad po at ang tagal kong dumating."
+  },
+  {
+   "en": "The jambu dropped a fruit by my foot. He'd have said that was an answer. Or a jambu.",
+   "ref": "story.BEATS.0.lines.2.2",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Naglaglag ang jambu ng bunga sa tabi ng paa ko. Sasabihin niyang sagot iyon. O jambu lang."
+  },
+  {
+   "en": "A card on the step",
+   "ref": "story.BEATS.1.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Isang card sa baitang"
+  },
+  {
+   "en": "Kopi? Pak Budi Santoso, Santoso Coastal. My condolences, truly. Your father said you'd come.",
+   "ref": "story.BEATS.1.lines.0.2",
+   "who": "budi",
+   "mood": "happy",
+   "max": null,
+   "tr": "Kopi? Pak Budi Santoso, Santoso Coastal. Taos-puso ang pakikiramay ko. Sabi ng ama mo, darating ka."
+  },
+  {
+   "en": "The notary is Thursday in Gawalo. Or whenever. Take your week. Grief makes bad contracts, and I prefer good ones.",
+   "ref": "story.BEATS.1.lines.1.2",
+   "who": "budi",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Sa Huwebes ang notaryo sa Gawalo. O kahit kailan. Maglaan ka ng isang linggo. Masasamang kontrata ang gawa ng pighati, at mas gusto ko ang mabubuti."
+  },
+  {
+   "en": "You've met Papa?",
+   "ref": "story.BEATS.1.lines.2.2",
+   "who": "me",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Nakilala n'yo na po si Papa?"
+  },
+  {
+   "en": "Video calls. He's a busy man. So am I. Only one of us is standing on a beach, though.",
+   "ref": "story.BEATS.1.lines.3.2",
+   "who": "budi",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Sa video call. Abalang tao siya. Ako rin. Pero isa lang sa amin ang nakatayo sa beach."
+  },
+  {
+   "en": "He left his card on Grandpa's step. I moved it to the table. I don't know why that mattered.",
+   "ref": "story.BEATS.1.lines.4.2",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Iniwan niya ang card niya sa baitang ni Lolo. Inilipat ko ito sa mesa. Hindi ko alam kung bakit mahalaga iyon."
+  },
+  {
+   "en": "Shared by the hour",
+   "ref": "story.BEATS.2.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hinahati kada oras"
+  },
+  {
+   "en": "In the dry of '98 your grandfather and my husband shared that pipe by the hour. Shouting across the ditch.",
+   "ref": "story.BEATS.2.lines.0.2",
+   "who": "sari",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Noong tagtuyot ng '98, hinati ng lolo mo at ng asawa ko ang tubong iyan kada oras. Nagsisigawan sa magkabila ng kanal."
+  },
+  {
+   "en": "Best friends. Eh, eh, eh. And don't water at noon, the sun drinks it first.",
+   "ref": "story.BEATS.2.lines.1.2",
+   "who": "sari",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Matalik na magkaibigan. Eh, eh, eh. At huwag magdidilig sa tanghali, inuunahan itong inumin ng araw."
+  },
+  {
+   "en": "Sensible. I'm writing that in the margin.",
+   "ref": "story.BEATS.2.lines.2.2",
+   "who": "me",
+   "mood": "happy",
+   "max": null,
+   "tr": "Makatwiran. Isusulat ko iyan sa gilid ng pahina."
+  },
+  {
+   "en": "Papa's front door",
+   "ref": "story.BEATS.3.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang pintuan ni Papa"
+  },
+  {
+   "en": "Pak Budi told you. Yes, I took it. I'm sorry a stranger said it first.",
+   "ref": "story.BEATS.3.lines.0.2",
+   "who": "ahmad",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Sinabi na sa iyo ni Pak Budi. Oo, tinanggap ko. Pasensya na at estranghero pa ang unang nagsabi."
+  },
+  {
+   "en": "Papa, what did you do with the money?",
+   "ref": "story.BEATS.3.lines.1.2",
+   "who": "me",
+   "mood": "determined",
+   "max": null,
+   "tr": "Papa, ano'ng ginawa mo sa pera?"
+  },
+  {
+   "en": "The tanda jadi? It's your flat, nak. The down payment. I wanted you to have one house you never have to leave.",
+   "ref": "story.BEATS.3.lines.2.2",
+   "who": "ahmad",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Ang tanda jadi? Para sa flat mo iyon, nak. Ang down payment. Gusto kong magkaroon ka ng isang bahay na hindi mo kailanman kailangang iwan."
+  },
+  {
+   "en": "So Papa's debt is my front door.",
+   "ref": "story.BEATS.3.lines.3.2",
+   "who": "me",
+   "mood": "shocked",
+   "max": null,
+   "tr": "Kaya ang utang ni Papa ay ang pintuan ko."
+  },
+  {
+   "en": "Don't tell your Nenek. And don't let that farm talk you into anything. It talks. I know.",
+   "ref": "story.BEATS.3.lines.4.2",
+   "who": "ahmad",
+   "mood": "sad",
+   "max": null,
+   "tr": "Huwag mong sabihin sa Nenek mo. At huwag kang magpapadala sa bukid na iyan sa kahit ano. Nagsasalita iyan. Alam ko."
+  },
+  {
+   "en": "A handshake register",
+   "ref": "story.BEATS.4.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Rehistro ng kamayan"
+  },
+  {
+   "en": "Assalamualaikum. You found the spring line in his notebook? Good. Your grandfather and I dug it in 1990. Three weeks.",
+   "ref": "story.BEATS.4.lines.0.2",
+   "who": "zalukhu",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Assalamualaikum. Nakita mo ang linya ng bukal sa kuwaderno niya? Mabuti. Hinukay namin iyan ng lolo mo noong 1990. Tatlong linggo."
+  },
+  {
+   "en": "Molaö dug the top half, Talewu the bottom. Thirty boats fill their drums at the end of it.",
+   "ref": "story.BEATS.4.lines.1.2",
+   "who": "zalukhu",
+   "mood": "proud",
+   "max": null,
+   "tr": "Ang Molaö ang naghukay sa itaas na kalahati, ang Talewu sa ibaba. Tatlumpung bangka ang pumupuno ng kanilang drum sa dulo nito."
+  },
+  {
+   "en": "Pak Budi says nobody registered it.",
+   "ref": "story.BEATS.4.lines.2.2",
+   "who": "me",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Sabi po ni Pak Budi, walang nagparehistro nito."
+  },
+  {
+   "en": "Registered? We shook hands over it in front of the whole harbour. On this coast, that is a register.",
+   "ref": "story.BEATS.4.lines.3.2",
+   "who": "zalukhu",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Nakarehistro? Nagkamayan kami tungkol diyan sa harap ng buong daungan. Sa baybaying ito, iyon ang rehistro."
+  },
+  {
+   "en": "Pegs on the turtle beach",
+   "ref": "story.BEATS.5.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mga tulos sa dalampasigan ng pawikan"
+  },
+  {
+   "en": "Red-and-white pegs along the turtle beach this morning, right over the spring line. Surveyors from Gawalo.",
+   "ref": "story.BEATS.5.lines.0.2",
+   "who": "me",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Mga pula-at-puting tulos sa dalampasigan ng pawikan kaninang umaga, mismong nasa ibabaw ng linya ng bukal. Mga surveyor mula Gawalo."
+  },
+  {
+   "en": "My father taught me to read the swell on that beach. Now a man with a tripod tells me to move my boat.",
+   "ref": "story.BEATS.5.lines.1.2",
+   "who": "dodo",
+   "mood": "determined",
+   "max": null,
+   "tr": "Itinuro sa akin ng tatay ko kung paano basahin ang alon sa dalampasigang iyan. Ngayon, isang lalaking may tripod ang nag-uutos na ilipat ko ang bangka ko."
+  },
+  {
+   "en": "They say the village agreed to a survey. They have a paper with names on it.",
+   "ref": "story.BEATS.5.lines.2.2",
+   "who": "faogoli",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Sabi nila, pumayag ang baryo sa survey. May papel silang may mga pangalan."
+  },
+  {
+   "en": "A sign-in sheet from their meeting. Mine is the first name on it. Leave it with me, child.",
+   "ref": "story.BEATS.5.lines.3.2",
+   "who": "faogoli",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Sign-in sheet mula sa pulong nila. Akin ang unang pangalan doon. Ako na ang bahala riyan, anak."
+  },
+  {
+   "en": "Ama Faogöli didn't look at the beach. He looked at his shoes.",
+   "ref": "story.BEATS.5.lines.4.2",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Hindi tumingin si Ama Faogöli sa dalampasigan. Tumingin siya sa sapatos niya."
+  },
+  {
+   "en": "Nenek comes home",
+   "ref": "story.BEATS.6.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Umuwi si Nenek"
+  },
+  {
+   "en": "Cucu! Turn around. Thinner. I knew it. Pak Halawa wouldn't take my fare, as usual.",
+   "ref": "story.BEATS.6.lines.0.2",
+   "who": "aminah",
+   "mood": "happy",
+   "max": null,
+   "tr": "Cucu! Umikot ka. Pumayat ka. Sabi ko na nga ba. Ayaw na namang tanggapin ni Pak Halawa ang pamasahe ko, gaya ng dati."
+  },
+  {
+   "en": "First time back since that Friday. I couldn't. Every chair in this house is still his.",
+   "ref": "story.BEATS.6.lines.1.2",
+   "who": "aminah",
+   "mood": "sad",
+   "max": null,
+   "tr": "Unang balik ko mula noong Biyernes na iyon. Hindi ko kaya. Kanya pa rin ang bawat upuan sa bahay na ito."
+  },
+  {
+   "en": "Grandpa would've had the kettle on.",
+   "ref": "story.BEATS.6.lines.2.2",
+   "who": "me",
+   "mood": "happy",
+   "max": null,
+   "tr": "Nakasalang na po sana ni Lolo ang takure."
+  },
+  {
+   "en": "Grandpa? Listen to you. Kakek, in this house. Though he'd have liked Grandpa. It sounds like a man with a tractor.",
+   "ref": "story.BEATS.6.lines.3.2",
+   "who": "aminah",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Lolo? Pakinggan mo nga ang sarili mo. Kakek, sa bahay na ito. Pero magugustuhan sana niya ang Lolo. Tunog lalaking may traktora."
+  },
+  {
+   "en": "Ita's pigs on the west field? That's the Zebuas' business and their living. Just keep them out of my kitchen.",
+   "ref": "story.BEATS.6.lines.4.2",
+   "who": "aminah",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Mga baboy ni Ita sa kanlurang bukid? Negosyo at kabuhayan iyan ng mga Zebua. Basta ilayo lang sila sa kusina ko."
+  },
+  {
+   "en": "Ama Faogöli says Molaö never planted his Sowuli because the family never came home. You're here. I'm here.",
+   "ref": "story.BEATS.6.lines.5.2",
+   "who": "aminah",
+   "mood": "determined",
+   "max": null,
+   "tr": "Sabi ni Ama Faogöli, hindi kailanman naitanim ng Molaö ang Sowuli niya dahil hindi umuwi ang pamilya. Nandito ka na. Nandito ako."
+  },
+  {
+   "en": "The neighbours bring the trees. We bring the meal: fish and eggs, and I'll do the löma. We plant first, then manga ita.",
+   "ref": "story.BEATS.6.lines.6.2",
+   "who": "aminah",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Ang mga kapitbahay ang magdadala ng mga puno. Tayo ang bahala sa handa: isda at itlog, at ako na sa löma. Magtatanim muna tayo, saka manga ita."
+  },
+  {
+   "en": "And I'll teach you the words for his grave. Slowly. He was never in a hurry either.",
+   "ref": "story.BEATS.6.lines.7.2",
+   "who": "aminah",
+   "mood": "thinking",
+   "max": null,
+   "tr": "At ituturo ko sa iyo ang mga salita para sa puntod niya. Dahan-dahan. Hindi rin naman siya nagmamadali kahit kailan."
+  },
+  {
+   "en": "Then we plant for him.",
+   "ref": "story.BEATS.6.lines.8.2",
+   "who": "me",
+   "mood": "determined",
+   "max": null,
+   "tr": "Kung gayon, magtatanim po tayo para sa kanya."
+  },
+  {
+   "en": "Sign it, nak",
+   "ref": "story.BEATS.7.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pirmahan mo na, nak"
+  },
+  {
+   "en": "Have you signed? Santoso's office rings me every day. Now a Pak Wiryo rings too. He sounds less friendly.",
+   "ref": "story.BEATS.7.lines.0.2",
+   "who": "ahmad",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Pumirma ka na ba? Araw-araw akong tinatawagan ng opisina ni Santoso. Ngayon, may Pak Wiryo na ring tumatawag. Hindi kasing-bait ang boses niya."
+  },
+  {
+   "en": "Papa, his notebook. He wanted it to run itself so he could go and live with Nenek.",
+   "ref": "story.BEATS.7.lines.1.2",
+   "who": "me",
+   "mood": "determined",
+   "max": null,
+   "tr": "Papa, ang kuwaderno niya. Gusto niyang kusa itong tumakbo para makalipat siya at makasama si Nenek."
+  },
+  {
+   "en": "He wanted a lot of things. He wanted me to stay and dig his pipes. I left at eighteen. You don't have to stay at all.",
+   "ref": "story.BEATS.7.lines.2.2",
+   "who": "ahmad",
+   "mood": "sad",
+   "max": null,
+   "tr": "Marami siyang gusto. Gusto niyang manatili ako at hukayin ang mga tubo niya. Umalis ako sa edad na labingwalo. Hindi mo kailangang manatili kahit sandali."
+  },
+  {
+   "en": "Sign it, nak. I can't come back to that house. Don't make me.",
+   "ref": "story.BEATS.7.lines.3.2",
+   "who": "ahmad",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Pirmahan mo na, nak. Hindi ko kayang bumalik sa bahay na iyon. Huwag mo akong pilitin."
+  },
+  {
+   "en": "He hung up first. He always does.",
+   "ref": "story.BEATS.7.lines.4.2",
+   "who": "me",
+   "mood": "sad",
+   "max": null,
+   "tr": "Siya ang unang nagbaba ng tawag. Lagi naman."
+  },
+  {
+   "en": "A weather report",
+   "ref": "story.BEATS.8.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ulat-panahon"
+  },
+  {
+   "en": "Since you won't sign: my board gives me until the end of the year. After that it's Pak Wiryo.",
+   "ref": "story.BEATS.8.lines.0.2",
+   "who": "budi",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Dahil ayaw ninyong pumirma: hanggang katapusan ng taon lang ang ibinigay sa akin ng board ko. Pagkatapos noon, si Pak Wiryo na."
+  },
+  {
+   "en": "Pak Wiryo doesn't drink kopi with anyone. He buys out heirs in Jakarta. Your father, for instance.",
+   "ref": "story.BEATS.8.lines.1.2",
+   "who": "budi",
+   "mood": "sad",
+   "max": null,
+   "tr": "Hindi umiinom ng kopi si Pak Wiryo kasama ninuman. Binibili niya ang mga tagapagmana sa Jakarta. Ang ama mo, halimbawa."
+  },
+  {
+   "en": "Is that a threat?",
+   "ref": "story.BEATS.8.lines.2.2",
+   "who": "me",
+   "mood": "determined",
+   "max": null,
+   "tr": "Pagbabanta po ba iyan?"
+  },
+  {
+   "en": "It's a weather report. I'm sorry. I've stopped carrying envelopes, if that helps.",
+   "ref": "story.BEATS.8.lines.3.2",
+   "who": "budi",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Ulat-panahon iyan. Pasensya na. Tumigil na akong magdala ng sobre, kung makakatulong iyon."
+  },
+  {
+   "en": "Envelopes. Here? To whom?",
+   "ref": "story.BEATS.8.lines.4.2",
+   "who": "me",
+   "mood": "determined",
+   "max": null,
+   "tr": "Sobre? Dito po? Para kanino?"
+  },
+  {
+   "en": "Nobody here took one. Ama Faogöli handed it back with a mango in it. That was when I stopped.",
+   "ref": "story.BEATS.8.lines.5.2",
+   "who": "budi",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Walang tumanggap dito kahit isa. Ibinalik ni Ama Faogöli, may mangga na sa loob. Doon ako tumigil."
+  },
+  {
+   "en": "The kentongan",
+   "ref": "story.BEATS.9.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang kentongan"
+  },
+  {
+   "en": "Midnight. The spring pump just died and the tanks are falling. I can't lift the housing alone.",
+   "ref": "story.BEATS.9.lines.0.2",
+   "who": "me",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Hatinggabi. Kamamatay lang ng bomba sa bukal at bumababa na ang mga tangke. Hindi ko kayang iangat ang housing nang mag-isa."
+  },
+  {
+   "en": "The kentongan. Grandpa never once rang it for himself. I'm ringing it.",
+   "ref": "story.BEATS.9.lines.1.2",
+   "who": "me",
+   "mood": "determined",
+   "max": null,
+   "tr": "Ang kentongan. Kahit minsan, hindi ito pinatunog ni Lolo para sa sarili niya. Ako ang magpapatunog."
+  },
+  {
+   "en": "The board's notice",
+   "ref": "story.BEATS.10.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang abiso ng board"
+  },
+  {
+   "en": "I was dreading this. My board's notice: the pipe off company land within a season. The letter stands until the deposit's back.",
+   "ref": "story.BEATS.10.lines.0.2",
+   "who": "budi",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Kinakatakutan ko ito. Abiso ng board ko: alisin ang tubo sa lupa ng kompanya sa loob ng isang panahon. Nananatili ang liham hangga't hindi naibabalik ang deposito."
+  },
+  {
+   "en": "After last night? You carried a generator through our mud.",
+   "ref": "story.BEATS.10.lines.1.2",
+   "who": "me",
+   "mood": "determined",
+   "max": null,
+   "tr": "Pagkatapos ng nangyari kagabi? Nagbuhat kayo ng generator sa putik namin."
+  },
+  {
+   "en": "I did. The board didn't. I got them to agree to one thing: Molaö decides first. Ama Faogöli calls it a Ladunö.",
+   "ref": "story.BEATS.10.lines.2.2",
+   "who": "budi",
+   "mood": "sad",
+   "max": null,
+   "tr": "Oo. Ang board, hindi. Isang bagay ang napapayag ko sa kanila: ang Molaö muna ang magpapasya. Ladunö ang tawag dito ni Ama Faogöli."
+  },
+  {
+   "en": "Then Molaö will decide. Not yet. First settle your father's paper, child, and go and see your Nenek.",
+   "ref": "story.BEATS.10.lines.3.2",
+   "who": "faogoli",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Kung gayon, magpapasya ang Molaö. Hindi pa ngayon. Ayusin mo muna ang papel ng ama mo, anak, at dalawin mo ang Nenek mo."
+  },
+  {
+   "en": "Papa's tanda jadi",
+   "ref": "story.BEATS.11.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang tanda jadi ni Papa"
+  },
+  {
+   "en": "The letter of intent stands until the tanda jadi comes back, every rupiah. Then it's torn, and your father is free of us.",
+   "ref": "story.BEATS.11.lines.0.2",
+   "who": "budi",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Nananatili ang letter of intent hangga't hindi naibabalik ang tanda jadi, hanggang sa huling rupiah. Saka ito pupunitin, at malaya na sa amin ang ama mo."
+  },
+  {
+   "en": "Papa's debt. My front door. Grandpa's farm. All one problem now.",
+   "ref": "story.BEATS.11.lines.1.2",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Utang ni Papa. Pintuan ko. Bukid ni Lolo. Iisang problema na lang ngayon."
+  },
+  {
+   "en": "Or Molaö's problem, if you ask it. Here, asking isn't weakness. It's how the pipe got dug.",
+   "ref": "story.BEATS.11.lines.2.2",
+   "who": "faogoli",
+   "mood": "thinking",
+   "max": null,
+   "tr": "O problema ng Molaö, kung hihingi ka rito. Dito, hindi kahinaan ang paghingi. Ganyan nahukay ang tubo."
+  },
+  {
+   "en": "Ask me properly",
+   "ref": "story.BEATS.12.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tanungin mo ako nang maayos"
+  },
+  {
+   "en": "Sit. Eat something green. Fitri, look: the grandchild came on Pak Halawa's bus, like he used to.",
+   "ref": "story.BEATS.12.lines.0.2",
+   "who": "aminah",
+   "mood": "happy",
+   "max": null,
+   "tr": "Upo. Kumain ka ng gulay. Fitri, tingnan mo: sumakay ang apo sa bus ni Pak Halawa, gaya ng lolo niya noon."
+  },
+  {
+   "en": "I found the paper in the pump lid, Nenek. His hands. You told me to ask you properly. So I'm asking.",
+   "ref": "story.BEATS.12.lines.1.2",
+   "who": "me",
+   "mood": "sad",
+   "max": null,
+   "tr": "Nakita ko po ang papel sa takip ng bomba, Nenek. Ang mga kamay niya. Sabi n'yo, tanungin ko kayo nang maayos. Kaya nagtatanong na po ako."
+  },
+  {
+   "en": "His tea cup rattled on the saucer every Monday for six years. I was waiting for him to say it. He was waiting to finish.",
+   "ref": "story.BEATS.12.lines.2.2",
+   "who": "aminah",
+   "mood": "sad",
+   "max": null,
+   "tr": "Kumakalansing ang tasa niya ng tsaa sa platito tuwing Lunes sa loob ng anim na taon. Hinihintay kong sabihin niya. Hinihintay naman niyang matapos."
+  },
+  {
+   "en": "He rang you Sundays at seven because your shift ended at six. Even your voicemail voice made his week.",
+   "ref": "story.BEATS.12.lines.3.2",
+   "who": "aminah",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Tinatawagan ka niya tuwing Linggo nang alas-siyete dahil alas-sais natatapos ang shift mo. Kahit ang boses mo sa voicemail, buo na ang linggo niya."
+  },
+  {
+   "en": "I never picked up. Not once in years.",
+   "ref": "story.BEATS.12.lines.4.2",
+   "who": "me",
+   "mood": "sad",
+   "max": null,
+   "tr": "Hindi ko po kailanman sinagot. Kahit minsan, sa loob ng ilang taon."
+  },
+  {
+   "en": "Who hid the notebook that Friday, and asked Sari to water for fourteen months? I wasn't letting a notary find it first.",
+   "ref": "story.BEATS.12.lines.5.2",
+   "who": "aminah",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Sino ang nagtago ng kuwaderno noong Biyernes na iyon, at nakiusap kay Sari na magdilig nang labing-apat na buwan? Hindi ko hahayaang notaryo ang unang makakita nito."
+  },
+  {
+   "en": "Nenek, I don't know what I'll say at the Ladunö.",
+   "ref": "story.BEATS.12.lines.6.2",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Nenek, hindi ko po alam kung ano ang sasabihin ko sa Ladunö."
+  },
+  {
+   "en": "Sit where I can see you. That's all. And eat your greens first.",
+   "ref": "story.BEATS.12.lines.7.2",
+   "who": "aminah",
+   "mood": "determined",
+   "max": null,
+   "tr": "Umupo ka kung saan kita nakikita. Iyon lang. At kainin mo muna ang gulay mo."
+  },
+  {
+   "en": "Everyone on the mat",
+   "ref": "story.BEATS.13.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lahat sa banig"
+  },
+  {
+   "en": "Alioke! The kentongan doesn't sound for nothing. Ladunö tonight at the Balai Desa. Everyone on the mat.",
+   "ref": "story.BEATS.13.lines.0.2",
+   "who": "faogoli",
+   "mood": "determined",
+   "max": null,
+   "tr": "Alioke! Hindi tumutunog ang kentongan nang walang dahilan. Ladunö mamayang gabi sa Balai Desa. Lahat sa banig."
+  },
+  {
+   "en": "Pak Imam and I will sit together. Forty years: his generator at our Natal, my ladder on his roof before Ramadan.",
+   "ref": "story.BEATS.13.lines.1.2",
+   "who": "lase",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Magkatabi kaming uupo ni Pak Imam. Apatnapung taon: ang generator niya sa aming Natal, ang hagdan ko sa bubong niya bago mag-Ramadan."
+  },
+  {
+   "en": "And forty years of arguing about football. Bring a cushion. Ama Faogöli talks long.",
+   "ref": "story.BEATS.13.lines.2.2",
+   "who": "zalukhu",
+   "mood": "happy",
+   "max": null,
+   "tr": "At apatnapung taon ng pagtatalo tungkol sa football. Magdala kayo ng unan. Mahabang magsalita si Ama Faogöli."
+  },
+  {
+   "en": "Pak Wiryo buys heirs, not villages. Deposit back and knot tied, there's nothing left for him to buy. I'll sit at the back.",
+   "ref": "story.BEATS.13.lines.3.2",
+   "who": "budi",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Mga tagapagmana ang binibili ni Pak Wiryo, hindi mga baryo. Kapag naibalik ang deposito at naitali ang buhol, wala na siyang mabibili. Sa likod ako uupo."
+  },
+  {
+   "en": "After the Ladunö",
+   "ref": "story.BEATS.14.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pagkatapos ng Ladunö"
+  },
+  {
+   "en": "Kopi? Last one. The desa is buying the beach, the kepala desa has the forms, and I have a bus ticket to Toyawa.",
+   "ref": "story.BEATS.14.lines.0.2",
+   "who": "budi",
+   "mood": "happy",
+   "max": null,
+   "tr": "Kopi? Huling isa na. Bibilhin ng desa ang beach, nasa kepala desa na ang mga form, at may tiket na ako ng bus papuntang Toyawa."
+  },
+  {
+   "en": "My mother still plants by the old calendar. She's seventy-six. I've sent money for twenty years instead of my feet.",
+   "ref": "story.BEATS.14.lines.1.2",
+   "who": "budi",
+   "mood": "sad",
+   "max": null,
+   "tr": "Nagtatanim pa rin ang nanay ko ayon sa lumang kalendaryo. Pitumpu't anim na siya. Dalawampung taon akong nagpadala ng pera sa halip na ng sarili kong mga paa."
+  },
+  {
+   "en": "Go and get mud on your shoes, Pak Budi.",
+   "ref": "story.BEATS.14.lines.2.2",
+   "who": "me",
+   "mood": "happy",
+   "max": null,
+   "tr": "Sige na po, magpaputik kayo ng sapatos, Pak Budi."
+  },
+  {
+   "en": "Bu Sari says I hold a seedling like a pen. My mother will say worse. Salam to the turtles.",
+   "ref": "story.BEATS.14.lines.3.2",
+   "who": "budi",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Sabi ni Bu Sari, humahawak daw ako ng punla na parang ballpen. Mas malala pa ang sasabihin ng nanay ko. Salam sa mga pawikan."
+  },
+  {
+   "en": "Bos! Borrowed boots. Ama Dodo's. Two sizes too big and they smell of fish. I've never been happier.",
+   "ref": "story.BEATS.14.lines.4.2",
+   "who": "budi",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Bos! Hiram na bota. Kay Ama Dodo. Dalawang size ang laki at amoy-isda. Ngayon lang ako naging ganito kasaya."
+  },
+  {
+   "en": "Six rooms, Molaö's cooks, and my brother's lawyers on the phone. I told Teguh it's a pilot. Pilots don't have boards.",
+   "ref": "story.BEATS.14.lines.5.2",
+   "who": "budi",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Anim na kuwarto, mga kusinero ng Molaö, at mga abogado ng kapatid ko sa telepono. Sinabi ko kay Teguh na pilot ito. Walang board ang pilot."
+  },
+  {
+   "en": "He asked me what to charge. I said less than Koh Hendra. Koh Hendra heard and put free kopi on his counter. It's war.",
+   "ref": "story.BEATS.14.lines.6.2",
+   "who": "mawar",
+   "mood": "happy",
+   "max": null,
+   "tr": "Tinanong niya ako kung magkano ang singil. Sabi ko, mas mura kaysa kay Koh Hendra. Narinig ni Koh Hendra, at naglagay ng libreng kopi sa counter niya. Giyera na ito."
+  },
+  {
+   "en": "Red torches on my beach at night, or none. The turtles don't read your website, Pak Budi.",
+   "ref": "story.BEATS.14.lines.7.2",
+   "who": "dodo",
+   "mood": "determined",
+   "max": null,
+   "tr": "Pulang flashlight sa dalampasigan ko sa gabi, o wala. Hindi binabasa ng mga pawikan ang website ninyo, Pak Budi."
+  },
+  {
+   "en": "Three favours",
+   "ref": "story.BEATS.15.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tatlong pabor"
+  },
+  {
+   "en": "Gotong royong has no paper, cucu, but it has a memory. Mine wants six eggs for my grandson's school sale.",
+   "ref": "story.BEATS.15.lines.0.2",
+   "who": "sari",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Walang papel ang gotong royong, cucu, pero may alaala. Ang sa akin, anim na itlog para sa school sale ng apo ko."
+  },
+  {
+   "en": "Mine wants a pipe kit. The water line to my hive stand has been dripping since Lebaran.",
+   "ref": "story.BEATS.15.lines.1.2",
+   "who": "darto",
+   "mood": "happy",
+   "max": null,
+   "tr": "Ang sa akin, pipe kit. Tumutulo na ang linya ng tubig papunta sa patungan ng bahay-pukyutan ko mula pa noong Lebaran."
+  },
+  {
+   "en": "And mine wants six mangoes from his big tree for my stall. Asking, not taking. That's the difference.",
+   "ref": "story.BEATS.15.lines.2.2",
+   "who": "mawar",
+   "mood": "laugh",
+   "max": null,
+   "tr": "At ang sa akin, anim na mangga mula sa malaking puno niya para sa puwesto ko. Humihingi, hindi kumukuha. Iyan ang pagkakaiba."
+  },
+  {
+   "en": "Three favours. The cheapest loan I'll ever take.",
+   "ref": "story.BEATS.15.lines.3.2",
+   "who": "me",
+   "mood": "happy",
+   "max": null,
+   "tr": "Tatlong pabor. Ang pinakamurang utang na kukunin ko kailanman."
+  },
+  {
+   "en": "Ahmad, 1993",
+   "ref": "story.BEATS.16.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ahmad, 1993"
+  },
+  {
+   "en": "Grandpa's desk drawer finally unstuck. Inside: a little woven pandan pouch, soil and one seed. A paper tag: 'Ahmad, 1993.'",
+   "ref": "story.BEATS.16.lines.0.2",
+   "who": "me",
+   "mood": "shocked",
+   "max": null,
+   "tr": "Sa wakas, nabuksan din ang naiipit na drawer ng mesa ni Lolo. Sa loob: maliit na supot na habing pandan, lupa at isang buto. Isang papel na tag: 'Ahmad, 1993.'"
+  },
+  {
+   "en": "His Kawöla. Your Nenek made it the night your father left for Medan. He wouldn't take it. He left it on the step.",
+   "ref": "story.BEATS.16.lines.1.2",
+   "who": "faogoli",
+   "mood": "sad",
+   "max": null,
+   "tr": "Ang Kawöla niya. Ginawa iyan ng Nenek mo noong gabing umalis ang ama mo papuntang Medan. Ayaw niya itong tanggapin. Iniwan niya sa baitang."
+  },
+  {
+   "en": "We keep the pouch until we come home, then plant the seed. Ama Ahmad kept this one for him instead. Thirty-three years.",
+   "ref": "story.BEATS.16.lines.2.2",
+   "who": "faogoli",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Iniingatan natin ang supot hanggang tayo'y umuwi, saka itinatanim ang buto. Si Ama Ahmad na lang ang nagtago nito para sa kanya. Tatlumpu't tatlong taon."
+  },
+  {
+   "en": "Papa builds water mains in Jakarta. Grandpa built a water line here. They never once talked about pipes.",
+   "ref": "story.BEATS.16.lines.3.2",
+   "who": "me",
+   "mood": "sad",
+   "max": null,
+   "tr": "Gumagawa si Papa ng mga water main sa Jakarta. Gumawa si Lolo ng linya ng tubig dito. Kahit minsan, hindi sila nag-usap tungkol sa mga tubo."
+  },
+  {
+   "en": "Bring it, then",
+   "ref": "story.BEATS.17.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kung gayon, dalhin mo"
+  },
+  {
+   "en": "Papa. I found something in his desk. A pouch with your name on it. 1993.",
+   "ref": "story.BEATS.17.lines.0.2",
+   "who": "me",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Papa. May nakita ako sa mesa niya. Isang supot na may pangalan mo. 1993."
+  },
+  {
+   "en": "He kept it? I told him that seed was for people who come back. I told him I wouldn't.",
+   "ref": "story.BEATS.17.lines.1.2",
+   "who": "ahmad",
+   "mood": "sad",
+   "max": null,
+   "tr": "Itinago niya? Sinabi ko sa kanyang para sa mga bumabalik ang butong iyon. Sinabi kong hindi ako babalik."
+  },
+  {
+   "en": "He kept it thirty-three years. I'm bringing it to you.",
+   "ref": "story.BEATS.17.lines.2.2",
+   "who": "me",
+   "mood": "determined",
+   "max": null,
+   "tr": "Tatlumpu't tatlong taon niyang itinago. Dadalhin ko sa iyo."
+  },
+  {
+   "en": "Bring it, then. I'm not promising anything, nak.",
+   "ref": "story.BEATS.17.lines.3.2",
+   "who": "ahmad",
+   "mood": "sad",
+   "max": null,
+   "tr": "Kung gayon, dalhin mo. Wala akong ipinapangako, nak."
+  },
+  {
+   "en": "A stone for the Löwatö",
+   "ref": "story.BEATS.18.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Isang bato para sa Löwatö"
+  },
+  {
+   "en": "A returnee may carry one stone on a feast day, from Sungai Maö to the square. Then your promise, out loud. Short. Molaö is listening.",
+   "ref": "story.BEATS.18.lines.0.2",
+   "who": "faogoli",
+   "mood": "proud",
+   "max": null,
+   "tr": "Maaaring magpasan ng isang bato ang umuuwi sa araw ng pista, mula Sungai Maö hanggang plaza. Saka ang pangako mo, nang malakas. Maikli. Nakikinig ang Molaö."
+  },
+  {
+   "en": "I'll come home for every harvest, and I'll answer every photo Yuni sends.",
+   "ref": "story.BEATS.18.lines.1.2",
+   "who": "me",
+   "mood": "determined",
+   "max": null,
+   "tr": "Uuwi po ako tuwing anihan, at sasagutin ko ang bawat litratong ipapadala ni Yuni."
+  },
+  {
+   "en": "And who will remind you?",
+   "ref": "story.BEATS.18.lines.2.2",
+   "who": "faogoli",
+   "mood": "thinking",
+   "max": null,
+   "tr": "At sino ang magpapaalala sa iyo?",
+   "also": [
+    "cuts_village.CUTS.fest_kites.title",
+    "cuts_village.CUTS.fest_kites.script.23.3"
+   ]
+  },
+  {
+   "en": "I will. Every Monday. With diagnoses.",
+   "ref": "story.BEATS.18.lines.3.2",
+   "who": "yuni",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Ako. Tuwing Lunes. May kasamang diagnosis."
+  },
+  {
+   "en": "In Tanjung Faya we'd have leapt off it into the sea. You northerners carry things like it's a sport.",
+   "ref": "story.BEATS.18.lines.4.2",
+   "who": "ernita",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Sa Tanjung Faya, tumalon na sana kami mula riyan pababa sa dagat. Kayong mga taga-hilaga, nagpapasan na parang sport."
+  },
+  {
+   "en": "My stone sits on his. Not on Sowaya's. Nobody stands on hers.",
+   "ref": "story.BEATS.18.lines.5.2",
+   "who": "me",
+   "mood": "proud",
+   "max": null,
+   "tr": "Nakapatong ang bato ko sa bato niya. Hindi sa kay Sowaya. Walang pumapatong sa bato niya."
+  },
+  {
+   "en": "Clutch, then gas",
+   "ref": "story.BEATS.19.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Clutch, saka gas"
+  },
+  {
+   "en": "Clutch, then gas. Not both. Si Biru has forgiven worse, but your car is young and judgmental.",
+   "ref": "story.BEATS.19.lines.0.2",
+   "who": "halawa",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Clutch, saka gas. Hindi sabay. Mas malala pa ang napatawad ni Si Biru, pero bata pa ang kotse mo at mapanghusga."
+  },
+  {
+   "en": "The pothole past Oyalu is called Pak Gubernur. He's been promised a repair for nine years. Go round him.",
+   "ref": "story.BEATS.19.lines.1.2",
+   "who": "halawa",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Ang lubak lampas sa Oyalu ay tinatawag na Pak Gubernur. Siyam na taon na siyang pinapangakuang aayusin. Iikutan mo siya."
+  },
+  {
+   "en": "Thirty-four kilometres to Gawalo. I can do this.",
+   "ref": "story.BEATS.19.lines.2.2",
+   "who": "me",
+   "mood": "wipe_sweat",
+   "max": null,
+   "tr": "Tatlumpu't apat na kilometro papuntang Gawalo. Kaya ko ito."
+  },
+  {
+   "en": "Toyawa, one of one",
+   "ref": "story.BEATS.20.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Toyawa, isa sa isa"
+  },
+  {
+   "en": "Toyawa, terminal one of one. Si Biru is outside. Ina Natal says you're thinner. She hasn't seen you yet.",
+   "ref": "story.BEATS.20.lines.0.2",
+   "who": "halawa",
+   "mood": "happy",
+   "max": null,
+   "tr": "Toyawa, terminal isa sa isa. Nasa labas si Si Biru. Sabi ni Ina Natal, pumayat ka. Hindi ka pa niya nakikita."
+  },
+  {
+   "en": "Hadia duria, Pak? I brought the photos Yuni sent me, so you can see your own farm.",
+   "ref": "story.BEATS.20.lines.1.2",
+   "who": "me",
+   "mood": "happy",
+   "max": null,
+   "tr": "Hadia duria, Pak? Dinala ko po ang mga litratong ipinadala sa akin ni Yuni, para makita n'yo ang sarili ninyong bukid."
+  },
+  {
+   "en": "On the step, like I promised him. Molombase, cucu. Today the farm works and we sit.",
+   "ref": "story.BEATS.20.lines.2.2",
+   "who": "aminah",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Sa baitang, gaya ng ipinangako ko sa kanya. Molombase, cucu. Ngayon, ang bukid ang nagtatrabaho at tayo'y nakaupo."
+  },
+  {
+   "en": "Thirty-three years",
+   "ref": "story.BEATS.21.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tatlumpu't tatlong taon"
+  },
+  {
+   "en": "Thirty-three years in a drawer. It won't grow. I'm a civil engineer, I know a dead seed.",
+   "ref": "story.BEATS.21.lines.0.2",
+   "who": "ahmad",
+   "mood": "sad",
+   "max": null,
+   "tr": "Tatlumpu't tatlong taon sa drawer. Hindi na iyan tutubo. Civil engineer ako, kilala ko ang patay na buto."
+  },
+  {
+   "en": "Plant it anyway. Then plant a live one beside it. That's what the Sowuli rows are for.",
+   "ref": "story.BEATS.21.lines.1.2",
+   "who": "faogoli",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Itanim mo pa rin. Saka magtanim ka ng buhay na buto sa tabi nito. Iyan ang silbi ng mga hanay ng Sowuli."
+  },
+  {
+   "en": "He used to say I only built other people's water. I'll take a mango from his tree. That one's ours.",
+   "ref": "story.BEATS.21.lines.2.2",
+   "who": "ahmad",
+   "mood": "crying",
+   "max": null,
+   "tr": "Sabi niya noon, tubig lang ng ibang tao ang naitatayo ko. Kukuha ako ng mangga mula sa puno niya. Atin ang isang iyan."
+  },
+  {
+   "en": "News of Pak Budi",
+   "ref": "story.BEATS.22.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Balita tungkol kay Pak Budi"
+  },
+  {
+   "en": "A parcel from Klaten: salak, and a photo of Pak Budi's mother pointing at his crooked rows. He's laughing.",
+   "ref": "story.BEATS.22.lines.0.2",
+   "who": "me",
+   "mood": "happy",
+   "max": null,
+   "tr": "Isang pakete mula Klaten: salak, at litrato ng nanay ni Pak Budi na itinuturo ang mga baluktot niyang hanay. Tumatawa siya."
+  },
+  {
+   "en": "On the back of the photo: 'Resting. Finally. Tell the farmer.'",
+   "ref": "story.BEATS.22.lines.1.2",
+   "who": "me",
+   "mood": "happy",
+   "max": null,
+   "tr": "Sa likod ng litrato: 'Nagpapahinga. Sa wakas. Sabihin sa magsasaka.'"
+  },
+  {
+   "en": "First guests, Bos. Rozi gave them the PLC tour. They asked if the robot is single.",
+   "ref": "story.BEATS.22.lines.2.2",
+   "who": "budi",
+   "mood": "proud",
+   "max": null,
+   "tr": "Unang mga bisita, Bos. Si Rozi ang nagbigay ng PLC tour. Tinanong nila kung single ang robot."
+  },
+  {
+   "en": "Red torches only, and they whisper. The turtles came anyway. Fine. The rooms can stay.",
+   "ref": "story.BEATS.22.lines.3.2",
+   "who": "dodo",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Pulang flashlight lang, at pabulong silang mag-usap. Dumating pa rin ang mga pawikan. Sige na nga. Puwede nang manatili ang mga kuwarto."
+  },
+  {
+   "en": "One lamp for you",
+   "ref": "story.BEATS.23.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Isang ilawan para sa iyo"
+  },
+  {
+   "en": "Malam Sinaru. One lamp for each of ours who's away, facing the sea. This one's yours.",
+   "ref": "story.BEATS.23.lines.0.2",
+   "who": "aminah",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Malam Sinaru. Isang ilawan para sa bawat isa sa atin na nasa malayo, nakaharap sa dagat. Iyo ang isang ito."
+  },
+  {
+   "en": "He lit one for me every year, from this porch. I couldn't see it from Gawalo. I knew which window.",
+   "ref": "story.BEATS.23.lines.1.2",
+   "who": "aminah",
+   "mood": "happy",
+   "max": null,
+   "tr": "Nagsisindi siya ng isa para sa akin taon-taon, mula sa balkonaheng ito. Hindi ko iyon matanaw mula Gawalo. Alam ko kung aling bintana."
+  },
+  {
+   "en": "The Sowahau",
+   "ref": "story.BEATS.24.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang Sowahau",
+   "also": [
+    "story.SECOND_NOTEBOOK.3.title"
+   ]
+  },
+  {
+   "en": "One pot for everyone: fish, chicken, löma, gowi nifufu. Pak Zebua says he'll bring his pork on Sunday, to his own table.",
+   "ref": "story.BEATS.24.lines.0.2",
+   "who": "aminah",
+   "mood": "proud",
+   "max": null,
+   "tr": "Iisang kaldero para sa lahat: isda, manok, löma, gowi nifufu. Sabi ni Pak Zebua, dadalhin niya ang baboy niya sa Linggo, sa sarili niyang mesa."
+  },
+  {
+   "en": "Alidar's grandchild came to sell the land, now look at the mud on that Jakarta hand!",
+   "ref": "story.BEATS.24.lines.1.2",
+   "who": "mawar",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Dumating ang apo ni Alidar para lupa'y ibenta, ngayon, tingnan ang putik sa kamay ng taga-Jakarta!"
+  },
+  {
+   "en": "Olayo! Your board goes beside his. The year his pump ran, and the year you came home.",
+   "ref": "story.BEATS.24.lines.2.2",
+   "who": "faogoli",
+   "mood": "proud",
+   "max": null,
+   "tr": "Olayo! Katabi ng tabla niya ang tabla mo. Ang taon na tumakbo ang bomba niya, at ang taon na umuwi ka."
+  },
+  {
+   "en": "The tin goes back",
+   "ref": "story.NENEK_VISITS.0.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ibinabalik ang lata"
+  },
+  {
+   "en": "Cucu! Turn around. Thinner. I knew it. Sit, Fitri's made rendang and I've made too much of everything else.",
+   "ref": "story.NENEK_VISITS.0.scene.0.2",
+   "who": "aminah",
+   "mood": "happy",
+   "max": null,
+   "tr": "Cucu! Umikot ka. Pumayat ka. Sabi ko na nga ba. Upo, nagluto si Fitri ng rendang, at sobra-sobra ang niluto ko sa lahat ng iba pa."
+  },
+  {
+   "en": "Mangoes in the tin. Six years he sent them back on Pak Halawa's bus. Now you. Eat something green.",
+   "ref": "story.NENEK_VISITS.0.scene.1.2",
+   "who": "aminah",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Mangga sa lata. Anim na taon niyang ipinadala ang mga iyan pabalik sa bus ni Pak Halawa. Ngayon, ikaw. Kumain ka ng gulay."
+  },
+  {
+   "en": "She held one mango a long time before she put it in the bowl.",
+   "ref": "story.NENEK_VISITS.0.scene.2.2",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Matagal niyang hinawakan ang isang mangga bago niya inilagay sa mangkok."
+  },
+  {
+   "en": "I'm not coming to the farm yet. Don't ask. Every chair in that house is still his.",
+   "ref": "story.NENEK_VISITS.0.scene.3.2",
+   "who": "aminah",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Hindi pa ako pupunta sa bukid. Huwag mo nang itanong. Kanya pa rin ang bawat upuan sa bahay na iyon."
+  },
+  {
+   "en": "Next time, bring Sari's eggs and your own news. Not Yuni's. Yuni's news is all relays.",
+   "ref": "story.NENEK_VISITS.0.scene.4.2",
+   "who": "aminah",
+   "mood": "determined",
+   "max": null,
+   "tr": "Sa susunod, dalhin mo ang mga itlog ni Sari at ang sarili mong balita. Hindi kay Yuni. Puro relay ang balita ni Yuni."
+  },
+  {
+   "en": "The diesel",
+   "ref": "story.NENEK_VISITS.1.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang diesel"
+  },
+  {
+   "en": "Your father phoned. He used his 'busy' voice. So I know Pak Budi has told you something.",
+   "ref": "story.NENEK_VISITS.1.scene.0.2",
+   "who": "aminah",
+   "mood": "sad",
+   "max": null,
+   "tr": "Tumawag ang ama mo. Ginamit niya ang boses niyang 'abala ako'. Kaya alam kong may sinabi na sa iyo si Pak Budi."
+  },
+  {
+   "en": "Papa asked me not to tell you.",
+   "ref": "story.NENEK_VISITS.1.scene.1.2",
+   "who": "me",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Pinakiusapan po ako ni Papa na huwag sabihin sa inyo."
+  },
+  {
+   "en": "Then don't. I'll know anyway. I always knew with your grandfather. A wife learns the weather in a man's face.",
+   "ref": "story.NENEK_VISITS.1.scene.2.2",
+   "who": "aminah",
+   "mood": "laugh",
+   "max": null,
+   "tr": "E di huwag. Malalaman ko rin. Lagi kong alam pagdating sa lolo mo. Natututunan ng asawang babae ang panahon sa mukha ng lalaki."
+  },
+  {
+   "en": "Fifty-one years he smelled of diesel. Now I can't pass a petrol station in Gawalo without stopping the car.",
+   "ref": "story.NENEK_VISITS.1.scene.3.2",
+   "who": "aminah",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Limampu't isang taon siyang amoy-diesel. Ngayon, hindi ako makadaan sa gasolinahan sa Gawalo nang hindi itinitigil ang kotse."
+  },
+  {
+   "en": "Plant the new land quickly, cucu. A growing field is hard to sell. Your grandfather would have planted the notary.",
+   "ref": "story.NENEK_VISITS.1.scene.4.2",
+   "who": "aminah",
+   "mood": "determined",
+   "max": null,
+   "tr": "Taniman mo agad ang bagong lupa, cucu. Mahirap ibenta ang bukid na may tumutubo. Itatanim sana ng lolo mo pati ang notaryo."
+  },
+  {
+   "en": "The tea cup",
+   "ref": "story.NENEK_VISITS.2.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang tasa ng tsaa"
+  },
+  {
+   "en": "Same cup. Same saucer. I don't let Fitri wash this one. It rattled every Monday for six years.",
+   "ref": "story.NENEK_VISITS.2.scene.0.2",
+   "who": "aminah",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Parehong tasa. Parehong platito. Hindi ko ito pinapahugasan kay Fitri. Kumalansing ito tuwing Lunes sa loob ng anim na taon."
+  },
+  {
+   "en": "Nenek, did he ever say it? About his hands?",
+   "ref": "story.NENEK_VISITS.2.scene.1.2",
+   "who": "me",
+   "mood": "sad",
+   "max": null,
+   "tr": "Nenek, sinabi po ba niya kahit minsan? Tungkol sa mga kamay niya?"
+  },
+  {
+   "en": "No. He said 'the coffee'. I said 'you drink tea'. Then we'd both look at the cup.",
+   "ref": "story.NENEK_VISITS.2.scene.2.2",
+   "who": "aminah",
+   "mood": "sad",
+   "max": null,
+   "tr": "Hindi. 'Ang kape,' sabi niya. 'Tsaa ang iniinom mo,' sabi ko. Tapos pareho kaming titingin sa tasa."
+  },
+  {
+   "en": "We were married fifty-one years. The cup said more than both of us.",
+   "ref": "story.NENEK_VISITS.2.scene.3.2",
+   "who": "aminah",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Limampu't isang taon kaming kasal. Mas marami pang nasabi ang tasa kaysa sa aming dalawa."
+  },
+  {
+   "en": "Take it to the farm. Use it. Let it rattle for good reasons. Your grandfather would have used it to calibrate a sensor.",
+   "ref": "story.NENEK_VISITS.2.scene.4.2",
+   "who": "aminah",
+   "mood": "proud",
+   "max": null,
+   "tr": "Dalhin mo sa bukid. Gamitin mo. Hayaan mong kumalansing ito sa mabubuting dahilan. Gagamitin sana ito ng lolo mo para mag-calibrate ng sensor."
+  },
+  {
+   "en": "Come home to rest",
+   "ref": "story.NENEK_VISITS.3.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Umuwi para magpahinga"
+  },
+  {
+   "en": "Nobody's watering. Nobody's picking. Yuni sent me the photos. And look at it.",
+   "ref": "story.NENEK_VISITS.3.scene.0.2",
+   "who": "aminah",
+   "mood": "happy",
+   "max": null,
+   "tr": "Walang nagdidilig. Walang namimitas. Ipinadala sa akin ni Yuni ang mga litrato. At tingnan mo."
+  },
+  {
+   "en": "He wrote 'so the family can come home to rest'. I asked him to. I was tired, cucu. So was he. Too long.",
+   "ref": "story.NENEK_VISITS.3.scene.1.2",
+   "who": "aminah",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Isinulat niya: 'para makauwi ang pamilya at makapagpahinga'. Ako ang humiling noon. Pagod na ako, cucu. Siya rin. Masyadong matagal."
+  },
+  {
+   "en": "Next holiday, the step's yours, Nenek. Pak Halawa's already promised not to take your fare.",
+   "ref": "story.NENEK_VISITS.3.scene.2.2",
+   "who": "me",
+   "mood": "happy",
+   "max": null,
+   "tr": "Sa susunod na holiday, sa inyo na po ang baitang, Nenek. Nangako na si Pak Halawa na hindi niya kukunin ang pamasahe ninyo."
+  },
+  {
+   "en": "He's promised that since 1999. Bring me a cushion. His chairs were terrible.",
+   "ref": "story.NENEK_VISITS.3.scene.3.2",
+   "who": "aminah",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Ipinangako na niya iyan mula pa 1999. Dalhan mo ako ng unan. Ang papangit ng mga upuan niya."
+  },
+  {
+   "en": "Molombase. Today the farm works, and we sit. Insya Allah, many todays.",
+   "ref": "story.NENEK_VISITS.3.scene.4.2",
+   "who": "aminah",
+   "mood": "proud",
+   "max": null,
+   "tr": "Molombase. Ngayon, ang bukid ang nagtatrabaho, at tayo'y nakaupo. Insya Allah, marami pang ngayon."
+  },
+  {
+   "en": "The school garden",
+   "ref": "story.SECOND_NOTEBOOK.0.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang hardin ng paaralan"
+  },
+  {
+   "en": "Twenty kids, one PLC drawing. Give them a greenhouse of their own.",
+   "ref": "story.SECOND_NOTEBOOK.0.page",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dalawampung bata, isang PLC drawing. Bigyan sila ng sarili nilang greenhouse."
+  },
+  {
+   "en": "Red rice for the village",
+   "ref": "story.SECOND_NOTEBOOK.1.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pulang bigas para sa baryo"
+  },
+  {
+   "en": "Bu Sari's rice, back in every paddy on the coast.",
+   "ref": "story.SECOND_NOTEBOOK.1.page",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang palay ni Bu Sari, balik sa bawat palayan sa baybayin."
+  },
+  {
+   "en": "The empang jetty",
+   "ref": "story.SECOND_NOTEBOOK.2.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang pantalan ng empang"
+  },
+  {
+   "en": "Ama Dodo's plan: a bigger pond, a jetty, and the whole coast fishing.",
+   "ref": "story.SECOND_NOTEBOOK.2.page",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Plano ni Ama Dodo: mas malaking empang, isang pantalan, at buong baybaying nangingisda."
+  },
+  {
+   "en": "One pot for everyone, an open door, and the host eats last.",
+   "ref": "story.SECOND_NOTEBOOK.3.page",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Iisang kaldero para sa lahat, bukas na pinto, at huling kumakain ang may-handa."
+  },
+  {
+   "en": "The postman. Brings Grandma's letters on his old post motorbike, and all the gossip Ina Mawar misses.",
+   "ref": "story.STORY_FOLK.0.2",
+   "who": "ndruru",
+   "mood": null,
+   "max": null,
+   "tr": "Ang kartero. Dala ang mga liham ni Nenek sakay ng luma niyang motorsiklo ng koreo, at lahat ng tsismis na nalalampasan ni Ina Mawar.",
+   "also": [
+    "progress.TOWNSFOLK.8.2"
+   ]
+  },
+  {
+   "en": "A stamp album",
+   "ref": "story.STORY_FOLK.0.4.0.2",
+   "who": "stamps",
+   "mood": null,
+   "max": null,
+   "tr": "Isang stamp album",
+   "also": [
+    "progress.TOWNSFOLK.8.4.0.2"
+   ]
+  },
+  {
+   "en": "A parcel from the city",
+   "ref": "story.STORY_FOLK.0.4.1.2",
+   "who": "city_parcel",
+   "mood": null,
+   "max": null,
+   "tr": "Pakete mula sa lungsod",
+   "also": [
+    "progress.TOWNSFOLK.8.4.1.2"
+   ]
+  },
+  {
+   "en": "Stamps from every letter he ever delivered to the Mendrofa farm.",
+   "ref": "story.STORY_FOLK.0.4.0.3",
+   "who": "stamps",
+   "mood": null,
+   "max": null,
+   "tr": "Mga selyo mula sa bawat liham na naihatid niya sa bukid ng mga Mendrofa.",
+   "also": [
+    "progress.TOWNSFOLK.8.4.0.3"
+   ]
+  },
+  {
+   "en": "Something he 'found' in the post office: a calibration kit.",
+   "ref": "story.STORY_FOLK.0.4.1.3",
+   "who": "city_parcel",
+   "mood": null,
+   "max": null,
+   "tr": "Isang bagay na 'nakita' niya sa post office: isang calibration kit.",
+   "also": [
+    "progress.TOWNSFOLK.8.4.1.3"
+   ]
+  },
+  {
+   "en": "The pastor of Gereja Molaö. Keeps the choir singing and the church roof, mostly, dry.",
+   "ref": "story.STORY_FOLK.1.2",
+   "who": "lase",
+   "mood": null,
+   "max": null,
+   "tr": "Ang pastor ng Gereja Molaö. Pinapanatiling kumakanta ang koro, at tuyo ang bubong ng simbahan, kadalasan.",
+   "also": [
+    "progress.TOWNSFOLK.9.2"
+   ]
+  },
+  {
+   "en": "Choir tea",
+   "ref": "story.STORY_FOLK.1.4.0.2",
+   "who": "hymn_tea",
+   "mood": null,
+   "max": null,
+   "tr": "Tsaa ng koro",
+   "also": [
+    "progress.TOWNSFOLK.9.4.0.2"
+   ]
+  },
+  {
+   "en": "Harvest gift",
+   "ref": "story.STORY_FOLK.1.4.1.2",
+   "who": "harvest_gift",
+   "mood": null,
+   "max": null,
+   "tr": "Handog na ani",
+   "also": [
+    "progress.TOWNSFOLK.9.4.1.2"
+   ]
+  },
+  {
+   "en": "Two jars of the choir's ginger tea.",
+   "ref": "story.STORY_FOLK.1.4.0.3",
+   "who": "hymn_tea",
+   "mood": null,
+   "max": null,
+   "tr": "Dalawang garapon ng tsaang luya ng koro.",
+   "also": [
+    "progress.TOWNSFOLK.9.4.0.3"
+   ]
+  },
+  {
+   "en": "A blessing for your next market day.",
+   "ref": "story.STORY_FOLK.1.4.1.3",
+   "who": "harvest_gift",
+   "mood": null,
+   "max": null,
+   "tr": "Basbas para sa susunod mong araw ng palengke.",
+   "also": [
+    "progress.TOWNSFOLK.0.4.1.3",
+    "progress.TOWNSFOLK.9.4.1.3"
+   ]
+  },
+  {
+   "en": "The imam of Masjid Talewu, the harbour's peacemaker and Ama Dodo's oldest friend. Keeps the mosque's nikah book.",
+   "ref": "story.STORY_FOLK.2.2",
+   "who": "zalukhu",
+   "mood": null,
+   "max": null,
+   "tr": "Ang imam ng Masjid Talewu, tagapamayapa ng daungan at pinakamatagal na kaibigan ni Ama Dodo. Siya ang may hawak ng aklat ng nikah ng masjid.",
+   "also": [
+    "progress.TOWNSFOLK.10.2"
+   ]
+  },
+  {
+   "en": "A box of dates",
+   "ref": "story.STORY_FOLK.2.4.0.2",
+   "who": "dates",
+   "mood": null,
+   "max": null,
+   "tr": "Isang kahon ng datiles",
+   "also": [
+    "progress.TOWNSFOLK.10.4.0.2"
+   ]
+  },
+  {
+   "en": "A share of the harbour fund",
+   "ref": "story.STORY_FOLK.2.4.1.2",
+   "who": "harbour_share",
+   "mood": null,
+   "max": null,
+   "tr": "Bahagi ng pondo ng daungan",
+   "also": [
+    "progress.TOWNSFOLK.10.4.1.2"
+   ]
+  },
+  {
+   "en": "From the pilgrims who came home this year.",
+   "ref": "story.STORY_FOLK.2.4.0.3",
+   "who": "dates",
+   "mood": null,
+   "max": null,
+   "tr": "Mula sa mga peregrinong umuwi ngayong taon.",
+   "also": [
+    "progress.TOWNSFOLK.10.4.0.3"
+   ]
+  },
+  {
+   "en": "The fishermen's thanks for the clean tap.",
+   "ref": "story.STORY_FOLK.2.4.1.3",
+   "who": "harbour_share",
+   "mood": null,
+   "max": null,
+   "tr": "Pasasalamat ng mga mangingisda para sa malinis na gripo.",
+   "also": [
+    "progress.TOWNSFOLK.10.4.1.3"
+   ]
+  },
+  {
+   "en": "Teacher at SD Molaö. Wants a school garden and a class on how machines think.",
+   "ref": "story.STORY_FOLK.3.2",
+   "who": "ernita",
+   "mood": null,
+   "max": null,
+   "tr": "Guro sa SD Molaö. Gusto ng hardin ng paaralan at ng klase tungkol sa kung paano mag-isip ang mga makina.",
+   "also": [
+    "progress.TOWNSFOLK.11.2"
+   ]
+  },
+  {
+   "en": "A card from the class",
+   "ref": "story.STORY_FOLK.3.4.0.2",
+   "who": "class_card",
+   "mood": null,
+   "max": null,
+   "tr": "Card mula sa klase",
+   "also": [
+    "progress.TOWNSFOLK.11.4.0.2"
+   ]
+  },
+  {
+   "en": "School compost",
+   "ref": "story.STORY_FOLK.3.4.1.2",
+   "who": "school_compost",
+   "mood": null,
+   "max": null,
+   "tr": "Compost ng paaralan",
+   "also": [
+    "progress.TOWNSFOLK.11.4.1.2"
+   ]
+  },
+  {
+   "en": "Signed by twenty children, and a cat.",
+   "ref": "story.STORY_FOLK.3.4.0.3",
+   "who": "class_card",
+   "mood": null,
+   "max": null,
+   "tr": "Pirmado ng dalawampung bata, at ng isang pusa.",
+   "also": [
+    "progress.TOWNSFOLK.11.4.0.3"
+   ]
+  },
+  {
+   "en": "Two sacks from the school garden heap.",
+   "ref": "story.STORY_FOLK.3.4.1.3",
+   "who": "school_compost",
+   "mood": null,
+   "max": null,
+   "tr": "Dalawang sako mula sa compost heap ng hardin ng paaralan.",
+   "also": [
+    "progress.TOWNSFOLK.11.4.1.3"
+   ]
+  },
+  {
+   "en": "The new doctor at Puskesmas Molaö, posted from Medan and a little homesick.",
+   "ref": "story.STORY_FOLK.4.2",
+   "who": "rina",
+   "mood": null,
+   "max": null,
+   "tr": "Ang bagong doktor sa Puskesmas Molaö, na-assign mula Medan at medyo homesick.",
+   "also": [
+    "progress.TOWNSFOLK.12.2"
+   ]
+  },
+  {
+   "en": "A first-aid box",
+   "ref": "story.STORY_FOLK.4.4.0.2",
+   "who": "first_aid",
+   "mood": null,
+   "max": null,
+   "tr": "Isang first-aid box",
+   "also": [
+    "progress.TOWNSFOLK.12.4.0.2"
+   ]
+  },
+  {
+   "en": "A clinic thank-you",
+   "ref": "story.STORY_FOLK.4.4.1.2",
+   "who": "clinic_fee",
+   "mood": null,
+   "max": null,
+   "tr": "Pasasalamat ng klinika",
+   "also": [
+    "progress.TOWNSFOLK.12.4.1.2"
+   ]
+  },
+  {
+   "en": "For the farm, she insists. Compost tea, really.",
+   "ref": "story.STORY_FOLK.4.4.0.3",
+   "who": "first_aid",
+   "mood": null,
+   "max": null,
+   "tr": "Para sa bukid, giit niya. Compost tea, ang totoo.",
+   "also": [
+    "progress.TOWNSFOLK.12.4.0.3"
+   ]
+  },
+  {
+   "en": "From the farmers who wear hats now.",
+   "ref": "story.STORY_FOLK.4.4.1.3",
+   "who": "clinic_fee",
+   "mood": null,
+   "max": null,
+   "tr": "Mula sa mga magsasakang nagsusumbrero na ngayon.",
+   "also": [
+    "progress.TOWNSFOLK.12.4.1.3"
+   ]
+  },
+  {
+   "en": "Pak Budi Santoso, from Klaten, for a resort company in Jakarta. He wants your grandfather's land, politely.",
+   "ref": "story.STORY_FOLK.5.2",
+   "who": "budi",
+   "mood": null,
+   "max": null,
+   "tr": "Pak Budi Santoso, taga-Klaten, para sa isang resort company sa Jakarta. Gusto niya ang lupa ng lolo mo, nang magalang.",
+   "also": [
+    "progress.TOWNSFOLK.13.2"
+   ]
+  },
+  {
+   "en": "A gold business card",
+   "ref": "story.STORY_FOLK.5.4.0.2",
+   "who": "business_card",
+   "mood": null,
+   "max": null,
+   "tr": "Gintong business card",
+   "also": [
+    "progress.TOWNSFOLK.13.4.0.2"
+   ]
+  },
+  {
+   "en": "A long kopi",
+   "ref": "story.STORY_FOLK.5.4.1.2",
+   "who": "investor_lunch",
+   "mood": null,
+   "max": null,
+   "tr": "Isang mahabang kopi",
+   "also": [
+    "progress.TOWNSFOLK.13.4.1.2"
+   ]
+  },
+  {
+   "en": "And a bag of salak from Klaten. You sold it at Pasar Molaö before he'd left.",
+   "ref": "story.STORY_FOLK.5.4.0.3",
+   "who": "business_card",
+   "mood": null,
+   "max": null,
+   "tr": "At isang supot ng salak mula Klaten. Naibenta mo na ito sa Pasar Molaö bago pa siya nakaalis.",
+   "also": [
+    "progress.TOWNSFOLK.13.4.0.3"
+   ]
+  },
+  {
+   "en": "A long kopi. He left his phone face-down the whole time.",
+   "ref": "story.STORY_FOLK.5.4.1.3",
+   "who": "investor_lunch",
+   "mood": null,
+   "max": null,
+   "tr": "Isang mahabang kopi. Nakataob ang phone niya buong oras.",
+   "also": [
+    "progress.TOWNSFOLK.13.4.1.3"
+   ]
+  },
+  {
+   "en": "Help sort the post",
+   "ref": "story.STORY_ACTIVITY.ndruru.1",
+   "who": "post",
+   "mood": null,
+   "max": null,
+   "tr": "Tumulong mag-ayos ng sulat",
+   "also": [
+    "progress.ACTIVITY.ndruru.1"
+   ]
+  },
+  {
+   "en": "Sing with the choir",
+   "ref": "story.STORY_ACTIVITY.lase.1",
+   "who": "choir",
+   "mood": null,
+   "max": null,
+   "tr": "Kumanta kasama ang koro",
+   "also": [
+    "progress.ACTIVITY.lase.1"
+   ]
+  },
+  {
+   "en": "Mend nets with Pak Imam",
+   "ref": "story.STORY_ACTIVITY.zalukhu.1",
+   "who": "nets",
+   "mood": null,
+   "max": null,
+   "tr": "Magtagpi ng lambat kasama si Pak Imam",
+   "also": [
+    "progress.ACTIVITY.zalukhu.1"
+   ]
+  },
+  {
+   "en": "Help in the classroom",
+   "ref": "story.STORY_ACTIVITY.ernita.1",
+   "who": "class",
+   "mood": null,
+   "max": null,
+   "tr": "Tumulong sa silid-aralan",
+   "also": [
+    "progress.ACTIVITY.ernita.1"
+   ]
+  },
+  {
+   "en": "Help out at the clinic",
+   "ref": "story.STORY_ACTIVITY.rina.1",
+   "who": "clinic",
+   "mood": null,
+   "max": null,
+   "tr": "Tumulong sa klinika",
+   "also": [
+    "progress.ACTIVITY.rina.1"
+   ]
+  },
+  {
+   "en": "Have a kopi with Pak Budi",
+   "ref": "story.STORY_ACTIVITY.budi.1",
+   "who": "kopi",
+   "mood": null,
+   "max": null,
+   "tr": "Mag-kopi kasama si Pak Budi",
+   "also": [
+    "progress.ACTIVITY.budi.1"
+   ]
+  },
+  {
+   "en": "From the pigs? Kind of you, boss, but no. Give it to my cousin Zebua, they're his pigs anyway. He'll cry.",
+   "ref": "story.DECLINE.darto",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Galing sa mga baboy? Ang bait mo, boss, pero hindi na. Ibigay mo sa pinsan kong si Zebua, kanya naman ang mga baboy. Iiyak iyon."
+  },
+  {
+   "en": "From the Zebuas' pigs? No thank you, farmer. Kind of you. Give it to Pak Zebua, he'll know what it's worth.",
+   "ref": "story.DECLINE.dodo",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Galing sa mga baboy ng mga Zebua? Salamat na lang, magsasaka. Mabait ka. Ibigay mo kay Pak Zebua, alam niya ang halaga niyan."
+  }
+ ]
+}

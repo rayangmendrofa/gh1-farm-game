@@ -17,7 +17,7 @@ from . import tags
 from .crops import CROPS, ZONE_M2
 from .plant import PlantConfig
 from .mushroom import BUILD_COST as SHROOM_COST, BUILD_LEVEL as SHROOM_LEVEL, SPECIES, UPGRADES as SHROOM_UPS, Kumbung
-from .ranch import ANIMALS, FISH_GROW_H, MANURE_PER_TEA, PENS, Ranch
+from .ranch import ANIMALS, FISH_GROW_H, MANURE_PER_TEA, PEN_SHORT, PENS, Ranch
 from .decor import DECOR, meta as decor_meta
 from .endeavours import (ANGLER_FEE, ANGLER_SEASON, ANGLERS, CALF_K, DIRTY_BELOW, ENDEAVOURS, FISH_CATCH, PARTNER,
                          PARTNER_SHARE, SCHOOL_DAY, SCHOOL_FEE, SCHOOL_KIDS, STORY_INCOME, WEATHER_K, WEEKEND, WEEKEND_K,
@@ -33,7 +33,27 @@ from .story import CHOICES as STORY_CHOICES      # not dialogue.CHOICES: the sto
 from .dialogue import DISLIKES, Talk
 from .dialogue import meta as talk_meta
 from . import diagnose as dg
+from . import i18n
 from .webdemo import TICKS_PER_MIN, WEB_FAULTS, Demo
+from .i18n import localize, tr
+
+class _AnyName(dict):
+    def __init__(self, v):
+        super().__init__()
+        self.v = v
+
+    def __missing__(self, k):
+        return self.v
+
+
+def _door_fill(t, names):
+    """A closing-card line with the door names in it. The line may be a translation: a placeholder spelt wrong
+    still gets the names (it is the only one), and a stray brace leaves the text as it is."""
+    try:
+        return t.format_map(_AnyName(names))
+    except (IndexError, ValueError, AttributeError):
+        return t.replace("{door_names}", names)
+
 
 # coins per kg, set so a bed earns 15 x (1 + 0.1 x (tier - 1)) coins per growing day (x1.15 for an heirloom), where the
 # tier is the highest of the crop's level, its parents' levels and the level of the upgrade it needs: crops further up the
@@ -134,6 +154,7 @@ HOUSE_STAGES = (
     ("Estate house", "Solar panels on the roof and a garage for the farm truck."),
     ("Grand joglo homestead", "A tiered joglo roof with carved gold trim, lanterns and the farm banner."),
 )
+HOUSE_STAGES = localize("progress.HOUSE_STAGES", HOUSE_STAGES)
 LEVEL_REWARDS = {2: "decor:flowers", 3: "path:brick", 4: "paint:green", 5: "decor:flag", 6: "decor:lanterns",
                  7: "decor:bunting", 8: "outfit:mechanic", 9: "decor:fountain", 10: "decor:windmill"}
 HOUSE_NAMES = ("GH-1", "GH-2", "GH-3")
@@ -147,6 +168,7 @@ ROADBLOCKS = {                                          # build id -> (house, fa
     "house:1": (0, "stock_a_empty", "The crops in GH-1 look hungry. Fix the feed before we copy this house."),
     "house:2": (1, "vent_stuck", "GH-2 is cooking. Find out why before we build GH-3."),
 }
+ROADBLOCKS = localize("progress.ROADBLOCKS", ROADBLOCKS)
 
 # id, title, what it does, cost, level, set points parked while it is NOT installed
 # (one or two a level from 3 to 7, so the first hour isn't a shopping list)
@@ -161,6 +183,7 @@ UPGRADES = (
     ("robot", "Harvest robot", "Harvests ripe beds on its own.", 8000, 6, {}),
     ("cold", "Cold room", "Produce keeps fresh and sells for 20 % more.", 12000, 7, {}),
 )
+UPGRADES = localize("progress.UPGRADES", UPGRADES)
 UP = {u[0]: u for u in UPGRADES}
 # upgrade tree: what must be owned (a tool) or installed (an upgrade) first; tools are the roots
 UP_AFTER = {"solar": ("multimeter",), "net": ("ladder",), "film": ("net",), "cool": ("net", "wrench"),
@@ -177,7 +200,15 @@ ITEMS = (
     ("coat", "Seed coating", "The next three beds you plant start a quarter grown.", 250, 0),
     ("sprinkler", "Sprinkler line", "A fine overhead spray: crops grow 25 % faster, for 12 hours.", 350, 720),
 )
+ITEMS = localize("progress.ITEMS", ITEMS)
 IT = {i[0]: i for i in ITEMS}
+# an item's one-word label in the seed and item boxes (the title's last word in English; max 9 cells)
+ITEM_SHORT = {"tea": {"short": "tea"}, "lamp": {"short": "lamps"}, "bees": {"short": "hive"}, "market": {"short": "day"},
+              "coat": {"short": "coating"}, "sprinkler": {"short": "line"}}
+ITEM_SHORT = localize("progress.ITEM_SHORT", ITEM_SHORT)
+# what the machines' log calls a pen's produce ("Ita collected 4 egg"): the product id, as a word
+LOG_PRODUCT = {"egg": "egg", "truffle": "truffle", "milk": "milk", "wool": "wool", "fish": "fish", "mango": "mango"}
+LOG_PRODUCT = localize("progress.LOG_PRODUCT", LOG_PRODUCT)
 
 # where a fault is diagnosed: the panel of the equipment it belongs to
 GROUPS = {
@@ -208,6 +239,7 @@ TOOLS = (("wrench", "Pipe wrench", "Pipes, valves and the vent drive.", 300),
          ("ladder", "Ladder", "Anything on the roof.", 400),
          ("hand_meters", "Hand meters", "Test gauge, EC and pH pens, reference thermometer, clamp-on flowmeter.", 350),
          ("dryer", "Drying rack", "Dries coffee, cocoa and vanilla in the sun: they sell for 50 % more.", 1500))
+TOOLS = localize("progress.TOOLS", TOOLS)
 PARTS = (("pipe_kit", "Pipe kit", "Fittings, seals and a strainer screen.", 120),
          ("drippers", "Dripper kit", "New drippers for one bed.", 80),
          ("fertilizer", "Fertilizer sack", "Refills or remixes stock tank A.", 100),
@@ -220,6 +252,7 @@ PARTS = (("pipe_kit", "Pipe kit", "Fittings, seals and a strainer screen.", 120)
          ("hay", "Hay bale", "Fills the goats' rack.", 60),
          ("pellets", "Fish pellets", "Feeds the pond.", 50),
          ("vet_kit", "Vet kit", "Treats a sick pen.", 150))
+PARTS = localize("progress.PARTS", PARTS)
 TL, PT = {t[0]: t for t in TOOLS}, {t[0]: t for t in PARTS}
 FIX = {                                                 # fault -> (tools, parts) to repair it
     "p201_trip": (("multimeter",), ()), "f602_trip": (("multimeter",), ()),
@@ -246,6 +279,7 @@ PLOTS = {
     "coop": (0, 1, "West field", 1500, 4), "home": (1, 1, "Homestead", 0, 1), "gh1": (2, 1, "East plot", 0, 1),
     "orchard": (0, 2, "South-west grove", 8000, 8), "pond": (1, 2, "South field", 3000, 4), "gh3": (2, 2, "South-east plot", 20000, 7),
 }
+PLOTS = localize("progress.PLOTS", PLOTS)
 START_LAND = ("home", "gh1")
 HOUSE_PLOT = {1: "gh2", 2: "gh3"}
 
@@ -271,10 +305,12 @@ COSMETICS = (
     ("paint:teal", "paint", "Lagoon teal frame", 550), ("paint:orange", "paint", "Papaya orange frame", 550),
     ("decor:hombo", "decor", "A promise stone, a little Löwatö for the yard", 1200), ("decor:lights", "decor", "Garden lights", 400),
 )
+COSMETICS = localize("progress.COSMETICS", COSMETICS)
 COSMETICS += tuple((d[0], "decor", d[2], d[3]) for d in DECOR)   # decorations for the pens, pond, greenhouses, meadow and grove
-COSMETICS += (("decor:door_names", "decor", "The GH-1 door, with everyone's names", 0),)   # the story's gotong royong ending
+COSMETICS += (("decor:door_names", "decor", tr("The GH-1 door, with everyone's names"), 0),)   # the story's gotong royong ending
 GIFT_ONLY = {"outfit:warrior": "Ama Faogöli's story",     # cosmetics you're given, not sold
              "decor:door_names": "Molaö's gotong royong"}
+GIFT_ONLY = localize("progress.GIFT_ONLY", GIFT_ONLY)
 CO = {c[0]: c for c in COSMETICS}
 
 # the farmhouse inside: furniture you buy once and place on a grid of floor tiles (or on the back wall)
@@ -306,11 +342,13 @@ FURNITURE = (
     ("shoerack", "Shoe rack", 120, 2, 1, "floor"), ("laundry", "Laundry rack", 90, 2, 1, "floor"), ("toys", "Toy box", 80, 1, 1, "floor"),
     ("photos", "Family photos", 120, 2, 1, "wall"), ("caping", "Woven farm hat", 60, 1, 1, "wall"), ("bunting", "Red and white bunting", 90, 3, 1, "wall"),
 )
+FURNITURE = localize("progress.FURNITURE", FURNITURE)
 FU = {f[0]: f for f in FURNITURE}
 HOME_LOOKS = (("wall:plaster", "Lime plaster", 0), ("wall:bamboo", "Woven bamboo", 250), ("wall:wood", "Timber boards", 300),
               ("wall:blue", "Sky blue paint", 300), ("wall:flowers", "Flower wallpaper", 350), ("wall:brick", "Bare brick", 450),
               ("floor:planks", "Wood planks", 0), ("floor:bamboo", "Split bamboo", 250), ("floor:tiles", "Patterned tiles", 350),
               ("floor:stone", "Flagstones", 400), ("floor:carpet", "Carpet", 450))
+HOME_LOOKS = localize("progress.HOME_LOOKS", HOME_LOOKS)
 HL = {c[0]: c for c in HOME_LOOKS}
 HOME_KEEP = ("bed", "desk")                      # you can move these, not put the last one away
 
@@ -333,6 +371,7 @@ SEASONS = (
     ("wet", "Wet season (hujan)", (0.15, 0.30, 0.40, 0.15), 0.0, ("kangkung", "amaranth", "pakchoi", "cucumber", "longbean", "rice", "bittergourd", "patchouli")),
     ("to_dry", "Pancaroba: rains ending", (0.35, 0.30, 0.20, 0.15), 0.10, ("lettuce", "strawberry", "amaranth", "sugarcane", "pumpkin")),
 )
+SEASONS = localize("progress.SEASONS", SEASONS)
 YEAR_DAYS = SEASON_DAYS * len(SEASONS)
 HEATWAVE_C = 4.0                                         # degC added outside on a heatwave day
 FESTIVALS = {                                            # day of the year (0-based) -> id, title, what it does
@@ -342,6 +381,7 @@ FESTIVALS = {                                            # day of the year (0-ba
     24: ("fair", "Pekan Talewu", "The harbour fair at Talewu: eggs, milk, wool, truffles, fish and mangoes sell for double today."),
     27: ("lantern", "Malam Sinaru", "Lamps for the ones away: the village gives every farm a 300-coin gift for the new year."),
 }
+FESTIVALS = localize("progress.FESTIVALS", FESTIVALS)
 FESTIVAL_GIFT = 300
 DROUGHT_CHANCE, DROUGHT_REFILL = 0.3, 0.4                # dry season: chance per day, the well's refill rate left
 FLOOD_DIRT = 40.0                                        # a wet-season storm muddies every pen
@@ -371,6 +411,7 @@ NEIGHBOURS = (
         (5, "solar_pole", "Solar light", "A little solar panel and light on the yard.", ("part", "cal_kit", 1)),
         (8, "weather_mast", "Weather mast", "A village weather mast with a wind vane, on your land.", ("coins", 800)))),
 )
+NEIGHBOURS = localize("progress.NEIGHBOURS", NEIGHBOURS)
 # the people of the village (Molaö, Talewu harbour, Fanuwö): same layout, but their milestones are presents, not buildings
 TOWNSFOLK = (
     ("faogoli", "Ama Faogöli", "The Sotali, Molaö's elder. He keeps the village cord, the old stories and the Löwatö.", ("truffle", "mango"), (
@@ -398,6 +439,7 @@ TOWNSFOLK = (
         (3, "free_bus", "Free bus pass", "Friends ride free on his bus.", ("perk", "free_bus")),
         (6, "bus_tip", "Shortcut gossip", "He shares the market gossip he hears on his route, and a tip.", ("coins", 300)))),
 )
+TOWNSFOLK = localize("progress.TOWNSFOLK", TOWNSFOLK)
 TOWNSFOLK += STORY_FOLK
 NPCS = NEIGHBOURS + TOWNSFOLK
 NB = {n[0]: n for n in NPCS}
@@ -415,6 +457,7 @@ ACTIVITY = {                                            # something to do with e
     "mawar": ("stall", "Serve customers at Ina Mawar's stall", ("pts", 2)),
     "halawa": ("route", "Ride along and call the stops", ("pts", 2)),
 }
+ACTIVITY = localize("progress.ACTIVITY", ACTIVITY)
 ACTIVITY.update(STORY_ACTIVITY)
 BUS_FARE = 15
 FRIEND_PTS = 3                                          # friendship points per heart; 10 hearts at most
@@ -483,6 +526,7 @@ ACHIEVEMENTS = (
     ("rich", "Well off", "Have 50,000 coins at once."),
     ("grand_home", "Grand homestead", "Reach level 10: the joglo homestead."),
 )
+ACHIEVEMENTS = localize("progress.ACHIEVEMENTS", ACHIEVEMENTS)
 ACH_IDS = [a[0] for a in ACHIEVEMENTS]
 
 # the plot between the chapters (story.py): beats, Nenek's visits in Gawalo and the second notebook's pages, by id
@@ -711,7 +755,7 @@ class Farm(Talk):
         if (offer or seedy) and r.random() < MERCHANT_CHANCE:
             if seedy or not offer:
                 c = r.choice(sorted(opens, key=lambda k: -seed_base(k))[:6])
-                merchant = {"id": "seeds:" + c, "title": f"Three packets of {CROPS[c]['name'].lower()} seed", "seeds": c, "n": 3,
+                merchant = {"id": "seeds:" + c, "title": tr("Three packets of {crop} seed", crop=CROPS[c]['name'].lower()), "seeds": c, "n": 3,
                             "price": round(3 * seed_base(c) * MERCHANT_DISCOUNT, -1)}
             else:
                 c = r.choice(offer)
@@ -822,9 +866,9 @@ class Farm(Talk):
     def spray(self, hi: int, z: int):
         bed = self.houses[hi].beds[z]
         if not bed.pest:
-            raise ValueError("no pests on that bed")
+            raise ValueError(tr("no pests on that bed"))
         if self.parts["neem"] < 1:
-            raise ValueError("needs Neem oil")
+            raise ValueError(tr("needs Neem oil"))
         self.parts["neem"] -= 1
         bed.pest = False
         self._award("pest_control")
@@ -889,14 +933,14 @@ class Farm(Talk):
 
     def buy_seeds(self, crop: str, n=1) -> dict:
         if crop not in CROP_TREE:
-            raise ValueError(f"unknown crop {crop!r}")
+            raise ValueError(tr("unknown crop {crop}", crop=repr(crop)))
         why = self.crop_lock(crop)
         if why:
-            raise ValueError(f"{CROPS[crop]['name']} is locked: {why}")
+            raise ValueError(tr("{crop} is locked: {why}", crop=CROPS[crop]['name'], why=why))
         n = max(1, min(99, int(n)))
         cost = self.seed_price(crop) * n
         if self.coins < cost:
-            raise ValueError(f"needs {cost} coins")
+            raise ValueError(tr("needs {n} coins", n=cost))
         self.coins -= cost
         self.seeds[crop] = self.seeds.get(crop, 0) + n
         self.packets += n
@@ -979,13 +1023,13 @@ class Farm(Talk):
         """Why a crop is still locked ('' when it is open)."""
         lv, parent, up, *_ = CROP_TREE[crop]
         if crop in HEIRLOOM and HEIRLOOM[crop][0] not in self.keeps:
-            return f"heirloom seed: a gift from {HEIRLOOM[crop][1]}'s story"
+            return tr("heirloom seed: a gift from {who}'s story", who=HEIRLOOM[crop][1])
         if parent and parent not in self.crops_done:
-            return f"harvest {CROPS[parent]['name'].lower()} first"
+            return tr("harvest {crop} first", crop=CROPS[parent]['name'].lower())
         if up and up not in self.upgrades:
-            return f"needs {UP[up][1].lower()}"
+            return tr("needs {thing}", thing=UP[up][1].lower())
         if self.level < lv and crop not in self.crops_done:     # a crop grown before it moved up a level stays open
-            return f"needs level {lv}"
+            return tr("needs level {n}", n=lv)
         return ""
 
     def crops_open(self) -> list[str]:
@@ -1004,15 +1048,15 @@ class Farm(Talk):
         items = []
         for h, n in enumerate(self.open_beds):
             if n < 4:
-                items.append({"id": f"bed:{h}:{n}", "title": f"{HOUSE_NAMES[h]} bed {n + 1}",
+                items.append({"id": f"bed:{h}:{n}", "title": tr("{house} bed {n}", house=HOUSE_NAMES[h], n=n + 1),
                               "cost": BED_COST[n] * (h + 1) ** 2, "level": BED_LEVEL[n]})
         n = len(self.houses)
         if n < len(HOUSE_NAMES) and HOUSE_PLOT[n] in self.land:
-            items.append({"id": f"house:{n}", "title": f"Greenhouse {HOUSE_NAMES[n]}",
+            items.append({"id": f"house:{n}", "title": tr("Greenhouse {house}", house=HOUSE_NAMES[n]),
                           "cost": HOUSE_COST[n], "level": HOUSE_LEVEL[n]})
         for pl in self.land_for_sale():
             c, r, title, cost, lv = PLOTS[pl]
-            items.append({"id": f"land:{pl}", "title": f"Land: {title}", "cost": cost, "level": lv})
+            items.append({"id": f"land:{pl}", "title": tr("Land: {plot}", plot=title), "cost": cost, "level": lv})
         for u in UPGRADES:
             if u[0] not in self.upgrades:
                 items.append({"id": f"up:{u[0]}", "title": u[1], "cost": u[3], "level": u[4],
@@ -1042,17 +1086,21 @@ class Farm(Talk):
     def build(self, item: str):
         it = next((i for i in self.shop() if i["id"] == item), None)
         if it is None:
-            raise ValueError(f"cannot build {item!r} now")
+            raise ValueError(tr("cannot build {item} now", item=repr(item)))
         if self.trouble:
-            raise ValueError("sort out the problem on the farm first")
+            raise ValueError(tr("sort out the problem on the farm first"))
         if it["locked_by"]:
-            raise ValueError("build " + " and ".join(UP[a][1] for a in it["locked_by"]) + " first")
+            names = [UP[a][1] for a in it["locked_by"]]
+            what = names[0]
+            for nm in names[1:]:
+                what = tr("{a} and {b}", a=what, b=nm)
+            raise ValueError(tr("build {thing} first", thing=what))
         if self.level < it["level"]:
-            raise ValueError(f"needs level {it['level']}")
+            raise ValueError(tr("needs level {n}", n=it['level']))
         if self.coins < it["cost"]:
-            raise ValueError(f"needs {it['cost']} coins")
+            raise ValueError(tr("needs {n} coins", n=it['cost']))
         if it["missing"]:
-            raise ValueError("needs " + ", ".join(self._name(x) for x in it["missing"]))
+            raise ValueError(tr("needs {what}", what=", ".join(self._name(x) for x in it["missing"])))
         if it["roadblock"]:
             hi, fault, why = ROADBLOCKS[item]
             self.start_trouble(hi, fault, "roadblock", item, it["title"])
@@ -1113,9 +1161,9 @@ class Farm(Talk):
         if spec is None:
             raise ValueError(item)
         if item in TL and item in self.tools:
-            raise ValueError("you already have one")
+            raise ValueError(tr("you already have one"))
         if self.coins < spec[3]:
-            raise ValueError(f"needs {spec[3]} coins")
+            raise ValueError(tr("needs {n} coins", n=spec[3]))
         self.coins -= spec[3]
         if item in IT:
             self.items[item] += 1
@@ -1127,11 +1175,11 @@ class Farm(Talk):
     def buy_from_merchant(self):
         m = self.today.get("merchant")
         if not m:
-            raise ValueError("the merchant is not here today")
+            raise ValueError(tr("the merchant is not here today"))
         if m["id"] in self.owned:
-            raise ValueError("you already have it")
+            raise ValueError(tr("you already have it"))
         if self.coins < m["price"]:
-            raise ValueError(f"needs {m['price']} coins")
+            raise ValueError(tr("needs {n} coins", n=m['price']))
         self.coins -= m["price"]
         self.today["merchant"] = None
         self._award("bargain")
@@ -1154,9 +1202,9 @@ class Farm(Talk):
         _, slot, _title, cost = CO[cid]
         if cid not in self.owned:
             if cid in GIFT_ONLY:
-                raise ValueError(f"not for sale: a gift from {GIFT_ONLY[cid]}")
+                raise ValueError(tr("not for sale: a gift from {source}", source=GIFT_ONLY[cid]))
             if self.coins < cost:
-                raise ValueError(f"needs {cost} coins")
+                raise ValueError(tr("needs {n} coins", n=cost))
             self.coins -= cost
             self.owned.append(cid)
             self._award("stylish")
@@ -1196,7 +1244,7 @@ class Farm(Talk):
             fid = m["id"]
             cost = FU[fid][2]
             if self.coins < cost:
-                raise ValueError(f"needs {cost} coins")
+                raise ValueError(tr("needs {n} coins", n=cost))
             self.coins -= cost
             hm["box"][fid] = hm["box"].get(fid, 0) + 1
             return {"bought": fid}
@@ -1205,7 +1253,7 @@ class Farm(Talk):
             cost = HL[lid][2]
             if lid not in hm["looks"]:
                 if self.coins < cost:
-                    raise ValueError(f"needs {cost} coins")
+                    raise ValueError(tr("needs {n} coins", n=cost))
                 self.coins -= cost
                 hm["looks"].append(lid)
             slot, name = lid.split(":")
@@ -1214,9 +1262,9 @@ class Farm(Talk):
         if a == "place":
             fid, x, y = m["id"], int(m["x"]), int(m["y"])
             if hm["box"].get(fid, 0) < 1:
-                raise ValueError("you don't have one in the box")
+                raise ValueError(tr("you don't have one in the box"))
             if not self._fits(fid, x, y):
-                raise ValueError("it doesn't fit there")
+                raise ValueError(tr("it doesn't fit there"))
             hm["box"][fid] -= 1
             if not hm["box"][fid]:
                 del hm["box"][fid]
@@ -1229,12 +1277,12 @@ class Farm(Talk):
         if a == "move":
             x, y = int(m["x"]), int(m["y"])
             if not self._fits(fid, x, y, skip=i):
-                raise ValueError("it doesn't fit there")
+                raise ValueError(tr("it doesn't fit there"))
             hm["items"][i] = [fid, x, y]
             return None
         if a == "take":
             if fid in HOME_KEEP and sum(1 for it in hm["items"] if it[0] == fid) == 1:
-                raise ValueError(f"the house needs its {FU[fid][1].lower()}")
+                raise ValueError(tr("the house needs its {thing}", thing=FU[fid][1].lower()))
             hm["items"].pop(i)
             hm["box"][fid] = hm["box"].get(fid, 0) + 1
             return None
@@ -1243,15 +1291,15 @@ class Farm(Talk):
     def repair(self, hi: int, fault: str, hire: bool, clean: bool = False):
         rep = next((r for r in self.repairs if r["house"] == hi and r["fault"] == fault), None)
         if rep is None:
-            raise ValueError("nothing to repair there")
+            raise ValueError(tr("nothing to repair there"))
         if hire:
             if self.coins < TECH_FEE:
-                raise ValueError(f"the technician wants {TECH_FEE} coins")
+                raise ValueError(tr("the technician wants {n} coins", n=TECH_FEE))
             self.coins -= TECH_FEE
         else:
             miss = self.missing(FIX[fault])
             if miss:
-                raise ValueError("needs " + ", ".join(self._name(x) for x in miss))
+                raise ValueError(tr("needs {what}", what=", ".join(self._name(x) for x in miss)))
             for x in FIX[fault][1]:
                 self.parts[x] -= 1
             self._award("handy")
@@ -1274,19 +1322,19 @@ class Farm(Talk):
     def animals(self, action: str, pid: str, n: int = 1):
         """Look after a pen: buy animals, feed, clean, treat, collect what they made."""
         if pid not in self.ranch.pens:
-            raise ValueError("build that pen first")
+            raise ValueError(tr("build that pen first"))
         p, a = self.ranch.pens[pid], self.ranch.animal(pid)
         if action == "buy":
             if pid == "pond":
                 if p.n:
-                    raise ValueError("harvest the pond before you stock it again")
+                    raise ValueError(tr("harvest the pond before you stock it again"))
                 n = self.ranch.cap(pid)
             if n < 1:
-                raise ValueError("buy at least one")
+                raise ValueError(tr("buy at least one"))
             if p.n + n > self.ranch.cap(pid):
-                raise ValueError(f"the {PENS[pid][0].lower()} holds {self.ranch.cap(pid)}")
+                raise ValueError(tr("the {pen} holds {n}", pen=PENS[pid][0].lower(), n=self.ranch.cap(pid)))
             if self.coins < a["price"] * n:
-                raise ValueError(f"needs {a['price'] * n} coins")
+                raise ValueError(tr("needs {n} coins", n=a['price'] * n))
             self.coins -= a["price"] * n
             p.n += n
             if pid == "pond":
@@ -1294,28 +1342,28 @@ class Farm(Talk):
             self._award("rancher")
         elif action == "feed":
             if self.parts[a["feed"]] < 1:
-                raise ValueError("needs " + self._name(a["feed"]))
+                raise ValueError(tr("needs {what}", what=self._name(a["feed"])))
             self.parts[a["feed"]] -= 1
             p.feed = 100.0
         elif action == "clean":
             p.clean = 100.0
         elif action == "pet":                            # once a day: happier animals heal a little
             if not p.n or pid == "pond":
-                raise ValueError("nobody to pet here")
+                raise ValueError(tr("nobody to pet here"))
             if p.petted:
-                raise ValueError("they have had their scratch today")
+                raise ValueError(tr("they have had their scratch today"))
             p.petted, p.health = True, min(100.0, p.health + PET_HEALTH)
             return {"pen": pid}
         elif action == "treat":
             if not p.sick:
-                raise ValueError("nobody is sick")
+                raise ValueError(tr("nobody is sick"))
             if self.parts[a["medicine"]] < 1:
-                raise ValueError("needs " + self._name(a["medicine"]))
+                raise ValueError(tr("needs {what}", what=self._name(a["medicine"])))
             self.parts[a["medicine"]] -= 1
             p.sick, p.health = False, min(100.0, p.health + 30.0)
         elif action == "collect":
             if not self.ranch.ready(pid):
-                raise ValueError("nothing to collect yet")
+                raise ValueError(tr("nothing to collect yet"))
             if pid == "pond":
                 units, p.n, p.stock = p.n, 0, 0.0
             else:
@@ -1341,7 +1389,7 @@ class Farm(Talk):
             return {"units": units, "product": a["product"], "value": round(units * self.unit_price(a["product"])),
                     "tea": tea, "xp": round(xp)}
         else:
-            raise ValueError(f"unknown action {action!r}")
+            raise ValueError(tr("unknown action {action}", action=repr(action)))
         return None
 
     # ------------------------------------------------------------------ neighbours
@@ -1401,16 +1449,16 @@ class Farm(Talk):
 
     def neighbour(self, action: str, who: str, product=None):
         if who not in NB:
-            raise ValueError(f"no neighbour {who!r}")
+            raise ValueError(tr("no neighbour {who}", who=repr(who)))
         if who in self.away() and action in ("talk", "gift", "activity", "favour"):
-            raise ValueError(f"{NB[who][1]} is away in {POST_AWAY}")
+            raise ValueError(tr("{name} is away in {place}", name=NB[who][1], place=POST_AWAY))
         if action == "favour":                           # hand over basket items for their request
             f = self.favour
             if not f or f["who"] != who or "product" not in f:
-                raise ValueError("they have not asked for anything from the basket")
+                raise ValueError(tr("they have not asked for anything from the basket"))
             n = min(self.produce[f["product"]], f["n"] - f["got"])
             if n < 1:
-                raise ValueError("nothing in the basket for this")
+                raise ValueError(tr("nothing in the basket for this"))
             self.produce[f["product"]] -= n
             f["got"] += n
             if f["got"] >= f["n"]:
@@ -1425,9 +1473,9 @@ class Farm(Talk):
             return {"pts": pts}
         if action == "gift":
             if who in t["gifted"]:
-                raise ValueError("one present a day is plenty")
+                raise ValueError(tr("one present a day is plenty"))
             if self.produce.get(product, 0) < 1:
-                raise ValueError("none of that in the basket")
+                raise ValueError(tr("none of that in the basket"))
             if who in DECLINE and product == "truffle":  # pork-raised: turned down kindly, kept, and today's present unused
                 return {"pts": 0, "declined": True, "line": DECLINE[who], "liked": False, "disliked": True}
             self.produce[product] -= 1
@@ -1438,9 +1486,9 @@ class Farm(Talk):
             return {"pts": pts, "liked": product in NB[who][3], "disliked": disliked}
         if action == "activity":
             if who not in ACTIVITY:
-                raise ValueError("nothing to do together")
+                raise ValueError(tr("nothing to do together"))
             if who in t["did"]:
-                raise ValueError("once a day is enough")
+                raise ValueError(tr("once a day is enough"))
             aid, _label, (kind, *rest) = ACTIVITY[who]
             t["did"].append(who)
             if kind == "pts":
@@ -1456,56 +1504,56 @@ class Farm(Talk):
             return {"activity": aid, "reward": [kind, *rest], "pts": rest[0] if kind == "pts" else ACTIVITY_PTS}
         if action == "ride":                             # the village bus
             if who != "halawa":
-                raise ValueError("only Pak Halawa drives the bus")
+                raise ValueError(tr("only Pak Halawa drives the bus"))
             fare = 0 if "free_bus" in self.world else BUS_FARE
             if self.coins < fare:
-                raise ValueError(f"the fare is {BUS_FARE} coins")
+                raise ValueError(tr("the fare is {n} coins", n=BUS_FARE))
             self.coins -= fare
             return {"fare": fare}
-        raise ValueError(f"unknown action {action!r}")
+        raise ValueError(tr("unknown action {action}", action=repr(action)))
 
     # ------------------------------------------------------------------ the mushroom house
     def shroom_lock(self, sp: str):
         """None when this species can be grown, else what it still needs."""
         kind, need = SPECIES[sp]["unlock"]
         if not self.shroom.built:
-            return "build the mushroom house first"
+            return tr("build the mushroom house first")
         if kind == "level" and self.level < need:
-            return f"reach level {need}"
+            return tr("reach level {n}", n=need)
         if kind == "crop" and need not in self.crops_done:
-            return f"harvest {CROPS[need]['name'].lower()} once (for the straw)"
+            return tr("harvest {crop} once (for the straw)", crop=CROPS[need]['name'].lower())
         if kind == "upgrade" and need not in self.shroom.upgrades:
-            return f"needs the {SHROOM_UPS[need][0].lower()}"
+            return tr("needs the {thing}", thing=SHROOM_UPS[need][0].lower())
         return None
 
     def mushrooms(self, action: str, sp=None, n=1, uid=None):
         k = self.shroom
         if action == "build":
             if self.level < SHROOM_LEVEL:
-                raise ValueError(f"reach level {SHROOM_LEVEL} first")
+                raise ValueError(tr("reach level {n} first", n=SHROOM_LEVEL))
             self._pay(SHROOM_COST)
             k.build()
             self._award("mycelium")
             return {"built": True}
         if not k.built:
-            raise ValueError("build the mushroom house first")
+            raise ValueError(tr("build the mushroom house first"))
         if action == "upgrade":
             if uid not in SHROOM_UPS or uid in k.upgrades:
-                raise ValueError("no such upgrade to buy")
+                raise ValueError(tr("no such upgrade to buy"))
             title, _d, cost, lv = SHROOM_UPS[uid]
             if self.level < lv:
-                raise ValueError(f"reach level {lv} first")
+                raise ValueError(tr("reach level {n} first", n=lv))
             if uid == "rack3" and "rack2" not in k.upgrades:
-                raise ValueError("put in the second rack first")
+                raise ValueError(tr("put in the second rack first"))
             self._pay(cost)
             k.upgrades.append(uid)
             return {"upgrade": uid}
         if action == "buy":
             if sp not in SPECIES or self.shroom_lock(sp):
-                raise ValueError(self.shroom_lock(sp) if sp in SPECIES else "no such mushroom")
+                raise ValueError(self.shroom_lock(sp) if sp in SPECIES else tr("no such mushroom"))
             room = k.capacity() - len(k.bags)
             if n < 1 or n > room:
-                raise ValueError(f"room for {room} more baglogs")
+                raise ValueError(tr("room for {n} more baglogs", n=room))
             self._pay(SPECIES[sp]["bag"] * n)
             k.buy(sp, n)
             return {"bought": n, "sp": sp}
@@ -1531,11 +1579,11 @@ class Farm(Talk):
             r = k.clear()
             self.parts["fertilizer"] = self.parts.get("fertilizer", 0) + r["sacks"]
             return r
-        raise ValueError(f"unknown action {action!r}")
+        raise ValueError(tr("unknown action {action}", action=repr(action)))
 
     def _pay(self, cost: float):
         if self.coins < cost:
-            raise ValueError(f"needs {round(cost)} coins")
+            raise ValueError(tr("needs {n} coins", n=round(cost)))
         self.coins -= cost
 
     def unit_price(self, product: str) -> float:
@@ -1553,7 +1601,7 @@ class Farm(Talk):
         have = self.produce[product]
         n = have if n == "all" else int(n)
         if n < 1 or n > have:
-            raise ValueError("not that many in the basket")
+            raise ValueError(tr("not that many in the basket"))
         coins = n * self.unit_price(product)
         self.produce[product] -= n
         self.coins += coins
@@ -1565,10 +1613,10 @@ class Farm(Talk):
         """Hand the buyer what the basket holds for their order."""
         o = self.order
         if not o or "product" not in o:
-            raise ValueError("no order for animal produce right now")
+            raise ValueError(tr("no order for animal produce right now"))
         n = min(self.produce[o["product"]], o["kg"] - o["got"])
         if n < 1:
-            raise ValueError("nothing in the basket for this order")
+            raise ValueError(tr("nothing in the basket for this order"))
         self.produce[o["product"]] -= n
         o["got"] += n
         if o["got"] >= o["kg"]:
@@ -1581,7 +1629,7 @@ class Farm(Talk):
 
     def use(self, item: str):
         if self.items.get(item, 0) < 1:
-            raise ValueError("none left: buy one first")
+            raise ValueError(tr("none left: buy one first"))
         self.items[item] -= 1
         mins = IT[item][4]
         if item == "coat":
@@ -1606,19 +1654,19 @@ class Farm(Talk):
         for a in after:
             kind, _s, what = a.partition(":")
             if kind == "pen" and what not in self.ranch.pens:
-                return f"build the {PENS[what][0].lower()} first"
+                return tr("build the {pen} first", pen=PENS[what][0].lower())
             if kind == "keep" and what not in self.keeps:
-                return f"needs {KEEPSAKES[what][0]}"
+                return tr("needs {thing}", thing=KEEPSAKES[what][0])
             if not what and a not in self.ventures:
-                return f"build {ENDEAVOURS[a][1].lower()} first"
-        return f"needs level {lv}" if self.level < lv else ""
+                return tr("build {thing} first", thing=ENDEAVOURS[a][1].lower())
+        return tr("needs level {n}", n=lv) if self.level < lv else ""
 
     def venture(self, action: str, vid=None):
         if action == "build":
             if vid not in ENDEAVOURS:
-                raise ValueError(f"no such endeavour {vid!r}")
+                raise ValueError(tr("no such endeavour {vid}", vid=repr(vid)))
             if vid in self.ventures:
-                raise ValueError("it's already built")
+                raise ValueError(tr("it's already built"))
             why = self.venture_lock(vid)
             if why:
                 raise ValueError(why)
@@ -1631,16 +1679,16 @@ class Farm(Talk):
             return {"built": vid}
         if action == "fish":                             # your own cast from the jetty, after the fishing game: once a day
             if "jetty" not in self.ventures:
-                raise ValueError("build the jetty first")
+                raise ValueError(tr("build the jetty first"))
             if not self.ranch.pens["pond"].n:
-                raise ValueError("stock the pond first")
+                raise ValueError(tr("stock the pond first"))
             if self.today.get("fished"):
-                raise ValueError("you've had your fishing for today")
+                raise ValueError(tr("you've had your fishing for today"))
             self.today["fished"] = True
             self.produce["fish"] += FISH_CATCH
             self.gain_xp(FISH_XP)
             return {"fish": FISH_CATCH, "xp": round(FISH_XP)}
-        raise ValueError(f"unknown action {action!r}")
+        raise ValueError(tr("unknown action {action}", action=repr(action)))
 
     def _guests(self):
         """The morning's visitors: anglers at the fishing hut, families and school trips at the petting zoo, and the
@@ -1687,14 +1735,14 @@ class Farm(Talk):
     def vehicle_lock(self, vid: str) -> str:
         _t, _d, _c, lv, keep = VEHICLES[vid]
         if keep and keep not in self.keeps:
-            return f"needs {KEEPSAKES[keep][0].lower()} (Pak Halawa's story)"
-        return f"needs level {lv}" if self.level < lv else ""
+            return tr("needs {thing} (Pak Halawa's story)", thing=KEEPSAKES[keep][0].lower())
+        return tr("needs level {n}", n=lv) if self.level < lv else ""
 
     def buy_vehicle(self, vid: str):
         if vid not in VEHICLES:
-            raise ValueError(f"no vehicle {vid!r}")
+            raise ValueError(tr("no vehicle {vid}", vid=repr(vid)))
         if vid in self.vehicles:
-            raise ValueError("you already have one")
+            raise ValueError(tr("you already have one"))
         why = self.vehicle_lock(vid)
         if why:
             raise ValueError(why)
@@ -1712,14 +1760,14 @@ class Farm(Talk):
     def city_trip(self, action: str, crop=None):
         """A day trip to Gawalo by car: the big market once a day, Nenek once a season, the wholesaler any time."""
         if "car" not in self.vehicles:
-            raise ValueError("Gawalo is 34 km: you need the car")
+            raise ValueError(tr("Gawalo is 34 km: you need the car"))
         done = self.city_stops()
         if action in done:
-            raise ValueError("you've been there today")
+            raise ValueError(tr("you've been there today"))
         if action == "nenek":
             season = self._day // SEASON_DAYS
             if self.city["nenek_season"] == season:
-                raise ValueError("you saw Nenek this season: she'll scold you for spending on petrol")
+                raise ValueError(tr("you saw Nenek this season: she'll scold you for spending on petrol"))
             self.city["nenek_season"] = season
             for _kind, item, n in NENEK_GIFT:
                 self.items[item] += n
@@ -1744,19 +1792,19 @@ class Farm(Talk):
                     got += n * self.unit_price(prod) * CITY_MARKET_K
                     self.produce[prod] = 0
             if not got:
-                raise ValueError("the basket is empty")
+                raise ValueError(tr("the basket is empty"))
             self.coins += got
             done.append(action)
             return {"coins": round(got)}
         if action == "seeds":
             if crop not in CROP_TREE or self.crop_lock(crop):
-                raise ValueError(self.crop_lock(crop) if crop in CROP_TREE else "no such seed")
+                raise ValueError(self.crop_lock(crop) if crop in CROP_TREE else tr("no such seed"))
             price = round(self.seed_price(crop) * WHOLESALE_K) * WHOLESALE_PACK
             self._pay(price)
             self.seeds[crop] = self.seeds.get(crop, 0) + WHOLESALE_PACK
             self.packets += WHOLESALE_PACK
             return {"crop": crop, "n": WHOLESALE_PACK, "paid": price}
-        raise ValueError(f"no stop {action!r} in Gawalo")
+        raise ValueError(tr("no stop {action} in Gawalo", action=repr(action)))
 
     # ------------------------------------------------------------------ village projects
     def project_lock(self, pid: str) -> str:
@@ -1766,12 +1814,12 @@ class Farm(Talk):
         if k >= len(stages):
             return "finished"
         lv = stages[k][1]
-        return f"needs level {lv}" if self.level < lv else ""
+        return tr("needs level {n}", n=lv) if self.level < lv else ""
 
     def project(self, pid: str):
         """Fund the next stage: its patrons count it as a friendship, and the farm grows with the village (xp)."""
         if pid not in PROJECTS:
-            raise ValueError(f"no project {pid!r}")
+            raise ValueError(tr("no project {pid}", pid=repr(pid)))
         why = self.project_lock(pid)
         if why:
             raise ValueError(why)
@@ -1790,7 +1838,7 @@ class Farm(Talk):
     def leave(self):
         """The last page: drive to Toyawa airport. The farm runs on; you come back to visit."""
         if self.chapter != len(CHAPTERS) - 1:
-            raise ValueError("not yet: Grandpa's notebook isn't at the last page")
+            raise ValueError(tr("not yet: Grandpa's notebook isn't at the last page"))
         ch = self._chapter(self.chapter)                 # the gate, the plot's needs and whatever your choices added
         self._settle(ch["needs"], ch["reward"])
         self.chapter += 1
@@ -1809,7 +1857,7 @@ class Farm(Talk):
         """A typed cheat, e.g. "coins 5000" or "hearts sari 8". The farm remembers that it was used."""
         words = str(text).lower().replace("'", "").replace("-", " ").split()
         if not words or words[0] not in CHEATS:
-            raise ValueError("unknown cheat: that's not on the menu")
+            raise ValueError(tr("unknown cheat: that's not on the menu"))
         key, args = words[0], words[1:]
         rest = CHEATS[key][1].lower().replace("'", "").replace("-", " ").split()[1:]
         if args[:len(rest)] == rest:                     # the dish's full name was typed
@@ -1820,7 +1868,7 @@ class Farm(Talk):
             try:
                 return int(args[i]) if len(args) > i else default
             except ValueError:
-                raise ValueError(f"{w}: {args[i]!r} is not a number") from None
+                raise ValueError(tr("{word}: {value} is not a number", word=w, value=repr(args[i]))) from None
         if w == "help":
             return {"cheats": {k: v[2] for k, v in CHEATS.items()}}
         before = self.level
@@ -1847,7 +1895,7 @@ class Farm(Talk):
         elif w == "hearts":
             who = args[0] if args else "all"
             if who != "all" and who not in NB:
-                raise ValueError(f"nobody called {who!r}: try " + ", ".join(NB))
+                raise ValueError(tr("nobody called {who}: try {names}", who=repr(who), names=", ".join(NB)))
             for n in (NB if who == "all" else [who]):
                 self.friends[n] = max(self.friends[n], max(0, min(10, num(1, 10))) * FRIEND_PTS)
         elif w == "grow":                                # every growing bed ripe now
@@ -1883,19 +1931,19 @@ class Farm(Talk):
         *_x, lv, after = MACHINES[mid]
         for a in after:
             if a == "pen" and not self.ranch.pens:
-                return "build a pen first"
+                return tr("build a pen first")
             if a == "kumbung" and not self.shroom.built:
-                return "build the mushroom house first"
+                return tr("build the mushroom house first")
             if a in UP and a not in self.upgrades:
-                return f"needs {UP[a][1].lower()}"
-        return f"needs level {lv}" if self.level < lv else ""
+                return tr("needs {thing}", thing=UP[a][1].lower())
+        return tr("needs level {n}", n=lv) if self.level < lv else ""
 
     def machine(self, action: str, mid: str):
         if mid not in MACHINES:
-            raise ValueError(f"no machine {mid!r}")
+            raise ValueError(tr("no machine {mid}", mid=repr(mid)))
         if action == "buy":
             if mid in self.machines:
-                raise ValueError("you already have one")
+                raise ValueError(tr("you already have one"))
             why = self.machine_lock(mid)
             if why:
                 raise ValueError(why)
@@ -1906,20 +1954,20 @@ class Farm(Talk):
             return {"machine": mid}
         if action == "toggle":
             if mid not in self.machines:
-                raise ValueError("buy it first")
+                raise ValueError(tr("buy it first"))
             self.machines[mid] = not self.machines[mid]
             return {"on": self.machines[mid]}
-        raise ValueError(f"unknown action {action!r}")
+        raise ValueError(tr("unknown action {action}", action=repr(action)))
 
     def staff_action(self, action: str, who: str):
         if who not in STAFF:
-            raise ValueError(f"nobody called {who!r} works here")
+            raise ValueError(tr("nobody called {who} works here", who=repr(who)))
         name, _job, _d, wage, promise, _areas = STAFF[who]
         if action == "hire":
             if who in self.staff:
-                raise ValueError(f"{name} already works here")
+                raise ValueError(tr("{name} already works here", name=name))
             if promise not in self.keeps:
-                raise ValueError(f"{name} hasn't promised yet: finish their story first")
+                raise ValueError(tr("{name} hasn't promised yet: finish their story first", name=name))
             self._pay(wage)                              # the first day's wage, now
             self.staff.append(who)
             self.paid.append(who)
@@ -1928,10 +1976,10 @@ class Farm(Talk):
             return {"hired": who}
         if action == "dismiss":
             if who not in self.staff:
-                raise ValueError(f"{name} doesn't work here")
+                raise ValueError(tr("{name} doesn't work here", name=name))
             self.staff.remove(who)
             return {"dismissed": who}
-        raise ValueError(f"unknown action {action!r}")
+        raise ValueError(tr("unknown action {action}", action=repr(action)))
 
     def coverage(self) -> dict:
         """Which areas run by themselves."""
@@ -1955,7 +2003,7 @@ class Farm(Talk):
         if what not in self._short:
             self._short.add(what)
             self.events.append({"type": "auto_short", "what": what, "name": self._name(what) if what in PT else
-                                f"{CROPS[what]['name'].lower()} seed" if what in CROPS else what, "who": who})
+                                tr("{crop} seed", crop=CROPS[what]['name'].lower()) if what in CROPS else what, "who": who})
 
     def _works(self, who: str) -> bool:
         return who in self.staff and who in self.paid
@@ -1968,7 +2016,7 @@ class Farm(Talk):
             return
         try:
             self._command({"cmd": "plant", "house": hi, "zone": z, "crop": crop, "variant": variant})
-            self._log(f"Auto-seeder replanted {HOUSE_NAMES[hi]} bed {z + 1} with {CROPS[crop]['name'].lower()}")
+            self._log(tr("Auto-seeder replanted {house} bed {n} with {crop}", house=HOUSE_NAMES[hi], n=z + 1, crop=CROPS[crop]['name'].lower()))
         except ValueError:
             pass
 
@@ -1984,7 +2032,7 @@ class Farm(Talk):
                             break
                         self.parts["neem"] -= 1
                         b.pest = False
-                        self._log(f"Sprayer cleared pests in {HOUSE_NAMES[hi]} bed {z + 1}")
+                        self._log(tr("Sprayer cleared pests in {house} bed {n}", house=HOUSE_NAMES[hi], n=z + 1))
         if on("doser"):
             for h in self.houses:
                 p, c = h.b.plant, h.b.plant.cfg
@@ -1995,7 +2043,7 @@ class Farm(Talk):
                             continue
                         self._call(h, {"cmd": "refill", "tank": k})
                         self.parts[part] -= 1
-                        self._log(f"Float valve topped up {'the acid jug' if k == 'acid' else 'stock tank ' + k.upper()}")
+                        self._log(tr("Float valve topped up the acid jug") if k == "acid" else tr("Float valve topped up stock tank {tank}", tank=k.upper()))
         ita = self._works("ita")
         for pid, p in list(self.ranch.pens.items()):
             if not p.n and not (ita and pid == "pond"):
@@ -2010,7 +2058,8 @@ class Farm(Talk):
                 self.animals("clean", pid)
             if self.ranch.ready(pid) and (ita or (on("collector") and pid != "pond")):
                 r = self.animals("collect", pid)
-                self._log(f"{'Ita' if ita else 'The belt'} collected {r['units']} {r['product']}")
+                self._log(tr("Ita collected {n} {product}", n=r['units'], product=LOG_PRODUCT.get(r['product'], r['product'])) if ita else
+                          tr("The belt collected {n} {product}", n=r['units'], product=LOG_PRODUCT.get(r['product'], r['product'])))
             if ita and p.n and pid != "pond" and not p.petted:
                 self.animals("pet", pid)
             if ita and p.sick:
@@ -2018,15 +2067,15 @@ class Farm(Talk):
                     self._short_of(a["medicine"], "Ita")
                 else:
                     self.animals("treat", pid)
-                    self._log(f"Ita treated the {PENS[pid][0].lower()}")
+                    self._log(tr("Ita treated the {pen}", pen=PENS[pid][0].lower()))
             if ita and pid == "pond" and not p.n and self.coins - a["price"] * self.ranch.cap(pid) >= RESERVE:
                 self.animals("buy", pid)                 # restock the pond with fingerlings
-                self._log("Ita restocked the fish pond")
+                self._log(tr("Ita restocked the fish pond"))
         k = self.shroom
         if on("picker") and k.built:
             if any(b.stage == "ready" for b in k.bags):
                 self.mushrooms("harvest")
-                self._log("The trolley picked the mushrooms")
+                self._log(tr("The trolley picked the mushrooms"))
             if any(b.stage in ("spent", "mould") for b in k.bags):
                 self.mushrooms("clear")
             if k.clean < SHROOM_SWEEP_BELOW:
@@ -2042,7 +2091,8 @@ class Farm(Talk):
                 if n > 0:
                     got += self.sell(prod, n)["coins"]
             if got:
-                self._log(f"{'Pak Halawa' if self._works('halawa') else 'The truck'} sold the basket for {round(got)} coins")
+                self._log(tr("Pak Halawa sold the basket for {n} coins", n=round(got)) if self._works("halawa") else
+                          tr("The truck sold the basket for {n} coins", n=round(got)))
                 self.events.append({"type": "auto_sold", "coins": round(got)})
 
     def keep_back(self) -> dict:
@@ -2068,9 +2118,9 @@ class Farm(Talk):
 
     def _technician(self):
         """Kak Yuni: finds the running fault, then repairs whatever she has the parts for."""
-        tr = self.trouble
-        if tr and tr["kind"] == "problem" and self.houses[tr["house"]].challenge:
-            hi = tr["house"]
+        tb = self.trouble
+        if tb and tb["kind"] == "problem" and self.houses[tb["house"]].challenge:
+            hi = tb["house"]
             self._challenge(hi, {"cmd": "challenge", "action": "answer", "fault": self.houses[hi].challenge["fault"]})
             self.events[-1]["by"] = "yuni"
         for rep in list(self.repairs):
@@ -2087,7 +2137,7 @@ class Farm(Talk):
             self.repairs.remove(rep)
             self.houses[hi].b.fault(fault, False)
             self.events.append({"type": "repaired", "house": hi, "fault": fault, "hired": False, "kind": "problem", "by": "yuni"})
-            self._log(f"Kak Yuni fixed {HOUSE_NAMES[hi]}: {fault.replace('_', ' ')}")
+            self._log(tr("Kak Yuni fixed {house}: {fault}", house=HOUSE_NAMES[hi], fault=fault.replace('_', ' ')))
 
     def _restock(self):
         """Pak Halawa's morning round: bring the shed up to KEEP of everything the farm uses, money allowing."""
@@ -2105,7 +2155,7 @@ class Farm(Talk):
                 self.buy_seeds(crop, 1)
                 bought.append(crop)
         if bought:
-            self._log(f"Pak Halawa restocked the shed ({len(bought)} things)")
+            self._log(tr("Pak Halawa restocked the shed ({n} things)", n=len(bought)))
 
     # ------------------------------------------------------------------ the story
     def _need(self, n) -> tuple[int, int]:
@@ -2179,7 +2229,7 @@ class Farm(Talk):
             ch["scene"] = self._lines(raw["scene"])
         if i == len(CHAPTERS) - 1:                       # the closing card
             names = ", ".join(self.plot["door_names"])
-            ch["card"] = [CARD[0]] + [t.format(door_names=names) for f, t in CARD[1:] if self._has(f)]
+            ch["card"] = [CARD[0]] + [_door_fill(t, names) for f, t in CARD[1:] if self._has(f)]
         return ch
 
     def _step(self, who: str, k: int):
@@ -2218,16 +2268,16 @@ class Farm(Talk):
     def _need_why(self, n) -> str:
         k = n[0]
         if k == "friends":
-            return f"needs {n[1]} friends at {n[2]} hearts"
+            return tr("needs {n} friends at {hearts} hearts", n=n[1], hearts=n[2])
         if k == "hearts":
-            return f"needs {n[2]} hearts with {NB[n[1]][1]}"
+            return tr("needs {hearts} hearts with {name}", hearts=n[2], name=NB[n[1]][1])
         if k == "chose":
-            return CHOICE_LABEL.get(n[1], "decide first")
+            return CHOICE_LABEL[n[1]] if n[1] in CHOICE_LABEL else tr("decide first")
         if k == "ended":
-            return "after the drive to Toyawa"
+            return tr("after the drive to Toyawa")
         if k == "flag":
-            return FLAG_LABEL.get(n[1], "not on this path")
-        return "not ready yet"
+            return FLAG_LABEL[n[1]] if n[1] in FLAG_LABEL else tr("not on this path")
+        return tr("not ready yet")
 
     def fund_lock(self, fid: str) -> str:
         """Why a story fund can't be paid yet ('' when it can, money aside)."""
@@ -2282,7 +2332,7 @@ class Farm(Talk):
         for n in needs:
             have, need = self._need(n)
             if have < need:
-                raise ValueError("not ready yet")
+                raise ValueError(tr("not ready yet"))
         for n in needs:
             if n[0] == "give":
                 self.produce[n[1]] -= n[2]
@@ -2534,33 +2584,33 @@ class Farm(Talk):
             return self.leave()
         if action == "chapter":                          # Hand over / turn the page (the hour and day rules are the auto turn's)
             if self.chapter >= len(CHAPTERS):
-                raise ValueError("the notebook is finished")
+                raise ValueError(tr("the notebook is finished"))
             i = self.chapter
             ch = self._chapter(i)
             if ch.get("choose"):
-                raise ValueError("the last page is yours to turn: drive to the airport from the Story window")
+                raise ValueError(tr("the last page is yours to turn: drive to the airport from the Story window"))
             if ch.get("manual"):
-                raise ValueError("Molaö decides at the Ladunö, one evening soon")
+                raise ValueError(tr("Molaö decides at the Ladunö, one evening soon"))
             if ch.get("turn") == "storm" and self._met_all(ch["needs"]) and not self._storm_ok(self._abs()):
-                raise ValueError("not yet: the wet season is coming, wait for the storm")
+                raise ValueError(tr("not yet: the wet season is coming, wait for the storm"))
             if ch.get("handover") and self._met_all(ch["needs"]) and self._waiting(ch):
-                raise ValueError("not yet: the coast has more to tell you before the Sowuli")
+                raise ValueError(tr("not yet: the coast has more to tell you before the Sowuli"))
             self._turn(i, ch, self._abs())
             return {"chapter": i}
         if action == "step":
             if who not in CHAINS:
-                raise ValueError(f"no story for {who!r}")
+                raise ValueError(tr("no story for {who}", who=repr(who)))
             k = self.chains[who]
             st = self._step(who, k)
             if st is None:
-                raise ValueError("their story is told")
+                raise ValueError(tr("their story is told"))
             if st["post"]:                               # still on the coast tonight, or gone already: either way, a letter
-                raise ValueError(f"{NB[who][1]} is away: his news will come by post" if who in self.away()
-                                 else f"{NB[who][1]} will send this part by post, after he has gone home")
+                raise ValueError(tr("{name} is away: his news will come by post", name=NB[who][1]) if who in self.away()
+                                 else tr("{name} will send this part by post, after he has gone home", name=NB[who][1]))
             if self.hearts(who) < st["hearts"]:
-                raise ValueError(f"needs {st['hearts']} hearts")
+                raise ValueError(tr("needs {n} hearts", n=st['hearts']))
             if st.get("when") == "festival" and not self.today.get("festival"):
-                raise ValueError("not today: this part is told on a feast day")
+                raise ValueError(tr("not today: this part is told on a feast day"))
             self._settle(st["needs"], st["reward"])
             for f in st.get("sets", ()):
                 self.flag(f)
@@ -2573,12 +2623,12 @@ class Farm(Talk):
         if action == "choose":                           # a story decision, answered in the speech box
             cid, pick = m.get("id"), m.get("pick")
             if cid not in STORY_CHOICES or p["choice"] != cid:
-                raise ValueError("nothing to decide right now")
+                raise ValueError(tr("nothing to decide right now"))
             opts = STORY_CHOICES[cid]["options"]
             if not isinstance(pick, int) or isinstance(pick, bool) or not 0 <= pick < len(opts):
-                raise ValueError("pick one of the answers")
+                raise ValueError(tr("pick one of the answers"))
             if cid == "ladunoe" and (self.chapter != LADU_CH or not self._met_all(self._chapter(LADU_CH)["needs"])):
-                raise ValueError("not ready yet")
+                raise ValueError(tr("not ready yet"))
             for f in opts[pick]["sets"]:
                 self.flag(f)
             p["choice"] = None
@@ -2602,10 +2652,10 @@ class Farm(Talk):
         if action == "fund":
             fid = m.get("id")
             if fid not in FUNDS:
-                raise ValueError(f"no fund {fid!r}")
+                raise ValueError(tr("no fund {fid}", fid=repr(fid)))
             why = self.fund_lock(fid)
             if why:
-                raise ValueError("already paid" if why == "paid" else why)
+                raise ValueError(tr("already paid") if why == "paid" else why)
             cost = self.fund_cost(fid)
             self._pay(cost)
             p["funds"].append(fid)
@@ -2614,37 +2664,37 @@ class Farm(Talk):
         if action == "note":                             # the page saw something the farm can't (the Löwatö)
             nid = m.get("id")
             if nid not in NOTE_EVENTS:
-                raise ValueError("no such note")
+                raise ValueError(tr("no such note"))
             self._story_event(nid)
             return {"note": nid}
         if action == "grave":
             if "notebook" not in self.keeps:
-                raise ValueError("find Grandpa's notebook first")
+                raise ValueError(tr("find Grandpa's notebook first"))
             if "ch1_grave" in p["beats"]:
-                raise ValueError("you sat with him already")
+                raise ValueError(tr("you sat with him already"))
             self._story_event("grave")
             return {"beat": "ch1_grave"}
         if action == "town":                             # Pak Halawa's bus to Gawalo, to see Nenek
             if self.chapter != LADU_CH or "nenek_town" in self.talk["flags"] or "notebook" not in self.keeps:
-                raise ValueError("Nenek isn't expecting you in Gawalo just now")
+                raise ValueError(tr("Nenek isn't expecting you in Gawalo just now"))
             if not 5 <= self._hour < 12:
-                raise ValueError("Pak Halawa's bus leaves in the morning")
+                raise ValueError(tr("Pak Halawa's bus leaves in the morning"))
             self._story_event("town")
             return {"beat": "ch6_nenek_town"}
         if action == "page":                             # the second notebook, after the ending
             pid = m.get("id")
             if not self.ended:
-                raise ValueError("the second notebook starts after the drive to Toyawa")
+                raise ValueError(tr("the second notebook starts after the drive to Toyawa"))
             if pid not in PAGE:
-                raise ValueError(f"no page {pid!r}")
+                raise ValueError(tr("no page {pid}", pid=repr(pid)))
             if pid in p["pages"]:
-                raise ValueError("that page is written")
+                raise ValueError(tr("that page is written"))
             pg = PAGE[pid]
             self._settle(pg["needs"], pg["reward"])
             p["pages"].append(pid)
             self.events.append({"type": "page", "id": pid, "title": pg["title"]})
             return {"page": pid}
-        raise ValueError(f"unknown story action {action!r}")
+        raise ValueError(tr("unknown story action {action}", action=repr(action)))
 
     # ------------------------------------------------------------------ the plot and old saves
     def _plot_after_load(self):
@@ -2762,7 +2812,7 @@ class Farm(Talk):
             self.problems_on = bool(m["on"])
             return None
         if c == "weather":
-            raise ValueError("the weather follows the seasons now")
+            raise ValueError(tr("the weather follows the seasons now"))
         if c == "merchant":
             return self.buy_from_merchant()
         if c == "sell":
@@ -2799,19 +2849,19 @@ class Farm(Talk):
             return r
         hi = int(m.get("house", 0))
         if not 0 <= hi < len(self.houses):
-            raise ValueError("no such greenhouse")
+            raise ValueError(tr("no such greenhouse"))
         house = self.houses[hi]
         if c == "plant":
             z, crop = int(m["zone"]), m["crop"]
             if z >= self.open_beds[hi]:
-                raise ValueError("this bed is not built yet")
+                raise ValueError(tr("this bed is not built yet"))
             if crop not in CROP_TREE:
-                raise ValueError(f"unknown crop {crop!r}")
+                raise ValueError(tr("unknown crop {crop}", crop=repr(crop)))
             why = self.crop_lock(crop)
             if why:
-                raise ValueError(f"{CROPS[crop]['name']} is locked: {why}")
+                raise ValueError(tr("{crop} is locked: {why}", crop=CROPS[crop]['name'], why=why))
             if self.seeds.get(crop, 0) < 1:
-                raise ValueError(f"no {CROPS[crop]['name'].lower()} seed: buy a packet at the market")
+                raise ValueError(tr("no {crop} seed: buy a packet at the market", crop=CROPS[crop]['name'].lower()))
             r = self._call(house, m)
             self.seeds[crop] -= 1
             bed = house.beds[z]
@@ -2822,11 +2872,11 @@ class Farm(Talk):
         if c == "harvest":
             return self._harvest(hi, int(m["zone"]))
         if c == "water" and int(m["zone"]) >= self.open_beds[hi]:
-            raise ValueError("this bed is not built yet")
+            raise ValueError(tr("this bed is not built yet"))
         if c == "refill":
             part = "acid" if m["tank"] == "acid" else "fertilizer"
             if self.parts[part] < 1:
-                raise ValueError("needs " + self._name(part))
+                raise ValueError(tr("needs {what}", what=self._name(part)))
             r = self._call(house, m)
             self.parts[part] -= 1
             return r
@@ -2840,13 +2890,13 @@ class Farm(Talk):
         a = m["action"]
         if a == "start":                                 # practice: a random fault, nothing at stake
             if self.trouble:
-                raise ValueError("a problem is already running")
+                raise ValueError(tr("a problem is already running"))
             self.start_trouble(hi, self.rng.choice(WEB_FAULTS), "practice")
             return None
         if not self.trouble:
-            raise ValueError("nothing to diagnose right now")
-        tr = self.trouble
-        h = self.houses[tr["house"]]
+            raise ValueError(tr("nothing to diagnose right now"))
+        tb = self.trouble
+        h = self.houses[tb["house"]]
         if a == "inspect":                               # the tools a check needs: the ladder only changes what you see
             need = dg.TOOL_OF.get(m.get("how"))
             lent = False
@@ -2854,13 +2904,13 @@ class Farm(Talk):
                 if need == "hand_meters" and h.challenge and h.challenge.get("lend"):
                     lent = True                          # Kak Yuni's hand meters, for this one reading
                 else:
-                    raise ValueError(f"needs the {TL[need][1].lower()} (market)")
+                    raise ValueError(tr("needs the {tool} (market)", tool=TL[need][1].lower()))
             m = {**m, "ladder": "ladder" in self.tools}
-            r = self._call(h, {**m, "house": tr["house"]})
+            r = self._call(h, {**m, "house": tb["house"]})
             if lent and h.challenge:                     # used up only by a reading that went through
                 h.challenge["lend"] = False
         else:
-            r = self._call(h, {**m, "house": tr["house"]})
+            r = self._call(h, {**m, "house": tb["house"]})
         if "result" not in r:
             return r
         self.trouble = None
@@ -2874,22 +2924,22 @@ class Farm(Talk):
                                                 for c in res["clues"]):
                 self._award("by_the_book")
         fault = h.challenge_fault
-        ev = {"type": tr["kind"] + ("_solved" if res["correct"] else "_failed"), "house": tr["house"],
-              "item": tr["item"], "title": tr["title"], "fault": res["title"]}
+        ev = {"type": tb["kind"] + ("_solved" if res["correct"] else "_failed"), "house": tb["house"],
+              "item": tb["item"], "title": tb["title"], "fault": res["title"]}
         if res["correct"]:                               # found it: it stays broken until it is repaired
             h.b.fault(fault, True)
-            self.repairs.append({"house": tr["house"], "fault": fault, "kind": tr["kind"], "item": tr["item"]})
+            self.repairs.append({"house": tb["house"], "fault": fault, "kind": tb["kind"], "item": tb["item"]})
             ev["needs"] = self.missing(FIX[fault])
             if sc:                                       # found in the scene window: the sleuth bonus
                 ev["stars"] = sc["stars"]
-                if tr["kind"] == "problem":
+                if tb["kind"] == "problem":
                     bonus = min(SLEUTH_BONUS, round(SLEUTH_BONUS * sc["k"]))
                     self.coins += bonus
                     ev["bonus"] = res["bonus"] = bonus
                 else:
                     self.gain_xp(SLEUTH_XP * sc["stars"])
                     ev["xp"] = res["xp"] = SLEUTH_XP * sc["stars"]
-        elif tr["kind"] == "problem":
+        elif tb["kind"] == "problem":
             self.coins = max(0.0, self.coins - CALLOUT_FEE)
         self.events.append(ev)
         return r
@@ -2969,12 +3019,24 @@ class Farm(Talk):
 
     def _trouble_save(self):
         """A running problem and the clues found so far (the test run is not kept: AUTO comes back on load)."""
-        tr = self.trouble
-        ch = tr and self.houses[tr["house"]].challenge
+        tb = self.trouble
+        ch = tb and self.houses[tb["house"]].challenge
         if not ch:
             return None
-        return {**tr, "fault": ch["fault"], "clues": ch["clues"], "rung": ch["hints"], "attempts": ch["attempts"],
-                "lend": ch["lend"]}
+        # no display strings but the notebook: a roadblock's title is rebuilt from its item on load, and the clue texts
+        # carry the language they were read in (read again on load in another language)
+        return {**{k: v for k, v in tb.items() if k != "title"}, "fault": ch["fault"], "clues": ch["clues"],
+                "rung": ch["hints"], "attempts": ch["attempts"], "lend": ch["lend"], "lang": i18n.LANG}
+
+    @staticmethod
+    def _roadblock_title(item):
+        """The shop title of a roadblocked build (see shop()), in the current language."""
+        if item not in ROADBLOCKS:
+            return None
+        kind, *rest = item.split(":")
+        if kind == "bed":
+            return tr("{house} bed {n}", house=HOUSE_NAMES[int(rest[0])], n=int(rest[1]) + 1)
+        return tr("Greenhouse {house}", house=HOUSE_NAMES[int(rest[0])])
 
     def _load_trouble(self, t):
         if not isinstance(t, dict) or t.get("fault") not in WEB_FAULTS or t.get("kind") not in ("problem", "roadblock", "practice"):
@@ -2984,10 +3046,21 @@ class Farm(Talk):
             return
         if t["kind"] == "roadblock" and t.get("item") not in ROADBLOCKS:
             return
-        self.start_trouble(hi, t["fault"], t["kind"], t.get("item"), t.get("title"), quiet=True)
-        ch = self.houses[hi].challenge
+        self.start_trouble(hi, t["fault"], t["kind"], t.get("item"), self._roadblock_title(t.get("item")), quiet=True)
+        house = self.houses[hi]
+        ch = house.challenge
         clues = [c for c in t.get("clues") or [] if isinstance(c, dict) and c.get("asm") in dg.ASSEMBLIES
                  and c.get("how") in dg.METHODS and isinstance(c.get("text"), str)]
+        if t.get("lang", "en") != i18n.LANG:             # read in another language: check again now, here (a test run is not kept)
+            again = []
+            for c in clues:
+                if c["how"] == "test" or c["how"] not in dg.ASSEMBLIES[c["asm"]][3]:
+                    continue
+                try:
+                    again.append({**c, **dg.reading(house, c["asm"], c["how"])})
+                except (KeyError, ValueError, TypeError, IndexError):
+                    continue
+            clues = again
         ch["clues"] = [{"id": f"{c['asm']}.{c['how']}", "asm": c["asm"], "how": c["how"], "k": str(c.get("k", "")),
                         "v": c.get("v") if isinstance(c.get("v"), dict) else {}, "text": c["text"][:300],
                         "flag": c.get("flag") if c.get("flag") in dg.RANK else dg.OK, "pending": bool(c.get("pending")),
@@ -2998,7 +3071,7 @@ class Farm(Talk):
 
     def _load(self, d: dict):
         if d.get("v") not in (1, 2):
-            raise ValueError("unknown save version")
+            raise ValueError(tr("unknown save version"))
         self.coins, self.xp, self.kg = float(d["coins"]), float(d["xp"]), float(d["kg"])
         xpv = d.get("xpv", 1)
         if not isinstance(xpv, (int, float)) or isinstance(xpv, bool) or xpv < 2:                          # saved when xp was kg harvested: keep the level and the way to the next
@@ -3150,7 +3223,8 @@ def meta() -> str:
               "achievements": [{"id": i, "title": t, "desc": d} for i, t, d in ACHIEVEMENTS],
               "upgrades": [{"id": u[0], "title": u[1], "desc": u[2], "cost": u[3], "level": u[4],
                             "parks": sorted(u[5])} for u in UPGRADES],
-              "items": [{"id": i[0], "title": i[1], "desc": i[2], "cost": i[3], "minutes": i[4]} for i in ITEMS],
+              "items": [{"id": i[0], "title": i[1], "short": ITEM_SHORT[i[0]]["short"], "desc": i[2], "cost": i[3], "minutes": i[4]}
+                        for i in ITEMS],
               "groups": GROUPS, "ach_bonus": ACH_BONUS, "problem_reward": PROBLEM_REWARD,
               "callout_fee": CALLOUT_FEE, "sleuth_bonus": SLEUTH_BONUS, "tech_fee": TECH_FEE, "clean_fix_xp": CLEAN_FIX_XP, "fix": FIX,
               "tools": [{"id": t[0], "title": t[1], "desc": t[2], "cost": t[3]} for t in TOOLS],
@@ -3170,7 +3244,8 @@ def meta() -> str:
               "bike_k": BIKE_K, "city_market_k": CITY_MARKET_K, "wholesale_k": WHOLESALE_K, "wholesale_pack": WHOLESALE_PACK, "cheats": {k: v[2] for k, v in CHEATS.items()},
               "furniture": [{"id": f[0], "title": f[1], "cost": f[2], "w": f[3], "h": f[4], "layer": f[5]} for f in FURNITURE],
               "home_looks": [{"id": c[0], "title": c[1], "cost": c[2]} for c in HOME_LOOKS],
-              "pens": {k: {"title": v[0], "animal": v[1], "cap": v[2], "cost": v[3], "level": v[4]} for k, v in PENS.items()},
+              "pens": {k: {"title": v[0], "short": PEN_SHORT[k]["short"], "animal": v[1], "cap": v[2], "cost": v[3], "level": v[4]}
+                       for k, v in PENS.items()},
               "shrooms": {k: {kk: v[kk] for kk in ("name", "local", "bag", "sell", "flushes", "spawn_h", "fruit_h", "t", "rh")} for k, v in SPECIES.items()},
               "shroom_ups": {k: {"title": v[0], "desc": v[1], "cost": v[2], "level": v[3]} for k, v in SHROOM_UPS.items()},
               "shroom_build": {"cost": SHROOM_COST, "level": SHROOM_LEVEL},

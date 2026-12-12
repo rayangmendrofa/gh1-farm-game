@@ -6,7 +6,7 @@
 // npcName, icoSrc, tone, hiss, sfx, toast, Cinema, Stage, Games) come from the other scripts.
 const Fanfare = (() => {
   const W = 320, H = 180;
-  const clean = s => String(s).normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[“”"‘’]/g, "'").replace(/&/g, "and").replace(/×/g, "x");   // the pixel font has no ×, " or &
+  const clean = I18N.clean;            // the pixel font has no ×, " or &, and no accents
   const ease = q => 1 - (1 - q) ** 3;
   const clamp = q => Math.max(0, Math.min(1, q));
   let el = null, cv, run = null, idleSince = 0, handing = 0;   // handing: a scene is about to follow, so nothing may slip in between
@@ -34,7 +34,8 @@ const Fanfare = (() => {
       #fanfare.out{animation:fanOut .35s steps(5) forwards} @keyframes fanOut{to{opacity:0}}
       #fanfare canvas{image-rendering:pixelated} .fanIco{position:fixed;z-index:48;width:32px;height:32px;image-rendering:pixelated;pointer-events:none;filter:drop-shadow(2px 2px 0 #070914)}
       .fanPulse{animation:fanPulse .6s steps(4)} @keyframes fanPulse{30%{transform:scale(1.25);filter:brightness(1.6)}}
-      .fanBang{position:fixed;z-index:3;pointer-events:none;image-rendering:pixelated;transform:translate(-50%,-100%)}`;
+      .fanBang{position:fixed;z-index:3;pointer-events:none;image-rendering:pixelated;transform:translate(-50%,-100%)}
+      .fanLbl{position:fixed;left:0;top:0;white-space:nowrap;pointer-events:none;line-height:1.3;letter-spacing:0}`;
     document.head.append(css);
     el = document.createElement("div"); el.id = "fanfare"; el.hidden = true;
     el.innerHTML = `<canvas width="${W}" height="${H}"></canvas>`;
@@ -51,14 +52,63 @@ const Fanfare = (() => {
     cv.style.width = Math.round(W * scale) + "px"; cv.style.height = Math.round(H * scale) + "px";
   }
   addEventListener("resize", fit);
+  // Thai on this little canvas would be about 8 px on a phone: those words are HTML labels over it instead, from a pool
+  // made once (only text and transform change per frame), at the Thai font stack, never smaller than 13 px
+  const THAI = /[\u0E00-\u0E7F]/, lbls = [], LW = new Map();
+  let lblN = 0, box = null;
+  const lblPx = (big, k) => Math.max(13, Math.round((big ? 9 : 7) * k * scale));
+  function lblW(s, big, k) {            // width in canvas pixels
+    const px = lblPx(big, k), key = s + "|" + px;
+    let w = LW.get(key);
+    if (w === undefined) {
+      const m = (lblW.m || (lblW.m = document.createElement("canvas").getContext("2d")));
+      m.font = `600 ${px}px ${I18N.SCRIPT_STACK}`; w = m.measureText(s).width / scale;
+      if (LW.size > 300) LW.clear();
+      LW.set(key, w);
+    }
+    return w;
+  }
+  function label(s, x, y, c, big, k, center, shadow) {
+    const w = lblW(s, big, k), px = lblPx(big, k), m = g.getTransform(), cx = center ? x - w / 2 : x;
+    const X = m.a * cx + m.c * y + m.e, Y = m.b * cx + m.d * y + m.f;   // through the canvas transform, in canvas px
+    if (!box) box = cv.getBoundingClientRect();
+    let e = lbls[lblN];
+    if (!e) { e = document.createElement("span"); e.className = "fanLbl"; el.appendChild(e); lbls.push(e); }
+    lblN++;
+    if (e.textContent !== s) e.textContent = s;
+    const st = e.style;
+    st.font = `600 ${px}px ${I18N.SCRIPT_STACK}`; st.color = c; st.opacity = g.globalAlpha;
+    st.textShadow = shadow ? `${Math.max(1, Math.round(k * scale / 2))}px ${Math.max(1, Math.round(k * scale / 2))}px 0 #070914` : "none";
+    const rot = Math.atan2(m.b, m.a), sc = Math.hypot(m.a, m.b);   // a rotated or scaled draw (the DONE stamp): the label follows
+    const turn = Math.abs(rot) > 0.001 || Math.abs(sc - 1) > 0.01 ? ` rotate(${rot.toFixed(3)}rad) scale(${sc.toFixed(3)})` : "";
+    st.transformOrigin = `0 ${Math.round(px * 0.3)}px`;                     // the anchor point (x, y) itself
+    st.transform = `translate(${Math.round(box.left + X * box.width / W)}px, ${Math.round(box.top + Y * box.height / H - px * 0.3)}px)${turn}`;
+    st.display = "";
+    return w;
+  }
+  function labelsDone() { for (let i = lblN; i < lbls.length; i++) if (lbls[i].style.display !== "none") lbls[i].style.display = "none"; lblN = 0; box = null; }
   // words in the game's pixel letters: k times size; returns the width
-  function word(s, x, y, c, big, k = 1, center = false) {
-    const im = wordImage(clean(s).toUpperCase(), c, big), w = im.width * k;
+  function word(s, x, y, c, big, k = 1, center = false, shadow = false) {
+    if (I18N.lang === "th" && THAI.test(s)) return label(String(s), x, y, c, big, k, center, shadow);
+    const im = wordImage(clean(s).toUpperCase(), c, big);
+    if (im.k) {                         // letters the pixel font lacks (see wordImage): drawn at a third, the pixel rows on y
+      const w = im.width / im.k * k;
+      g.drawImage(im, Math.round(center ? x - w / 2 : x), Math.round(y - im.top * k), w, im.height / im.k * k);
+      return w;
+    }
+    const w = im.width * k;
     g.drawImage(im, Math.round(center ? x - w / 2 : x), Math.round(y), w, im.height * k);
     return w;
   }
-  const wordW = (s, big, k = 1) => wordImage(clean(s).toUpperCase(), "#000", big).width * k;
-  function shadowWord(s, x, y, c, big, k, center) { word(s, x + k, y + k, "#070914", big, k, center); return word(s, x, y, c, big, k, center); }
+  const wordW = (s, big, k = 1) => {
+    if (I18N.lang === "th" && THAI.test(s)) return lblW(String(s), big, k);
+    const im = wordImage(clean(s).toUpperCase(), "#000", big);
+    return im.width / (im.k || 1) * k;
+  };
+  function shadowWord(s, x, y, c, big, k, center) {
+    if (I18N.lang === "th" && THAI.test(s)) return word(s, x, y, c, big, k, center, true);   // one label, with a text shadow
+    word(s, x + k, y + k, "#070914", big, k, center); return word(s, x, y, c, big, k, center);
+  }
   const HEART = ["11011", "11111", "11111", "01110", "00100"];
   function heart(x, y, c = "#e0574b") { HEART.forEach((r, j) => [...r].forEach((b, i) => b === "1" && R(x + i, y + j, 1, 1, c))); }
   function star(x, y, n, c = "#fff4c0") { R(x - n, y, 2 * n + 1, 1, c); R(x, y - n, 1, 2 * n + 1, c); if (n > 1) R(x - 1, y - 1, 3, 3, c); }
@@ -110,7 +160,8 @@ const Fanfare = (() => {
     for (let x = 24; x < 300; x += 10) R(x, y0 + 5, 4, 1, "#c84a50");
     face(ev.who, 52, 83, 26, now);
     const tx = 92;
-    shadowWord(`${npcName(ev.who)}'s story · part ${k} of ${n}`, tx, y0 + 8, "#f6efdc", false, 1);
+    if (!r.head) r.head = I18N.t("{name}'s story · part {k} of {n}", {name: npcName(ev.who), k: I18N.num(k), n: I18N.num(n)});   // once per run, not per frame
+    shadowWord(r.head, tx, y0 + 8, "#f6efdc", false, 1);
     if (t > 560) {                                             // the title, stamped in
       const s = clamp((t - 560) / 130), kk = s < 1 ? 3 - s : 2, title = clean(ev.title);
       const big = wordW(title, true, 2) > 210 ? 1 : 2, k2 = big === 2 ? kk : Math.max(1, kk - 1);
@@ -151,24 +202,25 @@ const Fanfare = (() => {
     page(L, 159); page(161, Rr); R(159, top, 2, bot - top, "#c9b98f"); R(L + 10, top, 1, bot - top, "#e0a0a0");
     if (open < 1) { g.restore(); return; }
     // the finished page: its goals, ticked off
-    word(`page ${ev.chapter + 1} · ${clean(ch.title)}`, 30, top + 6, "#8a3a5a", false, 1);
+    if (!r.head) r.head = I18N.t("page {n} · {title}", {n: I18N.num(ev.chapter + 1), title: clean(ch.title)});   // once per run, not per frame
+    word(r.head, 30, top + 6, "#8a3a5a", false, 1);
     needs.forEach((nd, j) => {
       let s; try { s = clean(needText({k: nd[0], a: nd.slice(1)})); } catch { s = "..."; }
       const y = top + 22 + j * 14;
-      if (s.length > 28) s = s.slice(0, 27) + "..";
+      if (I18N.width(s) > 28) s = s.slice(0, 27) + "..";
       word(s, 42, y, "#2a3a78", false, 1);
       R(31, y - 1, 7, 7, "#2a3a78"); R(32, y, 5, 5, "#f1ecd8");
       const at = 800 + j * 180;
       if (t > at) { tick(32, y - 1); if (!r.tk[j]) { r.tk[j] = 1; play("tick", j * 2); } }
     });
     const rw = clean(rewardText(ev.reward) || "");
-    if (t > T1 + 350 && rw) word(rw.length > 30 ? rw.slice(0, 29) + ".." : rw, 96, bot - 14, "#2a2238", false, 1, true);
+    if (t > T1 + 350 && rw) word(I18N.width(rw) > 30 ? rw.slice(0, 29) + ".." : rw, 96, bot - 14, "#2a2238", false, 1, true);
     if (t > T1) {                                               // DONE, in red, at a slant
       const s = clamp((t - T1) / 150), k = 3 - 2 * s;
       if (s >= 1 && !r.stamped) { r.stamped = true; r.shakeT = now; play("thump"); }
       g.save(); g.translate(96, 120); g.rotate(-0.22); g.scale(k, k); g.globalAlpha = 0.9 * Math.min(1, s * 1.5);
       R(-34, -13, 68, 26, "#c8403a"); R(-32, -11, 64, 22, "#f1ecd8"); R(-30, -9, 60, 18, "#c8403a"); R(-29, -8, 58, 16, "#f1ecd8");
-      word("DONE", 0, -7, "#c8403a", true, 2, true);
+      word(W_DONE, 0, -7, "#c8403a", true, 2, true);
       g.restore(); g.globalAlpha = 1;
       if (s >= 1) for (let d = 0; d < 7; d++) R(70 + ((d * 37) % 60), 104 + ((d * 23) % 34), 1, 1, "#c8403a");
     }
@@ -181,7 +233,7 @@ const Fanfare = (() => {
       else { const ww = (Rr - 161) * (ease(turn) * 2 - 1); R(160 - ww, top, ww, bot - top, "#fbf6e6"); R(160 - ww, top, 2, bot - top, "#c9b98f"); }
     }
     if (next && t > T1 + 850) {
-      const text = pageText(next, ev.chapter);
+      const text = r.text || (r.text = pageText(next, ev.chapter));
       let left = Math.floor((t - T1 - 850) / 22), px = 0, py = 0;
       text.forEach((ln, j) => {
         const big = j === 1 && wordW(ln, true) <= Rr - 172, n = Math.max(0, Math.min(ln.length, left)), y = top + (j === 0 ? 6 : j === 1 ? 20 : 34 + (j - 2) * 12);
@@ -196,13 +248,9 @@ const Fanfare = (() => {
     if (t > T1 + 500 && !r.flown) { r.flown = true; fly(ev.reward || [], [96, 150]); }
   }
   const chapterT1 = m => 800 + m * 180 + 120;
-  const pageText = (next, i) => [`page ${i + 2}`, clean(next.title), ...wrap(clean(next.page || ""), 30).slice(0, 2)];
-  function wrap(s, n) {
-    const out = []; let line = "";
-    for (const w of s.split(" ")) { if ((line + " " + w).trim().length > n) { out.push(line); line = w; } else line = (line + " " + w).trim(); }
-    if (line) out.push(line);
-    return out;
-  }
+  const W_DONE = I18N.t("DONE");         // the red stamp
+  const pageText = (next, i) => [I18N.t("page {n}", {n: I18N.num(i + 2)}), clean(next.title), ...wrap(clean(next.page || ""), 30).slice(0, 2)];
+  const wrap = (s, n) => I18N.wrap(s, n);   // Latin: the same breaks as ever; Thai: dictionary words, visible cells
 
   // ---------------------------------------------------------------- running them, one at a time
   function frame(now) {
@@ -210,7 +258,8 @@ const Fanfare = (() => {
     const t = now - run.t0;
     try {
       paintOn(cv, () => { g.clearRect(0, 0, W, H); (run.kind === "step" ? drawStep : drawChapter)(run, t, now); });
-    } catch (e) { console.warn("fanfare", e); end(); return; }
+      labelsDone();
+    } catch (e) { console.warn("fanfare", e); labelsDone(); end(); return; }
     if (t > run.dur) { end(); return; }
     requestAnimationFrame(frame);
   }
@@ -226,6 +275,7 @@ const Fanfare = (() => {
     const r = run;
     if (!r) return;
     run = null; idleSince = performance.now();
+    labelsDone();
     el.classList.add("out");
     setTimeout(() => { if (!run) { el.hidden = true; el.className = ""; } }, 360);
     if (r.then) { handing++; setTimeout(() => { try { r.then(); } catch (e) { console.warn(e); } finally { handing--; } }, 120); }
@@ -265,14 +315,14 @@ const Fanfare = (() => {
   let prev = null, lastTick = 0;
   const fired = new Set();
   const met = n => n.have >= n.need;
-  function needLabel(n) { try { return needText(n); } catch { return "a goal"; } }
+  function needLabel(n) { try { return needText(n); } catch { return t("a goal"); } }
   function watch() {
     if (!S || !S.farm || !S.farm.story || !META) return;
     const sy = S.farm.story, snap = {ch: sy.chapter, needs: (sy.needs || []).map(met), chains: {}};
     for (const [w, c] of Object.entries(sy.chains || {})) snap.chains[w] = {done: c.done, open: c.open, ok: (c.needs || []).map(met)};
     if (prev) {
       if (snap.ch === prev.ch) snap.needs.forEach((ok, j) => { const key = `ch${snap.ch}:${j}`;
-        if (ok && prev.needs[j] === false && !fired.has(key)) { fired.add(key); goal(key, 0, `Notebook · ${needLabel(sy.needs[j])}`); } });
+        if (ok && prev.needs[j] === false && !fired.has(key)) { fired.add(key); goal(key, 0, t("Notebook · {goal}", {goal: needLabel(sy.needs[j])})); } });
       for (const [w, c] of Object.entries(snap.chains)) {
         const p = prev.chains[w];
         if (!p || p.done !== c.done || !c.open || !p.open) continue;

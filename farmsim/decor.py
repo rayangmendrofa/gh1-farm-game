@@ -5,9 +5,12 @@ The place says where it is drawn (site/decor*.js): coop, pigs, barn, pasture, po
 """
 from __future__ import annotations
 
+from .i18n import localize
+
 # place key (as the client draws it) -> heading in the Farm book
 PLACES = {"coop": "Coop", "pigs": "Pig sty", "barn": "Barn", "pond": "Pond", "gh": "Greenhouses",
           "pasture": "Meadow", "orchard": "Grove"}
+PLACES = localize("decor.PLACES", PLACES)
 
 # id, place, title, cost, one line for the Farm book
 DECOR = (
@@ -93,6 +96,7 @@ DECOR = (
     ("decor:grove_hut", "orchard", "Watch hut", 25000,
      "A thatched hut on stilts with a mat, a kettle and the best view of the grove."),
 )
+DECOR = localize("decor.DECOR", DECOR)
 DE = {d[0]: d for d in DECOR}
 assert len(DE) == len(DECOR) and all(d[1] in PLACES for d in DECOR)
 

@@ -1,0 +1,4224 @@
+{
+ "_meta": {
+  "chunk": "U4",
+  "lang": "id",
+  "source_rev": "1c03b37"
+ },
+ "entries": [
+  {
+   "en": "A FARM THAT RUNS ITSELF,\nKEPT BY GOOD PEOPLE,\nSO THE FAMILY CAN\nCOME HOME TO REST,\nNOT TO WORK.",
+   "ref": "site/cinema.js:45",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "KEBUN YANG JALAN SENDIRI,\nDIJAGA ORANG-ORANG BAIK,\nAGAR KELUARGA BISA\nPULANG UNTUK ISTIRAHAT,\nBUKAN UNTUK BEKERJA."
+  },
+  {
+   "en": "Skip ▸▸",
+   "ref": "site/cinema.js:90",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lewati ▸▸",
+   "also": [
+    "site/stage.js:38"
+   ]
+  },
+  {
+   "en": "A farm that runs itself",
+   "ref": "site/cinema.js:119",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kebun yang jalan sendiri"
+  },
+  {
+   "en": "YOU",
+   "ref": "site/cinema.js:150",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "KAMU"
+  },
+  {
+   "en": "Bed {n}",
+   "ref": "site/diagnose.js:43",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Petak {n}"
+  },
+  {
+   "en": "Vent",
+   "ref": "site/diagnose.js:44",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ventilasi"
+  },
+  {
+   "en": "Net",
+   "ref": "site/diagnose.js:44",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Jaring"
+  },
+  {
+   "en": "Fog",
+   "ref": "site/diagnose.js:44",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kabut"
+  },
+  {
+   "en": "Mast",
+   "ref": "site/diagnose.js:44",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tiang"
+  },
+  {
+   "en": "Pad",
+   "ref": "site/diagnose.js:44",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pad"
+  },
+  {
+   "en": "Strainer",
+   "ref": "site/diagnose.js:45",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Saringan"
+  },
+  {
+   "en": "Main line",
+   "ref": "site/diagnose.js:46",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pipa utama"
+  },
+  {
+   "en": "Acid",
+   "ref": "site/diagnose.js:47",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Asam"
+  },
+  {
+   "en": "Dosing",
+   "ref": "site/diagnose.js:47",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dosis"
+  },
+  {
+   "en": "CLIMATE",
+   "ref": "site/diagnose.js:49",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "IKLIM"
+  },
+  {
+   "en": "WATER · FEED",
+   "ref": "site/diagnose.js:49",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "AIR · NUTRISI"
+  },
+  {
+   "en": "MAIN LINE",
+   "ref": "site/diagnose.js:49",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "PIPA UTAMA"
+  },
+  {
+   "en": "MAST",
+   "ref": "site/diagnose.js:49",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "TIANG"
+  },
+  {
+   "en": "VENT",
+   "ref": "site/diagnose.js:49",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "VENTILASI"
+  },
+  {
+   "en": "NET",
+   "ref": "site/diagnose.js:49",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "JARING"
+  },
+  {
+   "en": "FANS",
+   "ref": "site/diagnose.js:49",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "KIPAS"
+  },
+  {
+   "en": "PAD",
+   "ref": "site/diagnose.js:49",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "PAD"
+  },
+  {
+   "en": "Pad-and-fan cooling",
+   "ref": "site/diagnose.js:57",
+   "who": null,
+   "mood": null,
+   "max": 20,
+   "soft": true,
+   "tr": "Pendingin pad-kipas"
+  },
+  {
+   "en": "Close",
+   "ref": "site/diagnose.js:103",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tutup",
+   "also": [
+    "site/diagnose.js:452",
+    "site/index.html:733"
+   ]
+  },
+  {
+   "en": "The greenhouse: tap a part to inspect it",
+   "ref": "site/diagnose.js:104",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Rumah kaca: ketuk bagian untuk diperiksa"
+  },
+  {
+   "en": "Parts",
+   "ref": "site/diagnose.js:105",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bagian"
+  },
+  {
+   "en": "Ask Kak Yuni",
+   "ref": "site/diagnose.js:107",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tanya Kak Yuni"
+  },
+  {
+   "en": "Diagnose ▸",
+   "ref": "site/diagnose.js:107",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Diagnosis ▸"
+  },
+  {
+   "en": "no active alarm",
+   "ref": "site/diagnose.js:320",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "tak ada alarm"
+  },
+  {
+   "en": "Checks {n}",
+   "ref": "site/diagnose.js:322",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Cek {n}"
+  },
+  {
+   "en": "Check a part first: Diagnose names a part a check or an alarm points at.",
+   "ref": "site/diagnose.js:368",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Periksa bagian dulu: lewat Diagnosis kamu menyebut bagian yang ditunjuk cek atau alarm."
+  },
+  {
+   "en": "Notebook ({n})",
+   "ref": "site/diagnose.js:369",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Catatan ({n})"
+  },
+  {
+   "en": "TO REPAIR · {h}",
+   "ref": "site/diagnose.js:370",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "PERLU DIPERBAIKI · {h}"
+  },
+  {
+   "en": "ALL QUIET IN {h}",
+   "ref": "site/diagnose.js:370",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "SEMUA TENANG DI {h}"
+  },
+  {
+   "en": "Found: still to repair",
+   "ref": "site/diagnose.js:385",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ketemu: belum diperbaiki"
+  },
+  {
+   "en": "Get {x} at the market",
+   "ref": "site/diagnose.js:386",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Beli {x} di pasar",
+   "also": [
+    "site/diagnose.js:451"
+   ]
+  },
+  {
+   "en": "Repair now",
+   "ref": "site/diagnose.js:387",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Perbaiki sekarang",
+   "also": [
+    "site/diagnose.js:452"
+   ]
+  },
+  {
+   "en": "Nothing to find here",
+   "ref": "site/diagnose.js:388",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tidak ada yang perlu dicari"
+  },
+  {
+   "en": "No problem is running in this greenhouse. The scene still shows it live: watch the water move.",
+   "ref": "site/diagnose.js:388",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tidak ada masalah di rumah kaca ini. Adegannya tetap berjalan langsung: lihat airnya mengalir."
+  },
+  {
+   "en": "NOTEBOOK",
+   "ref": "site/diagnose.js:393",
+   "who": null,
+   "mood": null,
+   "max": 22,
+   "soft": true,
+   "tr": "CATATAN",
+   "also": [
+    "site/notify.js:13"
+   ]
+  },
+  {
+   "en": "{n} checks",
+   "ref": "site/diagnose.js:393",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{n} cek"
+  },
+  {
+   "en": "Tap a part in the picture (or a button above) and check it. Red outlines are where the PLC's alarms point. What you find is written here. Once a check or an alarm points at a part, Diagnose ▸ lets you name it.",
+   "ref": "site/diagnose.js:394",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ketuk bagian di gambar (atau tombol di atas) lalu periksa. Garis merah menandai tempat yang ditunjuk alarm PLC. Temuanmu dicatat di sini. Begitu cek atau alarm menunjuk suatu bagian, Diagnosis ▸ bisa menyebutnya."
+  },
+  {
+   "en": "on",
+   "ref": "site/diagnose.js:399",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "nyala"
+  },
+  {
+   "en": "off",
+   "ref": "site/diagnose.js:399",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "mati"
+  },
+  {
+   "en": "level {v} %",
+   "ref": "site/diagnose.js:400",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "level {v} %"
+  },
+  {
+   "en": "ref {v} L/h",
+   "ref": "site/diagnose.js:404",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "ref {v} L/h",
+   "also": [
+    "site/diagnose.js:405"
+   ]
+  },
+  {
+   "en": "drain today {v} L",
+   "ref": "site/diagnose.js:406",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "buangan hari ini {v} L"
+  },
+  {
+   "en": "acid {v} %",
+   "ref": "site/diagnose.js:407",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "asam {v} %"
+  },
+  {
+   "en": "set {v}",
+   "ref": "site/diagnose.js:407",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "set {v}",
+   "also": [
+    "site/diagnose.js:408"
+   ]
+  },
+  {
+   "en": "Not installed: {u} in the Farm book.",
+   "ref": "site/diagnose.js:415",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Belum terpasang: {u} di buku kebun."
+  },
+  {
+   "en": "20 s in MAN",
+   "ref": "site/diagnose.js:423",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "20 dtk di MAN"
+  },
+  {
+   "en": "at the market",
+   "ref": "site/diagnose.js:423",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "di pasar"
+  },
+  {
+   "en": "Kak Yuni's",
+   "ref": "site/diagnose.js:423",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "punya Kak Yuni"
+  },
+  {
+   "en": "from the ground",
+   "ref": "site/diagnose.js:423",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "dari bawah"
+  },
+  {
+   "en": "Back to the notebook",
+   "ref": "site/diagnose.js:428",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kembali ke catatan"
+  },
+  {
+   "en": "Which part failed?",
+   "ref": "site/diagnose.js:434",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bagian mana yang rusak?"
+  },
+  {
+   "en": "Only parts your checks or an alarm point at.",
+   "ref": "site/diagnose.js:435",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hanya bagian yang ditunjuk cek atau alarm."
+  },
+  {
+   "en": "{part}: what failed?",
+   "ref": "site/diagnose.js:439",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{part}: apa yang rusak?"
+  },
+  {
+   "en": "Which clues prove it?",
+   "ref": "site/diagnose.js:442",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Petunjuk mana yang membuktikannya?"
+  },
+  {
+   "en": "Tick up to three (optional): the right evidence earns a little more.",
+   "ref": "site/diagnose.js:443",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Centang sampai tiga (opsional): bukti yang tepat dapat bonus kecil."
+  },
+  {
+   "en": "No checks yet.",
+   "ref": "site/diagnose.js:444",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Belum ada cek."
+  },
+  {
+   "en": "That's it: diagnose",
+   "ref": "site/diagnose.js:445",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Itu dia: diagnosis"
+  },
+  {
+   "en": "Called off.",
+   "ref": "site/diagnose.js:454",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dibatalkan."
+  },
+  {
+   "en": "Not it.",
+   "ref": "site/diagnose.js:454",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bukan itu."
+  },
+  {
+   "en": "It was {part}: {mode}",
+   "ref": "site/diagnose.js:454",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ternyata {part}: {mode}"
+  },
+  {
+   "en": "{n} stars",
+   "ref": "site/diagnose.js:455",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{n} bintang"
+  },
+  {
+   "en": "+{n} coins sleuth bonus",
+   "ref": "site/diagnose.js:456",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "+{n} koin bonus detektif"
+  },
+  {
+   "en": "The technician came and fixed it (−{n}).",
+   "ref": "site/diagnose.js:457",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Teknisi datang dan memperbaikinya (−{n})."
+  },
+  {
+   "en": "Mechanism",
+   "ref": "site/diagnose.js:459",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mekanisme"
+  },
+  {
+   "en": "Symptom",
+   "ref": "site/diagnose.js:459",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Gejala"
+  },
+  {
+   "en": "Your clues that proved it",
+   "ref": "site/diagnose.js:460",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Petunjukmu yang membuktikannya"
+  },
+  {
+   "en": "Other checks that would have shown it:",
+   "ref": "site/diagnose.js:461",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Cek lain yang juga akan menunjukkannya:"
+  },
+  {
+   "en": "Checks {n} · a pro needs {p}",
+   "ref": "site/diagnose.js:462",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Cek {n} · ahli butuh {p}"
+  },
+  {
+   "en": "hints {n}",
+   "ref": "site/diagnose.js:462",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "bantuan {n}"
+  },
+  {
+   "en": "{n}: not installed yet",
+   "ref": "site/diagnose.js:469",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{n}: belum terpasang"
+  },
+  {
+   "en": "Call the technician? It costs {n} coins and you learn what it was.",
+   "ref": "site/diagnose.js:500",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Panggil teknisi? Biayanya {n} koin, dan kamu jadi tahu apa masalahnya."
+  },
+  {
+   "en": "That's all I can tell you. If you're stuck, I can come and fix it, but it costs the call-out.",
+   "ref": "site/diagnose.js:509",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Cuma itu yang bisa kubilang. Kalau buntu, aku bisa datang memperbaikinya, tapi ada ongkos panggil."
+  },
+  {
+   "en": "Right part. Look again at how it failed: the second try counts a bit less.",
+   "ref": "site/diagnose.js:543",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bagiannya benar. Lihat lagi cara rusaknya: percobaan kedua nilainya sedikit lebih kecil."
+  },
+  {
+   "en": "{name}'s story · part {k} of {n}",
+   "ref": "site/fanfare.js:163",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Cerita {name} · bagian {k} dari {n}"
+  },
+  {
+   "en": "page {n} · {title}",
+   "ref": "site/fanfare.js:205",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "halaman {n} · {title}"
+  },
+  {
+   "en": "DONE",
+   "ref": "site/fanfare.js:251",
+   "who": null,
+   "mood": null,
+   "max": 6,
+   "ctx": "px",
+   "tr": "BERES"
+  },
+  {
+   "en": "page {n}",
+   "ref": "site/fanfare.js:252",
+   "who": null,
+   "mood": null,
+   "max": 22,
+   "ctx": "px",
+   "tr": "halaman {n}"
+  },
+  {
+   "en": "a goal",
+   "ref": "site/fanfare.js:318",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "sebuah target"
+  },
+  {
+   "en": "Notebook · {goal}",
+   "ref": "site/fanfare.js:325",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Catatan · {goal}"
+  },
+  {
+   "en": "wind sensor",
+   "ref": "site/games.js:11",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "sensor angin"
+  },
+  {
+   "en": "rain sensor",
+   "ref": "site/games.js:11",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "sensor hujan"
+  },
+  {
+   "en": "temperature sensor",
+   "ref": "site/games.js:12",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "sensor suhu"
+  },
+  {
+   "en": "Flow meter FT-201",
+   "ref": "site/games.js:13",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Meter aliran FT-201"
+  },
+  {
+   "en": "EC sensor",
+   "ref": "site/games.js:14",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sensor EC"
+  },
+  {
+   "en": "Thermometer TT-501",
+   "ref": "site/games.js:15",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Termometer TT-501"
+  },
+  {
+   "en": "pH sensor",
+   "ref": "site/games.js:16",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sensor pH"
+  },
+  {
+   "en": "Patch the leak",
+   "ref": "site/games.js:23",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tambal bocoran"
+  },
+  {
+   "en": "Water is spraying from the split. Tighten the clamp (tap, Space or E) only when the pressure needle is in the green, before the puddle spreads.",
+   "ref": "site/games.js:23",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Air menyembur dari retakan. Kencangkan klem (ketuk, Spasi atau E) hanya saat jarum tekanan di hijau, sebelum genangannya melebar."
+  },
+  {
+   "en": "Unclog the drippers",
+   "ref": "site/games.js:24",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bersihkan penetes"
+  },
+  {
+   "en": "Poke every blocked dripper clear (tap it, or arrows and Space) before its plant wilts. More may block while you work. Don't poke the ones that drip.",
+   "ref": "site/games.js:24",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tusuk setiap penetes yang tersumbat (ketuk, atau panah dan Spasi) sebelum tanamannya layu. Bisa ada yang tersumbat lagi selagi kamu bekerja. Jangan tusuk yang masih menetes."
+  },
+  {
+   "en": "Reset the overload",
+   "ref": "site/games.js:25",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Reset overload",
+   "also": [
+    "site/games.js:32"
+   ]
+  },
+  {
+   "en": "Probe the three phases (tap a terminal). One draws too much current: that's the loose one. Then Isolate, tighten that terminal, reset the overload, restore power and start.",
+   "ref": "site/games.js:25",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ukur ketiga fase (ketuk terminal). Satu menarik arus terlalu besar: itulah yang kendur. Lalu Isolasi, kencangkan terminal itu, reset overload, pulihkan listrik, dan nyalakan."
+  },
+  {
+   "en": "Splice the cable",
+   "ref": "site/games.js:26",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sambung kabel"
+  },
+  {
+   "en": "Join each core to the same colour on the other side: tap a left end, then its match (or arrows and Space).",
+   "ref": "site/games.js:26",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sambungkan tiap inti ke warna yang sama di sisi seberang: ketuk ujung kiri, lalu pasangannya (atau panah dan Spasi)."
+  },
+  {
+   "en": "Calibrate the sensor",
+   "ref": "site/games.js:27",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kalibrasi sensor"
+  },
+  {
+   "en": "Turn the trim knob (drag up and down, or the arrow keys) until the PLC's needle sits on the reference meter's, and hold it there.",
+   "ref": "site/games.js:27",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Putar kenop trim (seret naik-turun, atau tombol panah) sampai jarum PLC menimpa jarum meter acuan, lalu tahan di situ."
+  },
+  {
+   "en": "Mix the stock",
+   "ref": "site/games.js:28",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Campur larutan stok"
+  },
+  {
+   "en": "Hold to pour (hold the mouse, a finger or Space) and let go to stop. Land the strength in the marked band: it keeps rising a little after you stop.",
+   "ref": "site/games.js:28",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tahan untuk menuang (tahan mouse, jari atau Spasi) dan lepas untuk berhenti. Daratkan kepekatannya di pita bertanda: masih naik sedikit setelah kamu berhenti."
+  },
+  {
+   "en": "Free it up",
+   "ref": "site/games.js:29",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bebaskan"
+  },
+  {
+   "en": "Work it back and forth: tap the left and right halves in turn (or ← and →). Keep the rhythm or it springs back.",
+   "ref": "site/games.js:29",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Goyangkan maju-mundur: ketuk belahan kiri dan kanan bergantian (atau ← dan →). Jaga iramanya, atau ia balik lagi."
+  },
+  {
+   "en": "brown",
+   "ref": "site/games.js:31",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "cokelat"
+  },
+  {
+   "en": "blue",
+   "ref": "site/games.js:31",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "biru"
+  },
+  {
+   "en": "black",
+   "ref": "site/games.js:31",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "hitam"
+  },
+  {
+   "en": "grey",
+   "ref": "site/games.js:31",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "abu-abu"
+  },
+  {
+   "en": "Probe, then Isolate",
+   "ref": "site/games.js:32",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ukur, lalu Isolasi"
+  },
+  {
+   "en": "Tap the loose terminal to tighten it",
+   "ref": "site/games.js:32",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ketuk terminal yang kendur untuk mengencangkannya"
+  },
+  {
+   "en": "Restore power",
+   "ref": "site/games.js:32",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pulihkan listrik",
+   "also": [
+    "site/games.js:308"
+   ]
+  },
+  {
+   "en": "Start the motor",
+   "ref": "site/games.js:32",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nyalakan motor"
+  },
+  {
+   "en": "Isolate it first: never work on it live.",
+   "ref": "site/games.js:33",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Isolasi dulu: jangan pernah kerja saat bertegangan."
+  },
+  {
+   "en": "Tighten the loose terminal first (tap it).",
+   "ref": "site/games.js:33",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kencangkan terminal yang kendur dulu (ketuk)."
+  },
+  {
+   "en": "Reset the overload first.",
+   "ref": "site/games.js:34",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Reset overload dulu."
+  },
+  {
+   "en": "Restore power first.",
+   "ref": "site/games.js:34",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pulihkan listrik dulu."
+  },
+  {
+   "en": "Vent opening: <b>{n} %</b>",
+   "ref": "site/games.js:35",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bukaan ventilasi: <b>{n} %</b>"
+  },
+  {
+   "en": "Valve seated: <b>{n} %</b>",
+   "ref": "site/games.js:35",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Katup terpasang rapat: <b>{n} %</b>"
+  },
+  {
+   "en": "Float valve freed: <b>{n} %</b>",
+   "ref": "site/games.js:35",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Katup pelampung bebas: <b>{n} %</b>"
+  },
+  {
+   "en": "The puddle spread too far. The water got the better of you this time.",
+   "ref": "site/games.js:174",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Genangannya melebar terlalu jauh. Kali ini airnya yang menang."
+  },
+  {
+   "en": "Clamp turns <b>{n} / {of}</b> · puddle {p} %",
+   "ref": "site/games.js:177",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Putaran klem <b>{n} / {of}</b> · genangan {p} %"
+  },
+  {
+   "en": "Too much pressure: it sprayed you!",
+   "ref": "site/games.js:181",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tekanan terlalu tinggi: kamu kena semprot!"
+  },
+  {
+   "en": "A plant wilted. Clear the blocked drippers sooner next time.",
+   "ref": "site/games.js:241",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Satu tanaman layu. Lain kali bersihkan penetes yang tersumbat lebih cepat."
+  },
+  {
+   "en": "Blocked: <b>{n}</b>",
+   "ref": "site/games.js:244",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tersumbat: <b>{n}</b>"
+  },
+  {
+   "en": "more may block",
+   "ref": "site/games.js:244",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "bisa tersumbat lagi"
+  },
+  {
+   "en": "That bit was already clean.",
+   "ref": "site/games.js:248",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Yang itu sudah bersih."
+  },
+  {
+   "en": "That one was dripping fine: now it's squirting!",
+   "ref": "site/games.js:248",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Yang itu tadinya menetes normal: sekarang malah muncrat!"
+  },
+  {
+   "en": "Isolate",
+   "ref": "site/games.js:308",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Isolasi"
+  },
+  {
+   "en": "Reset overload",
+   "ref": "site/games.js:308",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Reset overload"
+  },
+  {
+   "en": "Probe the phases first: which one is drawing too much?",
+   "ref": "site/games.js:311",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ukur fasenya dulu: mana yang menarik arus berlebih?"
+  },
+  {
+   "en": "That terminal is tight already.",
+   "ref": "site/games.js:323",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Terminal itu sudah kencang."
+  },
+  {
+   "en": "That's done. Carry on with the buttons.",
+   "ref": "site/games.js:324",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sudah. Lanjutkan dengan tombolnya."
+  },
+  {
+   "en": "Phase {phase}: {amps}",
+   "ref": "site/games.js:330",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Fase {phase}: {amps}"
+  },
+  {
+   "en": "{v} A",
+   "ref": "site/games.js:330",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{v} A"
+  },
+  {
+   "en": "Next: {step}",
+   "ref": "site/games.js:330",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Berikutnya: {step}"
+  },
+  {
+   "en": "That's {colour}: it goes with the {colour} core.",
+   "ref": "site/games.js:390",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Itu {colour}: pasangannya inti {colour}."
+  },
+  {
+   "en": "Joined <b>{n} / {of}</b> cores of the {what} cable",
+   "ref": "site/games.js:406",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tersambung <b>{n} / {of}</b> inti kabel {what}"
+  },
+  {
+   "en": "holding the <b>{colour}</b> core",
+   "ref": "site/games.js:406",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "memegang inti <b>{colour}</b>"
+  },
+  {
+   "en": "{what}: reference <b>{ref}</b> · PLC reads {plc}",
+   "ref": "site/games.js:439",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{what}: acuan <b>{ref}</b> · PLC membaca {plc}"
+  },
+  {
+   "en": "hold it…",
+   "ref": "site/games.js:439",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "tahan…"
+  },
+  {
+   "en": "Too strong again. Mix it fresh and try once more.",
+   "ref": "site/games.js:487",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Terlalu pekat lagi. Campur ulang dan coba sekali lagi."
+  },
+  {
+   "en": "Too strong! You topped it up with water: try again, gently.",
+   "ref": "site/games.js:488",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Terlalu pekat! Kamu menambah air: coba lagi, pelan-pelan."
+  },
+  {
+   "en": "{n} %",
+   "ref": "site/games.js:493",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{n} %",
+   "also": [
+    "site/helpgames.js:800"
+   ]
+  },
+  {
+   "en": "Acid strength {v} · aim for {lo}–{hi} %",
+   "ref": "site/games.js:494",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kepekatan asam {v} · target {lo}–{hi} %"
+  },
+  {
+   "en": "Stock A strength {v} · aim for {lo}–{hi} %",
+   "ref": "site/games.js:494",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kepekatan stok A {v} · target {lo}–{hi} %"
+  },
+  {
+   "en": "Same way twice: it jammed. Back and forth!",
+   "ref": "site/games.js:535",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Arah sama dua kali: macet. Maju-mundur!"
+  },
+  {
+   "en": "stiff bit, keep going!",
+   "ref": "site/games.js:544",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "bagian seret, terus!"
+  },
+  {
+   "en": "slips {n}",
+   "ref": "site/games.js:602",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "meleset {n}"
+  },
+  {
+   "en": "Done in {s} s!",
+   "ref": "site/games.js:615",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Selesai dalam {s} dtk!",
+   "also": [
+    "site/games.js:621"
+   ]
+  },
+  {
+   "en": "{name} is delighted.",
+   "ref": "site/games.js:621",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{name} senang sekali."
+  },
+  {
+   "en": "Fixed in {s} s!",
+   "ref": "site/games.js:626",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Beres dalam {s} dtk!"
+  },
+  {
+   "en": "Clean work.",
+   "ref": "site/games.js:626",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kerja rapi."
+  },
+  {
+   "en": "Clean work: +{xp} xp.",
+   "ref": "site/games.js:626",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kerja rapi: +{xp} xp."
+  },
+  {
+   "en": "{n} slips: no bonus this time.",
+   "ref": "site/games.js:627",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "one": "{n} slip: no bonus this time.",
+   "tr": "Meleset {n} kali: kali ini tanpa bonus."
+  },
+  {
+   "en": "A bit slow: no bonus this time.",
+   "ref": "site/games.js:627",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Agak lambat: kali ini tanpa bonus."
+  },
+  {
+   "en": "Have another go.",
+   "ref": "site/games.js:634",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Coba sekali lagi."
+  },
+  {
+   "en": "Nothing was used up.",
+   "ref": "site/games.js:634",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tidak ada yang terpakai."
+  },
+  {
+   "en": "Try again",
+   "ref": "site/games.js:636",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Coba lagi"
+  },
+  {
+   "en": "Leave it",
+   "ref": "site/games.js:636",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Biarkan"
+  },
+  {
+   "en": "practice",
+   "ref": "site/games.js:642",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "latihan"
+  },
+  {
+   "en": "with {name}",
+   "ref": "site/games.js:642",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "bersama {name}"
+  },
+  {
+   "en": "Out of time.",
+   "ref": "site/games.js:665",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Waktu habis."
+  },
+  {
+   "en": "{n} s",
+   "ref": "site/games.js:667",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{n} dtk"
+  },
+  {
+   "en": "NEXT ROW",
+   "ref": "site/helpgames.js:103",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "BARIS BERIKUT"
+  },
+  {
+   "en": "GET READY",
+   "ref": "site/helpgames.js:103",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "SIAP-SIAP"
+  },
+  {
+   "en": "BEES",
+   "ref": "site/helpgames.js:103",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "LEBAH"
+  },
+  {
+   "en": "TAP: PUFF",
+   "ref": "site/helpgames.js:103",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "KETUK: ASAP"
+  },
+  {
+   "en": "HOLD: LIFT",
+   "ref": "site/helpgames.js:103",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "TAHAN: ANGKAT"
+  },
+  {
+   "en": "WIRING",
+   "ref": "site/helpgames.js:103",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "KABEL"
+  },
+  {
+   "en": "< HOLD LEFT",
+   "ref": "site/helpgames.js:104",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "< TAHAN KIRI"
+  },
+  {
+   "en": "HOLD RIGHT >",
+   "ref": "site/helpgames.js:104",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "TAHAN KANAN >"
+  },
+  {
+   "en": "WIND",
+   "ref": "site/helpgames.js:104",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "ANGIN"
+  },
+  {
+   "en": "HOLD: REEL IN",
+   "ref": "site/helpgames.js:104",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "TAHAN: GULUNG"
+  },
+  {
+   "en": "CATCH",
+   "ref": "site/helpgames.js:104",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "TANGKAP"
+  },
+  {
+   "en": "WAIT FOR THE BITE...",
+   "ref": "site/helpgames.js:104",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "TUNGGU DISAMBAR..."
+  },
+  {
+   "en": "TAP NOW!",
+   "ref": "site/helpgames.js:105",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "KETUK SEKARANG!"
+  },
+  {
+   "en": "MOO",
+   "ref": "site/helpgames.js:105",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "MOOO"
+  },
+  {
+   "en": "PUMP",
+   "ref": "site/helpgames.js:105",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "POMPA"
+  },
+  {
+   "en": "KEY",
+   "ref": "site/helpgames.js:105",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "KUNCI"
+  },
+  {
+   "en": "TAP LEFT: PUMP",
+   "ref": "site/helpgames.js:105",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "KETUK KIRI: POMPA"
+  },
+  {
+   "en": "TAP RIGHT: KEY",
+   "ref": "site/helpgames.js:105",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "KETUK KANAN: KUNCI"
+  },
+  {
+   "en": "CITY",
+   "ref": "site/helpgames.js:105",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "KOTA"
+  },
+  {
+   "en": "LOCAL",
+   "ref": "site/helpgames.js:105",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "LOKAL"
+  },
+  {
+   "en": "HOLD TO BRAKE AT THE SIGN",
+   "ref": "site/helpgames.js:106",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "TAHAN UNTUK REM DI RAMBU"
+  },
+  {
+   "en": "TAP WHEN A RED FLAG IS IN THE RING",
+   "ref": "site/helpgames.js:106",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "KETUK SAAT BENDERA MERAH DI LINGKARAN"
+  },
+  {
+   "en": "TAP A LINE, OR UP / DOWN",
+   "ref": "site/helpgames.js:106",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "KETUK GARIS, ATAU ATAS / BAWAH"
+  },
+  {
+   "en": "TAP A HOLE TO MEND IT",
+   "ref": "site/helpgames.js:106",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "KETUK LUBANG UNTUK MENAMBAL"
+  },
+  {
+   "en": "OFF",
+   "ref": "site/helpgames.js:107",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "MATI"
+  },
+  {
+   "en": "ON",
+   "ref": "site/helpgames.js:107",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "NYALA"
+  },
+  {
+   "en": "WAA",
+   "ref": "site/helpgames.js:107",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "OEEK"
+  },
+  {
+   "en": "HOLD LEFT / RIGHT TO SLIDE",
+   "ref": "site/helpgames.js:107",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "TAHAN KIRI / KANAN UNTUK GESER"
+  },
+  {
+   "en": "HOLD TO POUR, STOP BEFORE THE LINE",
+   "ref": "site/helpgames.js:107",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "TAHAN UNTUK TUANG, STOP SEBELUM GARIS"
+  },
+  {
+   "en": "Too many gaps in the rows. Bu Sari will have to fill them in.",
+   "ref": "site/helpgames.js:286",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Terlalu banyak celah di barisan. Bu Sari harus menyulamnya."
+  },
+  {
+   "en": "Missed a peg: that leaves a gap in the row.",
+   "ref": "site/helpgames.js:287",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Satu patok terlewat: barisannya jadi bolong."
+  },
+  {
+   "en": "Row <b>{row} / 3</b> · planted <b>{n} / 18</b> · dead straight {k}",
+   "ref": "site/helpgames.js:292",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Baris <b>{row} / 3</b> · tertanam <b>{n} / 18</b> · lurus sempurna {k}"
+  },
+  {
+   "en": "The rows came out a mess. Bu Sari laughs and replants them.",
+   "ref": "site/helpgames.js:304",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Barisannya berantakan. Bu Sari tertawa dan menanam ulang."
+  },
+  {
+   "en": "Off the mark: plant right on the pegs.",
+   "ref": "site/helpgames.js:305",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Meleset: tanam tepat di patok."
+  },
+  {
+   "en": "Three stings! The bees chased you off. Smoke them before you lift.",
+   "ref": "site/helpgames.js:385",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tiga sengatan! Lebahnya mengusirmu. Asapi dulu sebelum mengangkat."
+  },
+  {
+   "en": "Ouch, a sting! Puff some smoke before you lift.",
+   "ref": "site/helpgames.js:386",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Aduh, disengat! Semprot asap dulu sebelum mengangkat."
+  },
+  {
+   "en": "calm",
+   "ref": "site/helpgames.js:389",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "tenang"
+  },
+  {
+   "en": "buzzing",
+   "ref": "site/helpgames.js:389",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "berdengung"
+  },
+  {
+   "en": "angry!",
+   "ref": "site/helpgames.js:389",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "marah!"
+  },
+  {
+   "en": "Frames <b>{n} / {of}</b> · bees {mood}",
+   "ref": "site/helpgames.js:390",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bingkai <b>{n} / {of}</b> · lebah {mood}"
+  },
+  {
+   "en": "smoked",
+   "ref": "site/helpgames.js:390",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "diasapi"
+  },
+  {
+   "en": "Yuni climbed down: the ladder was too wobbly today.",
+   "ref": "site/helpgames.js:472",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Yuni turun: tangganya terlalu goyang hari ini."
+  },
+  {
+   "en": "Whoa! The ladder tipped and Yuni grabbed the pole.",
+   "ref": "site/helpgames.js:473",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Waduh! Tangganya miring dan Yuni meraih tiang."
+  },
+  {
+   "en": "Wiring <b>{n} %</b> · {state}",
+   "ref": "site/helpgames.js:481",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kabel <b>{n} %</b> · {state}"
+  },
+  {
+   "en": "steady",
+   "ref": "site/helpgames.js:481",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "stabil"
+  },
+  {
+   "en": "wobbling: lean it left ←",
+   "ref": "site/helpgames.js:481",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "goyang: condongkan ke kiri ←"
+  },
+  {
+   "en": "wobbling: lean it right →",
+   "ref": "site/helpgames.js:481",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "goyang: condongkan ke kanan →"
+  },
+  {
+   "en": "your turn: <b>{n} / {of}</b>",
+   "ref": "site/helpgames.js:563",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "giliranmu: <b>{n} / {of}</b>"
+  },
+  {
+   "en": "listen…",
+   "ref": "site/helpgames.js:563",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "dengarkan…"
+  },
+  {
+   "en": "he takes a breath…",
+   "ref": "site/helpgames.js:563",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "ia menarik napas…"
+  },
+  {
+   "en": "Story <b>{n} / 3</b> · {word}",
+   "ref": "site/helpgames.js:564",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Cerita <b>{n} / 3</b> · {word}"
+  },
+  {
+   "en": "The story got muddled. Ama Faogöli will tell it again another day.",
+   "ref": "site/helpgames.js:578",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ceritanya jadi kacau. Ama Faogöli akan menceritakannya lagi lain hari."
+  },
+  {
+   "en": "That's not how it went. Listen again…",
+   "ref": "site/helpgames.js:579",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bukan begitu jalannya. Dengarkan lagi…"
+  },
+  {
+   "en": "The kite took one tumble too many. Try again with a lighter touch.",
+   "ref": "site/helpgames.js:638",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Layangannya jatuh terlalu sering. Coba lagi dengan sentuhan lebih ringan."
+  },
+  {
+   "en": "The kite dipped into the grass! Rozi ran to relaunch it.",
+   "ref": "site/helpgames.js:639",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Layangannya nyungsep ke rumput! Rozi lari menerbangkannya lagi."
+  },
+  {
+   "en": "Too high: the line nearly snapped!",
+   "ref": "site/helpgames.js:639",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Terlalu tinggi: talinya hampir putus!"
+  },
+  {
+   "en": "Kite in the wind <b>{n} %</b> · {state}",
+   "ref": "site/helpgames.js:642",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Layangan di angin <b>{n} %</b> · {state}"
+  },
+  {
+   "en": "flying high!",
+   "ref": "site/helpgames.js:642",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "terbang tinggi!"
+  },
+  {
+   "en": "too low: reel in",
+   "ref": "site/helpgames.js:642",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "terlalu rendah: gulung"
+  },
+  {
+   "en": "too high: let out line",
+   "ref": "site/helpgames.js:642",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "terlalu tinggi: ulur tali"
+  },
+  {
+   "en": "Too soon: wait for the float to bob.",
+   "ref": "site/helpgames.js:693",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Terlalu cepat: tunggu pelampungnya bergoyang."
+  },
+  {
+   "en": "Three catfish got away. Ama Dodo laughs: they're clever ones!",
+   "ref": "site/helpgames.js:710",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tiga lele lolos. Ama Dodo tertawa: mereka memang cerdik!"
+  },
+  {
+   "en": "It wriggled off the hook!",
+   "ref": "site/helpgames.js:711",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lepas dari kail!"
+  },
+  {
+   "en": "It nibbled and swam off. Watch the float…",
+   "ref": "site/helpgames.js:714",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Cuma digigit, lalu kabur. Awasi pelampungnya…"
+  },
+  {
+   "en": "Watching the float…",
+   "ref": "site/helpgames.js:714",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mengawasi pelampung…"
+  },
+  {
+   "en": "A bite! Strike now!",
+   "ref": "site/helpgames.js:714",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Disambar! Sentak sekarang!"
+  },
+  {
+   "en": "Reel it in: <b>{n} %</b>",
+   "ref": "site/helpgames.js:715",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Gulung: <b>{n} %</b>"
+  },
+  {
+   "en": "keep the net on it!",
+   "ref": "site/helpgames.js:715",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "tahan jaring di bawahnya!"
+  },
+  {
+   "en": "Got one!",
+   "ref": "site/helpgames.js:715",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dapat satu!"
+  },
+  {
+   "en": "Catfish <b>{n} / 2</b> · {say}",
+   "ref": "site/helpgames.js:716",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lele <b>{n} / 2</b> · {say}"
+  },
+  {
+   "en": "right",
+   "ref": "site/helpgames.js:799",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "kanan"
+  },
+  {
+   "en": "left",
+   "ref": "site/helpgames.js:799",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "kiri"
+  },
+  {
+   "en": "Bucket {v} · that's enough: stop now!",
+   "ref": "site/helpgames.js:800",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ember {v} · sudah cukup: berhenti!"
+  },
+  {
+   "en": "Bucket <b>{n} %</b> · next: <b>{side}</b>",
+   "ref": "site/helpgames.js:801",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ember <b>{n} %</b> · berikutnya: <b>{side}</b>"
+  },
+  {
+   "en": "Bunga is restless ({n}/4)",
+   "ref": "site/helpgames.js:801",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bunga gelisah ({n}/4)"
+  },
+  {
+   "en": "Too much! It slopped over the top.",
+   "ref": "site/helpgames.js:811",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kebanyakan! Tumpah lewat bibir ember."
+  },
+  {
+   "en": "Bunga kicked the bucket over! Keep to the beat next time.",
+   "ref": "site/helpgames.js:814",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bunga menendang embernya sampai terguling! Lain kali ikuti iramanya."
+  },
+  {
+   "en": "Wrong side: Bunga shifted her feet.",
+   "ref": "site/helpgames.js:815",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Salah sisi: Bunga menggeser kakinya."
+  },
+  {
+   "en": "Off the beat: Bunga shifted her feet.",
+   "ref": "site/helpgames.js:815",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lepas irama: Bunga menggeser kakinya."
+  },
+  {
+   "en": "PUMP IT!",
+   "ref": "site/helpgames.js:913",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "POMPA!"
+  },
+  {
+   "en": "FLOODED!",
+   "ref": "site/helpgames.js:913",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "BANJIR!"
+  },
+  {
+   "en": "OOH!",
+   "ref": "site/helpgames.js:913",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "OOH!"
+  },
+  {
+   "en": "NEARLY!",
+   "ref": "site/helpgames.js:913",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "HAMPIR!"
+  },
+  {
+   "en": "BRILLIANT!",
+   "ref": "site/helpgames.js:913",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "MANTAP!"
+  },
+  {
+   "en": "BLIMEY!",
+   "ref": "site/helpgames.js:913",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "BUSET!"
+  },
+  {
+   "en": "The battery's flat. Pak Jeremi says he'll push-start her tomorrow.",
+   "ref": "site/helpgames.js:925",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Akinya tekor. Kata Pak Jeremi, besok traktornya didorong saja.",
+   "also": [
+    "site/helpgames.js:939"
+   ]
+  },
+  {
+   "en": "Flooded it! Too much choke.",
+   "ref": "site/helpgames.js:926",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Banjir! Kebanyakan choke."
+  },
+  {
+   "en": "Not enough choke yet: it just coughed.",
+   "ref": "site/helpgames.js:940",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Choke-nya belum cukup: mesinnya cuma batuk."
+  },
+  {
+   "en": "Too rich: BANG! Turn the key a little sooner.",
+   "ref": "site/helpgames.js:940",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Campuran terlalu kaya: DOR! Putar kuncinya sedikit lebih awal."
+  },
+  {
+   "en": "Cranks <b>{n} / 3</b> · {state}",
+   "ref": "site/helpgames.js:950",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Starter <b>{n} / 3</b> · {state}"
+  },
+  {
+   "en": "she coughs and splutters… wait",
+   "ref": "site/helpgames.js:950",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "mesinnya batuk-batuk… tunggu"
+  },
+  {
+   "en": "in the green: turn the key!",
+   "ref": "site/helpgames.js:950",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "di hijau: putar kunci!"
+  },
+  {
+   "en": "pump the choke",
+   "ref": "site/helpgames.js:950",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "pompa choke-nya"
+  },
+  {
+   "en": "too much: let it settle",
+   "ref": "site/helpgames.js:950",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "kebanyakan: biarkan reda"
+  },
+  {
+   "en": "Paint",
+   "ref": "site/helpgames.js:1000",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Cat",
+   "also": [
+    "site/helpgames.js:1001"
+   ]
+  },
+  {
+   "en": "A radio",
+   "ref": "site/helpgames.js:1000",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Radio"
+  },
+  {
+   "en": "Tea",
+   "ref": "site/helpgames.js:1000",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Teh",
+   "also": [
+    "site/helpgames.js:1001"
+   ]
+  },
+  {
+   "en": "Fish",
+   "ref": "site/helpgames.js:1000",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ikan",
+   "also": [
+    "site/helpgames.js:1001"
+   ]
+  },
+  {
+   "en": "Chillies",
+   "ref": "site/helpgames.js:1000",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Cabai",
+   "also": [
+    "site/helpgames.js:1001"
+   ]
+  },
+  {
+   "en": "bananas",
+   "ref": "site/helpgames.js:1000",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "pisang",
+   "also": [
+    "site/helpgames.js:1001",
+    "site/helpgames.js:1093"
+   ]
+  },
+  {
+   "en": "a coconut",
+   "ref": "site/helpgames.js:1000",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "kelapa",
+   "also": [
+    "site/helpgames.js:1001",
+    "site/helpgames.js:1093"
+   ]
+  },
+  {
+   "en": "radio",
+   "ref": "site/helpgames.js:1001",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "radio"
+  },
+  {
+   "en": "Too many mix-ups: Koh Hendra will have to count it all again.",
+   "ref": "site/helpgames.js:1027",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Terlalu banyak salah pilah: Koh Hendra harus menghitung ulang semuanya."
+  },
+  {
+   "en": "{item}: that's city stock, it goes left.",
+   "ref": "site/helpgames.js:1036",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{item}: itu barang kota, ke kiri."
+  },
+  {
+   "en": "{item}: that's local stock, it goes right.",
+   "ref": "site/helpgames.js:1036",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{item}: itu barang lokal, ke kanan."
+  },
+  {
+   "en": "Dropped one off the end of the belt!",
+   "ref": "site/helpgames.js:1042",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Satu jatuh dari ujung ban berjalan!"
+  },
+  {
+   "en": "Sorted <b>{n} / {of}</b>",
+   "ref": "site/helpgames.js:1048",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Terpilah <b>{n} / {of}</b>"
+  },
+  {
+   "en": "front: <b>{item}</b>",
+   "ref": "site/helpgames.js:1048",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "depan: <b>{item}</b>"
+  },
+  {
+   "en": "chillies",
+   "ref": "site/helpgames.js:1093",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "cabai"
+  },
+  {
+   "en": "little Dodo",
+   "ref": "site/helpgames.js:1095",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dodo Kecil"
+  },
+  {
+   "en": "Three customers gave up waiting. Ina Mawar will mind the stall herself.",
+   "ref": "site/helpgames.js:1124",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tiga pembeli bosan menunggu. Ina Mawar akan menjaga lapaknya sendiri."
+  },
+  {
+   "en": "{name} got tired of waiting.",
+   "ref": "site/helpgames.js:1124",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{name} capek menunggu."
+  },
+  {
+   "en": "Served <b>{n} / {of}</b>",
+   "ref": "site/helpgames.js:1127",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Terlayani <b>{n} / {of}</b>"
+  },
+  {
+   "en": "{name} wants <b>{item}</b>",
+   "ref": "site/helpgames.js:1127",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{name} mau <b>{item}</b>"
+  },
+  {
+   "en": "Not {item}: they asked for {want}.",
+   "ref": "site/helpgames.js:1133",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bukan {item}: dia minta {want}."
+  },
+  {
+   "en": "A bit early: they had to walk up to the door.",
+   "ref": "site/helpgames.js:1234",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kecepetan: penumpang harus jalan maju ke pintu."
+  },
+  {
+   "en": "A bit late: they had to walk back to the door.",
+   "ref": "site/helpgames.js:1234",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kebablasan: penumpang harus jalan balik ke pintu."
+  },
+  {
+   "en": "You drove past two stops. Pak Halawa takes the wheel back, laughing.",
+   "ref": "site/helpgames.js:1237",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kamu melewati dua halte. Pak Halawa mengambil alih setir lagi sambil tertawa."
+  },
+  {
+   "en": "You drove past the {stop} stop!",
+   "ref": "site/helpgames.js:1238",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kamu melewati halte {stop}!"
+  },
+  {
+   "en": "Next stop: <b>{stop}</b> · {m} m",
+   "ref": "site/helpgames.js:1246",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Halte berikutnya: <b>{stop}</b> · {m} m"
+  },
+  {
+   "en": "passengers boarding",
+   "ref": "site/helpgames.js:1246",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "penumpang naik"
+  },
+  {
+   "en": "let go to drive on",
+   "ref": "site/helpgames.js:1246",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "lepas untuk jalan lagi"
+  },
+  {
+   "en": "Last stop!",
+   "ref": "site/helpgames.js:1246",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Halte terakhir!"
+  },
+  {
+   "en": "Three houses went without their post. Pak Ndruru sighs and turns the bike round.",
+   "ref": "site/helpgames.js:1325",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tiga rumah tidak kebagian surat. Pak Ndruru menghela napas dan putar balik."
+  },
+  {
+   "en": "You rode past a red flag: someone's letter is still in the bag!",
+   "ref": "site/helpgames.js:1326",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kamu melewati bendera merah: surat seseorang masih di tas!"
+  },
+  {
+   "en": "The round's over and the bag's still heavy. Try again tomorrow.",
+   "ref": "site/helpgames.js:1330",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Putarannya selesai dan tasnya masih berat. Coba lagi besok."
+  },
+  {
+   "en": "Letters delivered <b>{n} / {of}</b> · toss when a box with its {flag} is in the ring",
+   "ref": "site/helpgames.js:1331",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Surat terantar <b>{n} / {of}</b> · lempar saat kotak dengan {flag} ada di lingkaran"
+  },
+  {
+   "en": "red flag up",
+   "ref": "site/helpgames.js:1331",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "bendera merah naik"
+  },
+  {
+   "en": "Into the ditch! Wait until a box is in the ring.",
+   "ref": "site/helpgames.js:1337",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Masuk parit! Tunggu sampai kotaknya ada di lingkaran."
+  },
+  {
+   "en": "Too many letters in the wrong boxes. Pak Ndruru will sort it out himself.",
+   "ref": "site/helpgames.js:1338",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Terlalu banyak surat salah kotak. Pak Ndruru akan memilahnya sendiri."
+  },
+  {
+   "en": "They've had their post.",
+   "ref": "site/helpgames.js:1338",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Rumah itu sudah dapat suratnya."
+  },
+  {
+   "en": "No flag up: there's nothing for that house.",
+   "ref": "site/helpgames.js:1338",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Benderanya tidak naik: tidak ada surat untuk rumah itu."
+  },
+  {
+   "en": "The choir lost the tune. Pendeta Lase laughs: 'Again, from the top.'",
+   "ref": "site/helpgames.js:1388",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Paduan suaranya kehilangan nada. Pendeta Lase tertawa: 'Lagi, dari awal.'"
+  },
+  {
+   "en": "Higher! The note was above you.",
+   "ref": "site/helpgames.js:1388",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lebih tinggi! Nadanya di atasmu."
+  },
+  {
+   "en": "Lower! The note was below you.",
+   "ref": "site/helpgames.js:1388",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lebih rendah! Nadanya di bawahmu."
+  },
+  {
+   "en": "Notes sung <b>{n} / {of}</b> · missed {m} of 4 allowed",
+   "ref": "site/helpgames.js:1391",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nada dinyanyikan <b>{n} / {of}</b> · meleset {m} dari jatah 4"
+  },
+  {
+   "en": "The net tore three times. Pak Imam smiles: 'Patience is half the knot.' Try again.",
+   "ref": "site/helpgames.js:1429",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Jaringnya robek tiga kali. Pak Imam tersenyum: 'Sabar itu separuh simpul.' Coba lagi."
+  },
+  {
+   "en": "A hole tore wide open: the fish swam through!",
+   "ref": "site/helpgames.js:1430",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Satu lubang robek lebar: ikannya lolos!"
+  },
+  {
+   "en": "Holes mended <b>{n} / {of}</b> · {state}",
+   "ref": "site/helpgames.js:1434",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lubang ditambal <b>{n} / {of}</b> · {state}"
+  },
+  {
+   "en": "{n} torn",
+   "ref": "site/helpgames.js:1434",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{n} robek"
+  },
+  {
+   "en": "mend them while they're small",
+   "ref": "site/helpgames.js:1434",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "tambal selagi masih kecil"
+  },
+  {
+   "en": "Right answers <b>{n} / {of}</b> · <b>NOT</b>: the lamp is the opposite of the switch",
+   "ref": "site/helpgames.js:1485",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Jawaban benar <b>{n} / {of}</b> · <b>NOT</b>: lampu kebalikan dari saklar"
+  },
+  {
+   "en": "Right answers <b>{n} / {of}</b> · <b>AND</b>: lamp on only if both switches are on",
+   "ref": "site/helpgames.js:1486",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Jawaban benar <b>{n} / {of}</b> · <b>AND</b>: lampu nyala hanya jika kedua saklar nyala"
+  },
+  {
+   "en": "Right answers <b>{n} / {of}</b> · <b>OR</b>: lamp on if either switch is on",
+   "ref": "site/helpgames.js:1486",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Jawaban benar <b>{n} / {of}</b> · <b>OR</b>: lampu nyala jika salah satu saklar nyala"
+  },
+  {
+   "en": "Three wrong in front of the whole class! Bu Ernita gives you homework.",
+   "ref": "site/helpgames.js:1492",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tiga kali salah di depan seluruh kelas! Bu Ernita memberimu PR."
+  },
+  {
+   "en": "Too slow: the bell rang!",
+   "ref": "site/helpgames.js:1493",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Terlalu lambat: belnya bunyi!"
+  },
+  {
+   "en": "Not quite: with {gate} the lamp lights.",
+   "ref": "site/helpgames.js:1493",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Belum tepat: dengan {gate} lampunya menyala."
+  },
+  {
+   "en": "Not quite: with {gate} the lamp stays dark.",
+   "ref": "site/helpgames.js:1493",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Belum tepat: dengan {gate} lampunya tetap padam."
+  },
+  {
+   "en": "Two babies cried themselves out of the sling. dr. Rina takes over, gently.",
+   "ref": "site/helpgames.js:1536",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dua bayi menangis sampai keluar dari sarung timbangan. dr. Rina mengambil alih dengan lembut."
+  },
+  {
+   "en": "The baby started crying: Ibu took her home unweighed.",
+   "ref": "site/helpgames.js:1536",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bayinya mulai menangis: Ibu membawanya pulang tanpa ditimbang."
+  },
+  {
+   "en": "Babies weighed <b>{n} / {of}</b> · {state}",
+   "ref": "site/helpgames.js:1537",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bayi ditimbang <b>{n} / {of}</b> · {state}"
+  },
+  {
+   "en": "level: hold it steady",
+   "ref": "site/helpgames.js:1537",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "seimbang: tahan tetap"
+  },
+  {
+   "en": "the weight end is down: slide it in (left)",
+   "ref": "site/helpgames.js:1537",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "ujung pemberat turun: geser ke dalam (kiri)"
+  },
+  {
+   "en": "the baby end is down: slide it out (right)",
+   "ref": "site/helpgames.js:1537",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "ujung bayi turun: geser ke luar (kanan)"
+  },
+  {
+   "en": "Kopi all over Pak Budi's good trousers. Twice. He'll pour his own.",
+   "ref": "site/helpgames.js:1581",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kopi tumpah di celana bagus Pak Budi. Dua kali. Dia akan menuang sendiri."
+  },
+  {
+   "en": "It spilled over the saucer!",
+   "ref": "site/helpgames.js:1582",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tumpah sampai ke tatakan!"
+  },
+  {
+   "en": "Over the line: Pak Budi likes room for the sugar.",
+   "ref": "site/helpgames.js:1582",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lewat garis: Pak Budi suka ada ruang untuk gula."
+  },
+  {
+   "en": "Glasses poured <b>{n} / {of}</b> · {state}",
+   "ref": "site/helpgames.js:1584",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Gelas dituang <b>{n} / {of}</b> · {state}"
+  },
+  {
+   "en": "pouring…",
+   "ref": "site/helpgames.js:1584",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "menuang…"
+  },
+  {
+   "en": "the froth is still rising",
+   "ref": "site/helpgames.js:1584",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "busanya masih naik"
+  },
+  {
+   "en": "a bit more",
+   "ref": "site/helpgames.js:1584",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "sedikit lagi"
+  },
+  {
+   "en": "just right",
+   "ref": "site/helpgames.js:1584",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "pas"
+  },
+  {
+   "en": "Plant the rice",
+   "ref": "site/helpgames.js:1615",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tanam padi"
+  },
+  {
+   "en": "A marker runs along the row. Plant (tap, Space or E) just as it passes each peg, so the rows come out straight. Bu Sari plants the row beside you.",
+   "ref": "site/helpgames.js:1615",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Penanda berjalan di sepanjang baris. Tanam (ketuk, Spasi atau E) tepat saat ia melewati tiap patok, supaya barisannya lurus. Bu Sari menanam baris di sebelahmu."
+  },
+  {
+   "en": "Take the honey",
+   "ref": "site/helpgames.js:1616",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Panen madu"
+  },
+  {
+   "en": "Hold to lift a honeycomb frame (hold the hive side, or Space). Lifting stirs the bees: puff the smoker first (tap it, or S / ←) to calm them. Take 5 frames.",
+   "ref": "site/helpgames.js:1616",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tahan untuk mengangkat bingkai sarang (tahan sisi sarang, atau Spasi). Mengangkat membuat lebah gelisah: semprot asap dulu (ketuk pengasap, atau S / ←) untuk menenangkannya. Ambil 5 bingkai."
+  },
+  {
+   "en": "Steady the ladder",
+   "ref": "site/helpgames.js:1617",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pegangi tangga"
+  },
+  {
+   "en": "Hold the ladder for Yuni. When it leans, push the other way (hold the left or right side, or ← / →). Keep the bubble in the middle while she wires the lamp.",
+   "ref": "site/helpgames.js:1617",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pegangi tangga untuk Yuni. Saat condong, dorong ke arah sebaliknya (tahan sisi kiri atau kanan, atau ← / →). Jaga gelembungnya di tengah selagi ia memasang kabel lampu."
+  },
+  {
+   "en": "Hear the old story",
+   "ref": "site/helpgames.js:1618",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dengar cerita lama"
+  },
+  {
+   "en": "Ama Faogöli tells a story, one picture at a time. Then tell it back in the same order (tap the stones, or keys 1–6). Each time it grows longer.",
+   "ref": "site/helpgames.js:1618",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ama Faogöli bercerita, satu gambar demi satu gambar. Lalu ceritakan kembali dengan urutan yang sama (ketuk batunya, atau tombol 1–6). Tiap kali ceritanya makin panjang."
+  },
+  {
+   "en": "Fly the kite",
+   "ref": "site/helpgames.js:1619",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Terbangkan layangan"
+  },
+  {
+   "en": "Hold to reel in and lift the kite (hold, Space or ↑); let go to let out line and lower it. Keep it in the wind band as the gusts move it.",
+   "ref": "site/helpgames.js:1619",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tahan untuk menggulung dan menaikkan layangan (tahan, Spasi atau ↑); lepas untuk mengulur tali dan menurunkannya. Jaga tetap di pita angin selagi embusan menggesernya."
+  },
+  {
+   "en": "Catch catfish",
+   "ref": "site/helpgames.js:1620",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pancing lele"
+  },
+  {
+   "en": "Wait for the float to bob, then strike (tap, Space or E). Then hold to pull the net right, let go to let it drift left: keep the catfish in it. Catch 2.",
+   "ref": "site/helpgames.js:1620",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tunggu pelampungnya bergoyang, lalu sentak (ketuk, Spasi atau E). Lalu tahan untuk menarik jaring ke kanan, lepas supaya hanyut ke kiri: jaga lelenya di dalam. Tangkap 2."
+  },
+  {
+   "en": "Milk the cow",
+   "ref": "site/helpgames.js:1621",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Perah sapi"
+  },
+  {
+   "en": "Squeeze in rhythm: left, right, left, right, on the beat (tap the left or right half, or ← / →). Fill the bucket to the line, then stop.",
+   "ref": "site/helpgames.js:1621",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Perah berirama: kiri, kanan, kiri, kanan, ikuti ketukan (ketuk belahan kiri atau kanan, atau ← / →). Isi ember sampai garis, lalu berhenti."
+  },
+  {
+   "en": "Start the tractor",
+   "ref": "site/helpgames.js:1622",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nyalakan traktor"
+  },
+  {
+   "en": "Pump the choke (tap the left half, or ↑) to raise the needle, then turn the key (tap the right half, or Space) while it's in the green. Three good cranks start her. Don't flood it!",
+   "ref": "site/helpgames.js:1622",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pompa choke (ketuk belahan kiri, atau ↑) untuk menaikkan jarum, lalu putar kunci (ketuk belahan kanan, atau Spasi) saat jarum di hijau. Tiga starter bagus menghidupkannya. Jangan sampai banjir!"
+  },
+  {
+   "en": "Sort the stock",
+   "ref": "site/helpgames.js:1623",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pilah barang"
+  },
+  {
+   "en": "Sort the item at the front of the belt: city goods (paint, radios, tea) to the left crate, local goods (fish, eggs, mangoes, chillies) to the right. Tap a side, or ← / →.",
+   "ref": "site/helpgames.js:1623",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pilah barang di depan ban berjalan: barang kota (cat, radio, teh) ke peti kiri, barang lokal (ikan, telur, mangga, cabai) ke kanan. Ketuk satu sisi, atau ← / →."
+  },
+  {
+   "en": "Mind the stall",
+   "ref": "site/helpgames.js:1624",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Jaga lapak"
+  },
+  {
+   "en": "Each customer asks for something. Pick it from the stall (tap the tray, or keys 1–6) before they lose patience. Serve 6 customers.",
+   "ref": "site/helpgames.js:1624",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tiap pembeli minta sesuatu. Ambil dari lapak (ketuk nampan, atau tombol 1–6) sebelum mereka hilang sabar. Layani 6 pembeli."
+  },
+  {
+   "en": "Drive the bus route",
+   "ref": "site/helpgames.js:1625",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bawa bus"
+  },
+  {
+   "en": "Ride with Pak Halawa. Hold to brake (hold, Space or ↓) and stop with the bus door right at each bus-stop sign. Don't drive past anyone!",
+   "ref": "site/helpgames.js:1625",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ikut Pak Halawa. Tahan untuk mengerem (tahan, Spasi atau ↓) dan berhenti dengan pintu bus tepat di tiap rambu halte. Jangan lewati siapa pun!"
+  },
+  {
+   "en": "Ride the post round",
+   "ref": "site/helpgames.js:1626",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Antar surat keliling"
+  },
+  {
+   "en": "Ride with Pak Ndruru. Toss a letter (tap, Space or →) when a letterbox with its red flag up is inside the ring. No flag, no post!",
+   "ref": "site/helpgames.js:1626",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ikut Pak Ndruru. Lempar surat (ketuk, Spasi atau →) saat kotak surat dengan bendera merah naik ada di dalam lingkaran. Tak ada bendera, tak ada surat!"
+  },
+  {
+   "en": "Sing with the choir",
+   "ref": "site/helpgames.js:1627",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bernyanyi bersama paduan suara"
+  },
+  {
+   "en": "Notes scroll towards the red line. Move your voice to each note's line before it arrives (tap a line, ↑ / ↓, or keys 1–3).",
+   "ref": "site/helpgames.js:1627",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Not bergulir menuju garis merah. Pindahkan suaramu ke garis tiap not sebelum not itu tiba (ketuk garis, ↑ / ↓, atau tombol 1–3)."
+  },
+  {
+   "en": "Mend the nets",
+   "ref": "site/helpgames.js:1628",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tambal jaring"
+  },
+  {
+   "en": "Holes open in Pak Imam's net and grow. Mend each one (tap it, or arrows and Space) before it tears wide open. Mend 10.",
+   "ref": "site/helpgames.js:1628",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lubang muncul di jaring Pak Imam dan makin besar. Tambal satu per satu (ketuk, atau panah dan Spasi) sebelum robek lebar. Tambal 10."
+  },
+  {
+   "en": "Help in the classroom",
+   "ref": "site/helpgames.js:1629",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bantu di kelas"
+  },
+  {
+   "en": "Bu Guru Ernita draws a logic gate with its switches. Will the lamp light? Answer before the bell (tap OFF or ON, or ← / →). Get 8 right.",
+   "ref": "site/helpgames.js:1629",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bu Guru Ernita menggambar gerbang logika dengan saklarnya. Lampunya menyala atau tidak? Jawab sebelum bel (ketuk MATI atau NYALA, atau ← / →). Jawab benar 8."
+  },
+  {
+   "en": "Weigh the babies",
+   "ref": "site/helpgames.js:1630",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Timbang bayi"
+  },
+  {
+   "en": "The posyandu's hanging scale: slide the weight along the beam (hold the left or right side, or ← / →) until the beam hangs level, then hold it still. Weigh 5 babies.",
+   "ref": "site/helpgames.js:1630",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Timbangan gantung posyandu: geser pemberat di sepanjang batang (tahan sisi kiri atau kanan, atau ← / →) sampai batangnya seimbang, lalu tahan diam. Timbang 5 bayi."
+  },
+  {
+   "en": "Pour the kopi",
+   "ref": "site/helpgames.js:1631",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tuang kopi"
+  },
+  {
+   "en": "Hold to pour (hold, Space or ↓). The froth keeps rising after you stop, so stop early: land between the yellow and white lines. Pour 4 glasses.",
+   "ref": "site/helpgames.js:1631",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tahan untuk menuang (tahan, Spasi atau ↓). Busanya masih naik setelah kamu berhenti, jadi berhenti lebih awal: daratkan di antara garis kuning dan putih. Tuang 4 gelas."
+  },
+  {
+   "en": "{n} bags",
+   "ref": "site/i18n.js:5",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "one": "{n} bag",
+   "tr": "{n} kantong"
+  },
+  {
+   "en": "Switch to {lang}? The game restarts; your farm is kept.",
+   "ref": "site/i18n.js:152",
+   "who": null,
+   "mood": null,
+   "max": 110,
+   "soft": true,
+   "tr": "Ganti ke {lang}? Game dimulai ulang; kebunmu tetap tersimpan."
+  },
+  {
+   "en": "Switch",
+   "ref": "site/i18n.js:152",
+   "who": null,
+   "mood": null,
+   "max": 12,
+   "tr": "Ganti"
+  },
+  {
+   "en": "NEW STORY",
+   "ref": "site/notify.js:13",
+   "who": null,
+   "mood": null,
+   "max": 22,
+   "soft": true,
+   "tr": "CERITA BARU"
+  },
+  {
+   "en": "BY POST",
+   "ref": "site/notify.js:13",
+   "who": null,
+   "mood": null,
+   "max": 22,
+   "soft": true,
+   "tr": "LEWAT POS"
+  },
+  {
+   "en": "STORY FUND",
+   "ref": "site/notify.js:13",
+   "who": null,
+   "mood": null,
+   "max": 22,
+   "soft": true,
+   "tr": "DANA CERITA"
+  },
+  {
+   "en": "LETTER",
+   "ref": "site/notify.js:13",
+   "who": null,
+   "mood": null,
+   "max": 22,
+   "soft": true,
+   "tr": "SURAT"
+  },
+  {
+   "en": "GRANDPA'S MARGIN",
+   "ref": "site/notify.js:13",
+   "who": null,
+   "mood": null,
+   "max": 22,
+   "soft": true,
+   "tr": "CATATAN PINGGIR KAKEK"
+  },
+  {
+   "en": "GOAL MET",
+   "ref": "site/notify.js:13",
+   "who": null,
+   "mood": null,
+   "max": 22,
+   "soft": true,
+   "tr": "TARGET TERCAPAI"
+  },
+  {
+   "en": "Dismiss",
+   "ref": "site/notify.js:24",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tutup"
+  },
+  {
+   "en": "{n} goals met · {what}",
+   "ref": "site/notify.js:42",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "one": "{n} goal met · {what}",
+   "tr": "{n} target tercapai · {what}"
+  },
+  {
+   "en": "{kicker}: {line}",
+   "ref": "site/notify.js:52",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{kicker}: {line}"
+  },
+  {
+   "en": "{n} new in the story",
+   "ref": "site/notify.js:232",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{n} baru di cerita"
+  },
+  {
+   "en": "Home: the greenhouse, the PLC and the fields",
+   "ref": "site/scenes.js:258",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Rumah: rumah kaca, PLC, dan ladang",
+   "also": [
+    "site/scenes.js:454"
+   ]
+  },
+  {
+   "en": "MOLAÖ VILLAGE",
+   "ref": "site/scenes.js:388",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "DESA MOLAÖ",
+   "also": [
+    "site/scenes.js:454"
+   ]
+  },
+  {
+   "en": "The market, the harbour and the Löwatö",
+   "ref": "site/scenes.js:388",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pasar, pelabuhan, dan Löwatö",
+   "also": [
+    "site/scenes.js:454"
+   ]
+  },
+  {
+   "en": "Every greenhouse runs the same PLC program, line for line.",
+   "ref": "site/screens.js:5",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Semua rumah kaca menjalankan program PLC yang sama, baris demi baris."
+  },
+  {
+   "en": "Kangkung grows fast and forgives a lot: a good first crop.",
+   "ref": "site/screens.js:6",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kangkung tumbuh cepat dan pemaaf: tanaman pertama yang pas."
+  },
+  {
+   "en": "Crops in their season grow faster. The calendar shows which.",
+   "ref": "site/screens.js:7",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tanaman di musimnya tumbuh lebih cepat. Kalender menunjukkan yang mana."
+  },
+  {
+   "en": "An alarm is the PLC shouting early. Read it before you silence it.",
+   "ref": "site/screens.js:8",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Alarm itu PLC yang berteriak lebih awal. Baca dulu sebelum membungkamnya."
+  },
+  {
+   "en": "Neem oil sends the bugs packing. A scarecrow keeps the birds off.",
+   "ref": "site/screens.js:9",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Minyak mimba mengusir hama. Orang-orangan sawah menghalau burung."
+  },
+  {
+   "en": "Walk west along the main road in front of your house to reach Molaö village.",
+   "ref": "site/screens.js:10",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Jalan ke barat menyusuri jalan utama di depan rumahmu untuk sampai ke desa Molaö."
+  },
+  {
+   "en": "Bring the neighbours presents: at 3, 5 and 8 hearts they build for the farm.",
+   "ref": "site/screens.js:11",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bawakan tetangga hadiah: di 3, 5, dan 8 hati mereka membangun untuk kebunmu."
+  },
+  {
+   "en": "Mist the mushroom house and keep it clean, or green mould moves in.",
+   "ref": "site/screens.js:12",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kabuti rumah jamur dan jaga tetap bersih, kalau tidak kapang hijau masuk."
+  },
+  {
+   "en": "The moon button skips to morning when you're done for the day.",
+   "ref": "site/screens.js:13",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tombol bulan melompat ke pagi kalau urusanmu hari itu sudah selesai."
+  },
+  {
+   "en": "Ride Pak Halawa's bus between Molaö, Talewu and Fanuwö.",
+   "ref": "site/screens.js:14",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Naik bus Pak Halawa antara Molaö, Talewu, dan Fanuwö."
+  },
+  {
+   "en": "a farm run by a real PLC program",
+   "ref": "site/screens.js:40",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "kebun yang dijalankan program PLC sungguhan"
+  },
+  {
+   "en": "The first visit downloads about 10 MB, then it is cached and works offline.",
+   "ref": "site/screens.js:45",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kunjungan pertama mengunduh sekitar 10 MB, lalu tersimpan di cache dan bisa dimainkan offline.",
+   "also": [
+    "site/index.html:758"
+   ]
+  },
+  {
+   "en": "Tip: {tip}",
+   "ref": "site/screens.js:55",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tips: {tip}"
+  },
+  {
+   "en": "Oh. Thank you. I'll... find a use for it.",
+   "ref": "site/talk.js:56",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Oh. Terima kasih. Nanti... kucari gunanya."
+  },
+  {
+   "en": "Oh! My favourite! Saohagölö!",
+   "ref": "site/talk.js:57",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Oh! Kesukaanku! Saohagölö!"
+  },
+  {
+   "en": "For me? That's kind of you. Saohagölö.",
+   "ref": "site/talk.js:57",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Untukku? Baik sekali kamu. Saohagölö."
+  },
+  {
+   "en": "Molaö terminal",
+   "ref": "site/village.js:77",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Terminal Molaö"
+  },
+  {
+   "en": "Talewu harbour",
+   "ref": "site/village.js:78",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pelabuhan Talewu",
+   "also": [
+    "site/village.js:119",
+    "site/village.js:1117"
+   ]
+  },
+  {
+   "en": "Farm road",
+   "ref": "site/village.js:80",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Jalan kebun"
+  },
+  {
+   "en": "YOUR FARM >",
+   "ref": "site/village.js:83",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "KEBUNMU >"
+  },
+  {
+   "en": "Read the sign: Oyalu",
+   "ref": "site/village.js:84",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Baca papan: Oyalu"
+  },
+  {
+   "en": "The road south runs through Oyalu to Gawalo. Pak Halawa's bus makes the trip on Mondays.",
+   "ref": "site/village.js:84",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Jalan ke selatan melewati Oyalu sampai Gawalo. Bus Pak Halawa ke sana tiap Senin."
+  },
+  {
+   "en": "Molaö, the Löwatö square",
+   "ref": "site/village.js:119",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Molaö, alun-alun Löwatö"
+  },
+  {
+   "en": "the cottage by the river",
+   "ref": "site/village.js:119",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "pondok di tepi sungai"
+  },
+  {
+   "en": "the ranch south of Molaö",
+   "ref": "site/village.js:120",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "peternakan di selatan Molaö"
+  },
+  {
+   "en": "his trading post in Molaö",
+   "ref": "site/village.js:120",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "tokonya di Molaö"
+  },
+  {
+   "en": "Pasar Molaö, the market",
+   "ref": "site/village.js:120",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pasar Molaö"
+  },
+  {
+   "en": "the hill farm south-west",
+   "ref": "site/village.js:121",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "ladang bukit di barat daya"
+  },
+  {
+   "en": "the Molaö bus terminal",
+   "ref": "site/village.js:121",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "terminal bus Molaö"
+  },
+  {
+   "en": "the paddies at Fanuwö",
+   "ref": "site/village.js:121",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "sawah di Fanuwö"
+  },
+  {
+   "en": "the grove up the hill",
+   "ref": "site/village.js:122",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "kebun di atas bukit"
+  },
+  {
+   "en": "her workshop in Molaö",
+   "ref": "site/village.js:122",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "bengkelnya di Molaö"
+  },
+  {
+   "en": "the Molaö bus terminal, waiting for the post",
+   "ref": "site/village.js:122",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "terminal bus Molaö, menunggu surat"
+  },
+  {
+   "en": "Gereja Molaö, the church",
+   "ref": "site/village.js:123",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Gereja Molaö"
+  },
+  {
+   "en": "Masjid Talewu, above the harbour",
+   "ref": "site/village.js:123",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Masjid Talewu, di atas pelabuhan"
+  },
+  {
+   "en": "SD Molaö, the school",
+   "ref": "site/village.js:123",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "SD Molaö"
+  },
+  {
+   "en": "the warung kopi in Molaö",
+   "ref": "site/village.js:124",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "warung kopi di Molaö"
+  },
+  {
+   "en": "FARM SHOP",
+   "ref": "site/village.js:485",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "TOKO TANI"
+  },
+  {
+   "en": "Say hi to Rozi",
+   "ref": "site/village.js:989",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sapa Rozi"
+  },
+  {
+   "en": "Say hi to Lina",
+   "ref": "site/village.js:989",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sapa Lina"
+  },
+  {
+   "en": "Talk to Ina Yasokhi",
+   "ref": "site/village.js:993",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bicara dengan Ina Yasokhi"
+  },
+  {
+   "en": "Talk to Ita",
+   "ref": "site/village.js:993",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bicara dengan Ita"
+  },
+  {
+   "en": "Go into the elder's house",
+   "ref": "site/village.js:995",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Masuk ke rumah tetua"
+  },
+  {
+   "en": "Hop off the Löwatö step",
+   "ref": "site/village.js:996",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lompat dari undakan Löwatö"
+  },
+  {
+   "en": "The Löwatö: every stone is somebody's promise. The kids hop off the bottom step. So did I. Twice.",
+   "ref": "site/village.js:996",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Löwatö: tiap batu adalah janji seseorang. Anak-anak melompat dari undakan terbawah. Aku juga. Dua kali."
+  },
+  {
+   "en": "Look at the old stones",
+   "ref": "site/village.js:998",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lihat batu-batu tua"
+  },
+  {
+   "en": "Old name-stones and a stone seat, where Sowahau hosts once sat to watch their village eat. Ama Faogöli knows whose each one is.",
+   "ref": "site/village.js:998",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Batu nama tua dan kursi batu, tempat tuan rumah Sowahau dulu duduk menyaksikan desanya makan. Ama Faogöli tahu milik siapa masing-masing."
+  },
+  {
+   "en": "Go into Pasar Molaö",
+   "ref": "site/village.js:999",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Masuk ke Pasar Molaö"
+  },
+  {
+   "en": "Go into Toko Hendra",
+   "ref": "site/village.js:1000",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Masuk ke Toko Hendra"
+  },
+  {
+   "en": "Go into Bengkel Yuni",
+   "ref": "site/village.js:1001",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Masuk ke Bengkel Yuni"
+  },
+  {
+   "en": "Go into the Zebua barn",
+   "ref": "site/village.js:1002",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Masuk ke lumbung Zebua"
+  },
+  {
+   "en": "Knock at the Zebua house",
+   "ref": "site/village.js:1003",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ketuk rumah Zebua"
+  },
+  {
+   "en": "Look at the pigs",
+   "ref": "site/village.js:1004",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lihat babi-babinya"
+  },
+  {
+   "en": "The Zebuas' pigs. Pak Zebua calls them his savings account. They don't pay interest, but they come when called.",
+   "ref": "site/village.js:1004",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Babi keluarga Zebua. Kata Pak Zebua, itu tabungannya. Tidak berbunga, tapi datang kalau dipanggil."
+  },
+  {
+   "en": "Ama Dodo's fish stall",
+   "ref": "site/village.js:1005",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lapak ikan Ama Dodo"
+  },
+  {
+   "en": "Knock at Ama Dodo's house",
+   "ref": "site/village.js:1006",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ketuk rumah Ama Dodo"
+  },
+  {
+   "en": "Look out over the bay",
+   "ref": "site/village.js:1007",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pandangi teluk"
+  },
+  {
+   "en": "Talewu bay. Past the point it's the open Indian Ocean, all the way to Africa.",
+   "ref": "site/village.js:1007",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Teluk Talewu. Lewat tanjung itu terbentang Samudera Hindia, sampai ke Afrika."
+  },
+  {
+   "en": "Knock at the Yasokhi cottage",
+   "ref": "site/village.js:1008",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ketuk pondok Yasokhi"
+  },
+  {
+   "en": "Knock at Pak Darto's hut",
+   "ref": "site/village.js:1009",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ketuk gubuk Pak Darto"
+  },
+  {
+   "en": "Watch the bees",
+   "ref": "site/village.js:1010",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lihat lebah"
+  },
+  {
+   "en": "Pak Darto's bees. They work the wildflowers, the mango blossom and, he says, your farm.",
+   "ref": "site/village.js:1010",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lebah Pak Darto. Mereka menggarap bunga liar, bunga mangga, dan, katanya, kebunmu."
+  },
+  {
+   "en": "Knock at Pak Jeremi's house",
+   "ref": "site/village.js:1011",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ketuk rumah Pak Jeremi"
+  },
+  {
+   "en": "Go into Pak Jeremi's farm shop",
+   "ref": "site/village.js:1012",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Masuk ke toko tani Pak Jeremi"
+  },
+  {
+   "en": "Admire the giant tractor",
+   "ref": "site/village.js:1013",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kagumi traktor raksasa"
+  },
+  {
+   "en": "Pak Jeremi's tractor. It doesn't fit down the lane, the bridge or the barn. \"Magnificent,\" he says.",
+   "ref": "site/village.js:1013",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Traktor Pak Jeremi. Tidak muat di gang, di jembatan, maupun di lumbung. \"Megah,\" katanya."
+  },
+  {
+   "en": "Knock at Bu Sari's house",
+   "ref": "site/village.js:1014",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ketuk rumah Bu Sari"
+  },
+  {
+   "en": "Look over the paddies",
+   "ref": "site/village.js:1015",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pandangi sawah"
+  },
+  {
+   "en": "Bu Sari's rice. Two harvests a year if the rains are kind. The ducks do the weeding.",
+   "ref": "site/village.js:1015",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Padi Bu Sari. Dua kali panen setahun kalau hujannya bersahabat. Bebeknya yang menyiangi."
+  },
+  {
+   "en": "Check the transformer",
+   "ref": "site/village.js:1016",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Periksa trafo"
+  },
+  {
+   "en": "230 V on every phase. Yuni keeps the village supply in good shape.",
+   "ref": "site/village.js:1016",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "230 V di tiap fase. Yuni menjaga listrik desa tetap prima."
+  },
+  {
+   "en": "Climb the lighthouse",
+   "ref": "site/village.js:1017",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Naiki mercusuar"
+  },
+  {
+   "en": "From the top you can see the whole north coast: Talewu, Molaö and the paddies at Fanuwö.",
+   "ref": "site/village.js:1017",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dari puncak kelihatan seluruh pantai utara: Talewu, Molaö, dan sawah di Fanuwö."
+  },
+  {
+   "en": "Knock on the door",
+   "ref": "site/village.js:1018",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ketuk pintunya"
+  },
+  {
+   "en": "Go into the church",
+   "ref": "site/village.js:1019",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Masuk ke gereja"
+  },
+  {
+   "en": "Go into the mosque",
+   "ref": "site/village.js:1020",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Masuk ke masjid"
+  },
+  {
+   "en": "Go into the school",
+   "ref": "site/village.js:1021",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Masuk ke sekolah"
+  },
+  {
+   "en": "Go into Warung Kopi",
+   "ref": "site/village.js:1022",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Masuk ke Warung Kopi"
+  },
+  {
+   "en": "Go into the clinic",
+   "ref": "site/village.js:1023",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Masuk ke klinik"
+  },
+  {
+   "en": "Go into Pak Jeremi's greenhouse",
+   "ref": "site/village.js:1024",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Masuk ke rumah kaca Pak Jeremi"
+  },
+  {
+   "en": "Go into Bu Sari's rice barn",
+   "ref": "site/village.js:1025",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Masuk ke lumbung padi Bu Sari"
+  },
+  {
+   "en": "Sit in the gazebo",
+   "ref": "site/village.js:1026",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Duduk di gazebo"
+  },
+  {
+   "en": "A breeze off the Indian Ocean, the lighthouse, and nothing on my to-do list for one whole minute.",
+   "ref": "site/village.js:1026",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Angin dari Samudera Hindia, mercusuar, dan daftar tugas yang kosong selama satu menit penuh."
+  },
+  {
+   "en": "Read the monument",
+   "ref": "site/village.js:1027",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Baca tugu"
+  },
+  {
+   "en": "Tugu Anak Molaö: a bronze kid hopping off a little stone stack, like the Löwatö step. The plaque thanks everyone who built Taman Molaö, the village park.",
+   "ref": "site/village.js:1027",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tugu Anak Molaö: anak perunggu melompat dari tumpukan batu kecil, seperti undakan Löwatö. Plakatnya berterima kasih kepada semua yang membangun Taman Molaö, taman desa."
+  },
+  {
+   "en": "Make a wish at the fountain",
+   "ref": "site/village.js:1028",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Buat permohonan di air mancur"
+  },
+  {
+   "en": "I wish for rain on Tuesdays and sun on market days.",
+   "ref": "site/village.js:1028",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Semoga hujan tiap Selasa dan cerah tiap hari pasar."
+  },
+  {
+   "en": "I wish the PLC never needs a reset. Ever.",
+   "ref": "site/village.js:1028",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Semoga PLC tidak pernah perlu di-reset. Selamanya."
+  },
+  {
+   "en": "Have a go on the swings",
+   "ref": "site/village.js:1029",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Main ayunan"
+  },
+  {
+   "en": "Wheee! Nobody saw that. Probably.",
+   "ref": "site/village.js:1029",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Wiii! Tidak ada yang lihat. Mungkin."
+  },
+  {
+   "en": "Go down the slide",
+   "ref": "site/village.js:1030",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Main perosotan"
+  },
+  {
+   "en": "Rest under the banyan",
+   "ref": "site/village.js:1031",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Istirahat di bawah beringin"
+  },
+  {
+   "en": "The old banyan. Its roots hang like curtains; kids say it's older than the village. They might be right.",
+   "ref": "site/village.js:1031",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Beringin tua. Akarnya menjuntai seperti tirai; kata anak-anak umurnya lebih tua dari desa. Mungkin mereka benar."
+  },
+  {
+   "en": "Buy a bowl of bakso",
+   "ref": "site/village.js:1032",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Beli semangkuk bakso"
+  },
+  {
+   "en": "The bakso man has gone home. Tomorrow!",
+   "ref": "site/village.js:1032",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tukang bakso sudah pulang. Besok!"
+  },
+  {
+   "en": "Meatball soup with noodles and a spoon of sambal. Ahh.",
+   "ref": "site/village.js:1032",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bakso, mi, dan sesendok sambal. Ahh."
+  },
+  {
+   "en": "Join the football game",
+   "ref": "site/village.js:1033",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ikut main bola"
+  },
+  {
+   "en": "No game now. Just the goalposts and a lost flip-flop.",
+   "ref": "site/village.js:1034",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tidak ada pertandingan. Cuma gawang dan sebelah sandal jepit yang hilang."
+  },
+  {
+   "en": "I score! Into my own goal. The kids cheer anyway.",
+   "ref": "site/village.js:1034",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Gol! Ke gawang sendiri. Anak-anak tetap bersorak."
+  },
+  {
+   "en": "The ball hits me in the face. Rozi says that counts as a header.",
+   "ref": "site/village.js:1034",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bolanya kena mukaku. Kata Rozi, itu dihitung sundulan."
+  },
+  {
+   "en": "Take the bus",
+   "ref": "site/village.js:1035",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Naik bus"
+  },
+  {
+   "en": "Bus stop: {stop}",
+   "ref": "site/village.js:1036",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Halte: {stop}"
+  },
+  {
+   "en": "Pet a cow",
+   "ref": "site/village.js:1038",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Elus sapi"
+  },
+  {
+   "en": "The cow leans into the scratch. Ita laughs.",
+   "ref": "site/village.js:1038",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sapinya bersandar minta digaruk. Ita tertawa."
+  },
+  {
+   "en": "Rice paddies",
+   "ref": "site/village.js:1117",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sawah"
+  },
+  {
+   "en": "Pak Darto's grove",
+   "ref": "site/village.js:1118",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kebun Pak Darto"
+  },
+  {
+   "en": "Yasokhi cottage",
+   "ref": "site/village.js:1118",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pondok Yasokhi"
+  },
+  {
+   "en": "Pak Jeremi's farm",
+   "ref": "site/village.js:1118",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ladang Pak Jeremi"
+  },
+  {
+   "en": "Zebua ranch",
+   "ref": "site/village.js:1119",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Peternakan Zebua"
+  },
+  {
+   "en": "Bus terminal",
+   "ref": "site/village.js:1119",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Terminal bus"
+  },
+  {
+   "en": "Lighthouse",
+   "ref": "site/village.js:1119",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mercusuar"
+  },
+  {
+   "en": "Protected forest",
+   "ref": "site/village.js:1122",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hutan lindung"
+  },
+  {
+   "en": "Talewu bay",
+   "ref": "site/village.js:1122",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Teluk Talewu"
+  },
+  {
+   "en": "GH-1 Farm — a farm run by a real PLC program",
+   "ref": "site/index.html:6",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "GH-1 Farm — kebun yang dijalankan program PLC sungguhan"
+  },
+  {
+   "en": "The farm seen from above. Drag or use the arrow keys to move around. Tap a bed, the tank, the pump, the roof, the PLC cabinet, a pen or a plot for sale to open its panel.",
+   "ref": "site/index.html:703",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kebun dilihat dari atas. Seret atau pakai tombol panah untuk bergerak. Ketuk bedengan, tangki, pompa, atap, lemari PLC, kandang, atau lahan yang dijual untuk membuka panelnya."
+  },
+  {
+   "en": "Coins",
+   "ref": "site/index.html:711",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Koin"
+  },
+  {
+   "en": "Level: xp comes from what you sell (worth in coins), plus village projects, friends and the notebook",
+   "ref": "site/index.html:712",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Level: xp datang dari hasil jualan (senilai koinnya), ditambah proyek desa, teman, dan buku catatan"
+  },
+  {
+   "en": "Weather",
+   "ref": "site/index.html:715",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Cuaca"
+  },
+  {
+   "en": "Speed",
+   "ref": "site/index.html:716",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kecepatan",
+   "also": [
+    "site/index.html:717"
+   ]
+  },
+  {
+   "en": "Sound",
+   "ref": "site/index.html:718",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Suara"
+  },
+  {
+   "en": "Play in landscape",
+   "ref": "site/index.html:719",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Main dalam mode lanskap",
+   "also": [
+    "site/index.html:755"
+   ]
+  },
+  {
+   "en": "Go to a place on the farm",
+   "ref": "site/index.html:721",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pergi ke tempat di kebun"
+  },
+  {
+   "en": "harvests",
+   "ref": "site/index.html:723",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "panen"
+  },
+  {
+   "en": "lost",
+   "ref": "site/index.html:723",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "hilang"
+  },
+  {
+   "en": "Goals",
+   "ref": "site/index.html:726",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Target"
+  },
+  {
+   "en": "Menus",
+   "ref": "site/index.html:734",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Menu"
+  },
+  {
+   "en": "Chat ▸",
+   "ref": "site/index.html:744",
+   "who": null,
+   "mood": null,
+   "max": 10,
+   "tr": "Ngobrol ▸"
+  },
+  {
+   "en": "Seeds and items",
+   "ref": "site/index.html:748",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bibit dan barang"
+  },
+  {
+   "en": "Game menu",
+   "ref": "site/index.html:749",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Menu game"
+  },
+  {
+   "en": "USE",
+   "ref": "site/index.html:751",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "PAKAI"
+  },
+  {
+   "en": "Turn your phone sideways",
+   "ref": "site/index.html:753",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Miringkan ponselmu"
+  },
+  {
+   "en": "GH-1 Farm is made for landscape: the farm fills the screen, and your thumbs reach the stick and the buttons.",
+   "ref": "site/index.html:754",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "GH-1 Farm dibuat untuk mode lanskap: kebun memenuhi layar, dan jempolmu sampai ke stik dan tombol."
+  },
+  {
+   "en": "Keep playing upright",
+   "ref": "site/index.html:755",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tetap main tegak"
+  },
+  {
+   "en": "Starting the PLC…",
+   "ref": "site/index.html:757",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Menyalakan PLC…"
+  }
+ ],
+ "retired": [
+  {
+   "en": "Strainer",
+   "ref": "site/diagnose.js:45",
+   "tr": "Saringan"
+  },
+  {
+   "en": "Main line",
+   "ref": "site/diagnose.js:46",
+   "tr": "Pipa utama"
+  },
+  {
+   "en": "Pad-and-fan cooling",
+   "ref": "site/diagnose.js:57",
+   "tr": "Pendingin pad-kipas"
+  },
+  {
+   "en": "on",
+   "ref": "site/diagnose.js:399",
+   "tr": "nyala"
+  },
+  {
+   "en": "off",
+   "ref": "site/diagnose.js:399",
+   "tr": "mati"
+  },
+  {
+   "en": "Sing with the choir",
+   "ref": "site/helpgames.js:1627",
+   "tr": "Bernyanyi dengan paduan suara"
+  },
+  {
+   "en": "Help in the classroom",
+   "ref": "site/helpgames.js:1629",
+   "tr": "Bantu di kelas"
+  },
+  {
+   "en": "Talewu harbour",
+   "ref": "site/village.js:78",
+   "tr": "Pelabuhan Talewu"
+  }
+ ]
+}

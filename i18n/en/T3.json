@@ -1,0 +1,3180 @@
+{
+ "_meta": {
+  "chunk": "T3",
+  "lang": "en",
+  "source_rev": "1c03b37"
+ },
+ "entries": [
+  {
+   "en": "Hm. Mendrofa. City shoes. The pigs heard you first.",
+   "ref": "talk_market.POOLS.zebua.greet.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pak Zebua. Cows, pigs, hens, and Ita, who runs all of them. Anything hard, ask Ita.",
+   "ref": "talk_market.POOLS.zebua.greet.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hm. You again. The cows looked up. They don't do that for everyone.",
+   "ref": "talk_market.POOLS.zebua.greet.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ita says your hens look healthier than ours. She's competitive. I'm not. Hm. Ours are fine.",
+   "ref": "talk_market.POOLS.zebua.greet.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Our neighbour up the road. The pigs know your footsteps now. So does the rooster. Sorry.",
+   "ref": "talk_market.POOLS.zebua.greet.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Sit. Marta's bringing the two cups. Water first. She'll check.",
+   "ref": "talk_market.POOLS.zebua.greet.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ya'ahowu, family. Ita told me to say that. Hm. I'd have said it anyway.",
+   "ref": "talk_market.POOLS.zebua.greet.3.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "There you are. I kept you the shade. Don't tell Yoel. It's his shade.",
+   "ref": "talk_market.POOLS.zebua.greet.3.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A pig is a savings account with ears. The bank in Gawalo has no ears.",
+   "ref": "talk_market.POOLS.zebua.chat.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The cows think they own the ranch. I've stopped arguing. They have better lawyers.",
+   "ref": "talk_market.POOLS.zebua.chat.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "My cousin Darto keeps bees on the hill. Every time I mend the fence, his bees come and supervise.",
+   "ref": "talk_market.POOLS.zebua.chat.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Marta runs the money. I run after the pigs. She has the harder job. Don't tell her I said so.",
+   "ref": "talk_market.POOLS.zebua.chat.3",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Yoel is fifteen and lazy as a cat in the sun. But the hens lay for him. I don't know what he says to them.",
+   "ref": "talk_market.POOLS.zebua.chat.4",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pak Jeremi's big sheep got into my cow field again. Big sheep, loud man. Both looked surprised to see me.",
+   "ref": "talk_market.POOLS.zebua.chat.5",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ina Mawar sells my piglets on Fridays. She talks the buyer up so high I feel sorry for him. Not sorry enough.",
+   "ref": "talk_market.POOLS.zebua.chat.6",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Your grandfather fixed my water pump once with a hair clip. Still works. Hm. The clip was Marta's.",
+   "ref": "talk_market.POOLS.zebua.chat.7",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Somebody feeds my cows biscuits. Ita is investigating. If I were them, I'd be scared.",
+   "ref": "talk_market.POOLS.zebua.chat.8",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "dr. Rina taught Ita to stitch on a banana skin. Now every banana in our house has stitches. Hm.",
+   "ref": "talk_market.POOLS.zebua.chat.9",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Clean water every morning. A sick cow costs more than a clean bucket. My father said that. He said little else.",
+   "ref": "talk_market.POOLS.zebua.chat.10",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Rain. Pens get muddy, pigs get happy. One of us is happy.",
+   "ref": "talk_market.POOLS.zebua.lines.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Storm. I'll be up all night checking the pens. Marta says I worry like a hen. Hens are right to worry.",
+   "ref": "talk_market.POOLS.zebua.lines.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Clear sky. Cows out, hay drying, Yoel nowhere to be found. A normal good day.",
+   "ref": "talk_market.POOLS.zebua.lines.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hot. The pigs found the only mud on the island. I'm thinking of joining them.",
+   "ref": "talk_market.POOLS.zebua.lines.3.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Storm again. I didn't walk over to check your pens this time. Your machine does it. Hm. I miss the walk.",
+   "ref": "talk_market.POOLS.zebua.lines.4.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Dry season. Grass goes brown, hay goes up, and Marta goes quiet over the money book.",
+   "ref": "talk_market.POOLS.zebua.lines.5.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Kemarau. I carry water to the far pen twice a day. Your grandfather said that's what pipes are for.",
+   "ref": "talk_market.POOLS.zebua.lines.6.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pancaroba. Clouds in the afternoon, mosquitoes at night, and Ita reading dosage leaflets out loud.",
+   "ref": "talk_market.POOLS.zebua.lines.7.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The wind's turning. Calves come early when the weather changes. Ask Ita why. She'll tell you. At length.",
+   "ref": "talk_market.POOLS.zebua.lines.8.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Wet season. Fresh grass everywhere, and the cows act like they invented it.",
+   "ref": "talk_market.POOLS.zebua.lines.9.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Everything's mud. I lost a boot this week. I think the sow is wearing it.",
+   "ref": "talk_market.POOLS.zebua.lines.10.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Rains ending. Ground's still soft. Good time to fix fences, before the pigs notice.",
+   "ref": "talk_market.POOLS.zebua.lines.11.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pancaroba again. Marta says we buy hay early this year. We'll see.",
+   "ref": "talk_market.POOLS.zebua.lines.12.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hari Sowaya. Last year Ina Mawar sang a verse about my belly. The whole ring shouted Olayo. Hm. It was true.",
+   "ref": "talk_market.POOLS.zebua.lines.13.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hari Ulayang. Ita carried her stone up the Löwatö at sixteen. Promised the village a vet. Wouldn't let me help.",
+   "ref": "talk_market.POOLS.zebua.lines.14.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hari Sowuli. I always bring a mango seedling. Who plants a mango plants for a stranger. Usually the stranger is Yoel.",
+   "ref": "talk_market.POOLS.zebua.lines.15.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pekan Talewu. Ita carries the milk, I carry her prize, Yoel carries nothing and eats everything.",
+   "ref": "talk_market.POOLS.zebua.lines.16.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Malam Sinaru. A lamp for my brother in Batam. He sends money, and photos of his new shoes.",
+   "ref": "talk_market.POOLS.zebua.lines.17.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Malam Sinaru. One lamp facing the sea for Ita in Medan. Marta lit it. I moved it a hand closer to the water.",
+   "ref": "talk_market.POOLS.zebua.lines.18.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Still up? I sing to the pigs about now. Off key. They sing back. Also off key.",
+   "ref": "talk_market.POOLS.zebua.lines.19.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ita reads under her blanket with a torch. Anatomy. She thinks I can't see the light. Hm.",
+   "ref": "talk_market.POOLS.zebua.lines.20.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Five o'clock milking. Ita milks, I hold the bucket, the rooster supervises. I hate that rooster.",
+   "ref": "talk_market.POOLS.zebua.lines.21.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The calf stands every morning now. Ita named her. Won't tell me the name. Says I'd laugh. Hm. I would.",
+   "ref": "talk_market.POOLS.zebua.lines.22.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Marta said wait. Marta is usually right. Ita is usually righter. And you had the vet kit. Hm. Thank you.",
+   "ref": "talk_market.POOLS.zebua.lines.23.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The exam's in Medan next month. She studies at dinner. I know what a rumen is now. I didn't want to.",
+   "ref": "talk_market.POOLS.zebua.lines.24.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "She practised on your hens. Your hens have complained. To me. Hm. I told them to take it up with Ita.",
+   "ref": "talk_market.POOLS.zebua.lines.25.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The whole village paid. Koh Hendra says he didn't. The envelope had his handwriting. Hm.",
+   "ref": "talk_market.POOLS.zebua.lines.26.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ita's in Medan for term. Yoel milks now. Ita checks him by video. He's never been so afraid of a phone.",
+   "ref": "talk_market.POOLS.zebua.lines.27.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hm. Your water runs on the sun now. Mine runs on Yoel. Yoel runs on rice.",
+   "ref": "talk_market.POOLS.zebua.lines.28.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A man in a shiny car asked me the way to your farm. I sent him the long way. Past the pigs. Downwind.",
+   "ref": "talk_market.POOLS.zebua.lines.29.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Your Nenek came to see the calf named Jeremi. Then she asked if the next one could be Alidar. Hm. Yes.",
+   "ref": "talk_market.POOLS.zebua.lines.30.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "They say your farm picked its own tomatoes in the storm. Hm. I'd like a cow that milks itself. Don't tell Ita.",
+   "ref": "talk_market.POOLS.zebua.lines.31.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ita told the whole market she keeps your animals now. She wrote it on a card. In pen.",
+   "ref": "talk_market.POOLS.zebua.lines.32.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The dent in your grandfather's tailgate. I asked him once why he kept it. 'So I remember I was useful.' Hm. Same as you.",
+   "ref": "talk_market.POOLS.zebua.lines.33.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ita says you're family. Ita's always right. Hm. I just wanted to say it out loud once.",
+   "ref": "talk_market.POOLS.zebua.lines.34.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ita checks your cows by video from Medan, and Yoel checks them in person. The cows prefer the video. Come back.",
+   "ref": "talk_market.POOLS.zebua.lines.35.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ita stood by your grandfather's pickup today. Touched the dent. 'My door,' she said. Hm. Good that someone asked.",
+   "ref": "talk_market.POOLS.zebua.lines.36.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ita has a card over her bed: 'Twice. Anatomy.' She reads it before she studies. Your doing. Hm.",
+   "ref": "talk_market.POOLS.zebua.lines.37.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "I told Ita: villages are patient. She looked at me like I'd grown a second head. Then she hugged me.",
+   "ref": "talk_market.POOLS.zebua.lines.38.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Yoel read me a sack today. Got the dose wrong. I knew it was wrong. I knew! Hm. Maybe I read more than I thought.",
+   "ref": "talk_market.POOLS.zebua.lines.39.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Bu Ernita's class, Wednesday. I sat at the back. I read a whole word. SAPI. Cow. Hm. You can laugh.",
+   "ref": "talk_market.POOLS.zebua.lines.40.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hm. Dinner and pudding in one go. Marta will think I bought it. Let her.",
+   "ref": "talk_market.POOLS.zebua.love",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hm. Useful. Thank you. The pigs will want to sniff it first.",
+   "ref": "talk_market.POOLS.zebua.like",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Milk. Forty litres every morning, and you bring me milk. Hm. I dream in milk.",
+   "ref": "talk_market.POOLS.zebua.dislike",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ita",
+   "ref": "talk_market.POOLS.zebua.topics.ita.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "My father ranched here, and his father. The cows think they own it. They're nearly right.",
+   "ref": "talk_market.POOLS.zebua.topics.you.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "I'm not a talker. Marta talks, Ita explains, Yoel eats. I'm the one who nods.",
+   "ref": "talk_market.POOLS.zebua.topics.you.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Sunday is church. Only day I wear shoes. The pigs don't recognise me.",
+   "ref": "talk_market.POOLS.zebua.topics.you.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A monitor lizard keeps sniffing round the coops. Ita gave him a name. She names everything. Even the enemy.",
+   "ref": "talk_market.POOLS.zebua.topics.news.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ita won the milk-carrying race again. Didn't spill a drop. Yoel spilled the cup he was drinking from.",
+   "ref": "talk_market.POOLS.zebua.topics.news.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The new calf is called Jeremi. Pak Jeremi cried. Then he did his radio voice at her. The calf ran.",
+   "ref": "talk_market.POOLS.zebua.topics.news.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "She was born in the back of your grandfather's pickup. Rain, night. He held the umbrella. I was chasing a pig.",
+   "ref": "talk_market.POOLS.zebua.topics.ita.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "She reads the dosage leaflets out loud for me. My eyes, you know. Hm. My eyes are fine.",
+   "ref": "talk_market.POOLS.zebua.topics.ita.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "She wants to be the first vet on the north coast. We'll see. ...Hm. I already see.",
+   "ref": "talk_market.POOLS.zebua.topics.ita.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hm. Ina Mawar wants more for Friday. Bring {what} by day {day}? If I forget to say thanks, ask Ita.",
+   "ref": "talk_market.POOLS.zebua.ask",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hm. Good. Ita says you're part of the ranch now. I don't argue with Ita.",
+   "ref": "talk_market.POOLS.zebua.thanks",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ita shows you how to milk without getting kicked. You only get kicked once. Pak Zebua holds the bucket and says 'Hm.' Two litres of milk go in your basket.",
+   "ref": "talk_market.POOLS.zebua.act",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Welcome, welcome! Koh Hendra, Toko Lim Jaya. Born behind this counter. Today's special: me. Free. Limited time.",
+   "ref": "talk_market.POOLS.hendra.greet.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A new face! A customer. Possibly a land seller. Very interesting.",
+   "ref": "talk_market.POOLS.hendra.greet.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "My regular! For you, the friends' price. Almost.",
+   "ref": "talk_market.POOLS.hendra.greet.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ah, the Mendrofa farm. Your eggs sold before Ina Mawar's. Don't tell her. Actually, tell her.",
+   "ref": "talk_market.POOLS.hendra.greet.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Partner-in-waiting! Sit, sit. Ci Ling made tea. She wrote it down, but sit.",
+   "ref": "talk_market.POOLS.hendra.greet.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Come in, come in. I closed the ledger for you. Five minutes. Don't make it six.",
+   "ref": "talk_market.POOLS.hendra.greet.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "My friend. I don't say that to customers. Write it down: today Hendra said friend.",
+   "ref": "talk_market.POOLS.hendra.greet.3.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ah, you. Akong would have liked you. He liked anyone who counted twice.",
+   "ref": "talk_market.POOLS.hendra.greet.3.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Akong came from Gawalo in 1958 with one cart: salt fish, kerosene, needles. I came from the back room with a calculator. Expansion!",
+   "ref": "talk_market.POOLS.hendra.chat.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ina Mawar and I have argued over one sack of sugar for twenty years. Neither of us will win. That's the fun.",
+   "ref": "talk_market.POOLS.hendra.chat.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Kevin studies computers in Medan. He calls Akong's counter 'legacy infrastructure'. Legacy. Haiya.",
+   "ref": "talk_market.POOLS.hendra.chat.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "My Cindy haggled the Gawalo supplier down twelve percent. Sixteen years old. I wept. With pride. Also loss.",
+   "ref": "talk_market.POOLS.hendra.chat.3",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Rounding is theft with good manners. Ninety-nine is ninety-nine. Write it down.",
+   "ref": "talk_market.POOLS.hendra.chat.4",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ci Ling keeps the till. People call me stingy. They've never met Ci Ling. I'm the soft one.",
+   "ref": "talk_market.POOLS.hendra.chat.5",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Kak Yuni wants exact cash, always. Your grandfather paid her exact. Now I do too. Exact is respect.",
+   "ref": "talk_market.POOLS.hendra.chat.6",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pak Darto refuses ribbons on his honey. Family jars only. They sell out anyway. I'm refusing to learn from it.",
+   "ref": "talk_market.POOLS.hendra.chat.7",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pak Halawa's first horn, my shutter goes up. If the bus is late, Molaö is late. If I'm late, nobody notices.",
+   "ref": "talk_market.POOLS.hendra.chat.8",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Your grandfather bought one seed packet every week. Not for the seeds. He liked the talking. So did I.",
+   "ref": "talk_market.POOLS.hendra.chat.9",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pak Jeremi asked for tractor tyres in 'regal size'. I don't stock regal. I stock size.",
+   "ref": "talk_market.POOLS.hendra.chat.10",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Rain. Bus late, stock late, customers early. Very interesting. I'm re-sorting the shelves to calm down.",
+   "ref": "talk_market.POOLS.hendra.lines.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Storm. Shutter half down, kerosene at the front. Everyone remembers what they forgot when the lights go out.",
+   "ref": "talk_market.POOLS.hendra.lines.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Blue sky, bus on time, Ina Mawar in a good mood. Three miracles. I'm checking the till for a fourth.",
+   "ref": "talk_market.POOLS.hendra.lines.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hot! Ice up, umbrellas up, patience down. Buy a cold drink. Friends' price.",
+   "ref": "talk_market.POOLS.hendra.lines.3.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Kemarau. Everyone wants water drums. I ordered forty. Ci Ling says I panic-buy. I say I forecast.",
+   "ref": "talk_market.POOLS.hendra.lines.4.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Dry season board: rice steady, chilli climbing, my nerves a little brittle.",
+   "ref": "talk_market.POOLS.hendra.lines.5.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pancaroba. Raincoats in, fans out. I move the whole shop around for the weather, like a museum.",
+   "ref": "talk_market.POOLS.hendra.lines.6.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Rains coming. Tarps, buckets, rubber boots. The season pays for itself if you stock early.",
+   "ref": "talk_market.POOLS.hendra.lines.7.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Wet season. My shop is the driest room in Molaö. People come in just to stand. Standing is free. For now.",
+   "ref": "talk_market.POOLS.hendra.lines.8.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Mould on the flour sacks. Haiya. The wet is the only thing on this island that never pays.",
+   "ref": "talk_market.POOLS.hendra.lines.9.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Rains ending. Seed packets sell again. People plant hope and I sell it by the gram.",
+   "ref": "talk_market.POOLS.hendra.lines.10.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Every pancaroba I order fans early. Ina Mawar orders late and sells them higher. Every year.",
+   "ref": "talk_market.POOLS.hendra.lines.11.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hari Sowaya! Prices up, smiles up, my blood pressure, also up. Bring your best basket.",
+   "ref": "talk_market.POOLS.hendra.lines.12.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ina Mawar leads the Olayo every Sowaya. Every year one verse about me. Every year it's about sugar.",
+   "ref": "talk_market.POOLS.hendra.lines.13.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hari Ulayang. I sell kite string by the metre. The children buy it by the kilometre. Best day of the year.",
+   "ref": "talk_market.POOLS.hendra.lines.14.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hari Sowuli. I don't sell seedlings today. I give them. Don't look so shocked. It's one day.",
+   "ref": "talk_market.POOLS.hendra.lines.15.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pekan Talewu! Boat families from all round the coast, buying everything that moves. And milk, which doesn't.",
+   "ref": "talk_market.POOLS.hendra.lines.16.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pekan Talewu, and my shelf says 'Mendrofa eggs' in Ci Ling's best writing. Sold out by nine. Very, very interesting.",
+   "ref": "talk_market.POOLS.hendra.lines.17.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Malam Sinaru. A lamp facing the sea for Kevin. He says, 'Papa, Medan has lights.' Not my lights.",
+   "ref": "talk_market.POOLS.hendra.lines.18.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Counting the till twice. Then once more, for luck. Ci Ling says that's three times. I say that's accounting.",
+   "ref": "talk_market.POOLS.hendra.lines.19.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Closed! ...For you, half open. Kerosene? Advice? Advice is free after seven.",
+   "ref": "talk_market.POOLS.hendra.lines.20.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pak Halawa's first horn, up goes the shutter. Stock off the bus, ledger open, first customer: you. Good omen.",
+   "ref": "talk_market.POOLS.hendra.lines.21.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Three generations of trading and my best warehouse is Pak Halawa's bus seat. I offered him rent. He laughed for a week.",
+   "ref": "talk_market.POOLS.hendra.lines.22.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Akong came with a cart. I lost a crate. The ledger says: progress. The ledger is generous today.",
+   "ref": "talk_market.POOLS.hendra.lines.23.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Your eggs sold out by noon. The Gawalo supplier sent me a letter. Very polite. Very upset. Very interesting.",
+   "ref": "talk_market.POOLS.hendra.lines.24.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The supplier's big new contract is Pak Budi's resort. Cheap eggs in, Molaö out. Not on my shelf.",
+   "ref": "talk_market.POOLS.hendra.lines.25.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Partners. The seed counter's open, cost price. If anyone asks, it's a clerical error. Every day.",
+   "ref": "talk_market.POOLS.hendra.lines.26.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pak Budi offered me 'exclusive'. My exclusives are the people who owe me money. Which is everybody.",
+   "ref": "talk_market.POOLS.hendra.lines.27.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Solar pumps on the Mendrofa farm! Kak Yuni bought the wire here. I gave her the friends' price. Almost.",
+   "ref": "talk_market.POOLS.hendra.lines.28.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Fifty thousand, he offered you? Haiya. For land with a PLC? That's not a price, that's a joke with zeros.",
+   "ref": "talk_market.POOLS.hendra.lines.29.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Your Nenek bought sugar here. Paid exact, like him. Asked after my children by name. A very dangerous woman. Lovely.",
+   "ref": "talk_market.POOLS.hendra.lines.30.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A robot that picks on its own. Kevin wants a video. First time he's asked about Molaö in a year. Thank you.",
+   "ref": "talk_market.POOLS.hendra.lines.31.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ita, Kak Yuni and Pak Halawa keep your farm now. Good choices. None of them ever bought a thing they didn't need.",
+   "ref": "talk_market.POOLS.hendra.lines.32.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Your grandfather knew about my little book. Nobody else did. Now maybe two people. Don't say anything. Just nod.",
+   "ref": "talk_market.POOLS.hendra.lines.33.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Kevin won't take the counter. I've made my peace. A counter is a chair for people. Someone will sit in it.",
+   "ref": "talk_market.POOLS.hendra.lines.34.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "You're in the city and your farm still sends me eggs at six. Best supplier I ever had. Never late. Visit, and haggle.",
+   "ref": "talk_market.POOLS.hendra.lines.35.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Kevin put the shop on the app. Three orders! Two were Kevin, testing. One was Ci Ling, testing Kevin.",
+   "ref": "talk_market.POOLS.hendra.lines.36.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Kevin builds his app, I keep the counter. People still come to talk. The app doesn't offer tea.",
+   "ref": "talk_market.POOLS.hendra.lines.37.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "I told Pak Budi no. He said everyone has a price. I said yes, and you can't count that high.",
+   "ref": "talk_market.POOLS.hendra.lines.38.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "I asked myself what Ina Mawar would think. She'd think I'm an idiot. So: no deal with the resort. Good advice.",
+   "ref": "talk_market.POOLS.hendra.lines.39.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "You've said nothing to anyone. About the thing you guessed. Good. My reputation is a fragile asset.",
+   "ref": "talk_market.POOLS.hendra.lines.40.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Now THIS is stock. Very interesting. Very, very... no. Not for sale. I'm keeping it. Look, that's my happy face.",
+   "ref": "talk_market.POOLS.hendra.love",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A gift! I'll log it under 'goodwill'. Goodwill is an asset. Ask any accountant.",
+   "ref": "talk_market.POOLS.hendra.like",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Oysters. I sell these at eight coins. You're giving me eight coins. Thank you. I'm insulted. Thank you.",
+   "ref": "talk_market.POOLS.hendra.dislike",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Akong",
+   "ref": "talk_market.POOLS.hendra.topics.akong.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Born behind the counter. First word: 'price'. Second word: 'no'. Ci Ling says it's still my whole vocabulary.",
+   "ref": "talk_market.POOLS.hendra.topics.you.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Christmas Mass with Ci Ling, incense for Akong at Imlek. I'm a very diversified man.",
+   "ref": "talk_market.POOLS.hendra.topics.you.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "I keep a ledger of everything. Even this conversation. Zero cost, good value. I'll write it in.",
+   "ref": "talk_market.POOLS.hendra.topics.you.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Chilli's up in Gawalo. Very interesting. Very, very interesting. Ina Mawar already knew. Haiya.",
+   "ref": "talk_market.POOLS.hendra.topics.news.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A travelling seller came through with plastic buckets. Overpriced. I bought ten. To study them.",
+   "ref": "talk_market.POOLS.hendra.topics.news.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pak Halawa's horn has a new note. He says it's a song. The goats on the south road disagree.",
+   "ref": "talk_market.POOLS.hendra.topics.news.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Akong's abacus still sits by the till. Beads worn smooth. One is a replacement. Nobody knows which. Not even me.",
+   "ref": "talk_market.POOLS.hendra.topics.akong.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "He sold needles to the whole coast on credit, and never once wrote a name down wrong. I try.",
+   "ref": "talk_market.POOLS.hendra.topics.akong.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "He said a shop is a chair for people who need to sit. Then he charged them for the tea. Great man.",
+   "ref": "talk_market.POOLS.hendra.topics.akong.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A buyer in Gawalo wants {what} by day {day}. I take a small cut, you take the rest. Small. Very small. Deal?",
+   "ref": "talk_market.POOLS.hendra.ask",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pleasure doing business! I wrote 'friend' in the ledger. In pencil. For now.",
+   "ref": "talk_market.POOLS.hendra.thanks",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "You sort the new stock with Koh Hendra: Gawalo crates left, local right. He counts the till twice and pays you anyway, exact to the coin.",
+   "ref": "talk_market.POOLS.hendra.act",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hadia duria? Don't answer, I know: new, sharp shoes, no idea what anything costs. Ina Mawar. Best stall at Pasar Molaö.",
+   "ref": "talk_market.POOLS.mawar.greet.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "So you're the Mendrofa grandchild. The market knew before your bus parked. I knew before the market.",
+   "ref": "talk_market.POOLS.mawar.greet.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "There's my farmer! Your chilies sold out before ten. Eggs up, greens steady, you: rising.",
+   "ref": "talk_market.POOLS.mawar.greet.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hadia duria? Fine, fine, I can see. Tired and muddy. That's a farmer's fine.",
+   "ref": "talk_market.POOLS.mawar.greet.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Sit under my tarp, sayang. Coffee's hot, gossip's hotter. Some of it's even true.",
+   "ref": "talk_market.POOLS.mawar.greet.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "My favourite customer, who never squeezes tomatoes. Sit. I saved you a bench.",
+   "ref": "talk_market.POOLS.mawar.greet.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ya'ahowu, sayang. Here, hold the cash tin while I count. Nobody holds the cash tin.",
+   "ref": "talk_market.POOLS.mawar.greet.3.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "You came! Good. I had a thing to tell you and nobody to tell it to. Sit close.",
+   "ref": "talk_market.POOLS.mawar.greet.3.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Koh Hendra dropped his prices. I dropped mine more. Now we're both poor and very happy.",
+   "ref": "talk_market.POOLS.mawar.chat.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Bu Sari's rice is the best this year. Don't tell the others I said so. ...But you didn't hear it from me.",
+   "ref": "talk_market.POOLS.mawar.chat.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ama Faogöli's grandson breaks his porch lamp every week. And every week, who comes with a ladder? Kak Yuni. I say nothing.",
+   "ref": "talk_market.POOLS.mawar.chat.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pak Jeremi drove his tractor into the river. Again. Then he did a radio commentary of it. The frogs applauded.",
+   "ref": "talk_market.POOLS.mawar.chat.3",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pak Ndruru the postman talks too much. Nice man. Too much. ...What did he say about me? Nothing? Hm.",
+   "ref": "talk_market.POOLS.mawar.chat.4",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ina Yasokhi's ginger tea, I sell it as medicine. It works, too. Mostly for selling.",
+   "ref": "talk_market.POOLS.mawar.chat.5",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Four tomatoes squeezed, sayang, and none bought. Where I come from, that's a purchase.",
+   "ref": "talk_market.POOLS.mawar.chat.6",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "My daughter Mawar does hair in Jakarta. My grandson is two. He calls me on video and licks the phone.",
+   "ref": "talk_market.POOLS.mawar.chat.7",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Fish up, rice steady, chilies down. That's this week. Ask me tomorrow, the world will have changed.",
+   "ref": "talk_market.POOLS.mawar.chat.8",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "dr. Rina buys one papaya a day and never haggles. City people. I'm teaching her. Slowly.",
+   "ref": "talk_market.POOLS.mawar.chat.9",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Your grandfather bought one boiled egg every Monday, 'for the bus'. Exact coins, wrapped in notebook paper.",
+   "ref": "talk_market.POOLS.mawar.chat.10",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Rain: umbrellas up, prices down, gossip steady. Get under my tarp.",
+   "ref": "talk_market.POOLS.mawar.lines.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Rain again. Squeeze in under the tarp, sayang. Not you, Koh Hendra. You, my farmer.",
+   "ref": "talk_market.POOLS.mawar.lines.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Storm! Tarp's tied, stall's shut, and I'm at Ina Yasokhi's with tea. All the gossip comes indoors.",
+   "ref": "talk_market.POOLS.mawar.lines.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Clear sky. Every tarp out, every voice up, every price a little higher. Sunshine is a luxury, sayang.",
+   "ref": "talk_market.POOLS.mawar.lines.3.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hot! Greens wilt by ten, tempers by eleven. Buy early or buy pity.",
+   "ref": "talk_market.POOLS.mawar.lines.4.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Kemarau: chilies up, greens down, water steady if you know who to ask. I know who to ask.",
+   "ref": "talk_market.POOLS.mawar.lines.5.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Dry season. The harbour women bring more fish and less patience. I bring both.",
+   "ref": "talk_market.POOLS.mawar.lines.6.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pancaroba. Everyone's sniffly, dr. Rina's busy, ginger tea's up. Ina Yasokhi is very rich this week.",
+   "ref": "talk_market.POOLS.mawar.lines.7.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Wind's turning. Umbrellas on the front table, sayang. I've sold eleven to people who live under roofs.",
+   "ref": "talk_market.POOLS.mawar.lines.8.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Wet season. Mangoes drop after rain. Buy on Tuesday, sell on Wednesday, thank me on Thursday.",
+   "ref": "talk_market.POOLS.mawar.lines.9.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Rain on the tarp all day. The market's half empty, so the gossip goes twice as far.",
+   "ref": "talk_market.POOLS.mawar.lines.10.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Rains ending. Everyone's planting, nobody's buying. I sell seeds and advice. Advice is cheaper.",
+   "ref": "talk_market.POOLS.mawar.lines.11.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pancaroba to dry. Fish steady, greens rising, Koh Hendra already worrying about fans.",
+   "ref": "talk_market.POOLS.mawar.lines.12.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hari Sowaya! Best baskets, biggest pumpkin, and I lead the Olayo. This year's verse is about you. Prepare.",
+   "ref": "talk_market.POOLS.mawar.lines.13.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Your verse is ready: 'Alidar's grandchild came here to sell / now their eggs ring louder than the church bell.' Olayo!",
+   "ref": "talk_market.POOLS.mawar.lines.14.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hari Ulayang. I carried my stone up the Löwatö in '88. Promised never to sell short. I've kept it. Mostly.",
+   "ref": "talk_market.POOLS.mawar.lines.15.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hari Sowuli. One story each, no speeches. When it's his day, I'll tell the egg story. He'd want the egg story.",
+   "ref": "talk_market.POOLS.mawar.lines.16.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pekan Talewu! Eggs double, milk double, my voice double. Bring everything with feathers or udders.",
+   "ref": "talk_market.POOLS.mawar.lines.17.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Malam Sinaru. Two lamps on my step: Mawar in Jakarta, and the little one. He's two. He's away. It counts.",
+   "ref": "talk_market.POOLS.mawar.lines.18.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Stall's shut. I count the till twice, then sit and listen to the market being quiet. Strangest sound on the island.",
+   "ref": "talk_market.POOLS.mawar.lines.19.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Still out? Go home, sayang. Pak Ndruru's motorbike went past twice tonight. Twice! Why twice? Don't answer.",
+   "ref": "talk_market.POOLS.mawar.lines.20.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Five o'clock bus to Talewu, fish bought, stall up by half six. You're late. Everyone's late but me.",
+   "ref": "talk_market.POOLS.mawar.lines.21.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Chili up Thursdays, the Talewu women pickle, mangoes drop after rain. That one was free. The next costs an egg.",
+   "ref": "talk_market.POOLS.mawar.lines.22.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "He paid in coins wrapped in his drawings. I've still got one. Half a wiring diagram. I don't know what it does.",
+   "ref": "talk_market.POOLS.mawar.lines.23.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A resort where the turtles lay. I asked the Talewu women. Nobody there was asked anything. That's how you know.",
+   "ref": "talk_market.POOLS.mawar.lines.24.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The turtle beach. I keep thinking about it. The market hears everything, sayang. Now it's listening on purpose.",
+   "ref": "talk_market.POOLS.mawar.lines.25.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The old seed store in Gawalo. Start with the vanilla, it pays for the rest. Then the rice. Then bring me a story.",
+   "ref": "talk_market.POOLS.mawar.lines.26.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Seeds waiting forty years in a cold room for somebody stubborn. Your grandfather would have gone. Go.",
+   "ref": "talk_market.POOLS.mawar.lines.27.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Kak Yuni typed his program and he paid her in mangoes? I SOLD those mangoes. At a discount! The shame.",
+   "ref": "talk_market.POOLS.mawar.lines.28.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Fifty thousand, the resort man offered? Sayang, a good rumour goes for more than that round here.",
+   "ref": "talk_market.POOLS.mawar.lines.29.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Your Nenek came to my stall. Bought eggs. Paid exact. Didn't haggle. I nearly cried. Tell nobody.",
+   "ref": "talk_market.POOLS.mawar.lines.30.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "They say your farm picked its own tomatoes in the storm. The whole market's talking. I started it. It's true, yes?",
+   "ref": "talk_market.POOLS.mawar.lines.31.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Kak Yuni, Ita and Pak Halawa. The three most stubborn people on the coast. Your farm's in good, stubborn hands.",
+   "ref": "talk_market.POOLS.mawar.lines.32.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Eleven years, and nobody sat on Yanus's side of the bench. You just did. ...No, stay. It's time someone did.",
+   "ref": "talk_market.POOLS.mawar.lines.33.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "I tell everyone everything, sayang. But this one's only for you. Some evenings I'm lonely. There. Price of an egg.",
+   "ref": "talk_market.POOLS.mawar.lines.34.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "You're back in the city and your eggs still come at six, on time. More punctual than you ever were. Visit.",
+   "ref": "talk_market.POOLS.mawar.lines.35.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "You knew, about the price list. And you kept quiet. That's rarer than eggs, sayang.",
+   "ref": "talk_market.POOLS.mawar.lines.36.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Read me Koh Hendra's new list? He writes small on purpose. You read better than my glasses.",
+   "ref": "talk_market.POOLS.mawar.lines.37.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Six letters in my cash tin. I take them out at night and count them. Counting, I can do.",
+   "ref": "talk_market.POOLS.mawar.lines.38.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "If the postman asks, my prices are... friendly this week. But you didn't hear it from me.",
+   "ref": "talk_market.POOLS.mawar.lines.39.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "I paid Koh Hendra the five thousand. Lost the bet. Best money I ever lost. He framed the note, the snake.",
+   "ref": "talk_market.POOLS.mawar.lines.40.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Your farm against my stall, you said. Eggs, you win. Talking, I win. We'll call it a draw. For now.",
+   "ref": "talk_market.POOLS.mawar.lines.41.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Eggs sell before they're cold, milk before it's warm. Oh, you clever thing. Not for sale. Well. Maybe one.",
+   "ref": "talk_market.POOLS.mawar.love",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "For me? I'll put it on display. 'A gift from the Mendrofa farm.' Brings customers.",
+   "ref": "talk_market.POOLS.mawar.like",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Straw mushrooms. Sayang, I've lost three price wars to straw mushrooms. I can't eat the enemy.",
+   "ref": "talk_market.POOLS.mawar.dislike",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The market",
+   "ref": "talk_market.POOLS.mawar.topics.market.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "I've sold at Pasar Molaö since I was this tall. I knew every price before I knew my letters.",
+   "ref": "talk_market.POOLS.mawar.topics.you.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "My scarf is red so customers can find me. And so I can find them.",
+   "ref": "talk_market.POOLS.mawar.topics.you.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Eleven years since my Yanus. I still leave room on the bench for him. He always sat too wide.",
+   "ref": "talk_market.POOLS.mawar.topics.you.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Koh Hendra raised sugar one coin. I've told six people. By tonight he'll drop it two.",
+   "ref": "talk_market.POOLS.mawar.topics.news.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ita Zebua reads anatomy on the bus. Pak Halawa takes the bends slow for her. Nobody asked him to.",
+   "ref": "talk_market.POOLS.mawar.topics.news.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pak Jeremi wants to lead the Olayo this year. He's been practising on his sheep. The sheep left.",
+   "ref": "talk_market.POOLS.mawar.topics.news.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Monday's Pasar Senin: tarps of every colour, and me above all of them. You can hear me from the terminal.",
+   "ref": "talk_market.POOLS.mawar.topics.market.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Thursday is price-war day with Koh Hendra. Neither of us wins. Both of us enjoy it. Don't tell him.",
+   "ref": "talk_market.POOLS.mawar.topics.market.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A market isn't stalls, sayang. It's people who know your name and what your knees are doing.",
+   "ref": "talk_market.POOLS.mawar.topics.market.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "My regulars want {what} by day {day}. Bring it to my stall and I'll tell you a secret. A small one.",
+   "ref": "talk_market.POOLS.mawar.ask",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Saohagölö, sayang! Your bench at my stall is always free. Free! Write it down, it won't happen again.",
+   "ref": "talk_market.POOLS.mawar.thanks",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "You serve the lunchtime rush at Ina Mawar's stall while she haggles in three directions at once. 'Not bad! Tomorrow I teach you the face.'",
+   "ref": "talk_market.POOLS.mawar.act",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hold still. I'm counting. ...Seventy-two. You're healthy. Go away now, I have cows.",
+   "ref": "talk_market.KIDS.ita.chat.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Milking at five, feeding at six, then my books. Cows don't know about weekends, and neither do exams.",
+   "ref": "talk_market.KIDS.ita.chat.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Talk to the cows while you work. Not about Jakarta. They don't care about Jakarta.",
+   "ref": "talk_market.KIDS.ita.chat.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Bapak sings to the pigs. Off key. They sing back. I talk to the cows. It's quieter.",
+   "ref": "talk_market.KIDS.ita.chat.3",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Someone keeps feeding our cows biscuits. When I find them, I'll explain digestion. Slowly. With diagrams.",
+   "ref": "talk_market.KIDS.ita.chat.4",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "I'm going to be the first vet on the north coast. dr. Rina says so. I say so. The calf agrees.",
+   "ref": "talk_market.KIDS.ita.chat.5",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Rain! Check your hens' feet tonight. Wet floor, sore feet. That's not a guess, that's page 214.",
+   "ref": "talk_market.KIDS.ita.lines.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Storm. I'm sleeping in the barn. Bapak says it's not necessary. Bapak is also sleeping in the barn.",
+   "ref": "talk_market.KIDS.ita.lines.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Shade and water, or they give half the milk. Same as people, actually. Drink something.",
+   "ref": "talk_market.KIDS.ita.lines.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "I carried my stone up the Löwatö at sixteen and promised to be a vet. Now I have to. Stones are heavy like that.",
+   "ref": "talk_market.KIDS.ita.lines.3.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pekan Talewu! I carry the milk, Bapak carries my prize, Yoel eats everything in between.",
+   "ref": "talk_market.KIDS.ita.lines.4.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Still up? Me too. Anatomy. A cow's stomach has four rooms. Mine has one, and it's empty.",
+   "ref": "talk_market.KIDS.ita.lines.5.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Five o'clock. The calf's already at the gate. She thinks I'm her mother. Medically, I'm not.",
+   "ref": "talk_market.KIDS.ita.lines.6.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Home for the break! Medan has a million motorbikes and not one cow. I checked.",
+   "ref": "talk_market.KIDS.ita.lines.7.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "dr. Rina failed anatomy twice. Twice! I wrote it on a card over my bed. Thank you for asking her.",
+   "ref": "talk_market.KIDS.ita.lines.8.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hm. Your grandfather's pickup. Dent in the tailgate. He never fixed it. You know why?",
+   "ref": "talk_market.CHOICES.zebua_door.line",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Tell me. I want to know.",
+   "ref": "talk_market.CHOICES.zebua_door.opts.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "He reversed into one of your pigs?",
+   "ref": "talk_market.CHOICES.zebua_door.opts.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "I don't know. I never came to visit.",
+   "ref": "talk_market.CHOICES.zebua_door.opts.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "No, Pak. Tell me. I want to know everything about him.",
+   "ref": "talk_market.CHOICES.zebua_door.opts.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Let me guess. He reversed into one of your pigs?",
+   "ref": "talk_market.CHOICES.zebua_door.opts.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "I don't know, Pak. I never came. Not in years. Not even at the end.",
+   "ref": "talk_market.CHOICES.zebua_door.opts.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ita was born back there. Rain, night, halfway to the Puskesmas. He pulled over and held the umbrella.",
+   "ref": "talk_market.CHOICES.zebua_door.opts.0.2.0.1",
+   "who": "happy",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Called the dent 'Ita's door'. I wasn't there. Chasing a pig. Hm.",
+   "ref": "talk_market.CHOICES.zebua_door.opts.0.2.1.1",
+   "who": "thinking",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hm! No. The pigs are faster than he was. Hm.",
+   "ref": "talk_market.CHOICES.zebua_door.opts.1.2.0.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ask Ita about the dent. It's more her story than mine.",
+   "ref": "talk_market.CHOICES.zebua_door.opts.1.2.1.1",
+   "who": "thinking",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hm. I missed the night Ita was born. Chasing a pig. He held the umbrella for my wife instead.",
+   "ref": "talk_market.CHOICES.zebua_door.opts.2.2.0.1",
+   "who": "sad",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "He called the dent 'Ita's door'. We both missed things. He forgave me. He'd forgive you faster.",
+   "ref": "talk_market.CHOICES.zebua_door.opts.2.2.1.1",
+   "who": "thinking",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ita asked me last night: what if she fails, and everybody hoped for nothing? I said 'Hm.' What should I have said?",
+   "ref": "talk_market.CHOICES.zebua_fail.line",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Villages are patient.",
+   "ref": "talk_market.CHOICES.zebua_fail.opts.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Then she's the hens' doctor.",
+   "ref": "talk_market.CHOICES.zebua_fail.opts.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "She might fail once. Rina did.",
+   "ref": "talk_market.CHOICES.zebua_fail.opts.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Tell her she sits it again. Villages are patient. So are cows.",
+   "ref": "talk_market.CHOICES.zebua_fail.opts.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Then she becomes the hens' doctor. They clearly need one.",
+   "ref": "talk_market.CHOICES.zebua_fail.opts.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "She might fail once. I bet even dr. Rina failed something.",
+   "ref": "talk_market.CHOICES.zebua_fail.opts.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hm. Villages are patient. I'll say it like that. Slower, maybe.",
+   "ref": "talk_market.CHOICES.zebua_fail.opts.0.2.0.1",
+   "who": "happy",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hm! I told her. She said the hens are NOT patient. Then she laughed. First time this week.",
+   "ref": "talk_market.CHOICES.zebua_fail.opts.1.2.0.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ita texted dr. Rina to ask. Rina wrote back one word. 'Twice.' Then another. 'Anatomy.'",
+   "ref": "talk_market.CHOICES.zebua_fail.opts.2.2.0.1",
+   "who": "thinking",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "She's calmer since. Studying, not crying. Hm. Honest is good medicine.",
+   "ref": "talk_market.CHOICES.zebua_fail.opts.2.2.1.1",
+   "who": "happy",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ita read me the feed sacks. Every dose, since she was eight. My eyes. Hm. Not my eyes. Who reads them now?",
+   "ref": "talk_market.CHOICES.zebua_sacks.line",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Yoel reads. I'll check his work.",
+   "ref": "talk_market.CHOICES.zebua_sacks.opts.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The pigs. They've eaten enough sacks.",
+   "ref": "talk_market.CHOICES.zebua_sacks.opts.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "You could learn, Pak. Evening class.",
+   "ref": "talk_market.CHOICES.zebua_sacks.opts.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Yoel can read them, and I'll come by and check his work.",
+   "ref": "talk_market.CHOICES.zebua_sacks.opts.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The pigs should. They've eaten enough of the sacks.",
+   "ref": "talk_market.CHOICES.zebua_sacks.opts.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "You could learn, Pak. Bu Guru Ernita runs evening classes at the school.",
+   "ref": "talk_market.CHOICES.zebua_sacks.opts.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hm. Yoel and you. The pigs will be very well informed.",
+   "ref": "talk_market.CHOICES.zebua_sacks.opts.0.2.0.1",
+   "who": "happy",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hm! The big sow could. She eats the leaflets first. Very educated sow.",
+   "ref": "talk_market.CHOICES.zebua_sacks.opts.1.2.0.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "At fifty? On the children's chairs?",
+   "ref": "talk_market.CHOICES.zebua_sacks.opts.2.2.0.1",
+   "who": "shocked",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "...Hm. We'll see. Don't tell Marta. She'll buy me a pencil.",
+   "ref": "talk_market.CHOICES.zebua_sacks.opts.2.2.1.1",
+   "who": "thinking",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Kevin says put Akong's counter on an app. Sixty-eight years of counter, on a phone. Should it become an app?",
+   "ref": "talk_market.CHOICES.hendra_app.line",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Both. App for orders, counter for talk.",
+   "ref": "talk_market.CHOICES.hendra_app.opts.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Only if it haggles with Ina Mawar.",
+   "ref": "talk_market.CHOICES.hendra_app.opts.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "If it keeps the shop alive, do it.",
+   "ref": "talk_market.CHOICES.hendra_app.opts.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Let Kevin build the app, and keep the counter for the people who come to talk.",
+   "ref": "talk_market.CHOICES.hendra_app.opts.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Only if the app can haggle with Ina Mawar. Otherwise, what's the point?",
+   "ref": "talk_market.CHOICES.hendra_app.opts.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "If the app keeps the shop alive, Akong would want it. He'd sell anywhere.",
+   "ref": "talk_market.CHOICES.hendra_app.opts.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Both! Expansion AND tradition. Ci Ling will say it costs double. Ci Ling is right. Very interesting.",
+   "ref": "talk_market.CHOICES.hendra_app.opts.0.2.0.1",
+   "who": "happy",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Haiya! No app on earth survives Ina Mawar. She'd haggle the battery down.",
+   "ref": "talk_market.CHOICES.hendra_app.opts.1.2.0.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "...Akong would sell needles on the moon, if there was a bus.",
+   "ref": "talk_market.CHOICES.hendra_app.opts.2.2.0.1",
+   "who": "thinking",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Fine. Kevin gets his app. I get to complain about it. Fair deal.",
+   "ref": "talk_market.CHOICES.hendra_app.opts.2.2.1.1",
+   "who": "proud",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pak Budi offered me 'exclusive supplier' to the resort. Very big money. Tell me, Mendrofa: what's a man's price?",
+   "ref": "talk_market.CHOICES.hendra_price.line",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Whatever Ina Mawar would think of you.",
+   "ref": "talk_market.CHOICES.hendra_price.opts.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "99,900. You never round.",
+   "ref": "talk_market.CHOICES.hendra_price.opts.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "If you take it, the farmers lose.",
+   "ref": "talk_market.CHOICES.hendra_price.opts.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Your price is whatever Ina Mawar would think of you afterwards.",
+   "ref": "talk_market.CHOICES.hendra_price.opts.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ninety-nine thousand nine hundred. You never round.",
+   "ref": "talk_market.CHOICES.hendra_price.opts.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "If you take it, everyone sells to you, you sell to him, and nobody else on the coast eats.",
+   "ref": "talk_market.CHOICES.hendra_price.opts.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ina Mawar would think I'm a fool. Then she'd raise sugar to punish me. Hm. Expensive.",
+   "ref": "talk_market.CHOICES.hendra_price.opts.0.2.0.1",
+   "who": "thinking",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ha! Correct. Rounding is theft with good manners. You've been listening.",
+   "ref": "talk_market.CHOICES.hendra_price.opts.1.2.0.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "I know. I've known since he said 'exclusive'.",
+   "ref": "talk_market.CHOICES.hendra_price.opts.2.2.0.1",
+   "who": "sad",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "I wanted somebody else to say it. Now it's said. No deal. Write that down.",
+   "ref": "talk_market.CHOICES.hendra_price.opts.2.2.1.1",
+   "who": "determined",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "After the big quake your grandfather told me, 'Put it in your little book, Hendra.' Did he ever tell you what he meant?",
+   "ref": "talk_market.CHOICES.hendra_book.line",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "No. But keep the book, whatever it is.",
+   "ref": "talk_market.CHOICES.hendra_book.opts.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Your list of grudges against Ina Mawar?",
+   "ref": "talk_market.CHOICES.hendra_book.opts.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "I think you give more than you let on.",
+   "ref": "talk_market.CHOICES.hendra_book.opts.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "He never did. But whatever the book is, keep it.",
+   "ref": "talk_market.CHOICES.hendra_book.opts.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Your list of grudges against Ina Mawar? That must be a thick book.",
+   "ref": "talk_market.CHOICES.hendra_book.opts.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "I think you give away much more than you let anyone see, Koh.",
+   "ref": "talk_market.CHOICES.hendra_book.opts.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "I will. It's the only ledger I never balance. On purpose.",
+   "ref": "talk_market.CHOICES.hendra_book.opts.0.2.0.1",
+   "who": "happy",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Volume three. She's very productive.",
+   "ref": "talk_market.CHOICES.hendra_book.opts.1.2.0.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Shh! Lower your voice. There are customers. Possibly.",
+   "ref": "talk_market.CHOICES.hendra_book.opts.2.2.0.1",
+   "who": "shocked",
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "cuts_market_road.CUTS.hendra_h4.script.48.3"
+   ]
+  },
+  {
+   "en": "...He knew. Now you guess. Two people. That's a crowd, for a secret.",
+   "ref": "talk_market.CHOICES.hendra_book.opts.2.2.1.1",
+   "who": "nervous",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Confession, sayang. When you arrived I bet Koh Hendra five thousand you'd sell up by Christmas. Do I pay him yet?",
+   "ref": "talk_market.CHOICES.mawar_bet.line",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pay him. I'm staying.",
+   "ref": "talk_market.CHOICES.mawar_bet.opts.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Double it. I'll outsell your stall.",
+   "ref": "talk_market.CHOICES.mawar_bet.opts.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Wait. I haven't decided yet.",
+   "ref": "talk_market.CHOICES.mawar_bet.opts.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pay him now, Ina. I'm not selling. I'm staying.",
+   "ref": "talk_market.CHOICES.mawar_bet.opts.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Double the bet. By Christmas my farm outsells your stall.",
+   "ref": "talk_market.CHOICES.mawar_bet.opts.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Don't pay him yet. Honestly, I haven't decided anything.",
+   "ref": "talk_market.CHOICES.mawar_bet.opts.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Staying! A Jakarta face, staying!",
+   "ref": "talk_market.CHOICES.mawar_bet.opts.0.2.0.1",
+   "who": "shocked",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Fine. I'll pay him. Five thousand well lost. Don't tell him I said 'well'.",
+   "ref": "talk_market.CHOICES.mawar_bet.opts.0.2.1.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ha! Outsell ME? Sayang, I once sold an umbrella to a fisherman. In the sea.",
+   "ref": "talk_market.CHOICES.mawar_bet.opts.1.2.0.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Done. Ten thousand. Koh Hendra holds the money. So we'll never see it again.",
+   "ref": "talk_market.CHOICES.mawar_bet.opts.1.2.1.1",
+   "who": "determined",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "An honest one. Nobody's honest at a market. It's very confusing.",
+   "ref": "talk_market.CHOICES.mawar_bet.opts.2.2.0.1",
+   "who": "thinking",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Then I'll wait too. And I'll make sure you see the best of us first. Market rules.",
+   "ref": "talk_market.CHOICES.mawar_bet.opts.2.2.1.1",
+   "who": "happy",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Read me this price list from Gawalo, sayang. My glasses are at home. Out loud. Quickly.",
+   "ref": "talk_market.CHOICES.mawar_glasses.line",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Read it aloud, line by line.",
+   "ref": "talk_market.CHOICES.mawar_glasses.opts.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Your glasses are on your head.",
+   "ref": "talk_market.CHOICES.mawar_glasses.opts.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ina, do you need help reading?",
+   "ref": "talk_market.CHOICES.mawar_glasses.opts.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Sure. Rice, twelve. Sugar, fourteen. Kerosene, nine. Chilli, up again...",
+   "ref": "talk_market.CHOICES.mawar_glasses.opts.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ina. Your glasses are on your head.",
+   "ref": "talk_market.CHOICES.mawar_glasses.opts.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ina... do you need help with reading? You can tell me.",
+   "ref": "talk_market.CHOICES.mawar_glasses.opts.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Mm. Good. You read nicely. Slowly, like a person, not like a radio.",
+   "ref": "talk_market.CHOICES.mawar_glasses.opts.0.2.0.1",
+   "who": "happy",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Those are for the sun! The reading ones are... resting. Read!",
+   "ref": "talk_market.CHOICES.mawar_glasses.opts.1.2.0.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "I need help with nothing. Give it here.",
+   "ref": "talk_market.CHOICES.mawar_glasses.opts.2.2.0.1",
+   "who": "determined",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "...Nothing. Go and sell something.",
+   "ref": "talk_market.CHOICES.mawar_glasses.opts.2.2.1.1",
+   "who": "thinking",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "That postman, Pak Ndruru. He talks to you. Did he say anything about me? Not that I care. Prices, you know.",
+   "ref": "talk_market.CHOICES.mawar_postman.line",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "He thinks you're the best at the market.",
+   "ref": "talk_market.CHOICES.mawar_postman.opts.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "He says your chilies are overpriced.",
+   "ref": "talk_market.CHOICES.mawar_postman.opts.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "He wrote you letters. He's waiting.",
+   "ref": "talk_market.CHOICES.mawar_postman.opts.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "He thinks you're the best thing at the whole market.",
+   "ref": "talk_market.CHOICES.mawar_postman.opts.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "He says your chilies are overpriced. He was very firm about it.",
+   "ref": "talk_market.CHOICES.mawar_postman.opts.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "He wrote to you, Ina. More than once. He thinks you never answered.",
+   "ref": "talk_market.CHOICES.mawar_postman.opts.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Best PRICE, you mean. Best price!",
+   "ref": "talk_market.CHOICES.mawar_postman.opts.0.2.0.1",
+   "who": "starstruck",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "...He said 'thing'? Thing. Hm. Go away, I'm busy.",
+   "ref": "talk_market.CHOICES.mawar_postman.opts.0.2.1.1",
+   "who": "happy",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Overpriced! That man buys one chili a week and now he's a critic?",
+   "ref": "talk_market.CHOICES.mawar_postman.opts.1.2.0.1",
+   "who": "shocked",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Tell him chilies are up. For him, very up.",
+   "ref": "talk_market.CHOICES.mawar_postman.opts.1.2.1.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Letters? The envelopes in my cash tin? I thought they were bills. Postmen bring bills.",
+   "ref": "talk_market.CHOICES.mawar_postman.opts.2.2.0.1",
+   "who": "shocked",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Six. He's written six. I know the first word. Elisabet. Nobody calls me that.",
+   "ref": "talk_market.CHOICES.mawar_postman.opts.2.2.1.1",
+   "who": "sad",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pak Jeremi. Your sheep is in my cow field again.",
+   "ref": "talk_market.BANTER.zebua_jeremy_calf.lines.0.2",
+   "who": "zebua",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ah! She's found the finest grass on the coast. A broadcaster's nose, that sheep.",
+   "ref": "talk_market.BANTER.zebua_jeremy_calf.lines.1.2",
+   "who": "jeremy",
+   "mood": "starstruck",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "She's eating the calf's grass. The calf named after you.",
+   "ref": "talk_market.BANTER.zebua_jeremy_calf.lines.2.2",
+   "who": "zebua",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Eating from the mouth of my namesake! Ladies and gentlemen, a betrayal, live!",
+   "ref": "talk_market.BANTER.zebua_jeremy_calf.lines.3.2",
+   "who": "jeremy",
+   "mood": "shocked",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hm. The calf butted her out. Your calf has more sense than your sheep.",
+   "ref": "talk_market.BANTER.zebua_jeremy_calf.lines.4.2",
+   "who": "zebua",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Koh. An envelope came for Ita's fees. No name. Your handwriting.",
+   "ref": "talk_market.BANTER.zebua_hendra_envelope.lines.0.2",
+   "who": "zebua",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Many people have handwriting. It's very common. Practically a commodity.",
+   "ref": "talk_market.BANTER.zebua_hendra_envelope.lines.1.2",
+   "who": "hendra",
+   "mood": "nervous",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The total was written twice. Underlined. No rounding.",
+   "ref": "talk_market.BANTER.zebua_hendra_envelope.lines.2.2",
+   "who": "zebua",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "...Haiya. Rounding is theft with good manners, Pak.",
+   "ref": "talk_market.BANTER.zebua_hendra_envelope.lines.3.2",
+   "who": "hendra",
+   "mood": "shocked",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hm. I'll tell nobody. Ita will tell everybody. Thank you, Koh.",
+   "ref": "talk_market.BANTER.zebua_hendra_envelope.lines.4.2",
+   "who": "zebua",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Darto. Your bees are on my fence again.",
+   "ref": "talk_market.BANTER.zebua_darto_fence.lines.0.2",
+   "who": "zebua",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "They're supervising, cousin. You mended it crooked.",
+   "ref": "talk_market.BANTER.zebua_darto_fence.lines.1.2",
+   "who": "darto",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "My pigs think it's straight.",
+   "ref": "talk_market.BANTER.zebua_darto_fence.lines.2.2",
+   "who": "zebua",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Your pigs think the feed bucket hangs the moon. Come for coffee after Friday prayers.",
+   "ref": "talk_market.BANTER.zebua_darto_fence.lines.3.2",
+   "who": "darto",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hm. I'll bring Marta's sambal. You bring the bees' apology.",
+   "ref": "talk_market.BANTER.zebua_darto_fence.lines.4.2",
+   "who": "zebua",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ina Mawar. About the sugar sack. Year twenty. I have a new offer.",
+   "ref": "talk_market.BANTER.hendra_mawar_sugar.lines.0.2",
+   "who": "hendra",
+   "mood": "determined",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Koh, you've had a new offer every Thursday since your hair was black.",
+   "ref": "talk_market.BANTER.hendra_mawar_sugar.lines.1.2",
+   "who": "mawar",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "This one is ninety-nine coins. Not a hundred. I never round.",
+   "ref": "talk_market.BANTER.hendra_mawar_sugar.lines.2.2",
+   "who": "hendra",
+   "mood": "proud",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "And I never pay what's written. So: eighty.",
+   "ref": "talk_market.BANTER.hendra_mawar_sugar.lines.3.2",
+   "who": "mawar",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Eighty! Akong is turning in his... ledger.",
+   "ref": "talk_market.BANTER.hendra_mawar_sugar.lines.4.2",
+   "who": "hendra",
+   "mood": "shocked",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "See you next Thursday, Koh. Same sack.",
+   "ref": "talk_market.BANTER.hendra_mawar_sugar.lines.5.2",
+   "who": "mawar",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pak Halawa. I've calculated rent for the seat. The crate seat. My warehouse.",
+   "ref": "talk_market.BANTER.hendra_halawa_rent.lines.0.2",
+   "who": "hendra",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Rent! Koh, nobody rents a bus seat. They just sit on it and complain.",
+   "ref": "talk_market.BANTER.hendra_halawa_rent.lines.1.2",
+   "who": "halawa",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Two coins a month. Dry storage, driver included. Very competitive.",
+   "ref": "talk_market.BANTER.hendra_halawa_rent.lines.2.2",
+   "who": "hendra",
+   "mood": "proud",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Keep your coins. Ride to Gawalo with me once, up front, and pay me in stories.",
+   "ref": "talk_market.BANTER.hendra_halawa_rent.lines.3.2",
+   "who": "halawa",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Stories? I only know prices.",
+   "ref": "talk_market.BANTER.hendra_halawa_rent.lines.4.2",
+   "who": "hendra",
+   "mood": "nervous",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Then tell me the price of everything. It's a long road.",
+   "ref": "talk_market.BANTER.hendra_halawa_rent.lines.5.2",
+   "who": "halawa",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Bu Guru! About Wednesday's... sewing group. I finished the... pattern.",
+   "ref": "talk_market.BANTER.mawar_ernita_sewing.lines.0.2",
+   "who": "mawar",
+   "mood": "nervous",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "All of it? The long pattern? By yourself?",
+   "ref": "talk_market.BANTER.mawar_ernita_sewing.lines.1.2",
+   "who": "ernita",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Every stitch. Slowly. Out loud. My stitching is very loud.",
+   "ref": "talk_market.BANTER.mawar_ernita_sewing.lines.2.2",
+   "who": "mawar",
+   "mood": "proud",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "In Tanjung Faya we'd say you leapt it. Up here you'd say you carried it.",
+   "ref": "talk_market.BANTER.mawar_ernita_sewing.lines.3.2",
+   "who": "ernita",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Up here we say: tell nobody, and bring the next pattern on Wednesday.",
+   "ref": "talk_market.BANTER.mawar_ernita_sewing.lines.4.2",
+   "who": "mawar",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pak Budi! Hadia duria? Don't answer. You want the price of something.",
+   "ref": "talk_market.BANTER.mawar_budi_feet.lines.0.2",
+   "who": "mawar",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ina Mawar, you read me like a menu. How much for, say, this whole row of stalls?",
+   "ref": "talk_market.BANTER.mawar_budi_feet.lines.1.2",
+   "who": "budi",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "This row? Tomatoes up, greens steady, the women who sell them: not for sale.",
+   "ref": "talk_market.BANTER.mawar_budi_feet.lines.2.2",
+   "who": "mawar",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "I meant the land, of course. Only the land.",
+   "ref": "talk_market.BANTER.mawar_budi_feet.lines.3.2",
+   "who": "budi",
+   "mood": "nervous",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The land's where we stand, Pak. You'd have to buy our feet. Eggs, though: three for ten.",
+   "ref": "talk_market.BANTER.mawar_budi_feet.lines.4.2",
+   "who": "mawar",
+   "mood": "determined",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Kak Yuni! Two metres of cable. Eleven coins ninety. I never round.",
+   "ref": "talk_market.BANTER.hendra_yuni_exact.lines.0.2",
+   "who": "hendra",
+   "mood": "proud",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Exact cash. Okay, so— eleven ninety. Plus the crimp lugs you forgot to ring up.",
+   "ref": "talk_market.BANTER.hendra_yuni_exact.lines.1.2",
+   "who": "yuni",
+   "mood": "determined",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "You counted the lugs? Nobody counts the lugs.",
+   "ref": "talk_market.BANTER.hendra_yuni_exact.lines.2.2",
+   "who": "hendra",
+   "mood": "shocked",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pak Alidar counted the lugs. Exact is respect, he said.",
+   "ref": "talk_market.BANTER.hendra_yuni_exact.lines.3.2",
+   "who": "yuni",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "He said it to me first, at this counter. Fine. The lugs are a gift. Once. Write it down.",
+   "ref": "talk_market.BANTER.hendra_yuni_exact.lines.4.2",
+   "who": "hendra",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pendeta! Ginger tea, for the voice. Ina Yasokhi's own recipe. Medicine, sayang.",
+   "ref": "talk_market.BANTER.mawar_lase_tea.lines.0.2",
+   "who": "mawar",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ina Mawar, three things. One: I don't sing. Two: Ina Yasokhi gives it away free. Three...",
+   "ref": "talk_market.BANTER.mawar_lase_tea.lines.1.2",
+   "who": "lase",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Three: you'll buy two anyway. You did last week.",
+   "ref": "talk_market.BANTER.mawar_lase_tea.lines.2.2",
+   "who": "mawar",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "...I did. And I felt better. I can't explain it, theologically.",
+   "ref": "talk_market.BANTER.mawar_lase_tea.lines.3.2",
+   "who": "lase",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Don't explain it, Pendeta. Pay for it. Five coins, and I'll pray for your tenors.",
+   "ref": "talk_market.BANTER.mawar_lase_tea.lines.4.2",
+   "who": "mawar",
+   "mood": "proud",
+   "max": null,
+   "tr": ""
+  }
+ ]
+}

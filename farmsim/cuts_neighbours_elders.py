@@ -7,6 +7,7 @@ come in two versions, and exactly one of each pair plays: sari_h4 if you were to
 (sari_noon_told), yuni_h7 if you told her you need her (yuni_needed), yasokhi_h7 if you told him he loved the field
 louder than his son (yasokhi_softened).
 """
+from .i18n import localize
 
 # ---------------------------------------------------------------- Bu Sari, 4 hearts: the noon hour at her pondok
 # The bamboo pondok stands west of the road at about (1216, 321); the paddies start east of the road (x 1313).
@@ -489,3 +490,4 @@ CUTS = {
         ),
     },
 }
+CUTS = localize("cuts_neighbours_elders.CUTS", CUTS)

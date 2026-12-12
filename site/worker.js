@@ -4,18 +4,29 @@ importScripts("https://cdn.jsdelivr.net/pyodide/v0.27.2/full/pyodide.js");
 
 let py = null, farm = null, speed = 20, lastPost = 0, lastSave = 0, simAt = 0, wallAt = 0, achieved = 0;
 let saved = null;                                       // the page sends its save before Python is ready
+const LANG = self.name || "en";                         // new Worker("worker.js", {name: I18N.lang})
+// status messages are codes (boot.py, boot.plc, boot.st, save.broken, sim.error, lang-fallback): the page has the words
 
 async function boot() {
-  postMessage({status: "Loading Python (Pyodide)…"});
+  postMessage({status: "boot.py"});
   py = await loadPyodide();
-  postMessage({status: "Loading the PLC program and the plant model…"});
+  postMessage({status: "boot.plc"});
   const files = (await (await fetch("py/files.txt")).text()).trim().split(/\r?\n/);
   for (const f of files) {
     py.FS.mkdirTree("/gh1/" + f.split("/").slice(0, -1).join("/"));
     py.FS.writeFile("/gh1/" + f, await (await fetch("py/" + f)).text());
   }
-  postMessage({status: "Compiling greenhouse.st…"});
-  py.runPython("import sys, json; sys.path.insert(0, '/gh1')\nfrom farmsim.progress import Farm, meta");
+  postMessage({status: "boot.st"});
+  py.runPython("import sys, json; sys.path.insert(0, '/gh1')");
+  if (LANG !== "en") {                                  // the sim's text: its catalog goes in before any data module is imported
+    try {
+      const res = await fetch(`py/i18n/${LANG}.json`);
+      if (!res.ok) throw new Error("HTTP " + res.status);
+      py.globals.set("cat_json", JSON.stringify(await res.json()));   // offline, the cache hands back the page: res.json() throws
+      py.runPython(`import farmsim.i18n as i18n_; i18n_.load(${JSON.stringify(LANG)}, json.loads(cat_json)); del cat_json`);
+    } catch (err) { postMessage({status: "lang-fallback", why: String(err)}); }
+  }
+  py.runPython("from farmsim.progress import Farm, meta");
   newFarm(saved);
   postMessage({meta: JSON.parse(py.runPython("meta()"))});
   wallAt = performance.now();
@@ -28,7 +39,7 @@ function newFarm(save) {
   try {
     py.runPython("farm = Farm('07:00', save=json.loads(save_json) if save_json else None)");
   } catch (err) {                                       // a broken or old save: start fresh, but keep the old one aside
-    postMessage({status: "Save could not be read, starting a new farm.", broken: save, why: String(err)});
+    postMessage({status: "save.broken", broken: save, why: String(err)});
     py.runPython("farm = Farm('07:00')");
   }
   farm = py.globals.get("farm");
@@ -40,7 +51,7 @@ function loop() {
     if (speed === "max") { while (performance.now() - t0 < 40) farm.run(20); }
     else if (speed > 0) farm.run(speed);               // `speed` scans of 50 ms per 50 ms of wall time
   } catch (err) {                                       // one bad tick must not stop the clock (or the saves) for good
-    postMessage({status: "Sim error: " + String(err).slice(-200)});
+    postMessage({status: "sim.error", detail: String(err).slice(-200)});
   }
   const now = performance.now();
   if (now - lastPost > 100) {
@@ -62,6 +73,7 @@ onmessage = e => {
   if (m.cmd === "speed") { speed = m.value; return; }
   if (m.cmd === "init") { saved = m.save; return; }
   if (!farm) return;
+  if (m.cmd === "save_now") { postMessage({save: farm.save(), saved_now: true}); return; }   // before a language switch reloads the page
   if (m.cmd === "new_farm") { newFarm(null); simAt = 0; postMessage({save: farm.save(), reply: {ok: true}, cmd: m}); return; }
   const reply = JSON.parse(farm.command(JSON.stringify(m)));
   postMessage({reply, cmd: m});

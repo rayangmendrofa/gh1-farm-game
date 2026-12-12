@@ -23,6 +23,7 @@ chain step keys: hearts title ask needs reward scene, optional "sets" (story fla
   sooner), "when": "festival" (finish only on a festival day), "post" {flag: letter} (completes by post under that
   flag), "if" {flag: {overrides}} (resolved by Farm._step).
 """
+from .i18n import localize
 
 # the opening, once per farm: a new farmer, or one who has been here a while and finds the notebook now
 INTRO = (
@@ -34,6 +35,7 @@ INTRO = (
     ('me', 'nervous', "And on my phone, his last voice note. Fifty-two seconds. I've never played it."),
     ('me', 'determined', 'Thursday can wait a week. The first page just says: start small.'),
 )
+INTRO = localize("story.INTRO", INTRO)
 INTRO_PANELS = ('sea', 'sea', 'farm', 'desk', 'page', 'page', 'farm')
 INTRO_OLD = (
     ('me', 'thinking', "Tidying the farmhouse today, I found Grandpa's notebook behind the rice tin. 'GH-1': every drawing, every crop note."),
@@ -41,7 +43,9 @@ INTRO_OLD = (
     ('me', 'determined', 'I came to sell this place, and I stayed. Now I know what for: finish his farm, find good people to keep it, then head home to Jakarta.'),
     ('me', 'happy', "Every page is a step. I'll keep my place in the Story book, in the menu."),
 )
+INTRO_OLD = localize("story.INTRO_OLD", INTRO_OLD)
 INTRO_TOAST = 'Your place in the notebook is kept in the Story book (menu).'
+INTRO_TOAST = localize("story.INTRO_TOAST", INTRO_TOAST)
 
 CHAPTERS = (
     {
@@ -247,6 +251,7 @@ CHAPTERS = (
         'panels': ('farm', 'farm', 'farm', 'farm', 'farm', 'farm', 'farm', 'farm', 'farm', 'farm', 'road', 'road', 'airport', 'airport', 'airport', 'airport', 'road', 'airport', 'airport', 'airport', 'airport', 'sea', 'farm'),
     },
 )
+CHAPTERS = localize("story.CHAPTERS", CHAPTERS)
 CARD = (
     'GH-1 runs on.',
     ('deposit_village', 'Names on the door: {door_names}'),
@@ -255,6 +260,7 @@ CARD = (
     ('ladu_budi', 'Six rooms, run by Molaö.'),
     ('stone_carried', 'A stone carried.'),
 )
+CARD = localize("story.CARD", CARD)
 
 # each villager's own story: four steps (2, 5, 8 and 10 hearts), each opening once the one before is finished
 CHAINS = {
@@ -1111,6 +1117,7 @@ CHAINS = {
          )},
     ),
 }
+CHAINS = localize("story.CHAINS", CHAINS)
 
 # what you're given along the way; every old id is kept (old saves drop unknown keepsakes on load)
 KEEPSAKES = {
@@ -1162,6 +1169,7 @@ KEEPSAKES = {
     'budi_shoes': ("Pak Budi's city shoes", 'Polished once. Now a planter on your porch, chilies in both.'),
     'mangga_tin': ("Nenek's second tin", "Her cake tin, sent back once more with his mangoes, and returned with a note: 'Again.'"),
 }
+KEEPSAKES = localize("story.KEEPSAKES", KEEPSAKES)
 
 # id: (title, text, from)
 LETTERS = {
@@ -1182,6 +1190,7 @@ LETTERS = {
     'ndruru_penpal': ('Received', "Mendrofa. Your letter arrived. I delivered it to myself, by hand. First letter addressed to me in nine years that wasn't a bill. Strictly confidential: I kept the envelope. Ndruru.", 'Pak Ndruru'),
     'y_lase': ('Medan', 'Pendeta Mendrofa, ha. Trial passed, second team. Papa came. Front row. He sang. Everyone moved seats. Yonatan.', 'Yonatan'),
 }
+LETTERS = localize("story.LETTERS", LETTERS)
 
 LETTER_RULES = {
     'b1_beach': ('monday_after_end', 'ladu_beach'),
@@ -1195,7 +1204,9 @@ LETTER_RULES = {
 NENEK_LETTERS = ('l1', 'l2', 'l3', 'l4', 'l5', 'l6', 'l7')
 DAY_KEYS = ('promise_yuni', 'promise_ita', 'lase_yonatan_go', 'ndruru_penpal', 'ended', 'ladu', 'deposit')
 H1 = "Week {n}. Vents opened {hh_mm}. Robot picked {kg} kg. {bit}. Ina Ahmad slept on the step from Zuhur to Asr and I didn't wake her. Si Biru on time. Halawa."
+H1 = localize("story.H1", H1)
 H1_BITS = ('Yuni swore at one relay', "Ita's calf got out, twice", 'dr. Rina wore a hat')
+H1_BITS = localize("story.H1_BITS", H1_BITS)
 
 STORY_FLAGS = ('grave', 'receipt', 'kentongan', 'nenek_town', 'papa_called', 'stone_carried', 'deposit_self', 'deposit_village', 'ladu_beach', 'ladu_budi', 'sari_letter')
 FLAG_LABEL = {
@@ -1206,7 +1217,9 @@ FLAG_LABEL = {
     'receipt': 'The paper in the pump lid',
     'stone_carried': 'Carry a stone to the Löwatö',
 }
+FLAG_LABEL = localize("story.FLAG_LABEL", FLAG_LABEL)
 CHOICE_LABEL = {'deposit': "Decide how to settle Papa's tanda jadi", 'ladunoe': 'Speak at the Ladunö'}
+CHOICE_LABEL = localize("story.CHOICE_LABEL", CHOICE_LABEL)
 
 FUNDS = {
     'tanda_jadi': {
@@ -1233,6 +1246,7 @@ FUNDS = {
                      },
     'sowahau': {'title': 'Host a Sowahau', 'cost': 250000, 'open': ('ended',), 'where': 'the Balai Desa'},
 }
+FUNDS = localize("story.FUNDS", FUNDS)
 
 # Grandpa's margin notes: id -> (text, trigger); shown once as a toast, kept in the Story book's Margins tab
 NOTES = {
@@ -1290,6 +1304,7 @@ NOTES = {
                    {'need': (('handsoff',), ('chapter', 6))},
                ),
 }
+NOTES = localize("story.NOTES", NOTES)
 NOTE_EVENTS = ('lowato',)
 
 CHOICES = {
@@ -1392,6 +1407,7 @@ CHOICES = {
                             ),
                },
 }
+CHOICES = localize("story.CHOICES", CHOICES)
 
 BEATS = (
     {
@@ -1727,6 +1743,7 @@ BEATS = (
                  ),
     },
 )
+BEATS = localize("story.BEATS", BEATS)
 
 NENEK_VISITS = (
     {
@@ -1783,6 +1800,7 @@ NENEK_VISITS = (
                  ),
     },
 )
+NENEK_VISITS = localize("story.NENEK_VISITS", NENEK_VISITS)
 
 SECOND_NOTEBOOK = (
     {
@@ -1814,6 +1832,7 @@ SECOND_NOTEBOOK = (
         'reward': (),
     },
 )
+SECOND_NOTEBOOK = localize("story.SECOND_NOTEBOOK", SECOND_NOTEBOOK)
 
 # new villagers for the story: they're people of the coast like the rest (progress.TOWNSFOLK)
 STORY_FOLK = (
@@ -1920,6 +1939,7 @@ STORY_FOLK = (
         ),
     ),
 )
+STORY_FOLK = localize("story.STORY_FOLK", STORY_FOLK)
 STORY_ACTIVITY = {
     'ndruru': ('post', 'Help sort the post', ('pts', 2)),
     'lase': ('choir', 'Sing with the choir', ('pts', 2)),
@@ -1928,6 +1948,8 @@ STORY_ACTIVITY = {
     'rina': ('clinic', 'Help out at the clinic', ('pts', 2)),
     'budi': ('kopi', 'Have a kopi with Pak Budi', ('coins', 60)),
 }
+STORY_ACTIVITY = localize("story.STORY_ACTIVITY", STORY_ACTIVITY)
 
 # a truffle (from the Zebuas' pigs) is turned down, kindly: no friendship for it, and the present is not used up
 DECLINE = {'darto': "From the pigs? Kind of you, boss, but no. Give it to my cousin Zebua, they're his pigs anyway. He'll cry.", 'dodo': "From the Zebuas' pigs? No thank you, farmer. Kind of you. Give it to Pak Zebua, he'll know what it's worth."}
+DECLINE = localize("story.DECLINE", DECLINE)

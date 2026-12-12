@@ -1,5 +1,6 @@
 """The farm neighbours' words: Bu Sari (red rice and ducks), Pak Darto (bees and mangoes) and Kak Yuni (anything
 with a wire). Same shape as talkdata.py; see dialogue.py for the contract."""
+from .i18n import localize
 
 POOLS = {
     # ------------------------------------------------------------------------------------------------ Bu Sari
@@ -284,6 +285,7 @@ POOLS = {
         "act": "You hold the ladder while Yuni rewires the street lamp. 'Phase, neutral, earth. Done. Copy, partner.'",
     },
 }
+POOLS = localize("talk_neighbours.POOLS", POOLS)
 
 KIDS: dict = {}
 
@@ -407,6 +409,7 @@ CHOICES = {
         ),
     },
 }
+CHOICES = localize("talk_neighbours.CHOICES", CHOICES)
 
 BANTER = {
     # Bu Sari speaks first
@@ -491,3 +494,4 @@ BANTER = {
                   ("ndruru", "laugh", "Twenty-two years of post. And thanks to your headlight I read every postcard now.")),
     },
 }
+BANTER = localize("talk_neighbours.BANTER", BANTER)

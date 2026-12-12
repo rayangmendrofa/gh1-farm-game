@@ -1,0 +1,1332 @@
+{
+ "_meta": {
+  "chunk": "C3",
+  "lang": "fil",
+  "source_rev": "1c03b37"
+ },
+ "entries": [
+  {
+   "en": "Twelve turns at noon",
+   "ref": "cuts_neighbours_elders.CUTS.sari_h4.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Labindalawang ikot sa tanghali",
+   "also": [
+    "cuts_neighbours_elders.CUTS.sari_h4_told.title"
+   ]
+  },
+  {
+   "en": "Bu Sari! The north beds are drying out, the pump's making a noise, and I still haven't even...",
+   "ref": "cuts_neighbours_elders.CUTS.sari_h4.script.9.3",
+   "who": "me",
+   "mood": "wipe_sweat",
+   "max": null,
+   "tr": "Bu Sari! Natutuyo na po ang mga taniman sa hilaga, umiingay ang bomba, at hindi ko pa nga po...",
+   "also": [
+    "cuts_neighbours_elders.CUTS.sari_h4_told.script.9.3"
+   ]
+  },
+  {
+   "en": "...Bu Sari?",
+   "ref": "cuts_neighbours_elders.CUTS.sari_h4.script.11.3",
+   "who": "me",
+   "mood": "confused",
+   "max": null,
+   "tr": "...Bu Sari?",
+   "also": [
+    "cuts_neighbours_elders.CUTS.sari_h4_told.script.11.3"
+   ]
+  },
+  {
+   "en": "It's twelve.",
+   "ref": "cuts_neighbours_elders.CUTS.sari_h4.script.12.3",
+   "who": "sari",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Alas-dose na.",
+   "also": [
+    "cuts_neighbours_elders.CUTS.sari_h4_told.script.12.3"
+   ]
+  },
+  {
+   "en": "Molombase, nak. The beds will still be dry at one. Dry is very patient.",
+   "ref": "cuts_neighbours_elders.CUTS.sari_h4.script.16.3",
+   "who": "sari",
+   "mood": "happy",
+   "max": null,
+   "tr": "Molombase, nak. Tuyo pa rin ang mga taniman pagdating ng ala-una. Napakapasensyoso ng tuyo.",
+   "also": [
+    "cuts_neighbours_elders.CUTS.sari_h4_told.script.16.3"
+   ]
+  },
+  {
+   "en": "Eh, eh, eh. Two minutes. Jakarta fell asleep sitting up. Sensible.",
+   "ref": "cuts_neighbours_elders.CUTS.sari_h4.script.29.3",
+   "who": "sari",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Eh, eh, eh. Dalawang minuto. Nakatulog nang nakaupo ang Jakarta. Matino.",
+   "also": [
+    "cuts_neighbours_elders.CUTS.sari_h4_told.script.29.3"
+   ]
+  },
+  {
+   "en": "I wasn't asleep. I was listening to the ducks. Very closely.",
+   "ref": "cuts_neighbours_elders.CUTS.sari_h4.script.30.3",
+   "who": "me",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Hindi po ako tulog. Nakikinig po ako sa mga bibe. Nang napakatutok.",
+   "also": [
+    "cuts_neighbours_elders.CUTS.sari_h4_told.script.30.3"
+   ]
+  },
+  {
+   "en": "See this cigarette tin? He carried the red rice north in it, in 1988. The rice lives in your tin now. Mouse-proof.",
+   "ref": "cuts_neighbours_elders.CUTS.sari_h4.script.34.3",
+   "who": "sari",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Nakikita mo itong lata ng sigarilyo? Dito niya dinala pahilaga ang pulang bigas, noong 1988. Nasa lata mo na ngayon ang bigas. Hindi kaya ng daga.",
+   "also": [
+    "cuts_neighbours_elders.CUTS.sari_h4_told.script.34.3"
+   ]
+  },
+  {
+   "en": "So his tin was empty, and an empty tin is a sad thing. I gave it his watch. I wind it at noon. Twelve turns.",
+   "ref": "cuts_neighbours_elders.CUTS.sari_h4.script.35.3",
+   "who": "sari",
+   "mood": "happy",
+   "max": null,
+   "tr": "Kaya walang laman ang lata niya, at malungkot ang latang walang laman. Ibinigay ko rito ang relo niya. Sinususian ko tuwing tanghali. Labindalawang ikot.",
+   "also": [
+    "cuts_neighbours_elders.CUTS.sari_h4_told.script.35.3"
+   ]
+  },
+  {
+   "en": "Does it still keep time?",
+   "ref": "cuts_neighbours_elders.CUTS.sari_h4.script.42.3",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Tama pa po ba ang oras niya?",
+   "also": [
+    "cuts_neighbours_elders.CUTS.sari_h4_told.script.42.3"
+   ]
+  },
+  {
+   "en": "To the minute. He'd be furious. Something in this house is finally on time.",
+   "ref": "cuts_neighbours_elders.CUTS.sari_h4.script.43.3",
+   "who": "sari",
+   "mood": "proud",
+   "max": null,
+   "tr": "Eksakto hanggang minuto. Magagalit siya. May isang bagay na rin sa bahay na ito na sa wakas ay nasa oras.",
+   "also": [
+    "cuts_neighbours_elders.CUTS.sari_h4_told.script.43.3"
+   ]
+  },
+  {
+   "en": "Every noon you're on this road, you sit here. Not for you.",
+   "ref": "cuts_neighbours_elders.CUTS.sari_h4.script.45.3",
+   "who": "sari",
+   "mood": "determined",
+   "max": null,
+   "tr": "Tuwing tanghali na nandito ka sa daang ito, uupo ka rito. Hindi para sa iyo."
+  },
+  {
+   "en": "...For you?",
+   "ref": "cuts_neighbours_elders.CUTS.sari_h4.script.46.3",
+   "who": "me",
+   "mood": "happy",
+   "max": null,
+   "tr": "...Para po sa inyo?"
+  },
+  {
+   "en": "For the ducks. They worry. Drink your tea.",
+   "ref": "cuts_neighbours_elders.CUTS.sari_h4.script.48.3",
+   "who": "sari",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Para sa mga bibe. Nag-aalala sila. Inumin mo ang tsaa mo."
+  },
+  {
+   "en": "You know why I stop at noon. I told you once. That's the good thing about telling someone once.",
+   "ref": "cuts_neighbours_elders.CUTS.sari_h4_told.script.45.3",
+   "who": "sari",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Alam mo kung bakit ako humihinto tuwing tanghali. Sinabi ko na sa iyo minsan. Iyan ang maganda sa pagsasabi nang minsan."
+  },
+  {
+   "en": "After that you don't have to say it again. You can just sit. Like this.",
+   "ref": "cuts_neighbours_elders.CUTS.sari_h4_told.script.46.3",
+   "who": "sari",
+   "mood": "happy",
+   "max": null,
+   "tr": "Pagkatapos noon, hindi mo na kailangang ulitin. Puwede ka nang umupo lang. Ganito."
+  },
+  {
+   "en": "Same time tomorrow, then?",
+   "ref": "cuts_neighbours_elders.CUTS.sari_h4_told.script.48.3",
+   "who": "me",
+   "mood": "happy",
+   "max": null,
+   "tr": "Parehong oras po bukas, kung gayon?"
+  },
+  {
+   "en": "Same time. Bring your own cup. The ducks drank out of that one.",
+   "ref": "cuts_neighbours_elders.CUTS.sari_h4_told.script.50.3",
+   "who": "sari",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Parehong oras. Magdala ka ng sarili mong tasa. Ininuman na ng mga bibe ang isang iyan."
+  },
+  {
+   "en": "Crooked water thinks",
+   "ref": "cuts_neighbours_elders.CUTS.sari_h7.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nag-iisip ang tubig na baluktot"
+  },
+  {
+   "en": "Bu Sari, you're soaked through. Even the ducks went inside.",
+   "ref": "cuts_neighbours_elders.CUTS.sari_h7.script.7.3",
+   "who": "me",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Bu Sari, basang-basa na po kayo. Pati mga bibe, pumasok na."
+  },
+  {
+   "en": "The ducks have no interest in engineering. Come and look at the water.",
+   "ref": "cuts_neighbours_elders.CUTS.sari_h7.script.8.3",
+   "who": "sari",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Walang interes sa engineering ang mga bibe. Halika, tingnan mo ang tubig."
+  },
+  {
+   "en": "See it bend, and bend again? At every bend the water stops to think. Straight water runs. Crooked water thinks.",
+   "ref": "cuts_neighbours_elders.CUTS.sari_h7.script.10.3",
+   "who": "sari",
+   "mood": "proud",
+   "max": null,
+   "tr": "Nakikita mong lumiliko, tapos lumiliko ulit? Sa bawat liko, humihinto ang tubig para mag-isip. Tumatakbo ang tubig na tuwid. Nag-iisip ang tubig na baluktot."
+  },
+  {
+   "en": "Eleven bends. He counted them out loud at dinner, every rain. Eleven arguments with the north, and he won them all.",
+   "ref": "cuts_neighbours_elders.CUTS.sari_h7.script.12.3",
+   "who": "sari",
+   "mood": "happy",
+   "max": null,
+   "tr": "Labing-isang liko. Binibilang niya nang malakas sa hapunan, tuwing umuulan. Labing-isang pakikipagtalo sa hilaga, at panalo siya sa lahat."
+  },
+  {
+   "en": "The sixth bend. That's where. At noon. I walk it when it rains. The rain makes it shorter, somehow.",
+   "ref": "cuts_neighbours_elders.CUTS.sari_h7.script.24.3",
+   "who": "sari",
+   "mood": "sad",
+   "max": null,
+   "tr": "Ang ikaanim na liko. Doon. Nang tanghali. Nilalakad ko iyan kapag umuulan. Umiikli ito kapag umuulan, ewan ko kung paano."
+  },
+  {
+   "en": "Eh! Now you're the wet one. Sensible child, no sense at all.",
+   "ref": "cuts_neighbours_elders.CUTS.sari_h7.script.31.3",
+   "who": "sari",
+   "mood": "shocked",
+   "max": null,
+   "tr": "Eh! Ikaw na ngayon ang basa. Matinong bata, walang katinuan."
+  },
+  {
+   "en": "I brought his hat out for you today. I had it in my hand at the door. Then the nail looked at me.",
+   "ref": "cuts_neighbours_elders.CUTS.sari_h7.script.33.3",
+   "who": "sari",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Inilabas ko ang sumbrero niya para sa iyo ngayon. Hawak ko na sa may pinto. Tapos tumingin sa akin ang pako."
+  },
+  {
+   "en": "...The nail?",
+   "ref": "cuts_neighbours_elders.CUTS.sari_h7.script.34.3",
+   "who": "me",
+   "mood": "confused",
+   "max": null,
+   "tr": "...Ang pako po?"
+  },
+  {
+   "en": "The nail it hangs on. Three years that nail has had a hat. So it stays. Next rain, maybe. Or the one after.",
+   "ref": "cuts_neighbours_elders.CUTS.sari_h7.script.35.3",
+   "who": "sari",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Ang pakong sinasabitan nito. Tatlong taon nang may sumbrero ang pakong iyon. Kaya doon muna. Sa susunod na ulan, siguro. O sa kasunod pa."
+  },
+  {
+   "en": "It can stay on the nail. I've got a hat.",
+   "ref": "cuts_neighbours_elders.CUTS.sari_h7.script.36.3",
+   "who": "me",
+   "mood": "wave_hat",
+   "max": null,
+   "tr": "Puwede pong manatili sa pako. May sumbrero naman po ako."
+  },
+  {
+   "en": "You do. Crooked. Come here. ...Eh, eh, eh. There. Sensible.",
+   "ref": "cuts_neighbours_elders.CUTS.sari_h7.script.40.3",
+   "who": "sari",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Mayroon nga. Baluktot. Halika rito. ...Eh, eh, eh. Ayan. Matino."
+  },
+  {
+   "en": "The old queen moves next door",
+   "ref": "cuts_neighbours_elders.CUTS.darto_h7.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lilipat sa kabila ang lumang reyna"
+  },
+  {
+   "en": "Shh. Come, but slowly. Don't talk. Watch the door of the hive and tell me where they go.",
+   "ref": "cuts_neighbours_elders.CUTS.darto_h7.script.7.3",
+   "who": "darto",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Shh. Halika, pero dahan-dahan. Huwag kang magsalita. Bantayan mo ang pinto ng bahay-pukyutan at sabihin mo sa akin kung saan sila pumupunta."
+  },
+  {
+   "en": "They're going... everywhere? That one just flew in a circle.",
+   "ref": "cuts_neighbours_elders.CUTS.darto_h7.script.11.3",
+   "who": "me",
+   "mood": "confused",
+   "max": null,
+   "tr": "Pumupunta po sila... kung saan-saan? Umikot lang po nang paikot ang isang iyon."
+  },
+  {
+   "en": "That one's showing off. Look past the show-offs. The ones that go straight, come back, and go straight again.",
+   "ref": "cuts_neighbours_elders.CUTS.darto_h7.script.12.3",
+   "who": "darto",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Nagpapasikat lang ang isang iyan. Lampasan mo ang mga nagpapasikat. Ang mga diretsong lumilipad, bumabalik, tapos diretso ulit."
+  },
+  {
+   "en": "That way. All the straight ones. Down the hill, east... toward our farm?",
+   "ref": "cuts_neighbours_elders.CUTS.darto_h7.script.18.3",
+   "who": "me",
+   "mood": "shocked",
+   "max": null,
+   "tr": "Doon po. Lahat ng diretso. Pababa ng burol, pasilangan... papunta sa bukid namin?"
+  },
+  {
+   "en": "Toward your grandfather's mango, by the step. The scouts have been dancing about that tree for three days, lah.",
+   "ref": "cuts_neighbours_elders.CUTS.darto_h7.script.25.3",
+   "who": "darto",
+   "mood": "happy",
+   "max": null,
+   "tr": "Papunta sa mangga ng lolo mo, sa may baitang. Tatlong araw nang sumasayaw ang mga scout tungkol sa punong iyon, lah."
+  },
+  {
+   "en": "A full hive splits. Half go off with the old queen to a new house. The young queen stays home and runs things.",
+   "ref": "cuts_neighbours_elders.CUTS.darto_h7.script.26.3",
+   "who": "darto",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Nahahati ang punong bahay-pukyutan. Ang kalahati, sumasama sa lumang reyna sa bagong bahay. Ang batang reyna, naiiwan sa bahay at siya ang namamahala."
+  },
+  {
+   "en": "The old one leaves, and the young one keeps the house. Bees knew that before I did.",
+   "ref": "cuts_neighbours_elders.CUTS.darto_h7.script.28.3",
+   "who": "darto",
+   "mood": "sad",
+   "max": null,
+   "tr": "Umaalis ang matanda, at ang bata ang nag-iingat ng bahay. Alam na iyan ng mga bubuyog bago ko pa nalaman."
+  },
+  {
+   "en": "Will the old one ever come back?",
+   "ref": "cuts_neighbours_elders.CUTS.darto_h7.script.30.3",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Babalik pa po ba ang matanda?"
+  },
+  {
+   "en": "No. But she's only going next door. Next door is not Sabah. Steady, steady.",
+   "ref": "cuts_neighbours_elders.CUTS.darto_h7.script.32.3",
+   "who": "darto",
+   "mood": "happy",
+   "max": null,
+   "tr": "Hindi na. Pero sa kabila lang naman siya lilipat. Hindi Sabah ang kabila. Hinay, hinay."
+  },
+  {
+   "en": "Swarm basket. Hang it in the mango tonight; if she likes it, she moves in. A queen in a new house needs a name. You name her, boss.",
+   "ref": "cuts_neighbours_elders.CUTS.darto_h7.script.36.3",
+   "who": "darto",
+   "mood": "proud",
+   "max": null,
+   "tr": "Basket para sa kuyog. Isabit mo sa mangga mamayang gabi; kung magustuhan niya, lilipat siya. Kailangan ng pangalan ang reyna sa bagong bahay. Ikaw ang magpangalan, boss."
+  },
+  {
+   "en": "Steady. Her name is Steady.",
+   "ref": "cuts_neighbours_elders.CUTS.darto_h7.script.38.3",
+   "who": "me",
+   "mood": "happy",
+   "max": null,
+   "tr": "Hinay. Hinay po ang pangalan niya."
+  },
+  {
+   "en": "Steady! Alamak. Now every time I calm myself down, I'm calling your bees.",
+   "ref": "cuts_neighbours_elders.CUTS.darto_h7.script.40.3",
+   "who": "darto",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Hinay! Alamak. Ngayon, tuwing pinapakalma ko ang sarili ko, tinatawag ko ang mga bubuyog mo."
+  },
+  {
+   "en": "Go slowly, lah. She's watching you carry her house.",
+   "ref": "cuts_neighbours_elders.CUTS.darto_h7.script.41.3",
+   "who": "darto",
+   "mood": "happy",
+   "max": null,
+   "tr": "Dahan-dahan, lah. Pinapanood ka niyang buhatin ang bahay niya."
+  },
+  {
+   "en": "A light kept working",
+   "ref": "cuts_neighbours_elders.CUTS.yuni_h4.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ilaw na pinanatiling gumagana"
+  },
+  {
+   "en": "Kak Yuni? Yours is the only light on in Molaö. I followed it like a moth.",
+   "ref": "cuts_neighbours_elders.CUTS.yuni_h4.script.11.3",
+   "who": "me",
+   "mood": "happy",
+   "max": null,
+   "tr": "Kak Yuni? Ikaw lang ang may ilaw na bukas sa buong Molaö. Sinundan kita na parang gamu-gamo."
+  },
+  {
+   "en": "Not the only one. Mine works. This one doesn't. Small screwdriver, by your foot. No. The small one.",
+   "ref": "cuts_neighbours_elders.CUTS.yuni_h4.script.12.3",
+   "who": "yuni",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Hindi lang ako. Gumagana ang akin. Ito, hindi. Maliit na distornilyador, sa may paa mo. Hindi. Yung maliit."
+  },
+  {
+   "en": "That's an old lamp. Whose is it?",
+   "ref": "cuts_neighbours_elders.CUTS.yuni_h4.script.22.3",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Lumang lampara iyan. Kanino iyan?"
+  },
+  {
+   "en": "Okay, so— it's a rocker switch from the nineties. The spring's tired. Springs get tired, holding one position for years.",
+   "ref": "cuts_neighbours_elders.CUTS.yuni_h4.script.24.3",
+   "who": "yuni",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Okay, so— rocker switch ito mula pa noong nineties. Pagod na ang spring. Napapagod ang spring, taon-taong nakahawak sa iisang posisyon."
+  },
+  {
+   "en": "...How many years?",
+   "ref": "cuts_neighbours_elders.CUTS.yuni_h4.script.26.3",
+   "who": "me",
+   "mood": "sad",
+   "max": null,
+   "tr": "...Ilang taon?"
+  },
+  {
+   "en": "Eighteen. Mama sets it on the porch every night, facing the sea. For Bapak. Batam, since 2008.",
+   "ref": "cuts_neighbours_elders.CUTS.yuni_h4.script.28.3",
+   "who": "yuni",
+   "mood": "sad",
+   "max": null,
+   "tr": "Labingwalo. Inilalagay ito ni Mama sa beranda gabi-gabi, nakaharap sa dagat. Para kay Bapak. Batam, mula 2008."
+  },
+  {
+   "en": "If it won't light, she sits up with it till it does. Last week, till four. Her foot hates four.",
+   "ref": "cuts_neighbours_elders.CUTS.yuni_h4.script.29.3",
+   "who": "yuni",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Kapag ayaw sumindi, gising siyang nakabantay hanggang sumindi. Noong isang linggo, hanggang alas-kuwatro. Galit sa alas-kuwatro ang paa niya."
+  },
+  {
+   "en": "So it gets a timer. On at dusk, off at eleven. She'll think it got tired. She'll go to bed.",
+   "ref": "cuts_neighbours_elders.CUTS.yuni_h4.script.31.3",
+   "who": "yuni",
+   "mood": "determined",
+   "max": null,
+   "tr": "Kaya lalagyan ko ng timer. Bukas pagdilim, patay pagsapit ng alas-onse. Iisipin niyang napagod lang. Matutulog na siya."
+  },
+  {
+   "en": "Eighteen years she's kept a light on for him. I only keep the light working.",
+   "ref": "cuts_neighbours_elders.CUTS.yuni_h4.script.40.3",
+   "who": "yuni",
+   "mood": "proud",
+   "max": null,
+   "tr": "Labingwalong taon na niyang pinananatiling bukas ang ilaw para sa kanya. Ako, pinananatili ko lang na gumagana ang ilaw."
+  },
+  {
+   "en": "Back on the porch before she wakes. She doesn't know it ever went out. Don't tell her.",
+   "ref": "cuts_neighbours_elders.CUTS.yuni_h4.script.47.3",
+   "who": "yuni",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Balik sa beranda bago siya magising. Hindi niya alam na namatay pala ito kahit minsan. Huwag mong sasabihin."
+  },
+  {
+   "en": "Copy. Not a word.",
+   "ref": "cuts_neighbours_elders.CUTS.yuni_h4.script.48.3",
+   "who": "me",
+   "mood": "happy",
+   "max": null,
+   "tr": "Copy. Walang salita."
+  },
+  {
+   "en": "Don't steal my words, client. ...Thanks. Really.",
+   "ref": "cuts_neighbours_elders.CUTS.yuni_h4.script.49.3",
+   "who": "yuni",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Huwag mong nakawin ang mga linya ko, client. ...Salamat. Totoo."
+  },
+  {
+   "en": "Now it reaches",
+   "ref": "cuts_neighbours_elders.CUTS.yuni_h7.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Abot na ngayon",
+   "also": [
+    "cuts_neighbours_elders.CUTS.yuni_h7_needed.title"
+   ]
+  },
+  {
+   "en": "Mendrofa. Today you stop being a client. Iron's hot. Rule one: heat the wire, not the solder.",
+   "ref": "cuts_neighbours_elders.CUTS.yuni_h7.script.8.3",
+   "who": "yuni",
+   "mood": "happy",
+   "max": null,
+   "tr": "Mendrofa. Ngayong araw, hindi ka na client. Mainit na ang panghinang. Rule one: initin ang wire, hindi ang solder.",
+   "also": [
+    "cuts_neighbours_elders.CUTS.yuni_h7_needed.script.8.3"
+   ]
+  },
+  {
+   "en": "Solder goes where it's warm. Touch the wire, wait, then feed it in. Go.",
+   "ref": "cuts_neighbours_elders.CUTS.yuni_h7.script.9.3",
+   "who": "yuni",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Pumupunta ang solder kung saan mainit. Idikit sa wire, maghintay, saka ipasok. Go.",
+   "also": [
+    "cuts_neighbours_elders.CUTS.yuni_h7_needed.script.9.3"
+   ]
+  },
+  {
+   "en": "Ow! It made a little silver ball. It's just sitting there, judging me.",
+   "ref": "cuts_neighbours_elders.CUTS.yuni_h7.script.14.3",
+   "who": "me",
+   "mood": "shocked",
+   "max": null,
+   "tr": "Aray! Gumawa ng maliit na bolang pilak. Nakaupo lang doon, hinuhusgahan ako.",
+   "also": [
+    "cuts_neighbours_elders.CUTS.yuni_h7_needed.script.14.3"
+   ]
+  },
+  {
+   "en": "Cold joint. Looks connected, isn't. Half the coast is held together with those. Again. Breathe out first.",
+   "ref": "cuts_neighbours_elders.CUTS.yuni_h7.script.15.3",
+   "who": "yuni",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Cold joint. Mukhang konektado, hindi pala. Kalahati ng baybayin, ganyan ang pinagdudugtong. Ulit. Huminga ka muna palabas.",
+   "also": [
+    "cuts_neighbours_elders.CUTS.yuni_h7_needed.script.15.3"
+   ]
+  },
+  {
+   "en": "Shiny, like a tiny volcano. That's a joint. Copy?",
+   "ref": "cuts_neighbours_elders.CUTS.yuni_h7.script.21.3",
+   "who": "yuni",
+   "mood": "proud",
+   "max": null,
+   "tr": "Makintab, parang maliit na bulkan. Iyan ang joint. Copy?",
+   "also": [
+    "cuts_neighbours_elders.CUTS.yuni_h7_needed.script.21.3"
+   ]
+  },
+  {
+   "en": "Copy. I made a volcano.",
+   "ref": "cuts_neighbours_elders.CUTS.yuni_h7.script.22.3",
+   "who": "me",
+   "mood": "proud",
+   "max": null,
+   "tr": "Copy. Gumawa ako ng bulkan.",
+   "also": [
+    "cuts_neighbours_elders.CUTS.yuni_h7_needed.script.22.3"
+   ]
+  },
+  {
+   "en": "This came out of your grandpa's cabinet in 2019, the night we typed his program. He cut it, measured twice. Still too short.",
+   "ref": "cuts_neighbours_elders.CUTS.yuni_h7.script.28.3",
+   "who": "yuni",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Galing ito sa cabinet ng lolo mo noong 2019, nang gabing tinipa namin ang program niya. Pinutol niya, sinukat nang dalawang beses. Kulang pa rin.",
+   "also": [
+    "cuts_neighbours_elders.CUTS.yuni_h7_needed.script.28.3"
+   ]
+  },
+  {
+   "en": "He held it up and said, 'Good. Now we both know I can be wrong.' I kept it. It comes on every job that scares me.",
+   "ref": "cuts_neighbours_elders.CUTS.yuni_h7.script.29.3",
+   "who": "yuni",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Itinaas niya ito at sinabing, 'Mabuti. Alam na nating dalawa na puwede akong magkamali.' Itinago ko. Kasama ko ito sa bawat trabahong kinatatakutan ko.",
+   "also": [
+    "cuts_neighbours_elders.CUTS.yuni_h7_needed.script.29.3"
+   ]
+  },
+  {
+   "en": "It's still too short. Join it to this one. Your joint, his wire.",
+   "ref": "cuts_neighbours_elders.CUTS.yuni_h7.script.30.3",
+   "who": "yuni",
+   "mood": "determined",
+   "max": null,
+   "tr": "Kulang pa rin. Idugtong mo sa isang ito. Joint mo, wire niya.",
+   "also": [
+    "cuts_neighbours_elders.CUTS.yuni_h7_needed.script.32.3"
+   ]
+  },
+  {
+   "en": "There. Now it reaches.",
+   "ref": "cuts_neighbours_elders.CUTS.yuni_h7.script.36.3",
+   "who": "yuni",
+   "mood": "happy",
+   "max": null,
+   "tr": "Ayan. Abot na ngayon.",
+   "also": [
+    "cuts_neighbours_elders.CUTS.yuni_h7_needed.script.38.3"
+   ]
+  },
+  {
+   "en": "Keep it. Half his, half yours. When something sparks in Jakarta, you'll know a good joint from a liar.",
+   "ref": "cuts_neighbours_elders.CUTS.yuni_h7.script.42.3",
+   "who": "yuni",
+   "mood": "proud",
+   "max": null,
+   "tr": "Sa iyo na. Kalahati kanya, kalahati iyo. Kapag may nag-spark sa Jakarta, makikilala mo ang tunay na joint sa sinungaling."
+  },
+  {
+   "en": "You said you need me. Logged. So I'm teaching you to need me a little less. That's how it lasts.",
+   "ref": "cuts_neighbours_elders.CUTS.yuni_h7_needed.script.31.3",
+   "who": "yuni",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Sabi mo kailangan mo ako. Logged. Kaya tinuturuan kita para mas kaunti mo akong kailanganin. Ganyan ito tumatagal."
+  },
+  {
+   "en": "Keep it. Half his, half yours. And when you need me, call anyway. That part I'm not teaching you out of.",
+   "ref": "cuts_neighbours_elders.CUTS.yuni_h7_needed.script.44.3",
+   "who": "yuni",
+   "mood": "proud",
+   "max": null,
+   "tr": "Sa iyo na. Kalahati kanya, kalahati iyo. At kapag kailangan mo ako, tumawag ka pa rin. Iyan ang ugaling hindi ko aalisin sa iyo."
+  },
+  {
+   "en": "Water first, then the talk",
+   "ref": "cuts_neighbours_elders.CUTS.faogoli_h4.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tubig muna, saka ang usapan"
+  },
+  {
+   "en": "Sit. Not there, that's my deaf side. There. The cups were here before you, so they go first.",
+   "ref": "cuts_neighbours_elders.CUTS.faogoli_h4.script.9.3",
+   "who": "faogoli",
+   "mood": "happy",
+   "max": null,
+   "tr": "Upo. Hindi diyan, bingi ang panig kong iyan. Diyan. Nauna rito ang mga tasa kaysa sa iyo, kaya sila muna."
+  },
+  {
+   "en": "Böi. Not that one, cucu. Water first.",
+   "ref": "cuts_neighbours_elders.CUTS.faogoli_h4.script.13.3",
+   "who": "faogoli",
+   "mood": "determined",
+   "max": null,
+   "tr": "Böi. Hindi iyan, cucu. Tubig muna."
+  },
+  {
+   "en": "Water for the road behind you. Coffee for the talk ahead. You may refuse the talk. Nobody refuses the road.",
+   "ref": "cuts_neighbours_elders.CUTS.faogoli_h4.script.17.3",
+   "who": "faogoli",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Tubig para sa daang nasa likod mo. Kape para sa usapang nasa unahan. Puwede mong tanggihan ang usapan. Walang tumatanggi sa daan."
+  },
+  {
+   "en": "It's... just water, Ama.",
+   "ref": "cuts_neighbours_elders.CUTS.faogoli_h4.script.23.3",
+   "who": "me",
+   "mood": "confused",
+   "max": null,
+   "tr": "Tu... tubig lang po ito, Ama."
+  },
+  {
+   "en": "It is the road from Jakarta. A long road. Finish it. ...Good. Now you have arrived.",
+   "ref": "cuts_neighbours_elders.CUTS.faogoli_h4.script.24.3",
+   "who": "faogoli",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Ito ang daan mula Jakarta. Mahabang daan. Ubusin mo. ...Mabuti. Ngayon, dumating ka na."
+  },
+  {
+   "en": "Now the talk. A short story, the old way, spoken. When I stop, you answer 'Olayo'. That is your whole job.",
+   "ref": "cuts_neighbours_elders.CUTS.faogoli_h4.script.28.3",
+   "who": "faogoli",
+   "mood": "proud",
+   "max": null,
+   "tr": "Ngayon, ang usapan. Isang maikling kuwento, sa lumang paraan, binibigkas. Kapag huminto ako, sasagot ka ng 'Olayo'. Iyan lang ang buong trabaho mo."
+  },
+  {
+   "en": "In seventy-two a thin boy climbed a porch in the rain / his hair combed with water, then combed with it again.",
+   "ref": "cuts_neighbours_elders.CUTS.faogoli_h4.script.29.3",
+   "who": "faogoli",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Noong '72, payat na binata, umakyat sa beranda sa gitna ng ulan / sinuklay ang buhok sa tubig, tapos sinuklay sa tubig na naman."
+  },
+  {
+   "en": "...Oh! Olayo!",
+   "ref": "cuts_neighbours_elders.CUTS.faogoli_h4.script.33.3",
+   "who": "me",
+   "mood": "shocked",
+   "max": null,
+   "tr": "...Ay! Olayo!"
+  },
+  {
+   "en": "Late, like the rain. Again. Her mother brought two cups, the water and the brew / the boy drank the coffee first. The way that you did too.",
+   "ref": "cuts_neighbours_elders.CUTS.faogoli_h4.script.34.3",
+   "who": "faogoli",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Huli, gaya ng ulan. Muli. Dalawang tasa ang dala ng ina, ang tubig at ang kape niya / kape ang inuna ng binata. Ganyan ka rin kanina, 'di ba?"
+  },
+  {
+   "en": "Olayo! That's slander, Ama.",
+   "ref": "cuts_neighbours_elders.CUTS.faogoli_h4.script.35.3",
+   "who": "me",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Olayo! Paninirang-puri po iyan, Ama."
+  },
+  {
+   "en": "The girl said nothing. She laughed into her sleeve / fifty-four years, cucu, and she still won't let me leave.",
+   "ref": "cuts_neighbours_elders.CUTS.faogoli_h4.script.36.3",
+   "who": "faogoli",
+   "mood": "happy",
+   "max": null,
+   "tr": "Walang imik ang dalaga. Sa manggas siya tumawa nang tahimik / limampu't apat na taon, cucu, at hindi pa rin niya ako pinaaalis, kahit saglit."
+  },
+  {
+   "en": "Olayo, Ama! Olayo!",
+   "ref": "cuts_neighbours_elders.CUTS.faogoli_h4.script.37.3",
+   "who": "me",
+   "mood": "happy",
+   "max": null,
+   "tr": "Olayo po, Ama! Olayo!"
+  },
+  {
+   "en": "Good. You answered in the right places. Most answer in the wrong ones. Ina Faogöli does it on purpose.",
+   "ref": "cuts_neighbours_elders.CUTS.faogoli_h4.script.39.3",
+   "who": "faogoli",
+   "mood": "proud",
+   "max": null,
+   "tr": "Mabuti. Sumagot ka sa tamang lugar. Karamihan, sa mali sumasagot. Sinasadya iyon ni Ina Faogöli."
+  },
+  {
+   "en": "Come back when the cup is empty. The road gets shorter every time. That one is mine, not the ancestors'.",
+   "ref": "cuts_neighbours_elders.CUTS.faogoli_h4.script.40.3",
+   "who": "faogoli",
+   "mood": "happy",
+   "max": null,
+   "tr": "Bumalik ka kapag ubos na ang tasa. Umiikli ang daan sa bawat balik. Akin ang isang iyan, hindi sa mga ninuno."
+  },
+  {
+   "en": "Somebody keeps the pauses",
+   "ref": "cuts_neighbours_elders.CUTS.faogoli_h7.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "May nag-iingat ng mga patlang"
+  },
+  {
+   "en": "Cucu. Good, a young thumb. Nando left me his phone. He said: press the red one and talk. Which one is the red one?",
+   "ref": "cuts_neighbours_elders.CUTS.faogoli_h7.script.8.3",
+   "who": "faogoli",
+   "mood": "confused",
+   "max": null,
+   "tr": "Cucu. Mabuti, batang hinlalaki. Iniwan sa akin ni Nando ang telepono niya. Sabi niya: pindutin ang pula at magsalita. Alin ang pula?"
+  },
+  {
+   "en": "This one. There, it's recording. What does he want on it?",
+   "ref": "cuts_neighbours_elders.CUTS.faogoli_h7.script.13.3",
+   "who": "me",
+   "mood": "happy",
+   "max": null,
+   "tr": "Ito po. Ayan, nagre-record na. Ano po ang gusto niyang laman?"
+  },
+  {
+   "en": "A story, for when he's away. He's nineteen. At nineteen everyone is away, even at the table.",
+   "ref": "cuts_neighbours_elders.CUTS.faogoli_h7.script.14.3",
+   "who": "faogoli",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Isang kuwento, para kapag wala siya. Labinsiyam na siya. Sa labinsiyam, lahat ay wala, kahit nasa hapag."
+  },
+  {
+   "en": "Long ago a sister and brother were fishing past the reef / when the storm put the stars out, and the dark was a thief.",
+   "ref": "cuts_neighbours_elders.CUTS.faogoli_h7.script.17.3",
+   "who": "faogoli",
+   "mood": "proud",
+   "max": null,
+   "tr": "Noong unang panahon, magkapatid na nangingisda lampas sa bahura / nang patayin ng bagyo ang mga bituin, at magnanakaw ang dilim na dala."
+  },
+  {
+   "en": "Olayo, Ama.",
+   "ref": "cuts_neighbours_elders.CUTS.faogoli_h7.script.19.3",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Olayo po, Ama."
+  },
+  {
+   "en": "They called till their voices broke, and out of the black / came a voice: 'Olayo! Here!' And the island called back.",
+   "ref": "cuts_neighbours_elders.CUTS.faogoli_h7.script.23.3",
+   "who": "faogoli",
+   "mood": "happy",
+   "max": null,
+   "tr": "Sumigaw sila hanggang mapaos, at mula sa itim na lawak / may tinig: 'Olayo! Narito!' At ang isla'y sumagot nang malakas."
+  },
+  {
+   "en": "Olayo! Here!",
+   "ref": "cuts_neighbours_elders.CUTS.faogoli_h7.script.25.3",
+   "who": "me",
+   "mood": "starstruck",
+   "max": null,
+   "tr": "Olayo! Narito!"
+  },
+  {
+   "en": "Hear that? Nothing going into the phone now. Only the sea, and you. The phone keeps the words. Somebody has to keep the pauses.",
+   "ref": "cuts_neighbours_elders.CUTS.faogoli_h7.script.30.3",
+   "who": "faogoli",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Naririnig mo? Walang pumapasok sa telepono ngayon. Dagat lang, at ikaw. Ang telepono ang nag-iingat ng mga salita. May dapat mag-ingat ng mga patlang."
+  },
+  {
+   "en": "When Nando plays it, he'll hear an old man, and then a Jakarta voice answering. He'll laugh. Then one day he'll answer too.",
+   "ref": "cuts_neighbours_elders.CUTS.faogoli_h7.script.31.3",
+   "who": "faogoli",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Kapag pinatugtog ito ni Nando, maririnig niya ang isang matanda, tapos isang boses-Jakarta na sumasagot. Tatawa siya. Tapos balang araw, sasagot din siya."
+  },
+  {
+   "en": "Should I stop it? The red one again?",
+   "ref": "cuts_neighbours_elders.CUTS.faogoli_h7.script.32.3",
+   "who": "me",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Ihinto ko na po ba? Yung pula ulit?"
+  },
+  {
+   "en": "Stop it. Some of tonight should stay out here, with us.",
+   "ref": "cuts_neighbours_elders.CUTS.faogoli_h7.script.33.3",
+   "who": "faogoli",
+   "mood": "happy",
+   "max": null,
+   "tr": "Ihinto mo. Dapat may bahagi ng gabing ito na maiwan dito, sa atin."
+  },
+  {
+   "en": "Ama Dodo says it was a very loud goat. Don't tell Nando. The phone doesn't need everything.",
+   "ref": "cuts_neighbours_elders.CUTS.faogoli_h7.script.38.3",
+   "who": "faogoli",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Sabi ni Ama Dodo, napakaingay na kambing daw iyon. Huwag mong sasabihin kay Nando. Hindi kailangan ng telepono ang lahat."
+  },
+  {
+   "en": "Sunday, seven o'clock",
+   "ref": "cuts_neighbours_elders.CUTS.yasokhi_h4.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Linggo, alas-siyete"
+  },
+  {
+   "en": "Papa! It's me, Lina. I'm doing my rounds. Kakek's pulse is very old but still going.",
+   "ref": "cuts_neighbours_elders.CUTS.yasokhi_h4.script.9.3",
+   "who": "lina",
+   "mood": "happy",
+   "max": null,
+   "tr": "Papa! Ako po ito, si Lina. Nagra-rounds po ako. Napakatanda na ng pulso ni Kakek pero tumitibok pa."
+  },
+  {
+   "en": "Beep! Papa, this week I'm going to be a ship. A big one. With you on it. Beep.",
+   "ref": "cuts_neighbours_elders.CUTS.yasokhi_h4.script.10.3",
+   "who": "rozi",
+   "mood": "proud",
+   "max": null,
+   "tr": "Beep! Papa, ngayong linggo magiging barko ako. Malaki. Kasama ka sakay. Beep."
+  },
+  {
+   "en": "Sit, sit. Shh. Sunday, seven o'clock, Batam's on the line. Eggs on the step. Thank you.",
+   "ref": "cuts_neighbours_elders.CUTS.yasokhi_h4.script.17.3",
+   "who": "ina_yasokhi",
+   "mood": "happy",
+   "max": null,
+   "tr": "Upo, upo. Shh. Linggo, alas-siyete, nasa linya ang Batam. Itlog sa baitang. Salamat."
+  },
+  {
+   "en": "Who's the pouch for, Ina?",
+   "ref": "cuts_neighbours_elders.CUTS.yasokhi_h4.script.21.3",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Para kanino po ang supot, Ina?"
+  },
+  {
+   "en": "Whoever leaves next. There's always a next. I keep one ready, like rice.",
+   "ref": "cuts_neighbours_elders.CUTS.yasokhi_h4.script.22.3",
+   "who": "ina_yasokhi",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Para sa susunod na aalis. Laging may susunod. Lagi akong may nakahanda, parang bigas."
+  },
+  {
+   "en": "Ama. Your paper's upside down.",
+   "ref": "cuts_neighbours_elders.CUTS.yasokhi_h4.script.27.3",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Ama. Baligtad po ang diyaryo ninyo."
+  },
+  {
+   "en": "In my day the news was the right way up. Now it's this way. I'm keeping up.",
+   "ref": "cuts_neighbours_elders.CUTS.yasokhi_h4.script.28.3",
+   "who": "yasokhi",
+   "mood": "proud",
+   "max": null,
+   "tr": "Noong panahon ko, tuwid ang balita. Ngayon, ganito na. Sumasabay lang ako."
+  },
+  {
+   "en": "Papa says hello to Nenek Ina. And to the farmer! Papa, the line's going crackly...",
+   "ref": "cuts_neighbours_elders.CUTS.yasokhi_h4.script.29.3",
+   "who": "lina",
+   "mood": "happy",
+   "max": null,
+   "tr": "Kumusta raw po si Papa kay Nenek Ina. At sa magsasaka! Papa, nagkakaingay na ang linya..."
+  },
+  {
+   "en": "Does he say hello to anyone else?",
+   "ref": "cuts_neighbours_elders.CUTS.yasokhi_h4.script.33.3",
+   "who": "yasokhi",
+   "mood": "nervous",
+   "max": null,
+   "tr": "May iba pa ba siyang kinumusta?"
+  },
+  {
+   "en": "He said 'tell Kakek the roof', and then it went. Just went. Is 'the roof' a code?",
+   "ref": "cuts_neighbours_elders.CUTS.yasokhi_h4.script.35.3",
+   "who": "lina",
+   "mood": "confused",
+   "max": null,
+   "tr": "Sabi niya 'sabihin kay Kakek ang bubong', tapos naputol. Basta naputol. Code po ba ang 'ang bubong'?"
+  },
+  {
+   "en": "'Tell Kakek the roof.' Four words. That's four more than last Sunday.",
+   "ref": "cuts_neighbours_elders.CUTS.yasokhi_h4.script.38.3",
+   "who": "ina_yasokhi",
+   "mood": "thinking",
+   "max": null,
+   "tr": "'Sabihin kay Kakek ang bubong.' Apat na salita. Apat na higit kaysa noong nakaraang Linggo."
+  },
+  {
+   "en": "Farmer. Sit in that chair. I made it for Ferry when he was ten. Somebody should sit in it on a Sunday.",
+   "ref": "cuts_neighbours_elders.CUTS.yasokhi_h4.script.42.3",
+   "who": "yasokhi",
+   "mood": "happy",
+   "max": null,
+   "tr": "Magsasaka. Umupo ka sa silyang iyan. Ginawa ko iyan para kay Ferry noong sampung taon siya. Dapat may umuupo riyan tuwing Linggo."
+  },
+  {
+   "en": "Beep. The farmer's in Papa's chair. This week I'm going to be a chair. Beep.",
+   "ref": "cuts_neighbours_elders.CUTS.yasokhi_h4.script.46.3",
+   "who": "rozi",
+   "mood": "happy",
+   "max": null,
+   "tr": "Beep. Nasa silya ni Papa ang magsasaka. Ngayong linggo magiging silya ako. Beep."
+  },
+  {
+   "en": "The leak he lets leak",
+   "ref": "cuts_neighbours_elders.CUTS.yasokhi_h7.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang tagas na hinahayaan niyang tumagas",
+   "also": [
+    "cuts_neighbours_elders.CUTS.yasokhi_h7_louder.title"
+   ]
+  },
+  {
+   "en": "Kakek, the bucket's full again. Lina's homework got a drip on it. This week I'm going to be a bucket. Beep.",
+   "ref": "cuts_neighbours_elders.CUTS.yasokhi_h7.script.7.3",
+   "who": "rozi",
+   "mood": "determined",
+   "max": null,
+   "tr": "Kakek, puno na naman po ang timba. Natuluan ang homework ni Lina. Ngayong linggo magiging timba ako. Beep.",
+   "also": [
+    "cuts_neighbours_elders.CUTS.yasokhi_h7_louder.script.7.3"
+   ]
+  },
+  {
+   "en": "Farmer. Good. Hold the ladder, both of you. Rozi, with your hands, not your beeps.",
+   "ref": "cuts_neighbours_elders.CUTS.yasokhi_h7.script.11.3",
+   "who": "yasokhi",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Magsasaka. Mabuti. Hawakan ninyo ang hagdan, kayong dalawa. Rozi, gamit ang mga kamay, hindi ang mga beep mo.",
+   "also": [
+    "cuts_neighbours_elders.CUTS.yasokhi_h7_louder.script.11.3"
+   ]
+  },
+  {
+   "en": "Ama? It's one tile. I can see it from here.",
+   "ref": "cuts_neighbours_elders.CUTS.yasokhi_h7.script.22.3",
+   "who": "me",
+   "mood": "confused",
+   "max": null,
+   "tr": "Ama? Isang tisa lang po iyan. Kita ko po mula rito.",
+   "also": [
+    "cuts_neighbours_elders.CUTS.yasokhi_h7_louder.script.22.3"
+   ]
+  },
+  {
+   "en": "I know which tile. I've known for three years. Ferry fixed it every rain, before anyone asked.",
+   "ref": "cuts_neighbours_elders.CUTS.yasokhi_h7.script.23.3",
+   "who": "yasokhi",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Alam ko kung aling tisa. Tatlong taon ko nang alam. Inaayos iyan ni Ferry tuwing umuulan, bago pa may makiusap.",
+   "also": [
+    "cuts_neighbours_elders.CUTS.yasokhi_h7_louder.script.23.3"
+   ]
+  },
+  {
+   "en": "I don't know why I leave it.",
+   "ref": "cuts_neighbours_elders.CUTS.yasokhi_h7.script.25.3",
+   "who": "yasokhi",
+   "mood": "sad",
+   "max": null,
+   "tr": "Hindi ko alam kung bakit ko hinahayaan.",
+   "also": [
+    "cuts_neighbours_elders.CUTS.yasokhi_h7_louder.script.25.3"
+   ]
+  },
+  {
+   "en": "Yes, I do.",
+   "ref": "cuts_neighbours_elders.CUTS.yasokhi_h7.script.28.3",
+   "who": "yasokhi",
+   "mood": "sad",
+   "max": null,
+   "tr": "Alam ko pala.",
+   "also": [
+    "cuts_neighbours_elders.CUTS.yasokhi_h7_louder.script.28.3"
+   ]
+  },
+  {
+   "en": "If I fix it, there's nothing left on this house that only he could do.",
+   "ref": "cuts_neighbours_elders.CUTS.yasokhi_h7.script.30.3",
+   "who": "yasokhi",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Kapag inayos ko iyan, wala nang matitira sa bahay na ito na siya lang ang makagagawa."
+  },
+  {
+   "en": "Kakek... when I'm big, I'll fix it.",
+   "ref": "cuts_neighbours_elders.CUTS.yasokhi_h7.script.33.3",
+   "who": "rozi",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Kakek... paglaki ko, aayusin ko po iyan.",
+   "also": [
+    "cuts_neighbours_elders.CUTS.yasokhi_h7_louder.script.33.3"
+   ]
+  },
+  {
+   "en": "No. You'll be a pilot. Pilots don't fix roofs.",
+   "ref": "cuts_neighbours_elders.CUTS.yasokhi_h7.script.35.3",
+   "who": "yasokhi",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Hindi. Magiging piloto ka. Hindi nag-aayos ng bubong ang piloto.",
+   "also": [
+    "cuts_neighbours_elders.CUTS.yasokhi_h7_louder.script.35.3"
+   ]
+  },
+  {
+   "en": "...Fix it anyway. Pilots can do both.",
+   "ref": "cuts_neighbours_elders.CUTS.yasokhi_h7.script.37.3",
+   "who": "yasokhi",
+   "mood": "happy",
+   "max": null,
+   "tr": "...Ayusin mo pa rin. Kaya ng piloto ang dalawa.",
+   "also": [
+    "cuts_neighbours_elders.CUTS.yasokhi_h7_louder.script.37.3"
+   ]
+  },
+  {
+   "en": "When he comes, it will be leaking exactly where he left it. A man should find his work waiting for him.",
+   "ref": "cuts_neighbours_elders.CUTS.yasokhi_h7.script.50.3",
+   "who": "yasokhi",
+   "mood": "proud",
+   "max": null,
+   "tr": "Pagdating niya, tutulo ito eksakto kung saan niya iniwan. Dapat madatnan ng lalaki ang trabahong naghihintay sa kanya.",
+   "also": [
+    "cuts_neighbours_elders.CUTS.yasokhi_h7_louder.script.50.3"
+   ]
+  },
+  {
+   "en": "You said I loved the field louder than him. This leak is the only quiet thing I have left of him. I let it talk.",
+   "ref": "cuts_neighbours_elders.CUTS.yasokhi_h7_louder.script.30.3",
+   "who": "yasokhi",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Sabi mo mas malakas ang pagmamahal ko sa bukid kaysa sa kanya. Itong tagas na lang ang tahimik na natitira sa akin mula sa kanya. Hinahayaan ko itong magsalita."
+  },
+  {
+   "en": "The swell, felt at the knees",
+   "ref": "cuts_neighbours_elders.CUTS.dodo_h4.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang alon, ramdam sa tuhod"
+  },
+  {
+   "en": "Farmer. Shoes off. The sea doesn't like shoes. Neither does my wife's floor.",
+   "ref": "cuts_neighbours_elders.CUTS.dodo_h4.script.7.3",
+   "who": "dodo",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Magsasaka. Hubad ang sapatos. Ayaw ng dagat sa sapatos. Pati ang sahig ng asawa ko."
+  },
+  {
+   "en": "Close your eyes. Don't look at the water, water lies to eyes. Listen with your knees.",
+   "ref": "cuts_neighbours_elders.CUTS.dodo_h4.script.14.3",
+   "who": "dodo",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Pumikit ka. Huwag mong tingnan ang tubig, nagsisinungaling ang tubig sa mata. Makinig ka gamit ang tuhod."
+  },
+  {
+   "en": "I feel... wet. Cold. Something just touched my foot.",
+   "ref": "cuts_neighbours_elders.CUTS.dodo_h4.script.18.3",
+   "who": "me",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Ramdam ko po... basa. Malamig. May dumampi po sa paa ko."
+  },
+  {
+   "en": "A fish. Ignore him, he's nosy. Again. Out, and back. Out, and back. Which way does it lean?",
+   "ref": "cuts_neighbours_elders.CUTS.dodo_h4.script.19.3",
+   "who": "dodo",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Isda. Pabayaan mo, usisero iyan. Ulit. Palabas, pabalik. Palabas, pabalik. Saan ito kumikiling?"
+  },
+  {
+   "en": "It pulls out, then back. And every time, a little bit... that way. Left.",
+   "ref": "cuts_neighbours_elders.CUTS.dodo_h4.script.25.3",
+   "who": "me",
+   "mood": "shocked",
+   "max": null,
+   "tr": "Humihila po palabas, tapos pabalik. At bawat beses, kaunti... papunta roon. Kaliwa."
+  },
+  {
+   "en": "South-west. Tomorrow the sea says no. The sea decides, but it tells you first, if you stand still long enough.",
+   "ref": "cuts_neighbours_elders.CUTS.dodo_h4.script.26.3",
+   "who": "dodo",
+   "mood": "proud",
+   "max": null,
+   "tr": "Timog-kanluran. Bukas, hindi ang sagot ng dagat. Dagat ang nagpapasya, pero sinasabi muna niya sa iyo, kung tatayo ka nang tahimik nang matagal."
+  },
+  {
+   "en": "My father taught me that on the turtle beach. Standing just like this. He never said one word more than he needed.",
+   "ref": "cuts_neighbours_elders.CUTS.dodo_h4.script.27.3",
+   "who": "dodo",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Itinuro iyan sa akin ng tatay ko sa dalampasigan ng pawikan. Nakatayo nang ganito mismo. Hindi siya nagsalita kahit isang salitang labis."
+  },
+  {
+   "en": "Papa! Why are you only in up to your knees? You're always only in up to your knees!",
+   "ref": "cuts_neighbours_elders.CUTS.dodo_h4.script.28.3",
+   "who": "dodo_kid",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Papa! Bakit hanggang tuhod ka lang? Lagi kang hanggang tuhod lang!"
+  },
+  {
+   "en": "The swell is felt in the knees, Ridho. Everybody knows that. Go and fold the net.",
+   "ref": "cuts_neighbours_elders.CUTS.dodo_h4.script.31.3",
+   "who": "dodo",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Sa tuhod nararamdaman ang alon, Ridho. Alam iyan ng lahat. Sige, tiklupin mo ang lambat."
+  },
+  {
+   "en": "Your grandfather got the first fish every Friday. He never once stood in the water for it.",
+   "ref": "cuts_neighbours_elders.CUTS.dodo_h4.script.43.3",
+   "who": "dodo",
+   "mood": "happy",
+   "max": null,
+   "tr": "Sa lolo mo ang unang isda tuwing Biyernes. Ni minsan, hindi siya tumayo sa tubig para roon."
+  },
+  {
+   "en": "You did. So you get the second fish. The second one is the honest one. The first is for showing off.",
+   "ref": "cuts_neighbours_elders.CUTS.dodo_h4.script.47.3",
+   "who": "dodo",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Ikaw, tumayo. Kaya sa iyo ang ikalawang isda. Ang ikalawa ang tapat. Pampasikat ang una."
+  },
+  {
+   "en": "Lamps out for the turtles",
+   "ref": "cuts_neighbours_elders.CUTS.dodo_h7.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Patay-ilaw para sa pawikan"
+  },
+  {
+   "en": "Here. Now the lamp goes out. Turtles climb toward the dark. A lamp tells them this beach is a road.",
+   "ref": "cuts_neighbours_elders.CUTS.dodo_h7.script.12.3",
+   "who": "dodo",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Dito. Ngayon, papatayin ang lampara. Umaakyat ang pawikan papunta sa dilim. Sinasabi ng lampara sa kanila na daan ang dalampasigang ito."
+  },
+  {
+   "en": "It's very dark. How long do we wait?",
+   "ref": "cuts_neighbours_elders.CUTS.dodo_h7.script.16.3",
+   "who": "me",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Ang dilim po. Gaano po tayo katagal maghihintay?"
+  },
+  {
+   "en": "Until they come, or the sun does. Either way, a good night.",
+   "ref": "cuts_neighbours_elders.CUTS.dodo_h7.script.17.3",
+   "who": "dodo",
+   "mood": "happy",
+   "max": null,
+   "tr": "Hanggang dumating sila, o ang araw. Alinman, magandang gabi."
+  },
+  {
+   "en": "Your captain's asleep on watch.",
+   "ref": "cuts_neighbours_elders.CUTS.dodo_h7.script.21.3",
+   "who": "me",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Tulog po ang kapitan ninyo habang nagbabantay."
+  },
+  {
+   "en": "Like his father at his age. My father let me sleep too. He woke me only for the turtles.",
+   "ref": "cuts_neighbours_elders.CUTS.dodo_h7.script.22.3",
+   "who": "dodo",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Gaya ng tatay niya sa edad niya. Pinatulog din ako ng tatay ko. Ginising lang niya ako para sa pawikan."
+  },
+  {
+   "en": "There. By the dark patch, left of the foam. See her head?",
+   "ref": "cuts_neighbours_elders.CUTS.dodo_h7.script.27.3",
+   "who": "dodo",
+   "mood": "shocked",
+   "max": null,
+   "tr": "Ayun. Sa may madilim na bahagi, kaliwa ng bula. Kita mo ang ulo niya?"
+  },
+  {
+   "en": "Where? ...I can't see anything. Just foam.",
+   "ref": "cuts_neighbours_elders.CUTS.dodo_h7.script.28.3",
+   "who": "me",
+   "mood": "confused",
+   "max": null,
+   "tr": "Saan po? ...Wala po akong makita. Bula lang."
+  },
+  {
+   "en": "Gone. She looked at the beach and decided: not tonight. The sea decides. Turtles too.",
+   "ref": "cuts_neighbours_elders.CUTS.dodo_h7.script.32.3",
+   "who": "dodo",
+   "mood": "happy",
+   "max": null,
+   "tr": "Wala na. Tiningnan niya ang dalampasigan at nagpasya: hindi ngayong gabi. Dagat ang nagpapasya. Pawikan din."
+  },
+  {
+   "en": "We missed her.",
+   "ref": "cuts_neighbours_elders.CUTS.dodo_h7.script.33.3",
+   "who": "me",
+   "mood": "sad",
+   "max": null,
+   "tr": "Hindi po natin siya naabutan."
+  },
+  {
+   "en": "You didn't see her. She didn't see you. You were both here anyway. On this beach, that's enough.",
+   "ref": "cuts_neighbours_elders.CUTS.dodo_h7.script.34.3",
+   "who": "dodo",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Hindi mo siya nakita. Hindi ka niya nakita. Pero pareho kayong nandito. Sa dalampasigang ito, sapat na iyon."
+  },
+  {
+   "en": "Some things you only get by sitting still in the dark. Fish. Turtles. Sons.",
+   "ref": "cuts_neighbours_elders.CUTS.dodo_h7.script.38.3",
+   "who": "dodo",
+   "mood": "happy",
+   "max": null,
+   "tr": "May mga bagay na makukuha mo lang kapag tahimik kang nakaupo sa dilim. Isda. Pawikan. Mga anak."
+  },
+  {
+   "en": "Ridho. Up, Kapten. Home.",
+   "ref": "cuts_neighbours_elders.CUTS.dodo_h7.script.40.3",
+   "who": "dodo",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Ridho. Gising, Kapten. Uwi na."
+  },
+  {
+   "en": "Siap, Kapten... Did it come? Did the turtle come?",
+   "ref": "cuts_neighbours_elders.CUTS.dodo_h7.script.41.3",
+   "who": "dodo_kid",
+   "mood": "sleepy",
+   "max": null,
+   "tr": "Siap, Kapten... Dumating po ba? Dumating po ba ang pawikan?"
+  },
+  {
+   "en": "It came. You slept through it. Next year I'll wake you.",
+   "ref": "cuts_neighbours_elders.CUTS.dodo_h7.script.42.3",
+   "who": "dodo",
+   "mood": "happy",
+   "max": null,
+   "tr": "Dumating. Natulog ka habang nangyayari. Sa susunod na taon, gigisingin kita."
+  }
+ ]
+}

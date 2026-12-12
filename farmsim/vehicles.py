@@ -5,6 +5,8 @@ for the last page of Grandpa's notebook, the drive to Toyawa airport.
 """
 from __future__ import annotations
 
+from .i18n import localize
+
 # id: title, what it does, cost, level, keepsake needed first
 VEHICLES = {
     "bike": ("Motorbike", "A second-hand motorbike, Pak Halawa's choice. Ride at three times walking speed on the farm and in the village.",
@@ -12,6 +14,7 @@ VEHICLES = {
     "car": ("Car", "A sturdy old family car. Drive to Gawalo for Nenek, the big market and the seed wholesaler, and one day to the airport.",
             250000, 10, None),
 }
+VEHICLES = localize("vehicles.VEHICLES", VEHICLES)
 BIKE_K = 3.0                     # riding speed over walking
 
 # Gawalo by car: each stop once a day (Nenek once a season)

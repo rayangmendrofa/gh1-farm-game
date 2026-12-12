@@ -1,0 +1,2476 @@
+{
+ "_meta": {
+  "chunk": "S1",
+  "lang": "id",
+  "source_rev": "1c03b37"
+ },
+ "entries": [
+  {
+   "en": "Ama Ahmad's Farm",
+   "ref": "story.CHAPTERS.0.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kebun Ama Ahmad"
+  },
+  {
+   "en": "Start small. One bed, one crop, one friend.",
+   "ref": "story.CHAPTERS.0.page",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mulai dari yang kecil. Satu bedengan, satu tanaman, satu teman."
+  },
+  {
+   "en": "Harvest three times and make a friend of Ama Faogöli. He'll know where to find you in the evening.",
+   "ref": "story.CHAPTERS.0.goal",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Panen tiga kali dan bersahabatlah dengan Ama Faogöli. Sore nanti dia tahu di mana mencarimu."
+  },
+  {
+   "en": "Hadia duria, child? Sit here on his step, where you can see him. I brought the tray: water first, for the road behind you.",
+   "ref": "story.CHAPTERS.0.scene.0.2",
+   "who": "faogoli",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Hadia duria, nak? Duduklah di sini, di anak tangganya, dari sini engkau bisa melihatnya. Aku bawakan nampan: air dulu, untuk jalan yang sudah kau tempuh."
+  },
+  {
+   "en": "Papa and I landed the morning after. We stayed three days in Gawalo. Papa never came inside the house.",
+   "ref": "story.CHAPTERS.0.scene.1.2",
+   "who": "me",
+   "mood": "sad",
+   "max": null,
+   "tr": "Papa dan aku mendarat keesokan paginya. Kami tinggal tiga hari di Gawalo. Papa tidak pernah masuk ke rumah."
+  },
+  {
+   "en": "He came back from Friday prayers, sat on this step, and didn't get up. We buried him the same day, as his faith asks. Beside his father.",
+   "ref": "story.CHAPTERS.0.scene.2.2",
+   "who": "faogoli",
+   "mood": "sad",
+   "max": null,
+   "tr": "Ia pulang dari salat Jumat, duduk di anak tangga ini, dan tidak bangun lagi. Kami memakamkannya hari itu juga, seperti yang diminta imannya. Di samping ayahnya."
+  },
+  {
+   "en": "Half of Molaö stood at the road. Church people, harbour people. Here he was Ama Ahmad, after your father. Nobody told you?",
+   "ref": "story.CHAPTERS.0.scene.3.2",
+   "who": "faogoli",
+   "mood": "proud",
+   "max": null,
+   "tr": "Separuh Molaö berdiri di tepi jalan. Orang gereja, orang pelabuhan. Di sini ia dipanggil Ama Ahmad, menurut nama ayahmu. Tidak ada yang memberitahumu?"
+  },
+  {
+   "en": "Nobody told me much. I didn't ask much either.",
+   "ref": "story.CHAPTERS.0.scene.4.2",
+   "who": "me",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Tidak banyak yang memberi tahu saya. Saya juga tidak banyak bertanya."
+  },
+  {
+   "en": "Now the coffee, for the talk ahead. Your kangkung is crooked, by the way. So was his. He called it engineering.",
+   "ref": "story.CHAPTERS.0.scene.5.2",
+   "who": "faogoli",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Sekarang kopi, untuk pembicaraan yang akan datang. Kangkungmu bengkok, omong-omong. Kangkungnya dulu juga. Ia menyebutnya rekayasa teknik."
+  },
+  {
+   "en": "He'd be right. He usually was, about crooked things.",
+   "ref": "story.CHAPTERS.0.scene.6.2",
+   "who": "me",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Kakek benar. Soal yang bengkok-bengkok, Kakek biasanya memang benar."
+  },
+  {
+   "en": "Molaö has seen your face. Now it would like to see your hands. Whatever you need, ask. That is how it was with him.",
+   "ref": "story.CHAPTERS.0.scene.7.2",
+   "who": "faogoli",
+   "mood": "proud",
+   "max": null,
+   "tr": "Molaö sudah melihat wajahmu. Sekarang ia ingin melihat tanganmu. Apa pun yang kau perlukan, mintalah. Begitulah dulu dengan dia."
+  },
+  {
+   "en": "After he left I sat on until dark. First evening in years I haven't checked my phone.",
+   "ref": "story.CHAPTERS.0.scene.8.2",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Setelah ia pulang, aku tetap duduk sampai gelap. Sore pertama dalam bertahun-tahun aku tidak mengecek ponsel."
+  },
+  {
+   "en": "Borrowed Water",
+   "ref": "story.CHAPTERS.1.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Air Pinjaman"
+  },
+  {
+   "en": "Let the sun decide. Water by the light, not the clock.",
+   "ref": "story.CHAPTERS.1.page",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Biar matahari yang memutuskan. Siram menurut cahaya, bukan jam."
+  },
+  {
+   "en": "Install light-sum watering, open all four beds in GH-1, make a friend of Kak Yuni (2 hearts) and reach level 4.",
+   "ref": "story.CHAPTERS.1.goal",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pasang siram per cahaya, buka keempat bedengan di GH-1, bersahabatlah dengan Kak Yuni (2 hati), dan capai level 4."
+  },
+  {
+   "en": "Four beds and a sun sensor. Okay, so: that's the GH-1 your grandpa drew for me in 2019.",
+   "ref": "story.CHAPTERS.1.scene.0.2",
+   "who": "yuni",
+   "mood": "happy",
+   "max": null,
+   "tr": "Empat bedengan dan satu sensor matahari. Oke, jadi: ini GH-1 yang digambar kakekmu untukku tahun 2019."
+  },
+  {
+   "en": "You wired it? The PLC was you?",
+   "ref": "story.CHAPTERS.1.scene.1.2",
+   "who": "me",
+   "mood": "shocked",
+   "max": null,
+   "tr": "Kakak yang pasang kabelnya? PLC-nya itu Kakak?"
+  },
+  {
+   "en": "He bought it second-hand in Gawalo and couldn't make it say hello. I was fresh home from Medan. He paid me in mangoes.",
+   "ref": "story.CHAPTERS.1.scene.2.2",
+   "who": "yuni",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Dia beli bekas di Gawalo dan nggak bisa bikin dia bilang halo. Aku baru pulang dari Medan. Bayarannya mangga."
+  },
+  {
+   "en": "He wrote the program in pencil and read it to me rung by rung. You're running his program right now.",
+   "ref": "story.CHAPTERS.1.scene.3.2",
+   "who": "yuni",
+   "mood": "proud",
+   "max": null,
+   "tr": "Dia tulis programnya pakai pensil, lalu dibacakan ke aku rung demi rung. Yang kamu jalankan sekarang itu programnya."
+  },
+  {
+   "en": "In Jakarta I watch four thousand riders on a screen and never meet one. This PLC has a dozen inputs. I'm learning their names.",
+   "ref": "story.CHAPTERS.1.scene.4.2",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Di Jakarta aku memantau empat ribu pengendara di layar dan tak pernah ketemu satu pun. PLC ini punya selusin input. Aku sedang menghafal nama mereka."
+  },
+  {
+   "en": "Later he pointed instead of holding the screwdriver. He said his hand shook from the coffee. He drank tea.",
+   "ref": "story.CHAPTERS.1.scene.5.2",
+   "who": "yuni",
+   "mood": "sad",
+   "max": null,
+   "tr": "Belakangan dia cuma menunjuk, nggak lagi pegang obeng. Katanya tangannya gemetar gara-gara kopi. Padahal dia minum teh."
+  },
+  {
+   "en": "His hands. Was he ill?",
+   "ref": "story.CHAPTERS.1.scene.6.2",
+   "who": "me",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Tangannya. Kakek sakit?"
+  },
+  {
+   "en": "Ask your Nenek. That one isn't mine to tell.",
+   "ref": "story.CHAPTERS.1.scene.7.2",
+   "who": "yuni",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Tanya Nenek saja. Yang itu bukan hakku untuk cerita."
+  },
+  {
+   "en": "And this is the other half: the spring line, 1990. One pipe: your beds, Bu Sari's ditch, the boat tap at Talewu jetty.",
+   "ref": "story.CHAPTERS.1.scene.8.2",
+   "who": "yuni",
+   "mood": "determined",
+   "max": null,
+   "tr": "Dan ini separuh yang lain: jalur mata air, 1990. Satu pipa: bedenganmu, parit Bu Sari, keran perahu di dermaga Talewu."
+  },
+  {
+   "en": "So the farm that runs itself runs on everyone's water.",
+   "ref": "story.CHAPTERS.1.scene.9.2",
+   "who": "me",
+   "mood": "determined",
+   "max": null,
+   "tr": "Jadi kebun yang jalan sendiri ini jalan pakai air semua orang."
+  },
+  {
+   "en": "The Grey in the Middle",
+   "ref": "story.CHAPTERS.2.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Yang Abu-abu di Tengah"
+  },
+  {
+   "en": "Grow in every direction. Know where your water comes from.",
+   "ref": "story.CHAPTERS.2.page",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tumbuh ke segala arah. Ketahui dari mana airmu datang."
+  },
+  {
+   "en": "Buy the west field for a coop and the low field for a fish pond, get to know the Zebuas (3 hearts) and reach level 5.",
+   "ref": "story.CHAPTERS.2.goal",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Beli ladang barat untuk kandang ayam dan ladang bawah untuk kolam ikan, kenali keluarga Zebua (3 hati), dan capai level 5."
+  },
+  {
+   "en": "Buying land on a farm you're selling? My board is going to love you.",
+   "ref": "story.CHAPTERS.2.scene.0.2",
+   "who": "budi",
+   "mood": "happy",
+   "max": null,
+   "tr": "Membeli tanah di kebun yang mau Anda jual? Direksi saya pasti senang sekali dengan Anda."
+  },
+  {
+   "en": "Our map: the hill, the turtle beach below you, bought from a family in Medan. And your farm, in grey, in the middle.",
+   "ref": "story.CHAPTERS.2.scene.1.2",
+   "who": "budi",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Peta kami: bukitnya, pantai penyu di bawah Anda, dibeli dari sebuah keluarga di Medan. Dan kebun Anda, abu-abu, di tengah."
+  },
+  {
+   "en": "Your father signed a letter of intent in June and took our tanda jadi. I'm only here for the last signature.",
+   "ref": "story.CHAPTERS.2.scene.2.2",
+   "who": "budi",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Ayah Anda menandatangani surat pernyataan minat bulan Juni dan menerima tanda jadi kami. Saya di sini hanya untuk tanda tangan terakhir."
+  },
+  {
+   "en": "Papa took money? He never said.",
+   "ref": "story.CHAPTERS.2.scene.3.2",
+   "who": "me",
+   "mood": "shocked",
+   "max": null,
+   "tr": "Papa terima uang? Dia tidak pernah bilang."
+  },
+  {
+   "en": "He didn't want to come back to this house. I understand that better than you'd think.",
+   "ref": "story.CHAPTERS.2.scene.4.2",
+   "who": "budi",
+   "mood": "sad",
+   "max": null,
+   "tr": "Beliau tidak mau kembali ke rumah ini. Saya lebih paham itu daripada yang Anda kira."
+  },
+  {
+   "en": "I ran your farm's numbers. Without him it loses money every dry season. I'm not the villain here. The arithmetic is.",
+   "ref": "story.CHAPTERS.2.scene.5.2",
+   "who": "budi",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Saya sudah hitung angka kebun Anda. Tanpa beliau, kebun ini rugi setiap kemarau. Penjahatnya bukan saya. Penjahatnya aritmetika."
+  },
+  {
+   "en": "One more thing. An old pipe crosses our beach. Nobody ever registered it. My board has drawn a pool on top of it.",
+   "ref": "story.CHAPTERS.2.scene.6.2",
+   "who": "budi",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Satu lagi. Ada pipa tua melintasi pantai kami. Tidak pernah didaftarkan siapa pun. Direksi saya sudah menggambar kolam renang tepat di atasnya."
+  },
+  {
+   "en": "That pipe waters half the coast. Not yet, Pak Budi. I'm not signing yet.",
+   "ref": "story.CHAPTERS.2.scene.7.2",
+   "who": "me",
+   "mood": "determined",
+   "max": null,
+   "tr": "Pipa itu mengairi separuh pesisir. Belum, Pak Budi. Saya belum mau tanda tangan."
+  },
+  {
+   "en": "'Not yet' is the most expensive phrase in business. I'm at the warung most days. Kopi's on me.",
+   "ref": "story.CHAPTERS.2.scene.8.2",
+   "who": "budi",
+   "mood": "laugh",
+   "max": null,
+   "tr": "'Belum' adalah kata termahal dalam bisnis. Saya hampir tiap hari di warung. Kopinya saya yang traktir."
+  },
+  {
+   "en": "I need friends who know about pipes. Lucky me: this whole coast seems to be made of them.",
+   "ref": "story.CHAPTERS.2.scene.9.2",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Aku butuh teman yang paham pipa. Untung: seluruh pesisir ini sepertinya terbuat dari pipa."
+  },
+  {
+   "en": "Planting for Ama Ahmad",
+   "ref": "story.CHAPTERS.3.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Menanam untuk Ama Ahmad"
+  },
+  {
+   "en": "Friends are the best fertiliser.",
+   "ref": "story.CHAPTERS.3.page",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Teman adalah pupuk terbaik."
+  },
+  {
+   "en": "Reach 5 hearts with three people and level 6, fund two stages of village projects, then bring fish and eggs for Grandpa's Sowuli meal.",
+   "ref": "story.CHAPTERS.3.goal",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Capai 5 hati dengan tiga orang dan level 6, danai dua tahap proyek desa, lalu bawa ikan dan telur untuk jamuan Sowuli Kakek."
+  },
+  {
+   "en": "Nenek prayed at his grave first, quietly, in her own words. Then we all walked to the Sowuli rows by the river.",
+   "ref": "story.CHAPTERS.3.scene.0.2",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Nenek berdoa di makamnya lebih dulu, pelan, dengan kata-katanya sendiri. Lalu kami semua berjalan ke deretan Sowuli di tepi sungai."
+  },
+  {
+   "en": "One tree, one story. Keep it short. Ama Ahmad walked out of every speech he ever heard.",
+   "ref": "story.CHAPTERS.3.scene.1.2",
+   "who": "faogoli",
+   "mood": "proud",
+   "max": null,
+   "tr": "Satu pohon, satu cerita. Singkat saja. Ama Ahmad selalu keluar dari setiap pidato yang pernah ia dengar."
+  },
+  {
+   "en": "Mango. In '98 he took the chain off his own bicycle for my pump and walked home. I still have the bicycle. No chain.",
+   "ref": "story.CHAPTERS.3.scene.2.2",
+   "who": "sari",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Mangga. Tahun '98 dia copot rantai sepedanya sendiri untuk pompaku, lalu jalan kaki pulang. Sepedanya masih ada di aku. Tanpa rantai."
+  },
+  {
+   "en": "Durian. When I came home from Sabah with nothing, he brought three bee boxes and never asked why. The only one who didn't.",
+   "ref": "story.CHAPTERS.3.scene.3.2",
+   "who": "darto",
+   "mood": "sad",
+   "max": null,
+   "tr": "Durian. Waktu aku pulang dari Sabah tanpa apa-apa, dia bawa tiga kotak lebah dan tidak pernah tanya kenapa. Cuma dia yang tidak tanya."
+  },
+  {
+   "en": "Jambu. Six years on my bus he criticised my clutch and sang along to Radio Hulayo, badly. He was right about the clutch.",
+   "ref": "story.CHAPTERS.3.scene.4.2",
+   "who": "halawa",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Jambu. Enam tahun di bus saya dia mengkritik kopling saya dan ikut bernyanyi dengan Radio Hulayo, sumbang. Soal kopling, dia benar."
+  },
+  {
+   "en": "Pak Imam and Pendeta Lase came up the path together, each carrying a coconut seedling, arguing about the best spot. Like neighbours.",
+   "ref": "story.CHAPTERS.3.scene.5.2",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Pak Imam dan Pendeta Lase naik jalan setapak bersama, masing-masing membawa bibit kelapa, berdebat soal tempat terbaik. Seperti tetangga."
+  },
+  {
+   "en": "My turn. One story: Lebaran when I was twelve, he let me press the pump button. I'd forgotten I remembered.",
+   "ref": "story.CHAPTERS.3.scene.6.2",
+   "who": "me",
+   "mood": "sad",
+   "max": null,
+   "tr": "Giliranku. Satu cerita: Lebaran waktu aku dua belas tahun, Kakek membolehkan aku menekan tombol pompa. Aku lupa kalau aku ingat."
+  },
+  {
+   "en": "He'd sit on that step and say: one day it will run itself, Aminah, and I'll come to Gawalo for good. I said Insya Allah.",
+   "ref": "story.CHAPTERS.3.scene.7.2",
+   "who": "aminah",
+   "mood": "crying",
+   "max": null,
+   "tr": "Dia duduk di anak tangga itu dan bilang: suatu hari kebun ini jalan sendiri, Aminah, dan aku pindah ke Gawalo untuk selamanya. Aku bilang Insya Allah."
+  },
+  {
+   "en": "I moved to Fitri's in 2019 for my sugar and my knees. He stayed for the water. Six years of Mondays. It nearly ran itself.",
+   "ref": "story.CHAPTERS.3.scene.8.2",
+   "who": "aminah",
+   "mood": "sad",
+   "max": null,
+   "tr": "Tahun 2019 aku pindah ke rumah Fitri, karena gula darahku dan lututku. Dia tinggal demi air. Enam tahun Senin-an. Hampir saja jalan sendiri."
+  },
+  {
+   "en": "And his hands... No. Not today. Today is trees. Come to Gawalo on Pak Halawa's bus and ask me properly.",
+   "ref": "story.CHAPTERS.3.scene.9.2",
+   "who": "aminah",
+   "mood": "sad",
+   "max": null,
+   "tr": "Dan tangannya... Tidak. Jangan hari ini. Hari ini soal pohon. Datanglah ke Gawalo naik bus Pak Halawa dan tanya aku baik-baik."
+  },
+  {
+   "en": "Then I'll finish it for him, Nenek.",
+   "ref": "story.CHAPTERS.3.scene.10.2",
+   "who": "me",
+   "mood": "determined",
+   "max": null,
+   "tr": "Kalau begitu saya yang menyelesaikannya untuk Kakek, Nenek."
+  },
+  {
+   "en": "Finish it for you. He'd like that more. Now, manga ita. Everyone eats.",
+   "ref": "story.CHAPTERS.3.scene.11.2",
+   "who": "aminah",
+   "mood": "proud",
+   "max": null,
+   "tr": "Selesaikan untuk dirimu. Dia lebih suka begitu. Nah, manga ita. Semua makan."
+  },
+  {
+   "en": "Beside the new mango seedling I opened his voice note. My thumb wouldn't press. Not yet.",
+   "ref": "story.CHAPTERS.3.scene.12.2",
+   "who": "me",
+   "mood": "sad",
+   "max": null,
+   "tr": "Di samping bibit mangga yang baru, aku membuka pesan suaranya. Jempolku tak mau menekan. Belum."
+  },
+  {
+   "en": "Hand over for the Sowuli",
+   "ref": "story.CHAPTERS.3.handover",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Serahkan untuk Sowuli"
+  },
+  {
+   "en": "The Storm",
+   "ref": "story.CHAPTERS.4.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Badai"
+  },
+  {
+   "en": "Hands for the heavy work. Mine are tired now.",
+   "ref": "story.CHAPTERS.4.page",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tangan untuk kerja berat. Tanganku sudah lelah."
+  },
+  {
+   "en": "Install the harvest robot and pad-and-fan cooling, run three greenhouses, reach level 8 and fund 8 stages of village projects. The wet season is coming.",
+   "ref": "story.CHAPTERS.4.goal",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pasang robot panen dan pendingin pad-kipas, jalankan tiga rumah kaca, capai level 8, dan danai 8 tahap proyek desa. Musim hujan akan datang."
+  },
+  {
+   "en": "Dawn. Mud to my knees. The vents opened on their own, the pumps are running, and the robot is going down the rows.",
+   "ref": "story.CHAPTERS.4.scene.0.2",
+   "who": "me",
+   "mood": "sleepy",
+   "max": null,
+   "tr": "Subuh. Lumpur sampai lutut. Ventilasi terbuka sendiri, pompa menyala, dan robot menyusuri barisan."
+  },
+  {
+   "en": "Not one bed lost. He built the program to ride out a storm. We only had to hold the torch.",
+   "ref": "story.CHAPTERS.4.scene.1.2",
+   "who": "yuni",
+   "mood": "proud",
+   "max": null,
+   "tr": "Tidak satu bedengan pun hilang. Dia bikin program yang tahan badai. Kita cuma perlu pegang senter."
+  },
+  {
+   "en": "Pak Budi's car is in your ditch, by the way. Headfirst. The ducks are inspecting it.",
+   "ref": "story.CHAPTERS.4.scene.2.2",
+   "who": "darto",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Mobil Pak Budi nyemplung di paritmu, omong-omong. Kepala duluan. Bebek-bebek sedang memeriksanya."
+  },
+  {
+   "en": "I'd like it noted that the ditch moved.",
+   "ref": "story.CHAPTERS.4.scene.3.2",
+   "who": "budi",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Tolong dicatat bahwa paritnya yang pindah."
+  },
+  {
+   "en": "I put Grandpa's tray out for Pak Budi. He looked at the two cups and knew which to drink first.",
+   "ref": "story.CHAPTERS.4.scene.4.2",
+   "who": "me",
+   "mood": "proud",
+   "max": null,
+   "tr": "Aku keluarkan nampan Kakek untuk Pak Budi. Dia melihat dua cangkir itu dan tahu mana yang diminum dulu."
+  },
+  {
+   "en": "Water first. Nobody's poured me water first in a long time. Only kopi, and contracts.",
+   "ref": "story.CHAPTERS.4.scene.5.2",
+   "who": "budi",
+   "mood": "sad",
+   "max": null,
+   "tr": "Air dulu. Sudah lama tidak ada yang menuangkan air dulu untuk saya. Cuma kopi, dan kontrak."
+  },
+  {
+   "en": "Half of Molaö in your mud, and not one of them asked to be thanked. That's the kentongan's only rule.",
+   "ref": "story.CHAPTERS.4.scene.6.2",
+   "who": "faogoli",
+   "mood": "proud",
+   "max": null,
+   "tr": "Separuh Molaö di lumpurmu, dan tak seorang pun minta diberi terima kasih. Itulah satu-satunya aturan kentongan."
+  },
+  {
+   "en": "'Hands for the heavy work. Mine are tired now.' I'd read that page a dozen times. This morning I understood it.",
+   "ref": "story.CHAPTERS.4.scene.7.2",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": "'Tangan untuk kerja berat. Tanganku sudah lelah.' Sudah belasan kali aku baca halaman itu. Pagi ini aku paham."
+  },
+  {
+   "en": "The Ladunö",
+   "ref": "story.CHAPTERS.5.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ladunö"
+  },
+  {
+   "en": "Good people to keep it.",
+   "ref": "story.CHAPTERS.5.page",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Orang baik untuk merawatnya."
+  },
+  {
+   "en": "Win the promises of Kak Yuni, Ita and Pak Halawa, reach level 9, fund 14 stages of village projects, settle Papa's tanda jadi and see Nenek in Gawalo.",
+   "ref": "story.CHAPTERS.5.goal",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dapatkan janji Kak Yuni, Ita, dan Pak Halawa, capai level 9, danai 14 tahap proyek desa, selesaikan tanda jadi Papa, dan temui Nenek di Gawalo."
+  },
+  {
+   "en": "The cord. Every knot in it is something Molaö agreed. Pak Budi, you speak only if one of us hands it to you.",
+   "ref": "story.CHAPTERS.5.scene.0.2",
+   "who": "faogoli",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Tali ini. Setiap simpulnya adalah sesuatu yang disepakati Molaö. Pak Budi, Bapak hanya bicara jika salah satu dari kami menyerahkannya kepada Bapak.",
+   "also": [
+    "story.CHOICES.sit.options.0.after.0.2"
+   ]
+  },
+  {
+   "en": "One question tonight. The company's paper has Molaö's name on it. Do we leave it there, or take it back?",
+   "ref": "story.CHAPTERS.5.scene.1.2",
+   "who": "faogoli",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Satu pertanyaan malam ini. Kertas perusahaan itu memuat nama Molaö. Kita biarkan di sana, atau kita ambil kembali?",
+   "also": [
+    "story.CHOICES.sit.options.0.after.1.2"
+   ]
+  },
+  {
+   "en": "First, mine. Their meeting had a sign-in sheet and a promise: a new roof for the SD. I signed first, so others did.",
+   "ref": "story.CHAPTERS.5.scene.2.2",
+   "who": "faogoli",
+   "mood": "sad",
+   "max": null,
+   "tr": "Pertama, kesalahanku. Rapat mereka punya daftar hadir dan satu janji: atap baru untuk SD. Aku tanda tangan pertama, maka yang lain ikut.",
+   "also": [
+    "story.CHOICES.sit.options.0.after.2.2"
+   ]
+  },
+  {
+   "en": "Now that page is called consent. I wanted that roof, and I signed for all of you, alone. Even the tide asks the moon first.",
+   "ref": "story.CHAPTERS.5.scene.3.2",
+   "who": "faogoli",
+   "mood": "sad",
+   "max": null,
+   "tr": "Kini halaman itu disebut persetujuan. Aku menginginkan atap itu, dan aku menandatangani untuk kalian semua, seorang diri. Bahkan pasang laut pun bertanya dulu kepada bulan.",
+   "also": [
+    "story.CHOICES.sit.options.0.after.3.2"
+   ]
+  },
+  {
+   "en": "We don't untie a knot. If we were wrong, we tie a better one after it. Ama Dodo, your hand is open.",
+   "ref": "story.CHAPTERS.5.scene.4.2",
+   "who": "faogoli",
+   "mood": "determined",
+   "max": null,
+   "tr": "Kita tidak membuka simpul. Jika kita keliru, kita ikat simpul yang lebih baik sesudahnya. Ama Dodo, tanganmu terbuka.",
+   "also": [
+    "story.CHOICES.sit.options.0.after.4.2"
+   ]
+  },
+  {
+   "en": "My father taught me the swell on that beach. The turtles came before any of us. A pool on it? Over my boat.",
+   "ref": "story.CHAPTERS.5.scene.5.2",
+   "who": "dodo",
+   "mood": "determined",
+   "max": null,
+   "tr": "Ayahku mengajariku ombak di pantai itu. Penyu datang sebelum kita semua. Kolam renang di situ? Langkahi dulu perahuku.",
+   "also": [
+    "story.CHOICES.sit.options.0.after.5.2"
+   ]
+  },
+  {
+   "en": "Sowaya promised the river we'd never build in its road. The turtles have a road too. It's that beach.",
+   "ref": "story.CHAPTERS.5.scene.6.2",
+   "who": "sari",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Sowaya berjanji pada sungai bahwa kita tak akan membangun di jalannya. Penyu juga punya jalan. Pantai itulah jalannya.",
+   "also": [
+    "story.CHOICES.sit.options.0.after.6.2"
+   ]
+  },
+  {
+   "en": "And work? My Mawar is a midwife in Pekanbaru. Her husband would come home if there were jobs. Tell me why jobs are wrong.",
+   "ref": "story.CHAPTERS.5.scene.7.2",
+   "who": "mawar",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Lalu pekerjaan? Mawar-ku bidan di Pekanbaru. Suaminya mau pulang kalau ada lapangan kerja. Coba jelaskan, apa salahnya lapangan kerja.",
+   "also": [
+    "story.CHOICES.sit.options.0.after.7.2"
+   ]
+  },
+  {
+   "en": "Pak Wiryo buys heirs. This farm has keepers now: Yuni, Ita and me. Let him try buying those.",
+   "ref": "story.CHAPTERS.5.scene.8.2",
+   "who": "halawa",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Pak Wiryo membeli ahli waris. Kebun ini sekarang punya penjaga: Yuni, Ita, dan saya. Silakan dia coba beli kami.",
+   "also": [
+    "story.CHOICES.sit.options.0.after.8.2"
+   ]
+  },
+  {
+   "en": "Ina Ahmad asks for the cord. I lived in Molaö forty-five years. I give it to my grandchild. That makes them Molaö enough.",
+   "ref": "story.CHAPTERS.5.scene.9.2",
+   "who": "aminah",
+   "mood": "proud",
+   "max": null,
+   "tr": "Ina Ahmad meminta tali. Empat puluh lima tahun aku tinggal di Molaö. Kuberikan kepada cucuku. Itu membuatnya cukup Molaö.",
+   "also": [
+    "story.CHOICES.sit.options.0.after.9.2"
+   ]
+  },
+  {
+   "en": "Everyone's looking at me. Pak Budi is at the back, with no cord and very clean shoes.",
+   "ref": "story.CHAPTERS.5.scene.10.2",
+   "who": "me",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Semua orang menatapku. Pak Budi di belakang, tanpa tali dan dengan sepatu yang sangat bersih.",
+   "also": [
+    "story.CHOICES.sit.options.0.after.10.2"
+   ]
+  },
+  {
+   "en": "Whoever holds the cord may speak, or pass it. Ama Ahmad's grandchild, speak kindly.",
+   "ref": "story.CHAPTERS.5.scene.11.2",
+   "who": "faogoli",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Siapa yang memegang tali boleh bicara, atau meneruskannya. Cucu Ama Ahmad, bicaralah dengan baik.",
+   "also": [
+    "story.CHOICES.ladunoe.prompt.2"
+   ]
+  },
+  {
+   "en": "Nobody passed me the cord. That's an answer too, and a fair one.",
+   "ref": "story.CHAPTERS.5.scene.12.2",
+   "who": "budi",
+   "mood": "sad",
+   "max": null,
+   "tr": "Tidak ada yang menyerahkan tali kepada saya. Itu juga jawaban, dan jawaban yang adil.",
+   "also": [
+    "story.CHOICES.ladunoe.options.0.after.0.2"
+   ]
+  },
+  {
+   "en": "No village consent, no permit. No permit, my board sells. I'll offer the desa the beach for what we paid.",
+   "ref": "story.CHAPTERS.5.scene.13.2",
+   "who": "budi",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Tanpa persetujuan desa, tidak ada izin. Tanpa izin, direksi saya menjual. Saya akan tawarkan pantai itu ke desa seharga yang kami bayar.",
+   "also": [
+    "story.CHOICES.ladunoe.options.0.after.1.2"
+   ]
+  },
+  {
+   "en": "And then I'm going home to Klaten, to my mother's sawah. It's been twenty years.",
+   "ref": "story.CHAPTERS.5.scene.14.2",
+   "who": "budi",
+   "mood": "sad",
+   "max": null,
+   "tr": "Lalu saya pulang ke Klaten, ke sawah ibu saya. Sudah dua puluh tahun.",
+   "also": [
+    "story.CHOICES.ladunoe.options.0.after.2.2"
+   ]
+  },
+  {
+   "en": "Then my Mawar stays in Pekanbaru another year. I'll sing at your feast, cucu. Not this month.",
+   "ref": "story.CHAPTERS.5.scene.15.2",
+   "who": "mawar",
+   "mood": "sad",
+   "max": null,
+   "tr": "Kalau begitu Mawar-ku tinggal di Pekanbaru setahun lagi. Aku akan menyanyi di pestamu, cucu. Tapi bukan bulan ini.",
+   "also": [
+    "story.CHOICES.ladunoe.options.0.after.3.2"
+   ]
+  },
+  {
+   "en": "The cord goes round and no hand is open. I tie the knot: Molaö takes back its name, and the beach stays empty.",
+   "ref": "story.CHAPTERS.5.scene.16.2",
+   "who": "faogoli",
+   "mood": "proud",
+   "max": null,
+   "tr": "Tali sudah berkeliling dan tak ada tangan yang terbuka. Aku ikat simpulnya: Molaö mengambil kembali namanya, dan pantai itu tetap kosong.",
+   "also": [
+    "story.CHOICES.ladunoe.options.0.after.4.2"
+   ]
+  },
+  {
+   "en": "Let's be honest, then. Take your name back. No resort. Give me six rooms behind the terminal, owned and cooked by Molaö.",
+   "ref": "story.CHAPTERS.5.scene.17.2",
+   "who": "budi",
+   "mood": "determined",
+   "max": null,
+   "tr": "Kalau begitu mari jujur. Ambil kembali nama kalian. Tidak ada resor. Beri saya enam kamar di belakang terminal, dimiliki dan dimasak oleh Molaö.",
+   "also": [
+    "story.CHOICES.ladunoe.options.1.after.0.2"
+   ]
+  },
+  {
+   "en": "My last signature for the company: the strip goes to the desa at cost, paid off by the rooms. Teguh will scream. Then I resign.",
+   "ref": "story.CHAPTERS.5.scene.18.2",
+   "who": "budi",
+   "mood": "determined",
+   "max": null,
+   "tr": "Tanda tangan terakhir saya untuk perusahaan: lahan itu dijual ke desa seharga modal, dicicil dari kamar-kamar itu. Teguh pasti menjerit. Lalu saya mengundurkan diri.",
+   "also": [
+    "story.CHOICES.ladunoe.options.1.after.1.2"
+   ]
+  },
+  {
+   "en": "I'll stay a season, if you'll have me. My mother asked when I'm coming home. I said after the season. Twenty years I've said that.",
+   "ref": "story.CHAPTERS.5.scene.19.2",
+   "who": "budi",
+   "mood": "sad",
+   "max": null,
+   "tr": "Saya akan tinggal satu musim, kalau kalian mau menerima saya. Ibu saya tanya kapan saya pulang. Saya bilang sehabis musim ini. Dua puluh tahun saya bilang begitu.",
+   "also": [
+    "story.CHOICES.ladunoe.options.1.after.2.2"
+   ]
+  },
+  {
+   "en": "Six rooms need someone to run them. I know a midwife's husband in Pekanbaru.",
+   "ref": "story.CHAPTERS.5.scene.20.2",
+   "who": "mawar",
+   "mood": "happy",
+   "max": null,
+   "tr": "Enam kamar butuh orang untuk mengurusnya. Aku kenal suami seorang bidan di Pekanbaru.",
+   "also": [
+    "story.CHOICES.ladunoe.options.1.after.3.2"
+   ]
+  },
+  {
+   "en": "Six rooms means twelve torches on my beach every night. You explain that to the turtles, Pak Budi.",
+   "ref": "story.CHAPTERS.5.scene.21.2",
+   "who": "dodo",
+   "mood": "determined",
+   "max": null,
+   "tr": "Enam kamar berarti dua belas senter di pantaiku setiap malam. Bapak yang jelaskan itu ke penyu, Pak Budi.",
+   "also": [
+    "story.CHOICES.ladunoe.options.1.after.4.2"
+   ]
+  },
+  {
+   "en": "The cord goes round and no hand is open. I tie the knot: six rooms on village land, and the beach stays dark at night.",
+   "ref": "story.CHAPTERS.5.scene.22.2",
+   "who": "faogoli",
+   "mood": "proud",
+   "max": null,
+   "tr": "Tali sudah berkeliling dan tak ada tangan yang terbuka. Aku ikat simpulnya: enam kamar di tanah desa, dan pantai itu tetap gelap di malam hari.",
+   "also": [
+    "story.CHOICES.ladunoe.options.1.after.5.2"
+   ]
+  },
+  {
+   "en": "The kepala desa does the forms tomorrow. He'll grumble. Forms are only a knot with more paper.",
+   "ref": "story.CHAPTERS.5.scene.23.2",
+   "who": "faogoli",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Kepala desa mengurus formulirnya besok. Ia akan menggerutu. Formulir hanyalah simpul dengan kertas lebih banyak.",
+   "also": [
+    "story.CHOICES.ladunoe.close.0.2"
+   ]
+  },
+  {
+   "en": "One page left in his notebook: 'Go home, come back often.'",
+   "ref": "story.CHAPTERS.5.scene.24.2",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Satu halaman tersisa di buku catatannya: 'Pulanglah, sering-seringlah kembali.'",
+   "also": [
+    "story.CHOICES.ladunoe.close.1.2"
+   ]
+  },
+  {
+   "en": "The Road",
+   "ref": "story.CHAPTERS.6.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Jalan"
+  },
+  {
+   "en": "Go home, come back often.",
+   "ref": "story.CHAPTERS.6.page",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pulanglah, sering-seringlah kembali."
+  },
+  {
+   "en": "Make every area run itself, buy the car, tar the south road to Gawalo (18 stages of village projects), get Papa's pouch home, then drive to Toyawa.",
+   "ref": "story.CHAPTERS.6.goal",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Buat setiap area jalan sendiri, beli mobil, aspal jalan selatan ke Gawalo (18 tahap proyek desa), bawa pulang kantong Papa, lalu berkendara ke Toyawa."
+  },
+  {
+   "en": "Dawn. The vents opened by themselves. I put my hand on the PLC cabinet. It was warm, like a shoulder.",
+   "ref": "story.CHAPTERS.6.scene.0.2",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Subuh. Ventilasi terbuka sendiri. Kuletakkan tanganku di lemari PLC. Hangat, seperti bahu."
+  },
+  {
+   "en": "On the GH-1 door, in a dozen hands of paint: everyone who carried Papa's debt with me.",
+   "ref": "story.CHAPTERS.6.scene.1.2",
+   "who": "me",
+   "mood": "proud",
+   "max": null,
+   "tr": "Di pintu GH-1, dalam belasan tulisan tangan berwarna cat: semua orang yang ikut memikul utang Papa bersamaku."
+  },
+  {
+   "en": "Paid straight-backed, like him. Go on, child. The road won't drive itself. Yet.",
+   "ref": "story.CHAPTERS.6.scene.2.2",
+   "who": "faogoli",
+   "mood": "proud",
+   "max": null,
+   "tr": "Dibayar dengan punggung tegak, seperti dia. Pergilah, nak. Jalan itu tidak akan menyetir sendiri. Belum."
+  },
+  {
+   "en": "At his grave I swept the leaves and poured water on the earth, like Nenek showed me. 'Assalamualaikum, Grandpa. This time I know the words.'",
+   "ref": "story.CHAPTERS.6.scene.3.2",
+   "who": "me",
+   "mood": "sad",
+   "max": null,
+   "tr": "Di makamnya aku menyapu daun dan menyiramkan air ke tanah, seperti yang diajarkan Nenek. 'Assalamualaikum, Kakek. Kali ini aku tahu kata-katanya.'"
+  },
+  {
+   "en": "Anything so much as blinks, I'll send you a photo. With a diagnosis.",
+   "ref": "story.CHAPTERS.6.scene.4.2",
+   "who": "yuni",
+   "mood": "happy",
+   "max": null,
+   "tr": "Ada yang berkedip sedikit saja, aku kirim fotonya. Lengkap dengan diagnosis."
+  },
+  {
+   "en": "You said it at the Löwatö. Who reminds you? Me. Every Monday, with photos.",
+   "ref": "story.CHAPTERS.6.scene.5.2",
+   "who": "yuni",
+   "mood": "proud",
+   "max": null,
+   "tr": "Kamu sendiri yang bilang di Löwatö. Siapa yang mengingatkanmu? Aku. Tiap Senin, pakai foto."
+  },
+  {
+   "en": "The animals are fine. The calf says come back with snacks.",
+   "ref": "story.CHAPTERS.6.scene.6.2",
+   "who": "ita",
+   "mood": "happy",
+   "max": null,
+   "tr": "Hewan-hewan baik-baik saja. Kata si anak sapi, pulang bawa camilan."
+  },
+  {
+   "en": "Go on. Thirty years I kept Si Biru on time. This farm will be on time too.",
+   "ref": "story.CHAPTERS.6.scene.7.2",
+   "who": "halawa",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Pergilah. Tiga puluh tahun saya bikin Si Biru tepat waktu. Kebun ini juga bakal tepat waktu."
+  },
+  {
+   "en": "Borrowed boots, Ama Dodo's goat, and no board to tell. Oh wait. I don't have one.",
+   "ref": "story.CHAPTERS.6.scene.8.2",
+   "who": "budi",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Sepatu bot pinjaman, kambing Ama Dodo, dan tidak ada direksi yang perlu dilapori. Oh, tunggu. Saya memang tidak punya."
+  },
+  {
+   "en": "At Simpang Mangga, a postcard from Klaten: Pak Budi knee-deep in his mother's sawah. 'Mud. Finally.'",
+   "ref": "story.CHAPTERS.6.scene.9.2",
+   "who": "me",
+   "mood": "happy",
+   "max": null,
+   "tr": "Di Simpang Mangga, kartu pos dari Klaten: Pak Budi berdiri selutut di sawah ibunya. 'Lumpur. Akhirnya.'"
+  },
+  {
+   "en": "The road south, round Pak Gubernur, past Oyalu, to Gawalo. Nenek was at her gate with a cake tin and a little pandan pouch.",
+   "ref": "story.CHAPTERS.6.scene.10.2",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Jalan ke selatan, memutari Pak Gubernur, melewati Oyalu, sampai Gawalo. Nenek menunggu di pagarnya dengan kaleng kue dan kantong pandan kecil."
+  },
+  {
+   "en": "Your Kawöla. Soil from his first greenhouse bed, a seed from his mango. Keep it until you come home. Then plant it.",
+   "ref": "story.CHAPTERS.6.scene.11.2",
+   "who": "aminah",
+   "mood": "proud",
+   "max": null,
+   "tr": "Kawöla-mu. Tanah dari bedengan rumah kaca pertamanya, sebutir biji dari mangganya. Simpan sampai kamu pulang. Lalu tanamlah."
+  },
+  {
+   "en": "In my bag, Papa's pouch from the desk. I'd meant to put it in his hand in Jakarta.",
+   "ref": "story.CHAPTERS.6.scene.12.2",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Di tasku, kantong Papa dari laci meja. Tadinya mau kuserahkan ke tangannya di Jakarta."
+  },
+  {
+   "en": "At Toyawa, Papa came down the steps of the plane I was about to board. First time home since 1993.",
+   "ref": "story.CHAPTERS.6.scene.13.2",
+   "who": "me",
+   "mood": "shocked",
+   "max": null,
+   "tr": "Di Toyawa, Papa turun dari tangga pesawat yang hendak kunaiki. Pertama kali pulang sejak 1993."
+  },
+  {
+   "en": "Half of Molaö paid my debt. I came to thank them. I don't know the road from the airport any more.",
+   "ref": "story.CHAPTERS.6.scene.14.2",
+   "who": "ahmad",
+   "mood": "crying",
+   "max": null,
+   "tr": "Separuh Molaö membayar utangku. Aku datang untuk berterima kasih. Aku sudah tidak tahu jalan dari bandara."
+  },
+  {
+   "en": "I put his pouch in his hand and let my flight go. I missed this family by one night once. Not again.",
+   "ref": "story.CHAPTERS.6.scene.15.2",
+   "who": "me",
+   "mood": "happy",
+   "max": null,
+   "tr": "Kuletakkan kantongnya di tangannya dan kubiarkan pesawatku pergi. Dulu aku pernah terlambat satu malam untuk keluarga ini. Tidak lagi."
+  },
+  {
+   "en": "In the car, Papa and I finally played his voice note. 'Assalamualaikum, cucu. Tomatoes are four thousand a kilo, can you believe it.'",
+   "ref": "story.CHAPTERS.6.scene.16.2",
+   "who": "me",
+   "mood": "crying",
+   "max": null,
+   "tr": "Di mobil, Papa dan aku akhirnya memutar pesan suaranya. 'Assalamualaikum, cucu. Tomat empat ribu sekilo, bisa kamu percaya?'"
+  },
+  {
+   "en": "Papa, on video at the gate, squinting at the screen like it owed him money.",
+   "ref": "story.CHAPTERS.6.scene.17.2",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Papa, lewat video di gerbang, menyipitkan mata ke layar seolah layar itu berutang padanya."
+  },
+  {
+   "en": "You paid it alone, nak. I'm coming home at Lebaran, on my own feet. Keep my pouch till I come for it.",
+   "ref": "story.CHAPTERS.6.scene.18.2",
+   "who": "ahmad",
+   "mood": "happy",
+   "max": null,
+   "tr": "Kamu membayarnya sendiri, nak. Papa pulang waktu Lebaran, dengan kaki Papa sendiri. Simpan kantong Papa sampai Papa datang mengambilnya."
+  },
+  {
+   "en": "At the gate I finally played his voice note. 'Assalamualaikum, cucu. Tomatoes are four thousand a kilo, can you believe it.'",
+   "ref": "story.CHAPTERS.6.scene.19.2",
+   "who": "me",
+   "mood": "crying",
+   "max": null,
+   "tr": "Di gerbang akhirnya kuputar pesan suaranya. 'Assalamualaikum, cucu. Tomat empat ribu sekilo, bisa kamu percaya?'"
+  },
+  {
+   "en": "'The farm's nearly finished. When you come, you won't have to lift anything. Just come and rest. That's all.'",
+   "ref": "story.CHAPTERS.6.scene.20.2",
+   "who": "me",
+   "mood": "sad",
+   "max": null,
+   "tr": "'Kebunnya hampir selesai. Kalau kamu datang, kamu tidak perlu mengangkat apa-apa. Datang saja dan istirahat. Itu saja.'"
+  },
+  {
+   "en": "On the plane, over the coast, I opened the notebook to the blank page after his last one, and wrote the first line: 'Come back often.'",
+   "ref": "story.CHAPTERS.6.scene.21.2",
+   "who": "me",
+   "mood": "determined",
+   "max": null,
+   "tr": "Di pesawat, di atas pesisir, aku membuka buku catatan di halaman kosong setelah halaman terakhirnya, dan menulis baris pertama: 'Sering-seringlah kembali.'"
+  },
+  {
+   "en": "GH-1 runs on. Halawa writes every Monday, Nenek naps on the step, and every holiday I come home.",
+   "ref": "story.CHAPTERS.6.scene.22.2",
+   "who": "me",
+   "mood": "happy",
+   "max": null,
+   "tr": "GH-1 terus berjalan. Halawa menulis tiap Senin, Nenek tidur siang di anak tangga, dan tiap liburan aku pulang."
+  },
+  {
+   "en": "And pay the farm's share of the turtle beach, which the desa is buying back.",
+   "ref": "story.CHAPTERS.6.goal_if.ladu_beach",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dan bayar bagian kebun untuk pantai penyu, yang sedang dibeli kembali oleh desa."
+  },
+  {
+   "en": "And pay the farm's share of the guesthouse kitchen and the red turtle torches.",
+   "ref": "story.CHAPTERS.6.goal_if.ladu_budi",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dan bayar bagian kebun untuk dapur rumah singgah dan senter merah untuk penyu."
+  },
+  {
+   "en": "And answer the three favours the door is asking.",
+   "ref": "story.CHAPTERS.6.goal_if.deposit_village",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dan penuhi tiga permintaan dari pintu itu."
+  },
+  {
+   "en": "Fourteen months since Grandpa died. Papa and I landed the morning after they buried him. Now I'm back alone, to sell his farm.",
+   "ref": "story.INTRO.0.2",
+   "who": "me",
+   "mood": "sad",
+   "max": null,
+   "tr": "Empat belas bulan sejak Kakek meninggal. Papa dan aku mendarat pagi setelah beliau dimakamkan. Sekarang aku kembali sendirian, untuk menjual kebunnya."
+  },
+  {
+   "en": "Papa's surat kuasa is in my bag. Pak Budi's notary is in Gawalo on Thursday. Sign, fly home, done.",
+   "ref": "story.INTRO.1.2",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Di tasku ada surat kuasa Papa. Notaris Pak Budi ada di Gawalo hari Kamis. Tanda tangan, terbang pulang, beres."
+  },
+  {
+   "en": "The house is swept. Someone's been watering. A note from Bu Sari on the door: 'Kangkung picked. Eggs in the tin.'",
+   "ref": "story.INTRO.2.2",
+   "who": "me",
+   "mood": "shocked",
+   "max": null,
+   "tr": "Rumahnya sudah disapu. Ada yang rajin menyiram. Catatan dari Bu Sari di pintu: 'Kangkung sudah dipetik. Telur di kaleng.'"
+  },
+  {
+   "en": "Behind the rice tin, a notebook: 'GH-1.' Wiring drawings, seed prices since 1998, mango stains. The pencil gets smaller every year.",
+   "ref": "story.INTRO.3.2",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Di balik kaleng beras, sebuah buku catatan: 'GH-1.' Gambar kabel, harga bibit sejak 1998, noda mangga. Pensilnya makin pendek tiap tahun."
+  },
+  {
+   "en": "Underlined inside the cover: 'A farm that runs itself, kept by good people, so the family can come home to rest, not to work.'",
+   "ref": "story.INTRO.4.2",
+   "who": "me",
+   "mood": "sad",
+   "max": null,
+   "tr": "Digarisbawahi di balik sampul: 'Kebun yang jalan sendiri, dirawat orang-orang baik, supaya keluarga bisa pulang untuk istirahat, bukan untuk kerja.'"
+  },
+  {
+   "en": "And on my phone, his last voice note. Fifty-two seconds. I've never played it.",
+   "ref": "story.INTRO.5.2",
+   "who": "me",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Dan di ponselku, pesan suara terakhirnya. Lima puluh dua detik. Belum pernah kuputar."
+  },
+  {
+   "en": "Thursday can wait a week. The first page just says: start small.",
+   "ref": "story.INTRO.6.2",
+   "who": "me",
+   "mood": "determined",
+   "max": null,
+   "tr": "Kamis bisa menunggu seminggu. Halaman pertama cuma bilang: mulai dari yang kecil."
+  },
+  {
+   "en": "Tidying the farmhouse today, I found Grandpa's notebook behind the rice tin. 'GH-1': every drawing, every crop note.",
+   "ref": "story.INTRO_OLD.0.2",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Waktu beres-beres rumah kebun hari ini, aku menemukan buku catatan Kakek di balik kaleng beras. 'GH-1': setiap gambar, setiap catatan tanaman."
+  },
+  {
+   "en": "The last page: 'A farm that runs itself, kept by good people, so the family can come home to rest, not to work.'",
+   "ref": "story.INTRO_OLD.1.2",
+   "who": "me",
+   "mood": "shocked",
+   "max": null,
+   "tr": "Halaman terakhir: 'Kebun yang jalan sendiri, dirawat orang-orang baik, supaya keluarga bisa pulang untuk istirahat, bukan untuk kerja.'"
+  },
+  {
+   "en": "I came to sell this place, and I stayed. Now I know what for: finish his farm, find good people to keep it, then head home to Jakarta.",
+   "ref": "story.INTRO_OLD.2.2",
+   "who": "me",
+   "mood": "determined",
+   "max": null,
+   "tr": "Aku datang untuk menjual tempat ini, dan aku malah tinggal. Sekarang aku tahu untuk apa: selesaikan kebunnya, cari orang baik untuk merawatnya, lalu pulang ke Jakarta."
+  },
+  {
+   "en": "Every page is a step. I'll keep my place in the Story book, in the menu.",
+   "ref": "story.INTRO_OLD.3.2",
+   "who": "me",
+   "mood": "happy",
+   "max": null,
+   "tr": "Setiap halaman adalah satu langkah. Halamanku kusimpan di Buku cerita, di menu."
+  },
+  {
+   "en": "Your place in the notebook is kept in the Story book (menu).",
+   "ref": "story.INTRO_TOAST",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Halamanmu di buku catatan tersimpan di Buku cerita (menu)."
+  },
+  {
+   "en": "GH-1 runs on.",
+   "ref": "story.CARD.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "GH-1 terus berjalan."
+  },
+  {
+   "en": "Names on the door: {door_names}",
+   "ref": "story.CARD.1.1",
+   "who": "deposit_village",
+   "mood": null,
+   "max": null,
+   "tr": "Nama-nama di pintu: {door_names}"
+  },
+  {
+   "en": "Paid in full, straight-backed.",
+   "ref": "story.CARD.2.1",
+   "who": "deposit_self",
+   "mood": null,
+   "max": null,
+   "tr": "Lunas, dengan punggung tegak."
+  },
+  {
+   "en": "The turtle beach stays dark.",
+   "ref": "story.CARD.3.1",
+   "who": "ladu_beach",
+   "mood": null,
+   "max": null,
+   "tr": "Pantai penyu tetap gelap."
+  },
+  {
+   "en": "Six rooms, run by Molaö.",
+   "ref": "story.CARD.4.1",
+   "who": "ladu_budi",
+   "mood": null,
+   "max": null,
+   "tr": "Enam kamar, dikelola Molaö."
+  },
+  {
+   "en": "A stone carried.",
+   "ref": "story.CARD.5.1",
+   "who": "stone_carried",
+   "mood": null,
+   "max": null,
+   "tr": "Sebuah batu telah dipikul."
+  },
+  {
+   "en": "Grandpa's notebook",
+   "ref": "story.KEEPSAKES.notebook.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Buku catatan Kakek",
+   "also": [
+    "progress.ACHIEVEMENTS.46.1"
+   ]
+  },
+  {
+   "en": "GH-1, in pencil: every drawing, every crop note, and the last page.",
+   "ref": "story.KEEPSAKES.notebook.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "GH-1, dalam pensil: setiap gambar, setiap catatan tanaman, dan halaman terakhir."
+  },
+  {
+   "en": "Bu Sari's seed tin",
+   "ref": "story.KEEPSAKES.sari_tin.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kaleng bibit Bu Sari"
+  },
+  {
+   "en": "The mouse-proof tin you bought for her husband's red rice.",
+   "ref": "story.KEEPSAKES.sari_tin.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kaleng antitikus yang kamu belikan untuk beras merah suaminya."
+  },
+  {
+   "en": "Heirloom red rice",
+   "ref": "story.KEEPSAKES.red_rice.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Beras merah pusaka"
+  },
+  {
+   "en": "Half of Bu Sari's red rice seed, kept safe until there's a bed for it.",
+   "ref": "story.KEEPSAKES.red_rice.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Separuh bibit beras merah Bu Sari, disimpan baik-baik sampai ada bedengan untuknya."
+  },
+  {
+   "en": "The first honey",
+   "ref": "story.KEEPSAKES.honey_jar.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Madu pertama",
+   "also": [
+    "story.CHAINS.darto.2.title"
+   ]
+  },
+  {
+   "en": "The first jar from Pak Darto's hives, as Grandpa had every year.",
+   "ref": "story.KEEPSAKES.honey_jar.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Toples pertama dari sarang lebah Pak Darto, seperti yang Kakek terima tiap tahun."
+  },
+  {
+   "en": "Grandpa's spare PLC",
+   "ref": "story.KEEPSAKES.spare_plc.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "PLC cadangan Kakek",
+   "also": [
+    "story.CHAINS.yuni.1.title"
+   ]
+  },
+  {
+   "en": "Found in a rice sack under the bed. It runs GH-2 now.",
+   "ref": "story.KEEPSAKES.spare_plc.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ditemukan di karung beras di bawah ranjang. Sekarang menjalankan GH-2."
+  },
+  {
+   "en": "Kak Yuni's promise",
+   "ref": "story.KEEPSAKES.promise_yuni.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Janji Kak Yuni"
+  },
+  {
+   "en": "She will keep the farm's machines running when you go home.",
+   "ref": "story.KEEPSAKES.promise_yuni.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dia akan menjaga mesin-mesin kebun tetap jalan saat kamu pulang."
+  },
+  {
+   "en": "Grandpa at the Löwatö",
+   "ref": "story.KEEPSAKES.photo.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kakek di Löwatö"
+  },
+  {
+   "en": "Alidar at the Löwatö, stone on his shoulder, 1971.",
+   "ref": "story.KEEPSAKES.photo.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Alidar di Löwatö, batu di pundaknya, 1971."
+  },
+  {
+   "en": "The farm's knot",
+   "ref": "story.KEEPSAKES.blessing.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Simpul untuk kebun",
+   "also": [
+    "story.CHAINS.faogoli.2.title"
+   ]
+  },
+  {
+   "en": "Molaö has tied a knot in the village cord for the Mendrofa farm.",
+   "ref": "story.KEEPSAKES.blessing.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Molaö telah mengikat simpul di tali desa untuk kebun Mendrofa."
+  },
+  {
+   "en": "The Yasokhi family photo",
+   "ref": "story.KEEPSAKES.yasokhi_photo.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Foto keluarga Yasokhi"
+  },
+  {
+   "en": "Ferry, Rozi, Lina, Ama and Ina Yasokhi, and you.",
+   "ref": "story.KEEPSAKES.yasokhi_photo.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ferry, Rozi, Lina, Ama dan Ina Yasokhi, dan kamu."
+  },
+  {
+   "en": "Ama Dodo's empang plan",
+   "ref": "story.KEEPSAKES.empang_plan.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Rencana empang Ama Dodo"
+  },
+  {
+   "en": "Make the pond bigger, add a jetty, and let people pay to fish.",
+   "ref": "story.KEEPSAKES.empang_plan.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Perbesar kolamnya, tambah dermaga, dan biarkan orang bayar untuk memancing."
+  },
+  {
+   "en": "Ita's promise",
+   "ref": "story.KEEPSAKES.promise_ita.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Janji Ita"
+  },
+  {
+   "en": "She will look after your animals, holidays now and every day once she qualifies.",
+   "ref": "story.KEEPSAKES.promise_ita.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dia akan merawat hewan-hewanmu, sekarang tiap liburan, dan tiap hari begitu dia lulus."
+  },
+  {
+   "en": "Partner at Toko Hendra",
+   "ref": "story.KEEPSAKES.seed_counter.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mitra di Toko Hendra"
+  },
+  {
+   "en": "Koh Hendra's seed counter, rare seeds from the city, at cost price.",
+   "ref": "story.KEEPSAKES.seed_counter.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Konter bibit Koh Hendra: bibit langka dari kota, harga modal."
+  },
+  {
+   "en": "Ina Mawar's tip",
+   "ref": "story.KEEPSAKES.seed_tip.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bocoran Ina Mawar"
+  },
+  {
+   "en": "An old seed store in Gawalo keeps island seeds from the 1980s.",
+   "ref": "story.KEEPSAKES.seed_tip.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sebuah toko bibit tua di Gawalo menyimpan bibit pulau dari tahun 1980-an."
+  },
+  {
+   "en": "Pak Jeremi's last record",
+   "ref": "story.KEEPSAKES.jeremi_record.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Piringan hitam terakhir Pak Jeremi"
+  },
+  {
+   "en": "The last record his radio station played.",
+   "ref": "story.KEEPSAKES.jeremi_record.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Piringan terakhir yang diputar stasiun radionya."
+  },
+  {
+   "en": "Pak Halawa's promise",
+   "ref": "story.KEEPSAKES.promise_halawa.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Janji Pak Halawa"
+  },
+  {
+   "en": "He will manage the farm when you go home.",
+   "ref": "story.KEEPSAKES.promise_halawa.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dia akan mengelola kebun saat kamu pulang."
+  },
+  {
+   "en": "Riding lessons",
+   "ref": "story.KEEPSAKES.ride.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Les naik motor"
+  },
+  {
+   "en": "Pak Halawa taught you to ride a motorbike.",
+   "ref": "story.KEEPSAKES.ride.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pak Halawa mengajarimu naik sepeda motor."
+  },
+  {
+   "en": "Grandma's cake tin",
+   "ref": "story.KEEPSAKES.cake_tin.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kaleng kue Nenek"
+  },
+  {
+   "en": "It goes back to Gawalo full of mangoes.",
+   "ref": "story.KEEPSAKES.cake_tin.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kembali ke Gawalo penuh mangga."
+  },
+  {
+   "en": "The nikah book",
+   "ref": "story.KEEPSAKES.nikah_page.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Buku nikah",
+   "also": [
+    "story.CHAINS.zalukhu.0.title"
+   ]
+  },
+  {
+   "en": "Alidar and Aminah, their nikah at Masjid Talewu, June 1974.",
+   "ref": "story.KEEPSAKES.nikah_page.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Alidar dan Aminah, nikah di Masjid Talewu, Juni 1974."
+  },
+  {
+   "en": "The children's drawings",
+   "ref": "story.KEEPSAKES.drawings.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Gambar anak-anak"
+  },
+  {
+   "en": "Twenty drawings of your farm, every PLC cabinet smiling.",
+   "ref": "story.KEEPSAKES.drawings.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dua puluh gambar kebunmu, semua lemari PLC-nya tersenyum."
+  },
+  {
+   "en": "Pak Budi's six rooms",
+   "ref": "story.KEEPSAKES.budi_partner.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Enam kamar Pak Budi"
+  },
+  {
+   "en": "A key to the guesthouse behind Terminal Molaö. The tag says: 'Partners don't need boards.'",
+   "ref": "story.KEEPSAKES.budi_partner.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kunci rumah singgah di belakang Terminal Molaö. Gantungannya bertulisan: 'Mitra tidak butuh direksi.'"
+  },
+  {
+   "en": "A jambu from his tree",
+   "ref": "story.KEEPSAKES.grave_jambu.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Jambu dari pohonnya"
+  },
+  {
+   "en": "A jambu from the tree over his grave. He'd have said it was an answer. Or a jambu.",
+   "ref": "story.KEEPSAKES.grave_jambu.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Jambu dari pohon di atas makamnya. Kakek pasti bilang itu jawaban. Atau jambu."
+  },
+  {
+   "en": "Pak Budi's site map",
+   "ref": "story.KEEPSAKES.santoso_map.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Peta lokasi Pak Budi"
+  },
+  {
+   "en": "The hill, the turtle beach, and your farm in grey in the middle.",
+   "ref": "story.KEEPSAKES.santoso_map.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bukit, pantai penyu, dan kebunmu, abu-abu, di tengah."
+  },
+  {
+   "en": "Alidar's Sowuli row",
+   "ref": "story.KEEPSAKES.sowuli_row.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Deretan Sowuli Alidar"
+  },
+  {
+   "en": "His row by the river path: mango, durian, coconut, jambu. Anyone passing may eat the fruit. He's still feeding people.",
+   "ref": "story.KEEPSAKES.sowuli_row.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Deretannya di jalan tepi sungai: mangga, durian, kelapa, jambu. Siapa pun yang lewat boleh makan buahnya. Dia masih memberi makan orang."
+  },
+  {
+   "en": "Grandpa's guest tray",
+   "ref": "story.KEEPSAKES.folowi_tray.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nampan tamu Kakek"
+  },
+  {
+   "en": "Two cups, and two worn places on the rim where his thumbs always held it.",
+   "ref": "story.KEEPSAKES.folowi_tray.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dua cangkir, dan dua bagian aus di bibir nampan, tempat jempolnya selalu memegang."
+  },
+  {
+   "en": "A hand of Molaö's cord",
+   "ref": "story.KEEPSAKES.cord_knot.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sejengkal tali Molaö"
+  },
+  {
+   "en": "With this year's knot in it. Where the spring line crosses the beach, it runs on village land now.",
+   "ref": "story.KEEPSAKES.cord_knot.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dengan simpul tahun ini. Di tempat jalur mata air melintasi pantai, sekarang ia mengalir di tanah desa."
+  },
+  {
+   "en": "Turtle nights",
+   "ref": "story.KEEPSAKES.turtle_watch.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Malam-malam penyu"
+  },
+  {
+   "en": "Ama Dodo's rules for Pantai Penyu, chalked on a board: no torches, no shouting, no pools.",
+   "ref": "story.KEEPSAKES.turtle_watch.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Aturan Ama Dodo untuk Pantai Penyu, ditulis kapur di papan: dilarang senter, dilarang teriak, dilarang kolam renang."
+  },
+  {
+   "en": "Papa's Kawöla",
+   "ref": "story.KEEPSAKES.ahmad_kawola.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kawöla Papa"
+  },
+  {
+   "en": "His going-away pouch, 1993. Soil from the kitchen garden, one seed from the big mango. Never taken, never planted.",
+   "ref": "story.KEEPSAKES.ahmad_kawola.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kantong perantauannya, 1993. Tanah dari kebun dapur, sebutir biji dari mangga besar. Tak pernah dibawa, tak pernah ditanam."
+  },
+  {
+   "en": "Your Kawöla",
+   "ref": "story.KEEPSAKES.kawola.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kawöla-mu"
+  },
+  {
+   "en": "From Nenek. Soil from GH-1's first bed, a seed from his mango. Keep it until you come home.",
+   "ref": "story.KEEPSAKES.kawola.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dari Nenek. Tanah dari bedengan pertama GH-1, sebutir biji dari mangganya. Simpan sampai kamu pulang."
+  },
+  {
+   "en": "Pak Sarumaha's hoe",
+   "ref": "story.KEEPSAKES.sari_hoe.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Cangkul Pak Sarumaha"
+  },
+  {
+   "en": "The handle is worn to his hand. It nearly fits yours.",
+   "ref": "story.KEEPSAKES.sari_hoe.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Gagangnya aus mengikuti tangannya. Hampir pas di tanganmu."
+  },
+  {
+   "en": "Darto's bee smoker",
+   "ref": "story.KEEPSAKES.bee_smoker.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pengasap lebah Darto"
+  },
+  {
+   "en": "Made in Sabah from a milk-powder tin. He doesn't need to hold on to Sabah any more.",
+   "ref": "story.KEEPSAKES.bee_smoker.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dibuat di Sabah dari kaleng susu bubuk. Dia tidak perlu berpegang pada Sabah lagi."
+  },
+  {
+   "en": "A 2019 invoice",
+   "ref": "story.KEEPSAKES.mango_invoice.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nota tahun 2019"
+  },
+  {
+   "en": "An exercise-book page: 'GH-1 program, typed. Paid: 1 sack mango + 1 for Ina Yuni.' Grandpa wrote PAID IN FULL across it.",
+   "ref": "story.KEEPSAKES.mango_invoice.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Selembar halaman buku tulis: 'Program GH-1, diketik. Dibayar: 1 karung mangga + 1 untuk Ina Yuni.' Kakek menulis LUNAS melintang di atasnya."
+  },
+  {
+   "en": "The kentongan beater",
+   "ref": "story.KEEPSAKES.kentongan_beater.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pemukul kentongan"
+  },
+  {
+   "en": "The beater for Molaö's kentongan at the Balai Desa. Whoever holds it may call the village. He means it.",
+   "ref": "story.KEEPSAKES.kentongan_beater.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pemukul kentongan Molaö di Balai Desa. Siapa yang memegangnya boleh memanggil seluruh desa. Dia serius."
+  },
+  {
+   "en": "Ama Yasokhi's kite string",
+   "ref": "story.KEEPSAKES.kite_string.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Benang layangan Ama Yasokhi"
+  },
+  {
+   "en": "From 1978. The kite is always new; the string holds.",
+   "ref": "story.KEEPSAKES.kite_string.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sejak 1978. Layangannya selalu baru; benangnya tetap kuat."
+  },
+  {
+   "en": "Little Dodo's knot",
+   "ref": "story.KEEPSAKES.dodo_knot.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Simpul Dodo Kecil"
+  },
+  {
+   "en": "A never-slip knot on a cord, the one Pak Usman gave him for his first catch. For a jetty, or for anyone who needs holding.",
+   "ref": "story.KEEPSAKES.dodo_knot.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Simpul antilepas di seutas tali, yang diberikan Pak Usman kepadanya saat tangkapan pertamanya. Untuk dermaga, atau untuk siapa saja yang perlu dipegangi."
+  },
+  {
+   "en": "Ear tag no. 001",
+   "ref": "story.KEEPSAKES.ear_tag.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Anting telinga no. 001"
+  },
+  {
+   "en": "The first tag Ita clipped as a vet student. The calf's name on it is yours.",
+   "ref": "story.KEEPSAKES.ear_tag.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Anting pertama yang dipasang Ita sebagai mahasiswi kedokteran hewan. Nama anak sapi di situ adalah namamu."
+  },
+  {
+   "en": "Akong's sempoa",
+   "ref": "story.KEEPSAKES.abacus.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sempoa Akong"
+  },
+  {
+   "en": "Off the 1958 cart. One bead is a replacement; nobody knows which.",
+   "ref": "story.KEEPSAKES.abacus.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dari gerobak tahun 1958. Satu manik sudah diganti; tak ada yang tahu yang mana."
+  },
+  {
+   "en": "Ina Mawar's answer",
+   "ref": "story.KEEPSAKES.mawar_reply.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Jawaban Ina Mawar"
+  },
+  {
+   "en": "Sealed, addressed in your hand: 'Filemon. Ask me out loud.'",
+   "ref": "story.KEEPSAKES.mawar_reply.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tersegel, dialamatkan dengan tulisan tanganmu: 'Filemon. Tanya aku langsung.'"
+  },
+  {
+   "en": "Ina Mawar's red scarf",
+   "ref": "story.KEEPSAKES.red_scarf.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Selendang merah Ina Mawar"
+  },
+  {
+   "en": "So she can always find you in a crowd.",
+   "ref": "story.KEEPSAKES.red_scarf.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Supaya dia selalu bisa menemukanmu di keramaian."
+  },
+  {
+   "en": "ON AIR",
+   "ref": "story.KEEPSAKES.on_air_sign.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "ON AIR"
+  },
+  {
+   "en": "Hand-painted sign from Radio Molaö's booth at Simpang Mangga.",
+   "ref": "story.KEEPSAKES.on_air_sign.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Papan lukisan tangan dari bilik Radio Molaö di Simpang Mangga."
+  },
+  {
+   "en": "Si Biru's old horn",
+   "ref": "story.KEEPSAKES.biru_horn.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Klakson tua Si Biru"
+  },
+  {
+   "en": "Yuni wired it to your gate. Three honks when the farm truck leaves.",
+   "ref": "story.KEEPSAKES.biru_horn.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Yuni memasangnya di gerbangmu. Tiga kali tin-tin saat truk kebun berangkat."
+  },
+  {
+   "en": "The seventh letter",
+   "ref": "story.KEEPSAKES.seventh_letter.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Surat ketujuh"
+  },
+  {
+   "en": "Addressed 'Mendrofa, farm, Molaö. Delivered by hand.'",
+   "ref": "story.KEEPSAKES.seventh_letter.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dialamatkan 'Mendrofa, kebun, Molaö. Diantar langsung.'"
+  },
+  {
+   "en": "Pendeta Lase's float",
+   "ref": "story.KEEPSAKES.lase_float.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pelampung Pendeta Lase"
+  },
+  {
+   "en": "A cork net float. 'PENDETA' painted on it, and under that, smaller: 'floats'.",
+   "ref": "story.KEEPSAKES.lase_float.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pelampung jaring dari gabus. 'PENDETA' dicat di atasnya, dan di bawahnya, lebih kecil: 'mengapung'."
+  },
+  {
+   "en": "Grandpa's spare kopiah",
+   "ref": "story.KEEPSAKES.kopiah.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kopiah cadangan Kakek"
+  },
+  {
+   "en": "From the nail in the Masjid Talewu porch, a shopping list still folded in the band.",
+   "ref": "story.KEEPSAKES.kopiah.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dari paku di serambi Masjid Talewu, daftar belanja masih terlipat di lingkarnya."
+  },
+  {
+   "en": "Ita's pump drawing",
+   "ref": "story.KEEPSAKES.pump_drawing.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Gambar pompa Ita"
+  },
+  {
+   "en": "2015, crayon. Grandpa's pump, with a smiling PLC. Better than his.",
+   "ref": "story.KEEPSAKES.pump_drawing.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "2015, krayon. Pompa Kakek, dengan PLC yang tersenyum. Lebih bagus dari punya Kakek."
+  },
+  {
+   "en": "dr. Rina's sun hat",
+   "ref": "story.KEEPSAKES.rina_hat.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Topi jerami dr. Rina"
+  },
+  {
+   "en": "'Puskesmas Molaö' on the band. Wear it.",
+   "ref": "story.KEEPSAKES.rina_hat.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "'Puskesmas Molaö' di pitanya. Pakai."
+  },
+  {
+   "en": "Pak Budi's city shoes",
+   "ref": "story.KEEPSAKES.budi_shoes.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sepatu kota Pak Budi"
+  },
+  {
+   "en": "Polished once. Now a planter on your porch, chilies in both.",
+   "ref": "story.KEEPSAKES.budi_shoes.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pernah disemir sekali. Kini jadi pot di terasmu, cabai di kedua-duanya."
+  },
+  {
+   "en": "Nenek's second tin",
+   "ref": "story.KEEPSAKES.mangga_tin.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kaleng kedua Nenek"
+  },
+  {
+   "en": "Her cake tin, sent back once more with his mangoes, and returned with a note: 'Again.'",
+   "ref": "story.KEEPSAKES.mangga_tin.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kaleng kuenya, dikirim balik sekali lagi berisi mangga dari pohon Kakek, dan kembali dengan catatan: 'Lagi.'"
+  },
+  {
+   "en": "Still there",
+   "ref": "story.LETTERS.l1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Masih di sana"
+  },
+  {
+   "en": "Assalamualaikum, cucu. Pak Halawa says you didn't go to the notary. I'm not cross. Sari says you're eating her eggs. Good. When you sit by him, you don't have to know the words. He knows who's there. Eat something green. Love, Nenek.",
+   "ref": "story.LETTERS.l1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Assalamualaikum, cucu. Kata Pak Halawa kamu tidak jadi ke notaris. Nenek tidak marah. Kata Sari kamu makan telurnya. Bagus. Kalau kamu duduk di dekat Kakek, kamu tidak perlu tahu doanya. Dia tahu siapa yang datang. Makan yang hijau-hijau. Peluk, Nenek."
+  },
+  {
+   "en": "The bored hour",
+   "ref": "story.LETTERS.l2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sejam yang membosankan"
+  },
+  {
+   "en": "So Yuni told you about the machine. The day it first watered by itself he made me stand in the greenhouse a whole hour to watch. I've never been so bored or so happy. If she wouldn't tell you the rest, she's right. That part is mine. Love, Nenek.",
+   "ref": "story.LETTERS.l2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Jadi Yuni sudah cerita soal mesin itu. Hari pertama mesin itu menyiram sendiri, Kakek menyuruh Nenek berdiri di rumah kaca sejam penuh untuk menonton. Belum pernah Nenek sebosan dan sebahagia itu. Kalau Yuni tidak mau cerita sisanya, dia benar. Bagian itu milik Nenek. Peluk, Nenek."
+  },
+  {
+   "en": "A man in a good shirt",
+   "ref": "story.LETTERS.l3.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lelaki berkemeja bagus"
+  },
+  {
+   "en": "Pak Budi came to Fitri's with a cake from Medan. I gave him tea and no signature. Don't be angry with your father. He left that house at eighteen and has carried it ever since. Plant the new land quickly. A growing field is hard to sell. Love, Nenek.",
+   "ref": "story.LETTERS.l3.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pak Budi datang ke rumah Fitri membawa kue dari Medan. Nenek beri dia teh, tanpa tanda tangan. Jangan marah pada papamu. Dia meninggalkan rumah itu umur delapan belas dan memikulnya sejak itu. Cepat tanami lahan barunya. Ladang yang sedang tumbuh susah dijual. Peluk, Nenek."
+  },
+  {
+   "en": "After the planting",
+   "ref": "story.LETTERS.l4.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sesudah menanam"
+  },
+  {
+   "en": "Thank you for having me. Fourteen months I couldn't sit on that step, and you made me. Sari made me take rice, Darto honey, and Halawa still won't take my fare. He didn't build a farm, cucu. He built a village around it. Phone your father. Love, Nenek.",
+   "ref": "story.LETTERS.l4.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Terima kasih sudah menjamu Nenek. Empat belas bulan Nenek tidak sanggup duduk di anak tangga itu, dan kamu membuat Nenek duduk. Sari memaksa Nenek bawa beras, Darto madu, dan Halawa masih tidak mau terima ongkos Nenek. Dia bukan membangun kebun, cucu. Dia membangun desa di sekelilingnya. Telepon papamu. Peluk, Nenek."
+  },
+  {
+   "en": "The storm",
+   "ref": "story.LETTERS.l5.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Badai itu"
+  },
+  {
+   "en": "I heard the storm on Radio Hulayo and didn't sleep. Then Yuni phoned: you rang the kentongan yourself, and half of Molaö came, even Pak Budi. So now you know about his hands. Come to Gawalo with Pak Halawa. Not on the phone. Love, Nenek.",
+   "ref": "story.LETTERS.l5.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nenek dengar badainya di Radio Hulayo dan tidak tidur. Lalu Yuni menelepon: kamu sendiri yang memukul kentongan, dan separuh Molaö datang, bahkan Pak Budi. Jadi sekarang kamu tahu soal tangannya. Datanglah ke Gawalo bersama Pak Halawa. Jangan lewat telepon. Peluk, Nenek."
+  },
+  {
+   "en": "Good people",
+   "ref": "story.LETTERS.l6.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Orang-orang baik",
+   "also": [
+    "progress.ACHIEVEMENTS.49.1"
+   ]
+  },
+  {
+   "en": "Yuni, Ita and Pak Halawa: he'd have picked the same three. You held that cord the way he held a screwdriver at the end, carefully. Molaö has tied its knot. I'm making cake. Don't you dare leave the island without passing my gate. Love, Nenek.",
+   "ref": "story.LETTERS.l6.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Yuni, Ita, dan Pak Halawa: Kakek pasti memilih tiga orang yang sama. Kamu memegang tali itu seperti dia memegang obeng di akhir hidupnya, hati-hati. Molaö sudah mengikat simpulnya. Nenek sedang bikin kue. Jangan berani-berani meninggalkan pulau tanpa lewat pagar Nenek. Peluk, Nenek."
+  },
+  {
+   "en": "Home",
+   "ref": "story.LETTERS.l7.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pulang"
+  },
+  {
+   "en": "I'm writing this on his step. I've slept every afternoon this week. The robot picked forty kilos on Tuesday and nobody asked me to lift one. He kept his promise after all, through you. The last page is done. The next is yours. Love, Nenek.",
+   "ref": "story.LETTERS.l7.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nenek menulis ini di anak tangganya. Minggu ini Nenek tidur siang setiap hari. Robot memetik empat puluh kilo hari Selasa dan tak ada yang menyuruh Nenek mengangkat satu pun. Dia menepati janjinya juga, lewat kamu. Halaman terakhir sudah selesai. Halaman berikutnya milikmu. Peluk, Nenek."
+  },
+  {
+   "en": "Nak",
+   "ref": "story.LETTERS.p1_village.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nak",
+   "also": [
+    "story.LETTERS.p1_self.0"
+   ]
+  },
+  {
+   "en": "Nak. Ama Faogöli phoned me. Me! Half of Molaö put coins into my debt, and their names are on Bapak's door. I sat in the car park an hour. I've booked a flight. Don't tell Nenek. Papa.",
+   "ref": "story.LETTERS.p1_village.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nak. Ama Faogöli menelepon Papa. Papa! Separuh Molaö menyumbang koin untuk utang Papa, dan nama mereka ada di pintu Bapak. Papa duduk di parkiran sejam. Papa sudah pesan tiket pesawat. Jangan bilang Nenek. Papa."
+  },
+  {
+   "en": "Nak. You paid my debt from his tomatoes. I was angry, then proud, then angry that I was proud. I'm coming home at Lebaran, on my own feet. Keep my pouch till then, if you find it. Papa.",
+   "ref": "story.LETTERS.p1_self.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nak. Kamu membayar utang Papa dari tomatnya. Papa marah, lalu bangga, lalu marah karena bangga. Papa pulang waktu Lebaran, dengan kaki sendiri. Simpan kantong Papa sampai saat itu, kalau kamu menemukannya. Papa."
+  },
+  {
+   "en": "From the other side",
+   "ref": "story.LETTERS.b1_beach.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dari seberang"
+  },
+  {
+   "en": "Bos. My mother laughed at my feet for three days, then put me to work. Rice is like your PLC: plant right, then wait. Nobody passed me the cord, and it was the kindest thing anyone did for me all year. Salam to the turtles. Budi.",
+   "ref": "story.LETTERS.b1_beach.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bos. Ibu saya menertawakan kaki saya tiga hari, lalu menyuruh saya kerja. Padi itu seperti PLC Anda: tanam yang benar, lalu tunggu. Tidak ada yang menyerahkan tali kepada saya, dan itu hal paling baik yang dilakukan orang untuk saya tahun ini. Salam untuk penyu-penyu. Budi."
+  },
+  {
+   "en": "From the front desk",
+   "ref": "story.LETTERS.b1_budi.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dari meja resepsionis"
+  },
+  {
+   "en": "Bos. Six rooms, full for Pekan Talewu. Ina Mawar's son-in-law runs the desk, Rozi does the PLC tour, I wash dishes. Teguh calls it a pilot. My boots call it home. Klaten after this season. Really. Budi.",
+   "ref": "story.LETTERS.b1_budi.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bos. Enam kamar, penuh untuk Pekan Talewu. Menantu Ina Mawar jaga resepsionis, Rozi memandu tur PLC, saya cuci piring. Teguh menyebutnya proyek percontohan. Sepatu bot saya menyebutnya rumah. Ke Klaten sehabis musim ini. Sungguh. Budi."
+  },
+  {
+   "en": "Status report",
+   "ref": "story.LETTERS.y1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Laporan status"
+  },
+  {
+   "en": "Photo attached: GH-2's vent motor, which blinked at 03:12. Diagnosis: a gecko. Prognosis: evicted. Mama's foot is healing. dr. Rina says 'slowly', and this time I don't mind. Copy? Yuni.",
+   "ref": "story.LETTERS.y1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Foto terlampir: motor ventilasi GH-2, yang berkedip pukul 03:12. Diagnosis: seekor tokek. Prognosis: diusir. Kaki Mama sudah membaik. Kata dr. Rina 'pelan-pelan', dan kali ini aku nggak keberatan. Copy? Yuni."
+  },
+  {
+   "en": "Passed!",
+   "ref": "story.LETTERS.i1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lulus!"
+  },
+  {
+   "en": "Anatomy exam passed! The calf has a fan club at the faculty, because I show everyone her photo. Holidays I'm yours, and once I qualify, every day. Bapak sings to the pigs again, so they're fine. Ita.",
+   "ref": "story.LETTERS.i1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ujian anatomi lulus! Anak sapinya punya fans di fakultas, soalnya aku pamerkan fotonya ke semua orang. Liburan aku milikmu, dan begitu lulus, tiap hari. Bapak nyanyi lagi buat babi-babi, jadi mereka baik-baik saja. Ita."
+  },
+  {
+   "en": "Ita, from Medan",
+   "ref": "story.LETTERS.i1.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ita, dari Medan"
+  },
+  {
+   "en": "Planted",
+   "ref": "story.LETTERS.b2_beach.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ditanam"
+  },
+  {
+   "en": "Bos. My city shoes, posted with chili seedlings in both. Mother says they're the most useful thing I ever bought. Bu Sari taught me to hold a seedling. Mother says Bu Sari is too kind. Budi.",
+   "ref": "story.LETTERS.b2_beach.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bos. Sepatu kota saya, saya poskan dengan bibit cabai di kedua-duanya. Kata Ibu, itu barang paling berguna yang pernah saya beli. Bu Sari mengajari saya memegang bibit. Kata Ibu, Bu Sari terlalu baik. Budi."
+  },
+  {
+   "en": "Received",
+   "ref": "story.LETTERS.ndruru_penpal.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Diterima"
+  },
+  {
+   "en": "Mendrofa. Your letter arrived. I delivered it to myself, by hand. First letter addressed to me in nine years that wasn't a bill. Strictly confidential: I kept the envelope. Ndruru.",
+   "ref": "story.LETTERS.ndruru_penpal.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mendrofa. Suratmu sampai. Saya antar ke diri saya sendiri, langsung. Surat pertama untuk saya dalam sembilan tahun yang bukan tagihan. Sangat rahasia: amplopnya saya simpan. Ndruru."
+  },
+  {
+   "en": "Medan",
+   "ref": "story.LETTERS.y_lase.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Medan"
+  },
+  {
+   "en": "Pendeta Mendrofa, ha. Trial passed, second team. Papa came. Front row. He sang. Everyone moved seats. Yonatan.",
+   "ref": "story.LETTERS.y_lase.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pendeta Mendrofa, ha. Lolos seleksi, tim kedua. Papa datang. Barisan depan. Dia nyanyi. Semua orang pindah kursi. Yonatan."
+  },
+  {
+   "en": "Sit with Grandpa at his grave",
+   "ref": "story.FLAG_LABEL.grave",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Duduk bersama Kakek di makamnya"
+  },
+  {
+   "en": "See Nenek in Gawalo",
+   "ref": "story.FLAG_LABEL.nenek_town",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Temui Nenek di Gawalo"
+  },
+  {
+   "en": "Tell Papa about his pouch",
+   "ref": "story.FLAG_LABEL.papa_called",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Beri tahu Papa soal kantongnya"
+  },
+  {
+   "en": "Ring the kentongan",
+   "ref": "story.FLAG_LABEL.kentongan",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pukul kentongan"
+  },
+  {
+   "en": "The paper in the pump lid",
+   "ref": "story.FLAG_LABEL.receipt",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kertas di tutup pompa"
+  },
+  {
+   "en": "Carry a stone to the Löwatö",
+   "ref": "story.FLAG_LABEL.stone_carried",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pikul batu ke Löwatö"
+  },
+  {
+   "en": "Decide how to settle Papa's tanda jadi",
+   "ref": "story.CHOICE_LABEL.deposit",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Putuskan cara menyelesaikan tanda jadi Papa"
+  },
+  {
+   "en": "Speak at the Ladunö",
+   "ref": "story.CHOICE_LABEL.ladunoe",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bicara di Ladunö"
+  },
+  {
+   "en": "Return Papa's tanda jadi",
+   "ref": "story.FUNDS.tanda_jadi.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kembalikan tanda jadi Papa"
+  },
+  {
+   "en": "Pak Budi's table at the warung",
+   "ref": "story.FUNDS.tanda_jadi.where",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Meja Pak Budi di warung"
+  },
+  {
+   "en": "The farm's share of the turtle beach",
+   "ref": "story.FUNDS.pantai_penyu.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bagian kebun untuk pantai penyu"
+  },
+  {
+   "en": "the Balai Desa",
+   "ref": "story.FUNDS.pantai_penyu.where",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Balai Desa",
+   "also": [
+    "story.FUNDS.sowahau.where"
+   ]
+  },
+  {
+   "en": "The guesthouse kitchen, and red torches for turtle nights",
+   "ref": "story.FUNDS.rumah_singgah.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dapur rumah singgah, dan senter merah untuk malam penyu"
+  },
+  {
+   "en": "the guesthouse",
+   "ref": "story.FUNDS.rumah_singgah.where",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "rumah singgah"
+  },
+  {
+   "en": "Host a Sowahau",
+   "ref": "story.FUNDS.sowahau.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Adakan Sowahau"
+  },
+  {
+   "en": "2019. First kangkung of GH-1, 2.4 kg. Crooked rows. Kangkung forgives everything. Start with what forgives you.",
+   "ref": "story.NOTES.mn_kangkung.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "2019. Kangkung pertama GH-1, 2,4 kg. Barisnya bengkok. Kangkung memaafkan segalanya. Mulailah dengan yang memaafkanmu."
+  },
+  {
+   "en": "Aminah's lamp is on in Gawalo. I can't see it from here, but I know which window.",
+   "ref": "story.NOTES.mn_lamp.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lampu Aminah menyala di Gawalo. Dari sini tak kelihatan, tapi aku tahu jendela yang mana."
+  },
+  {
+   "en": "When it breaks, don't kick it. Ask what it wanted. Machines only ever want one thing at a time. People want three.",
+   "ref": "story.NOTES.mn_fault.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kalau rusak, jangan ditendang. Tanya apa maunya. Mesin hanya mau satu hal dalam satu waktu. Manusia mau tiga."
+  },
+  {
+   "en": "The sun knows more than the clock. The clock only knows Monday.",
+   "ref": "story.NOTES.mn_light.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Matahari lebih tahu daripada jam. Jam cuma tahu hari Senin."
+  },
+  {
+   "en": "West field from Ama Dodo's uncle, paid over two seasons in instalments and fish. Don't tell Aminah about the fish.",
+   "ref": "story.NOTES.mn_fish.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ladang barat dari paman Ama Dodo, dicicil dua musim, dengan uang dan ikan. Jangan bilang Aminah soal ikannya."
+  },
+  {
+   "en": "Spring line, 1990. Zalukhu and I, three weeks. Molaö men dug the top, Talewu men the bottom. Whoever brings your water, you owe for life.",
+   "ref": "story.NOTES.mn_spring.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Jalur mata air, 1990. Zalukhu dan aku, tiga minggu. Orang Molaö menggali bagian atas, orang Talewu bagian bawah. Siapa pun yang membawakan airmu, kau berutang padanya seumur hidup."
+  },
+  {
+   "en": "Monday bus to Gawalo. Halawa won't take my fare, so I pay in mangoes and he pretends not to want them. One day I'll ride it one way.",
+   "ref": "story.NOTES.mn_monday.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bus Senin ke Gawalo. Halawa tidak mau terima ongkosku, jadi kubayar dengan mangga dan dia pura-pura tidak mau. Suatu hari aku akan naik sekali jalan saja."
+  },
+  {
+   "en": "1971, home from Medan. My stone wouldn't go on, so I built a lever. I promised nobody in Molaö would carry water uphill. Aminah said I showed off.",
+   "ref": "story.NOTES.mn_stone.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "1971, pulang dari Medan. Batuku tidak mau naik, jadi kubuat tuas. Aku berjanji tak ada orang Molaö yang akan memikul air mendaki lagi. Kata Aminah aku pamer."
+  },
+  {
+   "en": "2024. A Java man with clean shoes asked my price. I gave him a mango and no answer. His hands have farmed, I think. His shoes haven't.",
+   "ref": "story.NOTES.mn_shoes.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "2024. Seorang lelaki Jawa bersepatu bersih menanyakan hargaku. Kuberi dia mangga, tanpa jawaban. Tangannya pernah bertani, kurasa. Sepatunya belum."
+  },
+  {
+   "en": "If you're reading this in a storm: it holds. If the spring pump stops, ring the kentongan. Nothing on this coast holds alone.",
+   "ref": "story.NOTES.mn_storm.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kalau kau membaca ini saat badai: ia bertahan. Kalau pompa mata air berhenti, pukul kentongan. Tak ada yang bertahan sendirian di pesisir ini."
+  },
+  {
+   "en": "Ordered the robot. Yuni says I'm mad. Yuni doesn't know how long a tomato row is when your hands won't close.",
+   "ref": "story.NOTES.mn_robot.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Robotnya sudah kupesan. Kata Yuni aku gila. Yuni tidak tahu betapa panjangnya satu baris tomat kalau tanganmu tak bisa menggenggam."
+  },
+  {
+   "en": "1993. I told Ahmad he'd only ever build other people's water. He left his Kawöla on the step. Seed's dead, surely. Keeping it.",
+   "ref": "story.NOTES.mn_pouch.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "1993. Kubilang pada Ahmad, dia cuma akan membangun air untuk orang lain. Dia meninggalkan Kawöla-nya di anak tangga. Bijinya pasti sudah mati. Tetap kusimpan."
+  },
+  {
+   "en": "RSUD Gawalo, 2021. The doctor said the word in English. I'll tell Aminah when the farm is finished, so she knows I stopped because I was done, not sick.",
+   "ref": "story.NOTES.mn_receipt.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "RSUD Gawalo, 2021. Dokter menyebut kata itu dalam bahasa Inggris. Akan kuberi tahu Aminah kalau kebunnya sudah selesai, supaya dia tahu aku berhenti karena sudah selesai, bukan karena sakit."
+  },
+  {
+   "en": "If you're reading this, it runs. Now go and sit with your Nenek. Not here. Her chairs are better.",
+   "ref": "story.NOTES.mn_last.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kalau kau membaca ini, berarti ia jalan. Sekarang pergilah duduk bersama Nenek. Jangan di sini. Kursinya lebih enak."
+  }
+ ]
+}

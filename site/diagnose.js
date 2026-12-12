@@ -6,8 +6,8 @@
 // Shared helpers ($, S, META, send, esc, fx, toast, sfx, tone, Games, openPop, closePop, mtab, nameOf) come from app.js.
 "use strict";
 const Diagnose = (() => {
-  const L = (s, v) => window.Notify ? Notify.t(s, v) : s;                  // through the i18n helper once there is one
-  const clueText = c => (typeof window.tk === "function" && window.tk(c.k, c.v)) || c.text;
+  const L = (s, v) => I18N.t(s, v);                                        // the i18n helper (i18n.js is the first script)
+  const clueText = c => c.text;                                            // the sim writes it in the page language (a save read in another is checked again)
   const LAND = {W: 256, H: 144, r: {
     vent: [76, 7, 40, 11], net: [122, 4, 60, 10], fog: [188, 25, 30, 15], wx: [232, 2, 20, 42],
     pad: [2, 46, 14, 40], sbox: [92, 48, 24, 16], at502: [122, 48, 20, 14], fans: [236, 48, 18, 38],
@@ -40,10 +40,13 @@ const Diagnose = (() => {
     house: [14, 20, 70, 2, 120, 20], floor: 64, nozzle: [20, 22, 118, 22]};
   const ORDER = ["vent", "net", "fog", "wx", "pad", "sbox", "at502", "fans", "xv201", "t201", "xv301", "p201", "strainer",
                  "pt201", "ft201", "main", "z1", "z2", "z3", "z4", "ft402", "tka", "tkb", "tkac", "dosing", "ait301", "ph", "cab"];
-  const SHORT = {vent: "Vent", net: "Net", fog: "Fog", wx: "Mast", pad: "Pad", sbox: "TT/MT", at502: "CO2", fans: "Fans",
-                 xv201: "XV-201", t201: "T-201", xv301: "XV-301", p201: "P-201", strainer: "Strainer", pt201: "PT", ft201: "FT",
-                 main: "Main line", z1: "Bed 1", z2: "Bed 2", z3: "Bed 3", z4: "Bed 4", ft402: "FT-402", tka: "A", tkb: "B",
-                 tkac: "Acid", dosing: "Dosing", ait301: "EC", ph: "pH", cab: "PLC"};
+  const bed = n => L("Bed {n}", {n: I18N.num(n)});
+  const SHORT = {vent: L("Vent"), net: L("Net"), fog: L("Fog"), wx: L("Mast"), pad: L("Pad"), sbox: "TT/MT", at502: "CO2", fans: L("Fans"),
+                 xv201: "XV-201", t201: "T-201", xv301: "XV-301", p201: "P-201", strainer: L("Strainer"), pt201: "PT", ft201: "FT",
+                 main: L("Main line"), z1: bed(1), z2: bed(2), z3: bed(3), z4: bed(4), ft402: "FT-402", tka: "A", tkb: "B",
+                 tkac: L("Acid"), dosing: L("Dosing"), ait301: "EC", ph: "pH", cab: "PLC"};
+  // the words painted on the schematic (tags and PLC stay as they are)
+  const LBL = {climate: L("CLIMATE"), water: L("WATER · FEED"), main: L("MAIN LINE"), mast: L("MAST"), vent: L("VENT"), net: L("NET"), fans: L("FANS"), pad: L("PAD")};
   const ALARM_ASM = {A00: "cab", A01: "cab", A02: "t201", A03: "xv201", A04: "p201", A05: "strainer", A06: "main", A07: "ait301",
     A08: "ph", A09: "ph", A10: "dosing", A11: "tka", A12: "tkb", A13: "tkac", A14: "dosing", A15: "dosing", A16: "dosing",
     A20: "t201", A21: "ft201", A22: "pt201", A23: "ait301", A24: "ph", A25: "ph", A26: "ph", A27: "ft402", A28: "ft402",
@@ -51,7 +54,7 @@ const Diagnose = (() => {
     A39: "net", A40: "fans", A41: "fans", A42: "fans", A43: "pad", A44: "pad", A45: "fog"};
   const FLAGC = {ok: "#6cc37a", odd: "#f2c14e", bad: "#e0574b"};
   const MICON = {look: "👁", listen: "👂", feel: "✋", meter: "⚡", gauge: "🎯", bucket: "🪣", test: "▶", plc: "▦", trend: "📈"};
-  const UPNAME = {net: "Shade net", cool: "Pad-and-fan cooling", fog: "Fogging"};
+  const UPNAME = {net: L("Shade net"), cool: L("Pad-and-fan cooling"), fog: L("Fogging")};
   const PARK = {net: "SP_SCREEN_RAD", cool: "SP_COOL_T", fog: "SP_VPD_FOG"};
 
   const css = `#dg{position:fixed;inset:0;z-index:20;background:#05060df2;display:flex;align-items:stretch;justify-content:center}#dg[hidden]{display:none}
@@ -96,12 +99,12 @@ const Diagnose = (() => {
     @media (max-height:420px){#dg .dghead b{font-size:14px}#dg .dgpanel{font-size:13px}}`;
   document.head.insertAdjacentHTML("beforeend", `<style>${css}</style>`);
   document.body.insertAdjacentHTML("beforeend", `<div id="dg" hidden role="dialog" aria-modal="true" aria-labelledby="dgTitle"><div class="dgwin">
-    <div class="dghead"><b id="dgTitle">PROBLEM</b><span class="dgn chip" id="dgN"></span><span class="dgstrip calm" id="dgStrip" aria-live="polite"></span>
-      <button class="btn dgx" id="dgX" aria-label="Close">✕</button></div>
-    <div class="dgscene"><canvas id="dgCv" tabindex="0" aria-label="The greenhouse: tap a part to inspect it"></canvas></div>
-    <div class="dgside"><div class="dgchips" id="dgChips" role="toolbar" aria-label="Parts"></div>
+    <div class="dghead"><b id="dgTitle">${esc(L("PROBLEM"))}</b><span class="dgn chip" id="dgN"></span><span class="dgstrip calm" id="dgStrip" aria-live="polite"></span>
+      <button class="btn dgx" id="dgX" aria-label="${esc(L("Close"))}">✕</button></div>
+    <div class="dgscene"><canvas id="dgCv" tabindex="0" aria-label="${esc(L("The greenhouse: tap a part to inspect it"))}"></canvas></div>
+    <div class="dgside"><div class="dgchips" id="dgChips" role="toolbar" aria-label="${esc(L("Parts"))}"></div>
       <div class="dgpanel" id="dgPanel"></div>
-      <div class="dgbtns"><button class="btn" id="dgYuni">Ask Kak Yuni</button><button class="btn" id="dgNotes">Notebook</button><button class="btn go" id="dgGo">Diagnose ▸</button></div></div>
+      <div class="dgbtns"><button class="btn" id="dgYuni">${esc(L("Ask Kak Yuni"))}</button><button class="btn" id="dgNotes">${esc(L("Notebook"))}</button><button class="btn go" id="dgGo">${esc(L("Diagnose ▸"))}</button></div></div>
   </div></div>`);
   const box = $("dg"), cv = $("dgCv"), x = cv.getContext("2d");
   const stat = document.createElement("canvas"), sx = stat.getContext("2d");
@@ -173,7 +176,7 @@ const Diagnose = (() => {
     c.strokeStyle = "#3d4680"; c.lineWidth = 1; c.beginPath();                    // the greenhouse frame
     const hv = L2.house; c.moveTo(hv[0], hv[1] + 24); c.lineTo(hv[0], hv[1]); c.lineTo(hv[2], hv[3]); c.lineTo(hv[4], hv[5]); c.lineTo(hv[4], hv[5] + 24); c.stroke();
     c.strokeStyle = "#2a3160"; c.beginPath(); c.moveTo(L2.nozzle[0], L2.nozzle[1]); c.lineTo(L2.nozzle[2], L2.nozzle[3]); c.stroke();
-    label(c, "CLIMATE", 3, 2, "#7f88c0", 4, "left"); label(c, "WATER · FEED", L2 === LAND ? 78 : 3, L2.floor + 1, "#7f88c0", 4, "left");
+    label(c, LBL.climate, 3, 2, "#7f88c0", 4, "left"); label(c, LBL.water, L2 === LAND ? 78 : 3, L2.floor + 1, "#7f88c0", 4, "left");
     for (const [kind, pts] of L2.pipes) {                                         // pipes: a dark edge, then the pipe
       c.lineCap = "square"; c.lineJoin = "miter";
       for (const [w, col] of [[3.2, "#05060d"], [2, kind === "dose" ? "#7a5a9a" : kind === "drain" ? "#4b5160" : "#5d6f8a"]]) {
@@ -198,12 +201,12 @@ const Diagnose = (() => {
       for (let i = 0; i < 3; i++) { const px = rx + 3 + i * (rw - 6) / 2; rr(c, px - 1.5, ry + 3, 3, rh - 11, "#3f8a4c"); rr(c, px - 3, ry + 5, 6, 3, "#58b06a"); }
       rr(c, rx, ry + rh - 2, rw, 1.2, "#2f5a3a"); label(c, SHORT[a], rx + rw / 2, ry - 0.6, "#c8f0cf", 4.6, "center", rw + 1); return; }
     if (a === "t201") { panel(c, rx, ry, rw, rh, "#2b3954"); rr(c, rx + rw - 5, ry + 3, 2.5, rh - 6, "#0b0d18"); label(c, "T-201", rx + rw / 2 - 2, ry + 2, "#f1ecd8", 4.8, "center", rw - 7); return; }
-    if (a === "main") { label(c, "MAIN LINE", rx + rw / 2, ry + rh - 1.5, "#9aa0c4", 3.6); return; }
+    if (a === "main") { label(c, LBL.main, rx + rw / 2, ry + rh - 1.5, "#9aa0c4", 3.6); return; }
     if (a === "cab") { panel(c, rx, ry, rw, rh, "#4c566e"); rr(c, rx + 2, ry + 2, rw - 4, 7, "#0b1a10"); label(c, "PLC", rx + rw / 2, ry + rh - 6, "#f1ecd8", 4); return; }
-    if (a === "wx") { rr(c, rx + rw / 2 - 0.6, ry + 8, 1.2, rh - 8, "#9aa0c4"); rr(c, rx + 3, ry + 18, rw - 6, 4, "#d8dce6"); label(c, "MAST", rx + rw / 2, ry + rh - 5, "#9aa0c4", 3.6); return; }
-    if (a === "vent" || a === "net") { label(c, a === "vent" ? "VENT" : "NET", rx + rw / 2, ry + rh + 0.5, "#9aa0c4", 3.6); return; }
-    if (a === "fans") { panel(c, rx, ry, rw, rh, "#353d5e"); label(c, "FANS", rx + rw / 2, ry + rh + 0.5, "#9aa0c4", 3.6); return; }
-    if (a === "pad") { panel(c, rx, ry, rw, rh, "#5b4a33"); label(c, "PAD", rx + rw / 2, ry + rh + 0.5, "#9aa0c4", 3.6); return; }
+    if (a === "wx") { rr(c, rx + rw / 2 - 0.6, ry + 8, 1.2, rh - 8, "#9aa0c4"); rr(c, rx + 3, ry + 18, rw - 6, 4, "#d8dce6"); label(c, LBL.mast, rx + rw / 2, ry + rh - 5, "#9aa0c4", 3.6); return; }
+    if (a === "vent" || a === "net") { label(c, a === "vent" ? LBL.vent : LBL.net, rx + rw / 2, ry + rh + 0.5, "#9aa0c4", 3.6); return; }
+    if (a === "fans") { panel(c, rx, ry, rw, rh, "#353d5e"); label(c, LBL.fans, rx + rw / 2, ry + rh + 0.5, "#9aa0c4", 3.6); return; }
+    if (a === "pad") { panel(c, rx, ry, rw, rh, "#5b4a33"); label(c, LBL.pad, rx + rw / 2, ry + rh + 0.5, "#9aa0c4", 3.6); return; }
     if (a === "tka" || a === "tkb" || a === "tkac") { panel(c, rx, ry, rw, rh, "#2b3954"); label(c, SHORT[a], rx + rw / 2, ry - 5, "#c9b6ff", 4.2, "center", rw + 2); return; }
     const col = {p201: "#3f6db0", xv201: "#606a7e", xv301: "#606a7e", strainer: "#6a6450", pt201: "#45506a", ft201: "#45506a",
                  ft402: "#45506a", dosing: "#5d4a80", ait301: "#3d5a52", ph: "#3d5a52", sbox: "#e6e6e0", at502: "#3d5a52", fog: "#3c5a7a"}[a] || "#45506a";
@@ -316,7 +319,7 @@ const Diagnose = (() => {
     if (al.length) { const a = al[Math.floor(performance.now() / 2500) % al.length]; s = `${a.tag} ${a.text}`; }
     else s = `${hs().plc.step_name} · ${hs().plc.clim} · ${L("no active alarm")}`;
     if (s !== stripKey) { stripKey = s; const el = $("dgStrip"); el.textContent = s; el.classList.toggle("calm", !al.length); }
-    const c = ch(), n = c && c.active ? L("Checks {n}", {n: c.n}) + (C.test ? ` · ▶ ${C.testLeft}s` : "") : "";
+    const c = ch(), n = c && c.active ? L("Checks {n}", {n: I18N.num(c.n)}) + (C.test ? ` · ▶ ${C.testLeft}s` : "") : "";
     if (n !== nKey) { nKey = n; $("dgN").textContent = n; $("dgN").hidden = !n; }
   }
 
@@ -360,10 +363,10 @@ const Diagnose = (() => {
     chips();
     const c = ch(), tr = S.farm.trouble, live = c.active && tr && tr.house === H;
     const rung = c.rung || 0;
-    $("dgYuni").innerHTML = `${esc(L("Kak Yuni"))} <small>${"●".repeat(rung)}${"○".repeat(3 - rung)}</small>`;
+    $("dgYuni").innerHTML = `Kak Yuni <small>${"●".repeat(rung)}${"○".repeat(3 - rung)}</small>`;
     $("dgYuni").disabled = !live; $("dgGo").disabled = !live || !(c.options || []).length; $("dgNotes").disabled = view === "notes" && !result;
     $("dgGo").title = $("dgGo").disabled && live ? L("Check a part first: Diagnose names a part a check or an alarm points at.") : "";
-    $("dgNotes").textContent = L("Notebook") + (c.clues && c.clues.length ? ` (${c.n})` : "");
+    $("dgNotes").textContent = c.clues && c.clues.length ? L("Notebook ({n})", {n: I18N.num(c.n)}) : L("Notebook");
     if (!live && !result) $("dgTitle").textContent = S.farm.repairs.some(q => q.house === H) ? L("TO REPAIR · {h}", {h: META.house_names[H]}) : L("ALL QUIET IN {h}", {h: META.house_names[H]});
     else if (tr) $("dgTitle").textContent = `${{roadblock: L("ROADBLOCK"), problem: L("PROBLEM"), practice: L("PRACTICE")}[tr.kind]} · ${META.house_names[H]}`;
     let html = "", key;
@@ -387,22 +390,23 @@ const Diagnose = (() => {
     const rows = (c.clues || []).slice().reverse().map(q => `<div class="clue ${q.pending ? "pend" : ""} ${q.id === freshId ? "new" : ""}" data-clue="${q.asm}">${dot(q.flag)}
       <span><b>${esc(MICON[q.how] || "")} ${esc(META.diag.asm[q.asm].name)} · ${esc(META.diag.methods[q.how])}</b><br>${esc(clueText(q))}</span></div>`).join("");
     const kind = S.farm.trouble.kind;
-    return `${yuniBox()}<h4>${esc(L("NOTEBOOK"))}<span class="small">${esc(L("{n} checks", {n: c.n}))}</span></h4>${rows ||
+    return `${yuniBox()}<h4>${esc(L("NOTEBOOK"))}<span class="small">${esc(L("{n} checks", {n: I18N.num(c.n)}))}</span></h4>${rows ||
       `<div class="small">${esc(L("Tap a part in the picture (or a button above) and check it. Red outlines are where the PLC's alarms point. What you find is written here. Once a check or an alarm points at a part, Diagnose ▸ lets you name it."))}</div>`}
-      <div class="row quit"><button class="btn sm" data-dg="quit">${esc(kind === "problem" ? L("Call the technician (−{n})", {n: META.callout_fee}) : L("Give up"))}</button></div>`;
+      <div class="row quit"><button class="btn sm" data-dg="quit">${esc(kind === "problem" ? L("Call the technician (−{n})", {n: I18N.num(META.callout_fee)}) : L("Give up"))}</button></div>`;
   }
   function sheetVals(a) {
     const h = hs(), p = h.plc, f = h.field, o = p.outputs, i = p.inputs;
     const on = v => v ? L("on") : L("off");
-    return {xv201: `DO ${on(o.XV201)} · ${L("level")} ${fx(p.level, 0)} %`, t201: `${L("level")} ${fx(p.level, 0)} % · LSL ${on(i.LSL201_OK)}`,
+    const lvl = L("level {v} %", {v: fx(p.level, 0)});
+    return {xv201: `DO ${on(o.XV201)} · ${lvl}`, t201: `${lvl} · LSL ${on(i.LSL201_OK)}`,
       p201: `DO ${on(o.P201)} · FB ${on(i.P201_FB)} · ${fx(p.flow, 0)} L/h`, strainer: `${fx(p.press, 2)} bar · ${fx(p.flow, 0)} L/h`,
       pt201: `${fx(p.press, 2)} bar`, ft201: `${fx(p.flow, 0)} L/h`, main: `${fx(p.flow, 0)} L/h · ${fx(p.press, 2)} bar`, xv301: `DO ${on(o.XV301)}`,
-      z1: `DO ${on(o.XV401)} · ${L("ref")} ${h.sp.SP_FLOW_Z1} L/h`, z2: `DO ${on(o.XV402)} · ${L("ref")} ${h.sp.SP_FLOW_Z2} L/h`,
-      z3: `DO ${on(o.XV403)} · ${L("ref")} ${h.sp.SP_FLOW_Z3} L/h`, z4: `DO ${on(o.XV404)} · ${L("ref")} ${h.sp.SP_FLOW_Z4} L/h`,
-      ft402: `${L("drain today")} ${fx(p.drain, 0)} L`, tka: `LSL-311 ${on(i.LSL311_OK)}`, tkb: `LSL-312 ${on(i.LSL312_OK)}`, tkac: `LSL-313 ${on(i.LSL313_OK)}`,
-      dosing: `A ${fx(p.dose[0], 0)} % · B ${fx(p.dose[1], 0)} % · ${L("acid")} ${fx(p.dose[2], 0)} %`, ait301: `EC ${fx(p.ec, 2)} · ${L("set")} ${fx(h.sp.SP_EC, 2)}`,
-      ph: `pH ${fx(p.ph, 2)} · ${L("set")} ${fx(h.sp.SP_PH, 2)}`, sbox: `${fx(p.t_in)} °C · ${fx(p.rh, 0)} %`, at502: `${fx(p.co2, 0)} ppm`,
-      vent: `${fx(p.vent, 0)} % · M511 ${on(i.M511_OK)}`, net: `${p.net} · M521 ${on(i.M521_OK)}`, fans: `${L("stage")} ${p.fan_stage}`,
+      z1: `DO ${on(o.XV401)} · ${L("ref {v} L/h", {v: h.sp.SP_FLOW_Z1})}`, z2: `DO ${on(o.XV402)} · ${L("ref {v} L/h", {v: h.sp.SP_FLOW_Z2})}`,
+      z3: `DO ${on(o.XV403)} · ${L("ref {v} L/h", {v: h.sp.SP_FLOW_Z3})}`, z4: `DO ${on(o.XV404)} · ${L("ref {v} L/h", {v: h.sp.SP_FLOW_Z4})}`,
+      ft402: L("drain today {v} L", {v: fx(p.drain, 0)}), tka: `LSL-311 ${on(i.LSL311_OK)}`, tkb: `LSL-312 ${on(i.LSL312_OK)}`, tkac: `LSL-313 ${on(i.LSL313_OK)}`,
+      dosing: `A ${fx(p.dose[0], 0)} % · B ${fx(p.dose[1], 0)} % · ${L("acid {v} %", {v: fx(p.dose[2], 0)})}`, ait301: `EC ${fx(p.ec, 2)} · ${L("set {v}", {v: fx(h.sp.SP_EC, 2)})}`,
+      ph: `pH ${fx(p.ph, 2)} · ${L("set {v}", {v: fx(h.sp.SP_PH, 2)})}`, sbox: `${fx(p.t_in)} °C · ${fx(p.rh, 0)} %`, at502: `${fx(p.co2, 0)} ppm`,
+      vent: `${fx(p.vent, 0)} % · M511 ${on(i.M511_OK)}`, net: `${p.net} · M521 ${on(i.M521_OK)}`, fans: L("stage {n}", {n: p.fan_stage}),
       pad: `P531 ${on(o.P531)} · LSL-531 ${on(i.LSL531_OK)}`, fog: `P541 ${on(o.P541)} · FB ${on(i.P541_FB)}`,
       wx: `${fx(S.weather.t_out)} °C · ${fx(S.weather.wind)} m/s · RAIN_DRY ${on(i.RAIN_DRY)}`, cab: `${p.step_name} · ${p.clim}`}[a] || "";
   }
@@ -432,7 +436,7 @@ const Diagnose = (() => {
       <div class="pick">${opts.map(o => `<button class="btn" data-pick="${o.asm}">${bestFlag(o.asm) ? dot(bestFlag(o.asm)) : o.alarm ? "⚠ " : ""}${esc(o.name)}</button>`).join("")}</div>`;
     const o = opts.find(q => q.asm === P.asm);
     if (!o) { pick = {step: 1}; return pickHtml(); }
-    if (P.step === 2) return `<h4>${esc(o.name)}: ${esc(L("what failed?"))}<button class="btn sm" data-dg="pickback">◂</button></h4>
+    if (P.step === 2) return `<h4>${esc(L("{part}: what failed?", {part: o.name}))}<button class="btn sm" data-dg="pickback">◂</button></h4>
       <div class="pick">${o.modes.map(([id, lab]) => `<button class="btn" data-mode="${id}">${esc(lab)}</button>`).join("")}</div>`;
     const rows = c.clues.filter(q => !q.pending).map(q => `<button class="btn ${P.ev.includes(q.id) ? "on" : ""}" data-ev="${q.id}">${dot(q.flag)}${esc(META.diag.methods[q.how])} · ${esc(SHORT[q.asm])}</button>`).join("");
     return `<h4>${esc(L("Which clues prove it?"))}<button class="btn sm" data-dg="pickback">◂</button></h4>
@@ -447,15 +451,15 @@ const Diagnose = (() => {
     const acts = `<div class="row" style="margin:6px 0">${ok && rep ? (rep.missing.length ? `<button class="btn" data-dg="market">${esc(L("Get {x} at the market", {x: rep.missing.map(nameOf).join(", ")}))}</button>`
         : `<button class="btn go" data-dg="repair">${esc(L("Repair now"))}</button>`) : ""}<button class="btn" data-dg="close">${esc(L("Close"))}</button></div>`;
     const gave = r.answered === "(gave up)";
-    const head = ok ? `✔ ${esc(r.asm_name)}: ${esc(r.mode)}` : `${gave ? "" : "✘ "}${esc(gave ? L("Called off.") : L("Not it."))} ${esc(L("It was"))} ${esc(r.asm_name)}: ${esc(r.mode)}`;
-    return `<h4>${head}</h4>${sc && ok ? `<div class="stars" aria-label="${sc.stars} stars">${"★".repeat(sc.stars)}${"☆".repeat(3 - sc.stars)}</div>` : ""}
-      ${r.bonus ? `<div>+${r.bonus} ${esc(L("coins sleuth bonus"))}</div>` : r.xp ? `<div>+${r.xp} xp</div>` : ""}
-      ${!ok && r.kind === "problem" ? `<div class="small">${esc(L("The technician came and fixed it (−{n}).", {n: META.callout_fee}))}</div>` : ""}
+    const head = ok ? `✔ ${esc(r.asm_name)}: ${esc(r.mode)}` : `${gave ? "" : "✘ "}${esc(gave ? L("Called off.") : L("Not it."))} ${esc(L("It was {part}: {mode}", {part: r.asm_name, mode: r.mode}))}`;
+    return `<h4>${head}</h4>${sc && ok ? `<div class="stars" aria-label="${esc(L("{n} stars", {n: I18N.num(sc.stars)}))}">${"★".repeat(sc.stars)}${"☆".repeat(3 - sc.stars)}</div>` : ""}
+      ${r.bonus ? `<div>${esc(L("+{n} coins sleuth bonus", {n: I18N.num(r.bonus)}))}</div>` : r.xp ? `<div>+${r.xp} xp</div>` : ""}
+      ${!ok && r.kind === "problem" ? `<div class="small">${esc(L("The technician came and fixed it (−{n}).", {n: I18N.num(META.callout_fee)}))}</div>` : ""}
       ${acts}
       <div class="chain"><div><b>${esc(L("Cause"))}</b><br>${esc(why[0] || "")}</div><span>▸</span><div><b>${esc(L("Mechanism"))}</b><br>${esc(why[1] || "")}</div><span>▸</span><div><b>${esc(L("Symptom"))}</b><br>${esc(why[2] || "")}</div></div>
       ${proved.length ? `<div><b>${esc(L("Your clues that proved it"))}</b>${proved.map(q => `<div class="clue">${dot(q.flag)}<span>${esc(clueText(q))}</span></div>`).join("")}</div>` : ""}
-      ${sc && sc.missed.length ? `<div class="small" style="margin-top:4px"><b>${esc(L("Other checks that would have shown it"))}:</b> ${sc.missed.map(m => esc(m.text)).join(" · ")}</div>` : ""}
-      ${sc ? `<div class="small">${esc(L("Checks {n} · a pro needs {p}", {n: sc.n, p: sc.par}))}${r.hints ? ` · ${esc(L("hints {n}", {n: r.hints}))}` : ""}</div>` : ""}
+      ${sc && sc.missed.length ? `<div class="small" style="margin-top:4px"><b>${esc(L("Other checks that would have shown it:"))}</b> ${sc.missed.map(m => esc(m.text)).join(" · ")}</div>` : ""}
+      ${sc ? `<div class="small">${esc(L("Checks {n} · a pro needs {p}", {n: I18N.num(sc.n), p: I18N.num(sc.par)}))}${r.hints ? ` · ${esc(L("hints {n}", {n: I18N.num(r.hints)}))}` : ""}</div>` : ""}
 `;
   }
 
@@ -493,7 +497,7 @@ const Diagnose = (() => {
     else if (d.dg === "pickback") { pick = pick.step === 3 ? {step: 2, asm: pick.asm} : {step: 1}; render(); }
     else if (d.dg === "back") { view = "notes"; sel = null; render(); }
     else if (d.dg === "quit") {
-      if (S.farm.trouble.kind === "problem" && !confirm(L("Call the technician? It costs {n} coins and you learn what it was.", {n: META.callout_fee}))) return;
+      if (S.farm.trouble.kind === "problem" && !confirm(L("Call the technician? It costs {n} coins and you learn what it was.", {n: I18N.num(META.callout_fee)}))) return;
       send({cmd: "challenge", action: "quit", house: H});
     }
     else if (d.dg === "repair") { const f = d.fault || result.fault; close(); Games.play(f, H); }

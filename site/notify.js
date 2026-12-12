@@ -10,7 +10,8 @@ const Notify = (() => {
   const L = (s, v) => typeof t === "function" ? t(s, v) : v ? s.replace(/\{(\w+)\}/g, (m, k) => k in v ? v[k] : m) : s;
   const PRI = {open: 0, post: 1, page: 2, fund: 3, letter: 4, note: 5, need: 6};
   const TTL = {open: 7000, post: 5000, page: 5000, fund: 5000, letter: 5000, note: 6500, need: 3500};
-  const KICK = {open: "NEW STORY", post: "BY POST", page: "NOTEBOOK", fund: "STORY FUND", letter: "LETTER", note: "GRANDPA'S MARGIN", need: "GOAL MET"};
+  const KICK = {open: L("NEW STORY"), post: L("BY POST"), page: L("NOTEBOOK"), fund: L("STORY FUND"), letter: L("LETTER"), note: L("GRANDPA'S MARGIN"), need: L("GOAL MET")};
+  // (a card's own kicker comes already translated from its caller)
   const TAB_OF = {open: "people", letter: "letters", note: "margins", ready: "notebook"};
   const queue = [];
   let el = null, cur = null, left = 0, last = 0, gap = 0, hover = false, shown = false;
@@ -38,7 +39,7 @@ const Notify = (() => {
   }
   function line(it) {
     const name = it.who ? npcName(it.who) : it.from || "";
-    if (it.kind === "need") return it.n > 1 ? L("{n} goals met · {what}", {n: it.n, what: it.title}) : it.title;
+    if (it.kind === "need") return it.n > 1 ? tn("{n} goal met · {what}", "{n} goals met · {what}", it.n, {n: I18N.num(it.n), what: it.title}) : it.title;
     if (it.kind === "note" || it.kind === "fund" || !it.title) return it.title || name;
     return name ? `${name} · “${it.title}”` : `“${it.title}”`;
   }
@@ -46,9 +47,9 @@ const Notify = (() => {
     build(); cur = it; left = it.ttl || TTL[it.kind] || 5000; shown = false;
     el.className = "k-" + it.kind;
     el.querySelector(".npic").src = pic(it);
-    el.querySelector(".nk").textContent = L(it.kicker || KICK[it.kind]);
+    el.querySelector(".nk").textContent = it.kicker || KICK[it.kind];
     el.querySelector(".nl").textContent = line(it);
-    el.setAttribute("aria-label", `${L(it.kicker || KICK[it.kind])}: ${line(it)}`);
+    el.setAttribute("aria-label", L("{kicker}: {line}", {kicker: it.kicker || KICK[it.kind], line: line(it)}));
     more();
   }
   function more() { if (el) { const m = el.querySelector(".nmore"); m.textContent = queue.length ? "+" + queue.length : ""; m.hidden = !queue.length; } }
@@ -228,7 +229,7 @@ const Notify = (() => {
       if (bd) {
         const n = unreadKeys.length;
         bd.hidden = !n; bd.textContent = n > 9 ? "9+" : String(n);
-        bd.setAttribute("aria-label", L("{n} new in the story", {n}));
+        bd.setAttribute("aria-label", L("{n} new in the story", {n: I18N.num(n)}));
       }
     }
     if (cur && el && !el.hidden) place();

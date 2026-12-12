@@ -1,0 +1,353 @@
+{
+ "_doc": {
+  "note": "Length budgets in visible cells, keyed by the English text (glossary.md, budgets). max: hard limit; soft: true makes it a warning; ctx: px = drawn in the pixel font (id/ms/fil must stay inside its letters after clean()). Sign budgets are the board's width in pixel letters (FONT5 6 px, FONT3 4 px a letter); popup titles 18; crop and upgrade names 2 lines of 10 in the tree."
+ },
+ "Farm": {
+  "max": 8
+ },
+ "Story": {
+  "max": 8
+ },
+ "Market": {
+  "max": 8
+ },
+ "Map": {
+  "max": 8
+ },
+ "Trees": {
+  "max": 8
+ },
+ "More": {
+  "max": 8
+ },
+ "MORE": {
+  "max": 18
+ },
+ "Next ▸": {
+  "max": 10
+ },
+ "Chat ▸": {
+  "max": 10
+ },
+ "Switch": {
+  "max": 12
+ },
+ "Cancel": {
+  "max": 12
+ },
+ "Switch to {lang}? The game restarts; your farm is kept.": {
+  "max": 110,
+  "soft": true
+ },
+ "Offline: the story stays in English until your language can be downloaded.": {
+  "max": 120,
+  "soft": true
+ },
+ "BUYER'S ORDER": {
+  "max": 18,
+  "soft": true
+ },
+ "CALENDAR": {
+  "max": 18,
+  "soft": true
+ },
+ "FARM BOOK": {
+  "max": 18,
+  "soft": true
+ },
+ "MAP": {
+  "max": 18,
+  "soft": true
+ },
+ "MARKET": {
+  "max": 10,
+  "ctx": "px"
+ },
+ "MUSHROOM HOUSE": {
+  "max": 18,
+  "soft": true
+ },
+ "NEIGHBOURS": {
+  "max": 18,
+  "soft": true
+ },
+ "Nenek Aminah's house": {
+  "max": 26,
+  "soft": true
+ },
+ "PLAY IT LIKE AN APP": {
+  "max": 25,
+  "soft": true
+ },
+ "SEEDS & ITEMS": {
+  "max": 18,
+  "soft": true
+ },
+ "STORY": {
+  "max": 18,
+  "soft": true
+ },
+ "TRAVELLING MERCHANT": {
+  "max": 25,
+  "soft": true
+ },
+ "TREES": {
+  "max": 18,
+  "soft": true
+ },
+ "VILLAGE BUS": {
+  "max": 18,
+  "soft": true
+ },
+ "WHAT IS REAL AND WHAT IS GAME": {
+  "max": 35,
+  "soft": true
+ },
+ "Amaranth": {
+  "max": 20,
+  "soft": true
+ },
+ "Banana": {
+  "max": 20,
+  "soft": true
+ },
+ "Bitter gourd": {
+  "max": 20,
+  "soft": true
+ },
+ "Cassava": {
+  "max": 20,
+  "soft": true
+ },
+ "Chili": {
+  "max": 20,
+  "soft": true
+ },
+ "Cocoa": {
+  "max": 20,
+  "soft": true
+ },
+ "Coffee": {
+  "max": 20,
+  "soft": true
+ },
+ "Sweet corn": {
+  "max": 20,
+  "soft": true
+ },
+ "Cucumber": {
+  "max": 20,
+  "soft": true
+ },
+ "Dragon fruit": {
+  "max": 20,
+  "soft": true
+ },
+ "Durian": {
+  "max": 20,
+  "soft": true
+ },
+ "Eggplant": {
+  "max": 20,
+  "soft": true
+ },
+ "Ginger": {
+  "max": 20,
+  "soft": true
+ },
+ "Water spinach": {
+  "max": 20,
+  "soft": true
+ },
+ "Lemongrass": {
+  "max": 20,
+  "soft": true
+ },
+ "Lettuce": {
+  "max": 20,
+  "soft": true
+ },
+ "Long bean": {
+  "max": 20,
+  "soft": true
+ },
+ "Melon": {
+  "max": 20,
+  "soft": true
+ },
+ "Okra": {
+  "max": 20,
+  "soft": true
+ },
+ "Pak choi": {
+  "max": 20,
+  "soft": true
+ },
+ "Papaya": {
+  "max": 20,
+  "soft": true
+ },
+ "Bell pepper": {
+  "max": 20,
+  "soft": true
+ },
+ "Patchouli": {
+  "max": 20,
+  "soft": true
+ },
+ "Pineapple": {
+  "max": 20,
+  "soft": true
+ },
+ "Pumpkin": {
+  "max": 20,
+  "soft": true
+ },
+ "Red rice": {
+  "max": 20,
+  "soft": true
+ },
+ "Rice": {
+  "max": 20,
+  "soft": true
+ },
+ "Shallot": {
+  "max": 20,
+  "soft": true
+ },
+ "Strawberry": {
+  "max": 20,
+  "soft": true
+ },
+ "Sugarcane": {
+  "max": 20,
+  "soft": true
+ },
+ "Sweet potato": {
+  "max": 20,
+  "soft": true
+ },
+ "Tomato": {
+  "max": 20,
+  "soft": true
+ },
+ "Torch ginger": {
+  "max": 20,
+  "soft": true
+ },
+ "Vanilla": {
+  "max": 20,
+  "soft": true
+ },
+ "Watermelon": {
+  "max": 20,
+  "soft": true
+ },
+ "Light-sum watering": {
+  "max": 20,
+  "soft": true
+ },
+ "Shade net": {
+  "max": 20,
+  "soft": true
+ },
+ "Clear cover film": {
+  "max": 20,
+  "soft": true
+ },
+ "Pad-and-fan cooling": {
+  "max": 20,
+  "soft": true
+ },
+ "Fogging": {
+  "max": 20,
+  "soft": true
+ },
+ "Harvest robot": {
+  "max": 20,
+  "soft": true
+ },
+ "Cold room": {
+  "max": 20,
+  "soft": true
+ },
+ "MUSHROOM": {
+  "max": 8,
+  "ctx": "px"
+ },
+ "HOUSE": {
+  "max": 7,
+  "ctx": "px"
+ },
+ "ZOO": {
+  "max": 6,
+  "ctx": "px",
+  "soft": true
+ },
+ "FRESH": {
+  "max": 6,
+  "ctx": "px"
+ },
+ "SALE": {
+  "max": 5,
+  "ctx": "px"
+ },
+ "FOR SALE": {
+  "max": 11,
+  "ctx": "px"
+ },
+ "BUILD HERE": {
+  "max": 12,
+  "ctx": "px",
+  "soft": true
+ },
+ "LATER": {
+  "max": 12,
+  "ctx": "px",
+  "soft": true
+ },
+ "build {house}": {
+  "max": 18,
+  "ctx": "px"
+ },
+ "BUILDING {p}%": {
+  "max": 13,
+  "ctx": "px"
+ },
+ "DONE": {
+  "max": 6,
+  "ctx": "px"
+ },
+ "page {n}": {
+  "max": 22,
+  "ctx": "px"
+ },
+ "NEW STORY": {
+  "max": 22,
+  "soft": true
+ },
+ "BY POST": {
+  "max": 22,
+  "soft": true
+ },
+ "NOTEBOOK": {
+  "max": 22,
+  "soft": true
+ },
+ "STORY FUND": {
+  "max": 22,
+  "soft": true
+ },
+ "LETTER": {
+  "max": 22,
+  "soft": true
+ },
+ "GRANDPA'S MARGIN": {
+  "max": 22,
+  "soft": true
+ },
+ "GOAL MET": {
+  "max": 22,
+  "soft": true
+ }
+}

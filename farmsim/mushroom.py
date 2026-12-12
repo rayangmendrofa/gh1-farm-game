@@ -18,6 +18,8 @@ from __future__ import annotations
 
 from dataclasses import asdict, dataclass
 
+from .i18n import localize, tr
+
 # species: name, baglog price, pack price, flushes, packs per flush (mean), spawn-run hours, fruiting hours,
 #          temperature band (C), lowest humidity for pins (%), how it is unlocked
 # a pack sells for about a kilo of crops at that tier: picking, misting and sweeping are work, and should pay like it
@@ -33,6 +35,7 @@ SPECIES = {
     "lionsmane": dict(name="Lion's mane", local="Jamur pom-pom", bag=200, sell=360, flushes=2, packs=1.5,
                       spawn_h=12.0, fruit_h=4.0, t=(18.0, 25.0), rh=88.0, unlock=("level", 9)),
 }
+SPECIES = localize("mushroom.SPECIES", SPECIES)
 # upgrade: title, what it does, coins, farm level
 UPGRADES = {
     "rack2": ("Second rack", "Room for 12 more baglogs.", 3000, 7),
@@ -41,6 +44,7 @@ UPGRADES = {
     "fan": ("Fresh-air fan", "A timer airs the house every couple of hours, so CO2 never builds up.", 3000, 8),
     "cooler": ("Evaporative cooler", "A wet pad and a fan take five degrees off the air. Shiitake needs it.", 6000, 9),
 }
+UPGRADES = localize("mushroom.UPGRADES", UPGRADES)
 BUILD_COST, BUILD_LEVEL = 4000, 5
 RACK = 12                        # baglogs per rack
 SHADE_C, COOLER_C = 3.0, 5.0     # degrees taken off the outside air
@@ -171,20 +175,20 @@ class Kumbung:
     # ------------------------------------------------------------------ what the farmer does
     def build(self):
         if self.built:
-            raise ValueError("the mushroom house is already built")
+            raise ValueError(tr("the mushroom house is already built"))
         self.built = True
 
     def buy(self, sp: str, n: int):
         if sp not in SPECIES:
-            raise ValueError(f"no species {sp!r}")
+            raise ValueError(tr("no species {sp}", sp=repr(sp)))
         room = self.capacity() - len(self.bags)
         if n < 1 or n > room:
-            raise ValueError(f"room for {room} more baglogs")
+            raise ValueError(tr("room for {n} more baglogs", n=room))
         self.bags += [Bag(sp) for _ in range(n)]
 
     def mist(self):
         if self.boost >= MIST_MAX - 1:
-            raise ValueError("the air is already dripping")
+            raise ValueError(tr("the air is already dripping"))
         self.boost = min(MIST_MAX, self.boost + MIST_RH)
 
     def air(self):
@@ -202,7 +206,7 @@ class Kumbung:
                     got[b.sp] = got.get(b.sp, 0) + b.packs
                 self._next_flush(b)
         if not got:
-            raise ValueError("nothing ready to pick")
+            raise ValueError(tr("nothing ready to pick"))
         self.clean = max(0.0, self.clean - 2.0)
         self.picked += sum(got.values())
         return got
@@ -212,7 +216,7 @@ class Kumbung:
         spent = sum(b.stage == "spent" for b in self.bags)
         mould = sum(b.stage == "mould" for b in self.bags)
         if not spent and not mould:
-            raise ValueError("nothing to take out")
+            raise ValueError(tr("nothing to take out"))
         self.bags = [b for b in self.bags if b.stage not in ("spent", "mould")]
         self.compost += spent
         sacks, self.compost = divmod(self.compost, COMPOST_PER_SACK)

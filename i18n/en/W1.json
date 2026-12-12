@@ -1,0 +1,7285 @@
+{
+ "_meta": {
+  "chunk": "W1",
+  "lang": "en",
+  "source_rev": "1c03b37"
+ },
+ "entries": [
+  {
+   "en": "Tomato",
+   "ref": "crops.CROPS.tomato.name",
+   "who": null,
+   "mood": null,
+   "max": 20,
+   "soft": true,
+   "tr": "",
+   "also": [
+    "crops.CROPS.tomato.short"
+   ]
+  },
+  {
+   "en": "Cherry",
+   "ref": "crops.CROPS.tomato.variants.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Beefsteak",
+   "ref": "crops.CROPS.tomato.variants.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Chili",
+   "ref": "crops.CROPS.chili.name",
+   "who": null,
+   "mood": null,
+   "max": 20,
+   "soft": true,
+   "tr": "",
+   "also": [
+    "crops.CROPS.chili.short"
+   ]
+  },
+  {
+   "en": "Cayenne",
+   "ref": "crops.CROPS.chili.variants.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Bird's eye",
+   "ref": "crops.CROPS.chili.variants.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Lettuce",
+   "ref": "crops.CROPS.lettuce.name",
+   "who": null,
+   "mood": null,
+   "max": 20,
+   "soft": true,
+   "tr": "",
+   "also": [
+    "crops.CROPS.lettuce.short"
+   ]
+  },
+  {
+   "en": "Butterhead",
+   "ref": "crops.CROPS.lettuce.variants.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Romaine",
+   "ref": "crops.CROPS.lettuce.variants.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Cucumber",
+   "ref": "crops.CROPS.cucumber.name",
+   "who": null,
+   "mood": null,
+   "max": 20,
+   "soft": true,
+   "tr": "",
+   "also": [
+    "crops.CROPS.cucumber.short"
+   ]
+  },
+  {
+   "en": "Mini",
+   "ref": "crops.CROPS.cucumber.variants.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "English",
+   "ref": "crops.CROPS.cucumber.variants.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Melon",
+   "ref": "crops.CROPS.melon.name",
+   "who": null,
+   "mood": null,
+   "max": 20,
+   "soft": true,
+   "tr": "",
+   "also": [
+    "crops.CROPS.melon.short"
+   ]
+  },
+  {
+   "en": "Rock melon",
+   "ref": "crops.CROPS.melon.variants.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Golden",
+   "ref": "crops.CROPS.melon.variants.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Water spinach",
+   "ref": "crops.CROPS.kangkung.name",
+   "who": null,
+   "mood": null,
+   "max": 20,
+   "soft": true,
+   "tr": ""
+  },
+  {
+   "en": "Kangkung",
+   "ref": "crops.CROPS.kangkung.short",
+   "who": null,
+   "mood": null,
+   "max": 9,
+   "tr": "",
+   "also": [
+    "crops.CROPS.kangkung.variants.0.0"
+   ]
+  },
+  {
+   "en": "Strawberry",
+   "ref": "crops.CROPS.strawberry.name",
+   "who": null,
+   "mood": null,
+   "max": 20,
+   "soft": true,
+   "tr": "",
+   "also": [
+    "crops.CROPS.strawberry.short"
+   ]
+  },
+  {
+   "en": "Day-neutral",
+   "ref": "crops.CROPS.strawberry.variants.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Amaranth",
+   "ref": "crops.CROPS.amaranth.name",
+   "who": null,
+   "mood": null,
+   "max": 20,
+   "soft": true,
+   "tr": "",
+   "also": [
+    "crops.CROPS.amaranth.short"
+   ]
+  },
+  {
+   "en": "Green bayam",
+   "ref": "crops.CROPS.amaranth.variants.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Red bayam",
+   "ref": "crops.CROPS.amaranth.variants.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pak choi",
+   "ref": "crops.CROPS.pakchoi.name",
+   "who": null,
+   "mood": null,
+   "max": 20,
+   "soft": true,
+   "tr": ""
+  },
+  {
+   "en": "Pak",
+   "ref": "crops.CROPS.pakchoi.short",
+   "who": null,
+   "mood": null,
+   "max": 9,
+   "tr": ""
+  },
+  {
+   "en": "Green pak choi",
+   "ref": "crops.CROPS.pakchoi.variants.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Baby pak choi",
+   "ref": "crops.CROPS.pakchoi.variants.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Long bean",
+   "ref": "crops.CROPS.longbean.name",
+   "who": null,
+   "mood": null,
+   "max": 20,
+   "soft": true,
+   "tr": ""
+  },
+  {
+   "en": "Long",
+   "ref": "crops.CROPS.longbean.short",
+   "who": null,
+   "mood": null,
+   "max": 9,
+   "tr": ""
+  },
+  {
+   "en": "Yard-long",
+   "ref": "crops.CROPS.longbean.variants.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Eggplant",
+   "ref": "crops.CROPS.eggplant.name",
+   "who": null,
+   "mood": null,
+   "max": 20,
+   "soft": true,
+   "tr": "",
+   "also": [
+    "crops.CROPS.eggplant.short"
+   ]
+  },
+  {
+   "en": "Long purple",
+   "ref": "crops.CROPS.eggplant.variants.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Round green",
+   "ref": "crops.CROPS.eggplant.variants.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Shallot",
+   "ref": "crops.CROPS.shallot.name",
+   "who": null,
+   "mood": null,
+   "max": 20,
+   "soft": true,
+   "tr": "",
+   "also": [
+    "crops.CROPS.shallot.short"
+   ]
+  },
+  {
+   "en": "Brebes",
+   "ref": "crops.CROPS.shallot.variants.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Bell pepper",
+   "ref": "crops.CROPS.paprika.name",
+   "who": null,
+   "mood": null,
+   "max": 20,
+   "soft": true,
+   "tr": ""
+  },
+  {
+   "en": "Bell",
+   "ref": "crops.CROPS.paprika.short",
+   "who": null,
+   "mood": null,
+   "max": 9,
+   "tr": ""
+  },
+  {
+   "en": "Red",
+   "ref": "crops.CROPS.paprika.variants.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "crops.CROPS.red_rice.short"
+   ]
+  },
+  {
+   "en": "Yellow",
+   "ref": "crops.CROPS.paprika.variants.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Rice",
+   "ref": "crops.CROPS.rice.name",
+   "who": null,
+   "mood": null,
+   "max": 20,
+   "soft": true,
+   "tr": "",
+   "also": [
+    "crops.CROPS.rice.short"
+   ]
+  },
+  {
+   "en": "IR64",
+   "ref": "crops.CROPS.rice.variants.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pandan wangi",
+   "ref": "crops.CROPS.rice.variants.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Sweet corn",
+   "ref": "crops.CROPS.corn.name",
+   "who": null,
+   "mood": null,
+   "max": 20,
+   "soft": true,
+   "tr": ""
+  },
+  {
+   "en": "Sweet",
+   "ref": "crops.CROPS.corn.short",
+   "who": null,
+   "mood": null,
+   "max": 9,
+   "tr": "",
+   "also": [
+    "crops.CROPS.corn.variants.0.0",
+    "crops.CROPS.sweetpotato.short"
+   ]
+  },
+  {
+   "en": "Ginger",
+   "ref": "crops.CROPS.ginger.name",
+   "who": null,
+   "mood": null,
+   "max": 20,
+   "soft": true,
+   "tr": "",
+   "also": [
+    "crops.CROPS.ginger.short"
+   ]
+  },
+  {
+   "en": "Jahe merah",
+   "ref": "crops.CROPS.ginger.variants.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Cassava",
+   "ref": "crops.CROPS.cassava.name",
+   "who": null,
+   "mood": null,
+   "max": 20,
+   "soft": true,
+   "tr": "",
+   "also": [
+    "crops.CROPS.cassava.short"
+   ]
+  },
+  {
+   "en": "Singkong",
+   "ref": "crops.CROPS.cassava.variants.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Sugarcane",
+   "ref": "crops.CROPS.sugarcane.name",
+   "who": null,
+   "mood": null,
+   "max": 20,
+   "soft": true,
+   "tr": "",
+   "also": [
+    "crops.CROPS.sugarcane.short"
+   ]
+  },
+  {
+   "en": "Tebu",
+   "ref": "crops.CROPS.sugarcane.variants.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Okra",
+   "ref": "crops.CROPS.okra.name",
+   "who": null,
+   "mood": null,
+   "max": 20,
+   "soft": true,
+   "tr": "",
+   "also": [
+    "crops.CROPS.okra.short"
+   ]
+  },
+  {
+   "en": "Green okra",
+   "ref": "crops.CROPS.okra.variants.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Red okra",
+   "ref": "crops.CROPS.okra.variants.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Bitter gourd",
+   "ref": "crops.CROPS.bittergourd.name",
+   "who": null,
+   "mood": null,
+   "max": 20,
+   "soft": true,
+   "tr": ""
+  },
+  {
+   "en": "Bitter",
+   "ref": "crops.CROPS.bittergourd.short",
+   "who": null,
+   "mood": null,
+   "max": 9,
+   "tr": ""
+  },
+  {
+   "en": "Pare",
+   "ref": "crops.CROPS.bittergourd.variants.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pumpkin",
+   "ref": "crops.CROPS.pumpkin.name",
+   "who": null,
+   "mood": null,
+   "max": 20,
+   "soft": true,
+   "tr": "",
+   "also": [
+    "crops.CROPS.pumpkin.short"
+   ]
+  },
+  {
+   "en": "Labu kuning",
+   "ref": "crops.CROPS.pumpkin.variants.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Watermelon",
+   "ref": "crops.CROPS.watermelon.name",
+   "who": null,
+   "mood": null,
+   "max": 20,
+   "soft": true,
+   "tr": "",
+   "also": [
+    "crops.CROPS.watermelon.short"
+   ]
+  },
+  {
+   "en": "Red flesh",
+   "ref": "crops.CROPS.watermelon.variants.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Yellow flesh",
+   "ref": "crops.CROPS.watermelon.variants.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Sweet potato",
+   "ref": "crops.CROPS.sweetpotato.name",
+   "who": null,
+   "mood": null,
+   "max": 20,
+   "soft": true,
+   "tr": ""
+  },
+  {
+   "en": "Ubi ungu",
+   "ref": "crops.CROPS.sweetpotato.variants.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Patchouli",
+   "ref": "crops.CROPS.patchouli.name",
+   "who": null,
+   "mood": null,
+   "max": 20,
+   "soft": true,
+   "tr": "",
+   "also": [
+    "crops.CROPS.patchouli.short"
+   ]
+  },
+  {
+   "en": "Nilam Aceh",
+   "ref": "crops.CROPS.patchouli.variants.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pineapple",
+   "ref": "crops.CROPS.pineapple.name",
+   "who": null,
+   "mood": null,
+   "max": 20,
+   "soft": true,
+   "tr": "",
+   "also": [
+    "crops.CROPS.pineapple.short"
+   ]
+  },
+  {
+   "en": "Nanas madu",
+   "ref": "crops.CROPS.pineapple.variants.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Lemongrass",
+   "ref": "crops.CROPS.lemongrass.name",
+   "who": null,
+   "mood": null,
+   "max": 20,
+   "soft": true,
+   "tr": "",
+   "also": [
+    "crops.CROPS.lemongrass.short"
+   ]
+  },
+  {
+   "en": "Serai dapur",
+   "ref": "crops.CROPS.lemongrass.variants.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Torch ginger",
+   "ref": "crops.CROPS.torchginger.name",
+   "who": null,
+   "mood": null,
+   "max": 20,
+   "soft": true,
+   "tr": ""
+  },
+  {
+   "en": "Torch",
+   "ref": "crops.CROPS.torchginger.short",
+   "who": null,
+   "mood": null,
+   "max": 9,
+   "tr": ""
+  },
+  {
+   "en": "Kecombrang",
+   "ref": "crops.CROPS.torchginger.variants.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Papaya",
+   "ref": "crops.CROPS.papaya.name",
+   "who": null,
+   "mood": null,
+   "max": 20,
+   "soft": true,
+   "tr": "",
+   "also": [
+    "crops.CROPS.papaya.short"
+   ]
+  },
+  {
+   "en": "Calina",
+   "ref": "crops.CROPS.papaya.variants.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Banana",
+   "ref": "crops.CROPS.banana.name",
+   "who": null,
+   "mood": null,
+   "max": 20,
+   "soft": true,
+   "tr": "",
+   "also": [
+    "crops.CROPS.banana.short"
+   ]
+  },
+  {
+   "en": "Pisang barangan",
+   "ref": "crops.CROPS.banana.variants.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Dragon fruit",
+   "ref": "crops.CROPS.dragonfruit.name",
+   "who": null,
+   "mood": null,
+   "max": 20,
+   "soft": true,
+   "tr": ""
+  },
+  {
+   "en": "Dragon",
+   "ref": "crops.CROPS.dragonfruit.short",
+   "who": null,
+   "mood": null,
+   "max": 9,
+   "tr": ""
+  },
+  {
+   "en": "Buah naga merah",
+   "ref": "crops.CROPS.dragonfruit.variants.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Red rice",
+   "ref": "crops.CROPS.red_rice.name",
+   "who": null,
+   "mood": null,
+   "max": 20,
+   "soft": true,
+   "tr": ""
+  },
+  {
+   "en": "Padi merah Hulayo",
+   "ref": "crops.CROPS.red_rice.variants.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Coffee",
+   "ref": "crops.CROPS.coffee.name",
+   "who": null,
+   "mood": null,
+   "max": 20,
+   "soft": true,
+   "tr": "",
+   "also": [
+    "crops.CROPS.coffee.short"
+   ]
+  },
+  {
+   "en": "Robusta",
+   "ref": "crops.CROPS.coffee.variants.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Cocoa",
+   "ref": "crops.CROPS.cocoa.name",
+   "who": null,
+   "mood": null,
+   "max": 20,
+   "soft": true,
+   "tr": "",
+   "also": [
+    "crops.CROPS.cocoa.short"
+   ]
+  },
+  {
+   "en": "Kakao lindak",
+   "ref": "crops.CROPS.cocoa.variants.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Vanilla",
+   "ref": "crops.CROPS.vanilla.name",
+   "who": null,
+   "mood": null,
+   "max": 20,
+   "soft": true,
+   "tr": "",
+   "also": [
+    "crops.CROPS.vanilla.short"
+   ]
+  },
+  {
+   "en": "Vanili",
+   "ref": "crops.CROPS.vanilla.variants.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Durian",
+   "ref": "crops.CROPS.durian.name",
+   "who": null,
+   "mood": null,
+   "max": 20,
+   "soft": true,
+   "tr": "",
+   "also": [
+    "crops.CROPS.durian.short"
+   ]
+  },
+  {
+   "en": "Durian Hulayo",
+   "ref": "crops.CROPS.durian.variants.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pest boom sprayer",
+   "ref": "machines.MACHINES.sprayer.1",
+   "who": "greenhouse",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Sprays a pest outbreak the hour it starts, with neem oil from the shed.",
+   "ref": "machines.MACHINES.sprayer.2",
+   "who": "greenhouse",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Float valves on the stock tanks",
+   "ref": "machines.MACHINES.doser.1",
+   "who": "greenhouse",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Tops up stock tanks A and B from the shed's fertiliser sacks, and the acid jug from its cans, when they run low.",
+   "ref": "machines.MACHINES.doser.2",
+   "who": "greenhouse",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Auto-seeder",
+   "ref": "machines.MACHINES.seeder.1",
+   "who": "greenhouse",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Replants a harvested bed with the same crop, from the shed's seed packets.",
+   "ref": "machines.MACHINES.seeder.2",
+   "who": "greenhouse",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Auto-feeders",
+   "ref": "machines.MACHINES.feeder.1",
+   "who": "ranch",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Tops up every pen from the shed's grain, hay, pellets and fertiliser.",
+   "ref": "machines.MACHINES.feeder.2",
+   "who": "ranch",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Egg belt and milking machine",
+   "ref": "machines.MACHINES.collector.1",
+   "who": "ranch",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Collects eggs, milk, wool, truffles and mangoes into the basket every hour.",
+   "ref": "machines.MACHINES.collector.2",
+   "who": "ranch",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Manure scraper and pond filter",
+   "ref": "machines.MACHINES.scraper.1",
+   "who": "ranch",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Cleans each pen when it gets dirty.",
+   "ref": "machines.MACHINES.scraper.2",
+   "who": "ranch",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Harvest trolley",
+   "ref": "machines.MACHINES.picker.1",
+   "who": "mushroom",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Picks ready mushrooms, takes out spent bags and sweeps the floor.",
+   "ref": "machines.MACHINES.picker.2",
+   "who": "mushroom",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pickup truck and a market stall",
+   "ref": "machines.MACHINES.truck.1",
+   "who": "market",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Sells the whole basket at the market every evening.",
+   "ref": "machines.MACHINES.truck.2",
+   "who": "market",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Greenhouses",
+   "ref": "machines.AREAS.greenhouse",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "decor.PLACES.gh"
+   ]
+  },
+  {
+   "en": "Ranch",
+   "ref": "machines.AREAS.ranch",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Mushroom house",
+   "ref": "machines.AREAS.mushroom",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Selling and the shed",
+   "ref": "machines.AREAS.market",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Repairs",
+   "ref": "machines.AREAS.repairs",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Technician",
+   "ref": "machines.STAFF.yuni.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Finds and fixes a greenhouse fault within the hour, with tools and parts from the shed.",
+   "ref": "machines.STAFF.yuni.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ranch hand",
+   "ref": "machines.STAFF.ita.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Feeds, cleans, pets and treats every pen, and collects what they make.",
+   "ref": "machines.STAFF.ita.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Farm manager",
+   "ref": "machines.STAFF.halawa.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Keeps the shed stocked with seed, feed, sacks and neem, and sells the basket every evening.",
+   "ref": "machines.STAFF.halawa.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Motorbike",
+   "ref": "vehicles.VEHICLES.bike.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A second-hand motorbike, Pak Halawa's choice. Ride at three times walking speed on the farm and in the village.",
+   "ref": "vehicles.VEHICLES.bike.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Car",
+   "ref": "vehicles.VEHICLES.car.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A sturdy old family car. Drive to Gawalo for Nenek, the big market and the seed wholesaler, and one day to the airport.",
+   "ref": "vehicles.VEHICLES.car.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A bigger pond with a jetty",
+   "ref": "endeavours.ENDEAVOURS.jetty.1",
+   "who": "empang",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Doubles the fish pond and adds a jetty: fish from it yourself once a day.",
+   "ref": "endeavours.ENDEAVOURS.jetty.2",
+   "who": "empang",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The fishing hut",
+   "ref": "endeavours.ENDEAVOURS.hut.1",
+   "who": "empang",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Anglers pay to fish at your empang every day: most in the dry season and at weekends.",
+   "ref": "endeavours.ENDEAVOURS.hut.2",
+   "who": "empang",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The petting zoo",
+   "ref": "endeavours.ENDEAVOURS.zoo.1",
+   "who": "zoo",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Goats and rabbits by the barn. Visitors pay at the gate, more at weekends; a clean barn keeps them coming.",
+   "ref": "endeavours.ENDEAVOURS.zoo.2",
+   "who": "zoo",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The village well",
+   "ref": "projects.PROJECTS.well.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A new pump on the old well",
+   "ref": "projects.PROJECTS.well.2.0.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pipes to every yard",
+   "ref": "projects.PROJECTS.well.2.1.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A water tower for Molaö",
+   "ref": "projects.PROJECTS.well.2.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "No more cranking the handle at dawn: Bu Sari says her shoulders thank you.",
+   "ref": "projects.PROJECTS.well.2.0.3",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Clean water at every back door in Molaö, and the queue at the well becomes a chat by the tap.",
+   "ref": "projects.PROJECTS.well.2.1.3",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A tank on stilts above the roofs, full through the driest kemarau.",
+   "ref": "projects.PROJECTS.well.2.2.3",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The new pump! I filled two buckets before the rooster had finished. My shoulders send their thanks.",
+   "ref": "projects.PROJECTS.well.2.0.4.1",
+   "who": "sari",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A tap in every yard. My bees found the new one before I did. They have taste, those bees.",
+   "ref": "projects.PROJECTS.well.2.1.4.1",
+   "who": "darto",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Your grandfather carried water up this hill every morning for forty years. Now nobody has to.",
+   "ref": "projects.PROJECTS.well.2.2.4.1",
+   "who": "faogoli",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "SD Molaö's school garden",
+   "ref": "projects.PROJECTS.school.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Raised beds and seed",
+   "ref": "projects.PROJECTS.school.2.0.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A little greenhouse with a PLC",
+   "ref": "projects.PROJECTS.school.2.1.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A science room",
+   "ref": "projects.PROJECTS.school.2.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Twenty children, one bed each, and a fierce contest over the biggest kangkung.",
+   "ref": "projects.PROJECTS.school.2.0.3",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Kak Yuni wires it, Bu Guru Ernita teaches it: the class learns how machines think.",
+   "ref": "projects.PROJECTS.school.2.1.3",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Microscopes, a weather station and a shelf of books from Gawalo, for the whole school.",
+   "ref": "projects.PROJECTS.school.2.2.3",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Raised beds! The children have named every seedling already. One of them is called Pak Halawa.",
+   "ref": "projects.PROJECTS.school.2.0.4.1",
+   "who": "ernita",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A greenhouse with a PLC, in a primary school. I'll teach them ladder logic. Bu Guru says no shouting at relays.",
+   "ref": "projects.PROJECTS.school.2.1.4.1",
+   "who": "yuni",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Rozi looked at a drop of river water under the microscope and won't drink from Sungai Maö again. Lina wants to be a scientist now. Or a kite.",
+   "ref": "projects.PROJECTS.school.2.2.4.1",
+   "who": "yasokhi",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Gereja Molaö's roof",
+   "ref": "projects.PROJECTS.church.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Patch the leaks",
+   "ref": "projects.PROJECTS.church.2.0.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "New zinc over the nave",
+   "ref": "projects.PROJECTS.church.2.1.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The bell tower",
+   "ref": "projects.PROJECTS.church.2.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "No more buckets in the aisle on Sunday: the choir sings dry.",
+   "ref": "projects.PROJECTS.church.2.0.3",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A roof that still roars in the rain, but keeps every drop of it outside.",
+   "ref": "projects.PROJECTS.church.2.1.3",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A bell the whole valley hears, rung for weddings, for storms and for the boats coming home.",
+   "ref": "projects.PROJECTS.church.2.2.3",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Dry pews on Sunday! The choir sang so loud the buckets would have rattled, if we still needed any.",
+   "ref": "projects.PROJECTS.church.2.0.4.1",
+   "who": "lase",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "New zinc on the church. Ina says the rain on it sounds like applause now, and she's not wrong.",
+   "ref": "projects.PROJECTS.church.2.1.4.1",
+   "who": "yasokhi",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The bell rang this morning and every dog from here to Talewu answered. I'm writing it in every letter I carry.",
+   "ref": "projects.PROJECTS.church.2.2.4.1",
+   "who": "ndruru",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pasar Molaö's market hall",
+   "ref": "projects.PROJECTS.market.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A roof over the stalls",
+   "ref": "projects.PROJECTS.market.2.0.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A cold counter",
+   "ref": "projects.PROJECTS.market.2.1.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A hall and a weigh-house",
+   "ref": "projects.PROJECTS.market.2.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ina Mawar's tarps retire: Monday market goes on, rain or shine.",
+   "ref": "projects.PROJECTS.market.2.0.3",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Fish, milk and greens stay fresh till closing, and nobody sells at a loss by noon.",
+   "ref": "projects.PROJECTS.market.2.1.3",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Honest scales and a proper hall: buyers come from all along the coast.",
+   "ref": "projects.PROJECTS.market.2.2.3",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A roof over the stalls! Rain or shine, Pasar Senin goes on. And under a roof I hear every rumour twice.",
+   "ref": "projects.PROJECTS.market.2.0.4.1",
+   "who": "mawar",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A cold counter. Fresh till closing means fair prices all day. Good for the village; very good for business.",
+   "ref": "projects.PROJECTS.market.2.1.4.1",
+   "who": "hendra",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A proper market hall! The best market hall in the world, I announced from the steps. Nobody asked, but they clapped.",
+   "ref": "projects.PROJECTS.market.2.2.4.1",
+   "who": "jeremy",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Puskesmas Molaö",
+   "ref": "projects.PROJECTS.clinic.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A first-aid room",
+   "ref": "projects.PROJECTS.clinic.2.0.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A vet corner for the ranchers",
+   "ref": "projects.PROJECTS.clinic.2.1.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "An ambulance boat",
+   "ref": "projects.PROJECTS.clinic.2.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "dr. Rina gets a room with a door, and the farmers get stitched up without a bus ride.",
+   "ref": "projects.PROJECTS.clinic.2.0.3",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ita brings the calves in herself: the whole south road's animals are looked after.",
+   "ref": "projects.PROJECTS.clinic.2.1.3",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A fast boat at Talewu for the nights the road to Gawalo is too slow.",
+   "ref": "projects.PROJECTS.clinic.2.2.3",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A room with a door! Splinters, stitches, sunburn: bring them all to me. And wear a hat, please.",
+   "ref": "projects.PROJECTS.clinic.2.0.4.1",
+   "who": "rina",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A vet corner! Ita carried the first calf in herself. From the whole Zebua family: thank you.",
+   "ref": "projects.PROJECTS.clinic.2.1.4.1",
+   "who": "zebua",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "An ambulance boat at Talewu. The fastest thing on the coast, the fishermen say. May it be needed rarely.",
+   "ref": "projects.PROJECTS.clinic.2.2.4.1",
+   "who": "zalukhu",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Talewu harbour",
+   "ref": "projects.PROJECTS.harbour.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A new slipway",
+   "ref": "projects.PROJECTS.harbour.2.0.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "An ice house for the catch",
+   "ref": "projects.PROJECTS.harbour.2.1.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A breakwater",
+   "ref": "projects.PROJECTS.harbour.2.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ama Dodo hauls his boat up without the whole family pulling on the rope.",
+   "ref": "projects.PROJECTS.harbour.2.0.3",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Fish keeps on ice till market, so the boats sell it at a fair price.",
+   "ref": "projects.PROJECTS.harbour.2.1.3",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A wall of stone against the storm swell: the boats sleep safe in the bay.",
+   "ref": "projects.PROJECTS.harbour.2.2.3",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A slipway! The boat comes up like butter on a hot plate. My son already wants to be its captain.",
+   "ref": "projects.PROJECTS.harbour.2.0.4.1",
+   "who": "dodo",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "An ice house for the catch. The boats can wait for a fair price now, instead of selling in a hurry.",
+   "ref": "projects.PROJECTS.harbour.2.1.4.1",
+   "who": "zalukhu",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A breakwater! The boats sleep safe and the fish price climbs. Everyone wins. Me especially.",
+   "ref": "projects.PROJECTS.harbour.2.2.4.1",
+   "who": "hendra",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The south road",
+   "ref": "projects.PROJECTS.road.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Fill the potholes through Molaö",
+   "ref": "projects.PROJECTS.road.2.0.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A bridge over the Sungai Maö",
+   "ref": "projects.PROJECTS.road.2.1.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Tar all the way to Gawalo",
+   "ref": "projects.PROJECTS.road.2.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pak Halawa's bus stops rattling, and so do his passengers.",
+   "ref": "projects.PROJECTS.road.2.0.3",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "No more waiting for the river to drop after the rain: the road stays open all year.",
+   "ref": "projects.PROJECTS.road.2.1.3",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Thirty-four smooth kilometres to the city, the airport and Nenek's gate.",
+   "ref": "projects.PROJECTS.road.2.2.3",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "No more potholes through Molaö! My passengers have stopped holding on to their teeth.",
+   "ref": "projects.PROJECTS.road.2.0.4.1",
+   "who": "halawa",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A bridge over the Sungai Maö. Good roads are good business. For everyone, I suppose.",
+   "ref": "projects.PROJECTS.road.2.1.4.1",
+   "who": "budi",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Tar all the way to Gawalo! Thirty years of potholes and now the bus purrs. Your Nenek is an hour away.",
+   "ref": "projects.PROJECTS.road.2.2.4.1",
+   "who": "halawa",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Coop",
+   "ref": "decor.PLACES.coop",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pig sty",
+   "ref": "decor.PLACES.pigs",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "ranch.PENS.pigs.0"
+   ]
+  },
+  {
+   "en": "Barn",
+   "ref": "decor.PLACES.barn",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pond",
+   "ref": "decor.PLACES.pond",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Meadow",
+   "ref": "decor.PLACES.pasture",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Grove",
+   "ref": "decor.PLACES.orchard",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Dust-bath tyre",
+   "ref": "decor.DECOR.0.2",
+   "who": "decor:coop_dustbath",
+   "mood": "coop",
+   "max": null,
+   "tr": "",
+   "also": [
+    "progress.COSMETICS.29.2"
+   ]
+  },
+  {
+   "en": "An old motorbike tyre full of sand and stove ash. One hen always gets there first.",
+   "ref": "decor.DECOR.0.4",
+   "who": "decor:coop_dustbath",
+   "mood": "coop",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Bamboo wind chime",
+   "ref": "decor.DECOR.1.2",
+   "who": "decor:coop_chime",
+   "mood": "coop",
+   "max": null,
+   "tr": "",
+   "also": [
+    "progress.COSMETICS.30.2"
+   ]
+  },
+  {
+   "en": "Cut from the clump by Sungai Maö. It knocks softly whenever the sea breeze turns.",
+   "ref": "decor.DECOR.1.4",
+   "who": "decor:coop_chime",
+   "mood": "coop",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Grandpa's perch ladder",
+   "ref": "decor.DECOR.2.2",
+   "who": "decor:coop_ladder",
+   "mood": "coop",
+   "max": null,
+   "tr": "",
+   "also": [
+    "progress.COSMETICS.31.2"
+   ]
+  },
+  {
+   "en": "His old mango ladder, now a roost. Whoever sits on the top rung rules the yard that day.",
+   "ref": "decor.DECOR.2.4",
+   "who": "decor:coop_ladder",
+   "mood": "coop",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pandan nest baskets",
+   "ref": "decor.DECOR.3.2",
+   "who": "decor:coop_baskets",
+   "mood": "coop",
+   "max": null,
+   "tr": "",
+   "also": [
+    "progress.COSMETICS.32.2"
+   ]
+  },
+  {
+   "en": "Woven by Ina Yasokhi between pouches. Hens lay better in a nest that smells of the market.",
+   "ref": "decor.DECOR.3.4",
+   "who": "decor:coop_baskets",
+   "mood": "coop",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Rooster weathervane",
+   "ref": "decor.DECOR.4.2",
+   "who": "decor:coop_vane",
+   "mood": "coop",
+   "max": null,
+   "tr": "",
+   "also": [
+    "progress.COSMETICS.33.2"
+   ]
+  },
+  {
+   "en": "Beaten from a biscuit tin by a smith in Talewu. It points wherever the rain is coming from.",
+   "ref": "decor.DECOR.4.4",
+   "who": "decor:coop_vane",
+   "mood": "coop",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Clay-lined wallow",
+   "ref": "decor.DECOR.5.2",
+   "who": "decor:sty_wallow",
+   "mood": "pigs",
+   "max": null,
+   "tr": "",
+   "also": [
+    "progress.COSMETICS.34.2"
+   ]
+  },
+  {
+   "en": "Dug deeper and lined with clay from the paddy edge. In the rain it turns into a pig spa.",
+   "ref": "decor.DECOR.5.4",
+   "who": "decor:sty_wallow",
+   "mood": "pigs",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Coconut scratching post",
+   "ref": "decor.DECOR.6.2",
+   "who": "decor:sty_post",
+   "mood": "pigs",
+   "max": null,
+   "tr": "",
+   "also": [
+    "progress.COSMETICS.35.2"
+   ]
+  },
+  {
+   "en": "A coconut stump wrapped in old rope. Itchy backs come from the whole sty.",
+   "ref": "decor.DECOR.6.4",
+   "who": "decor:sty_post",
+   "mood": "pigs",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Banana-leaf shade",
+   "ref": "decor.DECOR.7.2",
+   "who": "decor:sty_shade",
+   "mood": "pigs",
+   "max": null,
+   "tr": "",
+   "also": [
+    "progress.COSMETICS.36.2"
+   ]
+  },
+  {
+   "en": "Four bamboo poles and fresh leaves every market day. The coolest spot on the farm at noon.",
+   "ref": "decor.DECOR.7.4",
+   "who": "decor:sty_shade",
+   "mood": "pigs",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Transistor radio",
+   "ref": "decor.DECOR.8.2",
+   "who": "decor:sty_radio",
+   "mood": "pigs",
+   "max": null,
+   "tr": "",
+   "also": [
+    "progress.COSMETICS.37.2"
+   ]
+  },
+  {
+   "en": "Tuned to Radio Hulayo. The pigs settle for dangdut and fidget through the fish prices.",
+   "ref": "decor.DECOR.8.4",
+   "who": "decor:sty_radio",
+   "mood": "pigs",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Bamboo shower",
+   "ref": "decor.DECOR.9.2",
+   "who": "decor:sty_shower",
+   "mood": "pigs",
+   "max": null,
+   "tr": "",
+   "also": [
+    "progress.COSMETICS.38.2"
+   ]
+  },
+  {
+   "en": "On hot afternoons a split-bamboo pipe trickles cool water into a stone basin.",
+   "ref": "decor.DECOR.9.4",
+   "who": "decor:sty_shower",
+   "mood": "pigs",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Haystack and fork",
+   "ref": "decor.DECOR.10.2",
+   "who": "decor:barn_hay",
+   "mood": "barn",
+   "max": null,
+   "tr": "",
+   "also": [
+    "progress.COSMETICS.39.2"
+   ]
+  },
+  {
+   "en": "Rice straw from Fanuwö, stacked the way the paddy farmers do it. Sparrows think it's theirs.",
+   "ref": "decor.DECOR.10.4",
+   "who": "decor:barn_hay",
+   "mood": "barn",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Swallow nests",
+   "ref": "decor.DECOR.11.2",
+   "who": "decor:barn_swallows",
+   "mood": "barn",
+   "max": null,
+   "tr": "",
+   "also": [
+    "progress.COSMETICS.40.2"
+   ]
+  },
+  {
+   "en": "Mud cups under the eaves. They leave at dawn and come home just before the bus does.",
+   "ref": "decor.DECOR.11.4",
+   "who": "decor:barn_swallows",
+   "mood": "barn",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Coconut-husk cow brush",
+   "ref": "decor.DECOR.12.2",
+   "who": "decor:barn_brush",
+   "mood": "barn",
+   "max": null,
+   "tr": "",
+   "also": [
+    "progress.COSMETICS.41.2"
+   ]
+  },
+  {
+   "en": "A husk brush on a post. The cows queue for it like the bus at Simpang Mangga.",
+   "ref": "decor.DECOR.12.4",
+   "who": "decor:barn_brush",
+   "mood": "barn",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Storm lantern",
+   "ref": "decor.DECOR.13.2",
+   "who": "decor:barn_lantern",
+   "mood": "barn",
+   "max": null,
+   "tr": "",
+   "also": [
+    "progress.COSMETICS.42.2"
+   ]
+  },
+  {
+   "en": "A hurricane lamp by the barn door, lit at dusk. Moths come from three fields away.",
+   "ref": "decor.DECOR.13.4",
+   "who": "decor:barn_lantern",
+   "mood": "barn",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Barn mural",
+   "ref": "decor.DECOR.14.2",
+   "who": "decor:barn_mural",
+   "mood": "barn",
+   "max": null,
+   "tr": "",
+   "also": [
+    "progress.COSMETICS.43.2"
+   ]
+  },
+  {
+   "en": "Painted by the kids of SD Molaö: the sea, the hill, the blue bus, and a lamp facing the water.",
+   "ref": "decor.DECOR.14.4",
+   "who": "decor:barn_mural",
+   "mood": "barn",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Lotus patch",
+   "ref": "decor.DECOR.15.2",
+   "who": "decor:pond_lotus",
+   "mood": "pond",
+   "max": null,
+   "tr": "",
+   "also": [
+    "progress.COSMETICS.44.2"
+   ]
+  },
+  {
+   "en": "Pink lotus that open with the sun and close at dusk. A frog has claimed the biggest pad.",
+   "ref": "decor.DECOR.15.4",
+   "who": "decor:pond_lotus",
+   "mood": "pond",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Bamboo spout",
+   "ref": "decor.DECOR.16.2",
+   "who": "decor:pond_spout",
+   "mood": "pond",
+   "max": null,
+   "tr": "",
+   "also": [
+    "progress.COSMETICS.45.2"
+   ]
+  },
+  {
+   "en": "A split-bamboo pipe that pours spring water into the pond. In the rain it really sings.",
+   "ref": "decor.DECOR.16.4",
+   "who": "decor:pond_spout",
+   "mood": "pond",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Folowi bench",
+   "ref": "decor.DECOR.17.2",
+   "who": "decor:pond_bench",
+   "mood": "pond",
+   "max": null,
+   "tr": "",
+   "also": [
+    "progress.COSMETICS.46.2"
+   ]
+  },
+  {
+   "en": "A bench with two cups on a tray: water for the road behind you, coffee for the talk ahead.",
+   "ref": "decor.DECOR.17.4",
+   "who": "decor:pond_bench",
+   "mood": "pond",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Egret perch",
+   "ref": "decor.DECOR.18.2",
+   "who": "decor:pond_egret",
+   "mood": "pond",
+   "max": null,
+   "tr": "",
+   "also": [
+    "progress.COSMETICS.47.2"
+   ]
+  },
+  {
+   "en": "A bamboo stake in the shallows. A white egret visits most mornings and judges your fish.",
+   "ref": "decor.DECOR.18.4",
+   "who": "decor:pond_egret",
+   "mood": "pond",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Floating lamps",
+   "ref": "decor.DECOR.19.2",
+   "who": "decor:pond_lamps",
+   "mood": "pond",
+   "max": null,
+   "tr": "",
+   "also": [
+    "progress.COSMETICS.48.2"
+   ]
+  },
+  {
+   "en": "Coconut-shell lamps that drift on the water at night. On Malam Sinaru there are many more.",
+   "ref": "decor.DECOR.19.4",
+   "who": "decor:pond_lamps",
+   "mood": "pond",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Bamboo water wheel",
+   "ref": "decor.DECOR.20.2",
+   "who": "decor:pond_wheel",
+   "mood": "pond",
+   "max": null,
+   "tr": "",
+   "also": [
+    "progress.COSMETICS.49.2"
+   ]
+  },
+  {
+   "en": "A creaking kincir that lifts water to aerate the pond. Ama Dodo says the fish like the noise.",
+   "ref": "decor.DECOR.20.4",
+   "who": "decor:pond_wheel",
+   "mood": "pond",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Orchid rack",
+   "ref": "decor.DECOR.21.2",
+   "who": "decor:gh_orchids",
+   "mood": "gh",
+   "max": null,
+   "tr": "",
+   "also": [
+    "progress.COSMETICS.50.2"
+   ]
+  },
+  {
+   "en": "Moon orchids in coconut-husk pots, hung on the shady wall where the fans breathe out.",
+   "ref": "decor.DECOR.21.4",
+   "who": "decor:gh_orchids",
+   "mood": "gh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Rain barrel",
+   "ref": "decor.DECOR.22.2",
+   "who": "decor:gh_barrel",
+   "mood": "gh",
+   "max": null,
+   "tr": "",
+   "also": [
+    "progress.COSMETICS.51.2"
+   ]
+  },
+  {
+   "en": "Fed from the gutter. It fills in the rain and slowly empties on the dry days.",
+   "ref": "decor.DECOR.22.4",
+   "who": "decor:gh_barrel",
+   "mood": "gh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Greenhouse cat",
+   "ref": "decor.DECOR.23.2",
+   "who": "decor:gh_cat",
+   "mood": "gh",
+   "max": null,
+   "tr": "",
+   "also": [
+    "progress.COSMETICS.52.2"
+   ]
+  },
+  {
+   "en": "A ginger stray who took the warmest roof on the coast. Yuni calls her the cooling inspector.",
+   "ref": "decor.DECOR.23.4",
+   "who": "decor:gh_cat",
+   "mood": "gh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "String lights",
+   "ref": "decor.DECOR.24.2",
+   "who": "decor:gh_lights",
+   "mood": "gh",
+   "max": null,
+   "tr": "",
+   "also": [
+    "progress.COSMETICS.53.2"
+   ]
+  },
+  {
+   "en": "Warm bulbs along the eaves, lit after dark. The geckos come for the moths.",
+   "ref": "decor.DECOR.24.4",
+   "who": "decor:gh_lights",
+   "mood": "gh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Carved name-board",
+   "ref": "decor.DECOR.25.2",
+   "who": "decor:gh_board",
+   "mood": "gh",
+   "max": null,
+   "tr": "",
+   "also": [
+    "progress.COSMETICS.54.2"
+   ]
+  },
+  {
+   "en": "A plank carved in the Sowahau style: the house's name and the year its first pump ran.",
+   "ref": "decor.DECOR.25.4",
+   "who": "decor:gh_board",
+   "mood": "gh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Wildflower patches",
+   "ref": "decor.DECOR.26.2",
+   "who": "decor:meadow_flowers",
+   "mood": "pasture",
+   "max": null,
+   "tr": "",
+   "also": [
+    "progress.COSMETICS.55.2"
+   ]
+  },
+  {
+   "en": "Clumps of yellow and purple the sheep politely walk around. The bees don't.",
+   "ref": "decor.DECOR.26.4",
+   "who": "decor:meadow_flowers",
+   "mood": "pasture",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Lead ewe's bell",
+   "ref": "decor.DECOR.27.2",
+   "who": "decor:meadow_bell",
+   "mood": "pasture",
+   "max": null,
+   "tr": "",
+   "also": [
+    "progress.COSMETICS.56.2"
+   ]
+  },
+  {
+   "en": "A little brass bell for the ewe who leads. You can find the flock in any fog.",
+   "ref": "decor.DECOR.27.4",
+   "who": "decor:meadow_bell",
+   "mood": "pasture",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Kite on a stake",
+   "ref": "decor.DECOR.28.2",
+   "who": "decor:meadow_kite",
+   "mood": "pasture",
+   "max": null,
+   "tr": "",
+   "also": [
+    "progress.COSMETICS.57.2"
+   ]
+  },
+  {
+   "en": "Left over from Hari Ulayang. It climbs with the wind and sulks on the grass when it rains.",
+   "ref": "decor.DECOR.28.4",
+   "who": "decor:meadow_kite",
+   "mood": "pasture",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Stargazing mat",
+   "ref": "decor.DECOR.29.2",
+   "who": "decor:meadow_mat",
+   "mood": "pasture",
+   "max": null,
+   "tr": "",
+   "also": [
+    "progress.COSMETICS.58.2"
+   ]
+  },
+  {
+   "en": "A pandan mat on the hump of the meadow, for dry-season nights when the sky is full.",
+   "ref": "decor.DECOR.29.4",
+   "who": "decor:meadow_mat",
+   "mood": "pasture",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ketapang shade tree",
+   "ref": "decor.DECOR.30.2",
+   "who": "decor:meadow_ketapang",
+   "mood": "pasture",
+   "max": null,
+   "tr": "",
+   "also": [
+    "progress.COSMETICS.59.2"
+   ]
+  },
+  {
+   "en": "A sea-almond with a tyre swing. Its leaves go red before the rains, then grow back.",
+   "ref": "decor.DECOR.30.4",
+   "who": "decor:meadow_ketapang",
+   "mood": "pasture",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Mangoes for passers-by",
+   "ref": "decor.DECOR.31.2",
+   "who": "decor:grove_basket",
+   "mood": "orchard",
+   "max": null,
+   "tr": "",
+   "also": [
+    "progress.COSMETICS.60.2"
+   ]
+  },
+  {
+   "en": "A basket by the gate. As we say here, who plants a mango plants for a stranger.",
+   "ref": "decor.DECOR.31.4",
+   "who": "decor:grove_basket",
+   "mood": "orchard",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Log beehive",
+   "ref": "decor.DECOR.32.2",
+   "who": "decor:grove_hive",
+   "mood": "orchard",
+   "max": null,
+   "tr": "",
+   "also": [
+    "progress.COSMETICS.61.2"
+   ]
+  },
+  {
+   "en": "A hollow log hive, hung the way Darto learned it in Sabah. Mango flowers set better with bees.",
+   "ref": "decor.DECOR.32.4",
+   "who": "decor:grove_hive",
+   "mood": "orchard",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hammock",
+   "ref": "decor.DECOR.33.2",
+   "who": "decor:grove_hammock",
+   "mood": "orchard",
+   "max": null,
+   "tr": "",
+   "also": [
+    "progress.COSMETICS.62.2"
+   ]
+  },
+  {
+   "en": "Slung between a mango and a post. Officially for checking the fruit.",
+   "ref": "decor.DECOR.33.4",
+   "who": "decor:grove_hammock",
+   "mood": "orchard",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Owl box",
+   "ref": "decor.DECOR.34.2",
+   "who": "decor:grove_owl",
+   "mood": "orchard",
+   "max": null,
+   "tr": "",
+   "also": [
+    "progress.COSMETICS.63.2"
+   ]
+  },
+  {
+   "en": "A nest box on a pole. The barn owl who lives there keeps the rats out of the mangoes.",
+   "ref": "decor.DECOR.34.4",
+   "who": "decor:grove_owl",
+   "mood": "orchard",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Grove lanterns",
+   "ref": "decor.DECOR.35.2",
+   "who": "decor:grove_lanterns",
+   "mood": "orchard",
+   "max": null,
+   "tr": "",
+   "also": [
+    "progress.COSMETICS.64.2"
+   ]
+  },
+  {
+   "en": "A lamp in every tree after dark. On Malam Sinaru, Kawöla pouches hang beside them.",
+   "ref": "decor.DECOR.35.4",
+   "who": "decor:grove_lanterns",
+   "mood": "orchard",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Watch hut",
+   "ref": "decor.DECOR.36.2",
+   "who": "decor:grove_hut",
+   "mood": "orchard",
+   "max": null,
+   "tr": "",
+   "also": [
+    "progress.COSMETICS.65.2"
+   ]
+  },
+  {
+   "en": "A thatched hut on stilts with a mat, a kettle and the best view of the grove.",
+   "ref": "decor.DECOR.36.4",
+   "who": "decor:grove_hut",
+   "mood": "orchard",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Chicken coop",
+   "ref": "ranch.PENS.coop.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Cow barn",
+   "ref": "ranch.PENS.barn.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Sheep meadow",
+   "ref": "ranch.PENS.pasture.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Fish pond",
+   "ref": "ranch.PENS.pond.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Mango grove",
+   "ref": "ranch.PENS.orchard.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "coop",
+   "ref": "ranch.PEN_SHORT.coop.short",
+   "who": null,
+   "mood": null,
+   "max": 9,
+   "tr": ""
+  },
+  {
+   "en": "sty",
+   "ref": "ranch.PEN_SHORT.pigs.short",
+   "who": null,
+   "mood": null,
+   "max": 9,
+   "tr": ""
+  },
+  {
+   "en": "barn",
+   "ref": "ranch.PEN_SHORT.barn.short",
+   "who": null,
+   "mood": null,
+   "max": 9,
+   "tr": ""
+  },
+  {
+   "en": "meadow",
+   "ref": "ranch.PEN_SHORT.pasture.short",
+   "who": null,
+   "mood": null,
+   "max": 9,
+   "tr": ""
+  },
+  {
+   "en": "pond",
+   "ref": "ranch.PEN_SHORT.pond.short",
+   "who": null,
+   "mood": null,
+   "max": 9,
+   "tr": ""
+  },
+  {
+   "en": "grove",
+   "ref": "ranch.PEN_SHORT.orchard.short",
+   "who": null,
+   "mood": null,
+   "max": 9,
+   "tr": ""
+  },
+  {
+   "en": "Chicken",
+   "ref": "ranch.ANIMALS.chicken.name",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pig",
+   "ref": "ranch.ANIMALS.pig.name",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Cow",
+   "ref": "ranch.ANIMALS.cow.name",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Sheep",
+   "ref": "ranch.ANIMALS.sheep.name",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Catfish",
+   "ref": "ranch.ANIMALS.fish.name",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Mango tree",
+   "ref": "ranch.ANIMALS.tree.name",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Oyster mushroom",
+   "ref": "mushroom.SPECIES.oyster.name",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Jamur tiram",
+   "ref": "mushroom.SPECIES.oyster.local",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Wood ear",
+   "ref": "mushroom.SPECIES.woodear.name",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Jamur kuping",
+   "ref": "mushroom.SPECIES.woodear.local",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Straw mushroom",
+   "ref": "mushroom.SPECIES.straw.name",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Jamur merang",
+   "ref": "mushroom.SPECIES.straw.local",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Shiitake",
+   "ref": "mushroom.SPECIES.shiitake.name",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Jamur shiitake",
+   "ref": "mushroom.SPECIES.shiitake.local",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Lion's mane",
+   "ref": "mushroom.SPECIES.lionsmane.name",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Jamur pom-pom",
+   "ref": "mushroom.SPECIES.lionsmane.local",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Second rack",
+   "ref": "mushroom.UPGRADES.rack2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Room for 12 more baglogs.",
+   "ref": "mushroom.UPGRADES.rack2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "mushroom.UPGRADES.rack3.1"
+   ]
+  },
+  {
+   "en": "Third rack",
+   "ref": "mushroom.UPGRADES.rack3.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Humidistat and misters",
+   "ref": "mushroom.UPGRADES.humidistat.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A humidity switch runs the misting nozzles whenever the air drops below 86 %.",
+   "ref": "mushroom.UPGRADES.humidistat.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Fresh-air fan",
+   "ref": "mushroom.UPGRADES.fan.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A timer airs the house every couple of hours, so CO2 never builds up.",
+   "ref": "mushroom.UPGRADES.fan.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Evaporative cooler",
+   "ref": "mushroom.UPGRADES.cooler.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A wet pad and a fan take five degrees off the air. Shiitake needs it.",
+   "ref": "mushroom.UPGRADES.cooler.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Bamboo hut",
+   "ref": "progress.HOUSE_STAGES.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A gubuk of bamboo walls under a palm-thatch roof.",
+   "ref": "progress.HOUSE_STAGES.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hut with a porch",
+   "ref": "progress.HOUSE_STAGES.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A front porch on posts, and a bench to sit on.",
+   "ref": "progress.HOUSE_STAGES.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Wooden house",
+   "ref": "progress.HOUSE_STAGES.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Plank walls, a clay-tile roof, two windows and flower pots.",
+   "ref": "progress.HOUSE_STAGES.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Limasan house",
+   "ref": "progress.HOUSE_STAGES.3.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A hipped tile roof, a veranda and a water tower.",
+   "ref": "progress.HOUSE_STAGES.3.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Brick house",
+   "ref": "progress.HOUSE_STAGES.4.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "White plastered walls, shuttered windows and a picket fence.",
+   "ref": "progress.HOUSE_STAGES.4.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "House with a kitchen wing",
+   "ref": "progress.HOUSE_STAGES.5.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A side wing for the kitchen and a solar water heater on the roof.",
+   "ref": "progress.HOUSE_STAGES.5.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Two-storey house",
+   "ref": "progress.HOUSE_STAGES.6.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "An upper floor with a balcony over the garden.",
+   "ref": "progress.HOUSE_STAGES.6.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "House and pendopo",
+   "ref": "progress.HOUSE_STAGES.7.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "An open pavilion for guests beside the house, and stone paving.",
+   "ref": "progress.HOUSE_STAGES.7.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Estate house",
+   "ref": "progress.HOUSE_STAGES.8.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Solar panels on the roof and a garage for the farm truck.",
+   "ref": "progress.HOUSE_STAGES.8.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Grand joglo homestead",
+   "ref": "progress.HOUSE_STAGES.9.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A tiered joglo roof with carved gold trim, lanterns and the farm banner.",
+   "ref": "progress.HOUSE_STAGES.9.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The irrigation pump in GH-1 keeps stopping. Bed 4 would need it even more.",
+   "ref": "progress.ROADBLOCKS.bed:0:3.2",
+   "who": "p201_trip",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The crops in GH-1 look hungry. Fix the feed before we copy this house.",
+   "ref": "progress.ROADBLOCKS.house:1.2",
+   "who": "stock_a_empty",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "GH-2 is cooking. Find out why before we build GH-3.",
+   "ref": "progress.ROADBLOCKS.house:2.2",
+   "who": "vent_stuck",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Light-sum watering",
+   "ref": "progress.UPGRADES.0.1",
+   "who": "solar",
+   "mood": null,
+   "max": 20,
+   "soft": true,
+   "tr": ""
+  },
+  {
+   "en": "A sun sensor: water when the light has added up, not on a timer.",
+   "ref": "progress.UPGRADES.0.2",
+   "who": "solar",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Shade net",
+   "ref": "progress.UPGRADES.1.1",
+   "who": "net",
+   "mood": null,
+   "max": 20,
+   "soft": true,
+   "tr": ""
+  },
+  {
+   "en": "A net rolls over the roof in strong sun.",
+   "ref": "progress.UPGRADES.1.2",
+   "who": "net",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Clear cover film",
+   "ref": "progress.UPGRADES.2.1",
+   "who": "film",
+   "mood": null,
+   "max": 20,
+   "soft": true,
+   "tr": ""
+  },
+  {
+   "en": "More light through the roof: crops grow faster.",
+   "ref": "progress.UPGRADES.2.2",
+   "who": "film",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pad-and-fan cooling",
+   "ref": "progress.UPGRADES.3.1",
+   "who": "cool",
+   "mood": null,
+   "max": 20,
+   "soft": true,
+   "tr": ""
+  },
+  {
+   "en": "Wet pads and exhaust fans cool the air on hot afternoons.",
+   "ref": "progress.UPGRADES.3.2",
+   "who": "cool",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Fogging",
+   "ref": "progress.UPGRADES.4.1",
+   "who": "fog",
+   "mood": null,
+   "max": 20,
+   "soft": true,
+   "tr": ""
+  },
+  {
+   "en": "A fine mist raises the humidity when the air is dry.",
+   "ref": "progress.UPGRADES.4.2",
+   "who": "fog",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Harvest robot",
+   "ref": "progress.UPGRADES.5.1",
+   "who": "robot",
+   "mood": null,
+   "max": 20,
+   "soft": true,
+   "tr": ""
+  },
+  {
+   "en": "Harvests ripe beds on its own.",
+   "ref": "progress.UPGRADES.5.2",
+   "who": "robot",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Cold room",
+   "ref": "progress.UPGRADES.6.1",
+   "who": "cold",
+   "mood": null,
+   "max": 20,
+   "soft": true,
+   "tr": ""
+  },
+  {
+   "en": "Produce keeps fresh and sells for 20 % more.",
+   "ref": "progress.UPGRADES.6.2",
+   "who": "cold",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Compost tea",
+   "ref": "progress.ITEMS.0.1",
+   "who": "tea",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Heals every crop by 30 health.",
+   "ref": "progress.ITEMS.0.2",
+   "who": "tea",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Grow lamps",
+   "ref": "progress.ITEMS.1.1",
+   "who": "lamp",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Crops grow at night and on dull days, for 6 hours.",
+   "ref": "progress.ITEMS.1.2",
+   "who": "lamp",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Bee hive",
+   "ref": "progress.ITEMS.2.1",
+   "who": "bees",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "25 % more kg from every harvest, for a day.",
+   "ref": "progress.ITEMS.2.2",
+   "who": "bees",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Market day",
+   "ref": "progress.ITEMS.3.1",
+   "who": "market",
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "progress.TOWNSFOLK.5.4.0.2"
+   ]
+  },
+  {
+   "en": "Produce sells for 50 % more, for 12 hours.",
+   "ref": "progress.ITEMS.3.2",
+   "who": "market",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Seed coating",
+   "ref": "progress.ITEMS.4.1",
+   "who": "coat",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The next three beds you plant start a quarter grown.",
+   "ref": "progress.ITEMS.4.2",
+   "who": "coat",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Sprinkler line",
+   "ref": "progress.ITEMS.5.1",
+   "who": "sprinkler",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A fine overhead spray: crops grow 25 % faster, for 12 hours.",
+   "ref": "progress.ITEMS.5.2",
+   "who": "sprinkler",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "tea",
+   "ref": "progress.ITEM_SHORT.tea.short",
+   "who": null,
+   "mood": null,
+   "max": 9,
+   "tr": ""
+  },
+  {
+   "en": "lamps",
+   "ref": "progress.ITEM_SHORT.lamp.short",
+   "who": null,
+   "mood": null,
+   "max": 9,
+   "tr": ""
+  },
+  {
+   "en": "hive",
+   "ref": "progress.ITEM_SHORT.bees.short",
+   "who": null,
+   "mood": null,
+   "max": 9,
+   "tr": ""
+  },
+  {
+   "en": "day",
+   "ref": "progress.ITEM_SHORT.market.short",
+   "who": null,
+   "mood": null,
+   "max": 9,
+   "tr": ""
+  },
+  {
+   "en": "coating",
+   "ref": "progress.ITEM_SHORT.coat.short",
+   "who": null,
+   "mood": null,
+   "max": 9,
+   "tr": ""
+  },
+  {
+   "en": "line",
+   "ref": "progress.ITEM_SHORT.sprinkler.short",
+   "who": null,
+   "mood": null,
+   "max": 9,
+   "tr": ""
+  },
+  {
+   "en": "egg",
+   "ref": "progress.LOG_PRODUCT.egg",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "truffle",
+   "ref": "progress.LOG_PRODUCT.truffle",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "milk",
+   "ref": "progress.LOG_PRODUCT.milk",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "wool",
+   "ref": "progress.LOG_PRODUCT.wool",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "fish",
+   "ref": "progress.LOG_PRODUCT.fish",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "mango",
+   "ref": "progress.LOG_PRODUCT.mango",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pipe wrench",
+   "ref": "progress.TOOLS.0.1",
+   "who": "wrench",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pipes, valves and the vent drive.",
+   "ref": "progress.TOOLS.0.2",
+   "who": "wrench",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Motors, sensors and cables.",
+   "ref": "progress.TOOLS.1.2",
+   "who": "multimeter",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ladder",
+   "ref": "progress.TOOLS.2.1",
+   "who": "ladder",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Anything on the roof.",
+   "ref": "progress.TOOLS.2.2",
+   "who": "ladder",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Test gauge, EC and pH pens, reference thermometer, clamp-on flowmeter.",
+   "ref": "progress.TOOLS.3.2",
+   "who": "hand_meters",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Drying rack",
+   "ref": "progress.TOOLS.4.1",
+   "who": "dryer",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Dries coffee, cocoa and vanilla in the sun: they sell for 50 % more.",
+   "ref": "progress.TOOLS.4.2",
+   "who": "dryer",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pipe kit",
+   "ref": "progress.PARTS.0.1",
+   "who": "pipe_kit",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Fittings, seals and a strainer screen.",
+   "ref": "progress.PARTS.0.2",
+   "who": "pipe_kit",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Dripper kit",
+   "ref": "progress.PARTS.1.1",
+   "who": "drippers",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "New drippers for one bed.",
+   "ref": "progress.PARTS.1.2",
+   "who": "drippers",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Fertilizer sack",
+   "ref": "progress.PARTS.2.1",
+   "who": "fertilizer",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Refills or remixes stock tank A.",
+   "ref": "progress.PARTS.2.2",
+   "who": "fertilizer",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Acid can",
+   "ref": "progress.PARTS.3.1",
+   "who": "acid",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Refills the acid tank.",
+   "ref": "progress.PARTS.3.2",
+   "who": "acid",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Calibration kit",
+   "ref": "progress.PARTS.4.1",
+   "who": "cal_kit",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Standard solutions for the EC and pH probes.",
+   "ref": "progress.PARTS.4.2",
+   "who": "cal_kit",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Sensor cable",
+   "ref": "progress.PARTS.5.1",
+   "who": "cable",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A new cable run for one sensor.",
+   "ref": "progress.PARTS.5.2",
+   "who": "cable",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Neem oil",
+   "ref": "progress.PARTS.6.1",
+   "who": "neem",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Sprays one pest outbreak.",
+   "ref": "progress.PARTS.6.2",
+   "who": "neem",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Timber",
+   "ref": "progress.PARTS.7.1",
+   "who": "lumber",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Posts and boards for a pen.",
+   "ref": "progress.PARTS.7.2",
+   "who": "lumber",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Grain sack",
+   "ref": "progress.PARTS.8.1",
+   "who": "grain",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Fills the chickens' feeder.",
+   "ref": "progress.PARTS.8.2",
+   "who": "grain",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hay bale",
+   "ref": "progress.PARTS.9.1",
+   "who": "hay",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Fills the goats' rack.",
+   "ref": "progress.PARTS.9.2",
+   "who": "hay",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Fish pellets",
+   "ref": "progress.PARTS.10.1",
+   "who": "pellets",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Feeds the pond.",
+   "ref": "progress.PARTS.10.2",
+   "who": "pellets",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Vet kit",
+   "ref": "progress.PARTS.11.1",
+   "who": "vet_kit",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Treats a sick pen.",
+   "ref": "progress.PARTS.11.2",
+   "who": "vet_kit",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "North-west meadow",
+   "ref": "progress.PLOTS.pasture.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "North field",
+   "ref": "progress.PLOTS.barn.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "North-east plot",
+   "ref": "progress.PLOTS.gh2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "West field",
+   "ref": "progress.PLOTS.coop.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Homestead",
+   "ref": "progress.PLOTS.home.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "East plot",
+   "ref": "progress.PLOTS.gh1.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "South-west grove",
+   "ref": "progress.PLOTS.orchard.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "South field",
+   "ref": "progress.PLOTS.pond.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "South-east plot",
+   "ref": "progress.PLOTS.gh3.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Farmer outfit",
+   "ref": "progress.COSMETICS.0.2",
+   "who": "outfit:farmer",
+   "mood": "outfit",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Mechanic overalls",
+   "ref": "progress.COSMETICS.1.2",
+   "who": "outfit:mechanic",
+   "mood": "outfit",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pajamas",
+   "ref": "progress.COSMETICS.2.2",
+   "who": "outfit:pajama",
+   "mood": "outfit",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "White frame",
+   "ref": "progress.COSMETICS.3.2",
+   "who": "paint:white",
+   "mood": "paint",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Forest green frame",
+   "ref": "progress.COSMETICS.4.2",
+   "who": "paint:green",
+   "mood": "paint",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Barn red frame",
+   "ref": "progress.COSMETICS.5.2",
+   "who": "paint:red",
+   "mood": "paint",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Sky blue frame",
+   "ref": "progress.COSMETICS.6.2",
+   "who": "paint:blue",
+   "mood": "paint",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Concrete path",
+   "ref": "progress.COSMETICS.7.2",
+   "who": "path:gravel",
+   "mood": "path",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Brick path",
+   "ref": "progress.COSMETICS.8.2",
+   "who": "path:brick",
+   "mood": "path",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Wooden boardwalk",
+   "ref": "progress.COSMETICS.9.2",
+   "who": "path:planks",
+   "mood": "path",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Flower border",
+   "ref": "progress.COSMETICS.10.2",
+   "who": "decor:flowers",
+   "mood": "decor",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Scarecrow",
+   "ref": "progress.COSMETICS.11.2",
+   "who": "decor:scarecrow",
+   "mood": "decor",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Night lanterns",
+   "ref": "progress.COSMETICS.12.2",
+   "who": "decor:lanterns",
+   "mood": "decor",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Farm flag",
+   "ref": "progress.COSMETICS.13.2",
+   "who": "decor:flag",
+   "mood": "decor",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Sunflower yellow frame",
+   "ref": "progress.COSMETICS.14.2",
+   "who": "paint:yellow",
+   "mood": "paint",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ube purple frame",
+   "ref": "progress.COSMETICS.15.2",
+   "who": "paint:purple",
+   "mood": "paint",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Stepping-stone path",
+   "ref": "progress.COSMETICS.16.2",
+   "who": "path:stone",
+   "mood": "path",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Guard dog",
+   "ref": "progress.COSMETICS.17.2",
+   "who": "decor:dog",
+   "mood": "decor",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Windmill",
+   "ref": "progress.COSMETICS.18.2",
+   "who": "decor:windmill",
+   "mood": "decor",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Fountain",
+   "ref": "progress.COSMETICS.19.2",
+   "who": "decor:fountain",
+   "mood": "decor",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ducks on the pond",
+   "ref": "progress.COSMETICS.20.2",
+   "who": "decor:ducks",
+   "mood": "decor",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Festival bunting",
+   "ref": "progress.COSMETICS.21.2",
+   "who": "decor:bunting",
+   "mood": "decor",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Batik shirt and peci",
+   "ref": "progress.COSMETICS.22.2",
+   "who": "outfit:batik",
+   "mood": "outfit",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Raincoat and caping",
+   "ref": "progress.COSMETICS.23.2",
+   "who": "outfit:raincoat",
+   "mood": "outfit",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Löwatö festival costume",
+   "ref": "progress.COSMETICS.24.2",
+   "who": "outfit:warrior",
+   "mood": "outfit",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Lagoon teal frame",
+   "ref": "progress.COSMETICS.25.2",
+   "who": "paint:teal",
+   "mood": "paint",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Papaya orange frame",
+   "ref": "progress.COSMETICS.26.2",
+   "who": "paint:orange",
+   "mood": "paint",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A promise stone, a little Löwatö for the yard",
+   "ref": "progress.COSMETICS.27.2",
+   "who": "decor:hombo",
+   "mood": "decor",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Garden lights",
+   "ref": "progress.COSMETICS.28.2",
+   "who": "decor:lights",
+   "mood": "decor",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The GH-1 door, with everyone's names",
+   "ref": "progress.COSMETICS.66.2",
+   "who": "decor:door_names",
+   "mood": "decor",
+   "max": null,
+   "tr": "",
+   "also": [
+    "farmsim/progress.py:310"
+   ]
+  },
+  {
+   "en": "Ama Faogöli's story",
+   "ref": "progress.GIFT_ONLY.outfit:warrior",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Molaö's gotong royong",
+   "ref": "progress.GIFT_ONLY.decor:door_names",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Wooden bed",
+   "ref": "progress.FURNITURE.0.1",
+   "who": "bed",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Desk with the farm book",
+   "ref": "progress.FURNITURE.1.1",
+   "who": "desk",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Chair",
+   "ref": "progress.FURNITURE.2.1",
+   "who": "chair",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Storage chest",
+   "ref": "progress.FURNITURE.3.1",
+   "who": "chest",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Double bed",
+   "ref": "progress.FURNITURE.4.1",
+   "who": "bed2",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Dining table",
+   "ref": "progress.FURNITURE.5.1",
+   "who": "table",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Long table",
+   "ref": "progress.FURNITURE.6.1",
+   "who": "table_long",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Stool",
+   "ref": "progress.FURNITURE.7.1",
+   "who": "stool",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Bench",
+   "ref": "progress.FURNITURE.8.1",
+   "who": "bench",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Sofa",
+   "ref": "progress.FURNITURE.9.1",
+   "who": "sofa",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Bookshelf",
+   "ref": "progress.FURNITURE.10.1",
+   "who": "shelf",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Cupboard",
+   "ref": "progress.FURNITURE.11.1",
+   "who": "cupboard",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Wood stove",
+   "ref": "progress.FURNITURE.12.1",
+   "who": "stove",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Water jar",
+   "ref": "progress.FURNITURE.13.1",
+   "who": "jar",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Fridge",
+   "ref": "progress.FURNITURE.14.1",
+   "who": "fridge",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Potted plant",
+   "ref": "progress.FURNITURE.15.1",
+   "who": "plant",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Potted palm",
+   "ref": "progress.FURNITURE.16.1",
+   "who": "palm",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Floor lamp",
+   "ref": "progress.FURNITURE.17.1",
+   "who": "lamp",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Radio",
+   "ref": "progress.FURNITURE.18.1",
+   "who": "radio",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Television",
+   "ref": "progress.FURNITURE.19.1",
+   "who": "tv",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Electric fan",
+   "ref": "progress.FURNITURE.20.1",
+   "who": "fan",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Guitar",
+   "ref": "progress.FURNITURE.21.1",
+   "who": "guitar",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Aquarium",
+   "ref": "progress.FURNITURE.22.1",
+   "who": "aquarium",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Cat bed (and a cat)",
+   "ref": "progress.FURNITURE.23.1",
+   "who": "cat",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Gong",
+   "ref": "progress.FURNITURE.24.1",
+   "who": "gong",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Sleeping mat",
+   "ref": "progress.FURNITURE.25.1",
+   "who": "mat",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Red rug",
+   "ref": "progress.FURNITURE.26.1",
+   "who": "rug_red",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Blue rug",
+   "ref": "progress.FURNITURE.27.1",
+   "who": "rug_blue",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Woven pandan mat",
+   "ref": "progress.FURNITURE.28.1",
+   "who": "rug_green",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Window",
+   "ref": "progress.FURNITURE.29.1",
+   "who": "window",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Painting: Talewu bay",
+   "ref": "progress.FURNITURE.30.1",
+   "who": "picture_sea",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Painting: the farm",
+   "ref": "progress.FURNITURE.31.1",
+   "who": "picture_farm",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Wall clock",
+   "ref": "progress.FURNITURE.32.1",
+   "who": "clock",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Wall shelf",
+   "ref": "progress.FURNITURE.33.1",
+   "who": "shelfwall",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Calendar",
+   "ref": "progress.FURNITURE.34.1",
+   "who": "calendar",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Mirror",
+   "ref": "progress.FURNITURE.35.1",
+   "who": "mirror",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Mounted fish",
+   "ref": "progress.FURNITURE.36.1",
+   "who": "fish",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "PLC poster",
+   "ref": "progress.FURNITURE.37.1",
+   "who": "poster",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Water dispenser",
+   "ref": "progress.FURNITURE.38.1",
+   "who": "galon",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Kitchen counter with sink",
+   "ref": "progress.FURNITURE.39.1",
+   "who": "dapur",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Bed with a mosquito net",
+   "ref": "progress.FURNITURE.40.1",
+   "who": "netbed",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Glass display cabinet",
+   "ref": "progress.FURNITURE.41.1",
+   "who": "vitrine",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Songbird in a cage",
+   "ref": "progress.FURNITURE.42.1",
+   "who": "birdcage",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Sewing machine",
+   "ref": "progress.FURNITURE.43.1",
+   "who": "sewing",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Shoe rack",
+   "ref": "progress.FURNITURE.44.1",
+   "who": "shoerack",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Laundry rack",
+   "ref": "progress.FURNITURE.45.1",
+   "who": "laundry",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Toy box",
+   "ref": "progress.FURNITURE.46.1",
+   "who": "toys",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Family photos",
+   "ref": "progress.FURNITURE.47.1",
+   "who": "photos",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Woven farm hat",
+   "ref": "progress.FURNITURE.48.1",
+   "who": "caping",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Red and white bunting",
+   "ref": "progress.FURNITURE.49.1",
+   "who": "bunting",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Lime plaster",
+   "ref": "progress.HOME_LOOKS.0.1",
+   "who": "wall:plaster",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Woven bamboo",
+   "ref": "progress.HOME_LOOKS.1.1",
+   "who": "wall:bamboo",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Timber boards",
+   "ref": "progress.HOME_LOOKS.2.1",
+   "who": "wall:wood",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Sky blue paint",
+   "ref": "progress.HOME_LOOKS.3.1",
+   "who": "wall:blue",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Flower wallpaper",
+   "ref": "progress.HOME_LOOKS.4.1",
+   "who": "wall:flowers",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Bare brick",
+   "ref": "progress.HOME_LOOKS.5.1",
+   "who": "wall:brick",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Wood planks",
+   "ref": "progress.HOME_LOOKS.6.1",
+   "who": "floor:planks",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Split bamboo",
+   "ref": "progress.HOME_LOOKS.7.1",
+   "who": "floor:bamboo",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Patterned tiles",
+   "ref": "progress.HOME_LOOKS.8.1",
+   "who": "floor:tiles",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Flagstones",
+   "ref": "progress.HOME_LOOKS.9.1",
+   "who": "floor:stone",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Carpet",
+   "ref": "progress.HOME_LOOKS.10.1",
+   "who": "floor:carpet",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Dry season (kemarau)",
+   "ref": "progress.SEASONS.0.1",
+   "who": "dry",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pancaroba: rains coming",
+   "ref": "progress.SEASONS.1.1",
+   "who": "to_wet",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Wet season (hujan)",
+   "ref": "progress.SEASONS.2.1",
+   "who": "wet",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pancaroba: rains ending",
+   "ref": "progress.SEASONS.3.1",
+   "who": "to_dry",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Full-basket day at Pasar Molaö: crops sell for 50 % more today.",
+   "ref": "progress.FESTIVALS.6.2",
+   "who": "harvest",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Kites over the Löwatö: the village pays 300 coins to every farm flying a scarecrow or a flag.",
+   "ref": "progress.FESTIVALS.13.2",
+   "who": "kites",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The island plants together: every crop grows 30 % faster today.",
+   "ref": "progress.FESTIVALS.20.2",
+   "who": "planting",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The harbour fair at Talewu: eggs, milk, wool, truffles, fish and mangoes sell for double today.",
+   "ref": "progress.FESTIVALS.24.2",
+   "who": "fair",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Lamps for the ones away: the village gives every farm a 300-coin gift for the new year.",
+   "ref": "progress.FESTIVALS.27.2",
+   "who": "lantern",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Rice farmer from the paddies east of the road.",
+   "ref": "progress.NEIGHBOURS.0.2",
+   "who": "sari",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Bamboo bench",
+   "ref": "progress.NEIGHBOURS.0.4.0.2",
+   "who": "bench",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ditch and footbridge",
+   "ref": "progress.NEIGHBOURS.0.4.1.2",
+   "who": "ditch",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Rice barn",
+   "ref": "progress.NEIGHBOURS.0.4.2.2",
+   "who": "lumbung",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A bamboo bench by the gate, for a rest in the shade.",
+   "ref": "progress.NEIGHBOURS.0.4.0.3",
+   "who": "bench",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A ditch beside the road takes the rain away, with a plank bridge over it.",
+   "ref": "progress.NEIGHBOURS.0.4.1.3",
+   "who": "ditch",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The village raises a rice barn on stilts beside your homestead.",
+   "ref": "progress.NEIGHBOURS.0.4.2.3",
+   "who": "lumbung",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Beekeeper with a mango grove up the hill.",
+   "ref": "progress.NEIGHBOURS.1.2",
+   "who": "darto",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Wildflower strip",
+   "ref": "progress.NEIGHBOURS.1.4.0.2",
+   "who": "wildflowers",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Bee boxes",
+   "ref": "progress.NEIGHBOURS.1.4.1.2",
+   "who": "hives",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Shade trees",
+   "ref": "progress.NEIGHBOURS.1.4.2.2",
+   "who": "shade_trees",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Wildflowers along the yard for his bees, and yours.",
+   "ref": "progress.NEIGHBOURS.1.4.0.3",
+   "who": "wildflowers",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Three bee boxes at the edge of the yard.",
+   "ref": "progress.NEIGHBOURS.1.4.1.3",
+   "who": "hives",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A row of young trees along the road.",
+   "ref": "progress.NEIGHBOURS.1.4.2.3",
+   "who": "shade_trees",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Electrician from town who wires half the village.",
+   "ref": "progress.NEIGHBOURS.2.2",
+   "who": "yuni",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Street lamp",
+   "ref": "progress.NEIGHBOURS.2.4.0.2",
+   "who": "lamp",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Solar light",
+   "ref": "progress.NEIGHBOURS.2.4.1.2",
+   "who": "solar_pole",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A lamp post at the gate that lights up at dusk.",
+   "ref": "progress.NEIGHBOURS.2.4.0.3",
+   "who": "lamp",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A little solar panel and light on the yard.",
+   "ref": "progress.NEIGHBOURS.2.4.1.3",
+   "who": "solar_pole",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A village weather mast with a wind vane, on your land.",
+   "ref": "progress.NEIGHBOURS.2.4.2.3",
+   "who": "weather_mast",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The Sotali, Molaö's elder. He keeps the village cord, the old stories and the Löwatö.",
+   "ref": "progress.TOWNSFOLK.0.2",
+   "who": "faogoli",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Village welcome",
+   "ref": "progress.TOWNSFOLK.0.4.0.2",
+   "who": "welcome",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Market blessing",
+   "ref": "progress.TOWNSFOLK.0.4.1.2",
+   "who": "blessing",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The elder welcomes you to the village with a purse of coins.",
+   "ref": "progress.TOWNSFOLK.0.4.0.3",
+   "who": "welcome",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "An old couple in the cottage by the river. Their grandkids Rozi and Lina are visiting.",
+   "ref": "progress.TOWNSFOLK.1.2",
+   "who": "yasokhi",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Grandma's ginger tea",
+   "ref": "progress.TOWNSFOLK.1.4.0.2",
+   "who": "ginger_tea",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Grandpa's compost",
+   "ref": "progress.TOWNSFOLK.1.4.1.2",
+   "who": "compost",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Two jars of Ina Yasokhi's tea, good for tired crops.",
+   "ref": "progress.TOWNSFOLK.1.4.0.3",
+   "who": "ginger_tea",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Three sacks of the compost Ama Yasokhi swears by.",
+   "ref": "progress.TOWNSFOLK.1.4.1.3",
+   "who": "compost",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Fisherman at Talewu harbour. His son Dodo wants to be a captain.",
+   "ref": "progress.TOWNSFOLK.2.2",
+   "who": "dodo",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Driftwood planks",
+   "ref": "progress.TOWNSFOLK.2.4.0.2",
+   "who": "driftwood",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A share of a good catch",
+   "ref": "progress.TOWNSFOLK.2.4.1.2",
+   "who": "good_catch",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Planks he pulled from the sea after a storm.",
+   "ref": "progress.TOWNSFOLK.2.4.0.3",
+   "who": "driftwood",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A record catch, and your share of the money.",
+   "ref": "progress.TOWNSFOLK.2.4.1.3",
+   "who": "good_catch",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ranchers south of Molaö with pigs, cows and hens. Ita, their daughter, does the milking.",
+   "ref": "progress.TOWNSFOLK.3.2",
+   "who": "zebua",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hay bales",
+   "ref": "progress.TOWNSFOLK.3.4.0.2",
+   "who": "hay_bales",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ranch medicine box",
+   "ref": "progress.TOWNSFOLK.3.4.1.2",
+   "who": "vet_box",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Three bales from their barn.",
+   "ref": "progress.TOWNSFOLK.3.4.0.3",
+   "who": "hay_bales",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Two vet kits from their own cupboard.",
+   "ref": "progress.TOWNSFOLK.3.4.1.3",
+   "who": "vet_box",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The Zebua family",
+   "ref": "progress.TOWNSFOLK.3.1",
+   "who": "zebua",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Merchant from the city with a trading post in Molaö. Buys low, sells high, smiles always.",
+   "ref": "progress.TOWNSFOLK.4.2",
+   "who": "hendra",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Regular's purse",
+   "ref": "progress.TOWNSFOLK.4.4.0.2",
+   "who": "discount",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Market stall pass",
+   "ref": "progress.TOWNSFOLK.4.4.1.2",
+   "who": "stall_pass",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A thank-you for a good customer.",
+   "ref": "progress.TOWNSFOLK.4.4.0.3",
+   "who": "discount",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A pass for a busy market day.",
+   "ref": "progress.TOWNSFOLK.4.4.1.3",
+   "who": "stall_pass",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Runs the busiest stall at Pasar Molaö, the local market. Knows every price and every rumour.",
+   "ref": "progress.TOWNSFOLK.5.2",
+   "who": "mawar",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Sacks of grain",
+   "ref": "progress.TOWNSFOLK.5.4.1.2",
+   "who": "grain_sacks",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "She saves you a spot for a busy market day.",
+   "ref": "progress.TOWNSFOLK.5.4.0.3",
+   "who": "market_day",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Three sacks of chicken grain from her stall.",
+   "ref": "progress.TOWNSFOLK.5.4.1.3",
+   "who": "grain_sacks",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Jeremi Gulö, a retired radio DJ from Medan. He bought the hill farm and Si Gajah, a secondhand tractor far too big for it, and adores them both.",
+   "ref": "progress.TOWNSFOLK.6.2",
+   "who": "jeremy",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A cable he swears he doesn't need",
+   "ref": "progress.TOWNSFOLK.6.4.0.2",
+   "who": "spare_cable",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Farm-shop takings",
+   "ref": "progress.TOWNSFOLK.6.4.1.2",
+   "who": "farm_shop_cut",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Spare cable from his shed. He bought far too much.",
+   "ref": "progress.TOWNSFOLK.6.4.0.3",
+   "who": "spare_cable",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "He insists you take a cut of his farm shop. The best farm shop in the world, he announces, in his old radio voice.",
+   "ref": "progress.TOWNSFOLK.6.4.1.3",
+   "who": "farm_shop_cut",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Drives the village bus from the Molaö terminal round the north coast.",
+   "ref": "progress.TOWNSFOLK.7.2",
+   "who": "halawa",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Free bus pass",
+   "ref": "progress.TOWNSFOLK.7.4.0.2",
+   "who": "free_bus",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Shortcut gossip",
+   "ref": "progress.TOWNSFOLK.7.4.1.2",
+   "who": "bus_tip",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Friends ride free on his bus.",
+   "ref": "progress.TOWNSFOLK.7.4.0.3",
+   "who": "free_bus",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "He shares the market gossip he hears on his route, and a tip.",
+   "ref": "progress.TOWNSFOLK.7.4.1.3",
+   "who": "bus_tip",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Help plant rice",
+   "ref": "progress.ACTIVITY.sari.1",
+   "who": "rice",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Taste the honey",
+   "ref": "progress.ACTIVITY.darto.1",
+   "who": "honey",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hold the ladder for Yuni",
+   "ref": "progress.ACTIVITY.yuni.1",
+   "who": "ladder",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Listen to a story",
+   "ref": "progress.ACTIVITY.faogoli.1",
+   "who": "story",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Fly the kite with Rozi and Lina",
+   "ref": "progress.ACTIVITY.yasokhi.1",
+   "who": "kite",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Go fishing with Ama Dodo",
+   "ref": "progress.ACTIVITY.dodo.1",
+   "who": "fishing",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Help Ita with the milking",
+   "ref": "progress.ACTIVITY.zebua.1",
+   "who": "milking",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Help start Si Gajah, his giant tractor",
+   "ref": "progress.ACTIVITY.jeremy.1",
+   "who": "tractor",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Sort the new stock with Koh Hendra",
+   "ref": "progress.ACTIVITY.hendra.1",
+   "who": "stock",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Serve customers at Ina Mawar's stall",
+   "ref": "progress.ACTIVITY.mawar.1",
+   "who": "stall",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ride along and call the stops",
+   "ref": "progress.ACTIVITY.halawa.1",
+   "who": "route",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "First harvest",
+   "ref": "progress.ACHIEVEMENTS.0.1",
+   "who": "first_harvest",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Harvest a ripe bed.",
+   "ref": "progress.ACHIEVEMENTS.0.2",
+   "who": "first_harvest",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Market regular",
+   "ref": "progress.ACHIEVEMENTS.1.1",
+   "who": "regular",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Harvest 10 times.",
+   "ref": "progress.ACHIEVEMENTS.1.2",
+   "who": "regular",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "One tonne",
+   "ref": "progress.ACHIEVEMENTS.2.1",
+   "who": "tonne",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Harvest 1,000 kg in total.",
+   "ref": "progress.ACHIEVEMENTS.2.2",
+   "who": "tonne",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ten tonnes",
+   "ref": "progress.ACHIEVEMENTS.3.1",
+   "who": "ten_tonnes",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Harvest 10,000 kg in total.",
+   "ref": "progress.ACHIEVEMENTS.3.2",
+   "who": "ten_tonnes",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Full catalogue",
+   "ref": "progress.ACHIEVEMENTS.4.1",
+   "who": "catalogue",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Harvest every crop at least once.",
+   "ref": "progress.ACHIEVEMENTS.4.2",
+   "who": "catalogue",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Picture perfect",
+   "ref": "progress.ACHIEVEMENTS.5.1",
+   "who": "perfect",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Harvest a bed at 95 % health or better.",
+   "ref": "progress.ACHIEVEMENTS.5.2",
+   "who": "perfect",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Weathered",
+   "ref": "progress.ACHIEVEMENTS.6.1",
+   "who": "weathered",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Harvest while it rains or storms.",
+   "ref": "progress.ACHIEVEMENTS.6.2",
+   "who": "weathered",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Full house",
+   "ref": "progress.ACHIEVEMENTS.7.1",
+   "who": "full_house",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Open all four beds in a greenhouse.",
+   "ref": "progress.ACHIEVEMENTS.7.2",
+   "who": "full_house",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Scaled out",
+   "ref": "progress.ACHIEVEMENTS.8.1",
+   "who": "scale_out",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Build a second greenhouse: the same PLC program, copied.",
+   "ref": "progress.ACHIEVEMENTS.8.2",
+   "who": "scale_out",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Estate",
+   "ref": "progress.ACHIEVEMENTS.9.1",
+   "who": "estate",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Run three greenhouses.",
+   "ref": "progress.ACHIEVEMENTS.9.2",
+   "who": "estate",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Engineer",
+   "ref": "progress.ACHIEVEMENTS.10.1",
+   "who": "engineer",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Install every upgrade.",
+   "ref": "progress.ACHIEVEMENTS.10.2",
+   "who": "engineer",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Detective",
+   "ref": "progress.ACHIEVEMENTS.11.1",
+   "who": "detective",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Diagnose a fault correctly.",
+   "ref": "progress.ACHIEVEMENTS.11.2",
+   "who": "detective",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Sharp eye",
+   "ref": "progress.ACHIEVEMENTS.12.1",
+   "who": "sharp_eye",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Diagnose a fault in no more checks than a pro would.",
+   "ref": "progress.ACHIEVEMENTS.12.2",
+   "who": "sharp_eye",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "By the book",
+   "ref": "progress.ACHIEVEMENTS.13.1",
+   "who": "by_the_book",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Prove a no-alarm fault with a reference instrument.",
+   "ref": "progress.ACHIEVEMENTS.13.2",
+   "who": "by_the_book",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Tuner",
+   "ref": "progress.ACHIEVEMENTS.14.1",
+   "who": "tuner",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Change a set point yourself.",
+   "ref": "progress.ACHIEVEMENTS.14.2",
+   "who": "tuner",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Night shift",
+   "ref": "progress.ACHIEVEMENTS.15.1",
+   "who": "night_shift",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Skip a night.",
+   "ref": "progress.ACHIEVEMENTS.15.2",
+   "who": "night_shift",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Lesson learned",
+   "ref": "progress.ACHIEVEMENTS.16.1",
+   "who": "lesson",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Lose a crop. It happens.",
+   "ref": "progress.ACHIEVEMENTS.16.2",
+   "who": "lesson",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Handy",
+   "ref": "progress.ACHIEVEMENTS.17.1",
+   "who": "handy",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Repair something with your own tools.",
+   "ref": "progress.ACHIEVEMENTS.17.2",
+   "who": "handy",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Stylish",
+   "ref": "progress.ACHIEVEMENTS.18.1",
+   "who": "stylish",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Buy a cosmetic from the market.",
+   "ref": "progress.ACHIEVEMENTS.18.2",
+   "who": "stylish",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Trader",
+   "ref": "progress.ACHIEVEMENTS.19.1",
+   "who": "trader",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Fill a buyer's order.",
+   "ref": "progress.ACHIEVEMENTS.19.2",
+   "who": "trader",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pest control",
+   "ref": "progress.ACHIEVEMENTS.20.1",
+   "who": "pest_control",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Spray a pest outbreak.",
+   "ref": "progress.ACHIEVEMENTS.20.2",
+   "who": "pest_control",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Rancher",
+   "ref": "progress.ACHIEVEMENTS.21.1",
+   "who": "rancher",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Build a pen and keep animals.",
+   "ref": "progress.ACHIEVEMENTS.21.2",
+   "who": "rancher",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Egg basket",
+   "ref": "progress.ACHIEVEMENTS.22.1",
+   "who": "egg_basket",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Collect 50 eggs.",
+   "ref": "progress.ACHIEVEMENTS.22.2",
+   "who": "egg_basket",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Full barn",
+   "ref": "progress.ACHIEVEMENTS.23.1",
+   "who": "full_barn",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Build every pen: coop, sty, barn, meadow, pond and grove.",
+   "ref": "progress.ACHIEVEMENTS.23.2",
+   "who": "full_barn",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Landowner",
+   "ref": "progress.ACHIEVEMENTS.24.1",
+   "who": "landowner",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Own all nine plots of the farm.",
+   "ref": "progress.ACHIEVEMENTS.24.2",
+   "who": "landowner",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A full year",
+   "ref": "progress.ACHIEVEMENTS.25.1",
+   "who": "full_year",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "See all four seasons come round.",
+   "ref": "progress.ACHIEVEMENTS.25.2",
+   "who": "full_year",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Festival goer",
+   "ref": "progress.ACHIEVEMENTS.26.1",
+   "who": "festival_goer",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Be on the farm for a village festival.",
+   "ref": "progress.ACHIEVEMENTS.26.2",
+   "who": "festival_goer",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Bargain hunter",
+   "ref": "progress.ACHIEVEMENTS.27.1",
+   "who": "bargain",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Buy from the travelling merchant.",
+   "ref": "progress.ACHIEVEMENTS.27.2",
+   "who": "bargain",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Good dog",
+   "ref": "progress.ACHIEVEMENTS.28.1",
+   "who": "good_dog",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Your guard dog chases off a monitor lizard.",
+   "ref": "progress.ACHIEVEMENTS.28.2",
+   "who": "good_dog",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Mycelium",
+   "ref": "progress.ACHIEVEMENTS.29.1",
+   "who": "mycelium",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Build the mushroom house.",
+   "ref": "progress.ACHIEVEMENTS.29.2",
+   "who": "mycelium",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Forager",
+   "ref": "progress.ACHIEVEMENTS.30.1",
+   "who": "forager",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pick 100 packs of mushrooms.",
+   "ref": "progress.ACHIEVEMENTS.30.2",
+   "who": "forager",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Dry spell",
+   "ref": "progress.ACHIEVEMENTS.31.1",
+   "who": "dry_spell",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Harvest on a drought day.",
+   "ref": "progress.ACHIEVEMENTS.31.2",
+   "who": "dry_spell",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Shepherd",
+   "ref": "progress.ACHIEVEMENTS.32.1",
+   "who": "shepherd",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Collect 20 bundles of wool.",
+   "ref": "progress.ACHIEVEMENTS.32.2",
+   "who": "shepherd",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Dairy farmer",
+   "ref": "progress.ACHIEVEMENTS.33.1",
+   "who": "dairy",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Collect 100 L of milk.",
+   "ref": "progress.ACHIEVEMENTS.33.2",
+   "who": "dairy",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Angler",
+   "ref": "progress.ACHIEVEMENTS.34.1",
+   "who": "angler",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Harvest the fish pond three times.",
+   "ref": "progress.ACHIEVEMENTS.34.2",
+   "who": "angler",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Fashionable",
+   "ref": "progress.ACHIEVEMENTS.35.1",
+   "who": "fashionable",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Own ten cosmetics.",
+   "ref": "progress.ACHIEVEMENTS.35.2",
+   "who": "fashionable",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Seed trader",
+   "ref": "progress.ACHIEVEMENTS.36.1",
+   "who": "seed_trader",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Buy 50 packets of seed.",
+   "ref": "progress.ACHIEVEMENTS.36.2",
+   "who": "seed_trader",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Heirloom grower",
+   "ref": "progress.ACHIEVEMENTS.37.1",
+   "who": "heirloom",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Harvest a crop grown from heirloom seed.",
+   "ref": "progress.ACHIEVEMENTS.37.2",
+   "who": "heirloom",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Labour saver",
+   "ref": "progress.ACHIEVEMENTS.38.1",
+   "who": "first_machine",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Buy your first farm machine.",
+   "ref": "progress.ACHIEVEMENTS.38.2",
+   "who": "first_machine",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Boss",
+   "ref": "progress.ACHIEVEMENTS.39.1",
+   "who": "first_hire",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hire your first farm hand.",
+   "ref": "progress.ACHIEVEMENTS.39.2",
+   "who": "first_hire",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hands off",
+   "ref": "progress.ACHIEVEMENTS.40.1",
+   "who": "hands_off",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Every part of the farm runs by itself.",
+   "ref": "progress.ACHIEVEMENTS.40.2",
+   "who": "hands_off",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Empang host",
+   "ref": "progress.ACHIEVEMENTS.41.1",
+   "who": "host",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Open the fishing hut.",
+   "ref": "progress.ACHIEVEMENTS.41.2",
+   "who": "host",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Zookeeper",
+   "ref": "progress.ACHIEVEMENTS.42.1",
+   "who": "zookeeper",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Welcome 200 visitors to the petting zoo.",
+   "ref": "progress.ACHIEVEMENTS.42.2",
+   "who": "zookeeper",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Easy rider",
+   "ref": "progress.ACHIEVEMENTS.43.1",
+   "who": "biker",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Buy the motorbike.",
+   "ref": "progress.ACHIEVEMENTS.43.2",
+   "who": "biker",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Road trip",
+   "ref": "progress.ACHIEVEMENTS.44.1",
+   "who": "driver",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Buy the car.",
+   "ref": "progress.ACHIEVEMENTS.44.2",
+   "who": "driver",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Come back often",
+   "ref": "progress.ACHIEVEMENTS.45.1",
+   "who": "come_back",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Finish Grandpa's notebook.",
+   "ref": "progress.ACHIEVEMENTS.45.2",
+   "who": "come_back",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Find Grandpa's notebook.",
+   "ref": "progress.ACHIEVEMENTS.46.2",
+   "who": "notebook",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Start small",
+   "ref": "progress.ACHIEVEMENTS.47.1",
+   "who": "first_page",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Finish the first page of the notebook.",
+   "ref": "progress.ACHIEVEMENTS.47.2",
+   "who": "first_page",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Halfway home",
+   "ref": "progress.ACHIEVEMENTS.48.1",
+   "who": "halfway",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Finish three pages of the notebook.",
+   "ref": "progress.ACHIEVEMENTS.48.2",
+   "who": "halfway",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Win the promise of three people to keep the farm.",
+   "ref": "progress.ACHIEVEMENTS.49.2",
+   "who": "good_people",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Good listener",
+   "ref": "progress.ACHIEVEMENTS.50.1",
+   "who": "listener",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Finish a part of someone's story.",
+   "ref": "progress.ACHIEVEMENTS.50.2",
+   "who": "listener",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Village historian",
+   "ref": "progress.ACHIEVEMENTS.51.1",
+   "who": "historian",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hear the whole story of five people.",
+   "ref": "progress.ACHIEVEMENTS.51.2",
+   "who": "historian",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The whole coast",
+   "ref": "progress.ACHIEVEMENTS.52.1",
+   "who": "whole_coast",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hear every story on the coast.",
+   "ref": "progress.ACHIEVEMENTS.52.2",
+   "who": "whole_coast",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Keepsakes",
+   "ref": "progress.ACHIEVEMENTS.53.1",
+   "who": "keepsakes",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Collect ten keepsakes.",
+   "ref": "progress.ACHIEVEMENTS.53.2",
+   "who": "keepsakes",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pen pal",
+   "ref": "progress.ACHIEVEMENTS.54.1",
+   "who": "pen_pal",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Get three letters from Grandma.",
+   "ref": "progress.ACHIEVEMENTS.54.2",
+   "who": "pen_pal",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Best friends",
+   "ref": "progress.ACHIEVEMENTS.55.1",
+   "who": "best_friend",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Reach 10 hearts with someone.",
+   "ref": "progress.ACHIEVEMENTS.55.2",
+   "who": "best_friend",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Well off",
+   "ref": "progress.ACHIEVEMENTS.56.1",
+   "who": "rich",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Have 50,000 coins at once.",
+   "ref": "progress.ACHIEVEMENTS.56.2",
+   "who": "rich",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Grand homestead",
+   "ref": "progress.ACHIEVEMENTS.57.1",
+   "who": "grand_home",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Reach level 10: the joglo homestead.",
+   "ref": "progress.ACHIEVEMENTS.57.2",
+   "who": "grand_home",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "unknown crop {crop}/{variant}",
+   "ref": "farmsim/crops.py:178",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "unknown talk action {action}",
+   "ref": "farmsim/dialogue.py:121",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "no conversation {node}",
+   "ref": "farmsim/dialogue.py:79",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "you've had that conversation",
+   "ref": "farmsim/dialogue.py:81",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "they are away",
+   "ref": "farmsim/dialogue.py:83",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "not now",
+   "ref": "farmsim/dialogue.py:85",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "farmsim/dialogue.py:113"
+   ]
+  },
+  {
+   "en": "pick one of the replies",
+   "ref": "farmsim/dialogue.py:87",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "no exchange {node}",
+   "ref": "farmsim/dialogue.py:100",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "no cutscene {node}",
+   "ref": "farmsim/dialogue.py:107",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "you've seen that",
+   "ref": "farmsim/dialogue.py:109",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "not now: someone in it is away",
+   "ref": "farmsim/dialogue.py:111",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "the mushroom house is already built",
+   "ref": "farmsim/mushroom.py:178",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "no species {sp}",
+   "ref": "farmsim/mushroom.py:183",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "room for {n} more baglogs",
+   "ref": "farmsim/mushroom.py:186",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "farmsim/progress.py:1556"
+   ]
+  },
+  {
+   "en": "the air is already dripping",
+   "ref": "farmsim/mushroom.py:191",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "nothing ready to pick",
+   "ref": "farmsim/mushroom.py:209",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "nothing to take out",
+   "ref": "farmsim/mushroom.py:219",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "not ready yet",
+   "ref": "farmsim/progress.py:2280",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "farmsim/progress.py:2335",
+    "farmsim/progress.py:2631"
+   ]
+  },
+  {
+   "en": "Greenhouse {house}",
+   "ref": "farmsim/progress.py:3039",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "farmsim/progress.py:1055"
+   ]
+  },
+  {
+   "en": "heirloom seed: a gift from {who}'s story",
+   "ref": "farmsim/progress.py:1026",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "harvest {crop} first",
+   "ref": "farmsim/progress.py:1028",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "needs {thing}",
+   "ref": "farmsim/progress.py:1030",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "farmsim/progress.py:1659",
+    "farmsim/progress.py:1938"
+   ]
+  },
+  {
+   "en": "needs level {n}",
+   "ref": "farmsim/progress.py:1032",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "farmsim/progress.py:1662",
+    "farmsim/progress.py:1739",
+    "farmsim/progress.py:1817",
+    "farmsim/progress.py:1939",
+    "farmsim/progress.py:1099"
+   ]
+  },
+  {
+   "en": "unknown action {action}",
+   "ref": "farmsim/progress.py:1513",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "farmsim/progress.py:1582",
+    "farmsim/progress.py:1691",
+    "farmsim/progress.py:1960",
+    "farmsim/progress.py:1982",
+    "farmsim/progress.py:1392"
+   ]
+  },
+  {
+   "en": "build the mushroom house first",
+   "ref": "farmsim/progress.py:1520",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "farmsim/progress.py:1539",
+    "farmsim/progress.py:1936"
+   ]
+  },
+  {
+   "en": "reach level {n}",
+   "ref": "farmsim/progress.py:1522",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "harvest {crop} once (for the straw)",
+   "ref": "farmsim/progress.py:1524",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "needs the {thing}",
+   "ref": "farmsim/progress.py:1526",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "needs {thing} (Pak Halawa's story)",
+   "ref": "farmsim/progress.py:1738",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "no stop {action} in Gawalo",
+   "ref": "farmsim/progress.py:1807",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "needs {n} friends at {hearts} hearts",
+   "ref": "farmsim/progress.py:2271",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "needs {hearts} hearts with {name}",
+   "ref": "farmsim/progress.py:2273",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "after the drive to Toyawa",
+   "ref": "farmsim/progress.py:2277",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "unknown story action {action}",
+   "ref": "farmsim/progress.py:2697",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "{house} bed {n}",
+   "ref": "farmsim/progress.py:3038",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "farmsim/progress.py:1051"
+   ]
+  },
+  {
+   "en": "no pests on that bed",
+   "ref": "farmsim/progress.py:869",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "needs Neem oil",
+   "ref": "farmsim/progress.py:871",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "unknown crop {crop}",
+   "ref": "farmsim/progress.py:936",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "farmsim/progress.py:2859"
+   ]
+  },
+  {
+   "en": "{crop} is locked: {why}",
+   "ref": "farmsim/progress.py:939",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "farmsim/progress.py:2862"
+   ]
+  },
+  {
+   "en": "needs {n} coins",
+   "ref": "farmsim/progress.py:943",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "farmsim/progress.py:1101",
+    "farmsim/progress.py:1166",
+    "farmsim/progress.py:1182",
+    "farmsim/progress.py:1586",
+    "farmsim/progress.py:1207",
+    "farmsim/progress.py:1247",
+    "farmsim/progress.py:1337",
+    "farmsim/progress.py:1256"
+   ]
+  },
+  {
+   "en": "cannot build {item} now",
+   "ref": "farmsim/progress.py:1089",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "sort out the problem on the farm first",
+   "ref": "farmsim/progress.py:1091",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "{a} and {b}",
+   "ref": "farmsim/progress.py:1096",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "build {thing} first",
+   "ref": "farmsim/progress.py:1097",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "farmsim/progress.py:1661"
+   ]
+  },
+  {
+   "en": "needs {what}",
+   "ref": "farmsim/progress.py:1103",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "farmsim/progress.py:1302",
+    "farmsim/progress.py:2879",
+    "farmsim/progress.py:1345",
+    "farmsim/progress.py:1361"
+   ]
+  },
+  {
+   "en": "you already have one",
+   "ref": "farmsim/progress.py:1164",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "farmsim/progress.py:1745",
+    "farmsim/progress.py:1946"
+   ]
+  },
+  {
+   "en": "the merchant is not here today",
+   "ref": "farmsim/progress.py:1178",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "you already have it",
+   "ref": "farmsim/progress.py:1180",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "nothing to repair there",
+   "ref": "farmsim/progress.py:1294",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "build that pen first",
+   "ref": "farmsim/progress.py:1325",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "no neighbour {who}",
+   "ref": "farmsim/progress.py:1452",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "{name} is away in {place}",
+   "ref": "farmsim/progress.py:1454",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "not that many in the basket",
+   "ref": "farmsim/progress.py:1604",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "no order for animal produce right now",
+   "ref": "farmsim/progress.py:1616",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "nothing in the basket for this order",
+   "ref": "farmsim/progress.py:1619",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "none left: buy one first",
+   "ref": "farmsim/progress.py:1632",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "build the {pen} first",
+   "ref": "farmsim/progress.py:1657",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "no vehicle {vid}",
+   "ref": "farmsim/progress.py:1743",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Gawalo is 34 km: you need the car",
+   "ref": "farmsim/progress.py:1763",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "you've been there today",
+   "ref": "farmsim/progress.py:1766",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "no project {pid}",
+   "ref": "farmsim/progress.py:1822",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "not yet: Grandpa's notebook isn't at the last page",
+   "ref": "farmsim/progress.py:1841",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "unknown cheat: that's not on the menu",
+   "ref": "farmsim/progress.py:1860",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "build a pen first",
+   "ref": "farmsim/progress.py:1934",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "no machine {mid}",
+   "ref": "farmsim/progress.py:1943",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "nobody called {who} works here",
+   "ref": "farmsim/progress.py:1964",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Auto-seeder replanted {house} bed {n} with {crop}",
+   "ref": "farmsim/progress.py:2019",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Kak Yuni fixed {house}: {fault}",
+   "ref": "farmsim/progress.py:2140",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pak Halawa restocked the shed ({n} things)",
+   "ref": "farmsim/progress.py:2158",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "decide first",
+   "ref": "farmsim/progress.py:2275",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "not on this path",
+   "ref": "farmsim/progress.py:2279",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "the weather follows the seasons now",
+   "ref": "farmsim/progress.py:2815",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "no such greenhouse",
+   "ref": "farmsim/progress.py:2852",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "this bed is not built yet",
+   "ref": "farmsim/progress.py:2875",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "farmsim/progress.py:2857"
+   ]
+  },
+  {
+   "en": "nothing to diagnose right now",
+   "ref": "farmsim/progress.py:2897",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "unknown save version",
+   "ref": "farmsim/progress.py:3074",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Three packets of {crop} seed",
+   "ref": "farmsim/progress.py:758",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Land: {plot}",
+   "ref": "farmsim/progress.py:1059",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "not for sale: a gift from {source}",
+   "ref": "farmsim/progress.py:1205",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "you don't have one in the box",
+   "ref": "farmsim/progress.py:1265",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "it doesn't fit there",
+   "ref": "farmsim/progress.py:1267",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "farmsim/progress.py:1280"
+   ]
+  },
+  {
+   "en": "the house needs its {thing}",
+   "ref": "farmsim/progress.py:1285",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "the technician wants {n} coins",
+   "ref": "farmsim/progress.py:1297",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "buy at least one",
+   "ref": "farmsim/progress.py:1333",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "the {pen} holds {n}",
+   "ref": "farmsim/progress.py:1335",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "they have not asked for anything from the basket",
+   "ref": "farmsim/progress.py:1458",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "nothing in the basket for this",
+   "ref": "farmsim/progress.py:1461",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "one present a day is plenty",
+   "ref": "farmsim/progress.py:1476",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "none of that in the basket",
+   "ref": "farmsim/progress.py:1478",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "nothing to do together",
+   "ref": "farmsim/progress.py:1489",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "once a day is enough",
+   "ref": "farmsim/progress.py:1491",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "only Pak Halawa drives the bus",
+   "ref": "farmsim/progress.py:1507",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "the fare is {n} coins",
+   "ref": "farmsim/progress.py:1510",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "reach level {n} first",
+   "ref": "farmsim/progress.py:1533",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "farmsim/progress.py:1545"
+   ]
+  },
+  {
+   "en": "no such upgrade to buy",
+   "ref": "farmsim/progress.py:1542",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "put in the second rack first",
+   "ref": "farmsim/progress.py:1547",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "no such endeavour {vid}",
+   "ref": "farmsim/progress.py:1667",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "it's already built",
+   "ref": "farmsim/progress.py:1669",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "build the jetty first",
+   "ref": "farmsim/progress.py:1682",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "stock the pond first",
+   "ref": "farmsim/progress.py:1684",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "you've had your fishing for today",
+   "ref": "farmsim/progress.py:1686",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "you saw Nenek this season: she'll scold you for spending on petrol",
+   "ref": "farmsim/progress.py:1770",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "the basket is empty",
+   "ref": "farmsim/progress.py:1795",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "buy it first",
+   "ref": "farmsim/progress.py:1957",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "{name} already works here",
+   "ref": "farmsim/progress.py:1968",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "{name} hasn't promised yet: finish their story first",
+   "ref": "farmsim/progress.py:1970",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "{name} doesn't work here",
+   "ref": "farmsim/progress.py:1979",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ita restocked the fish pond",
+   "ref": "farmsim/progress.py:2073",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The trolley picked the mushrooms",
+   "ref": "farmsim/progress.py:2078",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "the notebook is finished",
+   "ref": "farmsim/progress.py:2587",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "the last page is yours to turn: drive to the airport from the Story window",
+   "ref": "farmsim/progress.py:2591",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Molaö decides at the Ladunö, one evening soon",
+   "ref": "farmsim/progress.py:2593",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "not yet: the wet season is coming, wait for the storm",
+   "ref": "farmsim/progress.py:2595",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "not yet: the coast has more to tell you before the Sowuli",
+   "ref": "farmsim/progress.py:2597",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "no story for {who}",
+   "ref": "farmsim/progress.py:2602",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "their story is told",
+   "ref": "farmsim/progress.py:2606",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "needs {n} hearts",
+   "ref": "farmsim/progress.py:2611",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "not today: this part is told on a feast day",
+   "ref": "farmsim/progress.py:2613",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "nothing to decide right now",
+   "ref": "farmsim/progress.py:2626",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "pick one of the answers",
+   "ref": "farmsim/progress.py:2629",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "no fund {fid}",
+   "ref": "farmsim/progress.py:2655",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "no such note",
+   "ref": "farmsim/progress.py:2667",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "find Grandpa's notebook first",
+   "ref": "farmsim/progress.py:2672",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "you sat with him already",
+   "ref": "farmsim/progress.py:2674",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Nenek isn't expecting you in Gawalo just now",
+   "ref": "farmsim/progress.py:2679",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pak Halawa's bus leaves in the morning",
+   "ref": "farmsim/progress.py:2681",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "the second notebook starts after the drive to Toyawa",
+   "ref": "farmsim/progress.py:2687",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "no page {pid}",
+   "ref": "farmsim/progress.py:2689",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "that page is written",
+   "ref": "farmsim/progress.py:2691",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "no {crop} seed: buy a packet at the market",
+   "ref": "farmsim/progress.py:2864",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "a problem is already running",
+   "ref": "farmsim/progress.py:2893",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "harvest the pond before you stock it again",
+   "ref": "farmsim/progress.py:1330",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "no such mushroom",
+   "ref": "farmsim/progress.py:1553",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "no such seed",
+   "ref": "farmsim/progress.py:1801",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "{word}: {value} is not a number",
+   "ref": "farmsim/progress.py:1871",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ita collected {n} {product}",
+   "ref": "farmsim/progress.py:2061",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The belt collected {n} {product}",
+   "ref": "farmsim/progress.py:2062",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ita treated the {pen}",
+   "ref": "farmsim/progress.py:2070",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pak Halawa sold the basket for {n} coins",
+   "ref": "farmsim/progress.py:2094",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The truck sold the basket for {n} coins",
+   "ref": "farmsim/progress.py:2095",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "{name} is away: his news will come by post",
+   "ref": "farmsim/progress.py:2608",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "{name} will send this part by post, after he has gone home",
+   "ref": "farmsim/progress.py:2609",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "already paid",
+   "ref": "farmsim/progress.py:2658",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "needs the {tool} (market)",
+   "ref": "farmsim/progress.py:2907",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "{crop} seed",
+   "ref": "farmsim/progress.py:2006",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Sprayer cleared pests in {house} bed {n}",
+   "ref": "farmsim/progress.py:2035",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "nobody to pet here",
+   "ref": "farmsim/progress.py:1352",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "they have had their scratch today",
+   "ref": "farmsim/progress.py:1354",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Float valve topped up the acid jug",
+   "ref": "farmsim/progress.py:2046",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Float valve topped up stock tank {tank}",
+   "ref": "farmsim/progress.py:2046",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "nobody is sick",
+   "ref": "farmsim/progress.py:1359",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "nothing to collect yet",
+   "ref": "farmsim/progress.py:1366",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "nobody called {who}: try {names}",
+   "ref": "farmsim/progress.py:1898",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "that has nothing to test-run",
+   "ref": "farmsim/webdemo.py:375",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "{part} is not installed",
+   "ref": "farmsim/webdemo.py:377",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "farmsim/webdemo.py:324"
+   ]
+  },
+  {
+   "en": "a test run is going already",
+   "ref": "farmsim/webdemo.py:379",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "a shot is running: test it when the shot ends",
+   "ref": "farmsim/webdemo.py:383",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The PLC refused MAN: a shot is running. Try again when it ends.",
+   "ref": "farmsim/webdemo.py:195",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "can't do that on {asm}",
+   "ref": "farmsim/webdemo.py:322",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "that hardware is not installed yet",
+   "ref": "farmsim/webdemo.py:245",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Kak Yuni has told you all she can: call the technician",
+   "ref": "farmsim/webdemo.py:333",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "(gave up)",
+   "ref": "farmsim/webdemo.py:356",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "challenge {action} not possible now",
+   "ref": "farmsim/webdemo.py:371",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "switch irrigation to MAN first",
+   "ref": "farmsim/webdemo.py:252",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "pick what failed",
+   "ref": "farmsim/webdemo.py:346",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "nothing growing in that bed",
+   "ref": "farmsim/webdemo.py:260",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "that jug is still full",
+   "ref": "farmsim/webdemo.py:268",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "faults are locked during the challenge",
+   "ref": "farmsim/webdemo.py:281",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "unknown command {cmd}",
+   "ref": "farmsim/webdemo.py:292",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  }
+ ]
+}

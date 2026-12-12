@@ -8,6 +8,8 @@ from __future__ import annotations
 
 from dataclasses import asdict, dataclass
 
+from .i18n import localize
+
 # pen: title, animal, capacity, build cost, level, tools, parts, map plot
 # (one new pen every level or two from 4 to 8, so the ranch grows alongside the greenhouses)
 PENS = {
@@ -18,6 +20,11 @@ PENS = {
     "pond": ("Fish pond", "fish", 30, 3500, 4, ("wrench",), ("pipe_kit",), "pond"),
     "orchard": ("Mango grove", "tree", 6, 9000, 8, (), ("drippers",), "orchard"),
 }
+PENS = localize("ranch.PENS", PENS)
+# the pen's one-word label on its stakes (the title's last word in English; max 9 cells)
+PEN_SHORT = {"coop": {"short": "coop"}, "pigs": {"short": "sty"}, "barn": {"short": "barn"}, "pasture": {"short": "meadow"},
+             "pond": {"short": "pond"}, "orchard": {"short": "grove"}}
+PEN_SHORT = localize("ranch.PEN_SHORT", PEN_SHORT)
 # animal: price each, feed part, medicine part, product, units per animal per simulated hour, coins per unit,
 #         kg per unit, outside temperature above which production halves, manure per hour
 ANIMALS = {
@@ -34,6 +41,7 @@ ANIMALS = {
     "tree": dict(name="Mango tree", price=400, feed="fertilizer", medicine="neem", product="mango", per_h=0.8, sell=30,
                  kg=0.3, heat=99.0, manure=0.0),
 }
+ANIMALS = localize("ranch.ANIMALS", ANIMALS)
 FISH_GROW_H = 6.0                # simulated hours of feeding until the pond can be harvested
 FEED_PER_H, DIRT_PER_H, WATER_PER_H = 25.0, 15.0, 10.0
 SICK_CHANCE_PER_H = 0.05         # while the pen is dirty

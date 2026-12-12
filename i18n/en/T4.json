@@ -1,0 +1,3073 @@
+{
+ "_meta": {
+  "chunk": "T4",
+  "lang": "en",
+  "source_rev": "1c03b37"
+ },
+ "entries": [
+  {
+   "en": "Good mooorning, Molaö! Jeremi Gulö, forty years a radio voice in Medan, now farming the windy hill. Call me Bang Jeremi. Nobody does.",
+   "ref": "talk_road.POOLS.jeremy.greet.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ah! A new voice on the frequency! Jeremi Gulö, the hill with the enormous tractor. Yes, she's mine. No, she doesn't fit.",
+   "ref": "talk_road.POOLS.jeremy.greet.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Good aaafternoon, farmer! Today's listener of the day: you. Prize: nothing. Congratulations.",
+   "ref": "talk_road.POOLS.jeremy.greet.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "My co-host! Pull up a crate. Si Gajah is resting. By resting I mean stuck.",
+   "ref": "talk_road.POOLS.jeremy.greet.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ah, you. The elders call me Ama Daniel, the sheep call me nothing, and you call me by my name. Stay a while.",
+   "ref": "talk_road.POOLS.jeremy.greet.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ya'ahowu, my friend! I practised that all morning. Pak Halawa says I still say it like a man from Medan.",
+   "ref": "talk_road.POOLS.jeremy.greet.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "You know, on air I always pictured one listener. Now I know what they look like. Muddier than I imagined.",
+   "ref": "talk_road.POOLS.jeremy.greet.3.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Come up the hill, the wind's good and the kopi's better. No segments today. Just two people talking.",
+   "ref": "talk_road.POOLS.jeremy.greet.3.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Bu Lusi says I bought the tractor first and the farm second. She's the accountant. She's right, and she's written it down.",
+   "ref": "talk_road.POOLS.jeremy.chat.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "I named her Si Gajah, the Elephant. She doesn't fit anywhere either. We understand each other.",
+   "ref": "talk_road.POOLS.jeremy.chat.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Si Gajah has three gears: slow, slower, and through the hedge.",
+   "ref": "talk_road.POOLS.jeremy.chat.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Somebody at the market called me 'the Medan man'. I was born two hundred metres from that market. Bah!",
+   "ref": "talk_road.POOLS.jeremy.chat.3",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Voice exercises at half past five, aimed at the sheep. They've stopped running away. I'm choosing to call it respect.",
+   "ref": "talk_road.POOLS.jeremy.chat.4",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Kak Yuni says it's 'Kak', not 'Mbak'. Forty years in Medan, the word just falls out. She's very patient. Then she isn't.",
+   "ref": "talk_road.POOLS.jeremy.chat.5",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pak Halawa still calls me Remi, like in SD. Fifty years, and the man has never once used my stage name.",
+   "ref": "talk_road.POOLS.jeremy.chat.6",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "On the radio you never let it go quiet. Dead air, we called it. Up here the silence is full of crickets. I'm learning to leave it.",
+   "ref": "talk_road.POOLS.jeremy.chat.7",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Advice from a beginner: measure the gate before you buy the tractor. Then measure it again. Then buy a smaller tractor.",
+   "ref": "talk_road.POOLS.jeremy.chat.8",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "My farm shop has two shelves and a bell. I narrate every sale. Ina Mawar says it frightens customers. They come back, Ina.",
+   "ref": "talk_road.POOLS.jeremy.chat.9",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "dr. Rina says wear a hat. I say a broadcaster's hair is his signal. She has a stethoscope, so she wins.",
+   "ref": "talk_road.POOLS.jeremy.chat.10",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pak Darto told me wrong-season potatoes are a lesson, not a crop. I've had a very educational year.",
+   "ref": "talk_road.POOLS.jeremy.chat.11",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Weather for Molaö: wet. Outlook: wetter. Back to you, sheep.",
+   "ref": "talk_road.POOLS.jeremy.lines.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A storm! On air I'd play something soothing. Up here I've put Si Gajah in the shed and I'm talking to the roof.",
+   "ref": "talk_road.POOLS.jeremy.lines.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Clear skies over Bukit Angin. You can see Talewu lighthouse from my gate. What's left of my gate.",
+   "ref": "talk_road.POOLS.jeremy.lines.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Thirty-four degrees, and dr. Rina is watching from the road. Fine. A hat. For the ratings.",
+   "ref": "talk_road.POOLS.jeremy.lines.3.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Rain on the tin roof. On air I'd have called it applause. With you sitting here, I'll just call it rain.",
+   "ref": "talk_road.POOLS.jeremy.lines.4.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Kemarau on the hill. The grass goes gold and the sheep go looking for greener opinions.",
+   "ref": "talk_road.POOLS.jeremy.lines.5.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "In Medan the dry season was traffic and dust. Here it's dust and Pak Halawa's bus throwing it at me. I missed it.",
+   "ref": "talk_road.POOLS.jeremy.lines.6.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pancaroba. The wind turns round, and so does Si Gajah, without asking me first.",
+   "ref": "talk_road.POOLS.jeremy.lines.7.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The first sea winds! Bukit Angin earns its name. I've weighed down the farm shop with two rocks and myself.",
+   "ref": "talk_road.POOLS.jeremy.lines.8.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Wet season. Si Gajah sinks a hand's width a day. By the end of the rains she'll be a monument.",
+   "ref": "talk_road.POOLS.jeremy.lines.9.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The mud up here eats sandals. I've lost three. Pak Ndruru says he'll deliver them if they ever turn up.",
+   "ref": "talk_road.POOLS.jeremy.lines.10.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The rain's packing up. The hill smells green and my sheep look almost clean. Almost.",
+   "ref": "talk_road.POOLS.jeremy.lines.11.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Half sun, half shower, all mud. Like the weather segment the night our weatherman fell asleep.",
+   "ref": "talk_road.POOLS.jeremy.lines.12.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hari Sowaya! The Olayo contest at the market. Ina Mawar will win. I'll come second, loudly.",
+   "ref": "talk_road.POOLS.jeremy.lines.13.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Full-basket day. My basket holds two eggs and one very proud cucumber. It's about taking part.",
+   "ref": "talk_road.POOLS.jeremy.lines.14.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hari Ulayang, and every kite goes up from MY hill. Forty years I pictured it. Today I'm holding the strings.",
+   "ref": "talk_road.POOLS.jeremy.lines.15.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The young ones carry their stones to the Löwatö today. I never carried mine. At seventeen I was on a boat.",
+   "ref": "talk_road.POOLS.jeremy.lines.16.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hari Sowuli. The morning is for the ones we lost this year. I'll be quiet. You'll see. I can be quiet.",
+   "ref": "talk_road.POOLS.jeremy.lines.17.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pekan Talewu! I'm reading the Odulö names out on the jetty. Ama Faogöli says no megaphone. It's broadcast quality, Ama.",
+   "ref": "talk_road.POOLS.jeremy.lines.18.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Malam Sinaru. Forty years my mother put out a lamp for me, facing the sea. This year nobody needs one for me. Strange.",
+   "ref": "talk_road.POOLS.jeremy.lines.19.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "One lamp for Bu Lusi in Medan, one for Daniel, two small ones for the grandchildren. My porch looks like a studio.",
+   "ref": "talk_road.POOLS.jeremy.lines.20.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Good evening, Molaö, this is... nobody. Habit. Forty years of night shows. I still can't sleep before two.",
+   "ref": "talk_road.POOLS.jeremy.lines.21.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Old cassettes on the porch. Want to hear 1987? It was a good year. My hair was in it.",
+   "ref": "talk_road.POOLS.jeremy.lines.22.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Good mooorning, Molaö! Voice exercises done. The sheep applauded. One of them, anyway. Possibly a cough.",
+   "ref": "talk_road.POOLS.jeremy.lines.23.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The gate's wide enough now. One gatepost short, but Si Gajah comes and goes like a lady. Thank you, co-host.",
+   "ref": "talk_road.POOLS.jeremy.lines.24.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "I hung the broken gatepost over the shop door. A trophy. Bu Lusi calls it evidence.",
+   "ref": "talk_road.POOLS.jeremy.lines.25.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Fence first, then buy things. I painted it on the shed. In big letters. Above the new thing I bought.",
+   "ref": "talk_road.POOLS.jeremy.lines.26.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The sheep stay in now. I count them every morning. Twelve. The first audience I've ever been able to count.",
+   "ref": "talk_road.POOLS.jeremy.lines.27.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Did you play the record? Loudly? Good. That was the last song my station played with a person at the desk.",
+   "ref": "talk_road.POOLS.jeremy.lines.28.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "No restaurant. Fine. Next time I'll ask before I announce. Ama Faogöli nearly fainted at the novelty.",
+   "ref": "talk_road.POOLS.jeremy.lines.29.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Your greenhouse waters itself now, on sunshine. Bah! On air the only thing that ran on sunshine was my breakfast show.",
+   "ref": "talk_road.POOLS.jeremy.lines.30.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "More land! And Pak Budi circling it in a rental car. I sold his kind adverts for forty years. Count your fingers after.",
+   "ref": "talk_road.POOLS.jeremy.lines.31.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Half of Molaö came out for your grandmother. I didn't even need the megaphone. Well. I brought it.",
+   "ref": "talk_road.POOLS.jeremy.lines.32.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A farm that ran itself through a storm. Impressive. Also, between us, a little frightening. I know what machines replace.",
+   "ref": "talk_road.POOLS.jeremy.lines.33.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "If the farm runs itself, someone should still talk to it at night. Leave me the night shift. I'm qualified.",
+   "ref": "talk_road.POOLS.jeremy.lines.34.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Yuni, Ita and Halawa to keep the farm. Good picks. Remi will run it like a timetable and love every minute.",
+   "ref": "talk_road.POOLS.jeremy.lines.35.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "My mother died in 1999 while I was on air. The show didn't stop. I read the weather. I've never told anyone up here.",
+   "ref": "talk_road.POOLS.jeremy.lines.36.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Every June a text came in to my request line: 'For Aminah. Any song.' Eight Junes. Funny, what you keep.",
+   "ref": "talk_road.POOLS.jeremy.lines.37.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "You're back! Molaö, we have a guest in the studio! Sit. The farm's fine. I drive past it every morning, slowly, waving.",
+   "ref": "talk_road.POOLS.jeremy.lines.38.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "You asked me why I bought her. Nobody else asked. So people could see me. It's easier to say the second time.",
+   "ref": "talk_road.POOLS.jeremy.lines.39.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "'Ambitious,' you said. I told Bu Lusi. She said 'expensive' is also a word. I prefer yours.",
+   "ref": "talk_road.POOLS.jeremy.lines.40.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "'Molaö's only just starting to remember you.' I wrote it on a cassette label. It's on the shelf by my bed.",
+   "ref": "talk_road.POOLS.jeremy.lines.41.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Wet day. I keep hearing you: forty years doesn't just go. It helps, on days like this.",
+   "ref": "talk_road.POOLS.jeremy.lines.42.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Five watts, Kak Yuni says. The harbour, the school, Fanuwö on a good day. I've started writing a first sentence.",
+   "ref": "talk_road.POOLS.jeremy.lines.43.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Time for each other, you said. I took Pak Halawa a cassette. He pretended to hate it. He kept it.",
+   "ref": "talk_road.POOLS.jeremy.lines.44.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Milk for my kopi, truffles for my vanity! You've studied the talent. Saohagölö! Did I say that right? Don't tell Remi.",
+   "ref": "talk_road.POOLS.jeremy.love",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A present! Ladies and gentlemen, the farmer is generous. I'll ring the shop bell in your honour.",
+   "ref": "talk_road.POOLS.jeremy.like",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Oysters. Bah. They look like ears. Forty years I worried about ears. Take it back, gently.",
+   "ref": "talk_road.POOLS.jeremy.dislike",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The radio",
+   "ref": "talk_road.POOLS.jeremy.topics.radio.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Forty years on the night show in Medan. Truck drivers, nurses, lonely students. I talked to all of them and knew none.",
+   "ref": "talk_road.POOLS.jeremy.topics.you.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "I left Molaö at seventeen on the boat from Gawalo. Came home at sixty-two with a tractor. Some men buy a sports car.",
+   "ref": "talk_road.POOLS.jeremy.topics.you.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "My son Daniel works in advertising and thinks his father has lost his mind. He's half right. The good half.",
+   "ref": "talk_road.POOLS.jeremy.topics.you.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pak Zebua named a calf Jeremi. The finest honour of my career, and I once interviewed a governor's cousin.",
+   "ref": "talk_road.POOLS.jeremy.topics.news.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pak Ndruru brought my cassette parcel and stayed an hour. He sang along. Terrible bass. Wonderful listener.",
+   "ref": "talk_road.POOLS.jeremy.topics.news.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Koh Hendra wants me to record an advert for his shop. I've asked to be paid in truffles. Negotiations continue.",
+   "ref": "talk_road.POOLS.jeremy.topics.news.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "On air you learn the gaps matter. Leave three seconds of silence and every listener leans in. Farming's the same. Wait.",
+   "ref": "talk_road.POOLS.jeremy.topics.radio.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "My last night, I played the final record and said 'Jeremi, off air.' Then a machine read the time. I left before the news.",
+   "ref": "talk_road.POOLS.jeremy.topics.radio.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Kak Yuni says she could build a little transmitter. Five watts. Don't say it near me. I'll get excited and buy a tower.",
+   "ref": "talk_road.POOLS.jeremy.topics.radio.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The farm shop needs {what} by day {day}. I announced the special before I checked the shelf. And Bang Jeremi... has made an error.",
+   "ref": "talk_road.POOLS.jeremy.ask",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ladies and gentlemen, they delivered! Molaö's finest neighbour. I'll announce it from the hill. Jeremi, off air.",
+   "ref": "talk_road.POOLS.jeremy.thanks",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "You hold the choke while Pak Jeremi turns the key. Si Gajah coughs, roars and drives straight through his hedge. He narrates it as a triumph.",
+   "ref": "talk_road.POOLS.jeremy.act",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Mofanö ita! Halawa. Ama Natal, if you're from here. I drive the blue bus: Sinalu, Fanuwö, Molaö, Talewu, round again.",
+   "ref": "talk_road.POOLS.halawa.greet.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Alidar's grandchild. Same squint at a timetable. Front seat's taken. Ina Yasokhi. She won't move.",
+   "ref": "talk_road.POOLS.halawa.greet.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Morning. Bus is on time. Don't get used to it.",
+   "ref": "talk_road.POOLS.halawa.greet.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "On you get, farmer. Hold the rail at pothole twelve.",
+   "ref": "talk_road.POOLS.halawa.greet.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "There's my regular. I'd save you a seat, but Ina Yasokhi would hear about it.",
+   "ref": "talk_road.POOLS.halawa.greet.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Tiit-tiit-tiit. That one was for you. The bridge only gets two.",
+   "ref": "talk_road.POOLS.halawa.greet.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Sit up front. Not as a passenger. As the one who tells me when I'm being stubborn.",
+   "ref": "talk_road.POOLS.halawa.greet.3.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Next stop: your porch, for coffee. Unscheduled. Don't tell Ina Natal I can do unscheduled.",
+   "ref": "talk_road.POOLS.halawa.greet.3.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Thirty-five potholes from Molaö to Talewu. All named. Number twelve, by the bridge, is Pak Gubernur. He promised to fix it.",
+   "ref": "talk_road.POOLS.halawa.chat.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The bus waits for no one. Except Ina Yasokhi. Everyone waits for Ina Yasokhi. Even the sun.",
+   "ref": "talk_road.POOLS.halawa.chat.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "You flag a bus to ask the time? It's bus o'clock. On or off.",
+   "ref": "talk_road.POOLS.halawa.chat.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ina Natal runs the bus from her phone at the terminal, between fried bananas. I just drive where the phone says.",
+   "ref": "talk_road.POOLS.halawa.chat.3",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Bapak called the stops for ten years, from that step by the door. Some mornings I still wait for his voice at the bridge.",
+   "ref": "talk_road.POOLS.halawa.chat.4",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Remi left on the boat at seventeen. I stayed and drove. He got a microphone, I got a horn. Mine's louder.",
+   "ref": "talk_road.POOLS.halawa.chat.5",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pak Ndruru says the post is never late. The post is late. The bus is on time. Draw your conclusions.",
+   "ref": "talk_road.POOLS.halawa.chat.6",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Fridays I wait outside the mosque in Talewu after Jumat. The old men walk slow. So does the bus. We suit each other.",
+   "ref": "talk_road.POOLS.halawa.chat.7",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Rain? Free ride for anyone wet. Which is everyone. Don't tell Ina Natal.",
+   "ref": "talk_road.POOLS.halawa.chat.8",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A farm's just a bus route that grows. Same stops every day, and somebody's always late.",
+   "ref": "talk_road.POOLS.halawa.chat.9",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Best stretch: Talewu at sunset. Worst: behind Pak Jeremi's tractor, uphill, with a full load of chickens.",
+   "ref": "talk_road.POOLS.halawa.chat.10",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Koh Hendra counts his till twice. I count my passengers twice. Two careful men on one bad road.",
+   "ref": "talk_road.POOLS.halawa.chat.11",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Rain. Wipers on, speed down, anyone wet rides free. Next stop: dry.",
+   "ref": "talk_road.POOLS.halawa.lines.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Storm. Bus stays at the terminal. Thirty years, never lost a passenger. Not starting today.",
+   "ref": "talk_road.POOLS.halawa.lines.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Clear day. From the top of the hill you can see the banyan at Sinalu. Bapak called it the green umbrella.",
+   "ref": "talk_road.POOLS.halawa.lines.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hot. Windows down. Ina Natal's fried bananas on the dashboard keep warm by themselves.",
+   "ref": "talk_road.POOLS.halawa.lines.3.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "You're wet. You ride free. You'd ride free dry, too. That's not policy. That's you.",
+   "ref": "talk_road.POOLS.halawa.lines.4.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Dry season. Dust on the road, dust on the seats, dust in my coffee. Good driving, though.",
+   "ref": "talk_road.POOLS.halawa.lines.5.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Kemarau. The paddies at Fanuwö go quiet. My mother's frogs take a holiday. I never get one.",
+   "ref": "talk_road.POOLS.halawa.lines.6.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pancaroba. Sun at one stop, rain at the next. I keep an umbrella by the door for the ones who don't believe me.",
+   "ref": "talk_road.POOLS.halawa.lines.7.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Wind's turning. Kites next week. The kids will want the windows open. Kids always want the windows open.",
+   "ref": "talk_road.POOLS.halawa.lines.8.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Wet season. The ford at Fanuwö comes up to the hubcaps. Everyone lifts their feet. Nobody complains. Except Ina Yasokhi.",
+   "ref": "talk_road.POOLS.halawa.lines.9.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Mud on the south road. The Monday run to Gawalo takes an hour longer. I sing the bass line of every hymn I know. Twice.",
+   "ref": "talk_road.POOLS.halawa.lines.10.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Rains are leaving. The road dries in patches. Like a bad haircut.",
+   "ref": "talk_road.POOLS.halawa.lines.11.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "End of the wet. Time to wash the bus properly. Once for me, once for Ina Natal's inspection.",
+   "ref": "talk_road.POOLS.halawa.lines.12.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hari Sowaya. First bus is all baskets. The biggest pumpkin rides in the front seat. Ina Yasokhi is not pleased.",
+   "ref": "talk_road.POOLS.halawa.lines.13.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hari Ulayang. Half the coast walks up Remi's hill. I park at the bottom. I'm not driving up that.",
+   "ref": "talk_road.POOLS.halawa.lines.14.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Kids carrying stones for the Löwatö ride free today. Heavy promise, light fare. My rule.",
+   "ref": "talk_road.POOLS.halawa.lines.15.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hari Sowuli. In the morning I drive the seedlings out to the river rows. The bus smells of mango leaves for a week.",
+   "ref": "talk_road.POOLS.halawa.lines.16.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pekan Talewu. Every family on the coast wants the five o'clock bus. I added a second run. Ina Natal added a second price.",
+   "ref": "talk_road.POOLS.halawa.lines.17.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Malam Sinaru. Last bus at ten. Ten means whenever Ina Yasokhi is ready.",
+   "ref": "talk_road.POOLS.halawa.lines.18.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "One lamp on our porch for Natal in Pekanbaru. Ina Natal lights it. I check it. Twice.",
+   "ref": "talk_road.POOLS.halawa.lines.19.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Washing the bus. She's older than you and in better shape. Don't tell her I said older.",
+   "ref": "talk_road.POOLS.halawa.lines.20.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Terminal's empty. I sit in the driver's seat a minute before I go home. Just to hear the engine tick.",
+   "ref": "talk_road.POOLS.halawa.lines.21.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Five o'clock run done. Fish-women out to Talewu, Ina Mawar's crates back. Now coffee.",
+   "ref": "talk_road.POOLS.halawa.lines.22.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Your grandfather sat behind me every Monday. Seeds out to Gawalo, Nenek's cake back. Held the tin on his knees like eggs.",
+   "ref": "talk_road.POOLS.halawa.lines.23.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Once he made the bus wait twenty minutes at Fanuwö to fix a stranger's pump. Everyone got off to watch. Best late I ever ran.",
+   "ref": "talk_road.POOLS.halawa.lines.24.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The whole coast waved. Ten thousand loops, one goodbye. Then Monday came and I was at the wheel. Retiring is slower than it looks.",
+   "ref": "talk_road.POOLS.halawa.lines.25.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "You rode the whole route with me. Sinalu to Talewu. I didn't say it then. Saohagölö. There. Now don't mention it.",
+   "ref": "talk_road.POOLS.halawa.lines.26.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Your manager, reporting. Timetables, deliveries, people. A farm's just a bus route that grows.",
+   "ref": "talk_road.POOLS.halawa.lines.27.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Practising the motorbike? Let the clutch out slow, like a bus door. And use the horn. Three times. People like to know.",
+   "ref": "talk_road.POOLS.halawa.lines.28.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Your greenhouse waters itself. Alidar talked about that on my bus for years, Monday after Monday. I thought it was a story.",
+   "ref": "talk_road.POOLS.halawa.lines.29.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pak Budi asked me how much the bus costs. Not the fare. The bus. I told him she's married.",
+   "ref": "talk_road.POOLS.halawa.lines.30.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Nenek Aminah rode out on my bus. Front seat. She didn't pay. She never has. She never will. That's settled.",
+   "ref": "talk_road.POOLS.halawa.lines.31.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Storm night, and your farm ran itself. I drove past at five. Lights on, vents shut, nobody about. Didn't like it. Then I did.",
+   "ref": "talk_road.POOLS.halawa.lines.32.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "So. I'm a keeper. Ina Natal laughed for a full minute. Then she sewed me a lanyard for the farm keys.",
+   "ref": "talk_road.POOLS.halawa.lines.33.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Not the bus keys. The farm keys. Those I'll take from you. And those I'll give back, every time you come home.",
+   "ref": "talk_road.POOLS.halawa.lines.34.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Two years ago I filled in my retirement form. Then Natal said he wasn't coming home. I tore it up. Don't tell him why.",
+   "ref": "talk_road.POOLS.halawa.lines.35.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Mesra sees your Nenek at the RSUD every month. Sugar's good, knees are bad. She asks about you before she asks about me.",
+   "ref": "talk_road.POOLS.halawa.lines.36.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Mofanö ita, visitor! Farm's on time. The robot picked thirty-eight kilos Tuesday. It's all in my weekly report. You read it?",
+   "ref": "talk_road.POOLS.halawa.lines.37.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "You said it straight: Natal only comes home if I let go of the wheel. Nobody says things straight to me. Thank you. I think.",
+   "ref": "talk_road.POOLS.halawa.lines.38.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Monday I stopped at the RSUD. Watched Mesra through the glass in her white shoes. Didn't go in. Next time. Next stop.",
+   "ref": "talk_road.POOLS.halawa.lines.39.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Somewhere I never had a stop, you said. I looked at the map. That's most places. Ina Natal is already packing.",
+   "ref": "talk_road.POOLS.halawa.lines.40.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "You kept your word. Still riding. Jakarta people usually buy a motorbike by the third week.",
+   "ref": "talk_road.POOLS.halawa.lines.41.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "You said 'probably'. So I watch the road for a new motorbike with your face on it. Not yet. Good.",
+   "ref": "talk_road.POOLS.halawa.lines.42.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A farm kept on time, you said. I've been thinking about it. Don't say it again. I'm still thinking.",
+   "ref": "talk_road.POOLS.halawa.lines.43.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "For the route! Ina Natal will say you're spoiling me. Let her talk. I'll eat it at the Fanuwö stop, where nobody's looking.",
+   "ref": "talk_road.POOLS.halawa.love",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "For me? Thank you. It rides up front, next to Ina Yasokhi's basket.",
+   "ref": "talk_road.POOLS.halawa.like",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Milk? On a bumpy road? I've cleaned that seat once. Once. Take it home.",
+   "ref": "talk_road.POOLS.halawa.dislike",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Si Biru",
+   "ref": "talk_road.POOLS.halawa.topics.bus.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Born in Fanuwö, beside the paddies. The frogs there sing louder than our choir. I sing bass, so I'd know.",
+   "ref": "talk_road.POOLS.halawa.topics.you.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The cap was my father's. He ran a boat out of Talewu, then rode with me as kernet and called every stop. I never let him drive.",
+   "ref": "talk_road.POOLS.halawa.topics.you.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Natal drives trucks in Pekanbaru. Mesra's a nurse in Gawalo. Both on the road all day. Wonder where they got that.",
+   "ref": "talk_road.POOLS.halawa.topics.you.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Someone brought a goat on the bus. It paid the fare. In goat. Ina Natal kept the receipt.",
+   "ref": "talk_road.POOLS.halawa.topics.news.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Bu Guru Ernita asked if Natal's coming home soon. Just asking, she said. Three times. Just asking.",
+   "ref": "talk_road.POOLS.halawa.topics.news.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ama Dodo says the catfish are biting at the river mouth. Every fisherman on my bus says so. That's how you know it's false.",
+   "ref": "talk_road.POOLS.halawa.topics.news.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Si Biru. Blue, 1996, second-hand from Medan. Four hundred thousand kilometres and one wedding in the back seat.",
+   "ref": "talk_road.POOLS.halawa.topics.bus.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Every horn means something. Two at the bridge, for luck. Three for hello. One long one: the goat's on the road again.",
+   "ref": "talk_road.POOLS.halawa.topics.bus.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Your grandfather once fixed her fuel pump with a strip of inner tube and a prayer. My inner tube. His prayer. Ran a month.",
+   "ref": "talk_road.POOLS.halawa.topics.bus.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ina Natal wants {what} by day {day} for her stall at the terminal. Help me keep the peace? Bring it to the mango tree.",
+   "ref": "talk_road.POOLS.halawa.ask",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "On time. Good. Ina Natal says thank you. I say it too, quieter. Ride free this week.",
+   "ref": "talk_road.POOLS.halawa.thanks",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "You ride up front and call every stop from his father's old step. Pak Halawa honks three times at the bridge and says your 'Talewu!' needs more bass.",
+   "ref": "talk_road.POOLS.halawa.act",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Mendrofa, farm, Molaö! An address occupied again. Pak Ndruru, Pos Molaö. If it has a stamp, I've carried it.",
+   "ref": "talk_road.POOLS.ndruru.greet.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "You're the new name on the Mendrofa box. Good. I hate delivering to an empty house. The letters get lonely.",
+   "ref": "talk_road.POOLS.ndruru.greet.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Mendrofa, farm, Molaö! Nothing for you today. I came anyway. Route efficiency.",
+   "ref": "talk_road.POOLS.ndruru.greet.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Morning! A letter from your Nenek? Not today. Tomorrow, maybe. She writes like the post was invented for her.",
+   "ref": "talk_road.POOLS.ndruru.greet.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Top of my round! I saved you the best gossip, and a stamp. The stamp's from Sabah. The gossip is local.",
+   "ref": "talk_road.POOLS.ndruru.greet.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hadia duria? Ha, I sound like Ina Mawar. Don't tell her. Actually, tell her. No. Don't.",
+   "ref": "talk_road.POOLS.ndruru.greet.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ah. I took the long way round to pass your gate. Don't log it. Strictly confidential.",
+   "ref": "talk_road.POOLS.ndruru.greet.3.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ya'ahowu, Mendrofa. Sit with me a minute. The post can wait. Write that down, it's never happened before.",
+   "ref": "talk_road.POOLS.ndruru.greet.3.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Twenty-two years on Si Tua. She coughs, I cough, we get there.",
+   "ref": "talk_road.POOLS.ndruru.chat.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Your Nenek's handwriting is the neatest on the island. I can read it from the bike. At speed.",
+   "ref": "talk_road.POOLS.ndruru.chat.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Never deliver to the Zebuas at milking time. Ita throws things. Accurately.",
+   "ref": "talk_road.POOLS.ndruru.chat.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "I know who writes to whom. I never tell. Well. Rarely. Well. On Tuesdays.",
+   "ref": "talk_road.POOLS.ndruru.chat.3",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "'Behind the big mango tree, Molaö.' Sir, there are four hundred big mango trees. I have counted them. Personally.",
+   "ref": "talk_road.POOLS.ndruru.chat.4",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Strictly confidential: Pak Jeremi ordered a second megaphone. Tell nobody. Tell Ina Mawar.",
+   "ref": "talk_road.POOLS.ndruru.chat.5",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Everybody WhatsApps now. The post is online-shop parcels and your grandmother. I love them both. Mostly your grandmother.",
+   "ref": "talk_road.POOLS.ndruru.chat.6",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Sara, dua, tölu... I count the post in our language. Counting in Indonesian feels like paying tax.",
+   "ref": "talk_road.POOLS.ndruru.chat.7",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "My nephew Faozi says he'll name his first boat Filemon. A boat, named for me. Ga'a says it'll sink from pride.",
+   "ref": "talk_road.POOLS.ndruru.chat.8",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ga'a Rosmini phones me every day from Talewu to ask if I've eaten. I'm fifty-two. I haven't.",
+   "ref": "talk_road.POOLS.ndruru.chat.9",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "I buy one onion at Ina Mawar's stall every afternoon. One. I have a great many onions, Mendrofa.",
+   "ref": "talk_road.POOLS.ndruru.chat.10",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Kak Yuni says Si Tua is held together by stamps and hope. I've seen the inside. She's being generous about the hope.",
+   "ref": "talk_road.POOLS.ndruru.chat.11",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The post is in rice sacks. I am in a rice sack. Everything's dry except the postman.",
+   "ref": "talk_road.POOLS.ndruru.lines.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Storm. Si Tua stays in. A letter that waits a day is still a letter. A wet one is soup.",
+   "ref": "talk_road.POOLS.ndruru.lines.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Clear day! Letters dry, stamps stick, dogs sleep. Postman's weather.",
+   "ref": "talk_road.POOLS.ndruru.lines.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hot. The stamps curl up like little leaves. I keep them inside my shirt. Very official.",
+   "ref": "talk_road.POOLS.ndruru.lines.3.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Rain! Come under the post office awning. Room for two and the parcels. Strictly confidential awning.",
+   "ref": "talk_road.POOLS.ndruru.lines.4.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Dry roads, fast round. I'm home by one and don't know what to do with myself. So I write letters.",
+   "ref": "talk_road.POOLS.ndruru.lines.5.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Kemarau. The dust on the Fanuwö road gets into the envelopes. Everybody's letters arrive a little beige.",
+   "ref": "talk_road.POOLS.ndruru.lines.6.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pancaroba. Sun on the way out, rain on the way back. I pack two of everything, including socks.",
+   "ref": "talk_road.POOLS.ndruru.lines.7.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Kite season coming. Everyone orders string from Gawalo. Forty-one parcels of string. The bag hums.",
+   "ref": "talk_road.POOLS.ndruru.lines.8.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Wet season. The river at Fanuwö gets ideas. I know exactly how high it gets. Never mind how.",
+   "ref": "talk_road.POOLS.ndruru.lines.9.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Rain on the round. I knock, they open, I drip. Ina Yasokhi gives me ginger tea. That's why her house is first.",
+   "ref": "talk_road.POOLS.ndruru.lines.10.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The rains are leaving. Si Tua's spark plug breathes again. So do I.",
+   "ref": "talk_road.POOLS.ndruru.lines.11.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "End of the wet. Everyone posts their harbour-fair orders at once. Sara, dua, tölu... I lose count at sixty.",
+   "ref": "talk_road.POOLS.ndruru.lines.12.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hari Sowaya! Cake tins going out in every direction. Gawalo smells of the north coast for a week.",
+   "ref": "talk_road.POOLS.ndruru.lines.13.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hari Ulayang. Kite string, kite paper, and a parcel for Pak Jeremi labelled MEGAPHONE. I didn't look. It's labelled.",
+   "ref": "talk_road.POOLS.ndruru.lines.14.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hari Sowuli. Morning, I carry a seedling like everyone. Afternoon, letters from the ones who couldn't come home.",
+   "ref": "talk_road.POOLS.ndruru.lines.15.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pekan Talewu! My sister's stall, my nephew's boat, two hundred parcels for the harbour. My home crowd!",
+   "ref": "talk_road.POOLS.ndruru.lines.16.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Malam Sinaru cards. Sara, dua, tölu... two hundred and six. My best night of the year.",
+   "ref": "talk_road.POOLS.ndruru.lines.17.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Lamps for the ones away. Every porch I pass, I know who it's for. Batam, Medan, Sabah. I've carried all their letters.",
+   "ref": "talk_road.POOLS.ndruru.lines.18.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Evening. I write letters at night. To whom? Strictly confidential. Mostly my sister. Mostly.",
+   "ref": "talk_road.POOLS.ndruru.lines.19.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Can't sleep. When you carry words all day, some of them follow you home.",
+   "ref": "talk_road.POOLS.ndruru.lines.20.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Six o'clock, sorting. Sara, dua, tölu... anything for you? No. Something for Ina Mawar. No, not that kind.",
+   "ref": "talk_road.POOLS.ndruru.lines.21.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Did the cake tin go back full? It must go back full. Your Nenek counts. So do I. Professionally.",
+   "ref": "talk_road.POOLS.ndruru.lines.22.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Every parcel from A. Telaumbanua, Gawalo, is a cake tin, and every tin has a note. I've never read a note. Not on purpose.",
+   "ref": "talk_road.POOLS.ndruru.lines.23.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "About the river. You saw nothing. That letter you held, 'Elisabet'. If anyone asks, it was a seed catalogue.",
+   "ref": "talk_road.POOLS.ndruru.lines.24.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Six letters. One every Christmas, into her cash tin, by my own hand. No answer. In the post business, that's an answer.",
+   "ref": "talk_road.POOLS.ndruru.lines.25.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Si Tua starts first kick now! Kak Yuni says it was the calibration. I say it was you. We're both right.",
+   "ref": "talk_road.POOLS.ndruru.lines.26.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The post is on time every day this week. Pak Halawa checked. He's furious. Best week of my career.",
+   "ref": "talk_road.POOLS.ndruru.lines.27.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "So that's what was in the box. Thirty-four kilometres from Gawalo on my back, and now it waters plants. Worth every pothole.",
+   "ref": "talk_road.POOLS.ndruru.lines.28.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A man in city shoes asked which houses get bank letters. I said the post is private. He tipped me. I posted the tip back.",
+   "ref": "talk_road.POOLS.ndruru.lines.29.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Your Nenek came in person! I nearly saluted. Years of that handwriting, and there she was, holding a cake tin.",
+   "ref": "talk_road.POOLS.ndruru.lines.30.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Your farm keeps its own time now. I'm almost jealous. Si Tua keeps hers too. Roughly. Within the day.",
+   "ref": "talk_road.POOLS.ndruru.lines.31.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Kak Yuni, Ita, Pak Halawa. I've changed the book: 'Mendrofa, farm, Molaö, care of three good people.' Very official.",
+   "ref": "talk_road.POOLS.ndruru.lines.32.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A money order comes to a house by the river every month with no name on it. I know whose slant that is. I never tell.",
+   "ref": "talk_road.POOLS.ndruru.lines.33.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Fifty-two and still Pak. I'd made my peace with it. Then you came, and some days I feel like somebody's Ama anyway.",
+   "ref": "talk_road.POOLS.ndruru.lines.34.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "If I ever ask her out loud, will you stand next to me? Close. So I don't run. Postmen are very fast.",
+   "ref": "talk_road.POOLS.ndruru.lines.35.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Mendrofa, farm, Molaö! Occupied again, for a week at least. I kept your box polished. There's a stack. Mostly your Nenek.",
+   "ref": "talk_road.POOLS.ndruru.lines.36.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "You said you'd write me a letter. I check my own box every day now. No pressure. Some pressure.",
+   "ref": "talk_road.POOLS.ndruru.lines.37.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A letter in your hand to A. Telaumbanua, Gawalo! I gave it the best stamp. The one with the bird.",
+   "ref": "talk_road.POOLS.ndruru.lines.38.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Not until I've asked out loud, you said. I practise in the mirror. The mirror says yes. The mirror isn't the problem.",
+   "ref": "talk_road.POOLS.ndruru.lines.39.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Maybe she never read them, you said. I keep thinking. She reads prices beautifully. Prices are numbers.",
+   "ref": "talk_road.POOLS.ndruru.lines.40.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Faozi calls me Ama now. Just Ama. Ga'a pretends to be annoyed. She made his Kawöla anyway.",
+   "ref": "talk_road.POOLS.ndruru.lines.41.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Faozi's first letter from Batam! Two pages, terrible spelling, all by hand. I delivered it to myself. Twice.",
+   "ref": "talk_road.POOLS.ndruru.lines.42.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Postman's wages! Kopi susu for the round, mangoes for the cake tin. You've read my address perfectly.",
+   "ref": "talk_road.POOLS.ndruru.love",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "For me? Signed for, received in good order. I'll log it under 'kindness, local'.",
+   "ref": "talk_road.POOLS.ndruru.like",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Wool. It sheds in the bag. Every letter arrives with a beard. Thank you, truly. Somewhere else.",
+   "ref": "talk_road.POOLS.ndruru.dislike",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The post",
+   "ref": "talk_road.POOLS.ndruru.topics.post.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Born in Talewu, harbour side. My father mended nets, my mother sold them back to him. I chose paper. It doesn't smell.",
+   "ref": "talk_road.POOLS.ndruru.topics.you.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Twenty-two years on the round. I know every door from Sinalu to Talewu, and which dogs mean it.",
+   "ref": "talk_road.POOLS.ndruru.topics.you.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "No wife, no children, so no 'Ama'. Just Pak. Ga'a Rosmini says I married the post. The post never writes back.",
+   "ref": "talk_road.POOLS.ndruru.topics.you.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Strictly confidential: Koh Hendra posted a parcel to himself to time us. Two days. He's lodged a complaint. With me.",
+   "ref": "talk_road.POOLS.ndruru.topics.news.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pendeta Lase's new hymn books came. Three hundred. My back sang every one of them.",
+   "ref": "talk_road.POOLS.ndruru.topics.news.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Bu Guru Ernita's class writes to a school in Tanjung Faya. The southern kids write back in capitals. The north is offended.",
+   "ref": "talk_road.POOLS.ndruru.topics.news.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A letter is the only thing you can hold that someone else held first. That's why I carry them by hand.",
+   "ref": "talk_road.POOLS.ndruru.topics.post.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "In 2019 I strapped a box to my back in Gawalo. Your grandfather opened it on the porch and hugged it. Nobody hugs a parcel.",
+   "ref": "talk_road.POOLS.ndruru.topics.post.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pos says the round might fold into Talewu one day. One van, once a week. A van doesn't know whose pension to read aloud.",
+   "ref": "talk_road.POOLS.ndruru.topics.post.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ga'a Rosmini in Talewu wants {what} by day {day}. She'll pay, and she'll stop phoning me. Strictly confidential: mostly that.",
+   "ref": "talk_road.POOLS.ndruru.ask",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Delivered! Faster than the post. Don't tell anyone I said that. Especially Pak Halawa.",
+   "ref": "talk_road.POOLS.ndruru.thanks",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "You sort the post with Pak Ndruru: Molaö, Talewu, Fanuwö, and a parcel for the Mendrofa farm. He counts under his breath and winks at the last one.",
+   "ref": "talk_road.POOLS.ndruru.act",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Be honest with me, co-host. Is Si Gajah too big?",
+   "ref": "talk_road.CHOICES.jeremy_toobig.line",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "She's ambitious. Like you.",
+   "ref": "talk_road.CHOICES.jeremy_toobig.opts.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Not if we move the village.",
+   "ref": "talk_road.CHOICES.jeremy_toobig.opts.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Yes. Why did you really buy her?",
+   "ref": "talk_road.CHOICES.jeremy_toobig.opts.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "She's not too big, Pak. She's ambitious. Like her owner.",
+   "ref": "talk_road.CHOICES.jeremy_toobig.opts.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Not too big at all. We just need to move the village a bit.",
+   "ref": "talk_road.CHOICES.jeremy_toobig.opts.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Yes, Pak. Far too big. Why did you really buy her?",
+   "ref": "talk_road.CHOICES.jeremy_toobig.opts.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ambitious! Did you hear that, sheep? Ambitious. That's going on the shop sign.",
+   "ref": "talk_road.CHOICES.jeremy_toobig.opts.0.2.0.1",
+   "who": "proud",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ha! I'll propose it at the next meeting. Ama Faogöli will love it. He'll say no, but he'll love it.",
+   "ref": "talk_road.CHOICES.jeremy_toobig.opts.1.2.0.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Why. Nobody asks why. They ask how much.",
+   "ref": "talk_road.CHOICES.jeremy_toobig.opts.2.2.0.1",
+   "who": "thinking",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Forty years I was a voice in a box. I wanted something people could see coming from a kilometre away.",
+   "ref": "talk_road.CHOICES.jeremy_toobig.opts.2.2.1.1",
+   "who": "sad",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Do you think Medan has forgotten me already? A year and a half off air. That's a long time in radio.",
+   "ref": "talk_road.CHOICES.jeremy_medan.line",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Forty years doesn't just go.",
+   "ref": "talk_road.CHOICES.jeremy_medan.opts.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Medan's still recovering.",
+   "ref": "talk_road.CHOICES.jeremy_medan.opts.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Maybe. But Molaö's just started.",
+   "ref": "talk_road.CHOICES.jeremy_medan.opts.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Forty years of your voice doesn't just go, Pak. Somebody's still humming you.",
+   "ref": "talk_road.CHOICES.jeremy_medan.opts.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Medan's still recovering from your singing. Give it time.",
+   "ref": "talk_road.CHOICES.jeremy_medan.opts.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Maybe Medan has. But Molaö is only just starting to remember you.",
+   "ref": "talk_road.CHOICES.jeremy_medan.opts.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Humming me. I like that. I'll take humming.",
+   "ref": "talk_road.CHOICES.jeremy_medan.opts.0.2.0.1",
+   "who": "happy",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Bah! My singing was a public service. It got the truck drivers home early.",
+   "ref": "talk_road.CHOICES.jeremy_medan.opts.1.2.0.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Oh. Well. Nobody's said that to me before.",
+   "ref": "talk_road.CHOICES.jeremy_medan.opts.2.2.0.1",
+   "who": "shocked",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A smaller audience. Better reception. I think I'd like that programme.",
+   "ref": "talk_road.CHOICES.jeremy_medan.opts.2.2.1.1",
+   "who": "thinking",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Can I tell you something? The station didn't retire me. They bought a computer that plays songs and never coughs.",
+   "ref": "talk_road.CHOICES.jeremy_machine.line",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The farm runs so people have time.",
+   "ref": "talk_road.CHOICES.jeremy_machine.opts.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "No computer could drive Si Gajah.",
+   "ref": "talk_road.CHOICES.jeremy_machine.opts.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Then do what it can't.",
+   "ref": "talk_road.CHOICES.jeremy_machine.opts.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "My farm runs itself so the people have time for each other. That's the point, Pak.",
+   "ref": "talk_road.CHOICES.jeremy_machine.opts.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Don't worry. No computer could ever drive Si Gajah.",
+   "ref": "talk_road.CHOICES.jeremy_machine.opts.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Then do what a machine can't. Talk to people who want to hear you.",
+   "ref": "talk_road.CHOICES.jeremy_machine.opts.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Time for each other. Your grandfather said something like that once, on the back of a motorbike. I didn't listen.",
+   "ref": "talk_road.CHOICES.jeremy_machine.opts.0.2.0.1",
+   "who": "thinking",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "True! She'd eat it. She ate a fence post last week. Technology is no match for her.",
+   "ref": "talk_road.CHOICES.jeremy_machine.opts.1.2.0.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "What a machine can't. A voice that knows your name. Five watts, Kak Yuni said. Five watts would do it.",
+   "ref": "talk_road.CHOICES.jeremy_machine.opts.2.2.0.1",
+   "who": "determined",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Jeremi... back on air. Eventually. Don't tell anyone yet. Tell Pak Ndruru, so everyone knows.",
+   "ref": "talk_road.CHOICES.jeremy_machine.opts.2.2.1.1",
+   "who": "proud",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Jakarta people ride the bus once, then buy a motorbike. You'll be the same?",
+   "ref": "talk_road.CHOICES.halawa_motorbike.line",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "I'll ride till you throw me off.",
+   "ref": "talk_road.CHOICES.halawa_motorbike.opts.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Only if it has your horn.",
+   "ref": "talk_road.CHOICES.halawa_motorbike.opts.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Probably. I like my own hours.",
+   "ref": "talk_road.CHOICES.halawa_motorbike.opts.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "I'll ride your bus until you throw me off, Pak.",
+   "ref": "talk_road.CHOICES.halawa_motorbike.opts.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Only if the motorbike comes with a horn like yours.",
+   "ref": "talk_road.CHOICES.halawa_motorbike.opts.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Honestly? Probably. I like keeping my own hours.",
+   "ref": "talk_road.CHOICES.halawa_motorbike.opts.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hm. Front seat, then. Behind Ina Yasokhi. Best I can do.",
+   "ref": "talk_road.CHOICES.halawa_motorbike.opts.0.2.0.1",
+   "who": "happy",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Tiit-tiit-tiit. That horn costs more than a motorbike, farmer. It has a family.",
+   "ref": "talk_road.CHOICES.halawa_motorbike.opts.1.2.0.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Honest. Good. Honest passengers I can work with. Liars I drop at Sinalu.",
+   "ref": "talk_road.CHOICES.halawa_motorbike.opts.2.2.0.1",
+   "who": "thinking",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ina Natal says I should retire properly now. Retire? Me? What would I do, sit?",
+   "ref": "talk_road.CHOICES.halawa_retire.line",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "You'd keep a farm on time.",
+   "ref": "talk_road.CHOICES.halawa_retire.opts.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ride Natal's bus and complain.",
+   "ref": "talk_road.CHOICES.halawa_retire.opts.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Natal comes home if you let go.",
+   "ref": "talk_road.CHOICES.halawa_retire.opts.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "You could keep a farm on time, Pak. Mine needs it.",
+   "ref": "talk_road.CHOICES.halawa_retire.opts.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ride someone else's bus and complain about the driving.",
+   "ref": "talk_road.CHOICES.halawa_retire.opts.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Natal only comes home if you let go of the wheel, Pak.",
+   "ref": "talk_road.CHOICES.halawa_retire.opts.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A farm. Timetables, deliveries, people. Hm. Don't say it again. I'll start thinking about it.",
+   "ref": "talk_road.CHOICES.halawa_retire.opts.0.2.0.1",
+   "who": "thinking",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "That's not retirement. That's every passenger I ever had.",
+   "ref": "talk_road.CHOICES.halawa_retire.opts.1.2.0.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "That's... Who told you that?",
+   "ref": "talk_road.CHOICES.halawa_retire.opts.2.2.0.1",
+   "who": "shocked",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Nobody told you. You worked it out. Bus drivers aren't the only ones who read the road.",
+   "ref": "talk_road.CHOICES.halawa_retire.opts.2.2.1.1",
+   "who": "sad",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ina Natal says I need a holiday. Where does a bus driver go on holiday?",
+   "ref": "talk_road.CHOICES.halawa_holiday.line",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Somewhere you never had a stop.",
+   "ref": "talk_road.CHOICES.halawa_holiday.opts.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ride a bus in Medan and judge.",
+   "ref": "talk_road.CHOICES.halawa_holiday.opts.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Gawalo. Go and watch Mesra work.",
+   "ref": "talk_road.CHOICES.halawa_holiday.opts.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Somewhere you never had a stop. Somewhere off the route.",
+   "ref": "talk_road.CHOICES.halawa_holiday.opts.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ride a bus in Medan and criticise the driver.",
+   "ref": "talk_road.CHOICES.halawa_holiday.opts.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Gawalo. Go and watch Mesra at work. She'd like that.",
+   "ref": "talk_road.CHOICES.halawa_holiday.opts.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Somewhere with no stop. Ha. I'll hate it for two days, then I'll like it. Ina Natal will like it at once.",
+   "ref": "talk_road.CHOICES.halawa_holiday.opts.0.2.0.1",
+   "who": "happy",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "That's not a holiday, that's a research trip. Ina Natal would leave me there.",
+   "ref": "talk_road.CHOICES.halawa_holiday.opts.1.2.0.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Mesra. In her white shoes. I drive past the RSUD every Monday and never stop.",
+   "ref": "talk_road.CHOICES.halawa_holiday.opts.2.2.0.1",
+   "who": "sad",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Next stop: RSUD. Don't look at me like that.",
+   "ref": "talk_road.CHOICES.halawa_holiday.opts.2.2.1.1",
+   "who": "determined",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Nobody your age writes letters, Mendrofa. You send little blue ticks. Where's the handwriting in that?",
+   "ref": "talk_road.CHOICES.ndruru_letters.line",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "I'll write you one.",
+   "ref": "talk_road.CHOICES.ndruru_letters.opts.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Emails never fall in rivers.",
+   "ref": "talk_road.CHOICES.ndruru_letters.opts.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "I should write to Nenek.",
+   "ref": "talk_road.CHOICES.ndruru_letters.opts.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Then I'll write you one. A real one, with a stamp.",
+   "ref": "talk_road.CHOICES.ndruru_letters.opts.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Emails are just letters that never fall in a river.",
+   "ref": "talk_road.CHOICES.ndruru_letters.opts.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Honestly? I should be writing to Nenek, not texting her.",
+   "ref": "talk_road.CHOICES.ndruru_letters.opts.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A letter. Addressed to me. I'll have to deliver it to myself. I'll do it properly.",
+   "ref": "talk_road.CHOICES.ndruru_letters.opts.0.2.0.1",
+   "who": "starstruck",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Or get delivered by a handsome man. Weigh it up, Mendrofa.",
+   "ref": "talk_road.CHOICES.ndruru_letters.opts.1.2.0.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Yes. Yes, you should. She checks her box before breakfast. I know. I see the curtain move.",
+   "ref": "talk_road.CHOICES.ndruru_letters.opts.2.2.0.1",
+   "who": "happy",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Six letters, six Christmases, no answer. Should I give up on her, Mendrofa?",
+   "ref": "talk_road.CHOICES.ndruru_giveup.line",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Not until you've asked out loud.",
+   "ref": "talk_road.CHOICES.ndruru_giveup.opts.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Send the seventh registered.",
+   "ref": "talk_road.CHOICES.ndruru_giveup.opts.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Maybe she never read them.",
+   "ref": "talk_road.CHOICES.ndruru_giveup.opts.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Not until you've asked her out loud. Paper's easy to ignore.",
+   "ref": "talk_road.CHOICES.ndruru_giveup.opts.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Send the seventh one registered post. She'll have to sign.",
+   "ref": "talk_road.CHOICES.ndruru_giveup.opts.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Maybe she never read them, Pak. Have you thought of that?",
+   "ref": "talk_road.CHOICES.ndruru_giveup.opts.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Out loud. With my mouth. In front of the onions.",
+   "ref": "talk_road.CHOICES.ndruru_giveup.opts.0.2.0.1",
+   "who": "nervous",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Fine. Not yet. I'm not asking yet, but I'm not giving up either.",
+   "ref": "talk_road.CHOICES.ndruru_giveup.opts.0.2.1.1",
+   "who": "determined",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ha! Proof of delivery! Romance, with a receipt. Ga'a would never let me hear the end of it.",
+   "ref": "talk_road.CHOICES.ndruru_giveup.opts.1.2.0.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Never read them? Who doesn't read a letter?",
+   "ref": "talk_road.CHOICES.ndruru_giveup.opts.2.2.0.1",
+   "who": "shocked",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "She reads prices faster than anyone on the coast. Words, she always hands to someone else. Oh.",
+   "ref": "talk_road.CHOICES.ndruru_giveup.opts.2.2.1.1",
+   "who": "thinking",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "My nephew Faozi wants to go to Batam for work. He asked me, not his mother. Me! What does an uncle say?",
+   "ref": "talk_road.CHOICES.ndruru_nephew.line",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Tell him to go, and to write.",
+   "ref": "talk_road.CHOICES.ndruru_nephew.opts.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Batam has no postman like you.",
+   "ref": "talk_road.CHOICES.ndruru_nephew.opts.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "He asked you. You're his Ama.",
+   "ref": "talk_road.CHOICES.ndruru_nephew.opts.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Tell him to go. And to write to you every month. By hand.",
+   "ref": "talk_road.CHOICES.ndruru_nephew.opts.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Tell him Batam doesn't have a postman half as handsome.",
+   "ref": "talk_road.CHOICES.ndruru_nephew.opts.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "He asked you, not his mother. Pak, that's what an Ama is for.",
+   "ref": "talk_road.CHOICES.ndruru_nephew.opts.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Go, and write. Yes. I'll give him stamps. A whole sheet. Pre-licked. No. Not pre-licked.",
+   "ref": "talk_road.CHOICES.ndruru_nephew.opts.0.2.0.1",
+   "who": "happy",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "True, and he knows it. But he's young. He thinks handsome grows anywhere.",
+   "ref": "talk_road.CHOICES.ndruru_nephew.opts.1.2.0.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Don't. Don't say that at the post office. People will think the letters are sad.",
+   "ref": "talk_road.CHOICES.ndruru_nephew.opts.2.2.0.1",
+   "who": "crying",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "He asked me. Then I'll tell him: go, Ga'a will make you a Kawöla, and you bring it home.",
+   "ref": "talk_road.CHOICES.ndruru_nephew.opts.2.2.1.1",
+   "who": "proud",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pak Halawa! Did you hear my weather report this morning? From the hill?",
+   "ref": "talk_road.BANTER.jeremy_halawa_remi.lines.0.2",
+   "who": "jeremy",
+   "mood": "proud",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Heard it from Fanuwö, Remi. With the bus windows shut.",
+   "ref": "talk_road.BANTER.jeremy_halawa_remi.lines.1.2",
+   "who": "halawa",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Bang Jeremi, please. Forty years of professional broadcasting.",
+   "ref": "talk_road.BANTER.jeremy_halawa_remi.lines.2.2",
+   "who": "jeremy",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Fifty years ago you cried because a goat ate your exercise book. Remi.",
+   "ref": "talk_road.BANTER.jeremy_halawa_remi.lines.3.2",
+   "who": "halawa",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "It was a very good exercise book.",
+   "ref": "talk_road.BANTER.jeremy_halawa_remi.lines.4.2",
+   "who": "jeremy",
+   "mood": "sad",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Good mooorning, Ama Faogöli! Bang Jeremi, at your service.",
+   "ref": "talk_road.BANTER.jeremy_faogoli_name.lines.0.2",
+   "who": "jeremy",
+   "mood": "proud",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Good morning, Ama Daniel.",
+   "ref": "talk_road.BANTER.jeremy_faogoli_name.lines.1.2",
+   "who": "faogoli",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ama, in Medan a hundred thousand people called me Bang Jeremi.",
+   "ref": "talk_road.BANTER.jeremy_faogoli_name.lines.2.2",
+   "who": "jeremy",
+   "mood": "nervous",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "And here, one son calls you Bapak. Which is the bigger audience?",
+   "ref": "talk_road.BANTER.jeremy_faogoli_name.lines.3.2",
+   "who": "faogoli",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "I'm going to need a quiet minute with that one, Ama.",
+   "ref": "talk_road.BANTER.jeremy_faogoli_name.lines.4.2",
+   "who": "jeremy",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "dr. Rina! A new bruise for your collection. Si Gajah's left mirror. Very artistic.",
+   "ref": "talk_road.BANTER.jeremy_rina_hat.lines.0.2",
+   "who": "jeremy",
+   "mood": "proud",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Sit. And where is your hat, Pak Jeremi?",
+   "ref": "talk_road.BANTER.jeremy_rina_hat.lines.1.2",
+   "who": "rina",
+   "mood": "determined",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A broadcaster's hair is his signal, Dokter.",
+   "ref": "talk_road.BANTER.jeremy_rina_hat.lines.2.2",
+   "who": "jeremy",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Then your signal is getting sunburnt. Hat, or I phone Bu Lusi.",
+   "ref": "talk_road.BANTER.jeremy_rina_hat.lines.3.2",
+   "who": "rina",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "You wouldn't. ...You have her number. Of course you have her number.",
+   "ref": "talk_road.BANTER.jeremy_rina_hat.lines.4.2",
+   "who": "jeremy",
+   "mood": "shocked",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pak Ndruru. The post was late today.",
+   "ref": "talk_road.BANTER.halawa_ndruru_late.lines.0.2",
+   "who": "halawa",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Delayed by rain, Pak. Strictly the weather's fault.",
+   "ref": "talk_road.BANTER.halawa_ndruru_late.lines.1.2",
+   "who": "ndruru",
+   "mood": "determined",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Bus was on time. Same rain.",
+   "ref": "talk_road.BANTER.halawa_ndruru_late.lines.2.2",
+   "who": "halawa",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The bus doesn't have to read every address twice.",
+   "ref": "talk_road.BANTER.halawa_ndruru_late.lines.3.2",
+   "who": "ndruru",
+   "mood": "nervous",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The bus reads thirty-five potholes. Draw your conclusions.",
+   "ref": "talk_road.BANTER.halawa_ndruru_late.lines.4.2",
+   "who": "halawa",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pak Budi. You're in Ina Yasokhi's seat.",
+   "ref": "talk_road.BANTER.halawa_budi_seat.lines.0.2",
+   "who": "halawa",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Then I'll pay for two seats. Business class, eh?",
+   "ref": "talk_road.BANTER.halawa_budi_seat.lines.1.2",
+   "who": "budi",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "No business class. There's the roof.",
+   "ref": "talk_road.BANTER.halawa_budi_seat.lines.2.2",
+   "who": "halawa",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "You're joking. ...You're not joking.",
+   "ref": "talk_road.BANTER.halawa_budi_seat.lines.3.2",
+   "who": "budi",
+   "mood": "nervous",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ina Yasokhi gets on at the next stop. I'd pick the roof.",
+   "ref": "talk_road.BANTER.halawa_budi_seat.lines.4.2",
+   "who": "halawa",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "One onion, please, Ina Mawar. Your best one.",
+   "ref": "talk_road.BANTER.ndruru_mawar_onion.lines.0.2",
+   "who": "ndruru",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "One onion. Every day for a year, Pak Ndruru. What do you do with them?",
+   "ref": "talk_road.BANTER.ndruru_mawar_onion.lines.1.2",
+   "who": "mawar",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "I make a very large soup. Strictly confidential soup.",
+   "ref": "talk_road.BANTER.ndruru_mawar_onion.lines.2.2",
+   "who": "ndruru",
+   "mood": "nervous",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Three hundred and sixty-five onions is a lot of soup.",
+   "ref": "talk_road.BANTER.ndruru_mawar_onion.lines.3.2",
+   "who": "mawar",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "It's a very slow soup.",
+   "ref": "talk_road.BANTER.ndruru_mawar_onion.lines.4.2",
+   "who": "ndruru",
+   "mood": "nervous",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Gulö, hill, Molaö! A parcel, rattling. Labelled 'cassettes, fragile, do not drop'.",
+   "ref": "talk_road.BANTER.ndruru_jeremy_parcel.lines.0.2",
+   "who": "ndruru",
+   "mood": "proud",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "My 1987 collection, from Medan! Pak, you're a hero of broadcasting.",
+   "ref": "talk_road.BANTER.ndruru_jeremy_parcel.lines.1.2",
+   "who": "jeremy",
+   "mood": "starstruck",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "I may have dropped it once. Only at Pak Gubernur.",
+   "ref": "talk_road.BANTER.ndruru_jeremy_parcel.lines.2.2",
+   "who": "ndruru",
+   "mood": "nervous",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pak Gubernur! That pothole has ruined more careers than any election.",
+   "ref": "talk_road.BANTER.ndruru_jeremy_parcel.lines.3.2",
+   "who": "jeremy",
+   "mood": "shocked",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Strictly confidential: I listened to one on the way. You were very good at night.",
+   "ref": "talk_road.BANTER.ndruru_jeremy_parcel.lines.4.2",
+   "who": "ndruru",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pendeta, honestly. Was my bass flat on Sunday?",
+   "ref": "talk_road.BANTER.ndruru_lase_bass.lines.0.2",
+   "who": "ndruru",
+   "mood": "nervous",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pak Ndruru, it was faithful. Faithful to a note of its own.",
+   "ref": "talk_road.BANTER.ndruru_lase_bass.lines.1.2",
+   "who": "lase",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pak Halawa says I sing like a parcel falling down the stairs.",
+   "ref": "talk_road.BANTER.ndruru_lase_bass.lines.2.2",
+   "who": "ndruru",
+   "mood": "sad",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pak Halawa stands right next to you. He's why you can't hear yourself.",
+   "ref": "talk_road.BANTER.ndruru_lase_bass.lines.3.2",
+   "who": "lase",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "So I'm flat and he's loud. That's a choir!",
+   "ref": "talk_road.BANTER.ndruru_lase_bass.lines.4.2",
+   "who": "ndruru",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pak Darto. You ride my bus every Friday and you never sit down.",
+   "ref": "talk_road.BANTER.halawa_darto_return.lines.0.2",
+   "who": "halawa",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Twelve years on a plantation truck, Pak. Standing is how I ride, lah.",
+   "ref": "talk_road.BANTER.halawa_darto_return.lines.1.2",
+   "who": "darto",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "I drove you to the Gawalo ferry when you left. Front seat. You cried at Fanuwö.",
+   "ref": "talk_road.BANTER.halawa_darto_return.lines.2.2",
+   "who": "halawa",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "That was dust. Fanuwö is very dusty.",
+   "ref": "talk_road.BANTER.halawa_darto_return.lines.3.2",
+   "who": "darto",
+   "mood": "nervous",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "It was the wet season. Sit down, Darto. You're home. The bus says so.",
+   "ref": "talk_road.BANTER.halawa_darto_return.lines.4.2",
+   "who": "halawa",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  }
+ ]
+}

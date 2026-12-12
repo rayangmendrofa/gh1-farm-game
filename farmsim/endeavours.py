@@ -5,6 +5,8 @@ seven-day season are the weekend). Pak Budi puts up half the cost once he is you
 """
 from __future__ import annotations
 
+from .i18n import localize
+
 # id: area, title, what it does, cost, level, what must come first (a pen, a keepsake or another endeavour)
 # each pays back in about a week of guests, like a greenhouse bed does
 ENDEAVOURS = {
@@ -15,6 +17,7 @@ ENDEAVOURS = {
     "zoo": ("zoo", "The petting zoo", "Goats and rabbits by the barn. Visitors pay at the gate, more at weekends; a clean barn keeps them coming.",
             15000, 8, ("pen:barn",)),
 }
+ENDEAVOURS = localize("endeavours.ENDEAVOURS", ENDEAVOURS)
 PARTNER = "budi_partner"         # Pak Budi's keepsake: he pays half
 PARTNER_SHARE = 0.5
 WEEKEND = (5, 6)                 # days of the season (0-based) when the village has time off

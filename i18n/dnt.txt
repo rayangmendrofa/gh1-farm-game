@@ -1,0 +1,303 @@
+# Do not translate: names, honorifics, places, festivals, island words, PLC and panel words (glossary.md, DNT).
+# tools/i18n_check.py: a term found in an English entry must appear, exactly, in its translation.
+# Never add the two forbidden words (see glossary.md). '## manual' is kept on every run; a line '-Term' there
+# removes an auto term for good. '## auto' is rebuilt by tools/i18n_extract.py: review it once by hand.
+
+## manual
+Pak
+Bu
+Kak
+Koh
+Ci
+Bang
+Ama
+Ina
+Nenek
+Kakek
+Papa
+Mama
+Akong
+Pendeta
+dr.
+Kapten
+Si
+Pak Imam
+Bu Guru
+Pak Gubernur
+Si Gajah
+Si Biru
+Si Tua
+Little Dodo
+Ci Ling
+Jeremi Gulö
+Budi Santoso
+Sari
+Darto
+Yuni
+Faogöli
+Yasokhi
+Rozi
+Lina
+Dodo
+Zebua
+Ita
+Marta
+Yoel
+Hendra
+Cindy
+Mawar
+Halawa
+Ndruru
+Lase
+Zalukhu
+Ernita
+Rina
+Aminah
+Ahmad
+Mendrofa
+Nando
+Debora
+Halimah
+Rahmah
+Lusi
+Kevin
+Sara
+Yos
+Alidar
+Daniel
+Wiryo
+Nur
+Hulayo
+Hulayo Utara
+Molaö
+Talewu
+Fanuwö
+Gawalo
+Toyawa
+Tanjung Faya
+Sungai Maö
+Pasar Molaö
+Gereja Molaö
+Masjid Talewu
+SD Molaö
+Puskesmas Molaö
+Balai Desa
+Toko Hendra
+Samudera Hindia
+Jakarta
+Medan
+Klaten
+Batam
+Pekanbaru
+Sabah
+Hari Sowaya
+Hari Ulayang
+Hari Sowuli
+Pekan Talewu
+Malam Sinaru
+Olayo
+Sotali
+Löwatö
+Ya'ahowu
+Hadia duria
+Saohagölö
+Kawöla
+Ladunö
+Odulö
+Böi
+Mofanö
+Assalamualaikum
+Alhamdulillah
+Natal
+Bos
+Haiya
+PLC
+HMI
+ST
+RESET
+START
+STOP
+AUTO
+MAN
+E-stop
+GH-1
+GH-2
+GH-3
+T-101
+P-201
+XV-201
+LT-201
+LSL-201
+TT-501
+FT-201
+F-602
+ST-101
+BAKSO
+AMBIL
+PANCING
+BUNGA
+HULAYO
+MOLAO
+TALEWU
+FANUWO
+TOYAWA
+köfö
+tölu
+löma
+gotong royong
+surat kuasa
+cucu
+HULAYO UTARA
+SAMUDERA HINDIA
+pH
+EC
+mS/cm
+-Abort
+-Africa
+-Amens
+-Asr
+-Bible
+-Central
+-Christian
+-Christmases
+-Decorate
+-Elephant
+-G
+-Hired
+-Independence
+-Indian
+-Indonesian
+-Isha
+-Isolate
+-Java
+-Javanese
+-K-factor
+-LEDs
+-Lord
+-Malaysia
+-Malaysian
+-Mass
+-Mendrofas
+-Natals
+-PLCs
+-Principal
+-Qur'an
+-Ramadan
+-Sowayas
+-Space
+-Sumatra
+-WhatsApps
+-X-ray
+-Zebuas
+
+## auto
+Aceh
+Aisyah
+Allah
+Anak
+Android
+Angin
+Balai
+Bapak
+Baru
+Biru
+Budi
+Bukit
+C
+Coastal
+Dachi
+Dani
+Dinas
+E
+Elias
+F
+Faozi
+Faya
+Fikri
+Filemon
+Fitri
+Folowi
+Ga'a
+Gajah
+Gea
+Gereja
+Gubernur
+Gulö
+Guru
+Harapan
+Harefa
+Hari
+Hitam
+Ilham
+Imlek
+Jaya
+Jeremi
+Jumat
+Kabel
+Karang
+Kiel
+L
+Lebaran
+Lim
+Ling
+Listrik
+Lowalangi
+Malam
+Mangga
+Mariani
+Masjid
+Maö
+Mbak
+Mesra
+Muhammad
+Natan
+Nikolas
+Nunukan
+Nurhayati
+Nurul
+O
+OpenPLC
+Oyalu
+Pantai
+Pekan
+Penyu
+Puskesmas
+Python
+Rani
+Remi
+Ridho
+Rosmini
+Runtime
+Safari
+Salma
+Santoso
+Sarumaha
+Senin
+Sibolga
+Simpang
+Sinalu
+Sinaru
+Sowahau
+Sowaya
+Sowuli
+Stefanus
+Subuh
+Sudarto
+Sungai
+Taman
+Tanjung
+Teguh
+Telaumbanua
+Toko
+Tua
+Tuti
+Ulayang
+Usman
+W
+Waruwu
+Wati
+Yanus
+Yonatan
+Yosua
+Zuhur
+Ω

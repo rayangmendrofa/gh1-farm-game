@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>GH-1 Farm — a farm run by a real PLC program</title>
+<title data-t>GH-1 Farm — a farm run by a real PLC program</title>
 <meta name="description" content="A pixel farm seen from above, run by a real IEC 61131-3 PLC program: greenhouses with irrigation, fertigation and climate control, plus animals, live in your browser.">
 <meta name="theme-color" content="#1c2140">
 <link rel="manifest" href="manifest.webmanifest">
@@ -17,6 +17,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<script src="i18n.js"></script>
 <style>
   :root {
     --night: #0f1222; --win: #1c2140; --win2: #262c52; --edge: #070914; --hi: #3d4680; --ink: #f1ecd8; --muted: #9aa0c4;
@@ -683,11 +684,23 @@
   body:has(#decoBar:not([hidden])) #qt, body:has(#rotate:not([hidden])) #qt, body:has(#fanfare:not([hidden])) #qt { display: none; }
   body:has(#decoBtn:not([hidden])) #qt { top: calc(var(--hud, 64px) + 48px); }
   @media (min-width: 1000px) and (min-height: 521px) { #qt { width: 300px; } }
+  /* languages (i18n.js): Thai glyphs come from the system's Thai font (Pixelify Sans still draws the Latin and the digits) */
+  :root:lang(th) body { font-family: "Pixelify Sans", "Chakra Petch", "Noto Sans Thai", "Leelawadee UI", Thonburi, Tahoma, sans-serif; line-height: 1.55; -webkit-font-smoothing: antialiased; }
+  :root:lang(th) * { letter-spacing: 0 !important; }                      /* spacing pulls the marks off their letters */
+  :root:lang(th) .dock .btn, :root:lang(th) .slot span { font-size: 12px; line-height: 1.25; }   /* 11px Thai is too small, line-height 1 cuts the upper marks */
+  /* the language picker: a row on the boot screen the first time, and the confirm sheet for a switch from More */
+  .langPick { display: grid; grid-template-columns: repeat(5, minmax(max-content, 1fr)); justify-content: center; gap: 6px; width: min(760px, 96vw); margin: 4px 0 2px; }
+  .langPick .btn { min-height: 36px; min-width: 44px; justify-content: center; font-size: 14px; padding: 4px 6px; white-space: nowrap; }
+  @media (orientation: portrait) { .langPick { grid-template-columns: repeat(2, minmax(0, 1fr)); width: min(360px, 92vw); }
+                                   .langPick [data-lang="en"] { order: 9; grid-column: 1 / -1; } }
+  #langAsk { position: fixed; inset: 0; z-index: 70; display: grid; place-items: center; padding: 16px; background: #05060ec0; }
+  #langAsk .win { max-width: min(420px, 92vw); text-align: center; } #langAsk p { margin: 4px 4px 12px; line-height: 1.35; }
+  #langAsk .row { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; } #langAsk .btn { min-width: 110px; min-height: 40px; justify-content: center; }
 </style>
 </head>
 <body>
 <div id="app">
-  <canvas id="farm" width="320" height="200" tabindex="0"
+  <canvas id="farm" width="320" height="200" tabindex="0" data-t-attr="aria-label"
     aria-label="The farm seen from above. Drag or use the arrow keys to move around. Tap a bed, the tank, the pump, the roof, the PLC cabinet, a pen or a plot for sale to open its panel."></canvas>
 
   <header class="top">
@@ -695,30 +708,30 @@
       <img class="logo" id="logo" src="img/logo.png" width="40" height="40" alt="" aria-hidden="true">
       <span class="clock" id="clock">--:--</span>
       <span class="chip" id="day">DAY 1</span>
-      <span class="chip" title="Coins"><img id="ico-coin" alt="">&nbsp;<b id="coins">0</b></span>
-      <span class="chip lvl" title="Level: xp comes from what you sell (worth in coins), plus village projects, friends and the notebook"><b id="lvl">LV 1</b><span class="bar"><i id="xpbar"></i></span></span>
+      <span class="chip" title="Coins" data-t-attr="title"><img id="ico-coin" alt="">&nbsp;<b id="coins">0</b></span>
+      <span class="chip lvl" data-t-attr="title" title="Level: xp comes from what you sell (worth in coins), plus village projects, friends and the notebook"><b id="lvl">LV 1</b><span class="bar"><i id="xpbar"></i></span></span>
       <span id="boosts" class="grp"></span>
       <span class="spacer"></span>
-      <span class="grp" id="weather" role="group" aria-label="Weather"></span>
-      <span class="grp" id="speeds" role="group" aria-label="Speed"></span>
-      <button class="btn icon sm" id="quickSpeed" aria-label="Speed"></button>
-      <button class="btn icon sm" id="soundBtn" aria-label="Sound"></button>
-      <button class="btn icon sm" id="landBtn" aria-label="Play in landscape" title="Play in landscape">⟲</button>
+      <span class="grp" id="weather" role="group" aria-label="Weather" data-t-attr="aria-label"></span>
+      <span class="grp" id="speeds" role="group" aria-label="Speed" data-t-attr="aria-label"></span>
+      <button class="btn icon sm" id="quickSpeed" aria-label="Speed" data-t-attr="aria-label"></button>
+      <button class="btn icon sm" id="soundBtn" aria-label="Sound" data-t-attr="aria-label"></button>
+      <button class="btn icon sm" id="landBtn" aria-label="Play in landscape" title="Play in landscape" data-t-attr="aria-label title">⟲</button>
     </div>
-    <div class="lots"><span id="lots" class="grp" role="group" aria-label="Go to a place on the farm"></span><span class="spacer"></span>
-      <span id="news" class="grp news" aria-label="Today"></span></div>
-    <div class="stats"><b id="kg">0</b> kg · <b id="harvests">0</b> harvests · <b id="lost">0</b> lost · <span id="speedtxt"></span></div>
+    <div class="lots"><span id="lots" class="grp" role="group" aria-label="Go to a place on the farm" data-t-attr="aria-label"></span><span class="spacer"></span>
+      <span id="news" class="grp news" aria-label="Today" data-t-attr="aria-label"></span></div>
+    <div class="stats"><b id="kg">0</b> kg · <b id="harvests">0</b> <span data-t>harvests</span> · <b id="lost">0</b> <span data-t>lost</span> · <span id="speedtxt"></span></div>
   </header>
 
-  <aside id="qt" class="qt" aria-label="Goals" hidden>
+  <aside id="qt" class="qt" aria-label="Goals" data-t-attr="aria-label" hidden>
     <button class="btn sm qtHead" id="qtHead" aria-expanded="true" aria-controls="qtBody"><span id="qtSum">…</span><span class="qtArr" aria-hidden="true">▾</span></button>
     <ul class="qtBody" id="qtBody" aria-live="off"></ul>
   </aside>
 
   <div id="popShade" hidden></div>
   <div class="pop" id="pop" hidden role="dialog" aria-labelledby="popTitle">
-    <div class="poptop"><div class="pophead"><b id="popTitle"></b><span class="spacer"></span><span class="chip" id="popCoins"></span><button class="btn icon sm" data-act="close" aria-label="Close">✕</button></div>
-    <nav id="popNav" aria-label="Menus"></nav></div>
+    <div class="poptop"><div class="pophead"><b id="popTitle"></b><span class="spacer"></span><span class="chip" id="popCoins"></span><button class="btn icon sm" data-act="close" aria-label="Close" data-t-attr="aria-label">✕</button></div>
+    <nav id="popNav" aria-label="Menus" data-t-attr="aria-label"></nav></div>
     <div id="popBody"></div>
   </div>
 
@@ -726,25 +739,26 @@
     <div class="guide" id="guide" aria-live="polite">
       <canvas id="farmer" width="56" height="54" aria-hidden="true"></canvas>
       <div class="say">
-        <div class="who">FARMER</div>
+        <div class="who" data-t>FARMER</div>
         <div id="sayText">…</div>
-        <div class="row"><button class="btn sm gold" id="sayTale" hidden></button><button class="btn sm go" id="sayMore" hidden>Chat ▸</button><button class="btn sm go" id="sayAct" hidden></button><button class="btn sm" id="sayNext">Next ▸</button><button class="btn sm" id="sayHide">Hide</button></div>
+        <div class="row"><button class="btn sm gold" id="sayTale" hidden></button><button class="btn sm go" id="sayMore" hidden data-t>Chat ▸</button><button class="btn sm go" id="sayAct" hidden></button><button class="btn sm" id="sayNext" data-t>Next ▸</button><button class="btn sm" id="sayHide" data-t>Hide</button></div>
       </div>
     </div>
     <div class="seedinfo" id="seedinfo"></div>
-    <div class="hotbar" id="hotbar" role="group" aria-label="Seeds and items"></div>
-    <nav class="dock" id="dock" aria-label="Game menu"></nav>
+    <div class="hotbar" id="hotbar" role="group" aria-label="Seeds and items" data-t-attr="aria-label"></div>
+    <nav class="dock" id="dock" aria-label="Game menu" data-t-attr="aria-label"></nav>
   </footer>
-  <div id="pad" hidden><div id="stick" role="presentation"><i></i></div><div class="actWrap"><span id="actLbl" hidden></span><button class="btn go" id="actBtn" disabled aria-label="Use">USE</button></div></div>
+  <div id="pad" hidden><div id="stick" role="presentation"><i></i></div><div class="actWrap"><span id="actLbl" hidden></span><button class="btn go" id="actBtn" disabled aria-label="Use" data-t data-t-attr="aria-label">USE</button></div></div>
   <div id="rotate" hidden><div class="rotBox"><canvas id="rotArt" width="64" height="48" aria-hidden="true"></canvas>
-    <div class="rotTitle">Turn your phone sideways</div>
-    <div class="small">GH-1 Farm is made for landscape: the farm fills the screen, and your thumbs reach the stick and the buttons.</div>
-    <button class="btn go" id="rotGo">Play in landscape</button><button class="btn sm" id="rotStay">Keep playing upright</button></div></div>
+    <div class="rotTitle" data-t>Turn your phone sideways</div>
+    <div class="small" data-t>GH-1 Farm is made for landscape: the farm fills the screen, and your thumbs reach the stick and the buttons.</div>
+    <button class="btn go" id="rotGo" data-t>Play in landscape</button><button class="btn sm" id="rotStay" data-t>Keep playing upright</button></div></div>
 
-  <div id="loading"><div><div class="big">Starting the PLC…</div><div class="small" id="loadmsg">Loading Python (Pyodide)…</div>
-    <div class="loadbar"><i></i></div><div class="small" style="margin-top:8px">The first visit downloads about 10 MB, then it is cached and works offline.</div></div></div>
+  <div id="loading"><div><div class="big" data-t>Starting the PLC…</div><div class="small" id="loadmsg" data-t>Loading Python (Pyodide)…</div>
+    <div class="loadbar"><i></i></div><div class="small" style="margin-top:8px" data-t>The first visit downloads about 10 MB, then it is cached and works offline.</div></div></div>
 </div>
 <div id="toast" aria-live="polite"></div>
+<script>I18N.apply(document)</script>
 <script src="app.js"></script>
 <script src="decor.js"></script>
 <script src="decor_farmyard.js"></script>

@@ -1,0 +1,3076 @@
+{
+ "_meta": {
+  "chunk": "T5",
+  "lang": "ms",
+  "source_rev": "1c03b37"
+ },
+ "entries": [
+  {
+   "en": "Ya'ahowu! Syalom! Pick one, both mean I'm glad you came. Pendeta Lase, Gereja Molaö. You'll be Alidar's grandchild.",
+   "ref": "talk_faith.POOLS.lase.greet.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ya'ahowu! Syalom! Pilih satu, kedua-duanya bermaksud saya gembira kamu datang. Pendeta Lase, Gereja Molaö. Kamu tentu cucu Alidar."
+  },
+  {
+   "en": "The roof leaks, the choir drags and the organ has opinions. Come on Sunday anyway. Or don't. The door is the same width.",
+   "ref": "talk_faith.POOLS.lase.greet.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bumbung bocor, koir lembap dan organ ada pendapat sendiri. Datanglah hari Ahad juga. Atau tidak. Lebar pintunya tetap sama."
+  },
+  {
+   "en": "The Mendrofa grandchild! Three things: you look tired, you look sunburnt, you look like you belong. Four: drink water.",
+   "ref": "talk_faith.POOLS.lase.greet.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Cucu Mendrofa! Tiga perkara: kamu nampak penat, kamu nampak terbakar matahari, kamu nampak macam orang sini. Empat: minum air."
+  },
+  {
+   "en": "Good morning! Ina Debora asked if you can sing. I said you farm. She said that isn't a no.",
+   "ref": "talk_faith.POOLS.lase.greet.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Selamat pagi! Ina Debora tanya sama ada kamu pandai menyanyi. Saya kata kamu bertani. Dia kata itu bukan 'tidak'."
+  },
+  {
+   "en": "Ah, you. I meant to visit you, then three people needed visiting first. That's my whole week.",
+   "ref": "talk_faith.POOLS.lase.greet.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ah, kamu. Saya memang hendak melawat kamu, kemudian tiga orang perlu dilawat dulu. Itulah seluruh minggu saya."
+  },
+  {
+   "en": "My friend! Sit in the shade. If anyone asks, we're discussing something holy. Like lunch.",
+   "ref": "talk_faith.POOLS.lase.greet.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kawan saya! Duduk di tempat teduh. Kalau orang tanya, kita sedang membincangkan perkara suci. Macam makan tengah hari."
+  },
+  {
+   "en": "Ah. The face I was hoping for. Syalom, friend. Sit, I won't preach. Much.",
+   "ref": "talk_faith.POOLS.lase.greet.3.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ah. Wajah yang saya harap-harapkan. Syalom, kawan. Duduk, saya tak akan berkhutbah. Banyak."
+  },
+  {
+   "en": "You came by. Good. Some days a pastor needs somebody to ask how he is. Go on, ask.",
+   "ref": "talk_faith.POOLS.lase.greet.3.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kamu singgah. Bagus. Ada hari seorang pendeta perlukan orang bertanya khabarnya. Ayuh, tanyalah."
+  },
+  {
+   "en": "Three things about this roof. One: it leaks. Two: it leaks. Three, briefly: it leaks.",
+   "ref": "talk_faith.POOLS.lase.chat.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tiga perkara tentang bumbung ini. Satu: ia bocor. Dua: ia bocor. Tiga, secara ringkas: ia bocor."
+  },
+  {
+   "en": "Your grandfather and I disagreed about God and agreed about pumps. Sixteen years of it. A good friendship, that.",
+   "ref": "talk_faith.POOLS.lase.chat.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kakek kamu dan saya tak sependapat tentang Tuhan tetapi sependapat tentang pam. Enam belas tahun begitu. Persahabatan yang baik, itu."
+  },
+  {
+   "en": "Pak Imam beats me at catur every Thursday. He calls it charity. I blame the warung's light, it shines in my eyes.",
+   "ref": "talk_faith.POOLS.lase.chat.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pak Imam mengalahkan saya main catur setiap Khamis. Dia panggil itu sedekah. Saya salahkan lampu warung, silau di mata saya."
+  },
+  {
+   "en": "Ina Debora directs the choir, because I can't hold a tune. I hold the hymn books instead. It's a ministry.",
+   "ref": "talk_faith.POOLS.lase.chat.3",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ina Debora memimpin koir, sebab saya tak pandai berlagu. Saya pegang buku himne pula. Itu pun satu pelayanan."
+  },
+  {
+   "en": "Twelve confirmations this year. Nine will be in Medan by Christmas. I bless them at the bus stop under the mango tree.",
+   "ref": "talk_faith.POOLS.lase.chat.4",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dua belas pengesahan tahun ini. Sembilan akan berada di Medan menjelang Krismas. Saya berkati mereka di perhentian bas bawah pokok mangga."
+  },
+  {
+   "en": "Ama Faogöli calls me 'young man'. I'm fifty-eight. He dozes in the second hymn, so I preach that part quieter.",
+   "ref": "talk_faith.POOLS.lase.chat.5",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ama Faogöli panggil saya 'orang muda'. Umur saya lima puluh lapan. Dia terlelap masa himne kedua, jadi bahagian itu saya khutbahkan lebih perlahan."
+  },
+  {
+   "en": "dr. Rina has me walking to Talewu harbour at half past five. The walk is fine. The sea watches me the whole way.",
+   "ref": "talk_faith.POOLS.lase.chat.6",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "dr. Rina suruh saya berjalan ke pelabuhan Talewu pukul lima setengah pagi. Berjalan tak apa. Laut memerhati saya sepanjang jalan."
+  },
+  {
+   "en": "Bu Sari sings like she's calling ducks home. Bless her, they come. So does half of Fanuwö.",
+   "ref": "talk_faith.POOLS.lase.chat.7",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bu Sari menyanyi macam memanggil itik pulang. Syukurlah, itik datang. Begitu juga separuh Fanuwö."
+  },
+  {
+   "en": "Someone said 'just a quick favour' to me this morning. Nothing in a church is quick, and 'just' is never just.",
+   "ref": "talk_faith.POOLS.lase.chat.8",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pagi tadi ada orang kata pada saya 'tolong sekejap saja'. Tiada apa yang sekejap dalam gereja, dan 'saja' tak pernah saja."
+  },
+  {
+   "en": "Rest is part of work. Even your greenhouse rests at night. I said that in a sermon once. It was the best part.",
+   "ref": "talk_faith.POOLS.lase.chat.9",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Rehat sebahagian daripada kerja. Rumah hijau kamu pun berehat waktu malam. Saya pernah kata begitu dalam khutbah. Itulah bahagian terbaiknya."
+  },
+  {
+   "en": "My daughter Debora is a vikaris in Gawalo now. She drops in on your Nenek and reports back. Your Nenek reports back more.",
+   "ref": "talk_faith.POOLS.lase.chat.10",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Anak saya Debora sekarang vikaris di Gawalo. Dia singgah jenguk Nenek kamu dan melapor balik. Nenek kamu lebih banyak melapor balik."
+  },
+  {
+   "en": "Rain on the tin roof. Ina Debora says it's the only percussion section that always turns up.",
+   "ref": "talk_faith.POOLS.lase.lines.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hujan atas bumbung zink. Ina Debora kata itulah satu-satunya bahagian perkusi yang tak pernah ponteng."
+  },
+  {
+   "en": "A storm. Tonight I count buckets in the choir loft. Last time: eleven buckets and one very wet tenor.",
+   "ref": "talk_faith.POOLS.lase.lines.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ribut. Malam ini saya kira baldi di loteng koir. Kali lepas: sebelas baldi dan seorang tenor yang basah lencun."
+  },
+  {
+   "en": "Clear skies! A good day to dry hymn books on the church wall. The goats read them, I think. Slowly.",
+   "ref": "talk_faith.POOLS.lase.lines.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Langit cerah! Hari yang baik untuk jemur buku himne atas tembok gereja. Rasanya kambing membacanya. Perlahan-lahan."
+  },
+  {
+   "en": "This heat! I preached nine minutes on Sunday. Nine. The congregation stood up and applauded the brevity.",
+   "ref": "talk_faith.POOLS.lase.lines.3.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Panasnya! Saya berkhutbah sembilan minit hari Ahad. Sembilan. Jemaah berdiri dan bertepuk tangan kerana ringkasnya."
+  },
+  {
+   "en": "Kemarau. The well by the church drops a hand a week. We pray for rain and fix the pump, in that order.",
+   "ref": "talk_faith.POOLS.lase.lines.4.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kemarau. Perigi tepi gereja turun sejengkal seminggu. Kami berdoa minta hujan dan baiki pam, ikut urutan itu."
+  },
+  {
+   "en": "Dry season means weddings. Three this month. I bless them, Ina Debora sings, somebody's uncle cries.",
+   "ref": "talk_faith.POOLS.lase.lines.5.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kemarau bermakna musim kahwin. Tiga bulan ini. Saya berkati, Ina Debora menyanyi, pakcik seseorang menangis."
+  },
+  {
+   "en": "Pancaroba. The clouds climb up from the south every afternoon and change their minds. Like my sermons.",
+   "ref": "talk_faith.POOLS.lase.lines.6.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pancaroba. Awan naik dari selatan setiap petang, kemudian ubah fikiran. Macam khutbah saya."
+  },
+  {
+   "en": "The rains are coming. I've moved the hymn books, the organ and my good shoes. The roof stays put, sadly.",
+   "ref": "talk_faith.POOLS.lase.lines.7.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hujan akan datang. Saya dah alihkan buku himne, organ dan kasut elok saya. Bumbung tetap di situ, malangnya."
+  },
+  {
+   "en": "Wet season. The choir sings louder to beat the rain on the roof. The rain usually wins on points.",
+   "ref": "talk_faith.POOLS.lase.lines.8.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Musim hujan. Koir menyanyi lebih kuat untuk melawan bunyi hujan atas bumbung. Biasanya hujan menang mata."
+  },
+  {
+   "en": "Muddy feet in the aisle all season. Ina Debora mops, I preach on humility, and nobody connects the two.",
+   "ref": "talk_faith.POOLS.lase.lines.9.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kaki berlumpur di lorong gereja sepanjang musim. Ina Debora mengemop, saya berkhutbah tentang rendah diri, dan tiada siapa nampak kaitannya."
+  },
+  {
+   "en": "The rains are easing. Time to climb up and count the new holes in the roof. Will you hold the ladder?",
+   "ref": "talk_faith.POOLS.lase.lines.10.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hujan makin reda. Masa untuk panjat dan kira lubang baru di bumbung. Boleh kamu pegangkan tangga?"
+  },
+  {
+   "en": "The tenors are drying out and getting cocky. Three things to fear in this season: pride, mould and tenors.",
+   "ref": "talk_faith.POOLS.lase.lines.11.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Para tenor dah kering dan mula berlagak. Tiga perkara yang patut ditakuti musim ini: bongkak, kulapuk dan tenor."
+  },
+  {
+   "en": "Hari Sowaya! The Olayo at the market will tease the biggest pumpkin. One year it teased my sermon instead.",
+   "ref": "talk_faith.POOLS.lase.lines.12.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hari Sowaya! Olayo di pasar akan mengusik labu paling besar. Pernah satu tahun ia mengusik khutbah saya pula."
+  },
+  {
+   "en": "Hari Ulayang. I came from Gawalo too late to carry a stone, so I hold kite strings for the children. Same sky.",
+   "ref": "talk_faith.POOLS.lase.lines.13.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hari Ulayang. Saya datang dari Gawalo terlalu lewat untuk memikul batu, jadi saya pegang tali layang-layang budak-budak. Langit yang sama."
+  },
+  {
+   "en": "Hari Sowuli. In the morning we plant for the ones we lost. No sermon from me: a seedling and one small story.",
+   "ref": "talk_faith.POOLS.lase.lines.14.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hari Sowuli. Pagi-pagi kami menanam untuk mereka yang telah pergi. Tiada khutbah daripada saya: satu anak pokok dan satu cerita kecil."
+  },
+  {
+   "en": "Pekan Talewu. Every boat freshly painted, every family on the jetty. I stand well back from the edge. For the view.",
+   "ref": "talk_faith.POOLS.lase.lines.15.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pekan Talewu. Setiap perahu baru dicat, setiap keluarga di jeti. Saya berdiri jauh dari tepi. Demi pemandangan."
+  },
+  {
+   "en": "Malam Sinaru. Ina Debora puts out a lamp for Debora in Gawalo, and one for Yonatan, who's in the next room. Practice.",
+   "ref": "talk_faith.POOLS.lase.lines.16.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Malam Sinaru. Ina Debora pasang pelita untuk Debora di Gawalo, dan satu untuk Yonatan, yang ada di bilik sebelah. Latihan."
+  },
+  {
+   "en": "Still up? So am I. Sunday's sermon has seven points, and I promised Ina Debora three.",
+   "ref": "talk_faith.POOLS.lase.lines.17.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Belum tidur? Saya pun. Khutbah hari Ahad ada tujuh isi, dan saya janji dengan Ina Debora tiga."
+  },
+  {
+   "en": "At night the church is so quiet you can hear the sea. I try not to listen too hard.",
+   "ref": "talk_faith.POOLS.lase.lines.18.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Waktu malam gereja begitu sunyi sampai boleh dengar laut. Saya cuba tak dengar terlalu teliti."
+  },
+  {
+   "en": "Morning! I'm on dr. Rina's walk, harbour and back. If I break into a run, a wave looked at me.",
+   "ref": "talk_faith.POOLS.lase.lines.19.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Selamat pagi! Saya sedang buat jalan kaki dr. Rina, pelabuhan dan balik. Kalau saya tiba-tiba berlari, ada ombak pandang saya."
+  },
+  {
+   "en": "The hymn books are dry, thanks to you and Kak Yuni's leftover roofing. The tenors are bitterly disappointed.",
+   "ref": "talk_faith.POOLS.lase.lines.20.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Buku himne dah kering, terima kasih kepada kamu dan bumbung lebihan Kak Yuni. Para tenor amat kecewa."
+  },
+  {
+   "en": "We sang the long hymn on Sunday and not one page stuck to the next. Small miracles still count.",
+   "ref": "talk_faith.POOLS.lase.lines.21.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kami nyanyikan himne panjang hari Ahad dan tak satu halaman pun melekat. Mukjizat kecil tetap dikira."
+  },
+  {
+   "en": "Rice from Bu Sari, fish from the harbour, milk from your farm. That table is the best view I've had from the pulpit.",
+   "ref": "talk_faith.POOLS.lase.lines.22.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Beras dari Bu Sari, ikan dari pelabuhan, susu dari ladang kamu. Meja itu pemandangan terbaik pernah saya lihat dari mimbar."
+  },
+  {
+   "en": "Pak Imam's families came to thanksgiving, and Bu Rahmah cooked her own table, so nobody had to ask what's in what.",
+   "ref": "talk_faith.POOLS.lase.lines.23.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Keluarga-keluarga Pak Imam datang ke majlis kesyukuran, dan Bu Rahmah masak di mejanya sendiri, jadi tiada siapa perlu tanya apa ada dalam apa."
+  },
+  {
+   "en": "The bell rings with the sun now. Some mornings I lie awake waiting for it, like a boy on Christmas morning.",
+   "ref": "talk_faith.POOLS.lase.lines.24.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Loceng kini berbunyi bersama matahari. Ada pagi saya terjaga menunggunya, macam budak pada pagi Krismas."
+  },
+  {
+   "en": "No more ladders up the bell tower on Thursdays. I spend the time losing at catur instead. That's progress.",
+   "ref": "talk_faith.POOLS.lase.lines.25.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tiada lagi panjat tangga menara loceng setiap Khamis. Masa itu saya guna untuk kalah main catur. Itulah kemajuan."
+  },
+  {
+   "en": "The bell sleeps until sunrise now. So do I, mostly. Thank you for both.",
+   "ref": "talk_faith.POOLS.lase.lines.26.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Loceng kini tidur sampai matahari terbit. Saya pun, selalunya. Terima kasih untuk kedua-duanya."
+  },
+  {
+   "en": "Kak Yuni says your greenhouse waters itself when the sun says so. I asked if it could tell my tenors when to come in.",
+   "ref": "talk_faith.POOLS.lase.lines.27.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kak Yuni kata rumah hijau kamu menyiram sendiri bila matahari suruh. Saya tanya boleh tak ia beritahu tenor saya bila nak masuk."
+  },
+  {
+   "en": "Pak Budi left his card at the church too. I've put him on my prayer list by name. He'd hate that, so I pray twice.",
+   "ref": "talk_faith.POOLS.lase.lines.28.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pak Budi tinggalkan kadnya di gereja juga. Saya masukkan namanya dalam senarai doa saya. Dia tentu benci, jadi saya doa dua kali."
+  },
+  {
+   "en": "Debora writes that your Nenek tells half of Gawalo about you. The other half hears it on the bus.",
+   "ref": "talk_faith.POOLS.lase.lines.29.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Debora tulis yang Nenek kamu bercerita tentang kamu kepada separuh Gawalo. Separuh lagi dengar dalam bas."
+  },
+  {
+   "en": "Your farm ran through the whole storm and nobody touched it? I sat up counting buckets. I'm a little jealous of a box.",
+   "ref": "talk_faith.POOLS.lase.lines.30.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ladang kamu berjalan sepanjang ribut dan tiada siapa sentuh? Saya berjaga kira baldi. Saya sedikit cemburu dengan sebuah kotak."
+  },
+  {
+   "en": "Three people promised to keep your farm. Three things! And for once the list stopped at three. I'm moved.",
+   "ref": "talk_faith.POOLS.lase.lines.31.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tiga orang berjanji menjaga ladang kamu. Tiga perkara! Dan sekali ini senarai berhenti pada tiga. Saya terharu."
+  },
+  {
+   "en": "You're on my list of people I pray for by name. Don't worry, I keep it short. Your part is mostly about hats.",
+   "ref": "talk_faith.POOLS.lase.lines.32.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kamu ada dalam senarai orang yang saya doakan dengan nama. Jangan risau, saya ringkaskan. Bahagian kamu kebanyakannya tentang topi."
+  },
+  {
+   "en": "Sixteen years and never one Sunday off. Don't tell Ina Debora I said I'd like one. Tell her you guessed.",
+   "ref": "talk_faith.POOLS.lase.lines.33.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Enam belas tahun tanpa sekali pun cuti hari Ahad. Jangan beritahu Ina Debora saya kata saya mahu satu. Kata kamu yang teka."
+  },
+  {
+   "en": "Rain again. Come up to the loft and count buckets with me. It's peaceful, once you stop counting.",
+   "ref": "talk_faith.POOLS.lase.lines.34.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hujan lagi. Naiklah ke loteng, kira baldi dengan saya. Tenang rasanya, bila dah berhenti mengira."
+  },
+  {
+   "en": "You're back! The farm hummed along without you, but the choir didn't. We kept your seat. Nobody wanted it, but still.",
+   "ref": "talk_faith.POOLS.lase.lines.35.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kamu dah balik! Ladang tetap berjalan tanpa kamu, tapi koir tidak. Kami simpan tempat duduk kamu. Tiada siapa mahu pun, tapi tetap."
+  },
+  {
+   "en": "Still working out where you fit? Take your time. Some of my congregation have been at it forty years.",
+   "ref": "talk_faith.POOLS.lase.lines.36.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Masih mencari tempat kamu? Ambil masa. Ada jemaah saya yang dah empat puluh tahun mencarinya."
+  },
+  {
+   "en": "Singing's at ten on Sunday, if you want it. No questions asked. Ina Debora may ask one. About tenors.",
+   "ref": "talk_faith.POOLS.lase.lines.37.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nyanyian pukul sepuluh hari Ahad, kalau kamu mahu. Tiada soalan. Ina Debora mungkin tanya satu. Tentang tenor."
+  },
+  {
+   "en": "I told Yonatan I'll be at his first match, whatever happens. He hugged me. Seventeen years old. I nearly fainted.",
+   "ref": "talk_faith.POOLS.lase.lines.38.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Saya beritahu Yonatan saya akan ada di perlawanan pertamanya, apa pun jadi. Dia peluk saya. Tujuh belas tahun umurnya. Saya hampir pengsan."
+  },
+  {
+   "en": "Yonatan has his trial in Medan next month. I told Ina Debora it was your idea. You're very brave, apparently.",
+   "ref": "talk_faith.POOLS.lase.lines.39.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Yonatan ada sesi percubaan di Medan bulan depan. Saya beritahu Ina Debora itu idea kamu. Kamu sangat berani, katanya."
+  },
+  {
+   "en": "Little Dodo gave me my first swimming lesson. He says I float 'like a very sorry log'. It's a start.",
+   "ref": "talk_faith.POOLS.lase.lines.40.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dodo Kecil beri saya pelajaran berenang pertama. Katanya saya terapung 'macam batang kayu yang sangat menyesal'. Satu permulaan."
+  },
+  {
+   "en": "Pekan Talewu. You'll stand at the jetty edge with me while I bless the boats? My knees are shaking already.",
+   "ref": "talk_faith.POOLS.lase.lines.41.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pekan Talewu. Kamu sudi berdiri di tepi jeti bersama saya semasa saya memberkati perahu? Lutut saya dah menggeletar."
+  },
+  {
+   "en": "For Ina Debora's thanksgiving cakes! She'll name one after you. Saohagölö, and amen to that.",
+   "ref": "talk_faith.POOLS.lase.love",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Untuk kek kesyukuran Ina Debora! Dia akan namakan satu sempena kamu. Saohagölö, dan amin untuk itu."
+  },
+  {
+   "en": "Bless you. The church kitchen will find somebody hungrier than me for this before sundown. It always does.",
+   "ref": "talk_faith.POOLS.lase.like",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tuhan berkati kamu. Sebelum senja dapur gereja akan jumpa orang yang lebih lapar daripada saya untuk ini. Selalu begitu."
+  },
+  {
+   "en": "Lovely. I'll pass it to Pak Imam; he and fish understand each other. I can't look at the sea, let alone eat it.",
+   "ref": "talk_faith.POOLS.lase.dislike",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Cantik. Saya akan beri kepada Pak Imam; dia dan ikan saling memahami. Saya tak sanggup pandang laut, apatah lagi makan isinya."
+  },
+  {
+   "en": "Grandpa",
+   "ref": "talk_faith.POOLS.lase.topics.grandpa.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kakek"
+  },
+  {
+   "en": "Fifty-eight, born in Gawalo, sixteen years in this pulpit. The roof was leaking the day I came. Consistency is a virtue.",
+   "ref": "talk_faith.POOLS.lase.topics.you.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lima puluh lapan, lahir di Gawalo, enam belas tahun di mimbar ini. Bumbung dah bocor hari saya sampai. Konsisten itu satu kebaikan."
+  },
+  {
+   "en": "Ina Debora runs the choir, Debora studies to preach, Yonatan wants to play football in Medan. I run the buckets.",
+   "ref": "talk_faith.POOLS.lase.topics.you.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ina Debora urus koir, Debora belajar untuk berkhutbah, Yonatan mahu main bola sepak di Medan. Saya urus baldi."
+  },
+  {
+   "en": "The old folk call me Ama Debora. Pak Imam calls me 'my opponent'. You may call me whatever comes out first.",
+   "ref": "talk_faith.POOLS.lase.topics.you.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Orang tua-tua panggil saya Ama Debora. Pak Imam panggil saya 'lawan saya'. Kamu boleh panggil apa saja yang keluar dulu."
+  },
+  {
+   "en": "Pak Jeremi came in half a beat ahead of the choir again. He says he isn't early; the rest of us are late.",
+   "ref": "talk_faith.POOLS.lase.topics.news.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pak Jeremi masuk separuh ketukan lebih awal daripada koir lagi. Katanya dia bukan awal; kami semua yang lewat."
+  },
+  {
+   "en": "Koh Hendra gave the church kitchen a kettle that whistles in B flat. The organ is in B. There is now a war.",
+   "ref": "talk_faith.POOLS.lase.topics.news.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Koh Hendra hadiahkan dapur gereja cerek yang bersiul dalam B flat. Organnya dalam B. Sekarang ada perang."
+  },
+  {
+   "en": "Pak Halawa sings bass and keeps the bus timetable in his hymn book. On Sunday he called out Sinalu between verses.",
+   "ref": "talk_faith.POOLS.lase.topics.news.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pak Halawa menyanyi bes dan simpan jadual bas dalam buku himnenya. Hari Ahad dia laungkan Sinalu antara rangkap."
+  },
+  {
+   "en": "The night of the big quake your grandfather pulled his generator up the road on a cart. Nobody asked him to.",
+   "ref": "talk_faith.POOLS.lase.topics.grandpa.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Malam gempa besar itu, Kakek kamu tarik janakuasanya naik jalan atas kereta tolak. Tiada siapa suruh."
+  },
+  {
+   "en": "He lit the churchyard so the hurt could be seen to. Then he took it down to the mosque in Talewu and lit that too.",
+   "ref": "talk_faith.POOLS.lase.topics.grandpa.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dia terangi halaman gereja supaya yang cedera boleh dirawat. Kemudian dia bawanya turun ke masjid di Talewu dan terangi masjid juga."
+  },
+  {
+   "en": "I never thanked him properly. He'd have waved it off and asked about my pump. So: thank you. Now ask about my pump.",
+   "ref": "talk_faith.POOLS.lase.topics.grandpa.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Saya tak pernah berterima kasih dengan sepatutnya. Dia tentu kibas tangan dan tanya tentang pam saya. Jadi: terima kasih. Sekarang tanyalah tentang pam saya."
+  },
+  {
+   "en": "The church kitchen needs {what} by day {day} for the Sunday meal. Three things: it's for the hungry, it isn't 'just' a favour, and thank you.",
+   "ref": "talk_faith.POOLS.lase.ask",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dapur gereja perlukan {what} menjelang hari {day} untuk jamuan hari Ahad. Tiga perkara: ia untuk yang lapar, ia bukan 'tolong sekejap saja', dan terima kasih."
+  },
+  {
+   "en": "Saohagölö! The kitchen will feed half the street with this. I'll mention you in the notices. Briefly, I promise.",
+   "ref": "talk_faith.POOLS.lase.thanks",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Saohagölö! Dengan ini dapur boleh beri makan separuh jalan. Saya akan sebut nama kamu dalam pengumuman. Ringkas, saya janji."
+  },
+  {
+   "en": "You sing with the choir: badly, but loudly. Pendeta Lase says that's the right way round, and Ina Debora pretends not to hear either of you.",
+   "ref": "talk_faith.POOLS.lase.act",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Awak menyanyi bersama koir: sumbang, tapi lantang. Pendeta Lase kata itulah cara yang betul, dan Ina Debora buat-buat tak dengar awak berdua."
+  },
+  {
+   "en": "Assalamualaikum. Molombase: sit, rest first. Pak Zalukhu, imam at Masjid Talewu. Whatever you came for will keep five minutes.",
+   "ref": "talk_faith.POOLS.zalukhu.greet.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Assalamualaikum. Molombase: duduk, rehat dulu. Pak Zalukhu, imam Masjid Talewu. Apa pun hajat kamu, boleh tunggu lima minit."
+  },
+  {
+   "en": "You're Alidar's grandchild. I can tell by how you stand, as if the bench might be broken. Sit. It isn't.",
+   "ref": "talk_faith.POOLS.zalukhu.greet.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kamu cucu Alidar. Saya tahu dari cara kamu berdiri, seolah-olah bangku itu mungkin patah. Duduk. Ia tidak patah."
+  },
+  {
+   "en": "Ah, you came back. Good. The tea knew. It stayed hot.",
+   "ref": "talk_faith.POOLS.zalukhu.greet.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ah, kamu datang lagi. Baik. Teh pun tahu. Ia kekal panas."
+  },
+  {
+   "en": "Hadia duria? The boats are in early. Sit, sit. Standing is for people who are leaving.",
+   "ref": "talk_faith.POOLS.zalukhu.greet.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hadia duria? Perahu pulang awal. Duduk, duduk. Berdiri itu untuk orang yang hendak pergi."
+  },
+  {
+   "en": "My friend. Bu Rahmah saved you some köfö-köfö. Don't argue, she's already wrapped it.",
+   "ref": "talk_faith.POOLS.zalukhu.greet.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sahabat saya. Bu Rahmah simpankan sedikit köfö-köfö untuk kamu. Jangan berbalah, dia sudah bungkus."
+  },
+  {
+   "en": "Here is the one I was waiting for. Slowly, slowly. Tell me the farm news from the beginning.",
+   "ref": "talk_faith.POOLS.zalukhu.greet.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Inilah orang yang saya tunggu. Perlahan-lahan. Ceritakan berita ladang dari awal."
+  },
+  {
+   "en": "Ah, the child of the house. Sit. Your place on the bench is warm already.",
+   "ref": "talk_faith.POOLS.zalukhu.greet.3.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ah, anak rumah ini. Duduk. Tempat kamu di bangku sudah pun hangat."
+  },
+  {
+   "en": "You walk like him now, did you know? Quick to the job, slow to the tea. We'll fix the second part.",
+   "ref": "talk_faith.POOLS.zalukhu.greet.3.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kamu berjalan macam dia sekarang, tahukah kamu? Cepat ke kerja, lambat ke teh. Bahagian kedua itu kita perbetulkan."
+  },
+  {
+   "en": "Pendeta Lase believes he nearly beat me at catur on Thursday. I let him believe it. That's my charity for the week.",
+   "ref": "talk_faith.POOLS.zalukhu.chat.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pendeta Lase percaya dia hampir mengalahkan saya main catur hari Khamis. Saya biarkan dia percaya. Itulah sedekah saya minggu ini."
+  },
+  {
+   "en": "Ama Dodo threw back a fish yesterday because it 'looked sad'. A fisherman. Astaghfirullah. I've known him since he fit in a fish basket.",
+   "ref": "talk_faith.POOLS.zalukhu.chat.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ama Dodo lepaskan seekor ikan semalam kerana ia 'nampak sedih'. Seorang nelayan. Astaghfirullah. Saya kenal dia sejak dia muat dalam bakul ikan."
+  },
+  {
+   "en": "Your grandfather sat in the third row every Friday, then argued fish with Ama Dodo until Asr. Now Ama Dodo argues with me.",
+   "ref": "talk_faith.POOLS.zalukhu.chat.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kakek kamu duduk di saf ketiga setiap Jumaat, kemudian bertengkar tentang ikan dengan Ama Dodo sampai Asar. Sekarang Ama Dodo bertengkar dengan saya."
+  },
+  {
+   "en": "Bu Rahmah's köfö-köfö stall is at the end of the jetty. If you smell frying and hear an opinion, you've found her.",
+   "ref": "talk_faith.POOLS.zalukhu.chat.3",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Gerai köfö-köfö Bu Rahmah di hujung jeti. Kalau terhidu bau menggoreng dan terdengar pendapat, kamu sudah jumpa dia."
+  },
+  {
+   "en": "My son Ilham drives a crane at the port in Jakarta. He calls every Friday after Jumat: ten minutes on the weather, two on his heart.",
+   "ref": "talk_faith.POOLS.zalukhu.chat.4",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Anak saya Ilham bawa kren di pelabuhan Jakarta. Dia telefon setiap minggu selepas solat Jumat: sepuluh minit tentang cuaca, dua tentang hatinya."
+  },
+  {
+   "en": "Nurul, my daughter, teaches at the madrasah. She and Bu Guru Ernita trade children's drawings like fishermen trade lies.",
+   "ref": "talk_faith.POOLS.zalukhu.chat.5",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nurul, anak perempuan saya, mengajar di madrasah. Dia dan Bu Guru Ernita bertukar lukisan kanak-kanak macam nelayan bertukar cerita bohong."
+  },
+  {
+   "en": "Ask the net, not the fisherman, as we say here. Ama Dodo hates that saying. His nets have holes in them.",
+   "ref": "talk_faith.POOLS.zalukhu.chat.6",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tanya jala, jangan tanya nelayan, kata orang sini. Ama Dodo benci pepatah itu. Jalanya berlubang."
+  },
+  {
+   "en": "I mend nets for my living. The prayers I lead for nothing. Nets are honest work: a hole is a hole.",
+   "ref": "talk_faith.POOLS.zalukhu.chat.7",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Saya membaiki jala untuk mencari rezeki. Solat yang saya imamkan, percuma. Jala itu kerja jujur: lubang tetap lubang."
+  },
+  {
+   "en": "Octopus fetches good money in Gawalo, if it arrives cold. Most days it arrives warm, and cheap.",
+   "ref": "talk_faith.POOLS.zalukhu.chat.8",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sotong kurita dapat harga baik di Gawalo, kalau sampai masih sejuk. Kebanyakan hari ia sampai suam, dan murah."
+  },
+  {
+   "en": "Ama Faogöli walks from Molaö on Fridays for my tea. Then he says it's weak. Then he drinks three cups.",
+   "ref": "talk_faith.POOLS.zalukhu.chat.9",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ama Faogöli berjalan dari Molaö setiap Jumaat untuk teh saya. Kemudian dia kata teh itu cair. Kemudian dia minum tiga cawan."
+  },
+  {
+   "en": "Patience is a farmer's prayer. You plant, you wait, you thank. Fishermen pray the same one, only wetter.",
+   "ref": "talk_faith.POOLS.zalukhu.chat.10",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sabar itu doa seorang petani. Kamu tanam, kamu tunggu, kamu bersyukur. Nelayan berdoa doa yang sama, cuma lebih basah."
+  },
+  {
+   "en": "Rain. The nets can wait, the tea can't. Into the porch with you.",
+   "ref": "talk_faith.POOLS.zalukhu.lines.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hujan. Jala boleh tunggu, teh tidak. Masuk ke serambi."
+  },
+  {
+   "en": "Storm. The boats are pulled up and roped. Nobody goes out tonight, not even Ama Dodo. Especially not Ama Dodo.",
+   "ref": "talk_faith.POOLS.zalukhu.lines.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ribut. Perahu sudah ditarik naik dan diikat. Tiada siapa keluar malam ini, Ama Dodo pun tidak. Lebih-lebih lagi Ama Dodo."
+  },
+  {
+   "en": "Clear and calm. The boats went out at three. I lay in bed and named every engine's owner by the sound.",
+   "ref": "talk_faith.POOLS.zalukhu.lines.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Cerah dan tenang. Perahu keluar pukul tiga. Saya berbaring di katil dan sebut nama pemilik setiap enjin dari bunyinya."
+  },
+  {
+   "en": "Hot. Sit in the mosque porch, the tiles are cool. Nobody minds who sits there. The cats certainly don't.",
+   "ref": "talk_faith.POOLS.zalukhu.lines.3.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Panas. Duduk di serambi masjid, jubinnya sejuk. Tiada siapa kisah siapa duduk di situ. Kucing-kucing apatah lagi."
+  },
+  {
+   "en": "Dry season. The sea is kind and the fish are many. The young men buy phones. Then the rains come and they sell them.",
+   "ref": "talk_faith.POOLS.zalukhu.lines.4.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Musim kemarau. Laut bermurah hati dan ikan banyak. Orang muda beli telefon. Kemudian hujan datang dan mereka jualnya balik."
+  },
+  {
+   "en": "Kemarau. The harbour wall is covered in drying fish, and every cat on the coast has suddenly remembered me.",
+   "ref": "talk_faith.POOLS.zalukhu.lines.5.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kemarau. Tembok pelabuhan penuh ikan yang dijemur, dan setiap kucing di pesisir tiba-tiba teringat akan saya."
+  },
+  {
+   "en": "Pancaroba. Even the tide asks the moon first, as we say here. The boats should ask the wind. They never do.",
+   "ref": "talk_faith.POOLS.zalukhu.lines.6.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pancaroba. Air pasang pun minta izin bulan dulu, kata orang sini. Perahu patut tanya angin. Tak pernah pun."
+  },
+  {
+   "en": "The winds are turning. I check the knots on every boat at the wall. The owners pretend not to see me do it.",
+   "ref": "talk_faith.POOLS.zalukhu.lines.7.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Angin sedang bertukar arah. Saya periksa ikatan setiap perahu di tembok. Pemiliknya buat-buat tak nampak."
+  },
+  {
+   "en": "Wet season. The boats stay in more than they go out. I mend nets in the porch and listen to the rain on the dome.",
+   "ref": "talk_faith.POOLS.zalukhu.lines.8.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Musim hujan. Perahu lebih banyak berlabuh daripada keluar. Saya baiki jala di serambi dan dengar hujan atas kubah."
+  },
+  {
+   "en": "Rain all week. The harbour men sit at Bu Rahmah's stall arguing about the weather, as if it might listen.",
+   "ref": "talk_faith.POOLS.zalukhu.lines.9.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hujan sepanjang minggu. Orang pelabuhan duduk di gerai Bu Rahmah bertengkar tentang cuaca, seolah-olah cuaca akan dengar."
+  },
+  {
+   "en": "The rains are easing. The young men paint their boats for Pekan Talewu. Ama Dodo paints his the same blue, every year.",
+   "ref": "talk_faith.POOLS.zalukhu.lines.10.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hujan makin reda. Orang muda mengecat perahu untuk Pekan Talewu. Ama Dodo cat perahunya biru yang sama, setiap tahun."
+  },
+  {
+   "en": "Calmer seas coming. I'm wrong about tides half the time, but never about Ama Dodo's moods. Today: hopeful.",
+   "ref": "talk_faith.POOLS.zalukhu.lines.11.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Laut makin tenang. Separuh masa saya salah tentang air pasang, tapi tak pernah salah tentang angin Ama Dodo. Hari ini: berharap."
+  },
+  {
+   "en": "Hari Sowaya. Take your best basket to Molaö. The Olayo singers will tease it. If they don't, it wasn't your best.",
+   "ref": "talk_faith.POOLS.zalukhu.lines.12.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hari Sowaya. Bawa bakul terbaik kamu ke Molaö. Penyanyi Olayo akan mengusiknya. Kalau tidak, itu bukan yang terbaik."
+  },
+  {
+   "en": "Hari Ulayang. I watch the kites over Bukit Angin from the harbour wall. From here they look like gulls with ambitions.",
+   "ref": "talk_faith.POOLS.zalukhu.lines.13.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hari Ulayang. Saya tengok layang-layang atas Bukit Angin dari tembok pelabuhan. Dari sini macam burung camar yang bercita-cita tinggi."
+  },
+  {
+   "en": "Hari Sowuli. Pendeta Lase and I carry seedlings like everyone else. No sermons, one story each. He always tells two.",
+   "ref": "talk_faith.POOLS.zalukhu.lines.14.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hari Sowuli. Pendeta Lase dan saya bawa anak pokok macam orang lain. Tiada khutbah, satu cerita seorang. Dia selalu cerita dua."
+  },
+  {
+   "en": "Pekan Talewu! Stalls all down my jetty, and the year's Odulö givers named out loud. The boat families buy double today.",
+   "ref": "talk_faith.POOLS.zalukhu.lines.15.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pekan Talewu! Gerai sepanjang jeti saya, dan nama pemberi Odulö tahun ini dilaungkan. Keluarga perahu beli dua kali ganda hari ini."
+  },
+  {
+   "en": "Malam Sinaru. Bu Rahmah sets a lamp facing the sea for Ilham in Jakarta. I say the wind got in my eye.",
+   "ref": "talk_faith.POOLS.zalukhu.lines.16.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Malam Sinaru. Bu Rahmah letak pelita menghadap laut untuk Ilham di Jakarta. Saya kata mata saya masuk angin."
+  },
+  {
+   "en": "Late. Isya is prayed, the harbour sleeps, and the lighthouse keeps its own count. Go home safely.",
+   "ref": "talk_faith.POOLS.zalukhu.lines.17.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sudah lewat. Isyak sudah ditunaikan, pelabuhan tidur, dan rumah api mengira sendiri. Pulanglah dengan selamat."
+  },
+  {
+   "en": "See the lights out past Karang Hitam? Night boats. Each one is a family's whole week, floating.",
+   "ref": "talk_faith.POOLS.zalukhu.lines.18.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nampak lampu jauh di luar Karang Hitam? Perahu malam. Setiap satu ialah rezeki seminggu sebuah keluarga, terapung."
+  },
+  {
+   "en": "Subuh was early, the nets are hung, the tea is hot. Good morning. This is the best hour on the coast.",
+   "ref": "talk_faith.POOLS.zalukhu.lines.19.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Subuh awal tadi, jala sudah disidai, teh panas. Selamat pagi. Inilah waktu terbaik di pesisir."
+  },
+  {
+   "en": "I read your grandparents' page in the nikah book again last night. 'The groom was late.' Some things you can set a clock by.",
+   "ref": "talk_faith.POOLS.zalukhu.lines.20.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Semalam saya baca lagi halaman Kakek dan Nenek kamu dalam buku nikah. 'Pengantin lelaki lewat.' Ada perkara yang boleh dijadikan jam."
+  },
+  {
+   "en": "June 1974. I was seventeen, holding the ink for the old imam. Your grandmother laughed at the groom's muddy sarung.",
+   "ref": "talk_faith.POOLS.zalukhu.lines.21.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Jun 1974. Saya tujuh belas tahun, memegang dakwat untuk imam tua. Nenek kamu ketawakan kain sarung pengantin lelaki yang berlumpur."
+  },
+  {
+   "en": "The tap runs clear. Every wudu today, someone thanked you without knowing your name. I know it. I keep the list.",
+   "ref": "talk_faith.POOLS.zalukhu.lines.22.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Paip mengalir jernih. Setiap kali berwuduk hari ini, ada orang berterima kasih kepada kamu tanpa tahu nama kamu. Saya tahu. Saya simpan senarainya."
+  },
+  {
+   "en": "Your grandfather laid that pipe in 1990, and you cleared it. Two Mendrofas in one pipe. It runs a little prouder now.",
+   "ref": "talk_faith.POOLS.zalukhu.lines.23.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kakek kamu pasang paip itu tahun 1990, dan kamu yang membersihkannya. Dua Mendrofa dalam satu paip. Alirannya lebih bangga sekarang."
+  },
+  {
+   "en": "We ate together: fishermen, Pak Budi, you and me. Nobody shouts with a full plate. That was a good night.",
+   "ref": "talk_faith.POOLS.zalukhu.lines.24.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kita makan bersama: nelayan, Pak Budi, kamu dan saya. Tiada siapa menjerit dengan pinggan penuh. Malam yang baik."
+  },
+  {
+   "en": "Pak Budi said 'no building on the turtle beach' over rice. Words over rice are a start. The village still ties the knot.",
+   "ref": "talk_faith.POOLS.zalukhu.lines.25.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pak Budi kata 'tiada bangunan di pantai penyu' sambil makan nasi. Kata-kata atas nasi satu permulaan. Kampung tetap yang mengikat simpulnya."
+  },
+  {
+   "en": "Pekan Talewu, and the young fishermen bought Pak Budi one coffee. One. In this harbour that's nearly a treaty.",
+   "ref": "talk_faith.POOLS.zalukhu.lines.26.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pekan Talewu, dan nelayan muda belanja Pak Budi secawan kopi. Satu. Di pelabuhan ini, itu hampir satu perjanjian damai."
+  },
+  {
+   "en": "They say your glass house drinks by the sun now. Alidar's pencil, Yuni's fingers, your patience. Slowly, slowly.",
+   "ref": "talk_faith.POOLS.zalukhu.lines.27.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kata orang rumah kaca kamu kini minum ikut matahari. Pensel Alidar, jari Yuni, kesabaran kamu. Perlahan-lahan."
+  },
+  {
+   "en": "A fish pond on the low field! The harbour men are arguing whether pond fish count as fish. Ama Dodo says no. Loudly.",
+   "ref": "talk_faith.POOLS.zalukhu.lines.28.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kolam ikan di tanah rendah! Orang pelabuhan bertengkar sama ada ikan kolam dikira ikan. Ama Dodo kata tidak. Dengan lantang."
+  },
+  {
+   "en": "Pak Budi came to the harbour with a map of the beach. The map doesn't show where the boats launch. Maps never do.",
+   "ref": "talk_faith.POOLS.zalukhu.lines.29.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pak Budi datang ke pelabuhan bawa peta pantai. Peta itu tak tunjuk tempat perahu dilancarkan. Peta memang tak pernah tunjuk."
+  },
+  {
+   "en": "Now his family has come home, the village can plant for him at Sowuli. I'll bring a mango cutting, like everyone else.",
+   "ref": "talk_faith.POOLS.zalukhu.lines.30.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kini keluarganya sudah pulang, kampung boleh menanam untuknya pada Sowuli. Saya akan bawa keratan mangga, macam orang lain."
+  },
+  {
+   "en": "Aminah sat an hour at Bu Rahmah's stall and didn't say one word about her knees. So: she's happy.",
+   "ref": "talk_faith.POOLS.zalukhu.lines.31.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Aminah duduk sejam di gerai Bu Rahmah dan tak sebut sepatah pun tentang lututnya. Jadi: dia gembira."
+  },
+  {
+   "en": "The storm night, the boats stayed in and your machines kept watch alone. He would have sat up anyway, just to see it.",
+   "ref": "talk_faith.POOLS.zalukhu.lines.32.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Malam ribut itu, perahu berlabuh dan mesin kamu berjaga seorang diri. Dia tetap akan berjaga juga, semata-mata untuk melihatnya."
+  },
+  {
+   "en": "Three people gave their word to keep your farm, out loud, with the village listening. Good. That kind of promise holds.",
+   "ref": "talk_faith.POOLS.zalukhu.lines.33.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tiga orang berjanji menjaga ladang kamu, dengan lantang, didengar seluruh kampung. Baik. Janji begitu kukuh."
+  },
+  {
+   "en": "You're the one I'd ask to carry my net to the boat when I'm too old. That's not a small thing. I've said it to two people.",
+   "ref": "talk_faith.POOLS.zalukhu.lines.34.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kamulah yang saya akan minta bawa jala saya ke perahu bila saya terlalu tua. Itu bukan perkara kecil. Saya pernah kata begitu kepada dua orang."
+  },
+  {
+   "en": "I'm keeping something of his for you. Not yet. Aminah said: when the child chooses. Have some tea while you choose.",
+   "ref": "talk_faith.POOLS.zalukhu.lines.35.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Saya simpan sesuatu miliknya untuk kamu. Belum lagi. Aminah kata: bila anak itu memilih. Minumlah teh sementara kamu memilih."
+  },
+  {
+   "en": "Rain. Come, the porch. Bring the net with the big hole. Your hands are better than mine now.",
+   "ref": "talk_faith.POOLS.zalukhu.lines.36.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hujan. Mari, ke serambi. Bawa jala yang lubangnya besar. Tangan kamu lebih cekap daripada tangan saya sekarang."
+  },
+  {
+   "en": "Back from Jakarta? The farm ran, the boats went out, and nobody brought me mangoes. Sit. Tell me everything, slowly.",
+   "ref": "talk_faith.POOLS.zalukhu.lines.37.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Balik dari Jakarta? Ladang berjalan, perahu keluar, dan tiada siapa bawa mangga untuk saya. Duduk. Ceritakan semuanya, perlahan-lahan."
+  },
+  {
+   "en": "I saw you at the back on Friday. You sat very still. The back is the best place to start. He started there too.",
+   "ref": "talk_faith.POOLS.zalukhu.lines.38.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Saya nampak kamu di belakang hari Jumaat. Kamu duduk diam sekali. Belakang itu tempat terbaik untuk bermula. Dia pun bermula di situ."
+  },
+  {
+   "en": "Allah is patient, and so am I. Today I only ask you to sit. You're doing it beautifully.",
+   "ref": "talk_faith.POOLS.zalukhu.lines.39.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Allah Maha Sabar, dan saya pun sabar. Hari ini saya cuma minta kamu duduk. Kamu buat dengan sangat indah."
+  },
+  {
+   "en": "I fed the young men before we talked, like you said. Three plates each. Now they're too full to block anything.",
+   "ref": "talk_faith.POOLS.zalukhu.lines.40.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Saya beri orang muda makan dulu sebelum berbincang, macam kamu cakap. Tiga pinggan seorang. Sekarang mereka terlalu kenyang untuk menghalang apa-apa."
+  },
+  {
+   "en": "I drew your ice house on a fish crate. Yuni says it needs a compressor. I said it needs a miracle. She said: same price.",
+   "ref": "talk_faith.POOLS.zalukhu.lines.41.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Saya lukis rumah ais kamu atas peti ikan. Yuni kata ia perlukan pemampat. Saya kata ia perlukan mukjizat. Dia kata: harga sama."
+  },
+  {
+   "en": "Morning. Shall we walk the old line? Slowly. You don't have to say anything. That's the whole help.",
+   "ref": "talk_faith.POOLS.zalukhu.lines.42.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Selamat pagi. Mahu kita jalan menyusur garisan lama? Perlahan-lahan. Kamu tak perlu cakap apa-apa. Itulah seluruh bantuannya."
+  },
+  {
+   "en": "Bu Rahmah asked why I was humming. I said I'd told someone about the tide line. She said: finally.",
+   "ref": "talk_faith.POOLS.zalukhu.lines.43.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bu Rahmah tanya kenapa saya bersenandung. Saya kata saya sudah ceritakan tentang garisan air pasang kepada seseorang. Dia kata: akhirnya."
+  },
+  {
+   "en": "Alhamdulillah. Your grandfather brought exactly this, with exactly that face. Sit, Bu Rahmah will cook it now.",
+   "ref": "talk_faith.POOLS.zalukhu.love",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Alhamdulillah. Kakek kamu dulu bawa yang sama ini, dengan muka yang sama itu. Duduk, Bu Rahmah akan masak sekarang."
+  },
+  {
+   "en": "Thank you, child. In this house nothing is wasted. Bu Rahmah will find it a pot and a purpose.",
+   "ref": "talk_faith.POOLS.zalukhu.like",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Terima kasih, nak. Di rumah ini tiada yang dibazirkan. Bu Rahmah akan carikan periuk dan gunanya."
+  },
+  {
+   "en": "Wood ear. Bu Rahmah says it's good for the blood. I say it chews like a sandal. We've argued it since 1980.",
+   "ref": "talk_faith.POOLS.zalukhu.dislike",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Cendawan telinga kera. Bu Rahmah kata bagus untuk darah. Saya kata kunyahnya macam selipar. Kami bertengkar sejak 1980."
+  },
+  {
+   "en": "The harbour",
+   "ref": "talk_faith.POOLS.zalukhu.topics.harbour.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pelabuhan"
+  },
+  {
+   "en": "Hasan Zalukhu, sixty-nine, born on this harbour. The old men call me Ama Ilham. I mend nets and lead the prayers.",
+   "ref": "talk_faith.POOLS.zalukhu.topics.you.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hasan Zalukhu, enam puluh sembilan, lahir di pelabuhan ini. Orang tua-tua panggil saya Ama Ilham. Saya baiki jala dan mengimamkan solat."
+  },
+  {
+   "en": "Bu Rahmah has the köfö-köfö stall, Nurul teaches at the madrasah, Ilham drives cranes in Jakarta. I sit in the middle and get fed.",
+   "ref": "talk_faith.POOLS.zalukhu.topics.you.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bu Rahmah ada gerai köfö-köfö, Nurul mengajar di madrasah, Ilham bawa kren di Jakarta. Saya duduk di tengah dan diberi makan."
+  },
+  {
+   "en": "I'm wrong about tides half the time. Ama Dodo keeps count. He says forty years of it. I say thirty-nine and a half.",
+   "ref": "talk_faith.POOLS.zalukhu.topics.you.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Separuh masa saya salah tentang air pasang. Ama Dodo mengira. Katanya empat puluh tahun. Saya kata tiga puluh sembilan setengah."
+  },
+  {
+   "en": "Ama Dodo's boy caught a fish bigger than his father's. His father has decided it was a different kind of fish.",
+   "ref": "talk_faith.POOLS.zalukhu.topics.news.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Anak Ama Dodo dapat ikan lebih besar daripada ikan bapanya. Bapanya sudah putuskan itu ikan jenis lain."
+  },
+  {
+   "en": "Pendeta Lase brought a new catur opening on Thursday. It lasted eleven moves. He blamed the warung's light.",
+   "ref": "talk_faith.POOLS.zalukhu.topics.news.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pendeta Lase bawa pembukaan catur baru hari Khamis. Bertahan sebelas langkah. Dia salahkan lampu warung."
+  },
+  {
+   "en": "Bu Rahmah sold out by nine. Pak Jeremi bought forty köfö-köfö 'for a broadcast'. There is no broadcast.",
+   "ref": "talk_faith.POOLS.zalukhu.topics.news.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Jualan Bu Rahmah habis sebelum pukul sembilan. Pak Jeremi beli empat puluh köfö-köfö 'untuk siaran'. Tiada siaran pun."
+  },
+  {
+   "en": "The young men want to stay. The sea pays them in the dry season and starves them in the wet. So they go to Batam.",
+   "ref": "talk_faith.POOLS.zalukhu.topics.harbour.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Orang muda mahu tinggal. Laut beri mereka rezeki musim kemarau dan biarkan mereka lapar musim hujan. Jadi mereka pergi ke Batam."
+  },
+  {
+   "en": "An ice house, that's what this harbour needs. Octopus that reaches Gawalo cold fetches twice the price. Twice.",
+   "ref": "talk_faith.POOLS.zalukhu.topics.harbour.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Rumah ais, itulah yang pelabuhan ini perlukan. Sotong kurita yang sampai ke Gawalo masih sejuk dapat dua kali ganda harga. Dua kali."
+  },
+  {
+   "en": "The boats launch from the sand by the turtle beach. My father's did, Ama Dodo's father's did. A fence wouldn't know that.",
+   "ref": "talk_faith.POOLS.zalukhu.topics.harbour.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Perahu dilancarkan dari pasir tepi pantai penyu. Perahu ayah saya begitu, perahu ayah Ama Dodo begitu. Pagar takkan tahu semua itu."
+  },
+  {
+   "en": "The harbour families need {what} by day {day}. There's a widow on the jetty road who won't ask. So I'm asking.",
+   "ref": "talk_faith.POOLS.zalukhu.ask",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Keluarga pelabuhan perlukan {what} menjelang hari {day}. Ada seorang balu di jalan jeti yang takkan meminta. Jadi saya yang meminta."
+  },
+  {
+   "en": "Alhamdulillah. The whole harbour eats tonight. Sit, have tea first. You've earned the sitting.",
+   "ref": "talk_faith.POOLS.zalukhu.thanks",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Alhamdulillah. Seluruh pelabuhan makan malam ini. Duduk, minum teh dulu. Kamu layak duduk."
+  },
+  {
+   "en": "You mend nets with Pak Imam on the harbour wall. He knots twice as fast as you, talks half as much, and sends you home with a fish nobody wanted.",
+   "ref": "talk_faith.POOLS.zalukhu.act",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Awak membaiki jala bersama Pak Imam di tembok pelabuhan. Dia menyimpul dua kali lebih laju, bercakap separuh lebih sedikit, dan menghantar awak pulang dengan ikan yang tiada siapa mahu."
+  },
+  {
+   "en": "Good morning! Sit up straight. Not you. ...Yes, you. Bu Guru Ernita, SD Molaö. You're the greenhouse one.",
+   "ref": "talk_faith.POOLS.ernita.greet.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Selamat pagi! Duduk tegak. Bukan awak. ...Ya, awak. Bu Guru Ernita, SD Molaö. Awak orang rumah hijau itu."
+  },
+  {
+   "en": "Twenty children talk about your greenhouse every day. I need you to be half as good as they say. A third, even.",
+   "ref": "talk_faith.POOLS.ernita.greet.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dua puluh kanak-kanak bercakap tentang rumah hijau awak setiap hari. Saya perlukan awak separuh sebagus kata mereka. Satu pertiga pun jadilah."
+  },
+  {
+   "en": "My favourite adult pupil! Who can tell me what the farm did today? Hands up. ...Just you, then.",
+   "ref": "talk_faith.POOLS.ernita.greet.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Murid dewasa kegemaran saya! Siapa boleh beritahu apa ladang buat hari ini? Angkat tangan. ...Awak seorang saja, nampaknya."
+  },
+  {
+   "en": "Good morning! Rozi asked if your PLC can do his homework. I said yes, if he writes the program. He's thinking.",
+   "ref": "talk_faith.POOLS.ernita.greet.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Selamat pagi! Rozi tanya boleh tak PLC awak buat kerja rumahnya. Saya kata boleh, kalau dia yang tulis atur caranya. Dia sedang berfikir."
+  },
+  {
+   "en": "Sit. I've kept you the good chair: the one without chewing gum.",
+   "ref": "talk_faith.POOLS.ernita.greet.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Duduk. Saya simpankan kerusi yang elok untuk awak: yang tiada gula-gula getah."
+  },
+  {
+   "en": "Hadia duria? Mama says I sound northern on the phone now. I take it as a compliment. She doesn't mean it as one.",
+   "ref": "talk_faith.POOLS.ernita.greet.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hadia duria? Mama kata saya kedengaran macam orang utara bila bertelefon sekarang. Saya anggap itu pujian. Dia tak maksudkan begitu."
+  },
+  {
+   "en": "You. Good. I've had a day of twenty opinions. I need one adult who listens.",
+   "ref": "talk_faith.POOLS.ernita.greet.3.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Awak. Bagus. Hari ini saya dah dengar dua puluh pendapat. Saya perlukan seorang dewasa yang mendengar."
+  },
+  {
+   "en": "Walk me to the jambu tree. I'll mark, you'll talk, and nobody calls me Bu Guru for ten whole minutes.",
+   "ref": "talk_faith.POOLS.ernita.greet.3.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Temankan saya ke pokok jambu. Saya menanda, awak bercakap, dan tiada siapa panggil saya Bu Guru selama sepuluh minit penuh."
+  },
+  {
+   "en": "I came to SD Molaö 'for one year', eleven years ago. Mama still asks every Sunday which year it is.",
+   "ref": "talk_faith.POOLS.ernita.chat.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Saya datang ke SD Molaö 'untuk setahun', sebelas tahun lalu. Mama masih tanya setiap Ahad tahun yang ke berapa."
+  },
+  {
+   "en": "In the south, we leap. Here you carry. Carrying is lovely, for people who are afraid of water.",
+   "ref": "talk_faith.POOLS.ernita.chat.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Di selatan, kami melompat. Di sini kamu memikul. Memikul itu indah, untuk orang yang takut air."
+  },
+  {
+   "en": "Rozi's career on Monday was 'the bus'. By Friday it was 'the pothole'. Ina Yasokhi is going to need a bigger fridge.",
+   "ref": "talk_faith.POOLS.ernita.chat.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Cita-cita Rozi hari Isnin: 'bas'. Menjelang Jumaat: 'lubang jalan'. Ina Yasokhi perlukan peti sejuk yang lebih besar."
+  },
+  {
+   "en": "Lina checks my heart with her toy stethoscope before every maths lesson. Diagnosis so far: 'nervous about fractions'.",
+   "ref": "talk_faith.POOLS.ernita.chat.3",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lina periksa jantung saya dengan stetoskop mainannya sebelum setiap kelas matematik. Diagnosis setakat ini: 'gementar tentang pecahan'."
+  },
+  {
+   "en": "Who can tell me why the goats eat the school fence? Nobody. Not even the goats.",
+   "ref": "talk_faith.POOLS.ernita.chat.4",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Siapa boleh beritahu kenapa kambing makan pagar sekolah? Tiada siapa. Kambing pun tak tahu."
+  },
+  {
+   "en": "Ita Zebua was in my very first class. She drew your grandfather's pump better than he did. It's still on my wall.",
+   "ref": "talk_faith.POOLS.ernita.chat.5",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ita Zebua ada dalam kelas pertama saya. Dia lukis pam Kakek awak lebih baik daripada Kakek sendiri. Masih tergantung di dinding saya."
+  },
+  {
+   "en": "Plants need water, light and food. So do children. Teachers need all three, plus one quiet afternoon a year.",
+   "ref": "talk_faith.POOLS.ernita.chat.6",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tumbuhan perlukan air, cahaya dan makanan. Kanak-kanak pun sama. Guru perlukan ketiga-tiganya, campur satu petang yang sunyi setahun."
+  },
+  {
+   "en": "Ama Faogöli says in the north they greet their stones. In the south we jump off them. He says that's rude to the stone.",
+   "ref": "talk_faith.POOLS.ernita.chat.7",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ama Faogöli kata di utara orang menyapa batu mereka. Di selatan kami terjun dari batu. Katanya itu biadab kepada batu."
+  },
+  {
+   "en": "Little Dodo can tie twelve knots and spell four words. The knots are Pak Imam's fault. The words are mine. We're catching up.",
+   "ref": "talk_faith.POOLS.ernita.chat.8",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dodo Kecil boleh ikat dua belas simpulan dan eja empat perkataan. Simpulan itu salah Pak Imam. Perkataan itu salah saya. Kami sedang mengejar."
+  },
+  {
+   "en": "Wednesday and Saturday nights I run a 'sewing group'. Some of my best students never touch a needle. A register is private.",
+   "ref": "talk_faith.POOLS.ernita.chat.9",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Malam Rabu dan Sabtu saya kendalikan 'kumpulan menjahit'. Ada murid terbaik saya yang tak pernah sentuh jarum. Buku kehadiran itu rahsia."
+  },
+  {
+   "en": "Nurul Zalukhu and I swap our children's drawings. Hers draw boats. Mine draw your greenhouse with a smiling face. Every time.",
+   "ref": "talk_faith.POOLS.ernita.chat.10",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nurul Zalukhu dan saya bertukar lukisan murid. Muridnya lukis perahu. Murid saya lukis rumah hijau awak dengan muka tersenyum. Setiap kali."
+  },
+  {
+   "en": "Rain! Today's lesson: counting buckets. Tomorrow's lesson: fixing the roof. Wednesday's: asking Kak Yuni for roofing.",
+   "ref": "talk_faith.POOLS.ernita.lines.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hujan! Pelajaran hari ini: mengira baldi. Pelajaran esok: membaiki bumbung. Pelajaran Rabu: minta atap daripada Kak Yuni."
+  },
+  {
+   "en": "Storm. School's closed, and twenty children are disappointed for exactly four minutes. Then they're delighted.",
+   "ref": "talk_faith.POOLS.ernita.lines.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ribut. Sekolah ditutup, dan dua puluh kanak-kanak kecewa selama tepat empat minit. Lepas itu mereka gembira sakan."
+  },
+  {
+   "en": "Clear sky. Lessons under the jambu tree. Concentration: poor. Morale: excellent.",
+   "ref": "talk_faith.POOLS.ernita.lines.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Langit cerah. Kelas bawah pokok jambu. Tumpuan: lemah. Semangat: cemerlang."
+  },
+  {
+   "en": "Too hot for maths. We do maths anyway, in the shade, with wet towels on our heads. Ask dr. Rina, it's medical.",
+   "ref": "talk_faith.POOLS.ernita.lines.3.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Terlalu panas untuk matematik. Kami buat juga, di tempat teduh, dengan tuala basah atas kepala. Tanya dr. Rina, itu rawatan perubatan."
+  },
+  {
+   "en": "Kemarau. The school garden needs water twice a day, and every child wants to carry the can. Every child. At once.",
+   "ref": "talk_faith.POOLS.ernita.lines.4.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kemarau. Kebun sekolah perlu disiram dua kali sehari, dan setiap budak mahu bawa penyiram. Setiap budak. Serentak."
+  },
+  {
+   "en": "Dry season back home means surf. My brother Yosua teaches tourists to stand on a board. I teach children to stand in a line.",
+   "ref": "talk_faith.POOLS.ernita.lines.5.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kemarau di kampung saya bermakna ombak luncur. Abang saya Yosua ajar pelancong berdiri atas papan. Saya ajar budak berdiri dalam barisan."
+  },
+  {
+   "en": "Pancaroba. Half the class has a cold and the other half is pretending. I can tell. I invented pretending.",
+   "ref": "talk_faith.POOLS.ernita.lines.6.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pancaroba. Separuh kelas selesema dan separuh lagi berpura-pura. Saya tahu. Sayalah pencipta pura-pura."
+  },
+  {
+   "en": "The rains are coming. I moved the garden seedlings under the eaves. The goats moved with them. Böi!",
+   "ref": "talk_faith.POOLS.ernita.lines.7.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hujan akan datang. Saya alihkan anak benih kebun ke bawah cucur atap. Kambing pun ikut pindah. Böi!"
+  },
+  {
+   "en": "Wet season. The football pitch is a lake, so we do science: what floats? Rozi's sandal, yes. Rozi's homework, no.",
+   "ref": "talk_faith.POOLS.ernita.lines.8.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Musim hujan. Padang bola jadi tasik, jadi kami buat sains: apa yang terapung? Selipar Rozi, ya. Kerja rumah Rozi, tidak."
+  },
+  {
+   "en": "Every morning I count children at the gate, and in the rains I count umbrellas too. We're short four. Always four.",
+   "ref": "talk_faith.POOLS.ernita.lines.9.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Setiap pagi saya kira budak di pintu pagar, dan musim hujan saya kira payung juga. Kurang empat. Selalu empat."
+  },
+  {
+   "en": "The rains are going. The school garden will be beautiful in a week, if the goats are busy elsewhere. They never are.",
+   "ref": "talk_faith.POOLS.ernita.lines.10.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hujan makin pergi. Kebun sekolah akan cantik dalam seminggu, kalau kambing sibuk di tempat lain. Tak pernah pun."
+  },
+  {
+   "en": "End of the wet. Mama phones to say the surf is back in Tanjung Faya. She says it like a hint. It is a hint.",
+   "ref": "talk_faith.POOLS.ernita.lines.11.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hujung musim hujan. Mama telefon kata ombak dah kembali di Tanjung Faya. Dia cakap macam membayangkan sesuatu. Memang pun."
+  },
+  {
+   "en": "Hari Sowaya! The children wrote Olayo verses about the biggest pumpkin. Mine rhymes. Theirs are funnier.",
+   "ref": "talk_faith.POOLS.ernita.lines.12.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hari Sowaya! Budak-budak tulis rangkap Olayo tentang labu paling besar. Rangkap saya berima. Rangkap mereka lebih lucu."
+  },
+  {
+   "en": "Hari Ulayang. Here you carry a stone up the Löwatö and set it down gently. In the south we'd leap into the sea. I'm just saying.",
+   "ref": "talk_faith.POOLS.ernita.lines.13.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hari Ulayang. Di sini kamu pikul batu naik ke Löwatö dan letakkannya perlahan-lahan. Di selatan kami terjun ke laut. Saya cakap saja."
+  },
+  {
+   "en": "Hari Sowuli. The children plant cuttings along the river path. One boy planted a pencil. Faith, I suppose.",
+   "ref": "talk_faith.POOLS.ernita.lines.14.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hari Sowuli. Budak-budak tanam keratan sepanjang jalan tepi sungai. Seorang budak tanam pensel. Iman, barangkali."
+  },
+  {
+   "en": "Pekan Talewu! Nurul and I take both schools to the jetty. Forty children, one harbour, nobody falls in. That's the plan.",
+   "ref": "talk_faith.POOLS.ernita.lines.15.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pekan Talewu! Nurul dan saya bawa kedua-dua sekolah ke jeti. Empat puluh budak, satu pelabuhan, tiada yang terjatuh. Itu rancangannya."
+  },
+  {
+   "en": "Malam Sinaru. I put a lamp out for Mama in Tanjung Faya. She isn't the one away. I am. The lamp knows.",
+   "ref": "talk_faith.POOLS.ernita.lines.16.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Malam Sinaru. Saya pasang pelita untuk Mama di Tanjung Faya. Bukan dia yang jauh. Saya. Pelita itu tahu."
+  },
+  {
+   "en": "Still up? I'm marking twenty essays on 'My Best Day'. Nine are about your farm. Two are about lunch.",
+   "ref": "talk_faith.POOLS.ernita.lines.17.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Belum tidur? Saya sedang menanda dua puluh karangan 'Hari Terbaik Saya'. Sembilan tentang ladang awak. Dua tentang makan tengah hari."
+  },
+  {
+   "en": "At night I hear the southern surf in my head. Then a northern rooster starts, three hours early. Every rooster here is wrong.",
+   "ref": "talk_faith.POOLS.ernita.lines.18.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Waktu malam saya dengar ombak selatan dalam kepala. Kemudian ayam jantan utara mula berkokok, tiga jam terlalu awal. Semua ayam jantan di sini salah."
+  },
+  {
+   "en": "Good morning! Half past six, at the gate, counting children. Nineteen. Rozi is somewhere with a goat.",
+   "ref": "talk_faith.POOLS.ernita.lines.19.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Selamat pagi! Pukul enam setengah, di pintu pagar, mengira budak. Sembilan belas. Rozi entah di mana dengan seekor kambing."
+  },
+  {
+   "en": "The school garden lives! Raised beds, compost, a rota on the blackboard. They still fight over the watering can.",
+   "ref": "talk_faith.POOLS.ernita.lines.20.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kebun sekolah hidup! Batas tinggi, kompos, jadual giliran di papan hitam. Mereka masih berebut penyiram."
+  },
+  {
+   "en": "You said your grandfather would have wired a timer. Rozi heard. He built one from a shoebox. It doesn't work. It's perfect.",
+   "ref": "talk_faith.POOLS.ernita.lines.21.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Awak kata Kakek awak tentu dah pasang pemasa. Rozi terdengar. Dia bina satu daripada kotak kasut. Tak berfungsi. Sempurna."
+  },
+  {
+   "en": "Rozi announced at lunch that he's a PLC: if hungry, then eat. Now twenty children are PLCs. Very quiet. Very hungry.",
+   "ref": "talk_faith.POOLS.ernita.lines.22.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Rozi umumkan waktu makan tengah hari yang dia sebuah PLC: jika lapar, maka makan. Sekarang dua puluh budak jadi PLC. Sangat senyap. Sangat lapar."
+  },
+  {
+   "en": "Since your lesson every child explains everything as 'if this, then that'. If Bu Guru frowns, then hide. They're learning.",
+   "ref": "talk_faith.POOLS.ernita.lines.23.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sejak pelajaran awak setiap budak terangkan semua perkara sebagai 'jika ini, maka itu'. Jika Bu Guru berkerut, maka sembunyi. Mereka sedang belajar."
+  },
+  {
+   "en": "Twenty drawings of your farm, and every PLC cabinet has a smiling face. The hen is in most of them. On Lina's shoe.",
+   "ref": "talk_faith.POOLS.ernita.lines.24.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dua puluh lukisan ladang awak, dan setiap kabinet PLC ada muka tersenyum. Ayam betina ada dalam kebanyakannya. Atas kasut Lina."
+  },
+  {
+   "en": "Schools all over Hulayo want to visit your farm now. I said yes to all of them. Brace yourself. And your hens.",
+   "ref": "talk_faith.POOLS.ernita.lines.25.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sekolah di seluruh Hulayo mahu melawat ladang awak sekarang. Saya setuju semuanya. Bersedialah. Ayam-ayam awak juga."
+  },
+  {
+   "en": "Your sun sensor is on my blackboard. Who can tell me what it does? Twenty hands. Nineteen wrong. One Rozi, very wrong.",
+   "ref": "talk_faith.POOLS.ernita.lines.26.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Penderia matahari awak ada di papan hitam saya. Siapa boleh beritahu apa fungsinya? Dua puluh tangan. Sembilan belas salah. Seorang Rozi, sangat salah."
+  },
+  {
+   "en": "A coop and a fish pond! Field-trip material. I've written the worksheet already. Question one: why are hens so rude?",
+   "ref": "talk_faith.POOLS.ernita.lines.27.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Reban dan kolam ikan! Bahan lawatan sambil belajar. Lembaran kerja dah siap. Soalan satu: kenapa ayam betina begitu kurang ajar?"
+  },
+  {
+   "en": "Your Nenek came by the school and corrected the spelling on my board. Politely. Twice. I adore her.",
+   "ref": "talk_faith.POOLS.ernita.lines.28.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nenek awak singgah di sekolah dan betulkan ejaan di papan saya. Dengan sopan. Dua kali. Saya sayang dia."
+  },
+  {
+   "en": "They say your robot picks by itself now. The children asked if it gets tired. I said no. They looked so sorry for it.",
+   "ref": "talk_faith.POOLS.ernita.lines.29.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kata orang robot awak memetik sendiri sekarang. Budak-budak tanya sama ada ia penat. Saya kata tidak. Mereka nampak sangat kasihan padanya."
+  },
+  {
+   "en": "Ita promised to keep your animals. My first pupil, my best pump drawer. I cried at the blackboard and blamed the chalk.",
+   "ref": "talk_faith.POOLS.ernita.lines.30.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ita berjanji menjaga haiwan awak. Murid pertama saya, pelukis pam terbaik saya. Saya menangis di depan papan hitam dan salahkan kapur."
+  },
+  {
+   "en": "You're the reason I stopped counting the years. Don't make that face. I'm a teacher. We don't say things twice.",
+   "ref": "talk_faith.POOLS.ernita.lines.31.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Awaklah sebabnya saya berhenti mengira tahun. Jangan buat muka begitu. Saya guru. Kami tak cakap perkara dua kali."
+  },
+  {
+   "en": "My first year I kept a suitcase packed under the bed. Last week I gave it to the jumble sale. Nobody noticed but you.",
+   "ref": "talk_faith.POOLS.ernita.lines.32.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tahun pertama saya simpan beg pakaian yang siap dikemas bawah katil. Minggu lepas saya sedekahkan ke jualan barang terpakai. Tiada siapa perasan kecuali awak."
+  },
+  {
+   "en": "Rain, and the class has gone home. Help me count buckets. I'll pretend you're nine and give you a sticker.",
+   "ref": "talk_faith.POOLS.ernita.lines.33.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hujan, dan kelas dah pulang. Tolong saya kira baldi. Saya anggap awak sembilan tahun dan beri awak pelekat."
+  },
+  {
+   "en": "You came back! The children drew your plane. In every drawing you're waving from the window. You're bigger than the plane.",
+   "ref": "talk_faith.POOLS.ernita.lines.34.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Awak dah balik! Budak-budak lukis kapal terbang awak. Dalam setiap lukisan awak melambai dari tingkap. Awak lebih besar daripada kapal terbang."
+  },
+  {
+   "en": "'A box that remembers what Grandpa wanted.' I wrote it on the board. Little Dodo copied it into his book. So did I.",
+   "ref": "talk_faith.POOLS.ernita.lines.35.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "'Kotak yang ingat apa Kakek mahu.' Saya tulis di papan. Dodo Kecil salin dalam bukunya. Saya pun."
+  },
+  {
+   "en": "Kak Yuni taught the PLC class, like you said. Brilliant. The children call her Bu Kabel now. She hates it. Wonderful.",
+   "ref": "talk_faith.POOLS.ernita.lines.36.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kak Yuni ajar kelas PLC, macam awak cakap. Hebat. Budak-budak panggil dia Bu Kabel sekarang. Dia benci. Bagus sekali."
+  },
+  {
+   "en": "Nobody asked me what I wanted for eleven years, and then you did. I've been asking myself every day since. Annoying.",
+   "ref": "talk_faith.POOLS.ernita.lines.37.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sebelas tahun tiada siapa tanya apa saya mahu, kemudian awak tanya. Sejak itu saya tanya diri sendiri setiap hari. Menjengkelkan."
+  },
+  {
+   "en": "You were right: I'm staying. I still haven't told Mama. Sunday. Maybe Sunday. Forty minutes is a long call.",
+   "ref": "talk_faith.POOLS.ernita.lines.38.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Awak betul: saya akan tinggal. Saya belum beritahu Mama. Ahad. Mungkin Ahad. Empat puluh minit itu panggilan yang panjang."
+  },
+  {
+   "en": "Kites again. Other years I'd have gone south for this. This year I'm staying to watch the north carry stones. On purpose.",
+   "ref": "talk_faith.POOLS.ernita.lines.39.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Layang-layang lagi. Tahun-tahun lain saya tentu ke selatan untuk ini. Tahun ini saya tinggal untuk tengok orang utara memikul batu. Dengan sengaja."
+  },
+  {
+   "en": "Scared, you said. You were right. Being right is my job, you know. Kindly stop doing it.",
+   "ref": "talk_faith.POOLS.ernita.lines.40.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Takut, kata awak. Awak betul. Betul itu kerja saya, tahu tak. Tolong berhenti buat begitu."
+  },
+  {
+   "en": "I told the class you said I stayed for them. Rozi said: obviously. Lina checked my heart and said it was 'very big today'.",
+   "ref": "talk_faith.POOLS.ernita.lines.41.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Saya beritahu kelas yang awak kata saya tinggal kerana mereka. Rozi kata: memanglah. Lina periksa jantung saya dan kata ia 'sangat besar hari ini'."
+  },
+  {
+   "en": "For the school lunch! Twenty children will eat this, and one will say thank you without being told. That's my target.",
+   "ref": "talk_faith.POOLS.ernita.love",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Untuk makan tengah hari sekolah! Dua puluh budak akan makan ini, dan seorang akan ucap terima kasih tanpa disuruh. Itu sasaran saya."
+  },
+  {
+   "en": "Thank you! I'll use it to bribe the class into silence. For purely educational reasons.",
+   "ref": "talk_faith.POOLS.ernita.like",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Terima kasih! Saya akan guna untuk merasuah kelas supaya senyap. Atas sebab pendidikan semata-mata."
+  },
+  {
+   "en": "Oh. The children named these 'the slugs'. I can't unsee it. I'm a grown woman. Take it back, gently, please.",
+   "ref": "talk_faith.POOLS.ernita.dislike",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Oh. Budak-budak namakan ini 'lintah bulan'. Saya tak boleh lupakannya. Saya perempuan dewasa. Ambil balik, perlahan-lahan, tolong."
+  },
+  {
+   "en": "The south",
+   "ref": "talk_faith.POOLS.ernita.topics.south.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Selatan"
+  },
+  {
+   "en": "Ernita Dachi, thirty-four, from Tanjung Faya in the far south. I came to SD Molaö for one year, eleven years ago.",
+   "ref": "talk_faith.POOLS.ernita.topics.you.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ernita Dachi, tiga puluh empat, dari Tanjung Faya di hujung selatan. Saya datang ke SD Molaö untuk setahun, sebelas tahun lalu."
+  },
+  {
+   "en": "Mama runs a rice stall back home and phones every Sunday for exactly forty minutes. My brother Yosua teaches surfing.",
+   "ref": "talk_faith.POOLS.ernita.topics.you.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mama ada gerai nasi di kampung dan telefon setiap Ahad selama tepat empat puluh minit. Abang saya Yosua mengajar luncur ombak."
+  },
+  {
+   "en": "I love chalk dust, durian season, and the moment a child reads a sentence alone. That one never gets old.",
+   "ref": "talk_faith.POOLS.ernita.topics.you.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Saya suka habuk kapur, musim durian, dan saat seorang budak membaca ayat sendiri. Yang itu tak pernah jemu."
+  },
+  {
+   "en": "Rozi told the class Pak Halawa's bus is older than Pak Halawa. Pak Halawa came in to argue and lost to a ten-year-old.",
+   "ref": "talk_faith.POOLS.ernita.topics.news.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Rozi beritahu kelas yang bas Pak Halawa lebih tua daripada Pak Halawa. Pak Halawa datang berhujah dan kalah kepada budak sepuluh tahun."
+  },
+  {
+   "en": "Pak Jeremi offered to teach music. One song, in a voice for a stadium. The goats left the school garden. Useful.",
+   "ref": "talk_faith.POOLS.ernita.topics.news.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pak Jeremi tawar diri mengajar muzik. Satu lagu, dengan suara untuk stadium. Kambing tinggalkan kebun sekolah. Berguna."
+  },
+  {
+   "en": "Ama Faogöli sat on the school wall eating rambutan and called it 'supervising'. The children now supervise at lunch.",
+   "ref": "talk_faith.POOLS.ernita.topics.news.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ama Faogöli duduk atas tembok sekolah makan rambutan dan panggil itu 'menyelia'. Sekarang budak-budak menyelia waktu rehat."
+  },
+  {
+   "en": "In Tanjung Faya you hear surf from the classroom. Here you hear roosters. All of them wrong, all of them proud.",
+   "ref": "talk_faith.POOLS.ernita.topics.south.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Di Tanjung Faya, dari bilik darjah boleh dengar ombak. Di sini dengar ayam jantan. Semuanya salah, semuanya bangga."
+  },
+  {
+   "en": "At home the stone stack stands low by the river mouth, and at high tide we leap from it into the sea. Here they carry. Sweet.",
+   "ref": "talk_faith.POOLS.ernita.topics.south.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Di kampung saya timbunan batu rendah saja di muara sungai, dan masa air pasang kami terjun dari situ ke laut. Di sini mereka memikul. Comel."
+  },
+  {
+   "en": "Northerners tease my accent. Then at Malam Sinaru they ask me to lead the verses, because it 'sounds older'. Lovely hypocrites.",
+   "ref": "talk_faith.POOLS.ernita.topics.south.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Orang utara mengusik loghat saya. Kemudian pada Malam Sinaru mereka minta saya memimpin rangkap, sebab bunyinya 'lebih lama'. Hipokrit yang comel."
+  },
+  {
+   "en": "The school lunch needs {what} by day {day}. Who can tell me which farm is going to help? Correct. Gold star.",
+   "ref": "talk_faith.POOLS.ernita.ask",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Makan tengah hari sekolah perlukan {what} menjelang hari {day}. Siapa boleh beritahu ladang mana yang akan membantu? Betul. Bintang emas."
+  },
+  {
+   "en": "Thank you! Twenty children say thank you, loudly, and one of them says it to the hen. Gold star for you.",
+   "ref": "talk_faith.POOLS.ernita.thanks",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Terima kasih! Dua puluh budak ucap terima kasih, kuat-kuat, dan seorang mengucapkannya kepada ayam. Bintang emas untuk awak."
+  },
+  {
+   "en": "You help Bu Ernita with the class: twenty children, one watering can and a lot of opinions. You get a gold star for not raising your voice.",
+   "ref": "talk_faith.POOLS.ernita.act",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Awak membantu Bu Ernita dengan kelasnya: dua puluh budak, satu penyiram dan banyak pendapat. Awak dapat bintang emas kerana tidak meninggikan suara."
+  },
+  {
+   "en": "May I ask? It's my job to ask. Church, mosque, or neither? And it's your right not to answer.",
+   "ref": "talk_faith.CHOICES.lase_faith.line",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Boleh saya tanya? Bertanya itu kerja saya. Gereja, masjid, atau bukan kedua-duanya? Dan kamu berhak tidak menjawab."
+  },
+  {
+   "en": "My grandparents prayed at Talewu.",
+   "ref": "talk_faith.CHOICES.lase_faith.opts.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kakek dan Nenek saya bersembahyang di Talewu."
+  },
+  {
+   "en": "I'll come when the tenors are dry.",
+   "ref": "talk_faith.CHOICES.lase_faith.opts.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Saya datang bila tenor dah kering."
+  },
+  {
+   "en": "Neither, really.",
+   "ref": "talk_faith.CHOICES.lase_faith.opts.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bukan kedua-duanya."
+  },
+  {
+   "en": "My grandparents prayed at Talewu. I'm still working out where I fit.",
+   "ref": "talk_faith.CHOICES.lase_faith.opts.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kakek dan Nenek saya bersembahyang di Talewu. Saya masih mencari tempat saya."
+  },
+  {
+   "en": "I'll come along when the tenors are dry.",
+   "ref": "talk_faith.CHOICES.lase_faith.opts.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Saya akan datang bila tenor dah kering."
+  },
+  {
+   "en": "Honestly? Neither, really.",
+   "ref": "talk_faith.CHOICES.lase_faith.opts.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Terus terang? Bukan kedua-duanya."
+  },
+  {
+   "en": "Plenty of us are. Fit takes years. Shoes take weeks. Be patient with both.",
+   "ref": "talk_faith.CHOICES.lase_faith.opts.0.2.0.1",
+   "who": "happy",
+   "mood": null,
+   "max": null,
+   "tr": "Ramai juga yang begitu. Mencari tempat ambil masa bertahun. Kasut ambil masa berminggu. Sabarlah dengan kedua-duanya."
+  },
+  {
+   "en": "Then I'll see you next century. Ha! A fair answer.",
+   "ref": "talk_faith.CHOICES.lase_faith.opts.1.2.0.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": "Kalau begitu jumpa kamu abad depan. Ha! Jawapan yang adil."
+  },
+  {
+   "en": "Thank you for not pretending. I've heard a great many polite yeses.",
+   "ref": "talk_faith.CHOICES.lase_faith.opts.2.2.0.1",
+   "who": "thinking",
+   "mood": null,
+   "max": null,
+   "tr": "Terima kasih kerana tidak berpura-pura. Saya sudah dengar terlalu banyak 'ya' yang sopan."
+  },
+  {
+   "en": "Then come for the singing. Not mine. Ina Debora's.",
+   "ref": "talk_faith.CHOICES.lase_faith.opts.2.2.1.1",
+   "who": "happy",
+   "mood": null,
+   "max": null,
+   "tr": "Kalau begitu datanglah untuk nyanyiannya. Bukan nyanyian saya. Nyanyian Ina Debora."
+  },
+  {
+   "en": "Yonatan wants a football trial in Medan. Ina Debora says no. I say 'let us pray about it', which is pastor for 'I don't know'.",
+   "ref": "talk_faith.CHOICES.lase_yonatan.line",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Yonatan mahu ikut sesi percubaan bola sepak di Medan. Ina Debora kata tidak. Saya kata 'mari kita doakan', iaitu bahasa pendeta untuk 'saya tak tahu'."
+  },
+  {
+   "en": "Promise you'll be at his first match.",
+   "ref": "talk_faith.CHOICES.lase_yonatan.opts.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Janji akan hadir perlawanan pertamanya."
+  },
+  {
+   "en": "Train him in the choir loft.",
+   "ref": "talk_faith.CHOICES.lase_yonatan.opts.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Latih dia di loteng koir."
+  },
+  {
+   "en": "Let him go.",
+   "ref": "talk_faith.CHOICES.lase_yonatan.opts.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Biarkan dia pergi."
+  },
+  {
+   "en": "Tell him you'll be at his first match, whatever happens.",
+   "ref": "talk_faith.CHOICES.lase_yonatan.opts.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Beritahu dia Pendeta akan hadir perlawanan pertamanya, apa pun jadi."
+  },
+  {
+   "en": "Train him in the choir loft. It's a swamp already. Good for the legs.",
+   "ref": "talk_faith.CHOICES.lase_yonatan.opts.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Latih dia di loteng koir. Dah macam paya pun. Bagus untuk kaki."
+  },
+  {
+   "en": "Let him go. I left Jakarta, and look where I ended up.",
+   "ref": "talk_faith.CHOICES.lase_yonatan.opts.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Biarkan dia pergi. Saya tinggalkan Jakarta, dan tengoklah di mana saya sekarang."
+  },
+  {
+   "en": "Whatever happens. Yes. That's something a father can actually promise.",
+   "ref": "talk_faith.CHOICES.lase_yonatan.opts.0.2.0.1",
+   "who": "happy",
+   "mood": null,
+   "max": null,
+   "tr": "Apa pun jadi. Ya. Itu janji yang seorang bapa memang mampu tunaikan."
+  },
+  {
+   "en": "Ha! Ina Debora would make him sing between the drills.",
+   "ref": "talk_faith.CHOICES.lase_yonatan.opts.1.2.0.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": "Ha! Ina Debora tentu suruh dia menyanyi antara latihan."
+  },
+  {
+   "en": "...You did, didn't you.",
+   "ref": "talk_faith.CHOICES.lase_yonatan.opts.2.2.0.1",
+   "who": "shocked",
+   "mood": null,
+   "max": null,
+   "tr": "...Kamu sendiri pun begitu, bukan?"
+  },
+  {
+   "en": "The river forgets its banks, never its spring. All right. I'll talk to Ina Debora. You can hold my hand.",
+   "ref": "talk_faith.CHOICES.lase_yonatan.opts.2.2.1.1",
+   "who": "thinking",
+   "mood": null,
+   "max": null,
+   "tr": "Sungai lupa tebingnya, tidak pernah mata airnya. Baiklah. Saya akan bercakap dengan Ina Debora. Kamu boleh pegang tangan saya."
+  },
+  {
+   "en": "Three things. One: I can't swim. Two: nobody knows. Three: every Pekan Talewu I bless the boats and pray nobody asks me aboard.",
+   "ref": "talk_faith.CHOICES.lase_swim.line",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tiga perkara. Satu: saya tak pandai berenang. Dua: tiada siapa tahu. Tiga: setiap Pekan Talewu saya memberkati perahu dan berdoa tiada siapa ajak saya naik."
+  },
+  {
+   "en": "I'll stand on the jetty with you.",
+   "ref": "talk_faith.CHOICES.lase_swim.opts.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Saya berdiri di jeti bersama Pendeta."
+  },
+  {
+   "en": "Bless faster. Less time near water.",
+   "ref": "talk_faith.CHOICES.lase_swim.opts.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Berkati lebih cepat. Kurang masa dekat air."
+  },
+  {
+   "en": "Learn. Little Dodo could teach you.",
+   "ref": "talk_faith.CHOICES.lase_swim.opts.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Belajarlah. Dodo Kecil boleh ajar."
+  },
+  {
+   "en": "Then I'll stand on the jetty next to you. Right at the edge, so you don't have to.",
+   "ref": "talk_faith.CHOICES.lase_swim.opts.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kalau begitu saya berdiri di jeti sebelah Pendeta. Betul-betul di tepi, supaya Pendeta tak perlu."
+  },
+  {
+   "en": "Bless faster. A shorter blessing is less time near the water.",
+   "ref": "talk_faith.CHOICES.lase_swim.opts.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Berkati lebih cepat. Berkat yang pendek bermakna kurang masa dekat air."
+  },
+  {
+   "en": "You could learn. Ama Dodo's boy swims like a fish. Ask him.",
+   "ref": "talk_faith.CHOICES.lase_swim.opts.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pendeta boleh belajar. Anak Ama Dodo berenang macam ikan. Tanyalah dia."
+  },
+  {
+   "en": "...Saohagölö. You don't know how long I've wanted somebody to stand there.",
+   "ref": "talk_faith.CHOICES.lase_swim.opts.0.2.0.1",
+   "who": "crying",
+   "mood": null,
+   "max": null,
+   "tr": "...Saohagölö. Kamu tak tahu betapa lama saya mahukan seseorang berdiri di situ."
+  },
+  {
+   "en": "Ina Debora has said that for sixteen years. Now the sea agrees with her.",
+   "ref": "talk_faith.CHOICES.lase_swim.opts.1.2.0.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": "Ina Debora sudah cakap begitu enam belas tahun. Sekarang laut pun setuju dengannya."
+  },
+  {
+   "en": "A child teaching a pastor to float?",
+   "ref": "talk_faith.CHOICES.lase_swim.opts.2.2.0.1",
+   "who": "nervous",
+   "mood": null,
+   "max": null,
+   "tr": "Budak mengajar pendeta terapung?"
+  },
+  {
+   "en": "...That's the best sermon I'll never preach. All right. Don't tell the congregation.",
+   "ref": "talk_faith.CHOICES.lase_swim.opts.2.2.1.1",
+   "who": "determined",
+   "mood": null,
+   "max": null,
+   "tr": "...Itulah khutbah terbaik yang takkan saya sampaikan. Baiklah. Jangan beritahu jemaah."
+  },
+  {
+   "en": "He never missed a Friday, your grandfather. Do you pray, child? An old man is asking. You don't have to answer him.",
+   "ref": "talk_faith.CHOICES.zalukhu_friday.line",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dia tak pernah tinggal Jumaat, Kakek kamu. Kamu bersolat, nak? Orang tua ini bertanya. Kamu tak perlu menjawab."
+  },
+  {
+   "en": "Could I sit at the back on Friday?",
+   "ref": "talk_faith.CHOICES.zalukhu_friday.opts.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Boleh saya duduk di belakang hari Jumaat?"
+  },
+  {
+   "en": "Only when the pump breaks.",
+   "ref": "talk_faith.CHOICES.zalukhu_friday.opts.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bila pam rosak saja.",
+   "also": [
+    "talk_faith.CHOICES.zalukhu_friday.opts.1.1"
+   ]
+  },
+  {
+   "en": "I stopped, in Jakarta.",
+   "ref": "talk_faith.CHOICES.zalukhu_friday.opts.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Saya berhenti, di Jakarta."
+  },
+  {
+   "en": "Could I sit at the back this Friday? Just to see.",
+   "ref": "talk_faith.CHOICES.zalukhu_friday.opts.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Boleh saya duduk di belakang Jumaat ini? Sekadar melihat."
+  },
+  {
+   "en": "I stopped, in Jakarta. I don't know if I'll start again.",
+   "ref": "talk_faith.CHOICES.zalukhu_friday.opts.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Saya berhenti, di Jakarta. Saya tak tahu sama ada akan mula semula."
+  },
+  {
+   "en": "The back is the best place to start. He started there too, at sixteen, smelling of diesel.",
+   "ref": "talk_faith.CHOICES.zalukhu_friday.opts.0.2.0.1",
+   "who": "happy",
+   "mood": null,
+   "max": null,
+   "tr": "Belakang itu tempat terbaik untuk bermula. Dia pun bermula di situ, umur enam belas, berbau diesel."
+  },
+  {
+   "en": "Ha! Then you are his grandchild. He prayed hardest over that pump.",
+   "ref": "talk_faith.CHOICES.zalukhu_friday.opts.1.2.0.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": "Ha! Memang kamu cucunya. Doanya paling khusyuk untuk pam itu."
+  },
+  {
+   "en": "Thank you for saying it plainly.",
+   "ref": "talk_faith.CHOICES.zalukhu_friday.opts.2.2.0.1",
+   "who": "thinking",
+   "mood": null,
+   "max": null,
+   "tr": "Terima kasih kerana berterus terang."
+  },
+  {
+   "en": "Allah is patient. So am I. Sit anyway. The bench doesn't ask questions.",
+   "ref": "talk_faith.CHOICES.zalukhu_friday.opts.2.2.1.1",
+   "who": "happy",
+   "mood": null,
+   "max": null,
+   "tr": "Allah Maha Sabar. Saya pun. Duduklah juga. Bangku tak bertanya soalan."
+  },
+  {
+   "en": "The young men want to block Pak Budi's surveyors at the turtle beach. Should I stop them? I'd rather feed a quarrel than face it.",
+   "ref": "talk_faith.CHOICES.zalukhu_surveyors.line",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Orang muda mahu menghalang juruukur Pak Budi di pantai penyu. Patutkah saya halang mereka? Saya lebih rela beri makan pertengkaran daripada menghadapinya."
+  },
+  {
+   "en": "Feed them first, like you say.",
+   "ref": "talk_faith.CHOICES.zalukhu_surveyors.opts.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Beri mereka makan dulu, macam Pak Imam selalu kata."
+  },
+  {
+   "en": "Send Ama Dodo. He'll out-argue them.",
+   "ref": "talk_faith.CHOICES.zalukhu_surveyors.opts.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hantar Ama Dodo. Dia boleh kalahkan mereka berhujah."
+  },
+  {
+   "en": "It's their beach. They need work too.",
+   "ref": "talk_faith.CHOICES.zalukhu_surveyors.opts.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pantai itu milik mereka. Mereka perlu kerja juga."
+  },
+  {
+   "en": "Feed them first, like you always say. Then talk.",
+   "ref": "talk_faith.CHOICES.zalukhu_surveyors.opts.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Beri mereka makan dulu, macam Pak Imam selalu kata. Kemudian berbincang."
+  },
+  {
+   "en": "Send Ama Dodo. He'll argue them all the way back to Jakarta.",
+   "ref": "talk_faith.CHOICES.zalukhu_surveyors.opts.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hantar Ama Dodo. Dia akan berhujah sampai mereka balik ke Jakarta."
+  },
+  {
+   "en": "The beach is theirs. But whatever happens, they'll need work after.",
+   "ref": "talk_faith.CHOICES.zalukhu_surveyors.opts.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pantai itu milik mereka. Tapi apa pun jadi, lepas ini mereka perlukan kerja."
+  },
+  {
+   "en": "Nobody shouts with a full plate. Yes. Bu Rahmah will need a bigger pot.",
+   "ref": "talk_faith.CHOICES.zalukhu_surveyors.opts.0.2.0.1",
+   "who": "happy",
+   "mood": null,
+   "max": null,
+   "tr": "Tiada siapa menjerit dengan pinggan penuh. Ya. Bu Rahmah perlukan periuk lebih besar."
+  },
+  {
+   "en": "He'd argue the surveyors into buying fish. Then argue about the price.",
+   "ref": "talk_faith.CHOICES.zalukhu_surveyors.opts.1.2.0.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": "Dia tentu berhujah sampai juruukur beli ikan. Kemudian bertengkar pasal harga."
+  },
+  {
+   "en": "...Work. An ice house. Your cold room, only bigger. Octopus that reaches Gawalo cold.",
+   "ref": "talk_faith.CHOICES.zalukhu_surveyors.opts.2.2.0.1",
+   "who": "thinking",
+   "mood": null,
+   "max": null,
+   "tr": "...Kerja. Rumah ais. Bilik sejuk kamu, cuma lebih besar. Sotong kurita yang sampai ke Gawalo masih sejuk."
+  },
+  {
+   "en": "You've given an old man a new worry. A better one. Thank you.",
+   "ref": "talk_faith.CHOICES.zalukhu_surveyors.opts.2.2.1.1",
+   "who": "determined",
+   "mood": null,
+   "max": null,
+   "tr": "Kamu beri orang tua ini kerisauan baru. Yang lebih baik. Terima kasih."
+  },
+  {
+   "en": "Some mornings I walk the old tide line, from before the big quake. My feet still know where the houses stood. Nobody knows.",
+   "ref": "talk_faith.CHOICES.zalukhu_tide.line",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ada pagi saya berjalan menyusur garisan air pasang lama, dari sebelum gempa besar. Kaki saya masih tahu di mana rumah-rumah dulu berdiri. Tiada siapa tahu."
+  },
+  {
+   "en": "Can I walk it with you?",
+   "ref": "talk_faith.CHOICES.zalukhu_tide.opts.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Boleh saya ikut berjalan?"
+  },
+  {
+   "en": "I'll keep the tea hot for after.",
+   "ref": "talk_faith.CHOICES.zalukhu_tide.opts.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Saya panaskan teh untuk selepas itu."
+  },
+  {
+   "en": "Does anyone else know?",
+   "ref": "talk_faith.CHOICES.zalukhu_tide.opts.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ada orang lain yang tahu?"
+  },
+  {
+   "en": "Can I walk it with you tomorrow? I won't talk.",
+   "ref": "talk_faith.CHOICES.zalukhu_tide.opts.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Boleh saya ikut berjalan esok? Saya takkan bercakap."
+  },
+  {
+   "en": "Then I'll keep the tea hot for when you get back.",
+   "ref": "talk_faith.CHOICES.zalukhu_tide.opts.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kalau begitu saya panaskan teh untuk bila Pak Imam balik."
+  },
+  {
+   "en": "Does anyone else know? You shouldn't carry that alone.",
+   "ref": "talk_faith.CHOICES.zalukhu_tide.opts.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ada orang lain yang tahu? Pak Imam tak patut pikul itu seorang diri."
+  },
+  {
+   "en": "...Yes. You won't need to talk. The walking is the talking.",
+   "ref": "talk_faith.CHOICES.zalukhu_tide.opts.0.2.0.1",
+   "who": "crying",
+   "mood": null,
+   "max": null,
+   "tr": "...Ya. Kamu tak perlu bercakap. Berjalan itulah bercakap."
+  },
+  {
+   "en": "Hot tea after a long walk. That's half of all wisdom. The other half is sitting down.",
+   "ref": "talk_faith.CHOICES.zalukhu_tide.opts.1.2.0.1",
+   "who": "happy",
+   "mood": null,
+   "max": null,
+   "tr": "Teh panas selepas berjalan jauh. Itu separuh daripada segala hikmah. Separuh lagi ialah duduk."
+  },
+  {
+   "en": "Bu Rahmah. And now you. That's the whole list.",
+   "ref": "talk_faith.CHOICES.zalukhu_tide.opts.2.2.0.1",
+   "who": "thinking",
+   "mood": null,
+   "max": null,
+   "tr": "Bu Rahmah. Dan sekarang kamu. Itulah seluruh senarainya."
+  },
+  {
+   "en": "Two is enough for a list. One is only a secret.",
+   "ref": "talk_faith.CHOICES.zalukhu_tide.opts.2.2.1.1",
+   "who": "happy",
+   "mood": null,
+   "max": null,
+   "tr": "Dua sudah cukup untuk sebuah senarai. Satu cuma rahsia."
+  },
+  {
+   "en": "Explain your PLC as if I were nine. I'll know if you're bluffing. I teach nine-year-olds. They bluff professionally.",
+   "ref": "talk_faith.CHOICES.ernita_plc.line",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Terangkan PLC awak macam saya budak sembilan tahun. Saya tahu kalau awak temberang. Saya ajar budak sembilan tahun. Mereka temberang secara profesional."
+  },
+  {
+   "en": "A box that remembers what he wanted.",
+   "ref": "talk_faith.CHOICES.ernita_plc.opts.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kotak yang ingat apa dia mahu."
+  },
+  {
+   "en": "A very obedient goat.",
+   "ref": "talk_faith.CHOICES.ernita_plc.opts.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kambing yang sangat patuh."
+  },
+  {
+   "en": "I'm learning. Kak Yuni explains it best.",
+   "ref": "talk_faith.CHOICES.ernita_plc.opts.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Saya masih belajar. Kak Yuni terangkan lebih baik."
+  },
+  {
+   "en": "It's a box that remembers what Grandpa wanted, and keeps on doing it.",
+   "ref": "talk_faith.CHOICES.ernita_plc.opts.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ia kotak yang ingat apa Kakek mahu, dan terus melakukannya."
+  },
+  {
+   "en": "It's a very obedient goat. Made of wires. That doesn't eat the fence.",
+   "ref": "talk_faith.CHOICES.ernita_plc.opts.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ia kambing yang sangat patuh. Diperbuat daripada wayar. Yang tak makan pagar."
+  },
+  {
+   "en": "Honestly? I'm still learning. Kak Yuni explains it far better.",
+   "ref": "talk_faith.CHOICES.ernita_plc.opts.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Terus terang? Saya masih belajar. Kak Yuni terangkan jauh lebih baik."
+  },
+  {
+   "en": "...Oh. That's not the lesson I expected.",
+   "ref": "talk_faith.CHOICES.ernita_plc.opts.0.2.0.1",
+   "who": "sad",
+   "mood": null,
+   "max": null,
+   "tr": "...Oh. Itu bukan pelajaran yang saya jangka."
+  },
+  {
+   "en": "It's a better one. I'm writing it on the board, word for word.",
+   "ref": "talk_faith.CHOICES.ernita_plc.opts.0.2.1.1",
+   "who": "happy",
+   "mood": null,
+   "max": null,
+   "tr": "Ini lebih baik. Saya tulis di papan, perkataan demi perkataan."
+  },
+  {
+   "en": "I'm writing that on the board. The goats will be offended. Good.",
+   "ref": "talk_faith.CHOICES.ernita_plc.opts.1.2.0.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": "Saya tulis itu di papan. Kambing akan tersinggung. Bagus."
+  },
+  {
+   "en": "An adult who admits it. Rare. I'll book Kak Yuni for Thursday, and you'll sit in the front row.",
+   "ref": "talk_faith.CHOICES.ernita_plc.opts.2.2.0.1",
+   "who": "proud",
+   "mood": null,
+   "max": null,
+   "tr": "Orang dewasa yang mengaku. Jarang. Saya tempah Kak Yuni untuk hari Khamis, dan awak duduk di barisan depan."
+  },
+  {
+   "en": "Mama phoned. Forty minutes, like every Sunday. She's found a nice family in Tanjung Faya with a nice son. They're counting wedding costs.",
+   "ref": "talk_faith.CHOICES.ernita_mama.line",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mama telefon. Empat puluh minit, macam setiap Ahad. Dia dah jumpa keluarga baik di Tanjung Faya dengan anak lelaki yang baik. Mereka sedang kira belanja kahwin."
+  },
+  {
+   "en": "What do you want?",
+   "ref": "talk_faith.CHOICES.ernita_mama.opts.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Awak mahu apa?"
+  },
+  {
+   "en": "Say you're married to SD Molaö.",
+   "ref": "talk_faith.CHOICES.ernita_mama.opts.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kata awak dah berkahwin dengan SD Molaö."
+  },
+  {
+   "en": "You've decided to stay. Tell her.",
+   "ref": "talk_faith.CHOICES.ernita_mama.opts.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Awak dah putuskan untuk tinggal. Beritahu dia."
+  },
+  {
+   "en": "And what do you want?",
+   "ref": "talk_faith.CHOICES.ernita_mama.opts.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dan awak sendiri mahu apa?"
+  },
+  {
+   "en": "Tell her you're already married. To SD Molaö. Twenty kids and a cat.",
+   "ref": "talk_faith.CHOICES.ernita_mama.opts.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Beritahu dia awak dah berkahwin. Dengan SD Molaö. Dua puluh budak dan seekor kucing."
+  },
+  {
+   "en": "You've already decided to stay. You just haven't told her.",
+   "ref": "talk_faith.CHOICES.ernita_mama.opts.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Awak dah pun putuskan untuk tinggal. Cuma belum beritahu dia."
+  },
+  {
+   "en": "Nobody has asked me that in eleven years.",
+   "ref": "talk_faith.CHOICES.ernita_mama.opts.0.2.0.1",
+   "who": "shocked",
+   "mood": null,
+   "max": null,
+   "tr": "Sebelas tahun tiada siapa tanya saya soalan itu."
+  },
+  {
+   "en": "Can I give you the answer next week? I need to go and look for it first.",
+   "ref": "talk_faith.CHOICES.ernita_mama.opts.0.2.1.1",
+   "who": "thinking",
+   "mood": null,
+   "max": null,
+   "tr": "Boleh saya beri jawapannya minggu depan? Saya perlu pergi mencarinya dulu."
+  },
+  {
+   "en": "And a goat at weekends. Mama would say: at least the goat has prospects.",
+   "ref": "talk_faith.CHOICES.ernita_mama.opts.1.2.0.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": "Dan seekor kambing pada hujung minggu. Mama tentu kata: sekurang-kurangnya kambing itu ada masa depan."
+  },
+  {
+   "en": "Böi! You don't get to see that. Nobody gets to see that.",
+   "ref": "talk_faith.CHOICES.ernita_mama.opts.2.2.0.1",
+   "who": "shocked",
+   "mood": null,
+   "max": null,
+   "tr": "Böi! Awak tak boleh nampak itu. Tiada siapa boleh nampak itu."
+  },
+  {
+   "en": "...Yes. Twice I've turned down a transfer home. She doesn't know. Now you do.",
+   "ref": "talk_faith.CHOICES.ernita_mama.opts.2.2.1.1",
+   "who": "sad",
+   "mood": null,
+   "max": null,
+   "tr": "...Ya. Dua kali saya tolak pertukaran balik ke kampung. Dia tak tahu. Sekarang awak tahu."
+  },
+  {
+   "en": "Who can tell me why a sensible woman stays eleven years in a one-year job? I asked the class. They said: the goats.",
+   "ref": "talk_faith.CHOICES.ernita_years.line",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Siapa boleh beritahu kenapa perempuan yang waras tinggal sebelas tahun dalam kerja setahun? Saya tanya kelas. Mereka kata: kambing."
+  },
+  {
+   "en": "For the children.",
+   "ref": "talk_faith.CHOICES.ernita_years.opts.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kerana budak-budak."
+  },
+  {
+   "en": "The class is right. The goats.",
+   "ref": "talk_faith.CHOICES.ernita_years.opts.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kelas itu betul. Kambing."
+  },
+  {
+   "en": "Maybe you're scared to go home.",
+   "ref": "talk_faith.CHOICES.ernita_years.opts.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mungkin awak takut balik kampung."
+  },
+  {
+   "en": "Because of the children. Ita, Rozi, Lina, all of them.",
+   "ref": "talk_faith.CHOICES.ernita_years.opts.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kerana budak-budak. Ita, Rozi, Lina, semuanya."
+  },
+  {
+   "en": "The class is right. It's the goats.",
+   "ref": "talk_faith.CHOICES.ernita_years.opts.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kelas itu betul. Sebab kambing."
+  },
+  {
+   "en": "Maybe you're scared to go home and find it moved on without you.",
+   "ref": "talk_faith.CHOICES.ernita_years.opts.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mungkin awak takut balik kampung dan dapati semuanya dah bergerak tanpa awak."
+  },
+  {
+   "en": "The textbook answer. It's even true, mostly.",
+   "ref": "talk_faith.CHOICES.ernita_years.opts.0.2.0.1",
+   "who": "happy",
+   "mood": null,
+   "max": null,
+   "tr": "Jawapan buku teks. Betul pula, kebanyakannya."
+  },
+  {
+   "en": "Böi! Don't encourage them. ...Though the brown one is very charming.",
+   "ref": "talk_faith.CHOICES.ernita_years.opts.1.2.0.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": "Böi! Jangan galakkan mereka. ...Walaupun yang coklat itu memang menawan."
+  },
+  {
+   "en": "...That's the wrong-reason fear. I have it every Sunday at four.",
+   "ref": "talk_faith.CHOICES.ernita_years.opts.2.2.0.1",
+   "who": "sad",
+   "mood": null,
+   "max": null,
+   "tr": "...Itulah takut yang bersebab salah. Saya rasa setiap Ahad pukul empat."
+  },
+  {
+   "en": "Then I'll find a right reason, and stay for that. Thank you. That hurt, usefully.",
+   "ref": "talk_faith.CHOICES.ernita_years.opts.2.2.1.1",
+   "who": "determined",
+   "mood": null,
+   "max": null,
+   "tr": "Kalau begitu saya cari sebab yang betul, dan tinggal kerananya. Terima kasih. Itu menyakitkan, dengan cara yang berguna."
+  },
+  {
+   "en": "Ama Faogöli! A fine Sunday. You only slept through the second hymn this week. Progress.",
+   "ref": "talk_faith.BANTER.lase_faogoli_hymn.lines.0.2",
+   "who": "lase",
+   "mood": "happy",
+   "max": null,
+   "tr": "Ama Faogöli! Ahad yang indah. Minggu ini Ama cuma tertidur masa himne kedua. Satu kemajuan."
+  },
+  {
+   "en": "I was listening with my eyes closed, young man. That's how the old ones listen.",
+   "ref": "talk_faith.BANTER.lase_faogoli_hymn.lines.1.2",
+   "who": "faogoli",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Saya mendengar dengan mata tertutup, orang muda. Begitulah orang tua mendengar."
+  },
+  {
+   "en": "You snored in the key of G.",
+   "ref": "talk_faith.BANTER.lase_faogoli_hymn.lines.2.2",
+   "who": "lase",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Ama berdengkur dalam kunci G."
+  },
+  {
+   "en": "Then I was singing along. The choir was in F.",
+   "ref": "talk_faith.BANTER.lase_faogoli_hymn.lines.3.2",
+   "who": "faogoli",
+   "mood": "proud",
+   "max": null,
+   "tr": "Kalau begitu saya ikut menyanyi. Koir dalam F."
+  },
+  {
+   "en": "...Ina Debora will want you for the basses.",
+   "ref": "talk_faith.BANTER.lase_faogoli_hymn.lines.4.2",
+   "who": "lase",
+   "mood": "laugh",
+   "max": null,
+   "tr": "...Ina Debora tentu mahu Ama untuk suara bes."
+  },
+  {
+   "en": "dr. Rina! I walked to the harbour this morning. Most of the way. Nearly to the water.",
+   "ref": "talk_faith.BANTER.lase_rina_walk.lines.0.2",
+   "who": "lase",
+   "mood": "nervous",
+   "max": null,
+   "tr": "dr. Rina! Saya berjalan ke pelabuhan pagi tadi. Hampir sepanjang jalan. Hampir sampai ke air."
+  },
+  {
+   "en": "Nearly to the water is the whole point of the walk, Pendeta. The harbour is the destination.",
+   "ref": "talk_faith.BANTER.lase_rina_walk.lines.1.2",
+   "who": "rina",
+   "mood": "determined",
+   "max": null,
+   "tr": "Sampai ke air itulah tujuan berjalan, Pendeta. Pelabuhan itu destinasinya."
+  },
+  {
+   "en": "Three things, doctor. One: it was windy. Two: the waves were looking at me. Three...",
+   "ref": "talk_faith.BANTER.lase_rina_walk.lines.2.2",
+   "who": "lase",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Tiga perkara, doktor. Satu: angin kuat. Dua: ombak memandang saya. Tiga..."
+  },
+  {
+   "en": "Three: you walk all the way tomorrow, or I tell Ina Debora about the fried bananas.",
+   "ref": "talk_faith.BANTER.lase_rina_walk.lines.3.2",
+   "who": "rina",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Tiga: esok Pendeta berjalan sampai habis, atau saya beritahu Ina Debora tentang pisang goreng."
+  },
+  {
+   "en": "That isn't medicine, that's blackmail.",
+   "ref": "talk_faith.BANTER.lase_rina_walk.lines.4.2",
+   "who": "lase",
+   "mood": "shocked",
+   "max": null,
+   "tr": "Itu bukan ubat, itu ugutan."
+  },
+  {
+   "en": "In a clinic this small, it's both.",
+   "ref": "talk_faith.BANTER.lase_rina_walk.lines.5.2",
+   "who": "rina",
+   "mood": "happy",
+   "max": null,
+   "tr": "Di klinik sekecil ini, ia kedua-duanya."
+  },
+  {
+   "en": "Ama Dodo. I hear you threw back a fish yesterday because it 'looked sad'.",
+   "ref": "talk_faith.BANTER.zalukhu_dodo_fish.lines.0.2",
+   "who": "zalukhu",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Ama Dodo. Saya dengar kamu lepaskan seekor ikan semalam kerana ia 'nampak sedih'."
+  },
+  {
+   "en": "It had a face like my brother-in-law. I couldn't do it.",
+   "ref": "talk_faith.BANTER.zalukhu_dodo_fish.lines.1.2",
+   "who": "dodo",
+   "mood": "determined",
+   "max": null,
+   "tr": "Mukanya macam abang ipar saya. Saya tak sampai hati."
+  },
+  {
+   "en": "A grown fisherman, undone by a face. Astaghfirullah.",
+   "ref": "talk_faith.BANTER.zalukhu_dodo_fish.lines.2.2",
+   "who": "zalukhu",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Nelayan dewasa, tewas kerana sebuah muka. Astaghfirullah."
+  },
+  {
+   "en": "It'll grow up and come back bigger. That's not feelings, that's investment.",
+   "ref": "talk_faith.BANTER.zalukhu_dodo_fish.lines.3.2",
+   "who": "dodo",
+   "mood": "proud",
+   "max": null,
+   "tr": "Ia akan membesar dan datang balik lebih besar. Itu bukan perasaan, itu pelaburan."
+  },
+  {
+   "en": "Alidar said exactly that, about every fish he ever lost.",
+   "ref": "talk_faith.BANTER.zalukhu_dodo_fish.lines.4.2",
+   "who": "zalukhu",
+   "mood": "happy",
+   "max": null,
+   "tr": "Alidar cakap tepat begitu, tentang setiap ikan yang pernah terlepas."
+  },
+  {
+   "en": "And who do you think I learned it from?",
+   "ref": "talk_faith.BANTER.zalukhu_dodo_fish.lines.5.2",
+   "who": "dodo",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Dan daripada siapa agaknya saya belajar?"
+  },
+  {
+   "en": "Thursday again, Pendeta. Will you sit facing the light this time, or shall I?",
+   "ref": "talk_faith.BANTER.zalukhu_lase_catur.lines.0.2",
+   "who": "zalukhu",
+   "mood": "happy",
+   "max": null,
+   "tr": "Khamis lagi, Pendeta. Kali ini Pendeta duduk menghadap lampu, atau saya?"
+  },
+  {
+   "en": "I have a new opening. I've prayed about it.",
+   "ref": "talk_faith.BANTER.zalukhu_lase_catur.lines.1.2",
+   "who": "lase",
+   "mood": "determined",
+   "max": null,
+   "tr": "Saya ada pembukaan baru. Saya sudah doakan."
+  },
+  {
+   "en": "So have I. A short prayer: please let him use the new opening.",
+   "ref": "talk_faith.BANTER.zalukhu_lase_catur.lines.2.2",
+   "who": "zalukhu",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Saya pun. Doa pendek: tolonglah biar dia guna pembukaan baru itu."
+  },
+  {
+   "en": "...You knew?",
+   "ref": "talk_faith.BANTER.zalukhu_lase_catur.lines.3.2",
+   "who": "lase",
+   "mood": "shocked",
+   "max": null,
+   "tr": "...Pak Imam tahu?"
+  },
+  {
+   "en": "Sixteen years of Thursdays. I knew before you sat down. Molombase. You pour, I'll set the board.",
+   "ref": "talk_faith.BANTER.zalukhu_lase_catur.lines.4.2",
+   "who": "zalukhu",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Enam belas tahun hari Khamis. Saya tahu sebelum Pendeta duduk. Molombase. Pendeta tuang, saya susun papan."
+  },
+  {
+   "en": "Pak Halawa, you held the bus outside the mosque again after Jumat. Twenty minutes.",
+   "ref": "talk_faith.BANTER.zalukhu_halawa_bus.lines.0.2",
+   "who": "zalukhu",
+   "mood": "happy",
+   "max": null,
+   "tr": "Pak Halawa, kamu tahan bas depan masjid lagi selepas Jumat. Dua puluh minit."
+  },
+  {
+   "en": "The timetable says 'departs after Jumat'. Jumat lasts as long as it lasts.",
+   "ref": "talk_faith.BANTER.zalukhu_halawa_bus.lines.1.2",
+   "who": "halawa",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Jadual kata 'bertolak selepas Jumat'. Jumat habis bila ia habis."
+  },
+  {
+   "en": "The timetable says no such thing. I've read it.",
+   "ref": "talk_faith.BANTER.zalukhu_halawa_bus.lines.2.2",
+   "who": "zalukhu",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Jadual tak kata begitu pun. Saya sudah baca."
+  },
+  {
+   "en": "It does in my copy. I wrote it in. In pencil, thirty years ago.",
+   "ref": "talk_faith.BANTER.zalukhu_halawa_bus.lines.3.2",
+   "who": "halawa",
+   "mood": "proud",
+   "max": null,
+   "tr": "Dalam salinan saya ada. Saya tulis sendiri. Dengan pensel, tiga puluh tahun lalu."
+  },
+  {
+   "en": "Ina Natal phoned me to ask where you were. I said: stuck in the Lord's traffic.",
+   "ref": "talk_faith.BANTER.zalukhu_halawa_bus.lines.4.2",
+   "who": "zalukhu",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Ina Natal telefon saya tanya kamu di mana. Saya kata: tersangkut dalam kesesakan Tuhan."
+  },
+  {
+   "en": "...And did she believe you?",
+   "ref": "talk_faith.BANTER.zalukhu_halawa_bus.lines.5.2",
+   "who": "halawa",
+   "mood": "nervous",
+   "max": null,
+   "tr": "...Dan dia percaya?"
+  },
+  {
+   "en": "Ama Faogöli, in the south we leap from our stones into the sea. Here you carry them up and set them down. Gently.",
+   "ref": "talk_faith.BANTER.ernita_faogoli_leap.lines.0.2",
+   "who": "ernita",
+   "mood": "proud",
+   "max": null,
+   "tr": "Ama Faogöli, di selatan kami terjun dari batu kami ke laut. Di sini batu dipikul naik dan diletakkan. Perlahan-lahan."
+  },
+  {
+   "en": "In the north we keep our promises dry, Bu Guru.",
+   "ref": "talk_faith.BANTER.ernita_faogoli_leap.lines.1.2",
+   "who": "faogoli",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Di utara kami simpan janji kami supaya kering, Bu Guru."
+  },
+  {
+   "en": "In the south our promises can swim.",
+   "ref": "talk_faith.BANTER.ernita_faogoli_leap.lines.2.2",
+   "who": "ernita",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Di selatan janji kami pandai berenang."
+  },
+  {
+   "en": "And yet eleven years here, and I haven't seen you leap from anything.",
+   "ref": "talk_faith.BANTER.ernita_faogoli_leap.lines.3.2",
+   "who": "faogoli",
+   "mood": "happy",
+   "max": null,
+   "tr": "Namun sebelas tahun di sini, saya belum pernah lihat kamu terjun dari apa-apa."
+  },
+  {
+   "en": "...That's a different conversation, and you know it.",
+   "ref": "talk_faith.BANTER.ernita_faogoli_leap.lines.4.2",
+   "who": "ernita",
+   "mood": "nervous",
+   "max": null,
+   "tr": "...Itu perbualan lain, dan Ama tahu."
+  },
+  {
+   "en": "I'm the Sotali. Every conversation is the same conversation, in the end.",
+   "ref": "talk_faith.BANTER.ernita_faogoli_leap.lines.5.2",
+   "who": "faogoli",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Saya Sotali. Setiap perbualan ialah perbualan yang sama, akhirnya."
+  },
+  {
+   "en": "Pak Halawa, good morning. Is Natal home for Christmas this year? I only ask for the school roll. For the bus.",
+   "ref": "talk_faith.BANTER.ernita_halawa_natal.lines.0.2",
+   "who": "ernita",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Pak Halawa, selamat pagi. Natal balik untuk Krismas tahun ini? Saya tanya untuk senarai murid saja. Untuk bas."
+  },
+  {
+   "en": "The school roll. For the bus. Of course, Bu Guru.",
+   "ref": "talk_faith.BANTER.ernita_halawa_natal.lines.1.2",
+   "who": "halawa",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Senarai murid. Untuk bas. Tentu sekali, Bu Guru."
+  },
+  {
+   "en": "Teachers need accurate information. That's all this is.",
+   "ref": "talk_faith.BANTER.ernita_halawa_natal.lines.2.2",
+   "who": "ernita",
+   "mood": "determined",
+   "max": null,
+   "tr": "Guru perlukan maklumat yang tepat. Itu saja."
+  },
+  {
+   "en": "He asked if the teacher from the south still corrects my timetable in red pen.",
+   "ref": "talk_faith.BANTER.ernita_halawa_natal.lines.3.2",
+   "who": "halawa",
+   "mood": "proud",
+   "max": null,
+   "tr": "Dia tanya sama ada cikgu dari selatan itu masih betulkan jadual saya dengan pen merah."
+  },
+  {
+   "en": "...He remembers the red pen?",
+   "ref": "talk_faith.BANTER.ernita_halawa_natal.lines.4.2",
+   "who": "ernita",
+   "mood": "shocked",
+   "max": null,
+   "tr": "...Dia ingat pen merah itu?"
+  },
+  {
+   "en": "Next stop: Bu Guru's face. Also very red.",
+   "ref": "talk_faith.BANTER.ernita_halawa_natal.lines.5.2",
+   "who": "halawa",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Perhentian seterusnya: muka Bu Guru. Merah juga."
+  },
+  {
+   "en": "Kak Yuni! Good news. I fixed the leak over the third pew myself.",
+   "ref": "talk_faith.BANTER.lase_yuni_roof.lines.0.2",
+   "who": "lase",
+   "mood": "happy",
+   "max": null,
+   "tr": "Kak Yuni! Berita baik. Saya baiki sendiri bocor atas bangku ketiga."
+  },
+  {
+   "en": "Okay, so— I fixed that leak on Monday, Pendeta.",
+   "ref": "talk_faith.BANTER.lase_yuni_roof.lines.1.2",
+   "who": "yuni",
+   "mood": "shocked",
+   "max": null,
+   "tr": "Okey, jadi— saya dah baiki bocor itu hari Isnin, Pendeta."
+  },
+  {
+   "en": "Then whose leak did I fix?",
+   "ref": "talk_faith.BANTER.lase_yuni_roof.lines.2.2",
+   "who": "lase",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Habis, bocor siapa yang saya baiki?"
+  },
+  {
+   "en": "A new one. You made it, with the nail. Now it leaks twice.",
+   "ref": "talk_faith.BANTER.lase_yuni_roof.lines.3.2",
+   "who": "yuni",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Bocor baru. Pendeta yang buat, dengan paku itu. Sekarang ia bocor dua kali."
+  },
+  {
+   "en": "Three things, then. One: thank you. Two: sorry. Three: please don't tell Ina Debora.",
+   "ref": "talk_faith.BANTER.lase_yuni_roof.lines.4.2",
+   "who": "lase",
+   "mood": "proud",
+   "max": null,
+   "tr": "Tiga perkara, kalau begitu. Satu: terima kasih. Dua: maaf. Tiga: tolong jangan beritahu Ina Debora."
+  },
+  {
+   "en": "Copy. I'll bring the ladder after the sermon. A short sermon.",
+   "ref": "talk_faith.BANTER.lase_yuni_roof.lines.5.2",
+   "who": "yuni",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Diterima. Saya bawa tangga lepas khutbah. Khutbah yang pendek."
+  },
+  {
+   "en": "Pak Zebua. Wednesday's homework. Three words, written out.",
+   "ref": "talk_faith.BANTER.ernita_zebua_homework.lines.0.2",
+   "who": "ernita",
+   "mood": "determined",
+   "max": null,
+   "tr": "Pak Zebua. Kerja rumah hari Rabu. Tiga perkataan, ditulis penuh."
+  },
+  {
+   "en": "Hm. The pig ate it.",
+   "ref": "talk_faith.BANTER.ernita_zebua_homework.lines.1.2",
+   "who": "zebua",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Hm. Babi makan."
+  },
+  {
+   "en": "Böi! I teach nine-year-olds, Pak. Your pig has eaten better homework than that excuse.",
+   "ref": "talk_faith.BANTER.ernita_zebua_homework.lines.2.2",
+   "who": "ernita",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Böi! Saya ajar budak sembilan tahun, Pak. Babi Bapak dah makan kerja rumah yang lebih baik daripada alasan itu."
+  },
+  {
+   "en": "...Hm. I can spell them. S-A-P-I. K-A-N-D-A-N-G. I-T-A.",
+   "ref": "talk_faith.BANTER.ernita_zebua_homework.lines.3.2",
+   "who": "zebua",
+   "mood": "thinking",
+   "max": null,
+   "tr": "...Hm. Saya boleh eja. S-A-P-I. K-A-N-D-A-N-G. I-T-A."
+  },
+  {
+   "en": "Three for three, and the last one is the best word in the book. Gold star, Pak.",
+   "ref": "talk_faith.BANTER.ernita_zebua_homework.lines.4.2",
+   "who": "ernita",
+   "mood": "happy",
+   "max": null,
+   "tr": "Tiga daripada tiga, dan yang terakhir perkataan terbaik dalam buku. Bintang emas, Pak."
+  }
+ ]
+}

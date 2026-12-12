@@ -1,4 +1,5 @@
 """The market crowd's words: Pak Zebua (and Ita), Koh Hendra and Ina Mawar. Shape as in dialogue.py."""
+from .i18n import localize
 
 POOLS = {
     # ------------------------------------------------------------------ Pak Zebua: laconic rancher, "Hm.", "Ask Ita."
@@ -272,6 +273,7 @@ POOLS = {
         "act": "You serve the lunchtime rush at Ina Mawar's stall while she haggles in three directions at once. 'Not bad! Tomorrow I teach you the face.'",
     },
 }
+POOLS = localize("talk_market.POOLS", POOLS)
 
 KIDS = {
     "ita": {
@@ -296,6 +298,7 @@ KIDS = {
         ),
     },
 }
+KIDS = localize("talk_market.KIDS", KIDS)
 
 DISLIKES = {"zebua": "milk", "hendra": "oyster", "mawar": "straw"}
 
@@ -427,6 +430,7 @@ CHOICES = {
         ),
     },
 }
+CHOICES = localize("talk_market.CHOICES", CHOICES)
 
 BANTER = {
     # ------------------------------------------------------------------ Zebua first
@@ -507,3 +511,4 @@ BANTER = {
                   ("mawar", "proud", "Don't explain it, Pendeta. Pay for it. Five coins, and I'll pray for your tenors.")),
     },
 }
+BANTER = localize("talk_market.BANTER", BANTER)

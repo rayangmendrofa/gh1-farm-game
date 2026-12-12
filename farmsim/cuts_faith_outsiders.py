@@ -4,6 +4,7 @@ retelling a step: a bass line nobody sings, a minute left over, a knot in the co
 a house on Talewu beach, a planting day in Klaten, a drain in the rain. dr. Rina's 7-heart cut comes in two versions:
 the second one plays if you told her she wants to knock on that door (rina_door).
 """
+from .i18n import localize
 
 # ---------------------------------------------------------------- dr. Rina at 7 hearts: the shared beginning and end
 _RINA_OPEN = (
@@ -379,3 +380,4 @@ CUTS = {
         ),
     },
 }
+CUTS = localize("cuts_faith_outsiders.CUTS", CUTS)

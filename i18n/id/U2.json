@@ -1,0 +1,5903 @@
+{
+ "_meta": {
+  "chunk": "U2",
+  "lang": "id",
+  "source_rev": "1c03b37"
+ },
+ "entries": [
+  {
+   "en": "Oh, the new farmer with the computer greenhouse! I'm Sari, I grow rice past the road.",
+   "ref": "site/app.js:3145",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Oh, petani baru dengan rumah kaca komputer itu! Aku Sari, sawahku di seberang jalan."
+  },
+  {
+   "en": "Good morning! Your kangkung looks greener than mine this week.",
+   "ref": "site/app.js:3145",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Selamat pagi! Kangkungmu kelihatan lebih hijau dari punyaku minggu ini."
+  },
+  {
+   "en": "There you are, my friend! I came for coffee and brought advice.",
+   "ref": "site/app.js:3146",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nah, ini dia temanku! Aku datang minta kopi, sekalian bawa nasihat."
+  },
+  {
+   "en": "Water early, before the sun gets proud. Plants drink better in the cool.",
+   "ref": "site/app.js:3147",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Siram pagi-pagi, sebelum matahari jadi sombong. Tanaman lebih enak minum selagi sejuk."
+  },
+  {
+   "en": "When the wet season comes, keep the drains clear or the beds go sour.",
+   "ref": "site/app.js:3147",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kalau musim hujan datang, jaga saluran tetap bersih, atau bedengan jadi asam."
+  },
+  {
+   "en": "My grandmother read the rain from the ants. You have a PLC. Both work, mostly.",
+   "ref": "site/app.js:3148",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nenekku membaca hujan dari semut. Kamu punya PLC. Dua-duanya jalan, biasanya."
+  },
+  {
+   "en": "Pests love tired plants. Keep them fed and they fight back.",
+   "ref": "site/app.js:3148",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hama suka tanaman yang lelah. Beri makan yang cukup, mereka bisa melawan."
+  },
+  {
+   "en": "Could you help me? I need {what} by day {day}. I'll pay you fairly.",
+   "ref": "site/app.js:3149",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bisa bantu aku? Aku butuh {what} sebelum hari ke-{day}. Kubayar dengan pantas."
+  },
+  {
+   "en": "You saved my week! Come by the paddies for rice any time.",
+   "ref": "site/app.js:3149",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kamu menyelamatkan mingguku! Mampir ke sawah kapan saja, ambil beras."
+  },
+  {
+   "en": "Pak Darto, from the grove up the hill. Mind the bees, they're friendlier than they look.",
+   "ref": "site/app.js:3150",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pak Darto, dari kebun di atas bukit. Awas lebahnya, mereka lebih ramah dari tampangnya."
+  },
+  {
+   "en": "Ah, good. Your flowers kept my bees busy all morning.",
+   "ref": "site/app.js:3150",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ah, bagus. Bungamu bikin lebahku sibuk sepanjang pagi."
+  },
+  {
+   "en": "My favourite neighbour! The bees say hello too.",
+   "ref": "site/app.js:3151",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tetangga kesayanganku! Lebah-lebah juga titip salam."
+  },
+  {
+   "en": "Bees work harder when something flowers in every season.",
+   "ref": "site/app.js:3152",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lebah bekerja lebih giat kalau ada yang berbunga di setiap musim."
+  },
+  {
+   "en": "A strong colony sets more fruit. Your tomatoes will thank them.",
+   "ref": "site/app.js:3152",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Koloni yang kuat bikin buah lebih banyak. Tomatmu bakal berterima kasih pada mereka."
+  },
+  {
+   "en": "Mangoes like a dry spell before they flower. Patience pays.",
+   "ref": "site/app.js:3153",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mangga suka kering dulu sebelum berbunga. Sabar itu ada hasilnya."
+  },
+  {
+   "en": "Never open a hive in a storm. Or a fuse box, Yuni says.",
+   "ref": "site/app.js:3153",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Jangan pernah buka sarang lebah waktu badai. Atau kotak sekering, kata Yuni."
+  },
+  {
+   "en": "My customers want more than I have. Could you find {what} for me by day {day}?",
+   "ref": "site/app.js:3154",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pelangganku mau lebih dari yang kupunya. Bisa carikan {what} sebelum hari ke-{day}, nak?"
+  },
+  {
+   "en": "Wonderful! The bees and I are in your debt.",
+   "ref": "site/app.js:3154",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Luar biasa! Aku dan lebah-lebah berutang budi padamu."
+  },
+  {
+   "en": "Yuni, electrician. I heard your greenhouse runs on a real PLC. Can I peek in the cabinet?",
+   "ref": "site/app.js:3155",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Yuni, tukang listrik. Katanya rumah kacamu jalan pakai PLC sungguhan. Boleh aku intip panelnya?"
+  },
+  {
+   "en": "Hi again! Any trips on that pump today?",
+   "ref": "site/app.js:3155",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hai lagi! Ada trip di pompa itu hari ini?"
+  },
+  {
+   "en": "My favourite control panel and my favourite farmer, in one place.",
+   "ref": "site/app.js:3156",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Panel kontrol favoritku dan petani favoritku, di satu tempat."
+  },
+  {
+   "en": "If a motor trips, measure all three phases. One loose terminal cooks the rest.",
+   "ref": "site/app.js:3157",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kalau motor trip, ukur ketiga fasanya. Satu terminal kendur bisa memanggang yang lain."
+  },
+  {
+   "en": "Calibrate against a reference, never against a guess.",
+   "ref": "site/app.js:3157",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kalibrasi pakai acuan, jangan pakai tebakan."
+  },
+  {
+   "en": "Interlocks are there to say no. Listen to them before you blame them.",
+   "ref": "site/app.js:3158",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Interlock itu ada untuk bilang tidak. Dengarkan dulu sebelum menyalahkannya."
+  },
+  {
+   "en": "A clean cabinet is a happy cabinet. Dust and damp are the real enemies.",
+   "ref": "site/app.js:3158",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Panel bersih, panel bahagia. Debu dan lembap itu musuh sebenarnya."
+  },
+  {
+   "en": "Quick favour? A client of mine wants {what} by day {day}. I'll pass on what they pay.",
+   "ref": "site/app.js:3159",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Minta tolong sebentar? Klienku mau {what} sebelum hari ke-{day}. Bayarannya kuteruskan ke kamu."
+  },
+  {
+   "en": "Perfect, they'll be thrilled. You're a lifesaver!",
+   "ref": "site/app.js:3159",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sip, mereka pasti senang. Kamu penyelamatku!"
+  },
+  {
+   "en": "You hold the ladder while Yuni rewires the street lamp. \"Phase, neutral, earth. Done. Thanks, partner!\"",
+   "ref": "site/app.js:3160",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kamu memegangi tangga sementara Yuni memasang ulang kabel lampu jalan. \"Fasa, netral, ground. Beres. Makasih, partner!\""
+  },
+  {
+   "en": "Ya'ahowu! Welcome to Molaö, young farmer. I am Faogöli, the Sotali here. Sit, drink the water first.",
+   "ref": "site/app.js:3161",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ya'ahowu! Selamat datang di Molaö, petani muda. Aku Faogöli, Sotali di sini. Duduklah, minum air dulu."
+  },
+  {
+   "en": "Ya'ahowu! You walk the road more often now. Good. A village is its people.",
+   "ref": "site/app.js:3161",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ya'ahowu! Sekarang kamu lebih sering menapaki jalan ini. Baik. Desa adalah warganya."
+  },
+  {
+   "en": "Ya'ahowu, child of the village. You are one of us now.",
+   "ref": "site/app.js:3162",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ya'ahowu, anak desa. Kini kamu salah satu dari kami."
+  },
+  {
+   "en": "Every one of us carried a stone up the Löwatö and said a promise out loud. Your stone is that greenhouse.",
+   "ref": "site/app.js:3163",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Setiap kami pernah memikul sebuah batu ke atas Löwatö dan mengucapkan janji dengan lantang. Batumu adalah rumah kaca itu."
+  },
+  {
+   "en": "The old houses stand on posts and braces, so when the earth shakes the house dances. Build like that.",
+   "ref": "site/app.js:3163",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Rumah-rumah tua berdiri di atas tiang dan penopang, jadi saat bumi berguncang, rumah itu menari. Membangunlah seperti itu."
+  },
+  {
+   "en": "The stones in the square remember every feast. Each was raised by someone who gave more than he took.",
+   "ref": "site/app.js:3164",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Batu-batu di alun-alun mengingat setiap pesta. Masing-masing didirikan oleh orang yang memberi lebih banyak daripada yang ia ambil."
+  },
+  {
+   "en": "Listen to the sea in the morning. If it is loud, the rain is two days away.",
+   "ref": "site/app.js:3164",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dengarkan laut di pagi hari. Bila suaranya keras, hujan tinggal dua hari lagi."
+  },
+  {
+   "en": "The feast needs {what} by day {day}. Can the new farmer help the village?",
+   "ref": "site/app.js:3165",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pesta membutuhkan {what} sebelum hari ke-{day}. Dapatkah petani baru membantu desa?"
+  },
+  {
+   "en": "The village will remember this. Ya'ahowu!",
+   "ref": "site/app.js:3165",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Desa akan mengingat ini. Ya'ahowu!"
+  },
+  {
+   "en": "Ama Faogöli tells the story of Sowaya and the first stone of the Löwatö, and why nobody stands on the top one. It takes all afternoon. It is worth it.",
+   "ref": "site/app.js:3166",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ama Faogöli menceritakan kisah Sowaya dan batu pertama Löwatö, dan mengapa tak seorang pun berdiri di batu paling atas. Butuh sepanjang sore. Sepadan."
+  },
+  {
+   "en": "Ya'ahowu! Come, come, sit on the porch. Ina is making ginger tea. The grandchildren are here from Gawalo!",
+   "ref": "site/app.js:3167",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ya'ahowu! Ayo, ayo, duduk di teras. Ina sedang bikin teh jahe. Cucu-cucu datang dari Gawalo!"
+  },
+  {
+   "en": "Ah, our farmer friend! Rozi won't stop asking about your tractor. We told him you don't have one.",
+   "ref": "site/app.js:3167",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ah, teman petani kita! Rozi terus menanyakan traktormu. Sudah kami bilang kamu tidak punya."
+  },
+  {
+   "en": "Our favourite visitor! Ina saved you the biggest piece of cake.",
+   "ref": "site/app.js:3168",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tamu kesayangan kami! Ina menyisihkan potongan kue paling besar untukmu."
+  },
+  {
+   "en": "Rozi wants to be a pilot. Lina wants to be a farmer like you. We said both are fine, as long as they visit.",
+   "ref": "site/app.js:3169",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Rozi mau jadi pilot. Lina mau jadi petani seperti kamu. Kami bilang dua-duanya boleh, asal sering pulang."
+  },
+  {
+   "en": "In my day we read the river: brown water, rain up the hill. Still true.",
+   "ref": "site/app.js:3169",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dulu kami membaca sungai: air cokelat, berarti hujan di hulu. Sampai sekarang masih benar."
+  },
+  {
+   "en": "Ina says compost is love you can dig. Forty years married, she's never been wrong.",
+   "ref": "site/app.js:3170",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kata Ina, kompos itu cinta yang bisa digali. Empat puluh tahun menikah, dia belum pernah salah."
+  },
+  {
+   "en": "The kite string is mine from 1978. The kite is new. Well, newer.",
+   "ref": "site/app.js:3170",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Benang layangan ini punyaku dari tahun 1978. Layangannya baru. Yah, lebih baru."
+  },
+  {
+   "en": "Ina wants to cook for the grandchildren: could you bring {what} by day {day}?",
+   "ref": "site/app.js:3171",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ina mau masak untuk cucu-cucu: bisa bawakan {what} sebelum hari ke-{day}?"
+  },
+  {
+   "en": "Bless you! Rozi, Lina, say thank you to the farmer!",
+   "ref": "site/app.js:3171",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tuhan memberkatimu! Rozi, Lina, bilang terima kasih sama petani!"
+  },
+  {
+   "en": "Rozi holds the string, Lina runs, and the kite climbs on the sea breeze until it's a red dot over the river. Ina claps from the porch.",
+   "ref": "site/app.js:3172",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Rozi memegang benang, Lina berlari, dan layangan naik dibawa angin laut sampai jadi titik merah di atas sungai. Ina bertepuk tangan dari teras."
+  },
+  {
+   "en": "Ya'ahowu! Ama Dodo, from the harbour. My boy here is Dodo. Yes, named after me. I'm Dodo's father, so I'm Ama Dodo.",
+   "ref": "site/app.js:3173",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ya'ahowu! Ama Dodo, dari pelabuhan. Anakku ini Dodo. Ya, namanya dari namaku. Aku bapaknya Dodo, jadi aku Ama Dodo."
+  },
+  {
+   "en": "Ah, the farmer! The fish are biting today. Well, they were. Then Dodo sang.",
+   "ref": "site/app.js:3173",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ah, si petani! Ikan lagi rajin makan umpan hari ini. Tadinya. Lalu Dodo bernyanyi."
+  },
+  {
+   "en": "My friend! Sit on the jetty, the evening is the best part.",
+   "ref": "site/app.js:3174",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Temanku! Duduk di dermaga, sore itu bagian terbaiknya."
+  },
+  {
+   "en": "Talewu bay is calm, but past the point it's the open ocean. Respect it.",
+   "ref": "site/app.js:3175",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Teluk Talewu tenang, tapi lewat tanjung itu sudah samudra lepas. Hormati dia."
+  },
+  {
+   "en": "Little Dodo can tie six knots already. Captain one day, he says. I believe him.",
+   "ref": "site/app.js:3175",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dodo Kecil sudah bisa mengikat enam simpul. Katanya, suatu hari jadi kapten. Aku percaya."
+  },
+  {
+   "en": "Fish keep best with ice and shade. Like farmers.",
+   "ref": "site/app.js:3176",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ikan paling awet kalau diberi es dan teduh. Sama seperti petani."
+  },
+  {
+   "en": "When the swell comes from the south-west, stay home and mend the nets.",
+   "ref": "site/app.js:3176",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kalau ombak datang dari barat daya, diam di rumah dan tambal jaring."
+  },
+  {
+   "en": "A boat from the city wants {what} by day {day}. Can you help a fisherman out?",
+   "ref": "site/app.js:3177",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ada kapal dari kota mau {what} sebelum hari ke-{day}. Bisa bantu nelayan ini, nak?"
+  },
+  {
+   "en": "Thank you! There's always a fish for you at my stall.",
+   "ref": "site/app.js:3177",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Terima kasih! Selalu ada ikan buatmu di lapakku."
+  },
+  {
+   "en": "You sit on the jetty with Ama Dodo and little Dodo. Two catfish later, Dodo declares himself captain of the jetty.",
+   "ref": "site/app.js:3178",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kamu duduk di dermaga bersama Ama Dodo dan Dodo Kecil. Dua ekor lele kemudian, Dodo menobatkan dirinya kapten dermaga."
+  },
+  {
+   "en": "Ya'ahowu! Pak Zebua. Cows, pigs, hens, and Ita, who runs all of them really.",
+   "ref": "site/app.js:3179",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ya'ahowu! Pak Zebua. Sapi, babi, ayam, dan Ita, yang sebenarnya mengatur semuanya."
+  },
+  {
+   "en": "Back again! Ita says your hens look healthier than ours. She's competitive.",
+   "ref": "site/app.js:3179",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Datang lagi! Kata Ita ayammu kelihatan lebih sehat dari punya kami. Dia suka bersaing."
+  },
+  {
+   "en": "Our friend from up the road! The pigs know your footsteps now.",
+   "ref": "site/app.js:3180",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Teman kami dari ujung jalan! Babi-babi sudah hafal langkahmu."
+  },
+  {
+   "en": "A pig is a savings account with ears. The bank in Gawalo has no ears.",
+   "ref": "site/app.js:3181",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Babi itu tabungan bertelinga. Bank di Gawalo tidak punya telinga."
+  },
+  {
+   "en": "Cows like a routine: same time, same place, same song. Ita sings to them.",
+   "ref": "site/app.js:3181",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sapi suka rutinitas: jam sama, tempat sama, lagu sama. Ita menyanyi untuk mereka."
+  },
+  {
+   "en": "Clean water every day. Sick animals cost more than clean buckets.",
+   "ref": "site/app.js:3182",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Air bersih tiap hari. Hewan sakit lebih mahal daripada ember bersih."
+  },
+  {
+   "en": "Hay in the dry season, fresh grass in the wet. Don't let them get fat and lazy. Like me.",
+   "ref": "site/app.js:3182",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Jerami waktu kemarau, rumput segar waktu musim hujan. Jangan biarkan mereka gemuk dan malas. Seperti saya."
+  },
+  {
+   "en": "We're short for the market: could you bring {what} by day {day}?",
+   "ref": "site/app.js:3183",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Stok kami kurang untuk pasar: bisa bawakan {what} sebelum hari ke-{day}?"
+  },
+  {
+   "en": "Ita says you're officially part of the ranch now.",
+   "ref": "site/app.js:3183",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kata Ita, kamu resmi jadi bagian peternakan sekarang."
+  },
+  {
+   "en": "Ita shows you how to milk without getting kicked. You only get kicked once. Two litres of fresh milk go in your basket.",
+   "ref": "site/app.js:3184",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ita mengajarimu memerah susu tanpa ditendang. Kamu cuma ditendang sekali. Dua liter susu segar masuk keranjangmu."
+  },
+  {
+   "en": "Welcome, welcome! Koh Hendra, from the city. Anything you want, I can get. For a price, of course.",
+   "ref": "site/app.js:3185",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Selamat datang, selamat datang! Koh Hendra, dari kota. Mau apa saja, Bos, bisa saya carikan. Ada harganya, tentu."
+  },
+  {
+   "en": "My best customer! I have new paint in, very modern, very city.",
+   "ref": "site/app.js:3185",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pelanggan terbaik saya! Ada cat baru, modern sekali, kota sekali."
+  },
+  {
+   "en": "Ah, my friend and partner! For you, the friends' price. Almost.",
+   "ref": "site/app.js:3186",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ah, teman dan partner saya! Buatmu, harga teman. Hampir."
+  },
+  {
+   "en": "In the city they pay double for anything that says 'organic'. You should put a label on everything.",
+   "ref": "site/app.js:3187",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Di kota orang bayar dua kali lipat untuk apa saja yang ada tulisan 'organik'. Tempel label di semuanya, Bos."
+  },
+  {
+   "en": "Buy when everyone is selling, sell when everyone is buying. That's the whole secret.",
+   "ref": "site/app.js:3187",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Beli waktu semua orang jual, jual waktu semua orang beli. Itu saja rahasianya."
+  },
+  {
+   "en": "The bus brings customers, the boat brings stock. Molaö is the middle of the world, if you think about it.",
+   "ref": "site/app.js:3188",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bus bawa pembeli, kapal bawa barang. Molaö itu pusat dunia, kalau dipikir-pikir."
+  },
+  {
+   "en": "I tell Ina Mawar my prices are fair. She laughs. We're good friends.",
+   "ref": "site/app.js:3188",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Saya bilang ke Ina Mawar harga saya adil. Dia tertawa. Kami berteman baik."
+  },
+  {
+   "en": "A buyer in the city wants {what} by day {day}. I take a small cut, you take the rest. Deal?",
+   "ref": "site/app.js:3189",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ada pembeli di kota mau {what} sebelum hari ke-{day}. Saya ambil potongan sedikit, sisanya buatmu. Setuju?"
+  },
+  {
+   "en": "Pleasure doing business! Come back soon.",
+   "ref": "site/app.js:3189",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Senang berbisnis denganmu! Cepat datang lagi."
+  },
+  {
+   "en": "Ya'ahowu! Ina Mawar, best stall at Pasar Molaö. Don't tell the others.",
+   "ref": "site/app.js:3190",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ya'ahowu! Ina Mawar, lapak terbaik di Pasar Molaö. Jangan bilang yang lain."
+  },
+  {
+   "en": "There's my farmer! Your chilies sold out before ten yesterday.",
+   "ref": "site/app.js:3190",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Itu dia petaniku! Cabaimu ludes sebelum jam sepuluh kemarin."
+  },
+  {
+   "en": "Sit down, have a coffee. I've got news, and some of it's even true.",
+   "ref": "site/app.js:3191",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Duduk, ngopi dulu. Aku punya kabar, dan sebagian malah benar."
+  },
+  {
+   "en": "Koh Hendra buys at my price and sells at his. I let him think I don't notice.",
+   "ref": "site/app.js:3192",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Koh Hendra beli dengan hargaku dan jual dengan harganya. Kubiarkan dia kira aku tidak sadar."
+  },
+  {
+   "en": "Market day is gossip day. I heard Pak Jeremi drove his tractor into the river. Again.",
+   "ref": "site/app.js:3192",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hari pasar itu hari gosip. Katanya Pak Jeremi menyetir traktornya masuk sungai. Lagi."
+  },
+  {
+   "en": "Fresh in the morning, cheaper by afternoon. Come early or come late, never at noon.",
+   "ref": "site/app.js:3193",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Segar di pagi hari, lebih murah di sore hari. Datang pagi atau datang sore, jangan pas tengah hari."
+  },
+  {
+   "en": "Rice up, chili down, fish steady. That's this week. Ask me again tomorrow.",
+   "ref": "site/app.js:3193",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Beras naik, cabai turun, ikan stabil. Itu minggu ini. Tanya lagi besok, sayang."
+  },
+  {
+   "en": "My regulars want {what} by day {day}. Can you bring it to my stall?",
+   "ref": "site/app.js:3194",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Langgananku mau {what} sebelum hari ke-{day}. Bisa antar ke lapakku?"
+  },
+  {
+   "en": "You're a treasure! Your spot at the market is always free.",
+   "ref": "site/app.js:3194",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kamu memang harta karun! Tempatmu di pasar selalu gratis."
+  },
+  {
+   "en": "Ya'ahowu! Jeremi Gulö. Thirty years on the radio in Medan, now I farm. It's going brilliantly, according to me.",
+   "ref": "site/app.js:3195",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ya'ahowu! Jeremi Gulö. Tiga puluh tahun siaran radio di Medan, sekarang bertani. Hasilnya gemilang, menurut saya sendiri."
+  },
+  {
+   "en": "Ah, the farmer with the computer! I've ordered a bigger tractor. Don't tell anyone.",
+   "ref": "site/app.js:3195",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ah, petani yang punya komputer! Saya sudah pesan traktor yang lebih besar. Jangan bilang siapa-siapa."
+  },
+  {
+   "en": "My friend! Come and look at Si Gajah. She's MAGNIFICENT. She doesn't fit anywhere.",
+   "ref": "site/app.js:3196",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kawan saya! Ayo lihat Si Gajah. Dia LUAR BIASA. Dia tidak muat di mana pun."
+  },
+  {
+   "en": "I bought a farm, then I found out what a farm is. My wife says the order was wrong.",
+   "ref": "site/app.js:3197",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Saya beli kebun, baru kemudian tahu apa itu kebun. Kata istri saya urutannya salah."
+  },
+  {
+   "en": "Si Gajah came secondhand from a palm plantation. Fourth owner. The first one who ever loved her.",
+   "ref": "site/app.js:3197",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Si Gajah bekas dari perkebunan sawit. Pemilik keempat. Yang pertama yang benar-benar mencintainya."
+  },
+  {
+   "en": "My farm shop is the best farm shop in the world. I announced it on the radio, so it's official.",
+   "ref": "site/app.js:3198",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Toko tani saya toko tani terbaik di dunia. Sudah saya umumkan di radio, jadi resmi."
+  },
+  {
+   "en": "The man at the bank says farming loses money. The man at the bank has never driven Si Gajah.",
+   "ref": "site/app.js:3198",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Orang bank bilang bertani itu rugi. Orang bank belum pernah menyetir Si Gajah."
+  },
+  {
+   "en": "The farm shop needs {what} by day {day}, and I've run out. Again. Help?",
+   "ref": "site/app.js:3199",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Toko tani butuh {what} sebelum hari ke-{day}, dan stok saya habis. Lagi. Tolong?"
+  },
+  {
+   "en": "Brilliant! You're the best neighbour in the world. I'll announce it.",
+   "ref": "site/app.js:3199",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hebat! Kamu tetangga terbaik di dunia. Nanti saya umumkan."
+  },
+  {
+   "en": "Ya'ahowu! Pak Ndruru, the post. If it has a stamp, I've carried it.",
+   "ref": "site/app.js:3200",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ya'ahowu! Pak Ndruru, tukang pos. Kalau ada perangkonya, pasti pernah saya bawa."
+  },
+  {
+   "en": "A letter for you? Not today. Tomorrow, maybe. Your grandmother writes a lot.",
+   "ref": "site/app.js:3200",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Surat untukmu? Hari ini belum. Besok, mungkin. Nenekmu rajin sekali menulis."
+  },
+  {
+   "en": "My friend! I saved you the best gossip. And a stamp.",
+   "ref": "site/app.js:3201",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Teman saya! Saya simpankan gosip terbaik buatmu. Dan satu perangko."
+  },
+  {
+   "en": "Thirty-one years on the post bike. She coughs, I cough, we get there.",
+   "ref": "site/app.js:3202",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tiga puluh satu tahun di motor pos. Dia batuk, saya batuk, kami tetap sampai."
+  },
+  {
+   "en": "Your grandmother's handwriting is the neatest on Hulayo. I can read it from the bike.",
+   "ref": "site/app.js:3202",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tulisan tangan nenekmu paling rapi se-Hulayo. Saya bisa membacanya dari atas motor."
+  },
+  {
+   "en": "Never deliver to the Zebuas at milking time. Ita throws things.",
+   "ref": "site/app.js:3203",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Jangan pernah antar surat ke keluarga Zebua waktu memerah susu. Ita suka melempar barang."
+  },
+  {
+   "en": "I know who writes to whom. I never tell. Well. Rarely.",
+   "ref": "site/app.js:3203",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Saya tahu siapa menulis ke siapa. Saya tak pernah cerita. Yah. Jarang."
+  },
+  {
+   "en": "My sister in Talewu wants {what} by day {day}. She'll pay, and stop phoning me.",
+   "ref": "site/app.js:3204",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Adik saya di Talewu mau {what} sebelum hari ke-{day}. Dia mau bayar, dan berhenti menelepon saya."
+  },
+  {
+   "en": "You're faster than the post! Don't tell anyone I said that.",
+   "ref": "site/app.js:3204",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kamu lebih cepat dari pos! Jangan bilang siapa-siapa saya bilang begitu."
+  },
+  {
+   "en": "Ya'ahowu! Pendeta Lase, from Gereja Molaö. You're the Mendrofa grandchild? Welcome to Molaö.",
+   "ref": "site/app.js:3205",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ya'ahowu! Pendeta Lase, dari Gereja Molaö. Kamu cucu keluarga Mendrofa? Selamat datang di Molaö."
+  },
+  {
+   "en": "Good morning! The choir is short of tenors, if you can sing.",
+   "ref": "site/app.js:3205",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Selamat pagi! Paduan suara kekurangan tenor, kalau kamu bisa bernyanyi."
+  },
+  {
+   "en": "My friend! Come and sit in the shade of the church a while.",
+   "ref": "site/app.js:3206",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Temanku! Mari duduk sebentar di keteduhan gereja."
+  },
+  {
+   "en": "The parish book goes back to 1912. Half of Molaö is in it, and the other half is in Pak Imam's.",
+   "ref": "site/app.js:3207",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Buku jemaat ini sampai ke tahun 1912. Separuh Molaö ada di dalamnya, separuhnya lagi di buku Pak Imam."
+  },
+  {
+   "en": "On Sunday the singing carries to the harbour, and the call to prayer carries back.",
+   "ref": "site/app.js:3207",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hari Minggu, nyanyian terdengar sampai pelabuhan, dan azan terdengar balik ke sini."
+  },
+  {
+   "en": "Your grandfather and I disagreed about God and agreed about pumps. We were good friends.",
+   "ref": "site/app.js:3208",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kakekmu dan saya berbeda pendapat soal Tuhan dan sepakat soal pompa. Kami bersahabat baik."
+  },
+  {
+   "en": "Rest is part of work. Even your greenhouse rests at night.",
+   "ref": "site/app.js:3208",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Istirahat itu bagian dari kerja. Rumah kacamu pun beristirahat di malam hari."
+  },
+  {
+   "en": "The church kitchen needs {what} by day {day} for the Sunday meal. Can you help?",
+   "ref": "site/app.js:3209",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dapur gereja butuh {what} sebelum hari ke-{day} untuk makan bersama hari Minggu. Bisakah kamu membantu?"
+  },
+  {
+   "en": "Bless you! The whole congregation will eat well.",
+   "ref": "site/app.js:3209",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tuhan memberkatimu! Seluruh jemaat akan makan dengan baik."
+  },
+  {
+   "en": "Assalamualaikum! Pak Zalukhu, imam at Masjid Talewu. You're welcome here. Sit, rest out of the sun.",
+   "ref": "site/app.js:3210",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Assalamualaikum! Pak Zalukhu, imam di Masjid Talewu. Kamu diterima di sini. Duduklah, berteduh dari matahari."
+  },
+  {
+   "en": "Good to see you, farmer. The boats are in early today.",
+   "ref": "site/app.js:3210",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Senang bertemu denganmu, petani. Perahu-perahu pulang lebih awal hari ini."
+  },
+  {
+   "en": "My friend! Come, the tea is still hot.",
+   "ref": "site/app.js:3211",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Temanku! Mari, tehnya masih panas."
+  },
+  {
+   "en": "On Friday the whole harbour comes. The singing from the church in Molaö, the call from here: that's the north coast.",
+   "ref": "site/app.js:3212",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hari Jumat seluruh pelabuhan datang. Nyanyian dari gereja di Molaö, azan dari sini: itulah pesisir utara."
+  },
+  {
+   "en": "Ama Dodo prays here before he takes the boat out. Then he blames the weather anyway.",
+   "ref": "site/app.js:3212",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ama Dodo berdoa di sini sebelum melaut. Lalu tetap saja menyalahkan cuaca."
+  },
+  {
+   "en": "Your grandparents' nikah is in my book. Your grandfather was late: he was mending our pump.",
+   "ref": "site/app.js:3213",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Akad nikah kakek-nenekmu tercatat di buku saya. Kakekmu terlambat: dia sedang memperbaiki pompa kami."
+  },
+  {
+   "en": "Patience is a farmer's prayer. You plant, you wait, you thank.",
+   "ref": "site/app.js:3214",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sabar adalah doa seorang petani. Kamu menanam, kamu menunggu, kamu bersyukur."
+  },
+  {
+   "en": "The harbour has quarrels, like any family. We settle them over food.",
+   "ref": "site/app.js:3214",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pelabuhan punya pertengkaran, seperti keluarga mana pun. Kami menyelesaikannya sambil makan."
+  },
+  {
+   "en": "The harbour families need {what} by day {day}. Could you share some?",
+   "ref": "site/app.js:3215",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Keluarga-keluarga pelabuhan butuh {what} sebelum hari ke-{day}. Maukah kamu berbagi sedikit?"
+  },
+  {
+   "en": "Alhamdulillah. The whole harbour thanks you.",
+   "ref": "site/app.js:3215",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Alhamdulillah. Seluruh pelabuhan berterima kasih padamu."
+  },
+  {
+   "en": "Hello! Bu Ernita, I teach at SD Molaö. The children talk about your greenhouse every day.",
+   "ref": "site/app.js:3216",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Halo! Saya Bu Ernita, guru di SD Molaö. Anak-anak membicarakan rumah kacamu setiap hari."
+  },
+  {
+   "en": "Good morning! Rozi asked if your PLC can do his homework.",
+   "ref": "site/app.js:3216",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Selamat pagi! Rozi tanya, apa PLC-mu bisa mengerjakan PR-nya."
+  },
+  {
+   "en": "My friend! Come and see the school garden, it's growing.",
+   "ref": "site/app.js:3217",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Temanku! Ayo lihat kebun sekolah, sudah tumbuh."
+  },
+  {
+   "en": "Plants need water, light and food. So do children, and teachers.",
+   "ref": "site/app.js:3218",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tanaman butuh air, cahaya, dan makanan. Begitu juga anak-anak, dan guru."
+  },
+  {
+   "en": "I grew up in Tanjung Faya, in the south. We leap, we don't carry. I came here for one year, eleven years ago.",
+   "ref": "site/app.js:3218",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Saya besar di Tanjung Faya, di selatan. Di sana kami melompat, bukan memikul. Saya datang ke sini untuk setahun, sebelas tahun lalu."
+  },
+  {
+   "en": "Lina wants to be a pilot, Rozi a tractor. We're working on Rozi.",
+   "ref": "site/app.js:3219",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lina mau jadi pilot, Rozi mau jadi traktor. Rozi masih kami bimbing."
+  },
+  {
+   "en": "A school garden teaches patience. Mostly to me.",
+   "ref": "site/app.js:3219",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kebun sekolah mengajarkan kesabaran. Terutama pada saya."
+  },
+  {
+   "en": "The school lunch needs {what} by day {day}. Could the farm help?",
+   "ref": "site/app.js:3220",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Makan siang sekolah butuh {what} sebelum hari ke-{day}. Bisakah kebunmu membantu?"
+  },
+  {
+   "en": "Thank you! Twenty children say thank you. Loudly.",
+   "ref": "site/app.js:3220",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Terima kasih! Dua puluh anak bilang terima kasih. Dengan keras."
+  },
+  {
+   "en": "Hello! I'm dr. Rina, at the Puskesmas. Wear a hat in this sun, please.",
+   "ref": "site/app.js:3221",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Halo! Saya dr. Rina, dari Puskesmas. Tolong pakai topi di bawah matahari begini."
+  },
+  {
+   "en": "Good morning! Drinking water? Good. Drink more.",
+   "ref": "site/app.js:3221",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Selamat pagi! Minum air? Bagus. Minum lagi."
+  },
+  {
+   "en": "My friend! Sit, I'll take your blood pressure. It's a hobby.",
+   "ref": "site/app.js:3222",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Temanku! Duduk, saya ukur tekanan darahmu. Itu hobi saya."
+  },
+  {
+   "en": "Sunburn, a cut from a sickle, a cough: that's a normal Tuesday.",
+   "ref": "site/app.js:3223",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Terbakar matahari, luka kena arit, batuk: itu hari Selasa biasa."
+  },
+  {
+   "en": "Drink water out there. Your PLC can't do that for you.",
+   "ref": "site/app.js:3223",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Minum air selagi di luar. PLC-mu tidak bisa melakukannya untukmu."
+  },
+  {
+   "en": "In Medan I saw a hundred patients a day. Here I see thirty and know all their grandmothers.",
+   "ref": "site/app.js:3224",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Di Medan saya menangani seratus pasien sehari. Di sini tiga puluh, dan saya kenal semua nenek mereka."
+  },
+  {
+   "en": "Pak Jeremi came in with a tractor bruise. Again.",
+   "ref": "site/app.js:3224",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pak Jeremi datang dengan memar traktor. Lagi."
+  },
+  {
+   "en": "The clinic needs {what} by day {day} for the patients. Can you spare it?",
+   "ref": "site/app.js:3225",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Klinik butuh {what} sebelum hari ke-{day} untuk para pasien. Ada yang bisa kamu sisihkan?"
+  },
+  {
+   "en": "Thank you! Doctor's orders: take the afternoon off.",
+   "ref": "site/app.js:3225",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Terima kasih! Perintah dokter: libur sore ini."
+  },
+  {
+   "en": "Budi Santoso, Santoso Coastal Resorts. Lovely land you have. Very lovely.",
+   "ref": "site/app.js:3226",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Budi Santoso, Santoso Coastal Resorts. Tanah Anda indah. Indah sekali."
+  },
+  {
+   "en": "Ah, the farmer. Still not selling? Kopi?",
+   "ref": "site/app.js:3226",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ah, si petani. Masih belum mau jual? Kopi?"
+  },
+  {
+   "en": "My friend! Sit, sit. The kopi here is better than Jakarta's, don't tell Jakarta.",
+   "ref": "site/app.js:3227",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Teman saya! Duduk, duduk. Kopi di sini lebih enak dari Jakarta, jangan bilang Jakarta."
+  },
+  {
+   "en": "Sea view, flat land, a road. In Jakarta that's a fortune.",
+   "ref": "site/app.js:3228",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pemandangan laut, tanah datar, ada jalan. Di Jakarta itu harta karun."
+  },
+  {
+   "en": "My company builds resorts. Pools, villas, a golf course. You'd hardly see the farm.",
+   "ref": "site/app.js:3228",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Perusahaan saya membangun resor. Kolam renang, vila, lapangan golf. Kebunnya nyaris tak akan kelihatan."
+  },
+  {
+   "en": "My father farmed in Java. I swore I'd never get mud on my shoes. Look at my shoes now.",
+   "ref": "site/app.js:3229",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ayah saya bertani di Jawa. Saya bersumpah sepatu saya tak akan kena lumpur. Lihat sepatu saya sekarang."
+  },
+  {
+   "en": "Everyone has a price. I'm still finding yours.",
+   "ref": "site/app.js:3229",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Semua orang punya harga. Harga Anda masih saya cari."
+  },
+  {
+   "en": "My office wants {what} by day {day}, for a meeting. Local is fashionable. Help?",
+   "ref": "site/app.js:3230",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kantor saya butuh {what} sebelum hari ke-{day}, untuk rapat. Produk lokal sedang tren. Bisa bantu?"
+  },
+  {
+   "en": "Excellent. You'd make a fine businessman. Think about it.",
+   "ref": "site/app.js:3230",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bagus sekali. Anda bakal jadi pebisnis hebat. Pikirkanlah."
+  },
+  {
+   "en": "Ya'ahowu! Pak Halawa, bus driver. Molaö, Talewu, Fanuwö and your farm road. Hop on!",
+   "ref": "site/app.js:3231",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ya'ahowu! Pak Halawa, sopir bus. Molaö, Talewu, Fanuwö, dan jalan ke kebunmu. Ayo naik!"
+  },
+  {
+   "en": "Morning! Bus is on time today. Don't get used to it.",
+   "ref": "site/app.js:3231",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pagi! Bus tepat waktu hari ini. Jangan dibiasakan."
+  },
+  {
+   "en": "My friend! Front seat's yours. Best view on the island.",
+   "ref": "site/app.js:3232",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Teman saya! Kursi depan buatmu. Pemandangan terbaik di pulau."
+  },
+  {
+   "en": "Thirty years on this road. I know every pothole by name.",
+   "ref": "site/app.js:3233",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tiga puluh tahun di jalan ini. Setiap lubang saya hafal namanya."
+  },
+  {
+   "en": "The bus waits for no one. Except Ina Yasokhi. Everyone waits for Ina Yasokhi.",
+   "ref": "site/app.js:3233",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bus tidak menunggu siapa pun. Kecuali Ina Yasokhi. Semua orang menunggu Ina Yasokhi."
+  },
+  {
+   "en": "Best stretch? Talewu harbour at sunset. Worst? Behind Pak Jeremi's tractor.",
+   "ref": "site/app.js:3234",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bagian terbaik? Pelabuhan Talewu waktu senja. Terburuk? Di belakang traktor Pak Jeremi."
+  },
+  {
+   "en": "If you hear a horn three times, it's me saying hello.",
+   "ref": "site/app.js:3234",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kalau dengar klakson tiga kali, itu saya menyapa."
+  },
+  {
+   "en": "My wife wants {what} by day {day}. Could you help me keep the peace?",
+   "ref": "site/app.js:3235",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Istri saya mau {what} sebelum hari ke-{day}. Bisa bantu saya menjaga damai di rumah?"
+  },
+  {
+   "en": "You've saved my marriage. Ride free any time. Well, almost.",
+   "ref": "site/app.js:3235",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kamu menyelamatkan pernikahan saya. Naik gratis kapan saja. Yah, hampir."
+  },
+  {
+   "en": "You sort the new stock with Koh Hendra: city crates to the left, local to the right. He counts the till twice and pays you anyway.",
+   "ref": "site/app.js:3237",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kamu memilah barang baru bersama Koh Hendra: peti kota ke kiri, barang lokal ke kanan. Dia menghitung laci kas dua kali, lalu tetap membayarmu."
+  },
+  {
+   "en": "You serve the lunchtime rush at Ina Mawar's stall. \"Not bad! Come back tomorrow, I'll teach you to haggle.\"",
+   "ref": "site/app.js:3238",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kamu melayani serbuan jam makan siang di lapak Ina Mawar. \"Lumayan! Datang lagi besok, kuajari cara menawar.\""
+  },
+  {
+   "en": "You ride up front and call every stop. Pak Halawa honks twice at the bridge, for luck.",
+   "ref": "site/app.js:3239",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kamu duduk di depan dan menyerukan setiap halte. Pak Halawa membunyikan klakson dua kali di jembatan, biar beruntung."
+  },
+  {
+   "en": "You wade into the paddy behind Bu Sari, pushing seedlings into the mud in neat rows. Your back aches. Your rows are crooked. She says they're perfect.",
+   "ref": "site/app.js:3240",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kamu turun ke sawah di belakang Bu Sari, menancapkan bibit ke lumpur dalam barisan rapi. Punggungmu pegal. Barisanmu bengkok. Katanya sempurna."
+  },
+  {
+   "en": "Pak Darto lifts a frame of honeycomb in the sun. You taste it straight from the comb. He sends you home with a jar for your tea.",
+   "ref": "site/app.js:3241",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pak Darto mengangkat sebingkai sarang madu di bawah matahari. Kamu mencicipinya langsung dari sarang. Dia membekalimu setoples madu untuk tehmu."
+  },
+  {
+   "en": "You hold the choke while Pak Jeremi turns the key. Si Gajah coughs, roars, and drives straight through his own hedge. He calls it a triumph.",
+   "ref": "site/app.js:3242",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kamu menahan choke sementara Pak Jeremi memutar kunci. Si Gajah terbatuk, meraung, lalu melaju lurus menembus pagar tanamannya sendiri. Katanya, itu kemenangan."
+  },
+  {
+   "en": "You sort the post with Pak Ndruru: Molaö, Talewu, Fanuwö, and a parcel for the Mendrofa farm. He winks.",
+   "ref": "site/app.js:3243",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kamu memilah surat bersama Pak Ndruru: Molaö, Talewu, Fanuwö, dan satu paket untuk kebun Mendrofa. Dia mengedipkan mata."
+  },
+  {
+   "en": "You sing with the choir. Badly, but loudly. Pendeta Lase says that's the right way round.",
+   "ref": "site/app.js:3244",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kamu bernyanyi bersama paduan suara. Sumbang, tapi lantang. Kata Pendeta Lase, memang begitu urutan yang benar."
+  },
+  {
+   "en": "You mend nets on the harbour wall with Pak Zalukhu. He sends you home with a fish the fishermen didn't want.",
+   "ref": "site/app.js:3245",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kamu menambal jaring di tembok pelabuhan bersama Pak Zalukhu. Dia membekalimu ikan yang tidak diinginkan para nelayan."
+  },
+  {
+   "en": "You help Bu Ernita with the class: twenty children, one watering can, and a lot of opinions.",
+   "ref": "site/app.js:3246",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kamu membantu Bu Ernita mengajar: dua puluh anak, satu gembor, dan banyak sekali pendapat."
+  },
+  {
+   "en": "You hand dr. Rina bandages and keep the queue moving. Nobody faints. A good day.",
+   "ref": "site/app.js:3247",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kamu menyodorkan perban ke dr. Rina dan menjaga antrean tetap jalan. Tak ada yang pingsan. Hari yang baik."
+  },
+  {
+   "en": "You drink a kopi with Pak Budi. He talks about golf courses. You talk about tomatoes. He pays.",
+   "ref": "site/app.js:3248",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kamu minum kopi bersama Pak Budi. Dia bicara soal lapangan golf. Kamu bicara soal tomat. Dia yang bayar."
+  },
+  {
+   "en": "THE NORTH COAST",
+   "ref": "site/app.js:3326",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "PESISIR UTARA"
+  },
+  {
+   "en": "Your farm sits east of Molaö: the main road runs out of the village, past your front path, and on east to Gawalo. The bus runs between Molaö, Talewu harbour, Fanuwö and the farm road.",
+   "ref": "site/app.js:3327",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kebunmu ada di timur Molaö: jalan utama keluar dari desa, melewati jalan depan rumahmu, terus ke timur sampai Gawalo. Bus melayani Molaö, pelabuhan Talewu, Fanuwö, dan jalan kebun."
+  },
+  {
+   "en": "Map of the north coast: the village, and your farm to the east",
+   "ref": "site/app.js:3328",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Peta pesisir utara: desa, dan kebunmu di timur"
+  },
+  {
+   "en": "Your farm",
+   "ref": "site/app.js:3332",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kebunmu"
+  },
+  {
+   "en": "Walk home to the farm",
+   "ref": "site/app.js:3335",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Jalan pulang ke kebun",
+   "also": [
+    "site/village.js:83"
+   ]
+  },
+  {
+   "en": "Walk to the village",
+   "ref": "site/app.js:3336",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Jalan ke desa",
+   "also": [
+    "site/player.js:550"
+   ]
+  },
+  {
+   "en": "seedling",
+   "ref": "site/app.js:3338",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "semai"
+  },
+  {
+   "en": "growing",
+   "ref": "site/app.js:3338",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "tumbuh"
+  },
+  {
+   "en": "flowering",
+   "ref": "site/app.js:3338",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "berbunga"
+  },
+  {
+   "en": "ripe",
+   "ref": "site/app.js:3338",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "matang"
+  },
+  {
+   "en": "heat",
+   "ref": "site/app.js:3339",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "panas"
+  },
+  {
+   "en": "cold",
+   "ref": "site/app.js:3339",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "dingin"
+  },
+  {
+   "en": "water",
+   "ref": "site/app.js:3339",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "air"
+  },
+  {
+   "en": "{house} · BED {n}",
+   "ref": "site/app.js:3343",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{house} · BEDENGAN {n}"
+  },
+  {
+   "en": "Build bed {n} first.",
+   "ref": "site/app.js:3348",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bangun bedengan {n} dulu."
+  },
+  {
+   "en": "sells for {n} coins/kg",
+   "ref": "site/app.js:3353",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "laku {n} koin/kg"
+  },
+  {
+   "en": "Growth",
+   "ref": "site/app.js:3354",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pertumbuhan"
+  },
+  {
+   "en": "Health",
+   "ref": "site/app.js:3355",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kesehatan",
+   "also": [
+    "site/app.js:3542"
+   ]
+  },
+  {
+   "en": "Likes {tlo}–{thi} °C and EC {eclo}–{echi}. Last water: {last}.",
+   "ref": "site/app.js:3357",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Suka {tlo}–{thi} °C dan EC {eclo}–{echi}. Siram terakhir: {last}."
+  },
+  {
+   "en": "Harvest",
+   "ref": "site/app.js:3358",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Panen",
+   "also": [
+    "site/player.js:456"
+   ]
+  },
+  {
+   "en": "Replant {crop}",
+   "ref": "site/app.js:3360",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tanam lagi {crop}"
+  },
+  {
+   "en": "Stress: {list}",
+   "ref": "site/app.js:3363",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Stres: {list}"
+  },
+  {
+   "en": "Happy",
+   "ref": "site/app.js:3363",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sehat"
+  },
+  {
+   "en": "none yet",
+   "ref": "site/app.js:3364",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "belum ada"
+  },
+  {
+   "en": "Empty bed. Pick a seed below, then click this bed.",
+   "ref": "site/app.js:3366",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bedengan kosong. Pilih bibit di bawah, lalu klik bedengan ini."
+  },
+  {
+   "en": "Plant {crop} here",
+   "ref": "site/app.js:3367",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tanam {crop} di sini"
+  },
+  {
+   "en": "PESTS!",
+   "ref": "site/app.js:3369",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "HAMA!"
+  },
+  {
+   "en": "Bugs are eating this bed. Neem oil in stock: {n}.",
+   "ref": "site/app.js:3369",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Serangga memakan bedengan ini. Stok minyak mimba: {n}."
+  },
+  {
+   "en": "Spray neem oil",
+   "ref": "site/app.js:3370",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Semprot minyak mimba",
+   "also": [
+    "site/player.js:457"
+   ]
+  },
+  {
+   "en": "WATERING",
+   "ref": "site/app.js:3372",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "PENYIRAMAN"
+  },
+  {
+   "en": "Shot size for this bed (L)",
+   "ref": "site/app.js:3372",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Takaran per siram untuk bedengan ini (L)"
+  },
+  {
+   "en": "EC now",
+   "ref": "site/app.js:3378",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "EC kini"
+  },
+  {
+   "en": "EC set",
+   "ref": "site/app.js:3378",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "EC set"
+  },
+  {
+   "en": "pH now",
+   "ref": "site/app.js:3378",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "pH kini"
+  },
+  {
+   "en": "pH set",
+   "ref": "site/app.js:3378",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "pH set"
+  },
+  {
+   "en": "Tank T-201",
+   "ref": "site/app.js:3378",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tangki T-201"
+  },
+  {
+   "en": "Dosing A · B · acid",
+   "ref": "site/app.js:3378",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dosis A · B · asam"
+  },
+  {
+   "en": "FEED SET POINTS",
+   "ref": "site/app.js:3379",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "SETPOINT NUTRISI"
+  },
+  {
+   "en": "Crop recipe",
+   "ref": "site/app.js:3379",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Resep tanaman"
+  },
+  {
+   "en": "One dosing line feeds all four beds, so planting sets the mean of the crops' needs.",
+   "ref": "site/app.js:3381",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Satu jalur dosis melayani keempat bedengan, jadi setpoint-nya rata-rata kebutuhan tanaman yang ditanam."
+  },
+  {
+   "en": "{house} · FEED TANK",
+   "ref": "site/app.js:3384",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{house} · TANGKI NUTRISI"
+  },
+  {
+   "en": "Irrigation",
+   "ref": "site/app.js:3390",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Irigasi",
+   "also": [
+    "site/player.js:948"
+   ]
+  },
+  {
+   "en": "Bed",
+   "ref": "site/app.js:3390",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bedengan",
+   "also": [
+    "site/player.js:948"
+   ]
+  },
+  {
+   "en": "Flow",
+   "ref": "site/app.js:3390",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Aliran",
+   "also": [
+    "site/player.js:406"
+   ]
+  },
+  {
+   "en": "Pressure",
+   "ref": "site/app.js:3390",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tekanan",
+   "also": [
+    "site/player.js:406"
+   ]
+  },
+  {
+   "en": "Light since watering",
+   "ref": "site/app.js:3391",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Cahaya sejak siram"
+  },
+  {
+   "en": "Minutes since",
+   "ref": "site/app.js:3391",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Menit sejak siram"
+  },
+  {
+   "en": "Cycles today",
+   "ref": "site/app.js:3391",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Siklus hari ini"
+  },
+  {
+   "en": "Water today",
+   "ref": "site/app.js:3391",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Air hari ini"
+  },
+  {
+   "en": "Irrigate now",
+   "ref": "site/app.js:3392",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Siram sekarang",
+   "also": [
+    "site/player.js:953"
+   ]
+  },
+  {
+   "en": "Stop",
+   "ref": "site/app.js:3393",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Stop"
+  },
+  {
+   "en": "Start",
+   "ref": "site/app.js:3393",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mulai",
+   "also": [
+    "site/games.js:308"
+   ]
+  },
+  {
+   "en": "WHEN TO WATER",
+   "ref": "site/app.js:3394",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "KAPAN MENYIRAM"
+  },
+  {
+   "en": "Sunlight before watering (J/cm²)",
+   "ref": "site/app.js:3395",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sinar matahari sebelum siram (J/cm²)"
+  },
+  {
+   "en": "Water at least every (min)",
+   "ref": "site/app.js:3395",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Siram minimal tiap (menit)"
+  },
+  {
+   "en": "{house} · PUMP P-201",
+   "ref": "site/app.js:3398",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{house} · POMPA P-201"
+  },
+  {
+   "en": "{step} (off)",
+   "ref": "site/app.js:3399",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{step} (mati)",
+   "also": [
+    "site/player.js:970"
+   ]
+  },
+  {
+   "en": "Air inside",
+   "ref": "site/app.js:3404",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Udara dalam"
+  },
+  {
+   "en": "Outside",
+   "ref": "site/app.js:3404",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Luar"
+  },
+  {
+   "en": "Roof vent",
+   "ref": "site/app.js:3404",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ventilasi atap"
+  },
+  {
+   "en": "Fans",
+   "ref": "site/app.js:3404",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kipas",
+   "also": [
+    "site/diagnose.js:44"
+   ]
+  },
+  {
+   "en": "Shade net",
+   "ref": "site/app.js:3404",
+   "who": null,
+   "mood": null,
+   "max": 20,
+   "soft": true,
+   "tr": "Jaring peneduh",
+   "also": [
+    "site/app.js:4004",
+    "site/diagnose.js:57"
+   ]
+  },
+  {
+   "en": "Climate mode",
+   "ref": "site/app.js:3404",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mode iklim"
+  },
+  {
+   "en": "CLIMATE SET POINTS",
+   "ref": "site/app.js:3405",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "SETPOINT IKLIM"
+  },
+  {
+   "en": "Vent opens above (°C)",
+   "ref": "site/app.js:3406",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ventilasi buka di atas (°C)"
+  },
+  {
+   "en": "Pad-and-fan above (°C)",
+   "ref": "site/app.js:3406",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pad-kipas di atas (°C)"
+  },
+  {
+   "en": "Humidity limit (%)",
+   "ref": "site/app.js:3407",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Batas kelembapan (%)"
+  },
+  {
+   "en": "Shade net above (W/m²)",
+   "ref": "site/app.js:3407",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Jaring peneduh di atas (W/m²)"
+  },
+  {
+   "en": "Fog when the air is drier than (kPa)",
+   "ref": "site/app.js:3407",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kabut jika udara lebih kering dari (kPa)"
+  },
+  {
+   "en": "{house} · CLIMATE",
+   "ref": "site/app.js:3410",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{house} · IKLIM"
+  },
+  {
+   "en": "stage {n}",
+   "ref": "site/app.js:3412",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "tahap {n}",
+   "also": [
+    "site/diagnose.js:409"
+   ]
+  },
+  {
+   "en": "none",
+   "ref": "site/app.js:3412",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "tidak ada",
+   "also": [
+    "site/app.js:3485"
+   ]
+  },
+  {
+   "en": "(cleared)",
+   "ref": "site/app.js:3417",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "(sudah beres)"
+  },
+  {
+   "en": "No alarms. All quiet.",
+   "ref": "site/app.js:3418",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tidak ada alarm. Semua tenang."
+  },
+  {
+   "en": "Reset alarms",
+   "ref": "site/app.js:3419",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Reset alarm"
+  },
+  {
+   "en": "Last diagnosis: {mark} {fault}",
+   "ref": "site/app.js:3420",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Diagnosis terakhir: {mark} {fault}"
+  },
+  {
+   "en": "Symptoms",
+   "ref": "site/app.js:3421",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Gejala"
+  },
+  {
+   "en": "Confirm",
+   "ref": "site/app.js:3421",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Konfirmasi"
+  },
+  {
+   "en": "Cause",
+   "ref": "site/app.js:3421",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Penyebab",
+   "also": [
+    "site/diagnose.js:459"
+   ]
+  },
+  {
+   "en": "Fix",
+   "ref": "site/app.js:3421",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Perbaikan"
+  },
+  {
+   "en": "PRACTICE",
+   "ref": "site/app.js:3424",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "LATIHAN",
+   "also": [
+    "site/diagnose.js:371"
+   ]
+  },
+  {
+   "en": "Hide a random fault here",
+   "ref": "site/app.js:3424",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sembunyikan gangguan acak di sini"
+  },
+  {
+   "en": "Random problems: on",
+   "ref": "site/app.js:3425",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Masalah acak: nyala"
+  },
+  {
+   "en": "Random problems: off",
+   "ref": "site/app.js:3425",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Masalah acak: mati"
+  },
+  {
+   "en": "REPAIR JOBS",
+   "ref": "site/app.js:3426",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "PEKERJAAN PERBAIKAN"
+  },
+  {
+   "en": "Practise the jobs a found fault is fixed with. Nothing is used up.",
+   "ref": "site/app.js:3427",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Latih pekerjaan untuk memperbaiki gangguan yang ditemukan. Tidak ada yang terpakai."
+  },
+  {
+   "en": "BREAK SOMETHING",
+   "ref": "site/app.js:3428",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "RUSAKKAN SESUATU"
+  },
+  {
+   "en": "Fix all",
+   "ref": "site/app.js:3428",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Perbaiki semua"
+  },
+  {
+   "en": "· = raises no alarm: find it from the numbers.",
+   "ref": "site/app.js:3430",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "· = tanpa alarm: temukan dari angka-angkanya."
+  },
+  {
+   "en": "{house} · PLC CABINET",
+   "ref": "site/app.js:3431",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{house} · PANEL PLC",
+   "also": [
+    "site/player.js:968"
+   ]
+  },
+  {
+   "en": "Next at level {n}",
+   "ref": "site/app.js:3443",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Berikutnya di level {n}"
+  },
+  {
+   "en": "The farm is fully grown.",
+   "ref": "site/app.js:3443",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kebun sudah tumbuh penuh."
+  },
+  {
+   "en": "THE FARMHOUSE ROAD",
+   "ref": "site/app.js:3445",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "JALAN RUMAH KEBUN"
+  },
+  {
+   "en": "start",
+   "ref": "site/app.js:3448",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "awal"
+  },
+  {
+   "en": "gift",
+   "ref": "site/app.js:3448",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "hadiah"
+  },
+  {
+   "en": "UPGRADES",
+   "ref": "site/app.js:3449",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "PENINGKATAN",
+   "also": [
+    "site/app.js:3762"
+   ]
+  },
+  {
+   "en": "✔ Installed",
+   "ref": "site/app.js:3451",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "✔ Terpasang"
+  },
+  {
+   "en": "EXPAND",
+   "ref": "site/app.js:3456",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "PERLUAS"
+  },
+  {
+   "en": "Every bed and greenhouse is built.",
+   "ref": "site/app.js:3457",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Semua bedengan dan rumah kaca sudah dibangun."
+  },
+  {
+   "en": "ACHIEVEMENTS",
+   "ref": "site/app.js:3458",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "PENCAPAIAN"
+  },
+  {
+   "en": "Saved in this browser.",
+   "ref": "site/app.js:3460",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tersimpan di browser ini."
+  },
+  {
+   "en": "New farm",
+   "ref": "site/app.js:3460",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kebun baru",
+   "also": [
+    "site/app.js:3885"
+   ]
+  },
+  {
+   "en": "FARM BOOK",
+   "ref": "site/app.js:3461",
+   "who": null,
+   "mood": null,
+   "max": 18,
+   "soft": true,
+   "tr": "BUKU KEBUN"
+  },
+  {
+   "en": "{xp} / {to} xp to level {n}",
+   "ref": "site/app.js:3461",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{xp} / {to} xp ke level {n}"
+  },
+  {
+   "en": "{xp} xp · max level",
+   "ref": "site/app.js:3461",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{xp} xp · level maks"
+  },
+  {
+   "en": "Seeds",
+   "ref": "site/app.js:3469",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bibit",
+   "also": [
+    "site/app.js:4353"
+   ]
+  },
+  {
+   "en": "Sell",
+   "ref": "site/app.js:3469",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Jual"
+  },
+  {
+   "en": "Boosts",
+   "ref": "site/app.js:3469",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Boost"
+  },
+  {
+   "en": "Tools & parts",
+   "ref": "site/app.js:3469",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Alat & suku cadang"
+  },
+  {
+   "en": "Ranch",
+   "ref": "site/app.js:3469",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Peternakan"
+  },
+  {
+   "en": "Cosmetics",
+   "ref": "site/app.js:3469",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tampilan"
+  },
+  {
+   "en": "{n} in stock",
+   "ref": "site/app.js:3472",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "stok {n}"
+  },
+  {
+   "en": "One packet plants one bed. Seed prices move with the market: dear when a crop is in demand, cheap in a glut. Heirloom seed comes from the villagers' stories.",
+   "ref": "site/app.js:3477",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Satu bungkus untuk satu bedengan. Harga bibit ikut pasar: mahal saat tanaman dicari, murah saat panen melimpah. Bibit pusaka datang dari cerita warga desa."
+  },
+  {
+   "en": "in demand",
+   "ref": "site/app.js:3480",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "dicari"
+  },
+  {
+   "en": "glut",
+   "ref": "site/app.js:3480",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "melimpah"
+  },
+  {
+   "en": "heirloom",
+   "ref": "site/app.js:3482",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "pusaka",
+   "also": [
+    "site/app.js:3484"
+   ]
+  },
+  {
+   "en": "{n} packets in the shed",
+   "ref": "site/app.js:3484",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "one": "{n} packet in the shed",
+   "tr": "{n} bungkus di gudang",
+   "also": [
+    "site/app.js:3863"
+   ]
+  },
+  {
+   "en": "Buy {n}",
+   "ref": "site/app.js:3486",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Beli {n}",
+   "also": [
+    "site/app.js:3487",
+    "site/app.js:3760",
+    "site/app.js:3761",
+    "site/app.js:3864"
+   ]
+  },
+  {
+   "en": "What your animals made. Prices change with the market: everything sells for double at Pekan Talewu, the harbour fair.",
+   "ref": "site/app.js:3491",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hasil hewan-hewanmu. Harga ikut pasar: semuanya laku dua kali lipat di Pekan Talewu, pasar raya pelabuhan."
+  },
+  {
+   "en": "{n} {unit} in the basket · {total} for all",
+   "ref": "site/app.js:3492",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{n} {unit} di keranjang · {total} untuk semua"
+  },
+  {
+   "en": "Sell 1",
+   "ref": "site/app.js:3494",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Jual 1"
+  },
+  {
+   "en": "Sell all",
+   "ref": "site/app.js:3494",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Jual semua"
+  },
+  {
+   "en": "The basket is empty. Collect eggs, milk, wool, truffles, fish or mangoes from your pens first.",
+   "ref": "site/app.js:3495",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Keranjang kosong. Kumpulkan telur, susu, wol, truffle, ikan, atau mangga dari kandangmu dulu."
+  },
+  {
+   "en": "One-day helpers for the whole farm. Buy them now, use them when you need them.",
+   "ref": "site/app.js:3497",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bantuan sehari untuk seluruh kebun. Beli sekarang, pakai saat perlu."
+  },
+  {
+   "en": "active · {n} h",
+   "ref": "site/app.js:3499",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "aktif · {n} jam"
+  },
+  {
+   "en": "{n} owned",
+   "ref": "site/app.js:3499",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "punya {n}"
+  },
+  {
+   "en": "Use",
+   "ref": "site/app.js:3502",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pakai",
+   "also": [
+    "site/app.js:3519",
+    "site/interiors.js:992",
+    "site/index.html:751"
+   ]
+  },
+  {
+   "en": "Tools are yours for good. Parts are used up by a repair or a build.",
+   "ref": "site/app.js:3504",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Alat jadi milikmu selamanya. Suku cadang habis terpakai untuk perbaikan atau bangunan."
+  },
+  {
+   "en": "✔ Owned",
+   "ref": "site/app.js:3506",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "✔ Dimiliki"
+  },
+  {
+   "en": "tool",
+   "ref": "site/app.js:3506",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "alat"
+  },
+  {
+   "en": "Feed, medicine and timber for the pens west of the yard.",
+   "ref": "site/app.js:3510",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pakan, obat, dan kayu untuk kandang di barat halaman."
+  },
+  {
+   "en": "Make the farm yours. Bought looks stay bought; swap them any time.",
+   "ref": "site/app.js:3513",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Jadikan kebun ini milikmu. Tampilan yang dibeli tetap milikmu; ganti kapan saja."
+  },
+  {
+   "en": "FARMER OUTFIT",
+   "ref": "site/app.js:3515",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "BAJU PETANI"
+  },
+  {
+   "en": "GREENHOUSE PAINT",
+   "ref": "site/app.js:3515",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "CAT RUMAH KACA"
+  },
+  {
+   "en": "PATH",
+   "ref": "site/app.js:3515",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "JALAN SETAPAK"
+  },
+  {
+   "en": "FARMYARD DECOR",
+   "ref": "site/app.js:3515",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "HIASAN HALAMAN"
+  },
+  {
+   "en": "A gift",
+   "ref": "site/app.js:3519",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sebuah hadiah"
+  },
+  {
+   "en": "Remove",
+   "ref": "site/app.js:3519",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lepas"
+  },
+  {
+   "en": "Place",
+   "ref": "site/app.js:3519",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pasang"
+  },
+  {
+   "en": "Wearing",
+   "ref": "site/app.js:3519",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dipakai"
+  },
+  {
+   "en": "From {name}.",
+   "ref": "site/app.js:3521",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dari {name}."
+  },
+  {
+   "en": "Shows once the {place} is built.",
+   "ref": "site/app.js:3522",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Muncul setelah {place} dibangun."
+  },
+  {
+   "en": "✔ On the farm",
+   "ref": "site/app.js:3523",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "✔ Di kebun"
+  },
+  {
+   "en": "Owned",
+   "ref": "site/app.js:3523",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dimiliki",
+   "also": [
+    "site/interiors.js:991"
+   ]
+  },
+  {
+   "en": "Hens lay eggs every hour they are fed and clean. Their manure makes compost tea.",
+   "ref": "site/app.js:3535",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ayam bertelur tiap jam selama diberi makan dan bersih. Kotorannya jadi teh kompos."
+  },
+  {
+   "en": "Goats give milk while fed and clean, and lots of manure for compost.",
+   "ref": "site/app.js:3536",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kambing memberi susu selama diberi makan dan bersih, plus banyak kotoran untuk kompos."
+  },
+  {
+   "en": "Catfish grow while fed; harvest the whole pond when they are big enough.",
+   "ref": "site/app.js:3537",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lele tumbuh selama diberi makan; panen satu kolam saat sudah cukup besar."
+  },
+  {
+   "en": "{n} / {cap} {animal}s",
+   "ref": "site/app.js:3541",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "one": "{n} / {cap} {animal}",
+   "tr": "{n} / {cap} {animal}"
+  },
+  {
+   "en": "Feed",
+   "ref": "site/app.js:3542",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Beri pakan"
+  },
+  {
+   "en": "Water",
+   "ref": "site/app.js:3542",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Beri minum"
+  },
+  {
+   "en": "Clean",
+   "ref": "site/app.js:3542",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bersihkan",
+   "also": [
+    "site/app.js:3547"
+   ]
+  },
+  {
+   "en": "Harvest the pond",
+   "ref": "site/app.js:3545",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Panen kolam"
+  },
+  {
+   "en": "Collect",
+   "ref": "site/app.js:3545",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ambil"
+  },
+  {
+   "en": "Feed ({n})",
+   "ref": "site/app.js:3546",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Beri pakan ({n})"
+  },
+  {
+   "en": "Change water",
+   "ref": "site/app.js:3547",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ganti air"
+  },
+  {
+   "en": "Treat ({n})",
+   "ref": "site/app.js:3548",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Obati ({n})"
+  },
+  {
+   "en": "Stock {n} fingerlings",
+   "ref": "site/app.js:3551",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tebar {n} benih ikan"
+  },
+  {
+   "en": "Buy a {animal}",
+   "ref": "site/app.js:3551",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Beli {animal}"
+  },
+  {
+   "en": "Production halves above {temp} °C outside.",
+   "ref": "site/app.js:3554",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Produksi turun separuh di atas {temp} °C di luar."
+  },
+  {
+   "en": "Production halves above —.",
+   "ref": "site/app.js:3554",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Produksi turun separuh di atas —."
+  },
+  {
+   "en": "Manure turns into compost tea when you collect.",
+   "ref": "site/app.js:3554",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kotoran jadi teh kompos saat kamu mengambil hasil."
+  },
+  {
+   "en": "Grown: {n} %",
+   "ref": "site/app.js:3555",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tumbuh: {n} %"
+  },
+  {
+   "en": "{n} eggs waiting · {price} coins each",
+   "ref": "site/app.js:3556",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{n} telur menunggu · {price} koin per butir"
+  },
+  {
+   "en": "{n} L of milk waiting · {price} coins each",
+   "ref": "site/app.js:3556",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{n} L susu menunggu · {price} koin per liter"
+  },
+  {
+   "en": "empty",
+   "ref": "site/app.js:3557",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "kosong"
+  },
+  {
+   "en": "sick!",
+   "ref": "site/app.js:3557",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "sakit!"
+  },
+  {
+   "en": "hungry!",
+   "ref": "site/app.js:3557",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "lapar!"
+  },
+  {
+   "en": "dirty!",
+   "ref": "site/app.js:3557",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "kotor!"
+  },
+  {
+   "en": "too hot: half production",
+   "ref": "site/app.js:3557",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "kepanasan: produksi separuh"
+  },
+  {
+   "en": "happy",
+   "ref": "site/app.js:3557",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "senang"
+  },
+  {
+   "en": "{name} is away in Klaten.",
+   "ref": "site/app.js:3566",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{name} sedang pergi ke Klaten."
+  },
+  {
+   "en": "{name} is over at your farm today.",
+   "ref": "site/app.js:3566",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{name} sedang di kebunmu hari ini.",
+   "also": [
+    "site/app.js:4234"
+   ]
+  },
+  {
+   "en": "{name} is right here.",
+   "ref": "site/app.js:3567",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{name} ada di sini."
+  },
+  {
+   "en": "{name} is at {place}.",
+   "ref": "site/app.js:3567",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{name} ada di {place}.",
+   "also": [
+    "site/app.js:4234"
+   ]
+  },
+  {
+   "en": "Request · by day {n}",
+   "ref": "site/app.js:3569",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Permintaan · sebelum hari ke-{n}"
+  },
+  {
+   "en": "Harvest {n} kg of {crop} (harvests count on their own): {got} / {n} kg",
+   "ref": "site/app.js:3570",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Panen {n} kg {crop} (panen terhitung otomatis): {got} / {n} kg"
+  },
+  {
+   "en": "{n} {unit} of {product} from the basket: {got} / {n} (you have {have})",
+   "ref": "site/app.js:3571",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{n} {unit} {product} dari keranjang: {got} / {n} (kamu punya {have})"
+  },
+  {
+   "en": "Pays {coin} {n} and a heart.",
+   "ref": "site/app.js:3573",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Upah {coin} {n} dan satu hati."
+  },
+  {
+   "en": "Pays {coin} {n} and friendship.",
+   "ref": "site/app.js:3573",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Upah {coin} {n} dan persahabatan."
+  },
+  {
+   "en": "Give from the basket",
+   "ref": "site/app.js:3574",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Beri dari keranjang"
+  },
+  {
+   "en": "Their story is told",
+   "ref": "site/app.js:3578",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ceritanya sudah selesai"
+  },
+  {
+   "en": "His news will come by post.",
+   "ref": "site/app.js:3580",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kabarnya akan datang lewat pos."
+  },
+  {
+   "en": "Their story",
+   "ref": "site/app.js:3581",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ceritanya"
+  },
+  {
+   "en": "The next part at {n} hearts (now {now}).",
+   "ref": "site/app.js:3581",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bagian berikutnya di {n} hati (sekarang {now})."
+  },
+  {
+   "en": "Reward: {what}",
+   "ref": "site/app.js:3583",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hadiah: {what}",
+   "also": [
+    "site/app.js:3647"
+   ]
+  },
+  {
+   "en": "their story",
+   "ref": "site/app.js:3583",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "ceritanya"
+  },
+  {
+   "en": "This part is told on a feast day.",
+   "ref": "site/app.js:3584",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bagian ini diceritakan di hari perayaan."
+  },
+  {
+   "en": "Ready! Walk up and talk to {name} to go on.",
+   "ref": "site/app.js:3584",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Siap! Datangi dan ajak {name} bicara untuk lanjut."
+  },
+  {
+   "en": "Walk up and talk to {name} when it's done.",
+   "ref": "site/app.js:3584",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Datangi dan ajak {name} bicara kalau sudah selesai."
+  },
+  {
+   "en": "Go and find them for a chat.",
+   "ref": "site/app.js:3591",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Cari dia untuk ngobrol."
+  },
+  {
+   "en": "Ask about:",
+   "ref": "site/app.js:3600",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tanya soal:"
+  },
+  {
+   "en": "Give a present from the basket (one a day; they love {likes}):",
+   "ref": "site/app.js:3602",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Beri hadiah dari keranjang (sekali sehari; dia suka {likes}):"
+  },
+  {
+   "en": "The basket is empty.",
+   "ref": "site/app.js:3604",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Keranjang kosong."
+  },
+  {
+   "en": "Present given today ✔",
+   "ref": "site/app.js:3605",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hadiah sudah diberikan hari ini ✔"
+  },
+  {
+   "en": "Done today ✔",
+   "ref": "site/app.js:3607",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Selesai hari ini ✔"
+  },
+  {
+   "en": "once a day · {reward}",
+   "ref": "site/app.js:3607",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "sekali sehari · {reward}"
+  },
+  {
+   "en": "+{n} friendship",
+   "ref": "site/app.js:3607",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "+{n} persahabatan"
+  },
+  {
+   "en": "+{n} coins",
+   "ref": "site/app.js:3607",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "+{n} koin"
+  },
+  {
+   "en": "+{n} {unit} of {product}",
+   "ref": "site/app.js:3608",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "+{n} {unit} {product}"
+  },
+  {
+   "en": "+{n} {item}",
+   "ref": "site/app.js:3608",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "+{n} {item}"
+  },
+  {
+   "en": "At your farm today",
+   "ref": "site/app.js:3614",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Di kebunmu hari ini"
+  },
+  {
+   "en": "Right here",
+   "ref": "site/app.js:3614",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Di sini"
+  },
+  {
+   "en": "Talk",
+   "ref": "site/app.js:3615",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ngobrol"
+  },
+  {
+   "en": "About",
+   "ref": "site/app.js:3615",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tentang",
+   "also": [
+    "site/app.js:3683",
+    "site/app.js:3879"
+   ]
+  },
+  {
+   "en": "NEIGHBOURS ON THE FARM ROAD",
+   "ref": "site/app.js:3616",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "TETANGGA DI JALAN KEBUN"
+  },
+  {
+   "en": "They drop by the farm most mornings. Chat once a day, bring presents and help with their requests. Every 3 points is a heart, and at 2, 5 and 8 hearts they build something for the farm.",
+   "ref": "site/app.js:3616",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mereka mampir ke kebun hampir tiap pagi. Ngobrol sekali sehari, bawa hadiah, dan bantu permintaan mereka. Tiap 3 poin jadi satu hati, dan di 2, 5, dan 8 hati mereka membangun sesuatu untuk kebun."
+  },
+  {
+   "en": "THE VILLAGE",
+   "ref": "site/app.js:3618",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "DESA"
+  },
+  {
+   "en": "Walk west along the main road in front of your house to reach the village. Everyone has a favourite spot; find them there to chat, give presents and spend time together. At 3 and 6 hearts they give you something special.",
+   "ref": "site/app.js:3618",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Jalan ke barat menyusuri jalan utama di depan rumahmu untuk sampai ke desa. Setiap orang punya tempat favorit; temui mereka di sana untuk ngobrol, memberi hadiah, dan menghabiskan waktu bersama. Di 3 dan 6 hati mereka memberimu sesuatu yang istimewa."
+  },
+  {
+   "en": "NEIGHBOURS",
+   "ref": "site/app.js:3620",
+   "who": null,
+   "mood": null,
+   "max": 18,
+   "soft": true,
+   "tr": "TETANGGA"
+  },
+  {
+   "en": "Notebook",
+   "ref": "site/app.js:3627",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Catatan",
+   "also": [
+    "site/diagnose.js:107",
+    "site/diagnose.js:369",
+    "site/diagnose.js:428"
+   ]
+  },
+  {
+   "en": "People",
+   "ref": "site/app.js:3627",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Orang"
+  },
+  {
+   "en": "Village",
+   "ref": "site/app.js:3627",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Desa"
+  },
+  {
+   "en": "Margins",
+   "ref": "site/app.js:3627",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Catatan pinggir"
+  },
+  {
+   "en": "Keepsakes",
+   "ref": "site/app.js:3628",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kenang-kenangan"
+  },
+  {
+   "en": "Letters",
+   "ref": "site/app.js:3628",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Surat"
+  },
+  {
+   "en": "Molaö decides at the Ladunö, one evening soon.",
+   "ref": "site/app.js:3633",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Molaö memutuskan di Ladunö, suatu malam sebentar lagi."
+  },
+  {
+   "en": "The wet season is coming.",
+   "ref": "site/app.js:3633",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Musim hujan akan datang.",
+   "also": [
+    "site/app.js:4174"
+   ]
+  },
+  {
+   "en": "Nearly: the coast has a few more things to tell you first.",
+   "ref": "site/app.js:3634",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hampir: pesisir masih punya beberapa hal untuk diceritakan dulu."
+  },
+  {
+   "en": "Ready: hand it over when you like.",
+   "ref": "site/app.js:3634",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Siap: serahkan kapan saja kamu mau."
+  },
+  {
+   "en": "When it's done, you hand it over yourself.",
+   "ref": "site/app.js:3634",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kalau sudah selesai, kamu sendiri yang menyerahkannya."
+  },
+  {
+   "en": "Done! The page turns by itself in a moment.",
+   "ref": "site/app.js:3635",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Selesai! Halaman akan berganti sendiri sebentar lagi."
+  },
+  {
+   "en": "The page turns by itself when this is done.",
+   "ref": "site/app.js:3635",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Halaman berganti sendiri setelah ini selesai."
+  },
+  {
+   "en": "Ride to Gawalo with Pak Halawa",
+   "ref": "site/app.js:3641",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Naik bus ke Gawalo bersama Pak Halawa"
+  },
+  {
+   "en": "The bus leaves in the morning (05:00 to 11:00).",
+   "ref": "site/app.js:3642",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bus berangkat pagi hari (05:00 sampai 11:00)."
+  },
+  {
+   "en": "Sit by Grandpa's grave, under the jambu",
+   "ref": "site/app.js:3644",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Duduk di makam Kakek, di bawah pohon jambu"
+  },
+  {
+   "en": "PAGE {n} OF {total} · {title}",
+   "ref": "site/app.js:3645",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "HALAMAN {n} DARI {total} · {title}"
+  },
+  {
+   "en": "Drive to Toyawa airport",
+   "ref": "site/app.js:3648",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Berkendara ke bandara Toyawa"
+  },
+  {
+   "en": "Whenever you're ready. The farm runs on after you go, and you can keep playing.",
+   "ref": "site/app.js:3649",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kapan pun kamu siap. Kebun tetap berjalan setelah kamu pergi, dan kamu bisa terus bermain."
+  },
+  {
+   "en": "When it's done, you choose when to go.",
+   "ref": "site/app.js:3649",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kalau sudah selesai, kamu yang memilih kapan pergi."
+  },
+  {
+   "en": "The notebook is finished.",
+   "ref": "site/app.js:3652",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Buku catatan sudah selesai."
+  },
+  {
+   "en": "STORY FUNDS",
+   "ref": "site/app.js:3654",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "DANA CERITA"
+  },
+  {
+   "en": "At {place}",
+   "ref": "site/app.js:3657",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Di {place}"
+  },
+  {
+   "en": "✔ Paid",
+   "ref": "site/app.js:3658",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "✔ Lunas"
+  },
+  {
+   "en": "Pay it",
+   "ref": "site/app.js:3659",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bayar"
+  },
+  {
+   "en": "THE SECOND NOTEBOOK",
+   "ref": "site/app.js:3661",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "BUKU CATATAN KEDUA"
+  },
+  {
+   "en": "Write it",
+   "ref": "site/app.js:3664",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tulis"
+  },
+  {
+   "en": "Alidar Mendrofa wired this farm's first PLC. His last page: “A farm that runs itself, kept by good people, so the family can come home to rest, not to work.”",
+   "ref": "site/app.js:3666",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Alidar Mendrofa memasang PLC pertama kebun ini. Halaman terakhirnya: “Kebun yang berjalan sendiri, dijaga orang-orang baik, supaya keluarga bisa pulang untuk beristirahat, bukan untuk bekerja.”"
+  },
+  {
+   "en": "The notebook",
+   "ref": "site/app.js:3667",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Buku catatan"
+  },
+  {
+   "en": "How it started",
+   "ref": "site/app.js:3667",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Awal mulanya"
+  },
+  {
+   "en": "Replay",
+   "ref": "site/app.js:3667",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Putar ulang",
+   "also": [
+    "site/app.js:3670",
+    "site/app.js:3673",
+    "site/app.js:3684"
+   ]
+  },
+  {
+   "en": "A page you haven't reached",
+   "ref": "site/app.js:3669",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Halaman yang belum kamu capai"
+  },
+  {
+   "en": "MOMENTS",
+   "ref": "site/app.js:3672",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "MOMEN"
+  },
+  {
+   "en": "Everyone on the coast has a story. Make friends and, at 2, 5, 8 and 10 hearts, they'll tell you the next part and ask for your help. A gold ! over someone's head means they're ready.",
+   "ref": "site/app.js:3675",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Setiap orang di pesisir punya cerita. Jalin pertemanan, dan di 2, 5, 8, dan 10 hati mereka akan menceritakan bagian berikutnya dan meminta bantuanmu. Tanda ! emas di atas kepala seseorang berarti dia sudah siap."
+  },
+  {
+   "en": "Away in Klaten",
+   "ref": "site/app.js:3681",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pergi ke Klaten"
+  },
+  {
+   "en": "Story told",
+   "ref": "site/app.js:3681",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Cerita selesai"
+  },
+  {
+   "en": "By post",
+   "ref": "site/app.js:3681",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lewat pos"
+  },
+  {
+   "en": "New",
+   "ref": "site/app.js:3681",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Baru"
+  },
+  {
+   "en": "Ready",
+   "ref": "site/app.js:3681",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Siap",
+   "also": [
+    "site/app.js:4185"
+   ]
+  },
+  {
+   "en": "In progress",
+   "ref": "site/app.js:3681",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Berjalan"
+  },
+  {
+   "en": "Find them",
+   "ref": "site/app.js:3683",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Cari dia"
+  },
+  {
+   "en": "What the farm's money builds for Molaö and the coast. Each project goes up in three stages; every stage counts as a friendship with its patrons (a heart each, two for the last stage), and the farm grows with the village (xp). Grandpa's last pages ask for some of them. Funded so far: {n} of {total} stages.",
+   "ref": "site/app.js:3687",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Apa yang dibangun uang kebun untuk Molaö dan pesisir. Tiap proyek naik dalam tiga tahap; setiap tahap dihitung sebagai persahabatan dengan penyokongnya (satu hati per tahap, dua untuk tahap terakhir), dan kebun ikut tumbuh bersama desa (xp). Halaman-halaman terakhir Kakek meminta beberapa di antaranya. Sudah didanai: {n} dari {total} tahap."
+  },
+  {
+   "en": "✔ Finished",
+   "ref": "site/app.js:3697",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "✔ Selesai"
+  },
+  {
+   "en": "Stage {k} of {n}",
+   "ref": "site/app.js:3697",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tahap {k} dari {n}"
+  },
+  {
+   "en": "Fund it",
+   "ref": "site/app.js:3699",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Danai"
+  },
+  {
+   "en": "Grandpa wrote in the margins of the notebook, in pencil, when something on the farm reminded him. Found: {n} of {total}.",
+   "ref": "site/app.js:3703",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kakek menulis di pinggir halaman buku catatan, dengan pensil, setiap kali sesuatu di kebun mengingatkannya. Ditemukan: {n} dari {total}."
+  },
+  {
+   "en": "A margin note not found yet",
+   "ref": "site/app.js:3705",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Catatan pinggir yang belum ditemukan"
+  },
+  {
+   "en": "Things people gave you along the way: {n} of {total}. Some of them will matter later.",
+   "ref": "site/app.js:3708",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Barang-barang pemberian orang di sepanjang jalan: {n} dari {total}. Beberapa akan berarti nanti."
+  },
+  {
+   "en": "Not yet.",
+   "ref": "site/app.js:3710",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Belum.",
+   "also": [
+    "site/games.js:34"
+   ]
+  },
+  {
+   "en": "from {name}",
+   "ref": "site/app.js:3713",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "dari {name}"
+  },
+  {
+   "en": "No letters yet. Letters come from Gawalo, and from further away.",
+   "ref": "site/app.js:3714",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Belum ada surat. Surat datang dari Gawalo, dan dari tempat yang lebih jauh."
+  },
+  {
+   "en": "STORY",
+   "ref": "site/app.js:3716",
+   "who": null,
+   "mood": null,
+   "max": 18,
+   "soft": true,
+   "tr": "CERITA"
+  },
+  {
+   "en": "HOW MUSHROOMS GROW",
+   "ref": "site/app.js:3721",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "CARA JAMUR TUMBUH"
+  },
+  {
+   "en": "A <b>baglog</b> is a bag of sawdust and rice bran, sterilised and seeded with spawn. First the white mycelium <b>runs</b> through the bag in the dark, faster when the air suits the species. Then <b>pins</b> form and swell into mushrooms, but only in <b>humid</b> air: below the species' humidity they dry and shrink back.",
+   "ref": "site/app.js:3721",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "<b>Baglog</b> adalah kantong berisi serbuk gergaji dan dedak, disterilkan lalu diberi bibit jamur. Mula-mula miselium putih <b>merambat</b> memenuhi kantong dalam gelap, lebih cepat bila udaranya cocok dengan jenisnya. Lalu <b>pin</b> muncul dan membesar jadi jamur, tapi hanya di udara <b>lembap</b>: di bawah kelembapan jenisnya, pin mengering dan mengerut lagi."
+  },
+  {
+   "en": "Pick them when <b>ready</b>, or they drop spores (half the packs) and then rot. After a short <b>rest</b> the bag fruits again, for a few flushes, and then it's <b>spent</b>: take it out for the compost (four bags make a sack of fertilizer).",
+   "ref": "site/app.js:3722",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Petik saat <b>siap</b>, atau jamur melepas spora (pak jadi separuh) lalu busuk. Setelah <b>istirahat</b> sebentar kantong berbuah lagi, untuk beberapa kali panen, lalu <b>habis</b>: keluarkan untuk kompos (empat kantong jadi satu karung pupuk)."
+  },
+  {
+   "en": "Stale air full of CO₂ grows leggy, light mushrooms, so <b>air the house</b> now and then. Hygiene slips a little every hour; a dirty or soaking-wet house lets <b>green mould</b> in, and a mouldy bag spreads it to its neighbours: take it out fast and <b>sweep</b>.",
+   "ref": "site/app.js:3723",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Udara pengap penuh CO₂ menumbuhkan jamur kurus dan ringan, jadi sesekali <b>beri udara rumahnya</b>. Kebersihan turun sedikit tiap jam; rumah yang kotor atau basah kuyup mengundang <b>kapang hijau</b>, dan kantong berkapang menularkannya ke tetangganya: cepat keluarkan dan <b>sapu</b>."
+  },
+  {
+   "en": "A KUMBUNG FOR MUSHROOMS",
+   "ref": "site/app.js:3726",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "KUMBUNG UNTUK JAMUR"
+  },
+  {
+   "en": "A bamboo mushroom house with a thick thatch roof, in the shady top corner of the homestead. One rack holds 12 baglogs. Mushrooms grow in hours, not weeks, and sell well at the market.",
+   "ref": "site/app.js:3727",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Rumah jamur dari bambu beratap ilalang tebal, di pojok atas pekarangan yang teduh. Satu rak muat 12 baglog. Jamur tumbuh dalam hitungan jam, bukan minggu, dan laku di pasar."
+  },
+  {
+   "en": "Build it · {n}",
+   "ref": "site/app.js:3728",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bangun · {n}"
+  },
+  {
+   "en": "Reach level {n} first.",
+   "ref": "site/app.js:3729",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Capai level {n} dulu."
+  },
+  {
+   "en": "WHAT YOU CAN GROW",
+   "ref": "site/app.js:3730",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "YANG BISA DITANAM"
+  },
+  {
+   "en": "{n} flushes · {lo}–{hi} °C, humidity {rh} %+",
+   "ref": "site/app.js:3731",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{n} kali panen · {lo}–{hi} °C, kelembapan {rh} %+"
+  },
+  {
+   "en": "MUSHROOM HOUSE",
+   "ref": "site/app.js:3732",
+   "who": null,
+   "mood": null,
+   "max": 18,
+   "soft": true,
+   "tr": "RUMAH JAMUR",
+   "also": [
+    "site/app.js:3769"
+   ]
+  },
+  {
+   "en": "{n} running",
+   "ref": "site/app.js:3737",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{n} merambat"
+  },
+  {
+   "en": "{n} pinning",
+   "ref": "site/app.js:3737",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{n} tumbuh pin"
+  },
+  {
+   "en": "{n} ready",
+   "ref": "site/app.js:3737",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{n} siap"
+  },
+  {
+   "en": "{n} resting",
+   "ref": "site/app.js:3737",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{n} istirahat"
+  },
+  {
+   "en": "{n} spent",
+   "ref": "site/app.js:3738",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{n} habis"
+  },
+  {
+   "en": "{n} mouldy",
+   "ref": "site/app.js:3738",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{n} berkapang"
+  },
+  {
+   "en": "The racks of baglogs",
+   "ref": "site/app.js:3739",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Rak-rak baglog"
+  },
+  {
+   "en": "Temperature",
+   "ref": "site/app.js:3741",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Suhu"
+  },
+  {
+   "en": "✔ suits them",
+   "ref": "site/app.js:3741",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "✔ cocok"
+  },
+  {
+   "en": "✘ outside their band",
+   "ref": "site/app.js:3741",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "✘ di luar rentangnya"
+  },
+  {
+   "en": "Humidity",
+   "ref": "site/app.js:3742",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kelembapan"
+  },
+  {
+   "en": "✔ pins can grow",
+   "ref": "site/app.js:3742",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "✔ pin bisa tumbuh"
+  },
+  {
+   "en": "✘ too dry for pins",
+   "ref": "site/app.js:3742",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "✘ terlalu kering untuk pin"
+  },
+  {
+   "en": "Stale air (CO₂)",
+   "ref": "site/app.js:3743",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Udara pengap (CO₂)"
+  },
+  {
+   "en": "✘ leggy mushrooms",
+   "ref": "site/app.js:3743",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "✘ jamur kurus"
+  },
+  {
+   "en": "Hygiene",
+   "ref": "site/app.js:3744",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kebersihan"
+  },
+  {
+   "en": "✘ mould risk",
+   "ref": "site/app.js:3744",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "✘ risiko kapang"
+  },
+  {
+   "en": "No baglogs yet: buy some below.",
+   "ref": "site/app.js:3745",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Belum ada baglog: beli di bawah."
+  },
+  {
+   "en": "Pick {n} packs",
+   "ref": "site/app.js:3748",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "one": "Pick {n} pack",
+   "tr": "Petik {n} pak"
+  },
+  {
+   "en": "Mist",
+   "ref": "site/app.js:3749",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Semprot"
+  },
+  {
+   "en": "Air it out",
+   "ref": "site/app.js:3750",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Beri udara"
+  },
+  {
+   "en": "Sweep and lime",
+   "ref": "site/app.js:3751",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sapu dan kapur"
+  },
+  {
+   "en": "Take out {n} old bags",
+   "ref": "site/app.js:3752",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Keluarkan {n} kantong lama"
+  },
+  {
+   "en": "The humidistat mists by itself below 86 %.",
+   "ref": "site/app.js:3754",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Humidistat menyemprot sendiri di bawah 86 %."
+  },
+  {
+   "en": "BUY BAGLOGS",
+   "ref": "site/app.js:3755",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "BELI BAGLOG"
+  },
+  {
+   "en": "room for {n}",
+   "ref": "site/app.js:3755",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "muat {n}"
+  },
+  {
+   "en": "runs in {spawn} h, fruits in {fruit} h · {n} flushes · {lo}–{hi} °C · humidity {rh} %+ · sells {coin} {price} a pack",
+   "ref": "site/app.js:3758",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "merambat dalam {spawn} jam, berbuah dalam {fruit} jam · {n} kali panen · {lo}–{hi} °C · kelembapan {rh} %+ · laku {coin} {price} per pak"
+  },
+  {
+   "en": "Level {n}",
+   "ref": "site/app.js:3763",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Level {n}"
+  },
+  {
+   "en": "Second rack first",
+   "ref": "site/app.js:3763",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Rak kedua dulu"
+  },
+  {
+   "en": "Installed",
+   "ref": "site/app.js:3765",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Terpasang"
+  },
+  {
+   "en": "Install",
+   "ref": "site/app.js:3766",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pasang"
+  },
+  {
+   "en": "Molaö: the market, Toko Hendra, Bengkel Yuni and the stone square.",
+   "ref": "site/app.js:3773",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Molaö: pasar, Toko Hendra, Bengkel Yuni, dan alun-alun batu."
+  },
+  {
+   "en": "Talewu harbour: Ama Dodo's jetty and boats, and the lighthouse.",
+   "ref": "site/app.js:3773",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pelabuhan Talewu: dermaga dan perahu Ama Dodo, dan mercusuar."
+  },
+  {
+   "en": "Fanuwö: Bu Sari's rice paddies on the north-east coast.",
+   "ref": "site/app.js:3774",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Fanuwö: sawah Bu Sari di pesisir timur laut."
+  },
+  {
+   "en": "The farm road: a short walk east to your own gate.",
+   "ref": "site/app.js:3774",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Jalan kebun: jalan kaki sebentar ke timur sampai gerbangmu."
+  },
+  {
+   "en": "Friends ride free! Where to?",
+   "ref": "site/app.js:3776",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Teman naik gratis! Mau ke mana?"
+  },
+  {
+   "en": "Where to? It's {n} coins anywhere on the line.",
+   "ref": "site/app.js:3776",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mau ke mana? {n} koin ke mana saja sepanjang jalur."
+  },
+  {
+   "en": "Free pass",
+   "ref": "site/app.js:3778",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tiket gratis"
+  },
+  {
+   "en": "Ride",
+   "ref": "site/app.js:3778",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Naik"
+  },
+  {
+   "en": "VILLAGE BUS",
+   "ref": "site/app.js:3779",
+   "who": null,
+   "mood": null,
+   "max": 18,
+   "soft": true,
+   "tr": "BUS DESA"
+  },
+  {
+   "en": "Heatwave: 4 °C hotter outside.",
+   "ref": "site/app.js:3792",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Gelombang panas: di luar 4 °C lebih panas."
+  },
+  {
+   "en": "Drought: the well refills slowly.",
+   "ref": "site/app.js:3793",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kekeringan: sumur lambat terisi."
+  },
+  {
+   "en": "Flood: the storm muddied the pens.",
+   "ref": "site/app.js:3793",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Banjir: badai membuat kandang berlumpur."
+  },
+  {
+   "en": "The travelling merchant is at the house.",
+   "ref": "site/app.js:3793",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pedagang keliling ada di rumah."
+  },
+  {
+   "en": "Year {y}, day {d} of {days}. {season}, day {sd} of {sdays}.",
+   "ref": "site/app.js:3794",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tahun {y}, hari {d} dari {days}. {season}, hari {sd} dari {sdays}."
+  },
+  {
+   "en": "Growing faster this season: {crops}.",
+   "ref": "site/app.js:3796",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tumbuh lebih cepat musim ini: {crops}."
+  },
+  {
+   "en": "FORECAST",
+   "ref": "site/app.js:3798",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "PRAKIRAAN"
+  },
+  {
+   "en": "Today",
+   "ref": "site/app.js:3798",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hari ini",
+   "also": [
+    "site/index.html:722"
+   ]
+  },
+  {
+   "en": "Tomorrow",
+   "ref": "site/app.js:3798",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Besok"
+  },
+  {
+   "en": "In 2 days",
+   "ref": "site/app.js:3798",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "2 hari lagi"
+  },
+  {
+   "en": "In 3 days",
+   "ref": "site/app.js:3798",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "3 hari lagi"
+  },
+  {
+   "en": "hot",
+   "ref": "site/app.js:3798",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "panas"
+  },
+  {
+   "en": "THE FARM YEAR",
+   "ref": "site/app.js:3799",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "TAHUN KEBUN"
+  },
+  {
+   "en": "★ festivals: {list}. The weather comes from each season's odds; you can't change it.",
+   "ref": "site/app.js:3800",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "★ perayaan: {list}. Cuaca mengikuti peluang tiap musim; kamu tidak bisa mengubahnya."
+  },
+  {
+   "en": "CALENDAR",
+   "ref": "site/app.js:3801",
+   "who": null,
+   "mood": null,
+   "max": 18,
+   "soft": true,
+   "tr": "KALENDER"
+  },
+  {
+   "en": "TRAVELLING MERCHANT",
+   "ref": "site/app.js:3805",
+   "who": null,
+   "mood": null,
+   "max": 25,
+   "soft": true,
+   "tr": "PEDAGANG KELILING"
+  },
+  {
+   "en": "\"Only today, friend: a {item}, cheaper than in any market.\"",
+   "ref": "site/app.js:3806",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "\"Cuma hari ini, kawan: {item}, lebih murah dari pasar mana pun.\""
+  },
+  {
+   "en": "(market price {n})",
+   "ref": "site/app.js:3808",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "(harga pasar {n})"
+  },
+  {
+   "en": "The merchant has moved on. Maybe another day.",
+   "ref": "site/app.js:3810",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pedagang sudah pergi. Mungkin lain hari."
+  },
+  {
+   "en": "PLAY IT LIKE AN APP",
+   "ref": "site/app.js:3813",
+   "who": null,
+   "mood": null,
+   "max": 25,
+   "soft": true,
+   "tr": "MAINKAN SEPERTI APLIKASI"
+  },
+  {
+   "en": "You are playing the installed app. Nice!",
+   "ref": "site/app.js:3814",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kamu sedang main versi aplikasi. Mantap!"
+  },
+  {
+   "en": "Add the farm to your home screen: it opens full screen like an app, and after the first visit it plays without a connection.",
+   "ref": "site/app.js:3815",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tambahkan kebun ke layar utama: terbuka layar penuh seperti aplikasi, dan setelah kunjungan pertama bisa dimainkan tanpa koneksi."
+  },
+  {
+   "en": "Install the app",
+   "ref": "site/app.js:3816",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pasang aplikasinya"
+  },
+  {
+   "en": "WHAT IS REAL AND WHAT IS GAME",
+   "ref": "site/app.js:3819",
+   "who": null,
+   "mood": null,
+   "max": 35,
+   "soft": true,
+   "tr": "MANA YANG NYATA, MANA YANG GAME"
+  },
+  {
+   "en": "<b>Real:</b> the PLC program {file} runs unmodified in an IEC 61131-3 interpreter, scan by scan (50 ms), in your browser: one copy for each greenhouse. It is the same file that passes the automated tests and runs on OpenPLC Runtime v4.",
+   "ref": "site/app.js:3820",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "<b>Nyata:</b> program PLC {file} berjalan tanpa diubah di interpreter IEC 61131-3, scan demi scan (50 ms), di browsermu: satu salinan untuk tiap rumah kaca. Ini file yang sama yang lolos tes otomatis dan berjalan di OpenPLC Runtime v4."
+  },
+  {
+   "en": "<b>Model:</b> each greenhouse — weather, air, crop water use, pump and dripper hydraulics, nutrient and pH chemistry — is a physics model. The PLC only sees it through its sensors. The map draws the physical plant; the panels show what the sensors say.",
+   "ref": "site/app.js:3821",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "<b>Model:</b> tiap rumah kaca — cuaca, udara, pemakaian air tanaman, hidraulika pompa dan penetes, kimia nutrisi dan pH — adalah model fisika. PLC hanya melihatnya lewat sensornya. Peta menggambar instalasi fisiknya; panel menunjukkan apa kata sensor."
+  },
+  {
+   "en": "<b>Upgrades:</b> the shade net, pad-and-fan cooling, fogging and light-sum watering are functions the PLC always has; until you buy the hardware their set points are parked where they never act.",
+   "ref": "site/app.js:3822",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "<b>Peningkatan:</b> jaring peneduh, pendingin pad-kipas, pengabutan, dan siram per cahaya adalah fungsi yang selalu ada di PLC; sampai kamu membeli perangkatnya, setpoint-nya diparkir di nilai yang tak pernah aktif."
+  },
+  {
+   "en": "<b>Game:</b> crops, animals, land, coins, levels, items, problems and achievements are added for this page, on an accelerated clock.",
+   "ref": "site/app.js:3823",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "<b>Game:</b> tanaman, hewan, lahan, koin, level, barang, masalah, dan pencapaian ditambahkan untuk halaman ini, dengan jam yang dipercepat."
+  },
+  {
+   "en": "Animal sprites and the soil texture: supplied by the author. Farmer character: GelasTinta character pack.",
+   "ref": "site/app.js:3824",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sprite hewan dan tekstur tanah: disediakan oleh pembuat. Karakter petani: paket karakter GelasTinta."
+  },
+  {
+   "en": "Project, documents and tests",
+   "ref": "site/app.js:3825",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Proyek, dokumen, dan tes"
+  },
+  {
+   "en": "Homestead",
+   "ref": "site/app.js:3830",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pekarangan rumah"
+  },
+  {
+   "en": "Coop + sty",
+   "ref": "site/app.js:3830",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kandang ayam + babi"
+  },
+  {
+   "en": "Cow barn",
+   "ref": "site/app.js:3830",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kandang sapi"
+  },
+  {
+   "en": "Sheep meadow",
+   "ref": "site/app.js:3830",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Padang domba"
+  },
+  {
+   "en": "Fish pond",
+   "ref": "site/app.js:3830",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kolam ikan"
+  },
+  {
+   "en": "Mango grove",
+   "ref": "site/app.js:3830",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kebun mangga"
+  },
+  {
+   "en": "The farm is nine plots. Buy the ones next to land you own to grow in any direction.",
+   "ref": "site/app.js:3831",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kebun ini terdiri dari sembilan petak. Beli petak di sebelah lahanmu untuk berkembang ke segala arah."
+  },
+  {
+   "en": "owned",
+   "ref": "site/app.js:3835",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "milikmu"
+  },
+  {
+   "en": "beyond reach",
+   "ref": "site/app.js:3835",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "di luar jangkauan"
+  },
+  {
+   "en": "tap to buy",
+   "ref": "site/app.js:3836",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "ketuk untuk beli"
+  },
+  {
+   "en": "Zoom in",
+   "ref": "site/app.js:3838",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Perbesar",
+   "also": [
+    "site/app.js:3880"
+   ]
+  },
+  {
+   "en": "Zoom out",
+   "ref": "site/app.js:3838",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Perkecil",
+   "also": [
+    "site/app.js:3880"
+   ]
+  },
+  {
+   "en": "MAP",
+   "ref": "site/app.js:3839",
+   "who": null,
+   "mood": null,
+   "max": 18,
+   "soft": true,
+   "tr": "PETA"
+  },
+  {
+   "en": "a second greenhouse with its own PLC",
+   "ref": "site/app.js:3843",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "rumah kaca kedua dengan PLC sendiri"
+  },
+  {
+   "en": "a third greenhouse with its own PLC",
+   "ref": "site/app.js:3843",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "rumah kaca ketiga dengan PLC sendiri"
+  },
+  {
+   "en": "a chicken coop and a pig sty",
+   "ref": "site/app.js:3843",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "kandang ayam dan kandang babi"
+  },
+  {
+   "en": "a cow barn",
+   "ref": "site/app.js:3844",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "kandang sapi"
+  },
+  {
+   "en": "a sheep meadow",
+   "ref": "site/app.js:3844",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "padang domba"
+  },
+  {
+   "en": "a fish pond",
+   "ref": "site/app.js:3844",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "kolam ikan"
+  },
+  {
+   "en": "a mango grove",
+   "ref": "site/app.js:3844",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "kebun mangga"
+  },
+  {
+   "en": "Wild land. Once it is yours, it has room for {what}.",
+   "ref": "site/app.js:3846",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lahan liar. Setelah jadi milikmu, ada ruang untuk {what}."
+  },
+  {
+   "en": "Buy the land next to it first.",
+   "ref": "site/app.js:3847",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Beli lahan di sebelahnya dulu."
+  },
+  {
+   "en": "Thirty-four kilometres down the coast road. The big market buys once a day, Nenek expects you once a season, and the wholesaler sells seed in packs of {n} at {pct} % off.",
+   "ref": "site/app.js:3853",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tiga puluh empat kilometer menyusuri jalan pesisir. Pasar besar membeli sekali sehari, Nenek menunggumu sekali semusim, dan pedagang grosir menjual bibit per pak isi {n} dengan diskon {pct} %."
+  },
+  {
+   "en": "Nenek Aminah's house",
+   "ref": "site/app.js:3855",
+   "who": null,
+   "mood": null,
+   "max": 26,
+   "soft": true,
+   "tr": "Rumah Nenek Aminah"
+  },
+  {
+   "en": "Lunch, twice. She sends you home with ginger tea and seed coating.",
+   "ref": "site/app.js:3855",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Makan siang, dua kali. Dia membekalimu teh jahe dan pelapis bibit."
+  },
+  {
+   "en": "Visited",
+   "ref": "site/app.js:3856",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sudah dikunjungi"
+  },
+  {
+   "en": "You've been this season",
+   "ref": "site/app.js:3856",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kamu sudah datang musim ini"
+  },
+  {
+   "en": "Visit",
+   "ref": "site/app.js:3857",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kunjungi"
+  },
+  {
+   "en": "The big market pays {pct} % more for the whole basket.",
+   "ref": "site/app.js:3858",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pasar besar membayar {pct} % lebih untuk seluruh keranjang."
+  },
+  {
+   "en": "Sold here today",
+   "ref": "site/app.js:3859",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Terjual di sini hari ini"
+  },
+  {
+   "en": "The basket is empty",
+   "ref": "site/app.js:3859",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Keranjang kosong"
+  },
+  {
+   "en": "Sell the basket",
+   "ref": "site/app.js:3860",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Jual keranjang"
+  },
+  {
+   "en": "THE SEED WHOLESALER",
+   "ref": "site/app.js:3862",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "PEDAGANG GROSIR BIBIT"
+  },
+  {
+   "en": "Pause",
+   "ref": "site/app.js:3868",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Jeda",
+   "also": [
+    "site/app.js:4394"
+   ]
+  },
+  {
+   "en": "Max",
+   "ref": "site/app.js:3868",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Maks"
+  },
+  {
+   "en": "SPEED",
+   "ref": "site/app.js:3870",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "KECEPATAN"
+  },
+  {
+   "en": "Next morning",
+   "ref": "site/app.js:3871",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Besok pagi"
+  },
+  {
+   "en": "SEASON",
+   "ref": "site/app.js:3872",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "MUSIM"
+  },
+  {
+   "en": "FARM",
+   "ref": "site/app.js:3873",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "KEBUN"
+  },
+  {
+   "en": "Hide farmer",
+   "ref": "site/app.js:3876",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sembunyikan petani"
+  },
+  {
+   "en": "Problems: on",
+   "ref": "site/app.js:3877",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Masalah: nyala"
+  },
+  {
+   "en": "Problems: off",
+   "ref": "site/app.js:3877",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Masalah: mati"
+  },
+  {
+   "en": "Install app",
+   "ref": "site/app.js:3878",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pasang aplikasi"
+  },
+  {
+   "en": "Sound: on",
+   "ref": "site/app.js:3881",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Suara: nyala"
+  },
+  {
+   "en": "Sound: off",
+   "ref": "site/app.js:3881",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Suara: mati"
+  },
+  {
+   "en": "Music volume",
+   "ref": "site/app.js:3883",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Volume musik"
+  },
+  {
+   "en": "Show me around",
+   "ref": "site/app.js:3884",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ajak keliling"
+  },
+  {
+   "en": "CHEATS",
+   "ref": "site/app.js:3886",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "CHEAT"
+  },
+  {
+   "en": "What are you cooking?",
+   "ref": "site/app.js:3886",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lagi masak apa?"
+  },
+  {
+   "en": "Cheat",
+   "ref": "site/app.js:3886",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Cheat"
+  },
+  {
+   "en": "Run",
+   "ref": "site/app.js:3887",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Jalankan"
+  },
+  {
+   "en": "This farm has used cheats.",
+   "ref": "site/app.js:3888",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kebun ini sudah memakai cheat."
+  },
+  {
+   "en": "Running as an app.",
+   "ref": "site/app.js:3889",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Berjalan sebagai aplikasi."
+  },
+  {
+   "en": "Install it to play full screen from your home screen.",
+   "ref": "site/app.js:3889",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pasang untuk main layar penuh dari layar utama."
+  },
+  {
+   "en": "The PLC program is real; the farm around it is a game.",
+   "ref": "site/app.js:3890",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Program PLC-nya nyata; kebun di sekitarnya adalah game."
+  },
+  {
+   "en": "How it works",
+   "ref": "site/app.js:3890",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Cara kerjanya"
+  },
+  {
+   "en": "MORE",
+   "ref": "site/app.js:3891",
+   "who": null,
+   "mood": null,
+   "max": 18,
+   "tr": "LAINNYA"
+  },
+  {
+   "en": "{v} /kg",
+   "ref": "site/app.js:3896",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{v} /kg"
+  },
+  {
+   "en": "The buyer wants {what} by day {n}.",
+   "ref": "site/app.js:3897",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pembeli mau {what} sebelum hari ke-{n}."
+  },
+  {
+   "en": "Harvests of it count automatically.",
+   "ref": "site/app.js:3898",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hasil panennya terhitung otomatis."
+  },
+  {
+   "en": "Collect it from your animals, then deliver it from the basket (you have {n}).",
+   "ref": "site/app.js:3898",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kumpulkan dari hewanmu, lalu antar dari keranjang (kamu punya {n})."
+  },
+  {
+   "en": "Bonus when it's full: {coin} {n}.",
+   "ref": "site/app.js:3899",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bonus saat penuh: {coin} {n}."
+  },
+  {
+   "en": "Deliver from the basket",
+   "ref": "site/app.js:3901",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Antar dari keranjang"
+  },
+  {
+   "en": "No buyer today. Orders come with the morning.",
+   "ref": "site/app.js:3902",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Belum ada pembeli hari ini. Pesanan datang bersama pagi."
+  },
+  {
+   "en": "TODAY'S PRICES",
+   "ref": "site/app.js:3903",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "HARGA HARI INI"
+  },
+  {
+   "en": "BUYER'S ORDER",
+   "ref": "site/app.js:3904",
+   "who": null,
+   "mood": null,
+   "max": 18,
+   "soft": true,
+   "tr": "PESANAN PEMBELI"
+  },
+  {
+   "en": "Crop tree",
+   "ref": "site/app.js:3907",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pohon tanaman"
+  },
+  {
+   "en": "Upgrade tree",
+   "ref": "site/app.js:3907",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pohon peningkatan"
+  },
+  {
+   "en": "TREES",
+   "ref": "site/app.js:3910",
+   "who": null,
+   "mood": null,
+   "max": 18,
+   "soft": true,
+   "tr": "POHON"
+  },
+  {
+   "en": "harvested / owned",
+   "ref": "site/app.js:3911",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "dipanen / dimiliki"
+  },
+  {
+   "en": "ready to plant or buy",
+   "ref": "site/app.js:3911",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "siap ditanam atau dibeli"
+  },
+  {
+   "en": "locked",
+   "ref": "site/app.js:3911",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "terkunci"
+  },
+  {
+   "en": "Harvest a crop to open the ones below it. Some need an upgrade or a level too.",
+   "ref": "site/app.js:3913",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Panen satu tanaman untuk membuka yang di bawahnya. Beberapa juga butuh peningkatan atau level."
+  },
+  {
+   "en": "Tools are the roots. Each upgrade needs the one above it. Click a node to buy or build it.",
+   "ref": "site/app.js:3914",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Alat adalah akarnya. Tiap peningkatan butuh yang di atasnya. Klik satu simpul untuk membeli atau membangunnya."
+  },
+  {
+   "en": "An empty lot. A new greenhouse here gets its own PLC running the same program.",
+   "ref": "site/app.js:3919",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lahan kosong. Rumah kaca baru di sini punya PLC sendiri yang menjalankan program yang sama."
+  },
+  {
+   "en": "Build {house} first.",
+   "ref": "site/app.js:3920",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bangun {house} dulu."
+  },
+  {
+   "en": "LOT {house}",
+   "ref": "site/app.js:3921",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "LAHAN {house}"
+  },
+  {
+   "en": "✔ harvested · {v}/kg",
+   "ref": "site/app.js:3984",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "✔ dipanen · {v}/kg"
+  },
+  {
+   "en": "Plant it · LV{n}",
+   "ref": "site/app.js:3984",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tanam · LV{n}"
+  },
+  {
+   "en": "✔ in the toolbox",
+   "ref": "site/app.js:3993",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "✔ di kotak alat"
+  },
+  {
+   "en": "Buy · {n} coins",
+   "ref": "site/app.js:3993",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Beli · {n} koin"
+  },
+  {
+   "en": "✔ installed",
+   "ref": "site/app.js:3997",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "✔ terpasang"
+  },
+  {
+   "en": "after {list}",
+   "ref": "site/app.js:3997",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "setelah {list}"
+  },
+  {
+   "en": "{n} coins · LV{lv}",
+   "ref": "site/app.js:3998",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{n} koin · LV{lv}"
+  },
+  {
+   "en": "Sun sensor",
+   "ref": "site/app.js:4004",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sensor matahari"
+  },
+  {
+   "en": "Clear film",
+   "ref": "site/app.js:4004",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Plastik bening"
+  },
+  {
+   "en": "Cooling",
+   "ref": "site/app.js:4004",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pendingin"
+  },
+  {
+   "en": "Fogging",
+   "ref": "site/app.js:4004",
+   "who": null,
+   "mood": null,
+   "max": 20,
+   "soft": true,
+   "tr": "Pengabutan",
+   "also": [
+    "site/diagnose.js:57"
+   ]
+  },
+  {
+   "en": "Robot",
+   "ref": "site/app.js:4004",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Robot"
+  },
+  {
+   "en": "Cold room",
+   "ref": "site/app.js:4004",
+   "who": null,
+   "mood": null,
+   "max": 20,
+   "soft": true,
+   "tr": "Ruang pendingin"
+  },
+  {
+   "en": "Wrench",
+   "ref": "site/app.js:4005",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kunci pas"
+  },
+  {
+   "en": "Multimeter",
+   "ref": "site/app.js:4005",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Multimeter"
+  },
+  {
+   "en": "Ladder",
+   "ref": "site/app.js:4005",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tangga"
+  },
+  {
+   "en": "{crop} is locked: {why}",
+   "ref": "site/app.js:4010",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{crop} terkunci: {why}",
+   "also": [
+    "site/app.js:4330"
+   ]
+  },
+  {
+   "en": "{crop} seed ready: click an empty bed",
+   "ref": "site/app.js:4011",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bibit {crop} siap: klik bedengan kosong",
+   "also": [
+    "site/app.js:4332"
+   ]
+  },
+  {
+   "en": "Needs {list}",
+   "ref": "site/app.js:4017",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Butuh {list}"
+  },
+  {
+   "en": "level {n}",
+   "ref": "site/app.js:4029",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "level {n}"
+  },
+  {
+   "en": "roadblock ahead",
+   "ref": "site/app.js:4029",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "ada hambatan di depan"
+  },
+  {
+   "en": "Buy the land next to it first",
+   "ref": "site/app.js:4093",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Beli lahan di sebelahnya dulu"
+  },
+  {
+   "en": "+{n} catfish into the basket.",
+   "ref": "site/app.js:4106",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "+{n} lele masuk keranjang."
+  },
+  {
+   "en": "Start a new farm? Coins, buildings, upgrades and achievements in this browser are reset.",
+   "ref": "site/app.js:4143",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mulai kebun baru? Koin, bangunan, peningkatan, dan pencapaian di browser ini akan direset."
+  },
+  {
+   "en": "PAGE {n} · {t}",
+   "ref": "site/app.js:4171",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "HALAMAN {n} · {t}"
+  },
+  {
+   "en": "Molaö decides at the Ladunö",
+   "ref": "site/app.js:4174",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Molaö memutuskan di Ladunö"
+  },
+  {
+   "en": "Nearly: a few more things first",
+   "ref": "site/app.js:4174",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hampir: beberapa hal lagi dulu"
+  },
+  {
+   "en": "Done! The page turns soon",
+   "ref": "site/app.js:4174",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Selesai! Halaman segera berganti"
+  },
+  {
+   "en": "SECOND NOTEBOOK · {t}",
+   "ref": "site/app.js:4177",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "BUKU CATATAN KEDUA · {t}"
+  },
+  {
+   "en": "{name}: {what}",
+   "ref": "site/app.js:4185",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{name}: {what}",
+   "also": [
+    "site/app.js:4199"
+   ]
+  },
+  {
+   "en": "feast day",
+   "ref": "site/app.js:4185",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "hari perayaan"
+  },
+  {
+   "en": "{t} · stage {k}/{n}",
+   "ref": "site/app.js:4196",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{t} · tahap {k}/{n}"
+  },
+  {
+   "en": "Order: {what}",
+   "ref": "site/app.js:4198",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pesanan: {what}"
+  },
+  {
+   "en": "day {d}",
+   "ref": "site/app.js:4200",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "hari {d}"
+  },
+  {
+   "en": "Page {n}",
+   "ref": "site/app.js:4211",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hlm. {n}"
+  },
+  {
+   "en": "{n} stories",
+   "ref": "site/app.js:4211",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{n} cerita"
+  },
+  {
+   "en": "✔ All caught up",
+   "ref": "site/app.js:4211",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "✔ Semua beres"
+  },
+  {
+   "en": "Go to {who}",
+   "ref": "site/app.js:4223",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Temui {who}"
+  },
+  {
+   "en": "+{n} more",
+   "ref": "site/app.js:4224",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "+{n} lagi"
+  },
+  {
+   "en": "Home",
+   "ref": "site/app.js:4253",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pulang"
+  },
+  {
+   "en": "Coop",
+   "ref": "site/app.js:4253",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kandang ayam"
+  },
+  {
+   "en": "Barn",
+   "ref": "site/app.js:4253",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lumbung"
+  },
+  {
+   "en": "Meadow",
+   "ref": "site/app.js:4253",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Padang rumput"
+  },
+  {
+   "en": "Pond",
+   "ref": "site/app.js:4253",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kolam"
+  },
+  {
+   "en": "Grove",
+   "ref": "site/app.js:4253",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kebun buah"
+  },
+  {
+   "en": "YEAR {y} · DAY {d}",
+   "ref": "site/app.js:4257",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "TAHUN {y} · HARI {d}"
+  },
+  {
+   "en": "{x}× real time · {n} PLCs running",
+   "ref": "site/app.js:4264",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "one": "{x}× real time · {n} PLC running",
+   "tr": "{x}× waktu nyata · {n} PLC berjalan"
+  },
+  {
+   "en": "{n}h",
+   "ref": "site/app.js:4266",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{n} jam"
+  },
+  {
+   "en": "Today's forecast",
+   "ref": "site/app.js:4268",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Prakiraan hari ini"
+  },
+  {
+   "en": "Heatwave",
+   "ref": "site/app.js:4268",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Gelombang panas"
+  },
+  {
+   "en": "Sells high today: {n} more beds",
+   "ref": "site/app.js:4269",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "one": "Sells high today: {n} more bed",
+   "tr": "Laku mahal hari ini: {n} bedengan lagi"
+  },
+  {
+   "en": "Cheap today",
+   "ref": "site/app.js:4270",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Murah hari ini"
+  },
+  {
+   "en": "The buyer's order",
+   "ref": "site/app.js:4271",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pesanan pembeli"
+  },
+  {
+   "en": "locked: {why}",
+   "ref": "site/app.js:4320",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "terkunci: {why}"
+  },
+  {
+   "en": "No {crop} seed left: buy a packet",
+   "ref": "site/app.js:4331",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bibit {crop} habis: beli sebungkus"
+  },
+  {
+   "en": "An empty box: pick something from All",
+   "ref": "site/app.js:4342",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kotak kosong: pilih sesuatu dari Semua"
+  },
+  {
+   "en": "Every seed, item and the basket",
+   "ref": "site/app.js:4343",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Semua bibit, barang, dan keranjang"
+  },
+  {
+   "en": "All ▸",
+   "ref": "site/app.js:4344",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Semua ▸"
+  },
+  {
+   "en": "Pick a seed or an item: it goes on your bar and is ready to use. The bar holds {n}; keys 1 to {n} pick them.",
+   "ref": "site/app.js:4352",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pilih bibit atau barang: masuk ke bilahmu dan siap dipakai. Bilah muat {n}; tombol 1 sampai {n} memilihnya."
+  },
+  {
+   "en": "Items",
+   "ref": "site/app.js:4354",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Barang"
+  },
+  {
+   "en": "Basket",
+   "ref": "site/app.js:4355",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Keranjang"
+  },
+  {
+   "en": "{product}: {n} in the basket. Tap to sell.",
+   "ref": "site/app.js:4356",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{product}: {n} di keranjang. Ketuk untuk jual."
+  },
+  {
+   "en": "Empty. Harvest a bed and the crop lands here, ready to sell.",
+   "ref": "site/app.js:4357",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kosong. Panen bedengan dan hasilnya masuk ke sini, siap dijual."
+  },
+  {
+   "en": "SEEDS & ITEMS",
+   "ref": "site/app.js:4358",
+   "who": null,
+   "mood": null,
+   "max": 18,
+   "soft": true,
+   "tr": "BIBIT & BARANG"
+  },
+  {
+   "en": "Pick a seed, then click an empty bed. Click a ripe bed to harvest. Drag the farm to look around.",
+   "ref": "site/app.js:4382",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pilih bibit, lalu klik bedengan kosong. Klik bedengan matang untuk panen. Seret kebun untuk melihat sekeliling."
+  },
+  {
+   "en": "{n} packets ({price} each) · {kg} coins/kg · likes {lo}–{hi} °C · EC {ec}",
+   "ref": "site/app.js:4384",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{n} bungkus ({price} per bungkus) · {kg} koin/kg · suka {lo}–{hi} °C · EC {ec}"
+  },
+  {
+   "en": "{n} d · {kg} kg/m²",
+   "ref": "site/app.js:4385",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{n} h · {kg} kg/m²"
+  },
+  {
+   "en": "1× real time",
+   "ref": "site/app.js:4394",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "1× waktu nyata"
+  },
+  {
+   "en": "As fast as this device can",
+   "ref": "site/app.js:4394",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Secepat perangkat ini bisa"
+  },
+  {
+   "en": "Skip to the next morning",
+   "ref": "site/app.js:4395",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lompat ke pagi berikutnya"
+  },
+  {
+   "en": "Calendar: seasons, festivals and the forecast",
+   "ref": "site/app.js:4400",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kalender: musim, perayaan, dan prakiraan"
+  },
+  {
+   "en": "Farm",
+   "ref": "site/app.js:4402",
+   "who": null,
+   "mood": null,
+   "max": 8,
+   "tr": "Kebun"
+  },
+  {
+   "en": "Paused: tap to play",
+   "ref": "site/app.js:4417",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dijeda: ketuk untuk main"
+  },
+  {
+   "en": "Speed {v}: tap to change",
+   "ref": "site/app.js:4417",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kecepatan {v}: ketuk untuk ganti"
+  },
+  {
+   "en": "max",
+   "ref": "site/app.js:4417",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "maks"
+  },
+  {
+   "en": "Installed: open it from your home screen",
+   "ref": "site/app.js:4425",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Terpasang: buka dari layar utama"
+  },
+  {
+   "en": "<b>Android (Chrome):</b> tap {menu} at the top right, then <i>Install app</i> or <i>Add to Home screen</i>, then <i>Install</i>.",
+   "ref": "site/app.js:4435",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "<b>Android (Chrome):</b> ketuk {menu} di kanan atas, lalu <i>Instal aplikasi</i> atau <i>Tambahkan ke layar utama</i>, lalu <i>Instal</i>."
+  },
+  {
+   "en": "<b>iPhone and iPad (Safari):</b> tap the Share button {share}, scroll down, tap <i>Add to Home Screen</i>, then <i>Add</i>. In another app's browser, open the page in Safari first.",
+   "ref": "site/app.js:4436",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "<b>iPhone dan iPad (Safari):</b> ketuk tombol Bagikan {share}, gulir ke bawah, ketuk <i>Tambah ke Layar Utama</i>, lalu <i>Tambah</i>. Di browser dalam aplikasi lain, buka dulu halamannya di Safari."
+  },
+  {
+   "en": "<b>Computer (Chrome or Edge):</b> click the install icon at the right of the address bar, or open the browser menu and choose <i>Install</i>.",
+   "ref": "site/app.js:4437",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "<b>Komputer (Chrome atau Edge):</b> klik ikon instal di kanan bilah alamat, atau buka menu browser dan pilih <i>Instal</i>."
+  },
+  {
+   "en": "Loading Python (Pyodide)…",
+   "ref": "site/app.js:4446",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Memuat Python (Pyodide)…",
+   "also": [
+    "site/screens.js:43",
+    "site/index.html:757"
+   ]
+  },
+  {
+   "en": "Loading the PLC program and the plant model…",
+   "ref": "site/app.js:4446",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Memuat program PLC dan model instalasi…"
+  },
+  {
+   "en": "Compiling greenhouse.st…",
+   "ref": "site/app.js:4447",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mengompilasi greenhouse.st…"
+  },
+  {
+   "en": "Save could not be read, starting a new farm.",
+   "ref": "site/app.js:4447",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Simpanan tidak bisa dibaca, memulai kebun baru."
+  },
+  {
+   "en": "Sim error: {err}",
+   "ref": "site/app.js:4448",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Galat simulasi: {err}"
+  },
+  {
+   "en": "Could not start: {err}",
+   "ref": "site/app.js:4461",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tidak bisa mulai: {err}"
+  },
+  {
+   "en": "Your save could not be read: it is kept aside as gh1-farm-broken, and a new farm has started.",
+   "ref": "site/app.js:4464",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Simpananmu tidak bisa dibaca: disimpan terpisah sebagai gh1-farm-broken, dan kebun baru sudah dimulai."
+  },
+  {
+   "en": "Offline: the story stays in English until your language can be downloaded.",
+   "ref": "site/app.js:4470",
+   "who": null,
+   "mood": null,
+   "max": 120,
+   "soft": true,
+   "tr": "Offline: cerita tetap berbahasa Inggris sampai bahasamu bisa diunduh."
+  },
+  {
+   "en": "+{n} xp",
+   "ref": "site/app.js:4486",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "+{n} xp",
+   "also": [
+    "site/app.js:4519"
+   ]
+  },
+  {
+   "en": "Harvested {kg} kg · +{coins} coins",
+   "ref": "site/app.js:4488",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Panen {kg} kg · +{coins} koin"
+  },
+  {
+   "en": "Planted {crop} in {house} bed {n}",
+   "ref": "site/app.js:4489",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Menanam {crop} di {house} bedengan {n}"
+  },
+  {
+   "en": "The big market paid {n} coins for the basket",
+   "ref": "site/app.js:4491",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pasar besar membayar {n} koin untuk keranjang"
+  },
+  {
+   "en": "Nenek fed me twice, sent me home with her ginger tea and a bag of seed coating, and told me I look thin.",
+   "ref": "site/app.js:4493",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nenek memberiku makan dua kali, membekaliku teh jahe dan sekantong pelapis bibit, lalu bilang aku kelihatan kurus."
+  },
+  {
+   "en": "{n} packets of {crop} seed · {coins} coins",
+   "ref": "site/app.js:4497",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{n} bungkus bibit {crop} · {coins} koin"
+  },
+  {
+   "en": "Bought {item}",
+   "ref": "site/app.js:4499",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Membeli {item}"
+  },
+  {
+   "en": "Sold {n} {unit} · +{coins} coins",
+   "ref": "site/app.js:4501",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Terjual {n} {unit} · +{coins} koin"
+  },
+  {
+   "en": "Our kumbung is up! Buy a few oyster baglogs to start: they're forgiving. Keep the air humid (mist it), air it out now and then, and keep it clean, or green mould moves in.",
+   "ref": "site/app.js:4504",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kumbung kita sudah berdiri! Beli beberapa baglog jamur tiram untuk mulai: mereka pemaaf. Jaga udara tetap lembap (semprot), sesekali beri udara, dan jaga kebersihan, atau kapang hijau masuk."
+  },
+  {
+   "en": "{n} {mushroom} baglogs on the rack",
+   "ref": "site/app.js:4505",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "one": "{n} {mushroom} baglog on the rack",
+   "tr": "{n} baglog {mushroom} di rak"
+  },
+  {
+   "en": "Picked {list} · into the basket",
+   "ref": "site/app.js:4506",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Memetik {list} · masuk keranjang"
+  },
+  {
+   "en": "{n} {product}",
+   "ref": "site/app.js:4506",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{n} {product}"
+  },
+  {
+   "en": "Misted · humidity {n} %",
+   "ref": "site/app.js:4507",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Disemprot · kelembapan {n} %"
+  },
+  {
+   "en": "Doors open, fresh air in",
+   "ref": "site/app.js:4508",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pintu dibuka, udara segar masuk"
+  },
+  {
+   "en": "Swept and limed: spotless",
+   "ref": "site/app.js:4509",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Disapu dan dikapur: bersih kinclong"
+  },
+  {
+   "en": "Took out {n} bags",
+   "ref": "site/app.js:4510",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mengeluarkan {n} kantong"
+  },
+  {
+   "en": "+{n} fertilizer",
+   "ref": "site/app.js:4510",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "+{n} pupuk"
+  },
+  {
+   "en": "Installed: {item}",
+   "ref": "site/app.js:4511",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Terpasang: {item}"
+  },
+  {
+   "en": "Delivered {n} to the buyer",
+   "ref": "site/app.js:4513",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mengantar {n} ke pembeli"
+  },
+  {
+   "en": "Bought from the merchant: find it in the market's Cosmetics tab",
+   "ref": "site/app.js:4514",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dibeli dari pedagang: cari di tab Tampilan di pasar"
+  },
+  {
+   "en": "{n} {unit} of {product} into the basket (worth {value})",
+   "ref": "site/app.js:4520",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{n} {unit} {product} masuk keranjang (senilai {value})"
+  },
+  {
+   "en": "+{n} compost tea",
+   "ref": "site/app.js:4521",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "+{n} teh kompos"
+  }
+ ],
+ "retired": [
+  {
+   "en": "Ama Faogöli tells the story of Sowaya and the first stone of the Löwatö, and why nobody stands on the top one. It takes all afternoon. It is worth it.",
+   "ref": "site/app.js:3123",
+   "tr": "Ama Faogöli menuturkan kisah Sowaya dan batu pertama Löwatö, dan mengapa tak seorang pun berdiri di batu paling atas. Butuh sepanjang sore. Sepadan."
+  },
+  {
+   "en": "Rozi holds the string, Lina runs, and the kite climbs on the sea breeze until it's a red dot over the river. Ina claps from the porch.",
+   "ref": "site/app.js:3129",
+   "tr": "Rozi memegang benang, Lina berlari, dan layangan naik terbawa angin laut sampai jadi titik merah di atas sungai. Ina bertepuk tangan dari teras."
+  },
+  {
+   "en": "A pig is a savings account with ears. The bank in Gawalo has no ears.",
+   "ref": "site/app.js:3138",
+   "tr": "Babi itu tabungan bertelinga. Bank di Gawalo tidak punya telinga."
+  },
+  {
+   "en": "Tank T-201",
+   "ref": "site/app.js:3335",
+   "tr": "Tangki T-201"
+  },
+  {
+   "en": "Shade net",
+   "ref": "site/app.js:3361",
+   "tr": "Paranet"
+  },
+  {
+   "en": "none",
+   "ref": "site/app.js:3369",
+   "tr": "tidak ada"
+  },
+  {
+   "en": "Ranch",
+   "ref": "site/app.js:3426",
+   "tr": "Peternakan"
+  },
+  {
+   "en": "Keepsakes",
+   "ref": "site/app.js:3585",
+   "tr": "Kenang-kenangan"
+  },
+  {
+   "en": "Homestead",
+   "ref": "site/app.js:3787",
+   "tr": "Pekarangan"
+  },
+  {
+   "en": "Cow barn",
+   "ref": "site/app.js:3787",
+   "tr": "Kandang sapi"
+  },
+  {
+   "en": "Sheep meadow",
+   "ref": "site/app.js:3787",
+   "tr": "Padang domba"
+  },
+  {
+   "en": "Fish pond",
+   "ref": "site/app.js:3787",
+   "tr": "Kolam ikan"
+  },
+  {
+   "en": "Mango grove",
+   "ref": "site/app.js:3787",
+   "tr": "Kebun mangga"
+  },
+  {
+   "en": "Fogging",
+   "ref": "site/app.js:3959",
+   "tr": "Pengabutan"
+  },
+  {
+   "en": "Cold room",
+   "ref": "site/app.js:3959",
+   "tr": "Ruang dingin"
+  },
+  {
+   "en": "Multimeter",
+   "ref": "site/app.js:3960",
+   "tr": "Multimeter"
+  },
+  {
+   "en": "Ladder",
+   "ref": "site/app.js:3960",
+   "tr": "Tangga"
+  },
+  {
+   "en": "{crop} is locked: {why}",
+   "ref": "site/app.js:3965",
+   "tr": "{crop} terkunci: {why}"
+  },
+  {
+   "en": "Home",
+   "ref": "site/app.js:4208",
+   "tr": "Rumah"
+  },
+  {
+   "en": "Coop",
+   "ref": "site/app.js:4208",
+   "tr": "Kandang"
+  },
+  {
+   "en": "Barn",
+   "ref": "site/app.js:4208",
+   "tr": "Kandang sapi"
+  },
+  {
+   "en": "Meadow",
+   "ref": "site/app.js:4208",
+   "tr": "Padang"
+  },
+  {
+   "en": "Pond",
+   "ref": "site/app.js:4208",
+   "tr": "Kolam"
+  },
+  {
+   "en": "Grove",
+   "ref": "site/app.js:4208",
+   "tr": "Kebun mangga"
+  }
+ ]
+}

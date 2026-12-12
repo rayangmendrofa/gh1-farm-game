@@ -1,0 +1,1676 @@
+{
+ "_meta": {
+  "chunk": "T2b",
+  "lang": "fil",
+  "source_rev": "1c03b37"
+ },
+ "entries": [
+  {
+   "en": "Sit, sit. There's ginger tea, and if you're too thin there's rice. You're too thin. There's rice.",
+   "ref": "talk_elders.KIDS.ina_yasokhi.chat.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Upo, upo. May salabat, at kung masyado kang payat, may kanin. Masyado kang payat. May kanin."
+  },
+  {
+   "en": "My husband tells the stories. I'm the one who remembers how they really went.",
+   "ref": "talk_elders.KIDS.ina_yasokhi.chat.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang asawa ko ang nagkukuwento. Ako ang nakakaalala kung paano talaga nangyari."
+  },
+  {
+   "en": "Your grandmother and I sewed our wedding sarongs together in 1974. Hers was straighter. Don't tell her I admitted it.",
+   "ref": "talk_elders.KIDS.ina_yasokhi.chat.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kami ng lola mo ang sabay na nanahi ng mga sarong pangkasal namin noong 1974. Mas tuwid ang sa kanya. Huwag mong sabihing inamin ko."
+  },
+  {
+   "en": "I make Kawöla pouches for half the coast. A pinch of yard soil, one good seed. Half of Batam has my knots in its pockets.",
+   "ref": "talk_elders.KIDS.ina_yasokhi.chat.3",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Gumagawa ako ng supot na Kawöla para sa kalahati ng baybayin. Isang kurot ng lupa sa bakuran, isang mabuting binhi. Kalahati ng Batam, may buhol ko sa bulsa."
+  },
+  {
+   "en": "'I'm full.' Don't say that in my house. There's no such thing as full. There's only 'later'.",
+   "ref": "talk_elders.KIDS.ina_yasokhi.chat.4",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "'Busog na po ako.' Huwag mong sasabihin 'yan sa bahay ko. Walang busog dito. 'Mamaya' lang ang meron."
+  },
+  {
+   "en": "Those two eat like buffalo and sleep like stones. Their papa ate the same. Then he grew up and went to eat in Batam.",
+   "ref": "talk_elders.KIDS.ina_yasokhi.chat.5",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kumakain ang dalawang 'yan na parang kalabaw at natutulog na parang bato. Ganyan din kumain ang papa nila. Tapos lumaki siya at sa Batam na kumain."
+  },
+  {
+   "en": "Rain! Ginger tea for the street. Take a cup to Bu Sari on your way. And one for you. Two. You're thin.",
+   "ref": "talk_elders.KIDS.ina_yasokhi.lines.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ulan! Salabat para sa buong kalye. Dalhan mo ng isang tasa si Bu Sari sa daan. At isa para sa 'yo. Dalawa. Payat ka."
+  },
+  {
+   "en": "Hari Ulayang. Lina's hornbill, Rozi's... thing. And Elias telling everyone he flew higher in 1978. He didn't. I was there.",
+   "ref": "talk_elders.KIDS.ina_yasokhi.lines.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hari Ulayang. Ang hornbill ni Lina, ang... kung ano man 'yon ni Rozi. At si Elias, ipinagkakalat na mas mataas daw ang lipad niya noong 1978. Hindi totoo. Nandoon ako."
+  },
+  {
+   "en": "Hari Sowaya. My best eggs are going to market. If a pumpkin beats me again this year, I'm entering a pumpkin.",
+   "ref": "talk_elders.KIDS.ina_yasokhi.lines.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hari Sowaya. Papunta sa palengke ang pinakamagaganda kong itlog. Kapag tinalo na naman ako ng kalabasa ngayong taon, kalabasa na ang isasali ko."
+  },
+  {
+   "en": "Malam Sinaru. I put the lamps out: Ferry's, the children's mama's, Yasokhi's on night shift. I count them twice.",
+   "ref": "talk_elders.KIDS.ina_yasokhi.lines.3.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Malam Sinaru. Inilabas ko ang mga ilawan: kay Ferry, sa mama ng mga bata, kay Yasokhi na naka-night shift. Dalawang beses ko silang binibilang."
+  },
+  {
+   "en": "It's late. Here, take rice home. No, I don't care if you ate. It's for tomorrow.",
+   "ref": "talk_elders.KIDS.ina_yasokhi.lines.4.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Gabi na. O, mag-uwi ka ng kanin. Hindi, wala akong pakialam kung kumain ka na. Para bukas 'yan."
+  },
+  {
+   "en": "I set five plates on Sunday. Then I put one back. Some Sundays I don't put it back. Those Sundays, you sit there.",
+   "ref": "talk_elders.KIDS.ina_yasokhi.lines.5.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Limang plato ang inihahain ko tuwing Linggo. Tapos ibinabalik ko ang isa. May mga Linggong hindi ko na ibinabalik. Sa mga Linggong 'yon, ikaw ang umuupo roon."
+  },
+  {
+   "en": "Ferry's home, so I cook double. Then triple, because he's too thin. Everyone in this family is too thin.",
+   "ref": "talk_elders.KIDS.ina_yasokhi.lines.6.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nandito si Ferry, kaya doble ang luto ko. Tapos triple, kasi masyado siyang payat. Lahat sa pamilyang ito, masyadong payat."
+  },
+  {
+   "en": "Aminah phones me every Thursday. Now she asks about you first. I used to be first. I don't mind. I mind a little.",
+   "ref": "talk_elders.KIDS.ina_yasokhi.lines.7.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tumatawag sa akin si Aminah tuwing Huwebes. Ngayon, ikaw na ang una niyang kinukumusta. Dati ako ang una. Ayos lang sa akin. Medyo hindi."
+  },
+  {
+   "en": "This week I'm going to be a pilot. Nenek Ina wrote it on the fridge. Last week was tractor. Not driving one. Being one.",
+   "ref": "talk_elders.KIDS.rozi.chat.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ngayong linggo, magiging piloto ako. Isinulat ni Nenek Ina sa ref. Noong isang linggo, traktora. Hindi magmamaneho. Magiging traktora mismo."
+  },
+  {
+   "en": "Beep. That's my robot noise. I'm practising, in case next week I'm a robot. It's on the fridge.",
+   "ref": "talk_elders.KIDS.rozi.chat.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Beep. 'Yan ang tunog-robot ko. Nagpa-practice ako, baka sa susunod na linggo robot na ako. Nasa ref 'yon."
+  },
+  {
+   "en": "Did you know chillies are hotter when it's dry? Bu Sari told me. I tested it. On me. Beep... ow.",
+   "ref": "talk_elders.KIDS.rozi.chat.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Alam mo bang mas maanghang ang sili kapag tag-init? Sabi ni Bu Sari. Tinesting ko. Sa sarili ko. Beep... aray."
+  },
+  {
+   "en": "I found a beetle as big as my thumb. I named it Pak Halawa. Don't tell him. It's also always late.",
+   "ref": "talk_elders.KIDS.rozi.chat.3",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "May nakita akong salagubang na kasinlaki ng hinlalaki ko. Pinangalanan ko siyang Pak Halawa. Huwag mong sasabihin sa kanya. Lagi rin kasi itong late."
+  },
+  {
+   "en": "Me and Lina made an Olayo: 'The bus is so slow, a mango grew on the roof!' Olayo! Pak Halawa honked along.",
+   "ref": "talk_elders.KIDS.rozi.chat.4",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Gumawa kami ni Lina ng Olayo: 'Sa sobrang bagal ng bus, may tumubong mangga sa bubong!' Olayo! Bumusina si Pak Halawa kasabay namin."
+  },
+  {
+   "en": "Papa calls on Sundays from Batam. He welds ships. I told him this week I'm a ship. He laughed. Then he went quiet.",
+   "ref": "talk_elders.KIDS.rozi.chat.5",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tumatawag si Papa tuwing Linggo mula Batam. Nagwe-welding siya ng barko. Sabi ko sa kanya, barko ako ngayong linggo. Tumawa siya. Tapos natahimik."
+  },
+  {
+   "en": "Rain means homework under Kak Yuni's lamp. I'm doing maths. The maths is doing me.",
+   "ref": "talk_elders.KIDS.rozi.lines.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pag umuulan, homework sa ilalim ng lampara ni Kak Yuni. Nagma-math ako. Sa ngayon, lamang ang math."
+  },
+  {
+   "en": "Hari Ulayang! My kite is a drone. A kite shaped like a drone. Beep. It goes up. Mostly sideways.",
+   "ref": "talk_elders.KIDS.rozi.lines.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hari Ulayang! Drone ang saranggola ko. Saranggolang hugis-drone. Beep. Umaakyat siya. Kadalasan, patagilid."
+  },
+  {
+   "en": "Pekan Talewu! This week I'm a fish seller. Ama Dodo says I'm too honest. Is that bad? Beep?",
+   "ref": "talk_elders.KIDS.rozi.lines.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pekan Talewu! Ngayong linggo, tindero ako ng isda. Sabi ni Ama Dodo, sobrang tapat ko raw. Masama ba 'yon? Beep?"
+  },
+  {
+   "en": "Malam Sinaru. I put a lamp out for Papa. Lina put one out for Mama. Nenek Ina put out everybody's twice.",
+   "ref": "talk_elders.KIDS.rozi.lines.3.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Malam Sinaru. Naglabas ako ng ilawan para kay Papa. Si Lina, para kay Mama. Si Nenek Ina, para sa lahat, dalawang beses."
+  },
+  {
+   "en": "I'm not sleepy. This week I'm a night pilot. Beep. Zzz. ...Beep.",
+   "ref": "talk_elders.KIDS.rozi.lines.4.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hindi pa ako inaantok. Ngayong linggo, night pilot ako. Beep. Zzz. ...Beep."
+  },
+  {
+   "en": "The play! I was the machine. Beep. Watering. Beep. Ama Faogöli clapped with his eyes closed.",
+   "ref": "talk_elders.KIDS.rozi.lines.5.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang dula! Ako ang makina. Beep. Nagdidilig. Beep. Pumalakpak si Ama Faogöli nang nakapikit."
+  },
+  {
+   "en": "Papa's home! He fixed the roof. This week I'm going to be a welder. Beep. Ssssss.",
+   "ref": "talk_elders.KIDS.rozi.lines.6.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nandito na si Papa! Inayos niya ang bubong. Ngayong linggo, magiging welder ako. Beep. Ssssss."
+  },
+  {
+   "en": "Your farm runs itself? Like a robot? This week I'm going to be your farm. Beep. Watering.",
+   "ref": "talk_elders.KIDS.rozi.lines.7.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kusang tumatakbo ang bukid mo? Parang robot? Ngayong linggo, ako na ang bukid mo. Beep. Nagdidilig."
+  },
+  {
+   "en": "Say 'aaa'. ...Good. You're healthy. That's five hundred coins. Joking. It's free for farmers.",
+   "ref": "talk_elders.KIDS.lina.chat.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sabihin mo 'aaa'. ...Mabuti. Malusog ka. Limang daang coins 'yan. Joke lang. Libre sa mga magsasaka."
+  },
+  {
+   "en": "When I grow up I'm going to be dr. Rina. Not a doctor like her. Her. She says there's only one, so I'll be the next one.",
+   "ref": "talk_elders.KIDS.lina.chat.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Paglaki ko, magiging si dr. Rina ako. Hindi doktor na tulad niya. Siya mismo. Iisa lang daw siya, kaya ako ang susunod."
+  },
+  {
+   "en": "Look at my kite! It's a hornbill. Mostly. The beak fell off, so now it's a chicken that flies.",
+   "ref": "talk_elders.KIDS.lina.chat.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tingnan mo ang saranggola ko! Hornbill 'yan. Halos. Natanggal ang tuka, kaya ngayon manok na siyang lumilipad."
+  },
+  {
+   "en": "Rozi lost his sandal in the river. Again. The river has three now. It's collecting them.",
+   "ref": "talk_elders.KIDS.lina.chat.3",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nawala na naman ang tsinelas ni Rozi sa ilog. Ulit. Tatlo na ang hawak ng ilog. Nangongolekta yata."
+  },
+  {
+   "en": "dr. Rina gave me this stethoscope. It's real. Kakek's heart goes boom, boom, then a long story.",
+   "ref": "talk_elders.KIDS.lina.chat.4",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bigay sa akin ni dr. Rina ang stethoscope na 'to. Totoo 'to. Ang puso ni Kakek: bum, bum, tapos mahabang kuwento."
+  },
+  {
+   "en": "Mama sends voice notes from Batam. She sings the bus song wrong. I sing it back right.",
+   "ref": "talk_elders.KIDS.lina.chat.5",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nagpapadala si Mama ng voice notes mula Batam. Mali ang pagkanta niya sa bus song. Kinakanta ko pabalik nang tama."
+  },
+  {
+   "en": "Rain! dr. Rina says wet feet don't give you a cold. Nenek Ina says they do. I'm with dr. Rina. Quietly.",
+   "ref": "talk_elders.KIDS.lina.lines.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ulan! Sabi ni dr. Rina, hindi ka sisipunin dahil sa basang paa. Sabi ni Nenek Ina, sisipunin daw. Kampi ako kay dr. Rina. Nang tahimik."
+  },
+  {
+   "en": "Storm. We're under the table with Nenek's lamp. I'm taking everyone's pulse. Rozi's is the fastest. He says it isn't.",
+   "ref": "talk_elders.KIDS.lina.lines.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bagyo. Nasa ilalim kami ng mesa kasama ang lampara ni Nenek. Kinukuha ko ang pulso ng lahat. Kay Rozi ang pinakamabilis. Hindi raw."
+  },
+  {
+   "en": "Hari Ulayang! My hornbill beats Rozi's... Rozi, what IS that?",
+   "ref": "talk_elders.KIDS.lina.lines.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hari Ulayang! Talo ng hornbill ko ang... Rozi, ANO ba 'yan?"
+  },
+  {
+   "en": "Hari Sowaya! I listened to the biggest pumpkin's heartbeat. It doesn't have one. It still won.",
+   "ref": "talk_elders.KIDS.lina.lines.3.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hari Sowaya! Pinakinggan ko ang tibok ng puso ng pinakamalaking kalabasa. Wala pala siyang puso. Nanalo pa rin."
+  },
+  {
+   "en": "I'm doing my rounds. Kakek: asleep. Nenek: asleep. Rozi: pretending. You: should be asleep.",
+   "ref": "talk_elders.KIDS.lina.lines.4.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nagra-rounds ako. Kakek: tulog. Nenek: tulog. Rozi: nagtutulog-tulugan. Ikaw: dapat tulog na."
+  },
+  {
+   "en": "Good morning! Open your mouth. Say 'aaa'. ...You had kopi. Doctor knows.",
+   "ref": "talk_elders.KIDS.lina.lines.5.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Magandang umaga! Buka ang bibig. Sabihin mo 'aaa'. ...Nag-kopi ka. Alam ng doktor."
+  },
+  {
+   "en": "I was the sheep in the play. Baa. The wool came from your farm. I'm the warmest sheep in Molaö.",
+   "ref": "talk_elders.KIDS.lina.lines.6.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ako ang tupa sa dula. Baa. Galing sa bukid mo ang lana. Ako ang pinakamainit na tupa sa Molaö."
+  },
+  {
+   "en": "Papa's home! I listened to his heart. It goes fast when Kakek talks to him. Fast but happy, I think.",
+   "ref": "talk_elders.KIDS.lina.lines.7.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nandito na si Papa! Pinakinggan ko ang puso niya. Bumibilis kapag kinakausap siya ni Kakek. Mabilis pero masaya, sa tingin ko."
+  },
+  {
+   "en": "Siap, Kapten! That's what I say to Papa. He says I'm not a captain. I say: not yet, Kapten.",
+   "ref": "talk_elders.KIDS.dodo_kid.chat.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Siap, Kapten! 'Yan ang sinasabi ko kay Papa. Hindi raw ako kapitan. Sabi ko: hindi pa, Kapten."
+  },
+  {
+   "en": "Papa caught a fish THIS big. Well... this big. Mama smoked it, so now it's even smaller.",
+   "ref": "talk_elders.KIDS.dodo_kid.chat.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nakahuli si Papa ng isdang GANITO kalaki. Well... ganito. Pinausukan ni Mama, kaya mas maliit pa ngayon."
+  },
+  {
+   "en": "Pak Imam taught me a knot that never slips. I tied my shoes with it. Now I can't get them off.",
+   "ref": "talk_elders.KIDS.dodo_kid.chat.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tinuruan ako ni Pak Imam ng buhol na hindi kailanman kumakalas. Itinali ko sa sapatos ko. Ngayon hindi ko na sila matanggal."
+  },
+  {
+   "en": "Kak Dani says I can be his deckhand when I'm thirteen. I'm twelve and a half. That's basically thirteen.",
+   "ref": "talk_elders.KIDS.dodo_kid.chat.3",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sabi ni Kak Dani, puwede akong maging deckhand niya pag trese na ako. Dose y medya na ako. Trese na rin 'yon, halos."
+  },
+  {
+   "en": "Aisyah naps in the boat's shade. She's four. She says she's captain of sleeping. I let her have that one.",
+   "ref": "talk_elders.KIDS.dodo_kid.chat.4",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Umiidlip si Aisyah sa lilim ng bangka. Apat na taon siya. Kapitan daw siya ng pagtulog. Pinagbigyan ko na siya diyan."
+  },
+  {
+   "en": "Papa says 'the sea decides'. I asked the sea. It didn't say anything. I think that means yes.",
+   "ref": "talk_elders.KIDS.dodo_kid.chat.5",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sabi ni Papa, 'ang dagat ang nagpapasya'. Tinanong ko ang dagat. Wala siyang sinabi. Sa tingin ko, oo ang ibig sabihin."
+  },
+  {
+   "en": "Rain and swell. No boats. Papa's mending nets and arguing with the radio. The radio's winning.",
+   "ref": "talk_elders.KIDS.dodo_kid.lines.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ulan at alon. Walang bangka. Nagtatahi ng lambat si Papa at nakikipagtalo sa radyo. Panalo ang radyo."
+  },
+  {
+   "en": "Storm! All the boats are tied up. I tied ours with Pak Imam's knot. Papa checked it three times anyway.",
+   "ref": "talk_elders.KIDS.dodo_kid.lines.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bagyo! Nakatali lahat ng bangka. Itinali ko ang amin gamit ang buhol ni Pak Imam. Tatlong beses pa rin itong tiningnan ni Papa."
+  },
+  {
+   "en": "Calm sea! If I finish my homework I can steer to the white rock. I finished. Mostly.",
+   "ref": "talk_elders.KIDS.dodo_kid.lines.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kalmado ang dagat! Kung matapos ko ang homework, puwede akong magmaneho hanggang sa puting bato. Natapos ko. Halos."
+  },
+  {
+   "en": "Pekan Talewu! We washed the Harapan Baru and I painted 'Pak Imam' small on the bow. He taught me. That's the rule.",
+   "ref": "talk_elders.KIDS.dodo_kid.lines.3.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pekan Talewu! Hinugasan namin ang Harapan Baru at pininturahan ko nang maliit ang 'Pak Imam' sa unahan. Siya ang nagturo sa akin. 'Yan ang patakaran."
+  },
+  {
+   "en": "Malam Sinaru. I wanted to float my lamp from the boat. Papa said from the jetty. I heard 'boat'. Then I heard 'Ridho!'",
+   "ref": "talk_elders.KIDS.dodo_kid.lines.4.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Malam Sinaru. Gusto kong palutangin ang ilawan ko mula sa bangka. Sabi ni Papa, mula sa pantalan. Ang narinig ko, 'bangka'. Tapos ang narinig ko, 'Ridho!'"
+  },
+  {
+   "en": "Papa goes out before the sun. I'm allowed when I'm bigger. I'm bigger than last week. I measured on the door.",
+   "ref": "talk_elders.KIDS.dodo_kid.lines.5.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lumalabas si Papa bago sumikat ang araw. Puwede na ako pag mas malaki na ako. Mas malaki na ako kaysa noong isang linggo. Sinukat ko sa pinto."
+  },
+  {
+   "en": "Past the reef! Left of the white rock, then straight. Papa pointed the whole way. I didn't need it. I liked it.",
+   "ref": "talk_elders.KIDS.dodo_kid.lines.6.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lampas sa bahura! Kaliwa ng puting bato, tapos diretso. Itinuro ni Papa ang buong daan. Hindi ko kailangan. Nagustuhan ko lang."
+  },
+  {
+   "en": "My first catch as captain! The first fish went to the oldest man on our street, uncleaned. Odulö. He gave me a knot back.",
+   "ref": "talk_elders.KIDS.dodo_kid.lines.7.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Unang huli ko bilang kapitan! Ang unang isda, napunta sa pinakamatandang lalaki sa kalye namin, hindi pa nalilinis. Odulö. Binigyan niya ako ng buhol pabalik."
+  },
+  {
+   "en": "Nando wants to record my stories on his phone. Tell me honestly, cucu: does a phone pause in the right places?",
+   "ref": "talk_elders.CHOICES.faogoli_phone.line",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Gustong i-record ni Nando ang mga kuwento ko sa phone niya. Sabihin mo nang tapat, cucu: humihinto ba ang phone sa tamang mga patlang?"
+  },
+  {
+   "en": "No, but it keeps them till he learns.",
+   "ref": "talk_elders.CHOICES.faogoli_phone.opts.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hindi po, pero iniingatan nito hanggang matuto siya."
+  },
+  {
+   "en": "Only if you pause long enough to charge.",
+   "ref": "talk_elders.CHOICES.faogoli_phone.opts.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kung titigil lang po kayo nang sapat para mag-charge ito."
+  },
+  {
+   "en": "Stories die when nobody listens.",
+   "ref": "talk_elders.CHOICES.faogoli_phone.opts.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Namamatay ang kuwento kapag walang nakikinig."
+  },
+  {
+   "en": "No. But it keeps the words safe until he learns where the pauses go.",
+   "ref": "talk_elders.CHOICES.faogoli_phone.opts.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hindi po. Pero iniingatan nito ang mga salita hanggang matutunan niya kung saan napupunta ang mga patlang."
+  },
+  {
+   "en": "Only if you pause long enough for it to charge, Ama.",
+   "ref": "talk_elders.CHOICES.faogoli_phone.opts.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kung titigil lang po kayo nang matagal-tagal para ma-charge ito, Ama."
+  },
+  {
+   "en": "Stories don't die in phones. They die when nobody listens.",
+   "ref": "talk_elders.CHOICES.faogoli_phone.opts.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hindi po namamatay ang kuwento sa phone. Namamatay ito kapag walang nakikinig."
+  },
+  {
+   "en": "Until he learns. Hm. The words in the phone, the pauses in the boy.",
+   "ref": "talk_elders.CHOICES.faogoli_phone.opts.0.2.0.1",
+   "who": "thinking",
+   "mood": null,
+   "max": null,
+   "tr": "Hanggang matuto siya. Hm. Ang mga salita sa phone, ang mga patlang sa bata."
+  },
+  {
+   "en": "Yes. I can live with that. I may even sit still for it.",
+   "ref": "talk_elders.CHOICES.faogoli_phone.opts.0.2.1.1",
+   "who": "happy",
+   "mood": null,
+   "max": null,
+   "tr": "Oo. Kaya kong tanggapin iyan. Baka maupo pa ako nang tahimik para diyan."
+  },
+  {
+   "en": "Ha! I pause longer than any battery. Ask Pendeta Lase, he's timed my prayers.",
+   "ref": "talk_elders.CHOICES.faogoli_phone.opts.1.2.0.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": "Ha! Mas matagal akong tumigil kaysa sa kahit anong baterya. Tanungin mo si Pendeta Lase, inorasan na niya ang mga dasal ko."
+  },
+  {
+   "en": "...That one stings, because it's true.",
+   "ref": "talk_elders.CHOICES.faogoli_phone.opts.2.2.0.1",
+   "who": "sad",
+   "mood": null,
+   "max": null,
+   "tr": "...Masakit iyan, dahil totoo."
+  },
+  {
+   "en": "Then he listens first and records after. I'll tell him it was my idea.",
+   "ref": "talk_elders.CHOICES.faogoli_phone.opts.2.2.1.1",
+   "who": "determined",
+   "mood": null,
+   "max": null,
+   "tr": "Kung gayon, makikinig muna siya bago mag-record. Sasabihin kong ideya ko iyon."
+  },
+  {
+   "en": "The resort man offered Nando a job: 'cultural host', for the tourists. What do I tell my grandson?",
+   "ref": "talk_elders.CHOICES.faogoli_nando.line",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Inalok ng taga-resort si Nando ng trabaho: 'cultural host', para sa mga turista. Ano ang sasabihin ko sa apo ko?"
+  },
+  {
+   "en": "The stories travel with him.",
+   "ref": "talk_elders.CHOICES.faogoli_nando.opts.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Naglalakbay ang mga kuwento kasama niya."
+  },
+  {
+   "en": "The real host is you, and not hiring.",
+   "ref": "talk_elders.CHOICES.faogoli_nando.opts.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kayo po ang tunay na host, at hindi kayo nagha-hire."
+  },
+  {
+   "en": "I left home too. That's how I came back.",
+   "ref": "talk_elders.CHOICES.faogoli_nando.opts.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Umalis din po ako. Kaya ako nakabalik."
+  },
+  {
+   "en": "Tell him the stories travel with him, wherever he works.",
+   "ref": "talk_elders.CHOICES.faogoli_nando.opts.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sabihin n'yo po sa kanya na kasama niya ang mga kuwento, saanman siya magtrabaho."
+  },
+  {
+   "en": "Tell him the real cultural host is you, and you're not hiring.",
+   "ref": "talk_elders.CHOICES.faogoli_nando.opts.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sabihin n'yo po na kayo ang tunay na cultural host, at hindi kayo nagha-hire."
+  },
+  {
+   "en": "I left home too. Maybe that's how I found my way back.",
+   "ref": "talk_elders.CHOICES.faogoli_nando.opts.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Umalis din po ako ng bahay. Baka iyon nga ang paraan para mahanap ko ang daan pabalik."
+  },
+  {
+   "en": "Travel. A story that travels comes home in new clothes.",
+   "ref": "talk_elders.CHOICES.faogoli_nando.opts.0.2.0.1",
+   "who": "thinking",
+   "mood": null,
+   "max": null,
+   "tr": "Maglakbay. Ang kuwentong naglalakbay, umuuwing may bagong damit."
+  },
+  {
+   "en": "Yes. I'll tell him that. Then I'll tell him to come home for dinner.",
+   "ref": "talk_elders.CHOICES.faogoli_nando.opts.0.2.1.1",
+   "who": "happy",
+   "mood": null,
+   "max": null,
+   "tr": "Oo. Sasabihin ko iyan sa kanya. Tapos sasabihin kong umuwi siya para sa hapunan."
+  },
+  {
+   "en": "Ha! Not hiring. The pay is gowi nifufu and the hours are forever.",
+   "ref": "talk_elders.CHOICES.faogoli_nando.opts.1.2.0.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": "Ha! Hindi nagha-hire. Gowi nifufu ang sahod at magpakailanman ang oras."
+  },
+  {
+   "en": "...You found your way back because someone died.",
+   "ref": "talk_elders.CHOICES.faogoli_nando.opts.2.2.0.1",
+   "who": "thinking",
+   "mood": null,
+   "max": null,
+   "tr": "...Nakabalik ka dahil may namatay."
+  },
+  {
+   "en": "Forgive me. That was true and unkind. Old men say both at once.",
+   "ref": "talk_elders.CHOICES.faogoli_nando.opts.2.2.1.1",
+   "who": "sad",
+   "mood": null,
+   "max": null,
+   "tr": "Patawarin mo ako. Totoo iyon, at malupit. Sabay naming sinasabi ang dalawa, kaming matatanda."
+  },
+  {
+   "en": "Good answer. I'll steal it and say it's mine.",
+   "ref": "talk_elders.CHOICES.faogoli_nando.opts.2.2.2.1",
+   "who": "proud",
+   "mood": null,
+   "max": null,
+   "tr": "Magandang sagot. Nanakawin ko iyan at sasabihing akin."
+  },
+  {
+   "en": "Anyone who comes home after many years may carry a stone. You came home. Will you carry one at Hari Ulayang?",
+   "ref": "talk_elders.CHOICES.faogoli_stone.line",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang sinumang umuuwi pagkaraan ng maraming taon ay maaaring magbuhat ng bato. Umuwi ka. Magbubuhat ka ba ng isa sa Hari Ulayang?"
+  },
+  {
+   "en": "Yes, if you'll be the one to remind me.",
+   "ref": "talk_elders.CHOICES.faogoli_stone.opts.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Opo, kung kayo ang magpapaalala sa akin."
+  },
+  {
+   "en": "Only if I can use Grandpa's lever.",
+   "ref": "talk_elders.CHOICES.faogoli_stone.opts.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kung magagamit ko lang po ang lever ni Lolo."
+  },
+  {
+   "en": "Not yet. I don't know what to promise.",
+   "ref": "talk_elders.CHOICES.faogoli_stone.opts.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hindi pa po. Hindi ko pa alam ang ipapangako ko."
+  },
+  {
+   "en": "Yes. If you'll be the one who reminds me.",
+   "ref": "talk_elders.CHOICES.faogoli_stone.opts.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Opo. Kung kayo po ang magpapaalala sa akin."
+  },
+  {
+   "en": "Only if I can borrow Grandpa's coconut-trunk lever.",
+   "ref": "talk_elders.CHOICES.faogoli_stone.opts.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kung mahihiram ko lang po ang lever ni Lolo na gawa sa puno ng niyog."
+  },
+  {
+   "en": "Not yet. I don't know what I'd promise, and I won't fake it.",
+   "ref": "talk_elders.CHOICES.faogoli_stone.opts.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hindi pa po. Hindi ko alam kung ano ang ipapangako ko, at ayokong magkunwari."
+  },
+  {
+   "en": "'And who will remind you?' I'll ask it, and then I'll answer it myself. Loudly.",
+   "ref": "talk_elders.CHOICES.faogoli_stone.opts.0.2.0.1",
+   "who": "proud",
+   "mood": null,
+   "max": null,
+   "tr": "'At sino ang magpapaalala sa iyo?' Itatanong ko iyon, at ako rin ang sasagot. Nang malakas."
+  },
+  {
+   "en": "It's still behind the Balai Desa. Nobody dared burn it.",
+   "ref": "talk_elders.CHOICES.faogoli_stone.opts.1.2.0.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": "Nasa likod pa rin iyon ng Balai Desa. Walang nangahas na sunugin."
+  },
+  {
+   "en": "Bring a smaller stone. And a smaller ego. He never managed either.",
+   "ref": "talk_elders.CHOICES.faogoli_stone.opts.1.2.1.1",
+   "who": "happy",
+   "mood": null,
+   "max": null,
+   "tr": "Magdala ka ng mas maliit na bato. At mas maliit na yabang. Hindi niya nagawa ang alinman."
+  },
+  {
+   "en": "Good. A stone carried is lighter than a stone promised.",
+   "ref": "talk_elders.CHOICES.faogoli_stone.opts.2.2.0.1",
+   "who": "thinking",
+   "mood": null,
+   "max": null,
+   "tr": "Mabuti. Mas magaan ang batong binuhat kaysa sa batong ipinangako."
+  },
+  {
+   "en": "Most of them don't wait. You waited. That is already half a promise.",
+   "ref": "talk_elders.CHOICES.faogoli_stone.opts.2.2.1.1",
+   "who": "happy",
+   "mood": null,
+   "max": null,
+   "tr": "Karamihan sa kanila ay hindi naghihintay. Naghintay ka. Kalahating pangako na iyon."
+  },
+  {
+   "en": "In my day the fish in this river were as long as this porch. Ina says I exaggerate. Who's right?",
+   "ref": "talk_elders.CHOICES.yasokhi_fish.line",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Noong panahon ko, ang mga isda sa ilog na ito ay kasinghaba ng balkonaheng ito. Sabi ni Ina, nagmamalabis daw ako. Sino ang tama?"
+  },
+  {
+   "en": "Fish were bigger then. Everything was.",
+   "ref": "talk_elders.CHOICES.yasokhi_fish.opts.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mas malaki po ang isda noon. Lahat."
+  },
+  {
+   "en": "Maybe the porch was smaller then.",
+   "ref": "talk_elders.CHOICES.yasokhi_fish.opts.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Baka mas maliit po ang balkonahe noon.",
+   "also": [
+    "talk_elders.CHOICES.yasokhi_fish.opts.1.1"
+   ]
+  },
+  {
+   "en": "Ina's right. She's always right.",
+   "ref": "talk_elders.CHOICES.yasokhi_fish.opts.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tama po si Ina. Lagi siyang tama."
+  },
+  {
+   "en": "Fish were bigger then, Ama. Everything was.",
+   "ref": "talk_elders.CHOICES.yasokhi_fish.opts.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mas malaki po ang isda noon, Ama. Lahat po."
+  },
+  {
+   "en": "Ina's right, Ama. Fifty years, she's always right.",
+   "ref": "talk_elders.CHOICES.yasokhi_fish.opts.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tama po si Ina, Ama. Limampung taon, lagi siyang tama."
+  },
+  {
+   "en": "You hear that, Ina? An educated person from Jakarta agrees with me.",
+   "ref": "talk_elders.CHOICES.yasokhi_fish.opts.0.2.0.1",
+   "who": "proud",
+   "mood": null,
+   "max": null,
+   "tr": "Narinig mo 'yon, Ina? Sang-ayon sa akin ang isang edukadong taga-Jakarta."
+  },
+  {
+   "en": "Ha! I built this porch! It's exactly as long as it... Ina, don't laugh.",
+   "ref": "talk_elders.CHOICES.yasokhi_fish.opts.1.2.0.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": "Ha! Ako ang gumawa ng balkonaheng ito! Eksaktong kasinghaba ito ng... Ina, huwag kang tumawa."
+  },
+  {
+   "en": "Traitor! On my own porch!",
+   "ref": "talk_elders.CHOICES.yasokhi_fish.opts.2.2.0.1",
+   "who": "shocked",
+   "mood": null,
+   "max": null,
+   "tr": "Traydor! Sa sarili kong balkonahe!"
+  },
+  {
+   "en": "...Fine. She's never been wrong. I check every year.",
+   "ref": "talk_elders.CHOICES.yasokhi_fish.opts.2.2.1.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": "...Sige na. Hindi pa siya kailanman nagkamali. Tsine-check ko taon-taon."
+  },
+  {
+   "en": "Ferry wanted to sell the river field. You came here to sell too. Tell me straight: was I wrong to say no?",
+   "ref": "talk_elders.CHOICES.yasokhi_wrong.line",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Gusto ni Ferry na ibenta ang bukid sa tabi ng ilog. Pumunta ka rin dito para magbenta. Sabihin mo nang diretso: mali ba akong tumanggi?"
+  },
+  {
+   "en": "Not wrong to love it. Just louder.",
+   "ref": "talk_elders.CHOICES.yasokhi_wrong.opts.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hindi po mali ang magmahal. Mas malakas lang."
+  },
+  {
+   "en": "You're wrong about plastic roofs.",
+   "ref": "talk_elders.CHOICES.yasokhi_wrong.opts.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mali po kayo tungkol sa bubong na plastik."
+  },
+  {
+   "en": "Nobody shouted me into staying.",
+   "ref": "talk_elders.CHOICES.yasokhi_wrong.opts.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Walang sumigaw sa akin para mag-stay ako."
+  },
+  {
+   "en": "Not wrong to love the field. Maybe wrong to love it louder than him.",
+   "ref": "talk_elders.CHOICES.yasokhi_wrong.opts.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hindi po mali ang mahalin ang bukid. Baka mali pong mahalin ito nang mas malakas kaysa sa kanya."
+  },
+  {
+   "en": "You're wrong about plastic roofs. The field, I don't know.",
+   "ref": "talk_elders.CHOICES.yasokhi_wrong.opts.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mali po kayo tungkol sa bubong na plastik. Ang bukid, hindi ko po alam."
+  },
+  {
+   "en": "I changed my mind myself. Nobody shouted me into it.",
+   "ref": "talk_elders.CHOICES.yasokhi_wrong.opts.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ako po mismo ang nagbago ng isip. Walang sumigaw sa akin para gawin iyon."
+  },
+  {
+   "en": "Louder than him. Ina said the same thing, in one word.",
+   "ref": "talk_elders.CHOICES.yasokhi_wrong.opts.0.2.0.1",
+   "who": "sad",
+   "mood": null,
+   "max": null,
+   "tr": "Mas malakas kaysa sa kanya. Ganoon din ang sinabi ni Ina, sa isang salita."
+  },
+  {
+   "en": "The word was 'Elias'.",
+   "ref": "talk_elders.CHOICES.yasokhi_wrong.opts.0.2.1.1",
+   "who": "thinking",
+   "mood": null,
+   "max": null,
+   "tr": "Ang salita ay 'Elias'."
+  },
+  {
+   "en": "Plastic! I'm never wrong about plastic. ...The field I'll think about.",
+   "ref": "talk_elders.CHOICES.yasokhi_wrong.opts.1.2.0.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": "Plastik! Hindi ako nagkakamali tungkol sa plastik. ...Ang bukid, pag-iisipan ko."
+  },
+  {
+   "en": "Nobody shouted. Hm.",
+   "ref": "talk_elders.CHOICES.yasokhi_wrong.opts.2.2.0.1",
+   "who": "thinking",
+   "mood": null,
+   "max": null,
+   "tr": "Walang sumigaw. Hm."
+  },
+  {
+   "en": "I shouted. In my day a father shouted and the son stayed. Ferry is not in my day.",
+   "ref": "talk_elders.CHOICES.yasokhi_wrong.opts.2.2.1.1",
+   "who": "sad",
+   "mood": null,
+   "max": null,
+   "tr": "Ako ang sumigaw. Noong panahon ko, sumisigaw ang ama at nananatili ang anak. Wala sa panahon ko si Ferry."
+  },
+  {
+   "en": "Ferry's home. Under my bed there's a kite-string tin: a letter to him every month, three years, never posted. What do I do?",
+   "ref": "talk_elders.CHOICES.yasokhi_tin.line",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nandito si Ferry. Sa ilalim ng kama ko, may lata ng pisi ng saranggola: isang liham sa kanya buwan-buwan, tatlong taon, hindi kailanman naipadala. Ano'ng gagawin ko?"
+  },
+  {
+   "en": "Give him the tin. Let him read slowly.",
+   "ref": "talk_elders.CHOICES.yasokhi_tin.opts.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ibigay n'yo po ang lata. Hayaan siyang magbasa nang dahan-dahan."
+  },
+  {
+   "en": "Post them. Pak Ndruru loves a challenge.",
+   "ref": "talk_elders.CHOICES.yasokhi_tin.opts.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ipadala n'yo po. Gusto ni Pak Ndruru ng hamon."
+  },
+  {
+   "en": "Read him one. Out loud. Yourself.",
+   "ref": "talk_elders.CHOICES.yasokhi_tin.opts.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Basahan n'yo po siya ng isa. Malakas. Kayo mismo."
+  },
+  {
+   "en": "Give him the tin. Let him read them slowly, in his own time.",
+   "ref": "talk_elders.CHOICES.yasokhi_tin.opts.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ibigay n'yo po sa kanya ang lata. Hayaan siyang basahin nang dahan-dahan, sa sarili niyang oras."
+  },
+  {
+   "en": "Post them now. Pak Ndruru loves a challenge.",
+   "ref": "talk_elders.CHOICES.yasokhi_tin.opts.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ipadala n'yo na po ngayon. Gustong-gusto ni Pak Ndruru ng hamon."
+  },
+  {
+   "en": "Read him one yourself. Out loud, at the table.",
+   "ref": "talk_elders.CHOICES.yasokhi_tin.opts.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Basahan n'yo po siya ng isa, kayo mismo. Malakas, sa hapag."
+  },
+  {
+   "en": "Slowly. He reads like me, with his finger.",
+   "ref": "talk_elders.CHOICES.yasokhi_tin.opts.0.2.0.1",
+   "who": "thinking",
+   "mood": null,
+   "max": null,
+   "tr": "Dahan-dahan. Nagbabasa siyang tulad ko, gamit ang daliri."
+  },
+  {
+   "en": "Thirty-six letters. That's a lot of finger.",
+   "ref": "talk_elders.CHOICES.yasokhi_tin.opts.0.2.1.1",
+   "who": "sad",
+   "mood": null,
+   "max": null,
+   "tr": "Tatlumpu't anim na liham. Pagod ang daliri niyan."
+  },
+  {
+   "en": "Thirty-six letters to a man at my own table. Ndruru would deliver them to Ina.",
+   "ref": "talk_elders.CHOICES.yasokhi_tin.opts.1.2.0.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": "Tatlumpu't anim na liham sa lalaking nasa sarili kong hapag. Kay Ina pa iyon ihahatid ni Ndruru."
+  },
+  {
+   "en": "Out loud. With my voice. In front of Ina.",
+   "ref": "talk_elders.CHOICES.yasokhi_tin.opts.2.2.0.1",
+   "who": "nervous",
+   "mood": null,
+   "max": null,
+   "tr": "Malakas. Gamit ang boses ko. Sa harap ni Ina."
+  },
+  {
+   "en": "...In my day a man didn't. Fine. My day is over. I'm in his now.",
+   "ref": "talk_elders.CHOICES.yasokhi_tin.opts.2.2.1.1",
+   "who": "determined",
+   "mood": null,
+   "max": null,
+   "tr": "...Noong panahon ko, hindi ito ginagawa ng lalaki. Sige. Tapos na ang panahon ko. Nasa panahon na niya ako."
+  },
+  {
+   "en": "Halimah wants me in a life vest. Vests are for tourists. You agree, farmer?",
+   "ref": "talk_elders.CHOICES.dodo_vest.line",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Gusto ni Halimah na mag-life vest ako. Pang-turista ang vest. Sang-ayon ka ba, magsasaka?"
+  },
+  {
+   "en": "Wear it. Dodo copies everything you do.",
+   "ref": "talk_elders.CHOICES.dodo_vest.opts.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Isuot n'yo po. Ginagaya ni Dodo lahat ng ginagawa n'yo."
+  },
+  {
+   "en": "Tourists float. You should too.",
+   "ref": "talk_elders.CHOICES.dodo_vest.opts.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lumulutang ang turista. Kayo rin po dapat."
+  },
+  {
+   "en": "Can you actually swim, Ama?",
+   "ref": "talk_elders.CHOICES.dodo_vest.opts.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Marunong po ba talaga kayong lumangoy, Ama?"
+  },
+  {
+   "en": "Wear it for Halimah. And for Dodo, who copies everything you do.",
+   "ref": "talk_elders.CHOICES.dodo_vest.opts.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Isuot n'yo po para kay Halimah. At para kay Dodo, na ginagaya lahat ng ginagawa n'yo."
+  },
+  {
+   "en": "Tourists float, Ama. Fishermen should too.",
+   "ref": "talk_elders.CHOICES.dodo_vest.opts.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lumulutang ang mga turista, Ama. Dapat pati mangingisda."
+  },
+  {
+   "en": "Honest question: can you actually swim, Ama?",
+   "ref": "talk_elders.CHOICES.dodo_vest.opts.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tapat na tanong po: marunong ba talaga kayong lumangoy, Ama?"
+  },
+  {
+   "en": "...He does copy me. If I go bare, he goes bare. Hm.",
+   "ref": "talk_elders.CHOICES.dodo_vest.opts.0.2.0.1",
+   "who": "thinking",
+   "mood": null,
+   "max": null,
+   "tr": "...Ginagaya nga niya ako. Kung walang vest ako, wala rin siya. Hm."
+  },
+  {
+   "en": "Orange is a terrible colour. Fine.",
+   "ref": "talk_elders.CHOICES.dodo_vest.opts.0.2.1.1",
+   "who": "sad",
+   "mood": null,
+   "max": null,
+   "tr": "Pangit na kulay ang orange. Sige na."
+  },
+  {
+   "en": "Tourists float because of the buffet. ...That was funny. Still no.",
+   "ref": "talk_elders.CHOICES.dodo_vest.opts.1.2.0.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": "Lumulutang ang turista dahil sa buffet. ...Nakakatawa iyon. Hindi pa rin."
+  },
+  {
+   "en": "What kind of question is that for a fisherman?",
+   "ref": "talk_elders.CHOICES.dodo_vest.opts.2.2.0.1",
+   "who": "shocked",
+   "mood": null,
+   "max": null,
+   "tr": "Anong klaseng tanong 'yan sa mangingisda?"
+  },
+  {
+   "en": "...Next question. There is no next question. Good day.",
+   "ref": "talk_elders.CHOICES.dodo_vest.opts.2.2.1.1",
+   "who": "nervous",
+   "mood": null,
+   "max": null,
+   "tr": "...Susunod na tanong. Walang susunod na tanong. Magandang araw."
+  },
+  {
+   "en": "Dodo asked me what a caddie is. The resort man's people say there'll be jobs. So. What is a caddie?",
+   "ref": "talk_elders.CHOICES.dodo_caddie.line",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tinanong ako ni Dodo kung ano ang caddie. Sabi ng mga tauhan ng taga-resort, may trabaho raw. Kaya. Ano ang caddie?"
+  },
+  {
+   "en": "Someone who carries others' bags.",
+   "ref": "talk_elders.CHOICES.dodo_caddie.opts.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Taong nagbubuhat ng bag ng iba."
+  },
+  {
+   "en": "A deckhand for tiny white balls.",
+   "ref": "talk_elders.CHOICES.dodo_caddie.opts.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Deckhand po ng maliliit na puting bola."
+  },
+  {
+   "en": "Jobs are real. So is the beach.",
+   "ref": "talk_elders.CHOICES.dodo_caddie.opts.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Totoo po ang trabaho. Totoo rin ang dalampasigan."
+  },
+  {
+   "en": "Someone who carries other people's bags. Ask him what he'd rather carry.",
+   "ref": "talk_elders.CHOICES.dodo_caddie.opts.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Taong nagbubuhat po ng bag ng ibang tao. Tanungin n'yo siya kung ano ang mas gusto niyang buhatin."
+  },
+  {
+   "en": "A deckhand, but the fish are tiny white balls.",
+   "ref": "talk_elders.CHOICES.dodo_caddie.opts.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Deckhand po, pero ang isda ay maliliit na puting bola."
+  },
+  {
+   "en": "Jobs are real. So is the beach. Ask the whole harbour, not just me.",
+   "ref": "talk_elders.CHOICES.dodo_caddie.opts.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Totoo po ang trabaho. Totoo rin ang dalampasigan. Tanungin n'yo ang buong daungan, hindi lang ako."
+  },
+  {
+   "en": "What he'd rather carry. Hm. I'll ask him tonight, on the jetty.",
+   "ref": "talk_elders.CHOICES.dodo_caddie.opts.0.2.0.1",
+   "who": "thinking",
+   "mood": null,
+   "max": null,
+   "tr": "Ang mas gusto niyang buhatin. Hm. Tatanungin ko siya mamayang gabi, sa pantalan."
+  },
+  {
+   "en": "Tiny white balls. That you can't eat. Dodo is telling the whole jetty.",
+   "ref": "talk_elders.CHOICES.dodo_caddie.opts.1.2.0.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": "Maliliit na puting bola. Na hindi mo makakain. Ikinukuwento na ni Dodo sa buong pantalan."
+  },
+  {
+   "en": "The whole harbour. Forty men, forty opinions, three of them about golf.",
+   "ref": "talk_elders.CHOICES.dodo_caddie.opts.2.2.0.1",
+   "who": "thinking",
+   "mood": null,
+   "max": null,
+   "tr": "Ang buong daungan. Apatnapung lalaki, apatnapung opinyon, tatlo tungkol sa golf."
+  },
+  {
+   "en": "Pak Imam will like you.",
+   "ref": "talk_elders.CHOICES.dodo_caddie.opts.2.2.1.1",
+   "who": "happy",
+   "mood": null,
+   "max": null,
+   "tr": "Magugustuhan ka ni Pak Imam."
+  },
+  {
+   "en": "Dodo wants to crew with Yuni's brother Dani on the Sibolga run. One season. He's twelve. Say something.",
+   "ref": "talk_elders.CHOICES.dodo_sibolga.line",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Gustong sumama ni Dodo sa crew ni Dani, kapatid ni Yuni, sa biyaheng Sibolga. Isang season. Labindalawang taon siya. Magsalita ka."
+  },
+  {
+   "en": "One season, and he calls every Friday.",
+   "ref": "talk_elders.CHOICES.dodo_sibolga.opts.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Isang season, at tatawag siya tuwing Biyernes."
+  },
+  {
+   "en": "Only if Aisyah goes. She'd run it.",
+   "ref": "talk_elders.CHOICES.dodo_sibolga.opts.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kung sasama lang po si Aisyah. Siya ang magpapatakbo."
+  },
+  {
+   "en": "I'd be scared too. Tell him that.",
+   "ref": "talk_elders.CHOICES.dodo_sibolga.opts.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Matatakot din po ako. Sabihin n'yo 'yan sa kanya."
+  },
+  {
+   "en": "One season, and he calls you every Friday after Jumat.",
+   "ref": "talk_elders.CHOICES.dodo_sibolga.opts.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Isang season, at tatawagan niya kayo tuwing Biyernes pagkatapos ng Jumat."
+  },
+  {
+   "en": "Only if Aisyah goes too. She'd run the boat in a week.",
+   "ref": "talk_elders.CHOICES.dodo_sibolga.opts.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kung sasama rin po si Aisyah. Siya na ang magpapatakbo ng bangka sa loob ng isang linggo."
+  },
+  {
+   "en": "I'd be scared too. Tell him that, not just 'no'.",
+   "ref": "talk_elders.CHOICES.dodo_sibolga.opts.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Matatakot din po ako. Sabihin n'yo 'yan sa kanya, hindi lang 'hindi'."
+  },
+  {
+   "en": "After Jumat. I'll be at the mosque. He can't lie to me there.",
+   "ref": "talk_elders.CHOICES.dodo_sibolga.opts.0.2.0.1",
+   "who": "thinking",
+   "mood": null,
+   "max": null,
+   "tr": "Pagkatapos ng Jumat. Nasa moske ako. Hindi siya makakapagsinungaling sa akin doon."
+  },
+  {
+   "en": "Aisyah is four. She would run the boat. Into Sibolga market.",
+   "ref": "talk_elders.CHOICES.dodo_sibolga.opts.1.2.0.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": "Apat na taon si Aisyah. Patatakbuhin nga niya ang bangka. Diretso sa palengke ng Sibolga."
+  },
+  {
+   "en": "A father says no. A father doesn't say scared.",
+   "ref": "talk_elders.CHOICES.dodo_sibolga.opts.2.2.0.1",
+   "who": "sad",
+   "mood": null,
+   "max": null,
+   "tr": "Ang ama, nagsasabing hindi. Ang ama, hindi nagsasabing takot siya."
+  },
+  {
+   "en": "...My father never said it to me. I might have listened. Hm.",
+   "ref": "talk_elders.CHOICES.dodo_sibolga.opts.2.2.1.1",
+   "who": "thinking",
+   "mood": null,
+   "max": null,
+   "tr": "...Hindi iyon sinabi sa akin ng ama ko. Baka nakinig sana ako. Hm."
+  },
+  {
+   "en": "Pak Halawa! You held the bus fifteen minutes for my wife again.",
+   "ref": "talk_elders.BANTER.yasokhi_halawa_seat.lines.0.2",
+   "who": "yasokhi",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Pak Halawa! Pinaghintay mo na naman ang bus nang labinlimang minuto para sa asawa ko."
+  },
+  {
+   "en": "Ina Yasokhi is a scheduled stop, Ama. The timetable says 'when Ina is ready'.",
+   "ref": "talk_elders.BANTER.yasokhi_halawa_seat.lines.1.2",
+   "who": "halawa",
+   "mood": "happy",
+   "max": null,
+   "tr": "Nakatakdang hintuan po si Ina Yasokhi, Ama. Sabi ng timetable: 'kapag handa na si Ina'."
+  },
+  {
+   "en": "In my day a bus left when the driver said so. It left without me twice.",
+   "ref": "talk_elders.BANTER.yasokhi_halawa_seat.lines.2.2",
+   "who": "yasokhi",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Noong panahon ko, umaalis ang bus kapag sinabi ng drayber. Dalawang beses akong naiwan."
+  },
+  {
+   "en": "In your day you weren't married to the front seat.",
+   "ref": "talk_elders.BANTER.yasokhi_halawa_seat.lines.3.2",
+   "who": "halawa",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Noong panahon n'yo po, hindi pa kayo kasal sa may-ari ng upuan sa harap."
+  },
+  {
+   "en": "Fifty years in the second seat. It's the best seat. You can see her.",
+   "ref": "talk_elders.BANTER.yasokhi_halawa_seat.lines.4.2",
+   "who": "yasokhi",
+   "mood": "proud",
+   "max": null,
+   "tr": "Limampung taon sa ikalawang upuan. Pinakamagandang upuan. Tanaw mo siya."
+  },
+  {
+   "en": "Pak Ndruru. Any letters for our house?",
+   "ref": "talk_elders.BANTER.yasokhi_ndruru_post.lines.0.2",
+   "who": "yasokhi",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Pak Ndruru. May liham ba para sa bahay namin?"
+  },
+  {
+   "en": "Letters? No. No envelopes. Certainly nothing from Batam with no name on it.",
+   "ref": "talk_elders.BANTER.yasokhi_ndruru_post.lines.1.2",
+   "who": "ndruru",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Liham? Wala po. Walang sobre. Lalo nang walang galing Batam na walang pangalan."
+  },
+  {
+   "en": "I didn't say Batam.",
+   "ref": "talk_elders.BANTER.yasokhi_ndruru_post.lines.2.2",
+   "who": "yasokhi",
+   "mood": "confused",
+   "max": null,
+   "tr": "Hindi ko sinabing Batam."
+  },
+  {
+   "en": "Nobody said Batam. Batam is just a word. I say words, as a postman. Good day, Ama!",
+   "ref": "talk_elders.BANTER.yasokhi_ndruru_post.lines.3.2",
+   "who": "ndruru",
+   "mood": "shocked",
+   "max": null,
+   "tr": "Walang nagsabing Batam. Salita lang ang Batam. Nagsasabi ako ng mga salita, bilang kartero. Magandang araw po, Ama!"
+  },
+  {
+   "en": "Ina! The postman's keeping secrets again. Make him tea. He'll tell you by the second cup.",
+   "ref": "talk_elders.BANTER.yasokhi_ndruru_post.lines.4.2",
+   "who": "yasokhi",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Ina! May itinatagong sikreto na naman ang kartero. Ipagtimpla mo ng tsaa. Aamin siya pagdating ng ikalawang tasa."
+  },
+  {
+   "en": "dr. Rina! My granddaughter says my heart goes boom, boom, then a long story. She learned that from you.",
+   "ref": "talk_elders.BANTER.yasokhi_rina_pulse.lines.0.2",
+   "who": "yasokhi",
+   "mood": "proud",
+   "max": null,
+   "tr": "dr. Rina! Sabi ng apo kong babae, ang puso ko raw ay bum, bum, tapos mahabang kuwento. Sa iyo niya natutunan."
+  },
+  {
+   "en": "She learned to listen from me. The long story she learned from you, Ama.",
+   "ref": "talk_elders.BANTER.yasokhi_rina_pulse.lines.1.2",
+   "who": "rina",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Sa akin po niya natutunang makinig. Ang mahabang kuwento, sa inyo po niya natutunan, Ama."
+  },
+  {
+   "en": "In my day doctors didn't make jokes.",
+   "ref": "talk_elders.BANTER.yasokhi_rina_pulse.lines.2.2",
+   "who": "yasokhi",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Noong panahon ko, hindi nagbibiro ang mga doktor."
+  },
+  {
+   "en": "In your day doctors didn't have Lina for an assistant. She billed me five hundred coins for a check-up.",
+   "ref": "talk_elders.BANTER.yasokhi_rina_pulse.lines.3.2",
+   "who": "rina",
+   "mood": "happy",
+   "max": null,
+   "tr": "Noong panahon n'yo po, walang assistant na Lina ang mga doktor. Siningil niya ako ng limang daang coins para sa check-up."
+  },
+  {
+   "en": "Five hundred! She'll be a fine doctor. Or a fine Koh Hendra.",
+   "ref": "talk_elders.BANTER.yasokhi_rina_pulse.lines.4.2",
+   "who": "yasokhi",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Limang daan! Magiging mahusay siyang doktor. O mahusay na Koh Hendra."
+  },
+  {
+   "en": "Kak Yuni. Your brother Dani. Is he careful on the Sibolga boat? Dodo watches him like a film.",
+   "ref": "talk_elders.BANTER.dodo_yuni_dani.lines.0.2",
+   "who": "dodo",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Kak Yuni. Ang kapatid mong si Dani. Maingat ba siya sa bangkang pa-Sibolga? Pinapanood siya ni Dodo na parang pelikula."
+  },
+  {
+   "en": "Dani? He checks the bilge pump four times a night. He sleeps in his life vest.",
+   "ref": "talk_elders.BANTER.dodo_yuni_dani.lines.1.2",
+   "who": "yuni",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Si Dani po? Apat na beses niyang tsine-check ang bilge pump gabi-gabi. Natutulog siyang naka-life vest."
+  },
+  {
+   "en": "In his vest. To sleep. Hm.",
+   "ref": "talk_elders.BANTER.dodo_yuni_dani.lines.2.2",
+   "who": "dodo",
+   "mood": "shocked",
+   "max": null,
+   "tr": "Naka-vest. Pati sa pagtulog. Hm."
+  },
+  {
+   "en": "Why, Ama? Do you wear yours?",
+   "ref": "talk_elders.BANTER.dodo_yuni_dani.lines.3.2",
+   "who": "yuni",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Bakit po, Ama? Sinusuot n'yo ba ang sa inyo?"
+  },
+  {
+   "en": "...Tell Dani he's a good example. Tell him louder when my son is near.",
+   "ref": "talk_elders.BANTER.dodo_yuni_dani.lines.4.2",
+   "who": "dodo",
+   "mood": "thinking",
+   "max": null,
+   "tr": "...Sabihin mo kay Dani, mabuti siyang halimbawa. Lakasan mo kapag malapit ang anak ko."
+  },
+  {
+   "en": "Ama Yasokhi. Lina tells me your stone in 1968 was twice the size of anyone's.",
+   "ref": "talk_elders.BANTER.faogoli_yasokhi_stone.lines.0.2",
+   "who": "faogoli",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Ama Yasokhi. Sabi sa akin ni Lina, ang bato mo noong 1968 ay doble ng laki ng sa kahit sino."
+  },
+  {
+   "en": "It was. Ask anyone who was there.",
+   "ref": "talk_elders.BANTER.faogoli_yasokhi_stone.lines.1.2",
+   "who": "yasokhi",
+   "mood": "proud",
+   "max": null,
+   "tr": "Totoo. Tanungin mo ang kahit sinong naroon."
+  },
+  {
+   "en": "I was there. I keep the stories, remember. It was a normal stone. A nice one.",
+   "ref": "talk_elders.BANTER.faogoli_yasokhi_stone.lines.2.2",
+   "who": "faogoli",
+   "mood": "happy",
+   "max": null,
+   "tr": "Naroon ako. Ako ang nag-iingat ng mga kuwento, tandaan mo. Karaniwang bato iyon. Magandang bato."
+  },
+  {
+   "en": "In my day a normal stone was twice the size of today's.",
+   "ref": "talk_elders.BANTER.faogoli_yasokhi_stone.lines.3.2",
+   "who": "yasokhi",
+   "mood": "determined",
+   "max": null,
+   "tr": "Noong panahon ko, ang karaniwang bato ay doble ng laki ng bato ngayon."
+  },
+  {
+   "en": "Fine. At Hari Ulayang I'll tell it your way. Facing you with my deaf ear.",
+   "ref": "talk_elders.BANTER.faogoli_yasokhi_stone.lines.4.2",
+   "who": "faogoli",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Sige. Sa Hari Ulayang, ikukuwento ko sa paraan mo. Nakaharap sa iyo ang bingi kong tainga."
+  },
+  {
+   "en": "Pak Darto. Three young ones carry at Hari Ulayang. There is room for a fourth stone.",
+   "ref": "talk_elders.BANTER.faogoli_darto_notyet.lines.0.2",
+   "who": "faogoli",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Pak Darto. Tatlong kabataan ang magbubuhat sa Hari Ulayang. May puwang pa para sa ikaapat na bato."
+  },
+  {
+   "en": "Not yet, Ama. Steady, steady. A man should know his promise first.",
+   "ref": "talk_elders.BANTER.faogoli_darto_notyet.lines.1.2",
+   "who": "darto",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Hindi pa po, Ama. Dahan-dahan, dahan-dahan. Dapat alam muna ng lalaki ang pangako niya."
+  },
+  {
+   "en": "You've said 'not yet' every year since you came home from Sabah.",
+   "ref": "talk_elders.BANTER.faogoli_darto_notyet.lines.2.2",
+   "who": "faogoli",
+   "mood": "happy",
+   "max": null,
+   "tr": "Taon-taon mo nang sinasabing 'hindi pa' mula nang umuwi ka galing Sabah."
+  },
+  {
+   "en": "Then I'm very consistent, lah. That's nearly a promise.",
+   "ref": "talk_elders.BANTER.faogoli_darto_notyet.lines.3.2",
+   "who": "darto",
+   "mood": "laugh",
+   "max": null,
+   "tr": "E di napaka-consistent ko po, lah. Halos pangako na iyon."
+  },
+  {
+   "en": "Nearly. I'll keep the stone warm for you. It has nothing else to do.",
+   "ref": "talk_elders.BANTER.faogoli_darto_notyet.lines.4.2",
+   "who": "faogoli",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Halos. Iingatan kong mainit ang bato para sa iyo. Wala naman itong ibang gagawin."
+  },
+  {
+   "en": "Koh Hendra. You have counted that change three times.",
+   "ref": "talk_elders.BANTER.faogoli_hendra_count.lines.0.2",
+   "who": "faogoli",
+   "mood": "happy",
+   "max": null,
+   "tr": "Koh Hendra. Tatlong beses mo nang binilang ang sukling iyan."
+  },
+  {
+   "en": "Twice, Ama. The third was a review. Very different process.",
+   "ref": "talk_elders.BANTER.faogoli_hendra_count.lines.1.2",
+   "who": "hendra",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Dalawa lang po, Ama. Review ang ikatlo. Ibang-iba pong proseso."
+  },
+  {
+   "en": "I tell a story twice, slower each time someone is watching. You do the same with coins.",
+   "ref": "talk_elders.BANTER.faogoli_hendra_count.lines.2.2",
+   "who": "faogoli",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Dalawang beses akong nagkukuwento, mas mabagal tuwing may nanonood. Ganoon ka rin sa coins."
+  },
+  {
+   "en": "Then we're in the same business. Keeping what nobody else bothers to keep.",
+   "ref": "talk_elders.BANTER.faogoli_hendra_count.lines.3.2",
+   "who": "hendra",
+   "mood": "proud",
+   "max": null,
+   "tr": "E di pareho tayo ng negosyo. Iniingatan ang hindi na pinag-aabalahan ng iba."
+  },
+  {
+   "en": "Yes. But my stories don't come with a receipt.",
+   "ref": "talk_elders.BANTER.faogoli_hendra_count.lines.4.2",
+   "who": "faogoli",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Oo. Pero walang resibo ang mga kuwento ko."
+  },
+  {
+   "en": "Haiya. That's why I'm rich and you're wise.",
+   "ref": "talk_elders.BANTER.faogoli_hendra_count.lines.5.2",
+   "who": "hendra",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Haiya. Kaya ako mayaman at kayo marunong."
+  },
+  {
+   "en": "Bu Guru. My son says he can spell four words now.",
+   "ref": "talk_elders.BANTER.dodo_ernita_knots.lines.0.2",
+   "who": "dodo",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Bu Guru. Sabi ng anak ko, kaya na raw niyang i-spell ang apat na salita."
+  },
+  {
+   "en": "Four! And he ties twelve knots. Who can tell me which he practises more?",
+   "ref": "talk_elders.BANTER.dodo_ernita_knots.lines.1.2",
+   "who": "ernita",
+   "mood": "proud",
+   "max": null,
+   "tr": "Apat! At labindalawang buhol ang kaya niyang itali. Sino ang makasasagot: alin ang mas madalas niyang pinapraktis?"
+  },
+  {
+   "en": "The knots. That's Pak Imam's fault. Knots catch fish.",
+   "ref": "talk_elders.BANTER.dodo_ernita_knots.lines.2.2",
+   "who": "dodo",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Ang mga buhol. Kasalanan iyan ni Pak Imam. Nakakahuli ng isda ang buhol."
+  },
+  {
+   "en": "Words catch better jobs, Ama. Five words by Pekan Talewu.",
+   "ref": "talk_elders.BANTER.dodo_ernita_knots.lines.3.2",
+   "who": "ernita",
+   "mood": "determined",
+   "max": null,
+   "tr": "Mas magandang trabaho naman ang nahuhuli ng salita, Ama. Limang salita bago mag-Pekan Talewu."
+  },
+  {
+   "en": "Five. Hm. Can one of them be 'fish'?",
+   "ref": "talk_elders.BANTER.dodo_ernita_knots.lines.4.2",
+   "who": "dodo",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Lima. Hm. Puwede bang 'isda' ang isa?"
+  },
+  {
+   "en": "Böi! He already spells 'fish'. That's one of the four.",
+   "ref": "talk_elders.BANTER.dodo_ernita_knots.lines.5.2",
+   "who": "ernita",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Böi! Naii-spell na niya ang 'isda'. Isa 'yan sa apat."
+  },
+  {
+   "en": "Ina Mawar. You sold my snapper for twice what you paid me.",
+   "ref": "talk_elders.BANTER.dodo_mawar_price.lines.0.2",
+   "who": "dodo",
+   "mood": "determined",
+   "max": null,
+   "tr": "Ina Mawar. Ibinenta mo ang maya-maya ko nang doble ng ibinayad mo sa akin."
+  },
+  {
+   "en": "Hadia duria, Ama Dodo? Yes. I added the talking. Talking is expensive.",
+   "ref": "talk_elders.BANTER.dodo_mawar_price.lines.1.2",
+   "who": "mawar",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Hadia duria, Ama Dodo? Oo. Dinagdagan ko ng kuwentuhan. Mahal ang kuwentuhan."
+  },
+  {
+   "en": "I caught it. In the dark. At four in the morning.",
+   "ref": "talk_elders.BANTER.dodo_mawar_price.lines.2.2",
+   "who": "dodo",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Ako ang nakahuli. Sa dilim. Alas-kuwatro ng madaling-araw."
+  },
+  {
+   "en": "And I described it. In the light. At nine. With feeling, sayang.",
+   "ref": "talk_elders.BANTER.dodo_mawar_price.lines.3.2",
+   "who": "mawar",
+   "mood": "happy",
+   "max": null,
+   "tr": "At ako ang naglarawan. Sa liwanag. Alas-nuwebe. May damdamin, sayang."
+  },
+  {
+   "en": "The sea decides the catch. Ina Mawar decides the price. I just row.",
+   "ref": "talk_elders.BANTER.dodo_mawar_price.lines.4.2",
+   "who": "dodo",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Ang dagat ang nagpapasya ng huli. Si Ina Mawar ang nagpapasya ng presyo. Sumasagwan lang ako."
+  }
+ ]
+}

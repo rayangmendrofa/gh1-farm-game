@@ -1,0 +1,7 @@
+{
+ "_meta": {"chunk": "U4", "lang": "id", "source_rev": "test", "note": "A test catalog (tests/test_i18n.py and the browser round trip), never shipped."},
+ "entries": [
+  {"en": "Switch to {lang}? The game restarts; your farm is kept.", "ref": "site/i18n.js", "who": null, "mood": null, "max": 110, "soft": true, "tr": "Ganti ke {lang}? Permainan dimulai ulang; kebunmu tetap ada."},
+  {"en": "Switch", "ref": "site/i18n.js", "who": null, "mood": null, "max": 12, "tr": "Ganti"}
+ ]
+}

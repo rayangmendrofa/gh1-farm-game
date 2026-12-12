@@ -1,0 +1,2185 @@
+{
+ "_meta": {
+  "chunk": "T6",
+  "lang": "ms",
+  "source_rev": "1c03b37"
+ },
+ "entries": [
+  {
+   "en": "Kek mana? I'm dr. Rina, from the Puskesmas. Don't say 'fine', I'll check anyway.",
+   "ref": "talk_outsiders.POOLS.rina.greet.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kek mana? Saya dr. Rina, dari Puskesmas. Jangan jawab 'sihat', saya tetap akan periksa."
+  },
+  {
+   "en": "You're the Mendrofa grandchild. I have your grandfather's file. You have his habit of no hat.",
+   "ref": "talk_outsiders.POOLS.rina.greet.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Awak cucu Mendrofa. Saya ada fail Kakek awak. Tabiat dia pun awak ada: tak pakai topi."
+  },
+  {
+   "en": "Kek mana? Show me your hands. Blisters, sunburn, one splinter. Normal. Drink.",
+   "ref": "talk_outsiders.POOLS.rina.greet.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kek mana? Tunjuk tangan. Lepuh, selaran matahari, satu selumbar. Biasa. Minum air."
+  },
+  {
+   "en": "Oh good, it's you. Sit a minute. I've talked to thirty people today and all of them about knees.",
+   "ref": "talk_outsiders.POOLS.rina.greet.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Oh, baguslah, awak. Duduk sekejap. Hari ini saya dah bercakap dengan tiga puluh orang, semuanya pasal lutut."
+  },
+  {
+   "en": "There's my favourite non-compliant patient. Hat? ...Hat. Thank you.",
+   "ref": "talk_outsiders.POOLS.rina.greet.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Itu dia pesakit kegemaran saya yang paling degil. Topi? ...Topi. Terima kasih."
+  },
+  {
+   "en": "Saohagölö for coming by. Saohagölö... ö. Ö. Ina Mawar still laughs, but nicely now.",
+   "ref": "talk_outsiders.POOLS.rina.greet.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Saohagölö sebab singgah. Saohagölö... ö. Ö. Ina Mawar masih ketawa, tapi sekarang ketawa yang baik."
+  },
+  {
+   "en": "You. Good. I saved you the chair that doesn't squeak. Don't tell Pendeta Lase, it's his.",
+   "ref": "talk_outsiders.POOLS.rina.greet.3.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Awak. Bagus. Saya simpan kerusi yang tak berkeriut untuk awak. Jangan beritahu Pendeta Lase, itu kerusi dia."
+  },
+  {
+   "en": "Ya'ahowu. Papa said it to me on the phone once and I laughed. I'd give a lot to say it back now.",
+   "ref": "talk_outsiders.POOLS.rina.greet.3.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ya'ahowu. Papa pernah ucap pada saya di telefon dan saya ketawa. Sekarang saya sanggup bayar mahal untuk membalasnya."
+  },
+  {
+   "en": "Sunburn, a sickle cut, a cough: a normal Tuesday. Wednesday it's the same people, explaining they felt better.",
+   "ref": "talk_outsiders.POOLS.rina.chat.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Selaran matahari, luka sabit, batuk: hari Selasa biasa. Hari Rabu, orang yang sama datang terangkan yang mereka dah rasa sihat."
+  },
+  {
+   "en": "Pak Jeremi's tractor bruise has its own folder now. Thicker than his patient file.",
+   "ref": "talk_outsiders.POOLS.rina.chat.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lebam traktor Pak Jeremi dah ada fail sendiri. Lebih tebal daripada fail pesakitnya."
+  },
+  {
+   "en": "In Medan I saw a hundred patients a day and remembered none. Here I see thirty and know all their grandmothers.",
+   "ref": "talk_outsiders.POOLS.rina.chat.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Di Medan saya jumpa seratus pesakit sehari dan tak ingat seorang pun. Di sini tiga puluh, dan saya kenal semua nenek mereka."
+  },
+  {
+   "en": "Ina Yuni pays for her check-ups in fried bananas. I said it's bad for her sugar. She said that's why she gives them to me.",
+   "ref": "talk_outsiders.POOLS.rina.chat.3",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ina Yuni bayar pemeriksaan dengan pisang goreng. Saya kata tak elok untuk gula dia. Dia kata, sebab itulah dia beri pada saya."
+  },
+  {
+   "en": "Antibiotics stopped early because you felt better? So did the bacteria, Pak. Now they're having a party.",
+   "ref": "talk_outsiders.POOLS.rina.chat.4",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Berhenti makan antibiotik awal sebab dah rasa sihat? Bakteria pun rasa sihat, Pak. Sekarang mereka tengah berpesta."
+  },
+  {
+   "en": "Ita Zebua translates for me. An old Ina talks for five minutes, Ita says 'her knee hurts'. I know there was more.",
+   "ref": "talk_outsiders.POOLS.rina.chat.5",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ita Zebua jadi penterjemah saya. Seorang Ina tua bercakap lima minit, Ita kata 'lutut dia sakit'. Saya tahu ada lagi."
+  },
+  {
+   "en": "The stars here are ridiculous. In Medan I had one star, and it was a plane.",
+   "ref": "talk_outsiders.POOLS.rina.chat.6",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bintang di sini melampau. Di Medan saya ada satu bintang, dan itu kapal terbang."
+  },
+  {
+   "en": "Ina Mawar asked me to check her blood pressure 'quickly, sayang'. Then she sold me four eggs and the news of six families.",
+   "ref": "talk_outsiders.POOLS.rina.chat.7",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ina Mawar minta saya periksa tekanan darahnya 'cepat sikit, sayang'. Lepas itu dia jual saya empat biji telur dan berita enam keluarga."
+  },
+  {
+   "en": "Pendeta Lase walks to the harbour every morning because I told him to. The first patient in history who obeys me. Suspicious.",
+   "ref": "talk_outsiders.POOLS.rina.chat.8",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pendeta Lase berjalan ke pelabuhan setiap pagi sebab saya suruh. Pesakit pertama dalam sejarah yang patuh. Mencurigakan."
+  },
+  {
+   "en": "Lina Yasokhi listened to my heart with her toy stethoscope and said, 'You're sad, doctor.' She's seven. She's not wrong.",
+   "ref": "talk_outsiders.POOLS.rina.chat.9",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lina Yasokhi dengar jantung saya dengan stetoskop mainannya dan kata, 'Doktor sedih.' Dia tujuh tahun. Dia tak salah."
+  },
+  {
+   "en": "Farm advice from a doctor: your crops get shade at noon and a drink at dawn. You get neither. Fix one.",
+   "ref": "talk_outsiders.POOLS.rina.chat.10",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nasihat bertani daripada doktor: tanaman awak dapat teduh waktu tengah hari dan minum waktu awal pagi. Awak tak dapat dua-dua. Betulkan satu."
+  },
+  {
+   "en": "My mother calls every night at nine. If I'm late, she calls Ina Mawar. They've never met. They're best friends.",
+   "ref": "talk_outsiders.POOLS.rina.chat.11",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ibu saya telefon setiap malam pukul sembilan. Kalau saya lambat, dia telefon Ina Mawar. Mereka tak pernah berjumpa. Mereka kawan baik."
+  },
+  {
+   "en": "The clinic's a river again. Bring your fever, leave your sandals at the door. They float, so tie them.",
+   "ref": "talk_outsiders.POOLS.rina.lines.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Klinik jadi sungai lagi. Bawa demam awak, tinggalkan selipar di pintu. Selipar terapung, jadi ikat."
+  },
+  {
+   "en": "Storm night means somebody's roof, somebody's ladder and somebody's ankle. I've laid the splints out already.",
+   "ref": "talk_outsiders.POOLS.rina.lines.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Malam ribut maknanya bumbung seseorang, tangga seseorang dan buku lali seseorang. Papan belat dah saya sediakan."
+  },
+  {
+   "en": "Clear sky. Tonight it's me on the clinic roof with the stars and my mother on speakerphone. She hates heights.",
+   "ref": "talk_outsiders.POOLS.rina.lines.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Langit cerah. Malam ini saya di atas bumbung klinik dengan bintang, dan ibu saya di pembesar suara telefon. Dia takut tempat tinggi."
+  },
+  {
+   "en": "Heat. Drink. Shade. Sit. That's the whole lecture today. It's too hot for the long version.",
+   "ref": "talk_outsiders.POOLS.rina.lines.3.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Panas. Minum. Teduh. Duduk. Itu saja syarahan hari ini. Terlalu panas untuk versi panjang."
+  },
+  {
+   "en": "A waiting room full of wet aunties and a door that sticks. Stay and hold it? I'll call it a check-up.",
+   "ref": "talk_outsiders.POOLS.rina.lines.4.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bilik menunggu penuh mak cik basah dan pintu yang tersekat. Boleh tolong tunggu dan pegang pintu? Saya kira itu pemeriksaan."
+  },
+  {
+   "en": "Fourteen farmers asked me about shade nets this week. I just point at your roof. Best prescription I ever wrote.",
+   "ref": "talk_outsiders.POOLS.rina.lines.5.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Empat belas petani tanya saya pasal jaring teduh minggu ini. Saya tunjuk saja bumbung awak. Preskripsi terbaik yang pernah saya tulis."
+  },
+  {
+   "en": "Kemarau. Dust in every throat on the coast. I'm out of lozenges, and Ina Mawar's out of patience.",
+   "ref": "talk_outsiders.POOLS.rina.lines.6.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kemarau. Debu dalam setiap tekak di pesisir. Gula-gula batuk saya dah habis, dan sabar Ina Mawar pun dah habis."
+  },
+  {
+   "en": "Dry season: heat cramps and cracked heels. I could write the whole island one prescription: sit down at noon.",
+   "ref": "talk_outsiders.POOLS.rina.lines.7.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kemarau: kejang haba dan tumit merekah. Saya boleh tulis satu preskripsi untuk seluruh pulau: duduk waktu tengah hari."
+  },
+  {
+   "en": "Rains coming, then mosquitoes. Empty your buckets, turn your pots over. I'll say it at church, at the market, in my sleep.",
+   "ref": "talk_outsiders.POOLS.rina.lines.8.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hujan nak datang, lepas itu nyamuk. Kosongkan baldi, terbalikkan pasu. Saya akan cakap di gereja, di pasar, dalam tidur pun."
+  },
+  {
+   "en": "Pancaroba. Half the village has a cough and the other half is about to. Pak Halawa coughs in time with his wipers.",
+   "ref": "talk_outsiders.POOLS.rina.lines.9.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pancaroba. Separuh kampung batuk, separuh lagi baru nak mula. Pak Halawa batuk ikut rentak pengelap cermin basnya."
+  },
+  {
+   "en": "Wet season. The road to Fanuwö is soup and my borrowed motorbike has opinions. I walk the last bit with my bag on my head.",
+   "ref": "talk_outsiders.POOLS.rina.lines.10.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Musim hujan. Jalan ke Fanuwö dah jadi bubur, dan motosikal pinjaman saya banyak ragam. Bahagian akhir saya jalan kaki, beg atas kepala."
+  },
+  {
+   "en": "Fever season. If anyone on your farm runs hot for two days, bring them. Don't wait for three. Three is too late.",
+   "ref": "talk_outsiders.POOLS.rina.lines.11.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Musim demam. Kalau ada orang di ladang awak panas badan dua hari, bawa dia. Jangan tunggu tiga. Tiga dah terlambat."
+  },
+  {
+   "en": "Rains ending. The paddies smell sweet and everyone's sneezing. Allergies or happiness, hard to tell.",
+   "ref": "talk_outsiders.POOLS.rina.lines.12.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hujan reda. Sawah berbau manis dan semua orang bersin. Alahan atau bahagia, susah nak beza."
+  },
+  {
+   "en": "Mama says Medan has seasons too: hot, and traffic. I miss both. A little. Don't tell her I said a little.",
+   "ref": "talk_outsiders.POOLS.rina.lines.13.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mama kata Medan pun ada musim: panas, dan jalan sesak. Saya rindu dua-dua. Sikit. Jangan beritahu dia saya kata sikit."
+  },
+  {
+   "en": "Hari Sowaya. I've put the blood-pressure stand next to the fried banana stall. Strategic. They come for one, get both.",
+   "ref": "talk_outsiders.POOLS.rina.lines.14.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hari Sowaya. Saya letak gerai tekanan darah sebelah gerai pisang goreng. Strategik. Datang untuk satu, dapat dua-dua."
+  },
+  {
+   "en": "Hari Ulayang. Kites up, young people carrying stones from the river. I'm on standby for backs. Every year, backs.",
+   "ref": "talk_outsiders.POOLS.rina.lines.15.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hari Ulayang. Layang-layang naik, anak muda angkat batu dari sungai. Saya bersiap sedia untuk sakit belakang. Setiap tahun, belakang."
+  },
+  {
+   "en": "Nobody told me the Löwatö stones are carried, not wheeled. I brought a wheelbarrow. Ama Faogöli is still laughing.",
+   "ref": "talk_outsiders.POOLS.rina.lines.16.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tak ada orang beritahu saya batu Löwatö itu diusung, bukan disorong. Saya bawa kereta sorong. Ama Faogöli masih ketawa."
+  },
+  {
+   "en": "Hari Sowuli. Everyone plants everyone's field this afternoon. I've brought the plaster kit. Gotong royong comes with blisters.",
+   "ref": "talk_outsiders.POOLS.rina.lines.17.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hari Sowuli. Petang ini semua orang tanam ladang semua orang. Saya bawa kit plaster. Kerja gotong royong datang dengan lepuh."
+  },
+  {
+   "en": "Ama Faogöli says a family that comes home may plant a Sowuli tree. I planted a mango for Papa. I didn't know I counted.",
+   "ref": "talk_outsiders.POOLS.rina.lines.18.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ama Faogöli kata keluarga yang pulang boleh tanam pokok Sowuli. Saya tanam pokok mangga untuk Papa. Saya tak tahu saya pun dikira."
+  },
+  {
+   "en": "Pekan Talewu. Ita's at the milk stall, I'm in the first-aid tent, and the whole coast is eating fried things at me.",
+   "ref": "talk_outsiders.POOLS.rina.lines.19.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pekan Talewu. Ita di gerai susu, saya di khemah pertolongan cemas, dan seluruh pesisir makan goreng-goreng di depan muka saya."
+  },
+  {
+   "en": "Malam Sinaru. A lamp for each one away. One for Mama in Medan. And one for Papa, facing the sea. He'd have liked that.",
+   "ref": "talk_outsiders.POOLS.rina.lines.20.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Malam Sinaru. Satu pelita untuk setiap yang jauh. Satu untuk Mama di Medan. Dan satu untuk Papa, menghadap laut. Dia mesti suka."
+  },
+  {
+   "en": "Night calls are the worst and the best. Last week, a baby at two a.m. in Fanuwö. Twins, actually. Surprise.",
+   "ref": "talk_outsiders.POOLS.rina.lines.21.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Panggilan malam paling teruk dan paling indah. Minggu lepas, seorang bayi pukul dua pagi di Fanuwö. Kembar, sebenarnya. Kejutan."
+  },
+  {
+   "en": "Still up? Bad for you. I'm still up too, which is worse, because I know better.",
+   "ref": "talk_outsiders.POOLS.rina.lines.22.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Belum tidur? Tak elok. Saya pun belum tidur, lagi teruk, sebab saya lebih tahu."
+  },
+  {
+   "en": "If you see a torch on the clinic roof at midnight, that's me and the stars. Bring kopi, not questions.",
+   "ref": "talk_outsiders.POOLS.rina.lines.23.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kalau nampak lampu suluh atas bumbung klinik tengah malam, itu saya dengan bintang. Bawa kopi, bukan soalan."
+  },
+  {
+   "en": "Half past seven and there's a queue already. Ina Yuni is first, as always, holding fried bananas like a ticket.",
+   "ref": "talk_outsiders.POOLS.rina.lines.24.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pukul tujuh setengah dan dah ada barisan. Ina Yuni yang pertama, macam biasa, pegang pisang goreng macam tiket."
+  },
+  {
+   "en": "That coffee helped. I went home and didn't cry on the phone to Mama. I cried after we hung up. That's progress.",
+   "ref": "talk_outsiders.POOLS.rina.lines.25.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kopi itu membantu. Saya balik dan tak menangis di telefon dengan Mama. Saya menangis lepas letak telefon. Itu kemajuan."
+  },
+  {
+   "en": "You came to sell a farm and stayed. I came for two years and counted the days. Since our coffee I've stopped counting. Mostly.",
+   "ref": "talk_outsiders.POOLS.rina.lines.26.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Awak datang nak jual ladang, dan terus tinggal. Saya datang untuk dua tahun dan kira hari. Sejak kopi kita, saya dah berhenti kira. Hampir."
+  },
+  {
+   "en": "Since your shade net went up, three farmers made their own from fishing net. One used Ama Dodo's best net. There was a meeting.",
+   "ref": "talk_outsiders.POOLS.rina.lines.27.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sejak jaring teduh awak naik, tiga petani buat sendiri daripada jala ikan. Seorang guna jala terbaik Ama Dodo. Ada mesyuarat."
+  },
+  {
+   "en": "No heat-stroke cases this week, the first since I came. I wrote 'Mendrofa roof' in the log as the cause.",
+   "ref": "talk_outsiders.POOLS.rina.lines.28.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tiada kes strok haba minggu ini, yang pertama sejak saya datang. Saya tulis 'bumbung Mendrofa' dalam log sebagai puncanya."
+  },
+  {
+   "en": "I'm staying. I told Mama. She cried, then asked if the clinic fridge has room for her rendang. Priorities.",
+   "ref": "talk_outsiders.POOLS.rina.lines.29.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Saya tinggal. Saya dah beritahu Mama. Dia menangis, lepas itu tanya peti sejuk klinik ada ruang untuk rendangnya atau tak. Keutamaan."
+  },
+  {
+   "en": "Medan said they'd hold my specialist place for two years. Maybe. I've stopped checking the email. That's how I know.",
+   "ref": "talk_outsiders.POOLS.rina.lines.30.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Medan kata mereka akan simpan tempat pakar saya dua tahun. Mungkin. Saya dah berhenti semak e-mel. Dari situ saya tahu."
+  },
+  {
+   "en": "Watering by the sun, not the clock. Your grandfather's file says he never drank by either. I wish he'd had a sensor.",
+   "ref": "talk_outsiders.POOLS.rina.lines.31.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Siram ikut matahari, bukan ikut jam. Fail Kakek awak kata dia tak pernah minum ikut kedua-duanya. Kalaulah dia ada penderia."
+  },
+  {
+   "en": "Two new fields! And I treated Pak Budi's blister: city shoes on a farm road. He tipped me. It's in the clinic tin.",
+   "ref": "talk_outsiders.POOLS.rina.lines.32.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dua petak baru! Dan saya rawat lepuh Pak Budi: kasut bandar di jalan ladang. Dia beri tip. Ada dalam tin klinik."
+  },
+  {
+   "en": "Your grandmother came through on the bus. Pak Halawa wouldn't take her fare, and I wouldn't let her skip her sugar test.",
+   "ref": "talk_outsiders.POOLS.rina.lines.33.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nenek awak lalu naik bas. Pak Halawa tak mahu ambil tambangnya, dan saya tak benarkan dia ponteng ujian gula."
+  },
+  {
+   "en": "Storm night and your farm ran itself? Good. Did you sleep? No. I can see it from here. Sit.",
+   "ref": "talk_outsiders.POOLS.rina.lines.34.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Malam ribut dan ladang awak berjalan sendiri? Bagus. Awak tidur? Tak. Saya nampak dari sini. Duduk."
+  },
+  {
+   "en": "Yuni, Ita, Pak Halawa: you chose keepers I'd trust with a patient. Ita most. 'Hold still,' she tells the cows. They do.",
+   "ref": "talk_outsiders.POOLS.rina.lines.35.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Yuni, Ita, Pak Halawa: awak pilih penjaga yang saya percaya untuk jaga pesakit. Ita paling. 'Jangan bergerak,' katanya pada lembu. Lembu pun diam."
+  },
+  {
+   "en": "Your list of keepers. Put me on it, under 'medical'. Unpaid. I accept mangoes.",
+   "ref": "talk_outsiders.POOLS.rina.lines.36.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Senarai penjaga awak. Masukkan saya, bawah 'perubatan'. Tak bergaji. Saya terima mangga."
+  },
+  {
+   "en": "Papa never taught me the island tongue. He said it was for home, and home was gone. I think he meant he was sorry he left.",
+   "ref": "talk_outsiders.POOLS.rina.lines.37.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Papa tak pernah ajar saya bahasa pulau. Katanya bahasa itu untuk kampung halaman, dan kampung halaman dah tiada. Saya rasa maksudnya dia menyesal pergi."
+  },
+  {
+   "en": "You're the first person here I've let look after me. Don't make that face. It's in your file now.",
+   "ref": "talk_outsiders.POOLS.rina.lines.38.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Awak orang pertama di sini yang saya benarkan jaga saya. Jangan buat muka macam tu. Dah masuk fail awak."
+  },
+  {
+   "en": "On clear nights I count stars I don't know the island names for. Papa knew them. I'll learn one, for him.",
+   "ref": "talk_outsiders.POOLS.rina.lines.39.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Malam cerah, saya kira bintang yang saya tak tahu nama pulaunya. Papa tahu. Saya akan belajar satu, untuk dia."
+  },
+  {
+   "en": "You're back! Let me see. Tanned, rested, and still no hat. Some things the farm can't do for you.",
+   "ref": "talk_outsiders.POOLS.rina.lines.40.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Awak dah balik! Mari saya tengok. Kulit gelap sikit, segar, dan masih tak bertopi. Ada benda yang ladang tak boleh buat untuk awak."
+  },
+  {
+   "en": "'To see what he saw,' you said. I walked up your hill at dusk to look. Tomatoes. Then the sea. I understood.",
+   "ref": "talk_outsiders.POOLS.rina.lines.41.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "'Nak tengok apa yang dia tengok,' awak kata. Saya naik bukit awak waktu senja untuk tengok. Tomato. Lepas itu laut. Saya faham."
+  },
+  {
+   "en": "You told me you missed his burial. I think about it on home visits. People here wait for family. They waited for you.",
+   "ref": "talk_outsiders.POOLS.rina.lines.42.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Awak kata awak terlepas pengebumiannya. Saya teringat masa lawatan rumah. Orang di sini tunggu keluarga. Mereka tunggu awak."
+  },
+  {
+   "en": "I walked past the house in Talewu again. Washing on the line, small shirts. Cousins, maybe. I have cousins. Maybe.",
+   "ref": "talk_outsiders.POOLS.rina.lines.43.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Saya lalu depan rumah di Talewu lagi. Kain di ampaian, baju kecil-kecil. Sepupu, mungkin. Saya ada sepupu. Mungkin."
+  },
+  {
+   "en": "If I ever knock, will you stand at the gate? Not inside. Just where I can see you.",
+   "ref": "talk_outsiders.POOLS.rina.lines.44.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kalau satu hari saya ketuk pintu, awak boleh berdiri di pagar? Bukan di dalam. Cuma di tempat saya boleh nampak awak."
+  },
+  {
+   "en": "Ina Mawar called me 'our doctor' today, to a stranger from Gawalo. I nearly dropped the thermometer.",
+   "ref": "talk_outsiders.POOLS.rina.lines.45.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ina Mawar panggil saya 'doktor kita' hari ini, depan orang asing dari Gawalo. Hampir terlepas termometer saya."
+  },
+  {
+   "en": "My prescription this week: one visit from you, taken with kopi. I've been very compliant. Note it.",
+   "ref": "talk_outsiders.POOLS.rina.lines.46.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Preskripsi saya minggu ini: satu lawatan daripada awak, diambil bersama kopi. Saya sangat patuh. Catat."
+  },
+  {
+   "en": "I let Pendeta Lase lecture me about rest. Twenty minutes, four points out of three. He was so happy.",
+   "ref": "talk_outsiders.POOLS.rina.lines.47.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Saya biarkan Pendeta Lase berceramah tentang rehat. Dua puluh minit, empat perkara daripada tiga. Dia gembira sangat."
+  },
+  {
+   "en": "You asked Ita what I like, didn't you? Calcium, and something I can fry. Thank you. Properly thank you.",
+   "ref": "talk_outsiders.POOLS.rina.love",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Awak tanya Ita apa saya suka, kan? Kalsium, dan sesuatu yang boleh digoreng. Terima kasih. Terima kasih betul-betul."
+  },
+  {
+   "en": "For the clinic fridge, or for me? I'll decide later. Probably me. Thank you, truly.",
+   "ref": "talk_outsiders.POOLS.rina.like",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Untuk peti sejuk klinik, atau untuk saya? Saya putuskan nanti. Mungkin saya. Terima kasih, sungguh."
+  },
+  {
+   "en": "Truffles? On a Puskesmas salary? If I learn to like those, I'm ruined. Take it to Pak Budi.",
+   "ref": "talk_outsiders.POOLS.rina.dislike",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Trufel? Dengan gaji Puskesmas? Kalau saya belajar suka benda ni, habislah saya. Bawa pada Pak Budi."
+  },
+  {
+   "en": "Papa",
+   "ref": "talk_outsiders.POOLS.rina.topics.papa.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Papa"
+  },
+  {
+   "en": "Medan girl, island blood, Javanese mother. At the market they ask where I'm from. I say: the clinic.",
+   "ref": "talk_outsiders.POOLS.rina.topics.you.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Gadis Medan, darah pulau, ibu orang Jawa. Di pasar orang tanya saya dari mana. Saya jawab: klinik."
+  },
+  {
+   "en": "I love the stars, mango, and a patient who comes back well. The last one is the rarest.",
+   "ref": "talk_outsiders.POOLS.rina.topics.you.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Saya suka bintang, mangga, dan pesakit yang datang balik dalam keadaan sihat. Yang terakhir paling jarang."
+  },
+  {
+   "en": "Two-year posting, four months in when you arrived. I wanted to be 'our doctor', not 'the doctor from Medan'. Working on it.",
+   "ref": "talk_outsiders.POOLS.rina.topics.you.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Penempatan dua tahun, dah masuk empat bulan masa awak sampai. Saya nak jadi 'doktor kita', bukan 'doktor dari Medan'. Sedang diusahakan."
+  },
+  {
+   "en": "Pak Jeremi came in with a megaphone injury. I didn't know that was possible. It's possible.",
+   "ref": "talk_outsiders.POOLS.rina.topics.news.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pak Jeremi datang dengan kecederaan pembesar suara. Saya tak tahu itu mungkin. Rupanya mungkin."
+  },
+  {
+   "en": "Lina Yasokhi wants to be a doctor. She examined Rozi, diagnosed 'too loud' and prescribed a nap. I'd hire her.",
+   "ref": "talk_outsiders.POOLS.rina.topics.news.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lina Yasokhi nak jadi doktor. Dia periksa Rozi, diagnosis 'terlalu bising' dan beri preskripsi tidur siang. Saya nak ambil dia bekerja."
+  },
+  {
+   "en": "Pak Halawa honks three times outside the clinic so I know the bus is in. The patients inside think it's an emergency.",
+   "ref": "talk_outsiders.POOLS.rina.topics.news.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pak Halawa hon tiga kali di luar klinik supaya saya tahu bas dah sampai. Pesakit di dalam ingat ada kecemasan."
+  },
+  {
+   "en": "Papa left Talewu in 1986 for Medan and ran a print shop. He printed everyone's wedding invitations. His own came out crooked.",
+   "ref": "talk_outsiders.POOLS.rina.topics.papa.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Papa tinggalkan Talewu tahun 1986 ke Medan dan buka kedai cetak. Dia cetak kad kahwin semua orang. Kad dia sendiri tercetak senget."
+  },
+  {
+   "en": "He said Talewu had the bluest water in the world. He was right, and I can't tell him.",
+   "ref": "talk_outsiders.POOLS.rina.topics.papa.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dia kata Talewu ada air paling biru di dunia. Dia betul, dan saya tak boleh beritahu dia."
+  },
+  {
+   "en": "He died in 2023. I still have his old ID card, with the family address in Talewu. I take it out. I put it back.",
+   "ref": "talk_outsiders.POOLS.rina.topics.papa.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dia meninggal tahun 2023. Saya masih simpan kad pengenalan lamanya, dengan alamat keluarga di Talewu. Saya keluarkan. Saya simpan balik."
+  },
+  {
+   "en": "The clinic is short of {what} for the patients by day {day}. Can you bring some? Doctor's orders. Please.",
+   "ref": "talk_outsiders.POOLS.rina.ask",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Klinik kekurangan {what} untuk pesakit menjelang hari {day}. Boleh awak bawa sedikit? Arahan doktor. Tolong."
+  },
+  {
+   "en": "Thank you. Prescription: the afternoon off. I know you won't take it. Take half.",
+   "ref": "talk_outsiders.POOLS.rina.thanks",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Terima kasih. Preskripsi: cuti petang ini. Saya tahu awak takkan ambil. Ambil separuh."
+  },
+  {
+   "en": "You hand dr. Rina bandages and keep the queue moving. Nobody faints, and Ina Yuni tips you a fried banana.",
+   "ref": "talk_outsiders.POOLS.rina.act",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Awak hulurkan pembalut kepada dr. Rina dan pastikan barisan bergerak. Tiada siapa pengsan, dan Ina Yuni beri awak tip sebiji pisang goreng."
+  },
+  {
+   "en": "Budi Santoso, Santoso Coastal Resorts. Kopi? My treat. No strings. Well. One string.",
+   "ref": "talk_outsiders.POOLS.budi.greet.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Budi Santoso, Santoso Coastal Resorts. Kopi? Saya belanja. Tiada syarat. Yalah. Satu syarat."
+  },
+  {
+   "en": "Ah, the Mendrofa grandchild. Lovely land. Sea view, flat, a road. I mean that as a compliment. Mostly.",
+   "ref": "talk_outsiders.POOLS.budi.greet.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ah, cucu Mendrofa. Tanah yang cantik. Pemandangan laut, rata, ada jalan. Itu pujian. Kebanyakannya."
+  },
+  {
+   "en": "Kopi? I've stopped asking your price. For today. Call it a ceasefire with sugar.",
+   "ref": "talk_outsiders.POOLS.budi.greet.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kopi? Saya dah berhenti tanya harga awak. Untuk hari ini. Anggap saja gencatan senjata bergula."
+  },
+  {
+   "en": "Bos! Sit, sit, monggo. The warung gives me the city price and you the neighbour price. I'm learning.",
+   "ref": "talk_outsiders.POOLS.budi.greet.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bos! Duduk, duduk, monggo. Warung beri saya harga bandar, awak harga jiran. Saya sedang belajar."
+  },
+  {
+   "en": "Still not selling? I know. I only ask out of habit now, like a jingle you can't stop humming.",
+   "ref": "talk_outsiders.POOLS.budi.greet.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Masih tak nak jual? Saya tahu. Sekarang saya tanya sebab tabiat saja, macam jingle iklan yang terngiang-ngiang."
+  },
+  {
+   "en": "There you are. I told my wife about you. She said, 'So you're losing.' I said, 'Not losing. Outnumbered.'",
+   "ref": "talk_outsiders.POOLS.budi.greet.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Itu pun awak. Saya cerita pasal awak pada isteri saya. Dia kata, 'Jadi awak kalah.' Saya kata, 'Bukan kalah. Kalah bilangan.'"
+  },
+  {
+   "en": "Bos. You're the only person here who never sold me anything. Even Koh Hendra sells me things.",
+   "ref": "talk_outsiders.POOLS.budi.greet.3.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bos. Awak satu-satunya orang di sini yang tak pernah jual apa-apa pada saya. Koh Hendra pun jual barang pada saya."
+  },
+  {
+   "en": "Let's be honest, and this time I mean honest: I look forward to this kopi more than any meeting I have.",
+   "ref": "talk_outsiders.POOLS.budi.greet.3.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Terus terang saja, dan kali ini betul-betul terus terang: saya lebih menanti kopi ini daripada mana-mana mesyuarat saya."
+  },
+  {
+   "en": "No signal at my guesthouse. Koh Hendra says it improves if I buy something. I've bought eleven things. I own a lot of rope.",
+   "ref": "talk_outsiders.POOLS.budi.chat.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tiada liputan di rumah tumpangan saya. Koh Hendra kata liputan jadi baik kalau saya beli sesuatu. Saya dah beli sebelas barang. Tali saya banyak."
+  },
+  {
+   "en": "My father farmed rice and catfish in Klaten. I swore I'd never get mud on my shoes. Look at my shoes now.",
+   "ref": "talk_outsiders.POOLS.budi.chat.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ayah saya tanam padi dan ternak ikan keli di Klaten. Saya bersumpah takkan ada lumpur di kasut saya. Tengoklah kasut saya sekarang."
+  },
+  {
+   "en": "In Jakarta rain means traffic. Here it means people sit with me under the warung roof. I prefer this. Don't quote me.",
+   "ref": "talk_outsiders.POOLS.budi.chat.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Di Jakarta, hujan maknanya jalan sesak. Di sini maknanya orang duduk dengan saya bawah bumbung warung. Saya lebih suka ini. Jangan petik kata-kata saya."
+  },
+  {
+   "en": "Friday is my report to my brother. One hour. I'd rather wade through an empang in these shoes.",
+   "ref": "talk_outsiders.POOLS.budi.chat.3",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Jumaat, hari saya lapor pada abang saya. Sejam. Saya lebih rela meranduk empang dengan kasut ini."
+  },
+  {
+   "en": "Ina Mawar sold me a bunch of kangkung and then told me what I paid for my car. To the rupiah. Frightening woman.",
+   "ref": "talk_outsiders.POOLS.budi.chat.4",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ina Mawar jual saya seikat kangkung, lepas itu beritahu harga kereta saya. Tepat sampai ke rupiah. Wanita yang menakutkan."
+  },
+  {
+   "en": "My kids think Papa is on a beach holiday. I send them sunsets. I don't send them spreadsheets.",
+   "ref": "talk_outsiders.POOLS.budi.chat.5",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Anak-anak saya ingat Papa sedang bercuti di pantai. Saya hantar gambar matahari terbenam. Saya tak hantar hamparan."
+  },
+  {
+   "en": "Pak Jeremi keeps selling me radio adverts. I said his signal can't reach Jakarta. He said, 'Yet.'",
+   "ref": "talk_outsiders.POOLS.budi.chat.6",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pak Jeremi asyik jual slot iklan radio pada saya. Saya kata siarannya tak sampai ke Jakarta. Dia kata, 'Belum.'"
+  },
+  {
+   "en": "Let's be honest: Ama Dodo's boat at sunrise is the best view on this coast. My board wanted it without the fishermen.",
+   "ref": "talk_outsiders.POOLS.budi.chat.7",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Terus terang saja: bot Ama Dodo waktu matahari terbit ialah pemandangan terbaik di pesisir ini. Lembaga saya nak pemandangan itu tanpa nelayan."
+  },
+  {
+   "en": "I jog the beach at seven in shoes that cost more than a boat engine. The crabs are not impressed.",
+   "ref": "talk_outsiders.POOLS.budi.chat.8",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Saya berjoging di pantai pukul tujuh dengan kasut yang lebih mahal daripada enjin bot. Ketam tak kagum."
+  },
+  {
+   "en": "Advice from a city man: never let a buyer see you need the money. Your grandfather never did. Infuriating, honestly.",
+   "ref": "talk_outsiders.POOLS.budi.chat.9",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nasihat orang bandar: jangan biar pembeli nampak awak perlukan duit. Kakek awak tak pernah. Menjengkelkan, sejujurnya."
+  },
+  {
+   "en": "Bu Sari looked at my shoes and said 'sensible'. Then she looked at me and didn't say it.",
+   "ref": "talk_outsiders.POOLS.budi.chat.10",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bu Sari tengok kasut saya dan kata 'munasabah'. Lepas itu dia tengok saya dan tak kata apa-apa."
+  },
+  {
+   "en": "The kopi here is better than Jakarta's. Don't tell Jakarta. Jakarta is very sensitive.",
+   "ref": "talk_outsiders.POOLS.budi.chat.11",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kopi di sini lebih sedap daripada kopi Jakarta. Jangan beritahu Jakarta. Jakarta sangat sensitif."
+  },
+  {
+   "en": "Rain! Hop in, I'm driving everyone today. So far: Ina Mawar, two sacks of rice and a goat. The rental firm must never know.",
+   "ref": "talk_outsiders.POOLS.budi.lines.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hujan! Naik, hari ini saya hantar semua orang. Setakat ini: Ina Mawar, dua guni beras dan seekor kambing. Syarikat sewa kereta tak boleh tahu."
+  },
+  {
+   "en": "Storm. My rental car is stuck on the beach road and my phone has one bar. Let's be honest, I'm hiding at Koh Hendra's.",
+   "ref": "talk_outsiders.POOLS.budi.lines.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ribut. Kereta sewa saya tersangkut di jalan pantai dan telefon saya satu bar. Terus terang saja, saya bersembunyi di kedai Koh Hendra."
+  },
+  {
+   "en": "Clear sky, flat sea. In a brochure this costs two million a night. Here it's free and nobody's even looking at it.",
+   "ref": "talk_outsiders.POOLS.budi.lines.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Langit cerah, laut tenang. Dalam brosur, ini dua juta semalam. Di sini percuma dan tiada siapa pun tengok."
+  },
+  {
+   "en": "This heat! In Jakarta I go car, office, car. Here the sun follows me personally, like an auditor.",
+   "ref": "talk_outsiders.POOLS.budi.lines.3.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Panasnya! Di Jakarta, saya kereta, pejabat, kereta. Di sini matahari ikut saya secara peribadi, macam juruaudit."
+  },
+  {
+   "en": "I gave Pendeta Lase a lift in the rain. He blessed the car in three points, then a fourth. It starts first time now.",
+   "ref": "talk_outsiders.POOLS.budi.lines.4.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Saya tumpangkan Pendeta Lase masa hujan. Dia berkati kereta dalam tiga perkara, lepas itu perkara keempat. Sekarang sekali pusing kunci terus hidup."
+  },
+  {
+   "en": "Kemarau. Dust on my shoes by eight. I've stopped wiping them. Bu Sari says it's the first sensible thing I've done.",
+   "ref": "talk_outsiders.POOLS.budi.lines.5.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kemarau. Kasut berdebu sebelum pukul lapan. Saya dah berhenti lap. Bu Sari kata itu perkara munasabah pertama yang saya buat."
+  },
+  {
+   "en": "Dry season, and the sea at its bluest. My wife could draw this view in an afternoon. I asked her to draw a resort instead.",
+   "ref": "talk_outsiders.POOLS.budi.lines.6.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kemarau, dan laut paling biru. Isteri saya boleh lukis pemandangan ini dalam satu petang. Saya suruh dia lukis resort."
+  },
+  {
+   "en": "Rains coming, the fishermen said. I checked three apps. The fishermen were a day earlier, and free.",
+   "ref": "talk_outsiders.POOLS.budi.lines.7.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hujan nak datang, kata nelayan. Saya semak tiga aplikasi. Nelayan sehari lebih awal, dan percuma."
+  },
+  {
+   "en": "Pancaroba. The wind turns and every boat in Talewu knows before my forecast does. Very humbling, Bos.",
+   "ref": "talk_outsiders.POOLS.budi.lines.8.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pancaroba. Angin bertukar dan setiap bot di Talewu tahu sebelum ramalan saya. Sangat merendah diri, Bos."
+  },
+  {
+   "en": "Wet season. My shoes have given up. I'm in Koh Hendra's rubber sandals now. He charged me resort prices.",
+   "ref": "talk_outsiders.POOLS.budi.lines.9.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Musim hujan. Kasut saya dah menyerah. Sekarang saya pakai selipar getah Koh Hendra. Dia caj harga resort."
+  },
+  {
+   "en": "Smell that? Wet paddy. My father's fields smelled exactly like that. If my board asks, I stopped the car for a phone call.",
+   "ref": "talk_outsiders.POOLS.budi.lines.10.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bau itu? Sawah basah. Sawah ayah saya baunya sebiji macam itu. Kalau lembaga tanya, saya berhenti kereta sebab panggilan telefon."
+  },
+  {
+   "en": "Rains ending, roads drying, my brother calling. All three at once, like a bad sinetron.",
+   "ref": "talk_outsiders.POOLS.budi.lines.11.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hujan reda, jalan kering, abang saya telefon. Ketiga-tiganya serentak, macam sinetron murahan."
+  },
+  {
+   "en": "In Klaten my mother is drying rice on the road right now. She'll ask if I helped anyone this year. I'd like to say yes.",
+   "ref": "talk_outsiders.POOLS.budi.lines.12.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Di Klaten, mak saya sedang jemur padi di tepi jalan sekarang. Dia akan tanya saya tolong sesiapa tak tahun ini. Saya nak jawab ya."
+  },
+  {
+   "en": "Hari Sowaya! I entered the biggest-basket contest with a basket from Koh Hendra's. Ina Mawar made a verse about it. Brutal.",
+   "ref": "talk_outsiders.POOLS.budi.lines.13.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hari Sowaya! Saya masuk pertandingan bakul terbesar dengan bakul dari kedai Koh Hendra. Ina Mawar buat pantun pasal itu. Kejam."
+  },
+  {
+   "en": "Hari Ulayang. My logo kite lasted ten seconds against Lina's hornbill. Win-win: she won, I learned.",
+   "ref": "talk_outsiders.POOLS.budi.lines.14.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hari Ulayang. Layang-layang logo saya tahan sepuluh saat lawan burung enggang Lina. Win-win: dia menang, saya belajar."
+  },
+  {
+   "en": "They carried stones to the Löwatö and said their promises out loud. In Jakarta we use a notary. It's less moving.",
+   "ref": "talk_outsiders.POOLS.budi.lines.15.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mereka usung batu ke Löwatö dan lafaz janji kuat-kuat. Di Jakarta kami guna notari. Kurang menyentuh hati."
+  },
+  {
+   "en": "Hari Sowuli. Everyone plants everyone's field. I was handed a hoe and held it like a microphone. Bu Sari took it back.",
+   "ref": "talk_outsiders.POOLS.budi.lines.16.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hari Sowuli. Semua orang tanam ladang semua orang. Saya diberi cangkul dan saya pegang macam mikrofon. Bu Sari ambil balik."
+  },
+  {
+   "en": "Pekan Talewu! Boats repainted, a hundred stalls, and not one takes a card. I've never felt so poor in my life.",
+   "ref": "talk_outsiders.POOLS.budi.lines.17.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pekan Talewu! Bot dicat semula, seratus gerai, dan satu pun tak terima kad. Seumur hidup saya tak pernah rasa semiskin ini."
+  },
+  {
+   "en": "Pekan Talewu, and this year I'm only here to shop. I bought a fish. Me. Don't tell my mother.",
+   "ref": "talk_outsiders.POOLS.budi.lines.18.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pekan Talewu, dan tahun ini saya datang untuk membeli-belah saja. Saya beli seekor ikan. Saya. Jangan beritahu mak saya."
+  },
+  {
+   "en": "Malam Sinaru. A lamp for everyone away. I put one out at the guesthouse for my kids. Nobody stopped me, so it counts.",
+   "ref": "talk_outsiders.POOLS.budi.lines.19.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Malam Sinaru. Satu pelita untuk setiap yang jauh. Saya pasang satu di rumah tumpangan untuk anak-anak saya. Tiada siapa halang, jadi dikira."
+  },
+  {
+   "en": "I put out a lamp for my father this year. He never came here. He'd have liked your paddies. He'd have hated my shoes.",
+   "ref": "talk_outsiders.POOLS.budi.lines.20.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tahun ini saya pasang pelita untuk ayah saya. Dia tak pernah ke sini. Dia mesti suka sawah awak. Dia mesti benci kasut saya."
+  },
+  {
+   "en": "Up late? Me too. My brother sends emails at midnight so I know he works harder than me.",
+   "ref": "talk_outsiders.POOLS.budi.lines.21.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Belum tidur? Saya pun. Abang saya hantar e-mel tengah malam supaya saya tahu dia kerja lebih kuat daripada saya."
+  },
+  {
+   "en": "Nights here are so dark you can hear the stars. Please don't repeat that a developer said that.",
+   "ref": "talk_outsiders.POOLS.budi.lines.22.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Malam di sini gelap sampai boleh dengar bintang. Tolong jangan ulang yang seorang pemaju cakap begitu."
+  },
+  {
+   "en": "Morning jog, done. Sand in my shoes, a crab in my sock. Kopi? I need it more than you do.",
+   "ref": "talk_outsiders.POOLS.budi.lines.23.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Joging pagi, selesai. Pasir dalam kasut, ketam dalam stoking. Kopi? Saya lebih perlu daripada awak."
+  },
+  {
+   "en": "You said 'never' the way your grandfather did. Same pause before it. I've heard that pause twice now.",
+   "ref": "talk_outsiders.POOLS.budi.lines.24.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Awak sebut 'takkan' macam Kakek awak. Jeda yang sama sebelum itu. Dah dua kali saya dengar jeda itu."
+  },
+  {
+   "en": "After you said never, I took a walk on your farm road. I don't take walks. I take meetings that walk.",
+   "ref": "talk_outsiders.POOLS.budi.lines.25.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lepas awak kata takkan, saya berjalan di jalan ladang awak. Saya tak pernah berjalan-jalan. Saya buat mesyuarat sambil berjalan."
+  },
+  {
+   "en": "It runs itself. I still think about those vents closing on their own, as if the farm was being polite to the weather.",
+   "ref": "talk_outsiders.POOLS.budi.lines.26.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Berjalan sendiri. Saya masih terfikir lubang angin itu tertutup sendiri, macam ladang awak bersopan dengan cuaca."
+  },
+  {
+   "en": "I drew your farm on a napkin for my wife. She said the drawing was bad and the idea was good. Her highest praise.",
+   "ref": "talk_outsiders.POOLS.budi.lines.27.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Saya lukis ladang awak atas napkin untuk isteri saya. Dia kata lukisannya teruk, ideanya bagus. Itu pujian tertingginya."
+  },
+  {
+   "en": "No golf course. I told the board. They wept. I sent them a photo of a goat and said 'win-win'. Nobody laughed.",
+   "ref": "talk_outsiders.POOLS.budi.lines.28.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tiada padang golf. Saya dah beritahu lembaga. Mereka menangis. Saya hantar gambar kambing dan tulis 'win-win'. Tiada siapa ketawa."
+  },
+  {
+   "en": "Honest, not the sales kind: the turtle beach was never mine to draw on. If Molaö ever hands me the cord, I'll say so.",
+   "ref": "talk_outsiders.POOLS.budi.lines.29.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Jujur, bukan jujur jurujual: pantai penyu itu memang bukan hak saya untuk dilukis. Kalau Molaö serahkan tali itu pada saya, saya akan cakap begitu."
+  },
+  {
+   "en": "When you're ready to build, I put up half. An empang where kids fish. My father would laugh, then ask the price of fry.",
+   "ref": "talk_outsiders.POOLS.budi.lines.30.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bila awak sedia nak bina, saya tanggung separuh. Empang tempat budak-budak memancing. Ayah saya mesti ketawa, lepas itu tanya harga anak ikan."
+  },
+  {
+   "en": "A sun sensor decides when to water? In my office nothing is decided until the board decides. Your plants have more freedom.",
+   "ref": "talk_outsiders.POOLS.budi.lines.31.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Penderia matahari tentukan bila nak siram? Di pejabat saya, tiada apa diputuskan sampai lembaga putuskan. Tanaman awak lebih bebas."
+  },
+  {
+   "en": "Two new fields. I stood at your gate with fifty thousand and a smile, and you went and bought more land. That stung.",
+   "ref": "talk_outsiders.POOLS.budi.lines.32.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dua petak baru. Saya berdiri di pagar awak dengan lima puluh ribu dan senyuman, dan awak pergi beli tanah lagi. Pedih juga."
+  },
+  {
+   "en": "Your grandmother came to the farm. I stayed in my car until her bus left. I'm scared of exactly one person here.",
+   "ref": "talk_outsiders.POOLS.budi.lines.33.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nenek awak datang ke ladang. Saya duduk dalam kereta sampai basnya pergi. Di sini saya takut pada tepat seorang."
+  },
+  {
+   "en": "That storm! I sat up in my guesthouse waiting for the roof to leave. Yours never blinked. My board would call it 'resilience'.",
+   "ref": "talk_outsiders.POOLS.budi.lines.34.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ribut itu! Saya berjaga di rumah tumpangan tunggu bumbung terbang. Bumbung awak tak berkelip pun. Lembaga saya akan panggil itu 'daya tahan'."
+  },
+  {
+   "en": "Yuni for the wires, Ita for the animals, Pak Halawa for the rest. My board calls local keepers a risk. I call it the only plan.",
+   "ref": "talk_outsiders.POOLS.budi.lines.35.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Yuni untuk wayar, Ita untuk haiwan, Pak Halawa untuk yang lain. Lembaga saya kata penjaga tempatan itu risiko. Saya kata itu satu-satunya rancangan."
+  },
+  {
+   "en": "My father's hands looked like yours. I spent my whole career making sure mine didn't. Now I check them for blisters. Hopefully.",
+   "ref": "talk_outsiders.POOLS.budi.lines.36.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tangan ayah saya macam tangan awak. Seluruh kerjaya saya pastikan tangan saya tak jadi begitu. Sekarang saya periksa kalau ada lepuh. Harapnya ada."
+  },
+  {
+   "en": "Your grandfather gave me a mango on my first trip and said, 'Your hands have farmed. Your shoes haven't.' I kept the seed.",
+   "ref": "talk_outsiders.POOLS.budi.lines.37.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kakek awak beri saya sebiji mangga masa lawatan pertama dan kata, 'Tangan kamu pernah bertani. Kasut kamu belum.' Saya simpan bijinya."
+  },
+  {
+   "en": "Bos! Back from Jakarta? Kopi, my treat. No strings. Actually none. I checked my pockets.",
+   "ref": "talk_outsiders.POOLS.budi.lines.38.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bos! Dah balik dari Jakarta? Kopi, saya belanja. Tiada syarat. Betul-betul tiada. Saya dah periksa poket."
+  },
+  {
+   "en": "Please give your grandmother my salam. From a safe distance. A respectful, very safe distance.",
+   "ref": "talk_outsiders.POOLS.budi.lines.39.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tolong sampaikan salam saya pada Nenek awak. Dari jarak selamat. Jarak yang hormat, dan sangat selamat."
+  },
+  {
+   "en": "I keep thinking about your father in Jakarta. Let's be honest: I could call him. I haven't. Remember that I haven't.",
+   "ref": "talk_outsiders.POOLS.budi.lines.40.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Saya asyik terfikir pasal ayah awak di Jakarta. Terus terang saja: saya boleh telefon dia. Saya belum. Ingat yang saya belum."
+  },
+  {
+   "en": "First person who ever gave an envelope back. I kept it, empty, in my wallet. Like a medal I didn't earn.",
+   "ref": "talk_outsiders.POOLS.budi.lines.41.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Orang pertama yang pernah pulangkan sampul. Saya simpan, kosong, dalam dompet. Macam pingat yang saya tak layak dapat."
+  },
+  {
+   "en": "Bu Guru's class sent a thank-you: a drawing of me holding a shovel. My board has never once drawn me with a shovel.",
+   "ref": "talk_outsiders.POOLS.budi.lines.42.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kelas Bu Guru hantar ucapan terima kasih: lukisan saya pegang penyodok. Lembaga saya tak pernah sekali pun lukis saya pegang penyodok."
+  },
+  {
+   "en": "I stood at the edge of Bu Sari's paddy yesterday. Shoes on. I just stood there. She called it progress.",
+   "ref": "talk_outsiders.POOLS.budi.lines.43.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Semalam saya berdiri di tepi sawah Bu Sari. Berkasut. Saya berdiri saja. Dia kata itu kemajuan."
+  },
+  {
+   "en": "I wrote down what you said, about what selling land does. It's in my phone, next to my daughter's voice notes.",
+   "ref": "talk_outsiders.POOLS.budi.lines.44.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Saya catat apa yang awak cakap, tentang apa yang jual tanah buat. Ada dalam telefon saya, sebelah nota suara anak perempuan saya."
+  },
+  {
+   "en": "City luxuries, grown on your own farm? Let's be honest, I'm touched. And hungry. Thank you, Bos.",
+   "ref": "talk_outsiders.POOLS.budi.love",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kemewahan bandar, ditanam di ladang awak sendiri? Terus terang saja, saya terharu. Dan lapar. Terima kasih, Bos."
+  },
+  {
+   "en": "For me? No contract attached? ...You're sure? Then thank you. I'll pretend this is normal.",
+   "ref": "talk_outsiders.POOLS.budi.like",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Untuk saya? Tiada kontrak? ...Awak pasti? Kalau begitu terima kasih. Saya akan buat-buat ini perkara biasa."
+  },
+  {
+   "en": "Fish. Catfish was my father's ponds, and I swore off it. ...It smells good, actually. Don't tell my mother.",
+   "ref": "talk_outsiders.POOLS.budi.dislike",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ikan. Ikan keli itu kolam ayah saya, dan saya bersumpah tak nak sentuh. ...Baunya sedap, sebenarnya. Jangan beritahu mak saya."
+  },
+  {
+   "en": "Klaten",
+   "ref": "talk_outsiders.POOLS.budi.topics.klaten.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Klaten"
+  },
+  {
+   "en": "Santoso Coastal Resorts. My brother is chairman. I'm 'development director', which means I'm the one sent where the mud is.",
+   "ref": "talk_outsiders.POOLS.budi.topics.you.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Santoso Coastal Resorts. Abang saya pengerusi. Saya 'pengarah pembangunan', maksudnya saya yang dihantar ke tempat berlumpur."
+  },
+  {
+   "en": "I love good kopi, deals where everybody wins, and my kids' voice notes. My daughter does a weather report. Better than the apps.",
+   "ref": "talk_outsiders.POOLS.budi.topics.you.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Saya suka kopi sedap, urusan yang semua orang menang, dan nota suara anak-anak saya. Anak perempuan saya buat laporan cuaca. Lebih bagus daripada aplikasi."
+  },
+  {
+   "en": "My wife is an architect. She says my best quality is that I can be talked out of things. Slowly. With kopi.",
+   "ref": "talk_outsiders.POOLS.budi.topics.you.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Isteri saya arkitek. Dia kata kelebihan terbaik saya ialah saya boleh dipujuk ubah fikiran. Perlahan-lahan. Dengan kopi."
+  },
+  {
+   "en": "Koh Hendra sold me a raincoat in the dry season. 'Forecasting,' he said. It rained next day. I hate that man. I love that shop.",
+   "ref": "talk_outsiders.POOLS.budi.topics.news.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Koh Hendra jual baju hujan pada saya masa musim kering. 'Ramalan,' katanya. Esoknya hujan. Saya benci orang itu. Saya sayang kedai itu."
+  },
+  {
+   "en": "Ina Mawar knows what I order, who I call and my shoe size. She's better than our security firm, and cheaper.",
+   "ref": "talk_outsiders.POOLS.budi.topics.news.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ina Mawar tahu apa saya pesan, siapa saya telefon dan saiz kasut saya. Dia lebih bagus daripada syarikat keselamatan kami, dan lebih murah."
+  },
+  {
+   "en": "Pak Halawa won't take my bus fare. He says the bus is for people. I asked what I am. He said, 'Next stop: we'll see.'",
+   "ref": "talk_outsiders.POOLS.budi.topics.news.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pak Halawa tak mahu ambil tambang bas saya. Katanya bas untuk orang. Saya tanya saya ini apa. Dia kata, 'Hentian seterusnya: kita tengok.'"
+  },
+  {
+   "en": "Klaten, Central Java. Rice and catfish ponds. My mother still lives in the village and won't leave. She's seventy-six. She's winning.",
+   "ref": "talk_outsiders.POOLS.budi.topics.klaten.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Klaten, Jawa Tengah. Padi dan kolam ikan keli. Mak saya masih tinggal di kampung dan tak mahu pindah. Umurnya tujuh puluh enam. Dia menang."
+  },
+  {
+   "en": "The crisis took my father's sawah. It's a petrol station now. I fill up there when I visit. I don't know why I do that.",
+   "ref": "talk_outsiders.POOLS.budi.topics.klaten.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Krisis itu ambil sawah ayah saya. Sekarang jadi stesen minyak. Saya isi minyak di situ setiap kali balik. Saya tak tahu kenapa."
+  },
+  {
+   "en": "My father died in debt when I was twenty. I swore I'd never lose land. Then I made a career of taking it. Funny, Bos.",
+   "ref": "talk_outsiders.POOLS.budi.topics.klaten.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ayah saya meninggal dalam hutang masa saya dua puluh tahun. Saya bersumpah takkan hilang tanah. Lepas itu saya bina kerjaya dengan mengambil tanah. Lucu, Bos."
+  },
+  {
+   "en": "Kopi deal: my office wants {what} by day {day}, 'local and authentic'. Bring it and I'll tell them it's from a friend.",
+   "ref": "talk_outsiders.POOLS.budi.ask",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Urusan kopi: pejabat saya nak {what} menjelang hari {day}, 'tempatan dan asli'. Bawa, dan saya kata itu daripada seorang kawan."
+  },
+  {
+   "en": "Perfect. My office is thrilled. They think I have a supplier. Let's be honest, I have a neighbour.",
+   "ref": "talk_outsiders.POOLS.budi.thanks",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sempurna. Pejabat saya gembira sangat. Mereka ingat saya ada pembekal. Terus terang saja, saya ada jiran."
+  },
+  {
+   "en": "You drink a kopi with Pak Budi at the warung. He talks about the empang, you talk about tomatoes. He listens, then insists on paying.",
+   "ref": "talk_outsiders.POOLS.budi.act",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Awak minum kopi dengan Pak Budi di warung. Dia cerita pasal empang, awak cerita pasal tomato. Dia dengar, lepas itu berkeras nak bayar."
+  },
+  {
+   "en": "Why come in person? Nobody sells a farm in person. They send a lawyer and a scanner.",
+   "ref": "talk_outsiders.CHOICES.rina_why_come.line",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kenapa datang sendiri? Tiada siapa jual ladang secara bersemuka. Mereka hantar peguam dan pengimbas."
+  },
+  {
+   "en": "For Grandpa.",
+   "ref": "talk_outsiders.CHOICES.rina_why_come.opts.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Untuk Kakek."
+  },
+  {
+   "en": "Flights were cheaper than a lawyer.",
+   "ref": "talk_outsiders.CHOICES.rina_why_come.opts.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tiket kapal terbang lebih murah daripada peguam."
+  },
+  {
+   "en": "I missed his burial.",
+   "ref": "talk_outsiders.CHOICES.rina_why_come.opts.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Saya terlepas pengebumiannya."
+  },
+  {
+   "en": "For Grandpa. I wanted to see what he saw.",
+   "ref": "talk_outsiders.CHOICES.rina_why_come.opts.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Untuk Kakek. Saya nak tengok apa yang dia tengok."
+  },
+  {
+   "en": "Honestly? The flight was cheaper than a lawyer.",
+   "ref": "talk_outsiders.CHOICES.rina_why_come.opts.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Terus terang? Tiket kapal terbang lebih murah daripada peguam."
+  },
+  {
+   "en": "I missed his burial. My flight landed the next morning.",
+   "ref": "talk_outsiders.CHOICES.rina_why_come.opts.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Saya terlepas pengebumiannya. Kapal terbang saya mendarat pagi esoknya."
+  },
+  {
+   "en": "Good answer. Wrong for a lawyer, right for a grandchild.",
+   "ref": "talk_outsiders.CHOICES.rina_why_come.opts.0.2.0.1",
+   "who": "happy",
+   "mood": null,
+   "max": null,
+   "tr": "Jawapan yang bagus. Salah untuk peguam, betul untuk cucu."
+  },
+  {
+   "en": "On this route? Then you got a miracle, not a ticket. Which airline?",
+   "ref": "talk_outsiders.CHOICES.rina_why_come.opts.1.2.0.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": "Laluan ini? Kalau begitu awak dapat mukjizat, bukan tiket. Syarikat penerbangan mana?"
+  },
+  {
+   "en": "Then you came for this. Not for the papers.",
+   "ref": "talk_outsiders.CHOICES.rina_why_come.opts.2.2.0.1",
+   "who": "sad",
+   "mood": null,
+   "max": null,
+   "tr": "Jadi awak datang untuk ini. Bukan untuk kertas-kertas itu."
+  },
+  {
+   "en": "Four months here and I haven't knocked on my own father's family's door in Talewu. There. Now we've both said one.",
+   "ref": "talk_outsiders.CHOICES.rina_why_come.opts.2.2.1.1",
+   "who": "thinking",
+   "mood": null,
+   "max": null,
+   "tr": "Empat bulan di sini dan saya belum ketuk pintu keluarga ayah saya sendiri di Talewu. Nah. Sekarang kita dah sama-sama mengaku satu."
+  },
+  {
+   "en": "Mama wants me home. Medan wants me back. Molaö wants a doctor. Sundays I sit on Talewu beach staring at one house. What do I want?",
+   "ref": "talk_outsiders.CHOICES.rina_what_want.line",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mama nak saya balik. Medan nak saya kembali. Molaö nak doktor. Hari Ahad saya duduk di pantai Talewu merenung sebuah rumah. Apa yang saya nak?"
+  },
+  {
+   "en": "Somewhere you're not the outsider.",
+   "ref": "talk_outsiders.CHOICES.rina_what_want.opts.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tempat awak bukan orang luar."
+  },
+  {
+   "en": "A hat that fits Pak Jeremi.",
+   "ref": "talk_outsiders.CHOICES.rina_what_want.opts.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Topi yang muat untuk Pak Jeremi."
+  },
+  {
+   "en": "You want to knock on that door.",
+   "ref": "talk_outsiders.CHOICES.rina_what_want.opts.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Awak nak ketuk pintu itu."
+  },
+  {
+   "en": "Somewhere you're not the outsider. Same as me.",
+   "ref": "talk_outsiders.CHOICES.rina_what_want.opts.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tempat awak bukan orang luar. Sama macam saya."
+  },
+  {
+   "en": "A hat that fits Pak Jeremi's head.",
+   "ref": "talk_outsiders.CHOICES.rina_what_want.opts.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Topi yang muat kepala Pak Jeremi."
+  },
+  {
+   "en": "You want to knock on that door. You just said so.",
+   "ref": "talk_outsiders.CHOICES.rina_what_want.opts.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Awak nak ketuk pintu itu. Awak sendiri baru cakap."
+  },
+  {
+   "en": "Same as you. Hm. That's a diagnosis, not a cure. But it helps.",
+   "ref": "talk_outsiders.CHOICES.rina_what_want.opts.0.2.0.1",
+   "who": "thinking",
+   "mood": null,
+   "max": null,
+   "tr": "Sama macam awak. Hm. Itu diagnosis, bukan penawar. Tapi membantu."
+  },
+  {
+   "en": "Nothing fits Pak Jeremi's head. I've measured. For medical reasons.",
+   "ref": "talk_outsiders.CHOICES.rina_what_want.opts.1.2.0.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": "Tiada apa yang muat kepala Pak Jeremi. Saya dah ukur. Atas sebab perubatan."
+  },
+  {
+   "en": "I... did, didn't I. Out loud.",
+   "ref": "talk_outsiders.CHOICES.rina_what_want.opts.2.2.0.1",
+   "who": "shocked",
+   "mood": null,
+   "max": null,
+   "tr": "Saya... cakap, kan? Kuat-kuat."
+  },
+  {
+   "en": "Papa's family. Third house past the well. I've walked past it eleven times.",
+   "ref": "talk_outsiders.CHOICES.rina_what_want.opts.2.2.1.1",
+   "who": "sad",
+   "mood": null,
+   "max": null,
+   "tr": "Keluarga Papa. Rumah ketiga lepas perigi. Saya dah lalu depannya sebelas kali."
+  },
+  {
+   "en": "You keep bringing me milk and asking if I've eaten. I'm the doctor. I'm meant to look after you. It's unsettling.",
+   "ref": "talk_outsiders.CHOICES.rina_care.line",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Awak asyik bawa susu dan tanya saya dah makan ke belum. Saya doktor. Saya yang patut jaga awak. Ini meresahkan."
+  },
+  {
+   "en": "Let someone look after you.",
+   "ref": "talk_outsiders.CHOICES.rina_care.opts.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Biar orang jaga awak."
+  },
+  {
+   "en": "It's a bribe for the good chair.",
+   "ref": "talk_outsiders.CHOICES.rina_care.opts.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ini rasuah untuk kerusi yang bagus."
+  },
+  {
+   "en": "You lecture everyone. Nobody you.",
+   "ref": "talk_outsiders.CHOICES.rina_care.opts.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Awak tegur semua orang. Tiada siapa tegur awak."
+  },
+  {
+   "en": "Let someone look after you, for once.",
+   "ref": "talk_outsiders.CHOICES.rina_care.opts.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Biar orang jaga awak, sekali ini."
+  },
+  {
+   "en": "It's a bribe. I want the chair that doesn't squeak.",
+   "ref": "talk_outsiders.CHOICES.rina_care.opts.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ini rasuah. Saya nak kerusi yang tak berkeriut."
+  },
+  {
+   "en": "You lecture everyone. Nobody's allowed to lecture you.",
+   "ref": "talk_outsiders.CHOICES.rina_care.opts.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Awak tegur semua orang. Tiada siapa dibenarkan tegur awak."
+  },
+  {
+   "en": "Don't. I'll cry on the patient chair, and it squeaks.",
+   "ref": "talk_outsiders.CHOICES.rina_care.opts.0.2.0.1",
+   "who": "crying",
+   "mood": null,
+   "max": null,
+   "tr": "Jangan. Nanti saya menangis atas kerusi pesakit, dan kerusi itu berkeriut."
+  },
+  {
+   "en": "Fine. Once a week. I'm writing it as a prescription so I'll obey it.",
+   "ref": "talk_outsiders.CHOICES.rina_care.opts.0.2.1.1",
+   "who": "happy",
+   "mood": null,
+   "max": null,
+   "tr": "Baiklah. Seminggu sekali. Saya tulis sebagai preskripsi supaya saya patuh."
+  },
+  {
+   "en": "That chair is Pendeta Lase's. You'd have to out-sit him. Nobody out-sits a pastor.",
+   "ref": "talk_outsiders.CHOICES.rina_care.opts.1.2.0.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": "Kerusi itu Pendeta Lase punya. Awak kena duduk lebih lama daripada dia. Tiada siapa boleh duduk lebih lama daripada paderi."
+  },
+  {
+   "en": "...Pendeta Lase said that once, in a sermon. I thought it was about someone else.",
+   "ref": "talk_outsiders.CHOICES.rina_care.opts.2.2.0.1",
+   "who": "shocked",
+   "mood": null,
+   "max": null,
+   "tr": "...Pendeta Lase pernah cakap begitu, dalam ceramah di gereja. Saya ingat itu pasal orang lain."
+  },
+  {
+   "en": "Fine. Lecture me. Short version.",
+   "ref": "talk_outsiders.CHOICES.rina_care.opts.2.2.1.1",
+   "who": "thinking",
+   "mood": null,
+   "max": null,
+   "tr": "Baiklah. Tegurlah saya. Versi pendek."
+  },
+  {
+   "en": "Eighty thousand was final. In real money, two point four billion rupiah. Let's be honest: whose signature do I actually need?",
+   "ref": "talk_outsiders.CHOICES.budi_final.line",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lapan puluh ribu itu harga muktamad. Dalam wang sebenar, dua perpuluhan empat bilion rupiah. Terus terang saja: tandatangan siapa sebenarnya yang saya perlukan?"
+  },
+  {
+   "en": "It's Nenek's too.",
+   "ref": "talk_outsiders.CHOICES.budi_final.opts.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ini milik Nenek juga."
+  },
+  {
+   "en": "Throw in lifetime kopi.",
+   "ref": "talk_outsiders.CHOICES.budi_final.opts.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tambah kopi seumur hidup."
+  },
+  {
+   "en": "My father would sell. I won't.",
+   "ref": "talk_outsiders.CHOICES.budi_final.opts.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ayah saya akan jual. Saya tidak."
+  },
+  {
+   "en": "It's not mine alone. It's Nenek's farm too.",
+   "ref": "talk_outsiders.CHOICES.budi_final.opts.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ini bukan milik saya seorang. Ini ladang Nenek juga."
+  },
+  {
+   "en": "Throw in lifetime kopi and we'll talk.",
+   "ref": "talk_outsiders.CHOICES.budi_final.opts.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tambah kopi seumur hidup, baru kita bincang."
+  },
+  {
+   "en": "Honestly? My father would sell. I won't.",
+   "ref": "talk_outsiders.CHOICES.budi_final.opts.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Terus terang? Ayah saya akan jual. Saya tidak."
+  },
+  {
+   "en": "Your grandmother. She gave me tea and the word no, in that order.",
+   "ref": "talk_outsiders.CHOICES.budi_final.opts.0.2.0.1",
+   "who": "nervous",
+   "mood": null,
+   "max": null,
+   "tr": "Nenek awak. Dia beri saya teh dan perkataan 'tidak', ikut urutan itu."
+  },
+  {
+   "en": "I've been sold a lot of things. Never a no that well made.",
+   "ref": "talk_outsiders.CHOICES.budi_final.opts.0.2.1.1",
+   "who": "thinking",
+   "mood": null,
+   "max": null,
+   "tr": "Banyak benda orang dah jual pada saya. Tak pernah 'tidak' yang sebagus itu buatannya."
+  },
+  {
+   "en": "Done! ...You were joking. I saw it one second too late.",
+   "ref": "talk_outsiders.CHOICES.budi_final.opts.1.2.0.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": "Setuju! ...Awak bergurau. Saya nampak sesaat terlambat."
+  },
+  {
+   "en": "The kopi's free anyway. Monggo.",
+   "ref": "talk_outsiders.CHOICES.budi_final.opts.1.2.1.1",
+   "who": "happy",
+   "mood": null,
+   "max": null,
+   "tr": "Kopinya percuma juga. Monggo."
+  },
+  {
+   "en": "Ah. Then I've been charming the wrong Mendrofa.",
+   "ref": "talk_outsiders.CHOICES.budi_final.opts.2.2.0.1",
+   "who": "thinking",
+   "mood": null,
+   "max": null,
+   "tr": "Ah. Jadi selama ini saya memikat Mendrofa yang salah."
+  },
+  {
+   "en": "That should worry you. Let's be honest, it worries me that I said it.",
+   "ref": "talk_outsiders.CHOICES.budi_final.opts.2.2.1.1",
+   "who": "nervous",
+   "mood": null,
+   "max": null,
+   "tr": "Itu patut buat awak risau. Terus terang saja, saya risau saya cakap begitu."
+  },
+  {
+   "en": "This envelope is for your trouble. No, no, take it. It's just how Jakarta says hello.",
+   "ref": "talk_outsiders.CHOICES.budi_amplop.line",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sampul ini untuk susah payah awak. Tak, tak, ambillah. Beginilah cara Jakarta ucap helo."
+  },
+  {
+   "en": "Give it to the school garden.",
+   "ref": "talk_outsiders.CHOICES.budi_amplop.opts.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Beri pada kebun sekolah."
+  },
+  {
+   "en": "Is there a mango in it?",
+   "ref": "talk_outsiders.CHOICES.budi_amplop.opts.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ada mangga dalamnya?"
+  },
+  {
+   "en": "Here, that's an insult.",
+   "ref": "talk_outsiders.CHOICES.budi_amplop.opts.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Di sini, itu penghinaan."
+  },
+  {
+   "en": "Then give it to Bu Guru Ernita's school garden.",
+   "ref": "talk_outsiders.CHOICES.budi_amplop.opts.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kalau begitu beri pada kebun sekolah Bu Guru Ernita."
+  },
+  {
+   "en": "Is there a mango in it? No? Then no thanks.",
+   "ref": "talk_outsiders.CHOICES.budi_amplop.opts.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ada mangga dalamnya? Tiada? Kalau begitu, tak payahlah."
+  },
+  {
+   "en": "Pak Budi, here that's an insult. Put it away.",
+   "ref": "talk_outsiders.CHOICES.budi_amplop.opts.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pak Budi, di sini itu penghinaan. Simpan balik."
+  },
+  {
+   "en": "To... the school. In front of Bu Guru.",
+   "ref": "talk_outsiders.CHOICES.budi_amplop.opts.0.2.0.1",
+   "who": "shocked",
+   "mood": null,
+   "max": null,
+   "tr": "Pada... sekolah. Depan Bu Guru."
+  },
+  {
+   "en": "Fine. She'll count it in front of me, won't she? Twice.",
+   "ref": "talk_outsiders.CHOICES.budi_amplop.opts.0.2.1.1",
+   "who": "proud",
+   "mood": null,
+   "max": null,
+   "tr": "Baiklah. Dia akan kira depan saya, kan? Dua kali."
+  },
+  {
+   "en": "Your grandfather gave me a mango once. Now I see where you get it.",
+   "ref": "talk_outsiders.CHOICES.budi_amplop.opts.1.2.0.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": "Kakek awak pernah beri saya sebiji mangga. Sekarang saya tahu dari mana awak dapat perangai itu."
+  },
+  {
+   "en": "...Is it? In Jakarta it's a handshake.",
+   "ref": "talk_outsiders.CHOICES.budi_amplop.opts.2.2.0.1",
+   "who": "nervous",
+   "mood": null,
+   "max": null,
+   "tr": "...Ya ke? Di Jakarta itu macam berjabat tangan."
+  },
+  {
+   "en": "Nobody's ever handed one back. I don't know what to do with my hands.",
+   "ref": "talk_outsiders.CHOICES.budi_amplop.opts.2.2.1.1",
+   "who": "sad",
+   "mood": null,
+   "max": null,
+   "tr": "Tiada siapa pernah pulangkan. Saya tak tahu nak buat apa dengan tangan saya."
+  },
+  {
+   "en": "My father lost his sawah in the crisis. I was so ashamed of the mud I never once helped him. Let's be honest, why am I telling you?",
+   "ref": "talk_outsiders.CHOICES.budi_father.line",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ayah saya hilang sawahnya dalam krisis. Saya malu sangat dengan lumpur sampai tak pernah sekali pun tolong dia. Terus terang saja, kenapa saya cerita pada awak?"
+  },
+  {
+   "en": "Because you miss the mud.",
+   "ref": "talk_outsiders.CHOICES.budi_father.opts.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sebab awak rindu lumpur."
+  },
+  {
+   "en": "I'm the only one who listens free.",
+   "ref": "talk_outsiders.CHOICES.budi_father.opts.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Saya saja yang dengar percuma."
+  },
+  {
+   "en": "You know what selling land does.",
+   "ref": "talk_outsiders.CHOICES.budi_father.opts.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Awak tahu apa jual tanah buat."
+  },
+  {
+   "en": "Because you miss it. The mud too.",
+   "ref": "talk_outsiders.CHOICES.budi_father.opts.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sebab awak rindu. Lumpurnya sekali."
+  },
+  {
+   "en": "Because I'm the only one here who listens for free.",
+   "ref": "talk_outsiders.CHOICES.budi_father.opts.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sebab saya satu-satunya orang di sini yang mendengar secara percuma."
+  },
+  {
+   "en": "Because you know what selling land does to a family.",
+   "ref": "talk_outsiders.CHOICES.budi_father.opts.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sebab awak tahu apa jual tanah buat pada sebuah keluarga."
+  },
+  {
+   "en": "...I stopped the car to smell a wet paddy last week. A grown man, in a rental car.",
+   "ref": "talk_outsiders.CHOICES.budi_father.opts.0.2.0.1",
+   "who": "crying",
+   "mood": null,
+   "max": null,
+   "tr": "...Minggu lepas saya berhenti kereta untuk hidu sawah basah. Lelaki dewasa, dalam kereta sewa."
+  },
+  {
+   "en": "Don't tell my board. Tell Bu Sari, maybe.",
+   "ref": "talk_outsiders.CHOICES.budi_father.opts.0.2.1.1",
+   "who": "happy",
+   "mood": null,
+   "max": null,
+   "tr": "Jangan beritahu lembaga saya. Beritahu Bu Sari, mungkin."
+  },
+  {
+   "en": "True. Koh Hendra charges me a packet of biscuits per phone call.",
+   "ref": "talk_outsiders.CHOICES.budi_father.opts.1.2.0.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": "Betul. Koh Hendra caj saya sebungkus biskut setiap panggilan telefon."
+  },
+  {
+   "en": "That's the meanest true thing anyone's said to me since my brother.",
+   "ref": "talk_outsiders.CHOICES.budi_father.opts.2.2.0.1",
+   "who": "shocked",
+   "mood": null,
+   "max": null,
+   "tr": "Itu perkara benar paling kejam yang orang pernah cakap pada saya sejak abang saya."
+  },
+  {
+   "en": "Good. Somebody here should say it to me every Friday, before I call him.",
+   "ref": "talk_outsiders.CHOICES.budi_father.opts.2.2.1.1",
+   "who": "determined",
+   "mood": null,
+   "max": null,
+   "tr": "Bagus. Seseorang di sini patut cakap begitu pada saya setiap Jumaat, sebelum saya telefon dia."
+  },
+  {
+   "en": "Pak Ndruru. Hypothetically. If a family named Waruwu lived in Talewu...",
+   "ref": "talk_outsiders.BANTER.rina_ndruru_house.lines.0.2",
+   "who": "rina",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Pak Ndruru. Andaikata. Kalau ada keluarga bernama Waruwu tinggal di Talewu..."
+  },
+  {
+   "en": "Waruwu, Talewu. Sara, dua, tölu... four households. Strictly confidential: which one?",
+   "ref": "talk_outsiders.BANTER.rina_ndruru_house.lines.1.2",
+   "who": "ndruru",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Waruwu, Talewu. Sara, dua, tölu... empat isi rumah. Sulit sama sekali: yang mana satu?"
+  },
+  {
+   "en": "Never mind. Hypothetically, I said.",
+   "ref": "talk_outsiders.BANTER.rina_ndruru_house.lines.2.2",
+   "who": "rina",
+   "mood": "sad",
+   "max": null,
+   "tr": "Tak apalah. Andaikata, saya kata."
+  },
+  {
+   "en": "Hypothetically, I'd carry a letter to any of them. Stamp's on me.",
+   "ref": "talk_outsiders.BANTER.rina_ndruru_house.lines.3.2",
+   "who": "ndruru",
+   "mood": "proud",
+   "max": null,
+   "tr": "Andaikata, saya akan hantar surat kepada mana-mana pun. Setem saya tanggung."
+  },
+  {
+   "en": "You'd make a terrible spy, Pak.",
+   "ref": "talk_outsiders.BANTER.rina_ndruru_house.lines.4.2",
+   "who": "rina",
+   "mood": "happy",
+   "max": null,
+   "tr": "Pengintip yang teruk betul, Pak ni."
+  },
+  {
+   "en": "Twenty-two years on the round, dr. Rina. I'm a wonderful spy. I'm a terrible secret.",
+   "ref": "talk_outsiders.BANTER.rina_ndruru_house.lines.5.2",
+   "who": "ndruru",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Dua puluh dua tahun menghantar surat, dr. Rina. Saya pengintip yang hebat. Saya penyimpan rahsia yang teruk."
+  },
+  {
+   "en": "Koh Hendra! One bar of signal and one packet of biscuits, please.",
+   "ref": "talk_outsiders.BANTER.budi_hendra_signal.lines.0.2",
+   "who": "budi",
+   "mood": "happy",
+   "max": null,
+   "tr": "Koh Hendra! Satu bar liputan dan sebungkus biskut, tolong."
+  },
+  {
+   "en": "Very interesting. Signal is free. Biscuits are friends' price. Almost.",
+   "ref": "talk_outsiders.BANTER.budi_hendra_signal.lines.1.2",
+   "who": "hendra",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Menarik sangat. Liputan percuma. Biskut harga kawan. Hampir."
+  },
+  {
+   "en": "You know, this corner would make a lovely reception desk.",
+   "ref": "talk_outsiders.BANTER.budi_hendra_signal.lines.2.2",
+   "who": "budi",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Tahu tak, sudut ini sesuai jadi kaunter penyambut tetamu."
+  },
+  {
+   "en": "Haiya. Molaö has room for one city man, Pak Budi, and it's me.",
+   "ref": "talk_outsiders.BANTER.budi_hendra_signal.lines.3.2",
+   "who": "hendra",
+   "mood": "determined",
+   "max": null,
+   "tr": "Haiya. Molaö cuma ada ruang untuk seorang orang bandar, Pak Budi, dan itu saya."
+  },
+  {
+   "en": "Then I'll take two packets. Win-win.",
+   "ref": "talk_outsiders.BANTER.budi_hendra_signal.lines.4.2",
+   "who": "budi",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Kalau begitu saya ambil dua bungkus. Win-win."
+  },
+  {
+   "en": "Two packets, in the ledger. You win, I win more.",
+   "ref": "talk_outsiders.BANTER.budi_hendra_signal.lines.5.2",
+   "who": "hendra",
+   "mood": "proud",
+   "max": null,
+   "tr": "Dua bungkus, masuk buku akaun. Awak menang, saya menang lebih."
+  },
+  {
+   "en": "Pak Jeremi, before you start: no advert. Not even a short one.",
+   "ref": "talk_outsiders.BANTER.budi_jeremy_advert.lines.0.2",
+   "who": "budi",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Pak Jeremi, sebelum mula: tiada iklan. Yang pendek pun tidak."
+  },
+  {
+   "en": "Good mooorning, Pak Budi! Picture it: 'Santoso Coastal, where the sea says hello!' Jingle included.",
+   "ref": "talk_outsiders.BANTER.budi_jeremy_advert.lines.1.2",
+   "who": "jeremy",
+   "mood": "starstruck",
+   "max": null,
+   "tr": "Selamat pagiiii, Pak Budi! Bayangkan: 'Santoso Coastal, tempat laut ucap helo!' Siap dengan jingle."
+  },
+  {
+   "en": "...How much is the jingle?",
+   "ref": "talk_outsiders.BANTER.budi_jeremy_advert.lines.2.2",
+   "who": "budi",
+   "mood": "thinking",
+   "max": null,
+   "tr": "...Berapa harga jingle itu?"
+  },
+  {
+   "en": "For you, free. The sea saying hello is me. Forty years of practice.",
+   "ref": "talk_outsiders.BANTER.budi_jeremy_advert.lines.3.2",
+   "who": "jeremy",
+   "mood": "proud",
+   "max": null,
+   "tr": "Untuk awak, percuma. Laut yang ucap helo itu saya. Empat puluh tahun berlatih."
+  },
+  {
+   "en": "Let's be honest, Pak, the sea here says hello without any help.",
+   "ref": "talk_outsiders.BANTER.budi_jeremy_advert.lines.4.2",
+   "who": "budi",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Terus terang saja, Pak, laut di sini ucap helo tanpa bantuan sesiapa."
+  },
+  {
+   "en": "And Bang Jeremi... has lost a client to the sea. Jeremi, off air.",
+   "ref": "talk_outsiders.BANTER.budi_jeremy_advert.lines.5.2",
+   "who": "jeremy",
+   "mood": "sad",
+   "max": null,
+   "tr": "Dan Bang Jeremi... kehilangan pelanggan kepada laut. Jeremi, tamat siaran."
+  },
+  {
+   "en": "Ama Faogöli! Let's be honest: how does an outsider get to speak at your council?",
+   "ref": "talk_outsiders.BANTER.budi_faogoli_cord.lines.0.2",
+   "who": "budi",
+   "mood": "happy",
+   "max": null,
+   "tr": "Ama Faogöli! Terus terang saja: macam mana orang luar boleh bercakap di majlis tuan?"
+  },
+  {
+   "en": "Somebody hands him the cord.",
+   "ref": "talk_outsiders.BANTER.budi_faogoli_cord.lines.1.2",
+   "who": "faogoli",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Seseorang menghulurkan tali kepadanya."
+  },
+  {
+   "en": "Perfect. Who do I ask?",
+   "ref": "talk_outsiders.BANTER.budi_faogoli_cord.lines.2.2",
+   "who": "budi",
+   "mood": "proud",
+   "max": null,
+   "tr": "Sempurna. Saya perlu minta pada siapa?"
+  },
+  {
+   "en": "Nobody. One of us decides to. Asking has never once made it happen.",
+   "ref": "talk_outsiders.BANTER.budi_faogoli_cord.lines.3.2",
+   "who": "faogoli",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Tiada siapa. Salah seorang daripada kami memutuskan untuk berbuat begitu. Meminta tidak pernah sekali pun membuatnya berlaku."
+  },
+  {
+   "en": "So I just... wait? I'm a development director. I don't have a waiting department.",
+   "ref": "talk_outsiders.BANTER.budi_faogoli_cord.lines.4.2",
+   "who": "budi",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Jadi saya cuma... tunggu? Saya pengarah pembangunan. Saya tiada jabatan menunggu."
+  },
+  {
+   "en": "Then sit. Drink the water first. Waiting is cheaper than you think.",
+   "ref": "talk_outsiders.BANTER.budi_faogoli_cord.lines.5.2",
+   "who": "faogoli",
+   "mood": "happy",
+   "max": null,
+   "tr": "Kalau begitu, duduk. Minum air dahulu. Menunggu lebih murah daripada yang kamu sangka."
+  },
+  {
+   "en": "Ina Mawar. My mother says you two talked for an hour last night.",
+   "ref": "talk_outsiders.BANTER.rina_mawar_mama.lines.0.2",
+   "who": "rina",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Ina Mawar. Ibu saya kata Ina dan dia bersembang sejam semalam."
+  },
+  {
+   "en": "Hadia duria, dokter? An hour and ten. She worries you don't eat. I told her about the papaya.",
+   "ref": "talk_outsiders.BANTER.rina_mawar_mama.lines.1.2",
+   "who": "mawar",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Hadia duria, dokter? Sejam sepuluh minit. Dia risau awak tak makan. Saya cerita pasal betik itu."
+  },
+  {
+   "en": "You've never met her. How does she even have your number?",
+   "ref": "talk_outsiders.BANTER.rina_mawar_mama.lines.2.2",
+   "who": "rina",
+   "mood": "shocked",
+   "max": null,
+   "tr": "Ina tak pernah jumpa dia. Macam mana dia boleh ada nombor Ina?"
+  },
+  {
+   "en": "Sayang, everybody has my number. I'm a market.",
+   "ref": "talk_outsiders.BANTER.rina_mawar_mama.lines.3.2",
+   "who": "mawar",
+   "mood": "proud",
+   "max": null,
+   "tr": "Sayang, semua orang ada nombor saya. Saya ini pasar."
+  },
+  {
+   "en": "...What else did you tell her?",
+   "ref": "talk_outsiders.BANTER.rina_mawar_mama.lines.4.2",
+   "who": "rina",
+   "mood": "thinking",
+   "max": null,
+   "tr": "...Apa lagi Ina beritahu dia?"
+  },
+  {
+   "en": "That you're thin and you work too late. She cried. Then she asked my egg price. Lovely woman.",
+   "ref": "talk_outsiders.BANTER.rina_mawar_mama.lines.5.2",
+   "who": "mawar",
+   "mood": "happy",
+   "max": null,
+   "tr": "Yang awak kurus dan kerja sampai lewat malam. Dia menangis. Lepas itu dia tanya harga telur saya. Wanita yang baik."
+  },
+  {
+   "en": "Pak Zebua. When did you last have your eyes checked?",
+   "ref": "talk_outsiders.BANTER.rina_zebua_eyes.lines.0.2",
+   "who": "rina",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Pak Zebua. Bila kali terakhir Pak periksa mata?"
+  },
+  {
+   "en": "Hm. They're fine.",
+   "ref": "talk_outsiders.BANTER.rina_zebua_eyes.lines.1.2",
+   "who": "zebua",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Hm. Mata saya okey."
+  },
+  {
+   "en": "Then read me the top line of the chart. From there.",
+   "ref": "talk_outsiders.BANTER.rina_zebua_eyes.lines.2.2",
+   "who": "rina",
+   "mood": "determined",
+   "max": null,
+   "tr": "Kalau begitu, baca baris paling atas carta itu. Dari situ."
+  },
+  {
+   "en": "...Hm. Ita usually reads the chart.",
+   "ref": "talk_outsiders.BANTER.rina_zebua_eyes.lines.3.2",
+   "who": "zebua",
+   "mood": "nervous",
+   "max": null,
+   "tr": "...Hm. Biasanya Ita yang baca carta."
+  },
+  {
+   "en": "Pak. Ita isn't the patient.",
+   "ref": "talk_outsiders.BANTER.rina_zebua_eyes.lines.4.2",
+   "who": "rina",
+   "mood": "sad",
+   "max": null,
+   "tr": "Pak. Ita bukan pesakitnya."
+  },
+  {
+   "en": "Hm. Then I'll come on Tuesday. With Ita. For the chart.",
+   "ref": "talk_outsiders.BANTER.rina_zebua_eyes.lines.5.2",
+   "who": "zebua",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Hm. Kalau begitu saya datang hari Selasa. Dengan Ita. Untuk carta."
+  }
+ ]
+}

@@ -1,0 +1,2105 @@
+{
+ "_meta": {
+  "chunk": "C1",
+  "lang": "fil",
+  "source_rev": "1c03b37"
+ },
+ "entries": [
+  {
+   "en": "Sugar for cups",
+   "ref": "cuts_village.CUTS.pair_hendra_mawar_sugar.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Asukal para sa mga tasa"
+  },
+  {
+   "en": "Thursday special! Free kopi at Toko Hendra, with any purchase. Or without. Free. Write it down, Molaö.",
+   "ref": "cuts_village.CUTS.pair_hendra_mawar_sugar.script.9.3",
+   "who": "hendra",
+   "mood": "proud",
+   "max": null,
+   "tr": "Huwebes special! Libreng kopi sa Toko Hendra, basta may bilhin. O kahit wala. Libre. Isulat mo 'yan, Molaö."
+  },
+  {
+   "en": "Free, he says! Count his sugar grains, sayang. Greens down, eggs down, Ina Yasokhi's ginger tea two cups for five!",
+   "ref": "cuts_village.CUTS.pair_hendra_mawar_sugar.script.10.3",
+   "who": "mawar",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Libre raw! Bilangin mo ang butil ng asukal niya, sayang. Bagsak ang gulay, bagsak ang itlog, ang ginger tea ni Ina Yasokhi dalawang tasa, singko!"
+  },
+  {
+   "en": "I only came for one onion.",
+   "ref": "cuts_village.CUTS.pair_hendra_mawar_sugar.script.17.3",
+   "who": "me",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Isang sibuyas lang po ang pinunta ko."
+  },
+  {
+   "en": "Onions: ninety-nine a bag. Ninety-nine! I never round.",
+   "ref": "cuts_village.CUTS.pair_hendra_mawar_sugar.script.18.3",
+   "who": "hendra",
+   "mood": "determined",
+   "max": null,
+   "tr": "Sibuyas: nobenta'y nuwebe isang supot. Nobenta'y nuwebe! Hindi ako nagra-round off."
+  },
+  {
+   "en": "Ninety. And mine cried when I picked them, that's how fresh.",
+   "ref": "cuts_village.CUTS.pair_hendra_mawar_sugar.script.19.3",
+   "who": "mawar",
+   "mood": "determined",
+   "max": null,
+   "tr": "Nobenta. At ang akin, umiyak noong pinitas ko. Ganyan kasariwa."
+  },
+  {
+   "en": "Cindy! The sugar tin! ...Empty? On a Thursday? Akong never once ran dry on a Thursday.",
+   "ref": "cuts_village.CUTS.pair_hendra_mawar_sugar.script.24.3",
+   "who": "hendra",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Cindy! Ang lata ng asukal! ...Ubos? Huwebes pa naman? Kahit minsan, hindi naubusan si Akong tuwing Huwebes."
+  },
+  {
+   "en": "Last clean cup gone, and a whole pot of ginger tea going cold. Who buys tea into their own hands?",
+   "ref": "cuts_village.CUTS.pair_hendra_mawar_sugar.script.28.3",
+   "who": "mawar",
+   "mood": "sad",
+   "max": null,
+   "tr": "Ubos na ang huling malinis na tasa, at isang buong takure ng ginger tea ang lumalamig. Sino'ng bumibili ng tsaa sa sariling palad?"
+  },
+  {
+   "en": "You two just traded. In the middle of a price war. Without one word.",
+   "ref": "cuts_village.CUTS.pair_hendra_mawar_sugar.script.66.3",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Nagpalitan kayong dalawa. Sa gitna ng price war. Nang walang imikan."
+  },
+  {
+   "en": "Traded? I saw nothing. Koh, did you see anything?",
+   "ref": "cuts_village.CUTS.pair_hendra_mawar_sugar.script.67.3",
+   "who": "mawar",
+   "mood": "happy",
+   "max": null,
+   "tr": "Nagpalitan? Wala akong nakita. Koh, may nakita ka ba?"
+  },
+  {
+   "en": "Nothing. A very quiet Thursday. It isn't in the ledger, so it didn't happen.",
+   "ref": "cuts_village.CUTS.pair_hendra_mawar_sugar.script.68.3",
+   "who": "hendra",
+   "mood": "proud",
+   "max": null,
+   "tr": "Wala. Napakatahimik na Huwebes. Wala sa ledger, kaya hindi nangyari."
+  },
+  {
+   "en": "Twenty years, sayang. You don't let a good war go cold over a little sugar.",
+   "ref": "cuts_village.CUTS.pair_hendra_mawar_sugar.script.69.3",
+   "who": "mawar",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Dalawampung taon na, sayang. Hindi mo hahayaang lumamig ang magandang gera dahil lang sa kaunting asukal."
+  },
+  {
+   "en": "FREE KOPI! Now with sugar! And onions at ninety-nine, the farmer's buying two!",
+   "ref": "cuts_village.CUTS.pair_hendra_mawar_sugar.script.71.3",
+   "who": "hendra",
+   "mood": "laugh",
+   "max": null,
+   "tr": "LIBRENG KOPI! May asukal na! At sibuyas, nobenta'y nuwebe, dalawa ang bibilhin ng magsasaka!"
+  },
+  {
+   "en": "Never even",
+   "ref": "cuts_village.CUTS.pair_darto_dodo_honey.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hindi kailanman patas"
+  },
+  {
+   "en": "Ama Dodo! I was passing. With a basket. Which I happened to have. Very heavy, lah. I'll just put it down here.",
+   "ref": "cuts_village.CUTS.pair_darto_dodo_honey.script.10.3",
+   "who": "darto",
+   "mood": "happy",
+   "max": null,
+   "tr": "Ama Dodo! Napadaan lang ako. May dalang basket. Na nagkataong dala ko. Ang bigat, lah. Ilalapag ko lang dito."
+  },
+  {
+   "en": "Put it where you like, the jetty is public. ...This fish is too ugly for market. It would only upset the buyers.",
+   "ref": "cuts_village.CUTS.pair_darto_dodo_honey.script.14.3",
+   "who": "dodo",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Ilapag mo kahit saan, pampubliko ang pantalan. ...Masyadong pangit ang isdang ito para sa palengke. Maiinis lang ang mga buyer."
+  },
+  {
+   "en": "An ugly fish? Alamak. Somebody should take it away. For the market's sake.",
+   "ref": "cuts_village.CUTS.pair_darto_dodo_honey.script.20.3",
+   "who": "darto",
+   "mood": "shocked",
+   "max": null,
+   "tr": "Pangit na isda? Alamak. Dapat may kumuha niyan. Para sa kapakanan ng palengke."
+  },
+  {
+   "en": "Did you two just trade honey for fish?",
+   "ref": "cuts_village.CUTS.pair_darto_dodo_honey.script.24.3",
+   "who": "me",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Nagpalitan po ba kayo ng pulot at isda?"
+  },
+  {
+   "en": "Trade? A trade has a price. This is tidying the jetty.",
+   "ref": "cuts_village.CUTS.pair_darto_dodo_honey.script.27.3",
+   "who": "dodo",
+   "mood": "shocked",
+   "max": null,
+   "tr": "Palitan? May presyo ang palitan. Ito ay paglilinis ng pantalan."
+  },
+  {
+   "en": "And I'm lightening my basket. For my back. Doctor's orders, lah.",
+   "ref": "cuts_village.CUTS.pair_darto_dodo_honey.script.28.3",
+   "who": "darto",
+   "mood": "nervous",
+   "max": null,
+   "tr": "At ako, pinapagaan ko lang ang basket ko. Para sa likod ko. Utos ng doktor, lah."
+  },
+  {
+   "en": "Shh. Don't look. He gave two fish last Friday, so: two jars. I keep count.",
+   "ref": "cuts_village.CUTS.pair_darto_dodo_honey.script.36.3",
+   "who": "darto",
+   "mood": "happy",
+   "max": null,
+   "tr": "Shh. 'Wag kang tumingin. Dalawang isda ang bigay niya noong isang Biyernes, kaya: dalawang garapon. Binibilang ko."
+  },
+  {
+   "en": "Two jars in Ramadan, he thinks I didn't notice. The sea decides. I keep the book.",
+   "ref": "cuts_village.CUTS.pair_darto_dodo_honey.script.44.3",
+   "who": "dodo",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Dalawang garapon noong Ramadan, akala niya hindi ko napansin. Dagat ang nagpapasya. Ako ang may hawak ng libro."
+  },
+  {
+   "en": "So who's ahead?",
+   "ref": "cuts_village.CUTS.pair_darto_dodo_honey.script.45.3",
+   "who": "me",
+   "mood": "confused",
+   "max": null,
+   "tr": "So, sino po ang lamang?"
+  },
+  {
+   "en": "Me, lah. By one jar.",
+   "ref": "cuts_village.CUTS.pair_darto_dodo_honey.script.46.3",
+   "who": "darto",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Ako, lah. Lamang ng isang garapon."
+  },
+  {
+   "en": "Me. By one fish.",
+   "ref": "cuts_village.CUTS.pair_darto_dodo_honey.script.47.3",
+   "who": "dodo",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Ako. Lamang ng isang isda."
+  },
+  {
+   "en": "If it ever comes out even, we'd have nothing to argue about on Friday. So. Never even.",
+   "ref": "cuts_village.CUTS.pair_darto_dodo_honey.script.49.3",
+   "who": "dodo",
+   "mood": "happy",
+   "max": null,
+   "tr": "Kapag naging patas, wala na kaming pagtatalunan tuwing Biyernes. Kaya. Hindi kailanman patas."
+  },
+  {
+   "en": "Five watts",
+   "ref": "cuts_village.CUTS.pair_yuni_jeremy_transmitter.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Limang watts"
+  },
+  {
+   "en": "Pak Jeremi said history was being made in a bengkel. I brought kopi for history.",
+   "ref": "cuts_village.CUTS.pair_yuni_jeremy_transmitter.script.13.3",
+   "who": "me",
+   "mood": "happy",
+   "max": null,
+   "tr": "Sabi ni Pak Jeremi, may kasaysayang ginagawa sa bengkel. Nagdala ako ng kopi para sa kasaysayan."
+  },
+  {
+   "en": "Mbak Yuni! Is she ready? Radio Molaö! Five watts of pure Bang Jeremi, live from the bengkel!",
+   "ref": "cuts_village.CUTS.pair_yuni_jeremy_transmitter.script.14.3",
+   "who": "jeremy",
+   "mood": "starstruck",
+   "max": null,
+   "tr": "Mbak Yuni! Handa na ba siya? Radio Molaö! Limang watts ng purong Bang Jeremi, live mula sa bengkel!"
+  },
+  {
+   "en": "...Kak. Kak Yuni. Forty years in Medan, and the word falls out of me like a loose screw.",
+   "ref": "cuts_village.CUTS.pair_yuni_jeremy_transmitter.script.20.3",
+   "who": "jeremy",
+   "mood": "nervous",
+   "max": null,
+   "tr": "...Kak. Kak Yuni. Apatnapung taon sa Medan, at nahuhulog sa bibig ko ang salita na parang maluwag na turnilyo."
+  },
+  {
+   "en": "Loose screws I fix. One more 'Mbak' and this transmitter reaches exactly as far as my foot.",
+   "ref": "cuts_village.CUTS.pair_yuni_jeremy_transmitter.script.21.3",
+   "who": "yuni",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Ang maluwag na turnilyo, inaayos ko. Isa pang 'Mbak' at aabot ang transmitter na ito hanggang sa paa ko lang."
+  },
+  {
+   "en": "Okay, so. Aerial on the roof, five watts, the shop radio's tuned in. You're live. Talk.",
+   "ref": "cuts_village.CUTS.pair_yuni_jeremy_transmitter.script.27.3",
+   "who": "yuni",
+   "mood": "happy",
+   "max": null,
+   "tr": "Okay, so. Antenna sa bubong, limang watts, naka-tune ang radyo ng tindahan. Live ka na. Magsalita ka."
+  },
+  {
+   "en": "Pak Jeremi? That's dead air. You told me dead air was a sin.",
+   "ref": "cuts_village.CUTS.pair_yuni_jeremy_transmitter.script.32.3",
+   "who": "me",
+   "mood": "confused",
+   "max": null,
+   "tr": "Pak Jeremi? Dead air na po 'yan. Sabi n'yo kasalanan ang dead air."
+  },
+  {
+   "en": "In Medan a hundred thousand people listened and I never saw one face. Five watts, and I know every face it reaches. It's terrifying.",
+   "ref": "cuts_village.CUTS.pair_yuni_jeremy_transmitter.script.34.3",
+   "who": "jeremy",
+   "mood": "sad",
+   "max": null,
+   "tr": "Sa Medan, sandaang libong tao ang nakikinig at wala akong nakitang kahit isang mukha. Limang watts, at kilala ko ang bawat mukhang naaabot nito. Nakakatakot."
+  },
+  {
+   "en": "Then don't talk to all of them. Talk to one. The one who'd answer.",
+   "ref": "cuts_village.CUTS.pair_yuni_jeremy_transmitter.script.35.3",
+   "who": "yuni",
+   "mood": "thinking",
+   "max": null,
+   "tr": "E 'di 'wag mo silang kausapin lahat. Kausapin mo ang isa. 'Yung sasagot."
+  },
+  {
+   "en": "Good morning, Molaö. It's Jeremi. Remi, if you're Pak Halawa. I live here now. ...That's the news.",
+   "ref": "cuts_village.CUTS.pair_yuni_jeremy_transmitter.script.38.3",
+   "who": "jeremy",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Magandang umaga, Molaö. Si Jeremi ito. Remi, kung ikaw si Pak Halawa. Dito na ako nakatira. ...'Yan ang balita."
+  },
+  {
+   "en": "PAK JEREMI! I heard that on my radio AND through the wall! Greens down, and say it again, it was nice!",
+   "ref": "cuts_village.CUTS.pair_yuni_jeremy_transmitter.script.41.3",
+   "who": "mawar",
+   "mood": "laugh",
+   "max": null,
+   "tr": "PAK JEREMI! Narinig ko 'yan sa radyo ko AT sa dingding! Bagsak ang gulay, at ulitin mo, ang ganda!"
+  },
+  {
+   "en": "A caller! My first caller! Ina Mawar, you're live on Radio Molaö!",
+   "ref": "cuts_village.CUTS.pair_yuni_jeremy_transmitter.script.43.3",
+   "who": "jeremy",
+   "mood": "starstruck",
+   "max": null,
+   "tr": "May caller! Ang una kong caller! Ina Mawar, live ka sa Radio Molaö!"
+  },
+  {
+   "en": "It'll never reach Medan. It reaches everyone who'd shout back. I'd call that the right size.",
+   "ref": "cuts_village.CUTS.pair_yuni_jeremy_transmitter.script.44.3",
+   "who": "yuni",
+   "mood": "proud",
+   "max": null,
+   "tr": "Hinding-hindi 'yan aabot sa Medan. Inaabot nito ang lahat ng sisigaw pabalik. 'Yan ang tamang laki para sa akin."
+  },
+  {
+   "en": "Then thank you, Mbak... Kak! KAK. ...And Bang Jeremi stays on air.",
+   "ref": "cuts_village.CUTS.pair_yuni_jeremy_transmitter.script.46.3",
+   "who": "jeremy",
+   "mood": "happy",
+   "max": null,
+   "tr": "Kung gano'n, salamat, Mbak... Kak! KAK. ...At mananatili sa ere si Bang Jeremi."
+  },
+  {
+   "en": "Holding up",
+   "ref": "cuts_village.CUTS.pair_faogoli_yasokhi_stone.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Umaalalay"
+  },
+  {
+   "en": "It's here somewhere. Nineteen sixty-eight. A stone like a sleeping pig. You couldn't miss it.",
+   "ref": "cuts_village.CUTS.pair_faogoli_yasokhi_stone.script.4.3",
+   "who": "yasokhi",
+   "mood": "determined",
+   "max": null,
+   "tr": "Nandito lang 'yan. Nineteen sixty-eight. Batong parang natutulog na baboy. Hindi mo 'yan malalampasan."
+  },
+  {
+   "en": "Fifty-eight years we've both missed it, Ama. The moss has eaten your pig.",
+   "ref": "cuts_village.CUTS.pair_faogoli_yasokhi_stone.script.5.3",
+   "who": "faogoli",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Limampu't walong taon na nating parehong nalalampasan, Ama. Kinain na ng lumot ang baboy mo."
+  },
+  {
+   "en": "Couldn't you just ask Ama Faogöli? He keeps the stories.",
+   "ref": "cuts_village.CUTS.pair_faogoli_yasokhi_stone.script.18.3",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Bakit hindi n'yo na lang po tanungin si Ama Faogöli? Siya po ang nag-iingat ng mga kuwento."
+  },
+  {
+   "en": "Ask him? In my day you found your own stone. With your own eyes.",
+   "ref": "cuts_village.CUTS.pair_faogoli_yasokhi_stone.script.20.3",
+   "who": "yasokhi",
+   "mood": "proud",
+   "max": null,
+   "tr": "Tanungin siya? Noong panahon ko, ikaw ang naghahanap ng sarili mong bato. Gamit ang sarili mong mata."
+  },
+  {
+   "en": "His own eyes are at home in a drawer, next to his good teeth.",
+   "ref": "cuts_village.CUTS.pair_faogoli_yasokhi_stone.script.21.3",
+   "who": "faogoli",
+   "mood": "happy",
+   "max": null,
+   "tr": "Ang sarili niyang mata, nasa bahay, sa drawer, katabi ng magaganda niyang ngipin."
+  },
+  {
+   "en": "This one. Second row from the bottom. And the flat one sitting on it is mine. Yours has been holding mine up since 1968.",
+   "ref": "cuts_village.CUTS.pair_faogoli_yasokhi_stone.script.26.3",
+   "who": "faogoli",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Ito. Ikalawang hanay mula sa ibaba. At ang patag na nakapatong diyan, akin. Ang sa iyo ang umaalalay sa akin mula pa noong 1968."
+  },
+  {
+   "en": "...Holding you up. All this time. And you never said.",
+   "ref": "cuts_village.CUTS.pair_faogoli_yasokhi_stone.script.29.3",
+   "who": "yasokhi",
+   "mood": "sad",
+   "max": null,
+   "tr": "...Umaalalay sa iyo. Buong panahong ito. At hindi mo sinabi."
+  },
+  {
+   "en": "You'd have been unbearable. You're unbearable now. Look at your face.",
+   "ref": "cuts_village.CUTS.pair_faogoli_yasokhi_stone.script.30.3",
+   "who": "faogoli",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Hindi ka na sana matiis. Hindi ka na nga matiis ngayon. Tingnan mo ang mukha mo."
+  },
+  {
+   "en": "It's not under. It's supporting. In my day that was the important job.",
+   "ref": "cuts_village.CUTS.pair_faogoli_yasokhi_stone.script.31.3",
+   "who": "yasokhi",
+   "mood": "proud",
+   "max": null,
+   "tr": "Hindi 'yan nasa ilalim. Umaalalay 'yan. Noong panahon ko, 'yan ang mahalagang trabaho."
+  },
+  {
+   "en": "Neither of you climbed the step.",
+   "ref": "cuts_village.CUTS.pair_faogoli_yasokhi_stone.script.38.3",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Wala po sa inyong umakyat sa baitang."
+  },
+  {
+   "en": "At our age you don't climb toward Sowaya's stone. You stand here and let her count you. Two old men. Still here.",
+   "ref": "cuts_village.CUTS.pair_faogoli_yasokhi_stone.script.39.3",
+   "who": "faogoli",
+   "mood": "happy",
+   "max": null,
+   "tr": "Sa edad namin, hindi ka na umaakyat papunta sa bato ni Sowaya. Tumatayo ka rito at hinahayaan mong bilangin ka niya. Dalawang matanda. Narito pa."
+  },
+  {
+   "en": "The arm thing",
+   "ref": "cuts_village.CUTS.pair_rina_yasokhi_pulse.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "'Yung sa braso"
+  },
+  {
+   "en": "Kek mana, Ama? Five minutes. The cuff goes on your arm, it squeezes, I write a number, I go.",
+   "ref": "cuts_village.CUTS.pair_rina_yasokhi_pulse.script.10.3",
+   "who": "rina",
+   "mood": "happy",
+   "max": null,
+   "tr": "Kek mana, Ama? Limang minuto. Ibabalot ang cuff sa braso n'yo, pipisilin, isusulat ko ang numero, aalis na ako."
+  },
+  {
+   "en": "In my day men didn't have a pressure. We had a temper. Much healthier.",
+   "ref": "cuts_village.CUTS.pair_rina_yasokhi_pulse.script.11.3",
+   "who": "yasokhi",
+   "mood": "determined",
+   "max": null,
+   "tr": "Noong panahon ko, walang presyon ang mga lalaki. May init ng ulo kami. Mas malusog."
+  },
+  {
+   "en": "Ama, your ankles are swollen, your face is red, and you salt your salt fish. Arm. Now.",
+   "ref": "cuts_village.CUTS.pair_rina_yasokhi_pulse.script.12.3",
+   "who": "rina",
+   "mood": "determined",
+   "max": null,
+   "tr": "Ama, maga ang bukung-bukong n'yo, pula ang mukha n'yo, at inaasinan n'yo pa ang tuyo n'yo. Braso. Ngayon na."
+  },
+  {
+   "en": "The river's brown. Rain up the hill. A man has to watch the river. Very urgent.",
+   "ref": "cuts_village.CUTS.pair_rina_yasokhi_pulse.script.15.3",
+   "who": "yasokhi",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Kayumanggi ang ilog. Umuulan sa itaas ng burol. Kailangang bantayan ng lalaki ang ilog. Napakaapurahan."
+  },
+  {
+   "en": "Six years of medical school, and I lose to a river.",
+   "ref": "cuts_village.CUTS.pair_rina_yasokhi_pulse.script.18.3",
+   "who": "rina",
+   "mood": "sad",
+   "max": null,
+   "tr": "Anim na taon sa medical school, at natalo ako ng ilog."
+  },
+  {
+   "en": "Kakek. Say 'aaa'.",
+   "ref": "cuts_village.CUTS.pair_rina_yasokhi_pulse.script.23.3",
+   "who": "lina",
+   "mood": "happy",
+   "max": null,
+   "tr": "Kakek. Sabihin mo 'aaa'."
+  },
+  {
+   "en": "...Aaaaaaa.",
+   "ref": "cuts_village.CUTS.pair_rina_yasokhi_pulse.script.26.3",
+   "who": "yasokhi",
+   "mood": "laugh",
+   "max": null,
+   "tr": "...Aaaaaaa."
+  },
+  {
+   "en": "Your heart says grumpy but healthy. Now the arm thing. Doctor, the arm thing please.",
+   "ref": "cuts_village.CUTS.pair_rina_yasokhi_pulse.script.27.3",
+   "who": "lina",
+   "mood": "determined",
+   "max": null,
+   "tr": "Sabi ng puso mo, masungit pero malusog. Ngayon 'yung sa braso. Dok, 'yung sa braso po."
+  },
+  {
+   "en": "...A little high. Less salt fish, Ama. And more of this: sitting still for Lina.",
+   "ref": "cuts_village.CUTS.pair_rina_yasokhi_pulse.script.35.3",
+   "who": "rina",
+   "mood": "thinking",
+   "max": null,
+   "tr": "...Medyo mataas. Bawasan ang tuyo, Ama. At dagdagan ito: ang pag-upo nang tahimik para kay Lina."
+  },
+  {
+   "en": "She asked. You told. In my day, that was the whole difference between a doctor and a granddaughter.",
+   "ref": "cuts_village.CUTS.pair_rina_yasokhi_pulse.script.36.3",
+   "who": "yasokhi",
+   "mood": "proud",
+   "max": null,
+   "tr": "Nagtanong siya. Nag-utos ka. Noong panahon ko, 'yan ang buong pagkakaiba ng doktor at ng apo."
+  },
+  {
+   "en": "Maybe that's the trick, doctor. Ask first.",
+   "ref": "cuts_village.CUTS.pair_rina_yasokhi_pulse.script.37.3",
+   "who": "me",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Baka 'yan ang sikreto, dok. Magtanong muna."
+  },
+  {
+   "en": "Out-doctored by a seven-year-old with a plastic stethoscope. Write that in my file, Lina.",
+   "ref": "cuts_village.CUTS.pair_rina_yasokhi_pulse.script.38.3",
+   "who": "rina",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Nalampasan sa pagdodoktor ng pitong taong gulang na may plastik na stethoscope. Isulat mo 'yan sa file ko, Lina."
+  },
+  {
+   "en": "Fish prices for a cow",
+   "ref": "cuts_village.CUTS.pair_zebua_jeremy_calf.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Presyo ng isda para sa baka"
+  },
+  {
+   "en": "Right. The cow and I have an understanding. Thumb and finger. Squeeze, then down. Like coiling a microphone cable.",
+   "ref": "cuts_village.CUTS.pair_zebua_jeremy_calf.script.8.3",
+   "who": "jeremy",
+   "mood": "determined",
+   "max": null,
+   "tr": "Sige. Nagkakaintindihan kami ng baka. Hinlalaki at daliri. Pisil, tapos baba. Parang pag-ikid ng kable ng mikropono."
+  },
+  {
+   "en": "She kicked it! The bucket! Ladies and gentlemen, an ambush in the barn, live!",
+   "ref": "cuts_village.CUTS.pair_zebua_jeremy_calf.script.14.3",
+   "who": "jeremy",
+   "mood": "shocked",
+   "max": null,
+   "tr": "Sinipa niya! Ang timba! Mga binibini at ginoo, isang ambush sa kamalig, live!"
+  },
+  {
+   "en": "Hm. Quieter, Pak.",
+   "ref": "cuts_village.CUTS.pair_zebua_jeremy_calf.script.15.3",
+   "who": "zebua",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Hm. Hinaan, Pak."
+  },
+  {
+   "en": "Quieter. Right. Easy, girl. Easy. Eaaasy. ...Easy.",
+   "ref": "cuts_village.CUTS.pair_zebua_jeremy_calf.script.27.3",
+   "who": "jeremy",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Hinaan. Sige. Dahan-dahan, girl. Dahan-dahan. Dahaaan-dahan. ...Dahan-dahan."
+  },
+  {
+   "en": "Hm. She doesn't like a whisper. Whispers are for foxes.",
+   "ref": "cuts_village.CUTS.pair_zebua_jeremy_calf.script.32.3",
+   "who": "zebua",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Hm. Ayaw niya ng bulong. Pang-soro ang bulong."
+  },
+  {
+   "en": "Then what does she like? I've tried my voice and my other voice. I only have the two.",
+   "ref": "cuts_village.CUTS.pair_zebua_jeremy_calf.script.33.3",
+   "who": "jeremy",
+   "mood": "sad",
+   "max": null,
+   "tr": "E ano'ng gusto niya? Sinubukan ko na ang boses ko at ang isa ko pang boses. Dalawa lang ang meron ako."
+  },
+  {
+   "en": "Hm. Radio Hulayo plays in this barn every morning. Dangdut, then the fish prices. Read her the fish prices.",
+   "ref": "cuts_village.CUTS.pair_zebua_jeremy_calf.script.35.3",
+   "who": "zebua",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Hm. Tumutugtog ang Radio Hulayo sa kamalig na ito tuwing umaga. Dangdut, tapos presyo ng isda. Basahan mo siya ng presyo ng isda."
+  },
+  {
+   "en": "You're serious.",
+   "ref": "cuts_village.CUTS.pair_zebua_jeremy_calf.script.36.3",
+   "who": "me",
+   "mood": "shocked",
+   "max": null,
+   "tr": "Seryoso po kayo."
+  },
+  {
+   "en": "Goood morning, barn! Today's fish. Snapper: steady. Octopus: up, for those of you heading to Gawalo. Tuna... holding.",
+   "ref": "cuts_village.CUTS.pair_zebua_jeremy_calf.script.41.3",
+   "who": "jeremy",
+   "mood": "proud",
+   "max": null,
+   "tr": "Magandaaang umaga, kamalig! Isda ngayong araw. Maya-maya: steady. Pugita: tumaas, para sa mga papuntang Gawalo. Tuna... nananatili."
+  },
+  {
+   "en": "She's giving! She's giving milk to the fish prices! Forty years in broadcasting and finally my audience is a cow!",
+   "ref": "cuts_village.CUTS.pair_zebua_jeremy_calf.script.48.3",
+   "who": "jeremy",
+   "mood": "starstruck",
+   "max": null,
+   "tr": "Naggagatas siya! Naggagatas siya para sa presyo ng isda! Apatnapung taon sa broadcasting at sa wakas, baka ang audience ko!"
+  },
+  {
+   "en": "Hm. My father milked her mother singing hymns. I can't sing. So: the radio. And now, you.",
+   "ref": "cuts_village.CUTS.pair_zebua_jeremy_calf.script.49.3",
+   "who": "zebua",
+   "mood": "happy",
+   "max": null,
+   "tr": "Hm. Ginatasan ng tatay ko ang nanay niya habang kumakanta ng himno. Hindi ako marunong kumanta. Kaya: ang radyo. At ngayon, ikaw."
+  },
+  {
+   "en": "She's got her own announcer now.",
+   "ref": "cuts_village.CUTS.pair_zebua_jeremy_calf.script.50.3",
+   "who": "me",
+   "mood": "laugh",
+   "max": null,
+   "tr": "May sarili na siyang announcer."
+  },
+  {
+   "en": "Hm. Tomorrow, the weather. She likes the weather.",
+   "ref": "cuts_village.CUTS.pair_zebua_jeremy_calf.script.51.3",
+   "who": "zebua",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Hm. Bukas, ang panahon. Gusto niya ang panahon."
+  },
+  {
+   "en": "Under the cabbage",
+   "ref": "cuts_village.CUTS.pair_mawar_ndruru_post.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sa ilalim ng repolyo"
+  },
+  {
+   "en": "Ina Mawar, stall, Pasar Molaö! Two parcels, one bill, and... one onion. For me. Please.",
+   "ref": "cuts_village.CUTS.pair_mawar_ndruru_post.script.11.3",
+   "who": "ndruru",
+   "mood": "proud",
+   "max": null,
+   "tr": "Ina Mawar, puwesto, Pasar Molaö! Dalawang parsela, isang bill, at... isang sibuyas. Para sa akin. Pakiusap."
+  },
+  {
+   "en": "One onion. Ten. ...Eight. For a postman, five.",
+   "ref": "cuts_village.CUTS.pair_mawar_ndruru_post.script.12.3",
+   "who": "mawar",
+   "mood": "happy",
+   "max": null,
+   "tr": "Isang sibuyas. Sampu. ...Walo. Para sa kartero, lima."
+  },
+  {
+   "en": "Five? I paid twelve this morning.",
+   "ref": "cuts_village.CUTS.pair_mawar_ndruru_post.script.13.3",
+   "who": "me",
+   "mood": "confused",
+   "max": null,
+   "tr": "Lima? Labindalawa po ang binayad ko kaninang umaga."
+  },
+  {
+   "en": "You're not a postman, sayang. Onions down, postmen... steady. Five, Pak, before I change my mind.",
+   "ref": "cuts_village.CUTS.pair_mawar_ndruru_post.script.14.3",
+   "who": "mawar",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Hindi ka kartero, sayang. Bagsak ang sibuyas, ang kartero... steady. Lima, Pak, bago magbago ang isip ko."
+  },
+  {
+   "en": "Clouds over Fanuwö. Could rain. Could not rain. Very uncertain, the sky, this week.",
+   "ref": "cuts_village.CUTS.pair_mawar_ndruru_post.script.19.3",
+   "who": "ndruru",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Maulap sa Fanuwö. Baka umulan. Baka hindi. Pabagu-bago ang langit ngayong linggo."
+  },
+  {
+   "en": "Very uncertain. The sky. Over Fanuwö.",
+   "ref": "cuts_village.CUTS.pair_mawar_ndruru_post.script.20.3",
+   "who": "mawar",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Pabagu-bago. Ang langit. Sa Fanuwö."
+  },
+  {
+   "en": "Well. Sara, dua, tölu... the round won't deliver itself. Good day, Ina.",
+   "ref": "cuts_village.CUTS.pair_mawar_ndruru_post.script.23.3",
+   "who": "ndruru",
+   "mood": "nervous",
+   "max": null,
+   "tr": "O, siya. Sara, dua, tölu... hindi maghahatid nang kusa ang ruta. Magandang araw, Ina."
+  },
+  {
+   "en": "Ina. There's an envelope under that cabbage.",
+   "ref": "cuts_village.CUTS.pair_mawar_ndruru_post.script.50.3",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Ina. May sobre po sa ilalim ng repolyong 'yan."
+  },
+  {
+   "en": "There's a cabbage. Cabbages are private. That's all you saw.",
+   "ref": "cuts_village.CUTS.pair_mawar_ndruru_post.script.51.3",
+   "who": "mawar",
+   "mood": "nervous",
+   "max": null,
+   "tr": "May repolyo. Pribado ang repolyo. 'Yan lang ang nakita mo."
+  },
+  {
+   "en": "...But you didn't hear it from me. Onions are five today. For you, also five. Go on, take two.",
+   "ref": "cuts_village.CUTS.pair_mawar_ndruru_post.script.52.3",
+   "who": "mawar",
+   "mood": "happy",
+   "max": null,
+   "tr": "...Pero hindi sa akin galing 'yan. Lima ang sibuyas ngayon. Para sa iyo, lima rin. Sige na, kumuha ka ng dalawa."
+  },
+  {
+   "en": "A very small sea",
+   "ref": "cuts_village.CUTS.pair_ernita_faogoli_leap.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Isang napakaliit na dagat"
+  },
+  {
+   "en": "Field lesson! Ama Faogöli will explain the Löwatö. Then I'll explain how it's done properly, in the south.",
+   "ref": "cuts_village.CUTS.pair_ernita_faogoli_leap.script.8.3",
+   "who": "ernita",
+   "mood": "proud",
+   "max": null,
+   "tr": "Field lesson! Ipapaliwanag ni Ama Faogöli ang Löwatö. Tapos ipapaliwanag ko kung paano ito ginagawa nang tama, sa timog."
+  },
+  {
+   "en": "Properly. Children: in the north you carry a stone up from the river, say a promise out loud, and set it down. Gently.",
+   "ref": "cuts_village.CUTS.pair_ernita_faogoli_leap.script.9.3",
+   "who": "faogoli",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Nang tama. Mga bata: sa hilaga, nagbubuhat ka ng bato mula sa ilog, binibigkas mo nang malakas ang isang pangako, at inilalapag mo ito. Marahan."
+  },
+  {
+   "en": "In Tanjung Faya we say the promise and leap off the stack into the sea. The promise has to swim to shore.",
+   "ref": "cuts_village.CUTS.pair_ernita_faogoli_leap.script.10.3",
+   "who": "ernita",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Sa Tanjung Faya, binibigkas namin ang pangako at tumatalon mula sa salansan papunta sa dagat. Kailangang lumangoy ang pangako pabalik sa pampang."
+  },
+  {
+   "en": "So which one's right?",
+   "ref": "cuts_village.CUTS.pair_ernita_faogoli_leap.script.11.3",
+   "who": "me",
+   "mood": "confused",
+   "max": null,
+   "tr": "So, alin po ang tama?"
+  },
+  {
+   "en": "Both! I carry. Lina leaps. Watch!",
+   "ref": "cuts_village.CUTS.pair_ernita_faogoli_leap.script.12.3",
+   "who": "rozi",
+   "mood": "determined",
+   "max": null,
+   "tr": "Pareho! Ako, magbubuhat. Si Lina, tatalon. Panoorin n'yo!"
+  },
+  {
+   "en": "I promise to be a pilot. This week. Beep.",
+   "ref": "cuts_village.CUTS.pair_ernita_faogoli_leap.script.17.3",
+   "who": "rozi",
+   "mood": "proud",
+   "max": null,
+   "tr": "Pangako ko, magiging piloto ako. Ngayong linggo. Beep."
+  },
+  {
+   "en": "I leapt! The promise swam! ...What was my promise?",
+   "ref": "cuts_village.CUTS.pair_ernita_faogoli_leap.script.30.3",
+   "who": "lina",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Tumalon ako! Lumangoy ang pangako! ...Ano nga ulit ang pangako ko?"
+  },
+  {
+   "en": "Both done beautifully. And one of you forgot the promise, which is the southern way.",
+   "ref": "cuts_village.CUTS.pair_ernita_faogoli_leap.script.31.3",
+   "who": "faogoli",
+   "mood": "happy",
+   "max": null,
+   "tr": "Parehong napakaganda. At may isa sa inyong nakalimot sa pangako, na siyang paraan sa timog."
+  },
+  {
+   "en": "Bu Guru, did you leap? When you were big?",
+   "ref": "cuts_village.CUTS.pair_ernita_faogoli_leap.script.33.3",
+   "who": "lina",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Bu Guru, tumalon po ba kayo? Noong malaki na kayo?"
+  },
+  {
+   "en": "Everyone leaps at seventeen, at high tide. My tide was the week I left for teachers' college. I watched it from the bus.",
+   "ref": "cuts_village.CUTS.pair_ernita_faogoli_leap.script.36.3",
+   "who": "ernita",
+   "mood": "sad",
+   "max": null,
+   "tr": "Lahat tumatalon sa edad na disisiyete, sa high tide. Ang tide ko ay noong linggong umalis ako papuntang teachers' college. Pinanood ko lang mula sa bus."
+  },
+  {
+   "en": "So you carried it up our road instead. Eleven years, Bu Guru. That's a heavy stone, for a leaper.",
+   "ref": "cuts_village.CUTS.pair_ernita_faogoli_leap.script.38.3",
+   "who": "faogoli",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Kaya binuhat mo na lang paakyat sa aming daan. Labing-isang taon, Bu Guru. Mabigat na bato iyan, para sa isang tumatalon."
+  },
+  {
+   "en": "There. A very small sea. Don't tell anyone in Tanjung Faya, they'll say I've gone northern.",
+   "ref": "cuts_village.CUTS.pair_ernita_faogoli_leap.script.49.3",
+   "who": "ernita",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Ayan. Isang napakaliit na dagat. 'Wag n'yong sabihin kahit kanino sa Tanjung Faya, sasabihin nilang naging taga-hilaga na ako."
+  },
+  {
+   "en": "Your secret's safe. It swam.",
+   "ref": "cuts_village.CUTS.pair_ernita_faogoli_leap.script.50.3",
+   "who": "me",
+   "mood": "happy",
+   "max": null,
+   "tr": "Ligtas po ang sikreto n'yo. Lumangoy na."
+  },
+  {
+   "en": "One fare, exact",
+   "ref": "cuts_village.CUTS.pair_halawa_budi_fare.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Isang pamasahe, eksakto"
+  },
+  {
+   "en": "Pak Halawa, my fare. Gawalo to Molaö. And a little extra for the wait at the bridge. I made you wait.",
+   "ref": "cuts_village.CUTS.pair_halawa_budi_fare.script.7.3",
+   "who": "budi",
+   "mood": "happy",
+   "max": null,
+   "tr": "Pak Halawa, ang pamasahe ko. Gawalo hanggang Molaö. At kaunting dagdag para sa paghihintay sa tulay. Pinaghintay ko kayo."
+  },
+  {
+   "en": "Keep it, Pak. Rained this morning. Wet passengers ride free.",
+   "ref": "cuts_village.CUTS.pair_halawa_budi_fare.script.8.3",
+   "who": "halawa",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Itago n'yo na, Pak. Umulan kaninang umaga. Libre ang basang pasahero."
+  },
+  {
+   "en": "It didn't rain on me. I was inside the whole way.",
+   "ref": "cuts_village.CUTS.pair_halawa_budi_fare.script.9.3",
+   "who": "budi",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Hindi naman ako inulan. Nasa loob ako buong biyahe."
+  },
+  {
+   "en": "The roof was wet. Draw your conclusions.",
+   "ref": "cuts_village.CUTS.pair_halawa_budi_fare.script.10.3",
+   "who": "halawa",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Basa ang bubong. Kayo na ang bahalang mag-isip."
+  },
+  {
+   "en": "Pak, please. Where I come from, when someone won't take your money, it means you're still outside. I'd like to pay. Like a passenger.",
+   "ref": "cuts_village.CUTS.pair_halawa_budi_fare.script.12.3",
+   "who": "budi",
+   "mood": "determined",
+   "max": null,
+   "tr": "Pak, pakiusap. Sa amin, kapag ayaw tanggapin ng isang tao ang pera mo, ibig sabihin nasa labas ka pa. Gusto kong magbayad. Gaya ng isang pasahero."
+  },
+  {
+   "en": "...Like a passenger. One fare, Gawalo to Molaö. Exact. Nothing extra.",
+   "ref": "cuts_village.CUTS.pair_halawa_budi_fare.script.15.3",
+   "who": "halawa",
+   "mood": "thinking",
+   "max": null,
+   "tr": "...Gaya ng isang pasahero. Isang pamasahe, Gawalo hanggang Molaö. Eksakto. Walang dagdag."
+  },
+  {
+   "en": "Your fare. Kopi tubruk. Now you've paid me, and I've paid you, and nobody's outside.",
+   "ref": "cuts_village.CUTS.pair_halawa_budi_fare.script.28.3",
+   "who": "halawa",
+   "mood": "happy",
+   "max": null,
+   "tr": "Ang pamasahe n'yo. Kopi tubruk. Ngayon binayaran n'yo ako, at binayaran ko kayo, at walang nasa labas."
+  },
+  {
+   "en": "...My father did that. Took your money, then spent it on you. I used to hate it. I didn't understand it.",
+   "ref": "cuts_village.CUTS.pair_halawa_budi_fare.script.30.3",
+   "who": "budi",
+   "mood": "sad",
+   "max": null,
+   "tr": "...Ganyan din ang tatay ko. Tinatanggap ang pera mo, tapos ginagastos para sa iyo. Dati kinaiinisan ko. Hindi ko naintindihan."
+  },
+  {
+   "en": "He won't take my grandmother's fare either. Not once in his life.",
+   "ref": "cuts_village.CUTS.pair_halawa_budi_fare.script.34.3",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Hindi rin po niya tinatanggap ang pamasahe ng lola ko. Kahit minsan sa buhay niya."
+  },
+  {
+   "en": "Your grandmother is family, and family never pays. Pak Budi paid. That's different. That's respect.",
+   "ref": "cuts_village.CUTS.pair_halawa_budi_fare.script.35.3",
+   "who": "halawa",
+   "mood": "proud",
+   "max": null,
+   "tr": "Pamilya ang lola mo, at hindi nagbabayad ang pamilya. Nagbayad si Pak Budi. Iba 'yon. Respeto 'yon."
+  },
+  {
+   "en": "Two horns at the bridge today, Pak. For luck. Listen for them.",
+   "ref": "cuts_village.CUTS.pair_halawa_budi_fare.script.39.3",
+   "who": "halawa",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Dalawang busina sa tulay ngayon, Pak. Pampaswerte. Pakinggan n'yo."
+  },
+  {
+   "en": "A storm sung down",
+   "ref": "cuts_village.CUTS.group_storm_terminal.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bagyong pinatahimik ng kanta"
+  },
+  {
+   "en": "Another one! Free shelter for anyone wet, that's everyone. Tree down across the road at Pak Gubernur. Nobody goes anywhere tonight.",
+   "ref": "cuts_village.CUTS.group_storm_terminal.script.16.3",
+   "who": "halawa",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Isa pa! Libreng silungan sa sinumang basa, ibig sabihin lahat. May natumbang puno sa kalsada sa may Pak Gubernur. Walang aalis ngayong gabi."
+  },
+  {
+   "en": "No signal, no bus, no road. In Jakarta this would be a crisis meeting.",
+   "ref": "cuts_village.CUTS.group_storm_terminal.script.17.3",
+   "who": "budi",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Walang signal, walang bus, walang kalsada. Sa Jakarta, crisis meeting na ito."
+  },
+  {
+   "en": "Forty-one letters in this sack, and the sack is a sponge. Strictly confidential: so am I.",
+   "ref": "cuts_village.CUTS.group_storm_terminal.script.18.3",
+   "who": "ndruru",
+   "mood": "sad",
+   "max": null,
+   "tr": "Apatnapu't isang liham sa sakong ito, at espongha na ang sako. Strictly confidential: ako rin."
+  },
+  {
+   "en": "Enough. Ring up. A storm's only long if nobody sings. I lead. Pak Halawa, you're first.",
+   "ref": "cuts_village.CUTS.group_storm_terminal.script.23.3",
+   "who": "mawar",
+   "mood": "determined",
+   "max": null,
+   "tr": "Tama na. Bumilog kayo. Mahaba lang ang bagyo kung walang kumakanta. Ako ang mangunguna. Pak Halawa, ikaw ang una."
+  },
+  {
+   "en": "Pak Halawa waits a quarter hour for Ina Yasokhi, rain or sun / tonight a tree made him wait, and he's sulking like one!",
+   "ref": "cuts_village.CUTS.group_storm_terminal.script.24.3",
+   "who": "mawar",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Labinlimang minutong naghihintay si Pak Halawa kay Ina Yasokhi, umulan man o umaraw / ngayong gabi puno ang nagpahintay sa kanya, kaya nakasimangot siyang parang troso!"
+  },
+  {
+   "en": "Pak Budi: you answer 'Olayo!' and take one step round. I learned it at Sowaya. Badly.",
+   "ref": "cuts_village.CUTS.group_storm_terminal.script.28.3",
+   "who": "me",
+   "mood": "happy",
+   "max": null,
+   "tr": "Pak Budi: sasagot kayo ng 'Olayo!' at hahakbang nang isang beses paikot. Natutunan ko 'yan sa Sowaya. Pangit nga lang."
+  },
+  {
+   "en": "...Olayo! I've been to company retreats with trust exercises. This is much better than a retreat.",
+   "ref": "cuts_village.CUTS.group_storm_terminal.script.40.3",
+   "who": "budi",
+   "mood": "laugh",
+   "max": null,
+   "tr": "...Olayo! Nakapunta na ako sa mga company retreat na may trust exercises. Mas maganda ito kaysa retreat."
+  },
+  {
+   "en": "Now you, Pak. Two lines. True ones. About somebody in this ring. Teasing's fine, shaming isn't. Go.",
+   "ref": "cuts_village.CUTS.group_storm_terminal.script.41.3",
+   "who": "mawar",
+   "mood": "happy",
+   "max": null,
+   "tr": "Ikaw naman, Pak. Dalawang linya. Totoo. Tungkol sa isang tao sa bilog na ito. Puwede ang biro, bawal ang pamamahiya. Sige."
+  },
+  {
+   "en": "My mother plants rice in Klaten by the old calendar, never the phone / tonight I'd trade every bar of signal to hear her say: come home.",
+   "ref": "cuts_village.CUTS.group_storm_terminal.script.45.3",
+   "who": "budi",
+   "mood": "sad",
+   "max": null,
+   "tr": "Nagtatanim ng palay ang nanay ko sa Klaten ayon sa lumang kalendaryo, hindi sa phone / ngayong gabi ipagpapalit ko ang bawat bar ng signal marinig lang siyang magsabi: umuwi ka na."
+  },
+  {
+   "en": "Pak. That's not about anybody in the ring. Rules are rules.",
+   "ref": "cuts_village.CUTS.group_storm_terminal.script.47.3",
+   "who": "ndruru",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Pak. Hindi 'yan tungkol sa kahit sino sa bilog. Patakaran ay patakaran."
+  },
+  {
+   "en": "She's in it now. We all heard her. ...Olayo.",
+   "ref": "cuts_village.CUTS.group_storm_terminal.script.49.3",
+   "who": "mawar",
+   "mood": "happy",
+   "max": null,
+   "tr": "Kasama na siya ngayon. Narinig namin siyang lahat. ...Olayo."
+  },
+  {
+   "en": "Listen. The rain's turned polite. Somebody sang it down. Pak Budi, you'll ride free next storm. You paid tonight.",
+   "ref": "cuts_village.CUTS.group_storm_terminal.script.57.3",
+   "who": "halawa",
+   "mood": "proud",
+   "max": null,
+   "tr": "Makinig kayo. Naging magalang na ang ulan. May kumanta para patahimikin ito. Pak Budi, libre ka sa susunod na bagyo. Nagbayad ka na ngayong gabi."
+  },
+  {
+   "en": "Two coconuts, one gate",
+   "ref": "cuts_village.CUTS.group_sowuli_seedlings.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dalawang niyog, isang tarangkahan"
+  },
+  {
+   "en": "Pendeta. That is a coconut.",
+   "ref": "cuts_village.CUTS.group_sowuli_seedlings.script.14.3",
+   "who": "zalukhu",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Pendeta. Niyog po iyan."
+  },
+  {
+   "en": "Pak Imam. So is that. Three things. One: I had this idea at dawn. Two: alone. Three...",
+   "ref": "cuts_village.CUTS.group_sowuli_seedlings.script.15.3",
+   "who": "lase",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Pak Imam. Gayundin po iyan. Tatlong bagay. Una: naisip ko ito pagbubukang-liwayway. Ikalawa: mag-isa. Ikatlo..."
+  },
+  {
+   "en": "Three: Bu Rahmah told Ina Debora at the market on Monday, and the idea walked to your house by itself.",
+   "ref": "cuts_village.CUTS.group_sowuli_seedlings.script.16.3",
+   "who": "zalukhu",
+   "mood": "happy",
+   "max": null,
+   "tr": "Ikatlo: sinabi ni Bu Rahmah kay Ina Debora sa palengke noong Lunes, at kusang naglakad ang ideya papunta sa bahay ko."
+  },
+  {
+   "en": "...It did come very easily. Like every Sowuli. We have one idea between us, Pak Imam, and we keep passing it back and forth.",
+   "ref": "cuts_village.CUTS.group_sowuli_seedlings.script.17.3",
+   "who": "lase",
+   "mood": "laugh",
+   "max": null,
+   "tr": "...Napakadali nga pong dumating. Gaya ng bawat Sowuli. Iisa lang ang ideya nating dalawa, Pak Imam, at paulit-ulit natin itong ipinapasa sa isa't isa."
+  },
+  {
+   "en": "Two coconuts for my gate? You didn't have to. Either of you.",
+   "ref": "cuts_village.CUTS.group_sowuli_seedlings.script.22.3",
+   "who": "me",
+   "mood": "happy",
+   "max": null,
+   "tr": "Dalawang niyog para sa tarangkahan ko? Hindi n'yo na po kailangang gawin. Kahit sino po sa inyo."
+  },
+  {
+   "en": "Your first wet season on his land. He planted for half this coast. Somebody should plant for his grandchild.",
+   "ref": "cuts_village.CUTS.group_sowuli_seedlings.script.23.3",
+   "who": "zalukhu",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Ang una mong tag-ulan sa lupa niya. Nagtanim siya para sa kalahati ng baybaying ito. Nararapat na may magtanim para sa kanyang apo."
+  },
+  {
+   "en": "Of course, if Pak Imam's is enough, mine can go to the church. The choir eats a great deal of coconut.",
+   "ref": "cuts_village.CUTS.group_sowuli_seedlings.script.25.3",
+   "who": "lase",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Siyempre, kung sapat na ang kay Pak Imam, ang akin ay puwedeng mapunta sa simbahan. Napakaraming niyog ang kinakain ng koro."
+  },
+  {
+   "en": "No, no. Yours is taller. Mine can go back to Talewu. The harbour has wind enough for one more.",
+   "ref": "cuts_village.CUTS.group_sowuli_seedlings.script.27.3",
+   "who": "zalukhu",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Hindi, hindi po. Mas matangkad ang sa inyo. Ang akin ay puwedeng ibalik sa Talewu. Sapat ang hangin sa daungan para sa isa pa."
+  },
+  {
+   "en": "Stop. Both of you. One left of the gate, one right. Then nobody's coconut is first, and this one walks between two neighbours every morning.",
+   "ref": "cuts_village.CUTS.group_sowuli_seedlings.script.33.3",
+   "who": "sari",
+   "mood": "determined",
+   "max": null,
+   "tr": "Tigil. Kayong dalawa. Isa sa kaliwa ng tarangkahan, isa sa kanan. Para walang niyog na nauuna, at ang batang ito ay maglalakad sa pagitan ng dalawang kapitbahay tuwing umaga."
+  },
+  {
+   "en": "In thirty years people will walk between them and never know there was an argument.",
+   "ref": "cuts_village.CUTS.group_sowuli_seedlings.script.53.3",
+   "who": "sari",
+   "mood": "happy",
+   "max": null,
+   "tr": "Sa loob ng tatlumpung taon, maglalakad ang mga tao sa pagitan nila nang hindi nalalamang nagkaroon ng pagtatalo."
+  },
+  {
+   "en": "There was no argument. Pak Imam simply hasn't learned to lose gracefully.",
+   "ref": "cuts_village.CUTS.group_sowuli_seedlings.script.56.3",
+   "who": "lase",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Walang pagtatalo. Hindi lang po natutong matalo nang maayos si Pak Imam."
+  },
+  {
+   "en": "Mine will fruit first. That isn't a prayer, Pendeta. It's a fact about soil.",
+   "ref": "cuts_village.CUTS.group_sowuli_seedlings.script.57.3",
+   "who": "zalukhu",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Mauunang mamunga ang akin. Hindi po iyan dasal, Pendeta. Katotohanan iyan tungkol sa lupa."
+  },
+  {
+   "en": "Look! Mine's higher than the church! This week my career is kite.",
+   "ref": "cuts_village.CUTS.fest_kites.script.12.3",
+   "who": "rozi",
+   "mood": "starstruck",
+   "max": null,
+   "tr": "Tingnan n'yo! Mas mataas ang akin kaysa simbahan! Ngayong linggo, saranggola ang career ko."
+  },
+  {
+   "en": "In Tanjung Faya the kites would be over the sea by now. Up here they wait politely for the stones.",
+   "ref": "cuts_village.CUTS.fest_kites.script.13.3",
+   "who": "ernita",
+   "mood": "happy",
+   "max": null,
+   "tr": "Sa Tanjung Faya, nasa ibabaw na ng dagat ang mga saranggola ngayon. Dito sa itaas, magalang silang naghihintay sa mga bato."
+  },
+  {
+   "en": "Quiet now. Three carried this morning. One more. Nando, son of my son.",
+   "ref": "cuts_village.CUTS.fest_kites.script.14.3",
+   "who": "faogoli",
+   "mood": "determined",
+   "max": null,
+   "tr": "Tahimik muna. Tatlo ang nagbuhat kaninang umaga. Isa pa. Si Nando, anak ng aking anak."
+  },
+  {
+   "en": "He says: 'I'll learn every knot in the cord, so the stories are never only in one old head.'",
+   "ref": "cuts_village.CUTS.fest_kites.script.18.3",
+   "who": "faogoli",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Sabi niya: 'Pag-aaralan ko ang bawat buhol sa lubid, para hindi kailanman nasa iisang matandang ulo lang ang mga kuwento.'"
+  },
+  {
+   "en": "Somebody has to say it. Somebody has to!",
+   "ref": "cuts_village.CUTS.fest_kites.script.27.3",
+   "who": "lina",
+   "mood": "nervous",
+   "max": null,
+   "tr": "May kailangang magsabi. May kailangan talaga!"
+  },
+  {
+   "en": "...I will.",
+   "ref": "cuts_village.CUTS.fest_kites.script.29.3",
+   "who": "me",
+   "mood": "determined",
+   "max": null,
+   "tr": "...Ako na po."
+  },
+  {
+   "en": "His friend went to Batam at Lebaran. I was afraid the question would hang there all afternoon, like a kite with no wind.",
+   "ref": "cuts_village.CUTS.fest_kites.script.33.3",
+   "who": "faogoli",
+   "mood": "sad",
+   "max": null,
+   "tr": "Pumunta sa Batam ang kaibigan niya noong Lebaran. Natakot akong nakabitin lang ang tanong buong hapon, gaya ng saranggolang walang hangin."
+  },
+  {
+   "en": "Now there are two of you to remember it. That is how a promise lasts here. Never in one head.",
+   "ref": "cuts_village.CUTS.fest_kites.script.34.3",
+   "who": "faogoli",
+   "mood": "happy",
+   "max": null,
+   "tr": "Ngayon, dalawa na kayong makakaalala. Ganyan tumatagal ang pangako rito. Hindi kailanman sa iisang ulo."
+  },
+  {
+   "en": "In the south he'd be in the sea by now. Up here you all just stand around being moved. ...I'm moved. Tell nobody.",
+   "ref": "cuts_village.CUTS.fest_kites.script.36.3",
+   "who": "ernita",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Sa timog, nasa dagat na sana siya ngayon. Dito sa itaas, nakatayo lang kayong lahat at naaantig. ...Naaantig ako. 'Wag n'yong ipagsasabi."
+  },
+  {
+   "en": "Kites up! Feast! Last one to the cooks carries the plates!",
+   "ref": "cuts_village.CUTS.fest_kites.script.38.3",
+   "who": "rozi",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Lipad na ang saranggola! Kainan na! Ang huling makarating sa mga kusinero, siya ang magbubuhat ng mga plato!"
+  },
+  {
+   "en": "Kite Day",
+   "ref": "cuts_village.CUTS.fest_kites.script.1.2",
+   "who": "title",
+   "mood": null,
+   "max": null,
+   "tr": "Araw ng Saranggola"
+  },
+  {
+   "en": "Morning quiet, afternoon mud",
+   "ref": "cuts_village.CUTS.fest_planting.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tahimik sa umaga, putik sa hapon"
+  },
+  {
+   "en": "One tree, one story, no speeches. My uncle. He sold you the west field. Counted your fifteen hundred twice, then gave you a fish for the walk home.",
+   "ref": "cuts_village.CUTS.fest_planting.script.13.3",
+   "who": "dodo",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Isang puno, isang kuwento, walang talumpati. Ang tiyuhin ko. Siya ang nagbenta sa iyo ng west field. Dalawang beses binilang ang isang libo't limandaan mo, tapos binigyan ka ng isda para sa pag-uwi."
+  },
+  {
+   "en": "He taught me to gut a fish with my eyes shut. Mama said never with your eyes shut. He said that's how you learn where your fingers are.",
+   "ref": "cuts_village.CUTS.fest_planting.script.14.3",
+   "who": "dodo_kid",
+   "mood": "sad",
+   "max": null,
+   "tr": "Tinuruan niya akong maglinis ng isda nang nakapikit. Sabi ni Mama, 'wag kailanman nang nakapikit. Sabi niya, ganoon mo malalaman kung nasaan ang mga daliri mo."
+  },
+  {
+   "en": "He sat on the jetty every evening and told the boats they were late. They were. Every one.",
+   "ref": "cuts_village.CUTS.fest_planting.script.15.3",
+   "who": "darto",
+   "mood": "happy",
+   "max": null,
+   "tr": "Umuupo siya sa pantalan tuwing gabi at sinasabihan ang mga bangka na huli na sila. Huli nga sila. Lahat."
+  },
+  {
+   "en": "He bought my red rice every harvest. Never on time. Paid double, late, every year, so it would look like a mistake.",
+   "ref": "cuts_village.CUTS.fest_planting.script.16.3",
+   "who": "sari",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Binibili niya ang red rice ko tuwing ani. Hindi kailanman sa tamang oras. Doble ang bayad, huli, taun-taon, para magmukhang pagkakamali."
+  },
+  {
+   "en": "I met him once, the day I bought the field. Now my hens live on it, and I eat their eggs every morning. That's my story.",
+   "ref": "cuts_village.CUTS.fest_planting.script.18.3",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Isang beses ko lang po siya nakilala, noong araw na binili ko ang bukid. Ngayon, doon nakatira ang mga inahin ko, at kinakain ko ang itlog nila tuwing umaga. 'Yan po ang kuwento ko."
+  },
+  {
+   "en": "That's a good one. Short. He liked short.",
+   "ref": "cuts_village.CUTS.fest_planting.script.19.3",
+   "who": "dodo",
+   "mood": "happy",
+   "max": null,
+   "tr": "Maganda 'yan. Maikli. Gusto niya ng maikli."
+  },
+  {
+   "en": "Alioke! Fanuwö plants Molaö, Molaö plants Talewu, and the Mendrofa farm plants wherever Ina Mawar points! Point, point!",
+   "ref": "cuts_village.CUTS.fest_planting.script.44.3",
+   "who": "mawar",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Alioke! Ang Fanuwö ang nagtatanim sa Molaö, ang Molaö sa Talewu, at ang bukid ng Mendrofa, kung saan ituro ni Ina Mawar! Turo, turo!"
+  },
+  {
+   "en": "Four hundred and twelve seedlings. Four hundred and thirteen? Who brought one extra? Somebody's rounding!",
+   "ref": "cuts_village.CUTS.fest_planting.script.45.3",
+   "who": "hendra",
+   "mood": "determined",
+   "max": null,
+   "tr": "Apat na raan at labindalawang punla. Apat na raan at labintatlo? Sino'ng nagdala ng sobra? May nagra-round off!"
+  },
+  {
+   "en": "Steady, steady, Koh. It's the same seedling. Ama Dodo's boy keeps replanting it.",
+   "ref": "cuts_village.CUTS.fest_planting.script.46.3",
+   "who": "darto",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Dahan-dahan, dahan-dahan, Koh. Iisang punla lang 'yan. Paulit-ulit itong itinatanim ng anak ni Ama Dodo."
+  },
+  {
+   "en": "Crooked! Every row crooked! It's Hari Sowuli, nobody plants straight in the afternoon.",
+   "ref": "cuts_village.CUTS.fest_planting.script.50.3",
+   "who": "sari",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Baluktot! Lahat ng hanay baluktot! Hari Sowuli ngayon, walang nagtatanim nang tuwid sa hapon."
+  },
+  {
+   "en": "The morning for the ones gone. The afternoon for the ones still here. Both of them need feeding.",
+   "ref": "cuts_village.CUTS.fest_planting.script.52.3",
+   "who": "dodo",
+   "mood": "proud",
+   "max": null,
+   "tr": "Ang umaga para sa mga yumao. Ang hapon para sa mga narito pa. Pareho silang kailangang pakainin."
+  },
+  {
+   "en": "Planting Day",
+   "ref": "cuts_village.CUTS.fest_planting.script.1.2",
+   "who": "title",
+   "mood": null,
+   "max": null,
+   "tr": "Araw ng Pagtatanim"
+  },
+  {
+   "en": "A name painted small",
+   "ref": "cuts_village.CUTS.fest_fair.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pangalang ipininta nang maliit"
+  },
+  {
+   "en": "Pekan Talewu! Every boat washed, every boat painted, and every captain pretending he did it alone.",
+   "ref": "cuts_village.CUTS.fest_fair.script.11.3",
+   "who": "zalukhu",
+   "mood": "happy",
+   "max": null,
+   "tr": "Pekan Talewu! Bawat bangka hinugasan, bawat bangka pininturahan, at bawat kapitan nagkukunwaring siya lang mag-isa ang gumawa."
+  },
+  {
+   "en": "What's Ama Dodo painting on the bow? It's so small.",
+   "ref": "cuts_village.CUTS.fest_fair.script.12.3",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Ano po ang ipinipinta ni Ama Dodo sa unahan ng bangka? Ang liit."
+  },
+  {
+   "en": "His father's name. Whoever taught you the sea goes on your bow, small, low down, where only the water reads it.",
+   "ref": "cuts_village.CUTS.fest_fair.script.13.3",
+   "who": "zalukhu",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Ang pangalan ng kanyang ama. Ang nagturo sa iyo ng dagat ay napupunta sa unahan ng bangka mo, maliit, mababa, kung saan tubig lang ang nakakabasa."
+  },
+  {
+   "en": "Dodo. You're walking a hole in my jetty.",
+   "ref": "cuts_village.CUTS.fest_fair.script.22.3",
+   "who": "dodo",
+   "mood": "determined",
+   "max": null,
+   "tr": "Dodo. Nabubutas na ang pantalan ko sa kalalakad mo."
+  },
+  {
+   "en": "Let me paint one letter, Papa. One. I won't even breathe.",
+   "ref": "cuts_village.CUTS.fest_fair.script.23.3",
+   "who": "dodo_kid",
+   "mood": "sad",
+   "max": null,
+   "tr": "Papintahin mo ako ng isang letra, Papa. Isa lang. Hindi na ako hihinga."
+  },
+  {
+   "en": "A name is painted by the one who learned from him. You learned from me. Not from my father.",
+   "ref": "cuts_village.CUTS.fest_fair.script.24.3",
+   "who": "dodo",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Ang pangalan ay ipinipinta ng natuto sa kanya. Sa akin ka natuto. Hindi sa tatay ko."
+  },
+  {
+   "en": "You can hold the paint. Steady hands. That's the first lesson anyway.",
+   "ref": "cuts_village.CUTS.fest_fair.script.28.3",
+   "who": "dodo",
+   "mood": "happy",
+   "max": null,
+   "tr": "Ikaw na ang humawak ng pintura. Steady na kamay. 'Yan naman ang unang aral."
+  },
+  {
+   "en": "Noon! This year's Odulö givers: first catches, carried uncleaned up the hill to the oldest doors. Advice was given. Advice was ignored, I'm told.",
+   "ref": "cuts_village.CUTS.fest_fair.script.31.3",
+   "who": "zalukhu",
+   "mood": "proud",
+   "max": null,
+   "tr": "Tanghali na! Ang mga nagbigay ng Odulö ngayong taon: unang huli, dinala nang hindi nililinis paakyat ng burol sa pinakamatatandang pinto. May ibinigay na payo. Hindi raw sinunod ang payo, ayon sa nabalitaan ko."
+  },
+  {
+   "en": "Papa. When I have my own boat. Whose name goes on it?",
+   "ref": "cuts_village.CUTS.fest_fair.script.34.3",
+   "who": "dodo_kid",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Papa. Kapag may sarili na akong bangka. Kaninong pangalan ang ilalagay doon?"
+  },
+  {
+   "en": "Whoever teaches you. Pak Imam, maybe. He ties better knots than me.",
+   "ref": "cuts_village.CUTS.fest_fair.script.36.3",
+   "who": "dodo",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Kung sino ang magtuturo sa iyo. Si Pak Imam, siguro. Mas magaling siyang magbuhol kaysa sa akin."
+  },
+  {
+   "en": "Yours, Papa. Small. Right there, where only the water reads it.",
+   "ref": "cuts_village.CUTS.fest_fair.script.37.3",
+   "who": "dodo_kid",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Sa iyo, Papa. Maliit. Diyan mismo, kung saan tubig lang ang nakakabasa."
+  },
+  {
+   "en": "Small. Good. Big names sink boats.",
+   "ref": "cuts_village.CUTS.fest_fair.script.40.3",
+   "who": "dodo",
+   "mood": "happy",
+   "max": null,
+   "tr": "Maliit. Mabuti. Lumulubog ang bangka sa malalaking pangalan."
+  },
+  {
+   "en": "And small ones float.",
+   "ref": "cuts_village.CUTS.fest_fair.script.43.3",
+   "who": "me",
+   "mood": "laugh",
+   "max": null,
+   "tr": "At lumulutang sa maliliit."
+  },
+  {
+   "en": "The Harbour Fair",
+   "ref": "cuts_village.CUTS.fest_fair.script.1.2",
+   "who": "title",
+   "mood": null,
+   "max": null,
+   "tr": "Ang Pista ng Daungan"
+  },
+  {
+   "en": "The fourth lamp",
+   "ref": "cuts_village.CUTS.fest_lantern.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang ikaapat na lampara"
+  },
+  {
+   "en": "You count, farmer! One lamp for each one away. Go on. Count.",
+   "ref": "cuts_village.CUTS.fest_lantern.script.14.3",
+   "who": "lina",
+   "mood": "happy",
+   "max": null,
+   "tr": "Ikaw ang magbilang, magsasaka! Isang lampara para sa bawat malayo. Sige na. Bilang."
+  },
+  {
+   "en": "One, two, three. And Ina's holding a fourth.",
+   "ref": "cuts_village.CUTS.fest_lantern.script.15.3",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Isa, dalawa, tatlo. At may hawak na ikaapat si Ina."
+  },
+  {
+   "en": "Papa's. Mama's. And the night-shift one. Every year the same three. This week I'm going to be a lamp.",
+   "ref": "cuts_village.CUTS.fest_lantern.script.16.3",
+   "who": "rozi",
+   "mood": "proud",
+   "max": null,
+   "tr": "Kay Papa. Kay Mama. At 'yung sa night shift. Taun-taon, parehong tatlo. Ngayong linggo, magiging lampara ako."
+  },
+  {
+   "en": "Nenek, who's the fourth one for? We only ever have three.",
+   "ref": "cuts_village.CUTS.fest_lantern.script.26.3",
+   "who": "lina",
+   "mood": "confused",
+   "max": null,
+   "tr": "Nenek, para kanino po ang ikaapat? Tatlo lang naman lagi tayo."
+  },
+  {
+   "en": "Ina's little brother. Sabah, nineteen seventy-nine. He took the pouch she made him, and a promise to write.",
+   "ref": "cuts_village.CUTS.fest_lantern.script.29.3",
+   "who": "yasokhi",
+   "mood": "sad",
+   "max": null,
+   "tr": "Ang bunsong kapatid ni Ina. Sabah, nineteen seventy-nine. Dinala niya ang supot na ginawa ni Ina para sa kanya, at ang pangakong susulat."
+  },
+  {
+   "en": "The company sent his bag home four years later. The Kawöla was in it. Still tied. He never planted it anywhere.",
+   "ref": "cuts_village.CUTS.fest_lantern.script.30.3",
+   "who": "ina_yasokhi",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Ipinadala ng kumpanya pauwi ang bag niya makalipas ang apat na taon. Nandoon ang Kawöla. Nakatali pa. Hindi niya ito naitanim kahit saan."
+  },
+  {
+   "en": "Then... he isn't coming. So why light it?",
+   "ref": "cuts_village.CUTS.fest_lantern.script.32.3",
+   "who": "rozi",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Kung gano'n... hindi na siya darating. E bakit pa sisindihan?"
+  },
+  {
+   "en": "We don't light it so he'll come, Rozi. We light it so that if he calls, somebody answers.",
+   "ref": "cuts_village.CUTS.fest_lantern.script.33.3",
+   "who": "ina_yasokhi",
+   "mood": "happy",
+   "max": null,
+   "tr": "Hindi natin ito sinisindihan para dumating siya, Rozi. Sinisindihan natin para kung tumawag siya, may sasagot."
+  },
+  {
+   "en": "Olayo. ...Here.",
+   "ref": "cuts_village.CUTS.fest_lantern.script.36.3",
+   "who": "ina_yasokhi",
+   "mood": "happy",
+   "max": null,
+   "tr": "Olayo. ...Narito."
+  },
+  {
+   "en": "OLAYO! HERE! ...Did he hear?",
+   "ref": "cuts_village.CUTS.fest_lantern.script.42.3",
+   "who": "lina",
+   "mood": "happy",
+   "max": null,
+   "tr": "OLAYO! NARITO! ...Narinig po kaya niya?"
+  },
+  {
+   "en": "In my day your Nenek's voice carried to Fanuwö. Sabah is only a little further.",
+   "ref": "cuts_village.CUTS.fest_lantern.script.43.3",
+   "who": "yasokhi",
+   "mood": "proud",
+   "max": null,
+   "tr": "Noong panahon ko, umaabot hanggang Fanuwö ang boses ng Nenek mo. Medyo malayo-layo lang nang kaunti ang Sabah."
+  },
+  {
+   "en": "Lamp Night",
+   "ref": "cuts_village.CUTS.fest_lantern.script.1.2",
+   "who": "title",
+   "mood": null,
+   "max": null,
+   "tr": "Gabi ng Lampara"
+  },
+  {
+   "en": "After lunch",
+   "ref": "cuts_village.CUTS.after_faogoli_stone.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pagkatapos ng tanghalian"
+  },
+  {
+   "en": "Sungai Maö. Every stone in the Löwatö came out of this water. Yours is here somewhere. Pick one up.",
+   "ref": "cuts_village.CUTS.after_faogoli_stone.script.8.3",
+   "who": "faogoli",
+   "mood": "happy",
+   "max": null,
+   "tr": "Sungai Maö. Bawat bato sa Löwatö ay nagmula sa tubig na ito. Narito lang ang sa iyo. Pumulot ka ng isa."
+  },
+  {
+   "en": "Big promise, big stone, big back pain. That was your grandfather's mistake. Put it down.",
+   "ref": "cuts_village.CUTS.after_faogoli_stone.script.16.3",
+   "who": "faogoli",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Malaking pangako, malaking bato, malaking sakit ng likod. Iyan ang pagkakamali ng lolo mo. Ibaba mo."
+  },
+  {
+   "en": "Too light. A stone you could throw. Then it's a promise you could throw, too.",
+   "ref": "cuts_village.CUTS.after_faogoli_stone.script.25.3",
+   "who": "faogoli",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Masyadong magaan. Batong kaya mong ihagis. Kung gayon, pangakong kaya mo ring ihagis."
+  },
+  {
+   "en": "This one fits my hands. Like it was waiting.",
+   "ref": "cuts_village.CUTS.after_faogoli_stone.script.34.3",
+   "who": "me",
+   "mood": "happy",
+   "max": null,
+   "tr": "Kasya po ito sa mga kamay ko. Parang naghihintay."
+  },
+  {
+   "en": "Mm. Maybe. And what will you say at the foot of the stack?",
+   "ref": "cuts_village.CUTS.after_faogoli_stone.script.36.3",
+   "who": "faogoli",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Mm. Siguro. At ano ang sasabihin mo sa paanan ng salansan?"
+  },
+  {
+   "en": "...I don't know yet.",
+   "ref": "cuts_village.CUTS.after_faogoli_stone.script.38.3",
+   "who": "me",
+   "mood": "nervous",
+   "max": null,
+   "tr": "...Hindi ko pa po alam."
+  },
+  {
+   "en": "Then put it back. Don't choose the stone before the promise. The stone will wait. Stones are very good at it.",
+   "ref": "cuts_village.CUTS.after_faogoli_stone.script.39.3",
+   "who": "faogoli",
+   "mood": "happy",
+   "max": null,
+   "tr": "Kung gayon, ibalik mo. Huwag piliin ang bato bago ang pangako. Maghihintay ang bato. Napakagaling maghintay ng mga bato."
+  },
+  {
+   "en": "After lunch, then?",
+   "ref": "cuts_village.CUTS.after_faogoli_stone.script.45.3",
+   "who": "me",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Pagkatapos na lang po ng tanghalian?"
+  },
+  {
+   "en": "Ha! Now you sound like Aminah. ...Yes. After lunch. She was right about most things.",
+   "ref": "cuts_village.CUTS.after_faogoli_stone.script.46.3",
+   "who": "faogoli",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Ha! Para ka nang si Aminah. ...Oo. Pagkatapos ng tanghalian. Tama siya sa halos lahat ng bagay."
+  },
+  {
+   "en": "One lamp is enough",
+   "ref": "cuts_village.CUTS.after_yuni_free.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sapat na ang isang lampara"
+  },
+  {
+   "en": "Don't say anything. I'm testing.",
+   "ref": "cuts_village.CUTS.after_yuni_free.script.9.3",
+   "who": "yuni",
+   "mood": "thinking",
+   "max": null,
+   "tr": "'Wag kang magsalita. Nagte-test ako."
+  },
+  {
+   "en": "Testing what? It's late.",
+   "ref": "cuts_village.CUTS.after_yuni_free.script.10.3",
+   "who": "me",
+   "mood": "confused",
+   "max": null,
+   "tr": "Nagte-test ng ano? Gabi na."
+  },
+  {
+   "en": "Weight. Ferry says pack light for Batam. Two shirts, the good pliers, Mama's sambal. Very light.",
+   "ref": "cuts_village.CUTS.after_yuni_free.script.11.3",
+   "who": "yuni",
+   "mood": "happy",
+   "max": null,
+   "tr": "Bigat. Sabi ni Ferry, magaan lang ang dalhin papuntang Batam. Dalawang damit, ang magandang plais, ang sambal ni Mama. Napakagaan."
+  },
+  {
+   "en": "Bapak packed at night too. 2008. Mama heard the zip from her bed. She still puts his lamp out. I put it on a timer so she sleeps.",
+   "ref": "cuts_village.CUTS.after_yuni_free.script.20.3",
+   "who": "yuni",
+   "mood": "sad",
+   "max": null,
+   "tr": "Gabi rin nag-impake si Bapak. 2008. Narinig ni Mama ang zipper mula sa kama niya. Inilalabas pa rin niya ang lampara nito. Nilagyan ko ng timer para makatulog siya."
+  },
+  {
+   "en": "If I go, she'll put out two. Two timers. Two bulbs to change, and nobody here who knows how.",
+   "ref": "cuts_village.CUTS.after_yuni_free.script.29.3",
+   "who": "yuni",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Kung aalis ako, dalawa na ang ilalabas niya. Dalawang timer. Dalawang bumbilyang papalitan, at walang marunong dito."
+  },
+  {
+   "en": "Okay, so. It isn't the bag that's too heavy.",
+   "ref": "cuts_village.CUTS.after_yuni_free.script.34.3",
+   "who": "yuni",
+   "mood": "happy",
+   "max": null,
+   "tr": "Okay, so. Hindi pala ang bag ang masyadong mabigat."
+  },
+  {
+   "en": "I told you to go where you feel useful.",
+   "ref": "cuts_village.CUTS.after_yuni_free.script.36.3",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Sabi ko sa'yo, pumunta ka kung saan ka may silbi."
+  },
+  {
+   "en": "You did. I checked. Batam has bigger switchboards. Molaö has one lamp on a timer, and I'm the only one who knows its schedule.",
+   "ref": "cuts_village.CUTS.after_yuni_free.script.37.3",
+   "who": "yuni",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Sinabi mo nga. Tsinek ko. Mas malalaki ang switchboard sa Batam. Ang Molaö may isang lamparang naka-timer, at ako lang ang nakakaalam ng schedule nito."
+  },
+  {
+   "en": "There. Right on schedule. She's asleep.",
+   "ref": "cuts_village.CUTS.after_yuni_free.script.42.3",
+   "who": "yuni",
+   "mood": "proud",
+   "max": null,
+   "tr": "Ayan. Sakto sa schedule. Tulog na siya."
+  },
+  {
+   "en": "Two scoops",
+   "ref": "cuts_village.CUTS.after_zebua_learn.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dalawang sandok"
+  },
+  {
+   "en": "Our late student! Sit at the back. Pak Zebua brought his own book from home tonight.",
+   "ref": "cuts_village.CUTS.after_zebua_learn.script.9.3",
+   "who": "ernita",
+   "mood": "happy",
+   "max": null,
+   "tr": "Ang ating late na estudyante! Sa likod ka maupo. May dalang sariling libro si Pak Zebua mula sa bahay ngayong gabi."
+  },
+  {
+   "en": "That's a feed sack.",
+   "ref": "cuts_village.CUTS.after_zebua_learn.script.10.3",
+   "who": "me",
+   "mood": "confused",
+   "max": null,
+   "tr": "Sako po ng feeds 'yan."
+  },
+  {
+   "en": "Best book in the building. Real words, real stakes. Misread it and a pig gets the wrong dinner.",
+   "ref": "cuts_village.CUTS.after_zebua_learn.script.11.3",
+   "who": "ernita",
+   "mood": "proud",
+   "max": null,
+   "tr": "Pinakamagandang libro sa buong gusali! Totoong salita, totoong taya. Magkamali ka ng basa, at maling hapunan ang makukuha ng baboy."
+  },
+  {
+   "en": "Hm. Pa... pakan. Ternak. Dua... dua sen... sendok. Per... ekor.",
+   "ref": "cuts_village.CUTS.after_zebua_learn.script.12.3",
+   "who": "zebua",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Hm. Pa... pakan. Ternak. Dua... dua sen... sendok. Per... ekor."
+  },
+  {
+   "en": "Two scoops per head. Every word. Who can tell me who just read a whole sentence? Nobody? Pak Zebua did.",
+   "ref": "cuts_village.CUTS.after_zebua_learn.script.14.3",
+   "who": "ernita",
+   "mood": "happy",
+   "max": null,
+   "tr": "Dalawang sandok bawat ulo. Bawat salita. Sino ang makapagsasabi kung sino ang nakabasa ng buong pangungusap? Walang sasagot? Si Pak Zebua!"
+  },
+  {
+   "en": "Hm. Writing on the back. Marker. Big letters, crooked. Ita told me to keep this sack. Years ago. I never knew why.",
+   "ref": "cuts_village.CUTS.after_zebua_learn.script.19.3",
+   "who": "zebua",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Hm. May sulat sa likod. Marker. Malalaking letra, baluktot. Sinabi ni Ita na itago ko ang sakong ito. Matagal na. Hindi ko alam kung bakit."
+  },
+  {
+   "en": "Then read it, Pak. Slowly. It's yours.",
+   "ref": "cuts_village.CUTS.after_zebua_learn.script.20.3",
+   "who": "ernita",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Kung gayon, basahin n'yo, Pak. Dahan-dahan. Sa inyo 'yan."
+  },
+  {
+   "en": "U... untuk Bapak. Dua sendok. Jangan lupa. Ita.",
+   "ref": "cuts_village.CUTS.after_zebua_learn.script.23.3",
+   "who": "zebua",
+   "mood": "sad",
+   "max": null,
+   "tr": "U... untuk Bapak. Dua sendok. Jangan lupa. Ita."
+  },
+  {
+   "en": "Hm. 'For Bapak.' She was eight. She wrote it big, for me. She knew. All these years, and she never once said she knew.",
+   "ref": "cuts_village.CUTS.after_zebua_learn.script.25.3",
+   "who": "zebua",
+   "mood": "crying",
+   "max": null,
+   "tr": "Hm. 'Para kay Bapak.' Walong taon siya. Isinulat niya nang malaki, para sa akin. Alam niya. Lahat ng taong ito, at hindi niya kailanman sinabing alam niya."
+  },
+  {
+   "en": "She was in my very first class. 'Bapak' was the first word she asked me to spell. Now you know why.",
+   "ref": "cuts_village.CUTS.after_zebua_learn.script.26.3",
+   "who": "ernita",
+   "mood": "happy",
+   "max": null,
+   "tr": "Nasa pinakaunang klase ko siya. 'Bapak' ang unang salitang ipina-spell niya sa akin. Ngayon, alam n'yo na kung bakit."
+  },
+  {
+   "en": "You should tell her you read it.",
+   "ref": "cuts_village.CUTS.after_zebua_learn.script.27.3",
+   "who": "me",
+   "mood": "happy",
+   "max": null,
+   "tr": "Dapat po sabihin n'yo sa kanya na nabasa n'yo."
+  },
+  {
+   "en": "Hm. No. I'll read it to her. Tonight, out loud, slowly. She'll pretend she's asleep. Ita always pretends.",
+   "ref": "cuts_village.CUTS.after_zebua_learn.script.28.3",
+   "who": "zebua",
+   "mood": "happy",
+   "max": null,
+   "tr": "Hm. Hindi. Babasahin ko sa kanya. Mamayang gabi, malakas, dahan-dahan. Magkukunwari siyang tulog. Laging nagkukunwari si Ita."
+  },
+  {
+   "en": "Good paper",
+   "ref": "cuts_village.CUTS.after_hendra_refuses.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Magandang papel"
+  },
+  {
+   "en": "Two blocks of tofu, Koh. Wrapped properly. Last week's newspaper dissolved before the bridge.",
+   "ref": "cuts_village.CUTS.after_hendra_refuses.script.5.3",
+   "who": "sari",
+   "mood": "happy",
+   "max": null,
+   "tr": "Dalawang bloke ng tokwa, Koh. Balutin nang maayos. Natunaw ang dyaryo noong isang linggo bago pa ako umabot sa tulay."
+  },
+  {
+   "en": "Properly! Today, premium paper. Thick. Glossy. Letterhead. Very strong in tofu water.",
+   "ref": "cuts_village.CUTS.after_hendra_refuses.script.6.3",
+   "who": "hendra",
+   "mood": "proud",
+   "max": null,
+   "tr": "Nang maayos! Ngayon, premium na papel. Makapal. Makintab. May letterhead. Napakatibay sa tubig ng tokwa."
+  },
+  {
+   "en": "'Santoso Coastal. Exclusive Supply Agreement.' Koh, isn't this the paper Pak Budi was so pleased about?",
+   "ref": "cuts_village.CUTS.after_hendra_refuses.script.14.3",
+   "who": "sari",
+   "mood": "thinking",
+   "max": null,
+   "tr": "'Santoso Coastal. Exclusive Supply Agreement.' Koh, hindi ba ito ang papel na ikinatuwa nang husto ni Pak Budi?"
+  },
+  {
+   "en": "Was. Now it holds tofu. At last, a contract that does something useful for Molaö.",
+   "ref": "cuts_village.CUTS.after_hendra_refuses.script.15.3",
+   "who": "hendra",
+   "mood": "determined",
+   "max": null,
+   "tr": "Noon. Ngayon, tokwa ang laman. Sa wakas, isang kontratang may silbi para sa Molaö."
+  },
+  {
+   "en": "Koh! One bar of signal and a packet of biscuits, please. ...Is that my letterhead?",
+   "ref": "cuts_village.CUTS.after_hendra_refuses.script.20.3",
+   "who": "budi",
+   "mood": "happy",
+   "max": null,
+   "tr": "Koh! Isang bar ng signal at isang pakete ng biskwit, please. ...Letterhead ko ba 'yan?"
+  },
+  {
+   "en": "...Recycled. Very modern. Your company cares about the environment, Pak. It says so in the margin.",
+   "ref": "cuts_village.CUTS.after_hendra_refuses.script.23.3",
+   "who": "hendra",
+   "mood": "nervous",
+   "max": null,
+   "tr": "...Recycled. Napaka-moderno. Malasakit sa kalikasan ang kumpanya n'yo, Pak. Nakasulat sa margin."
+  },
+  {
+   "en": "That contract sat on my desk in Jakarta for two months. It's the first time it's ever held anything worth eating.",
+   "ref": "cuts_village.CUTS.after_hendra_refuses.script.25.3",
+   "who": "budi",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Dalawang buwang nakatengga ang kontratang 'yan sa mesa ko sa Jakarta. Ngayon lang ito nakapaglaman ng bagay na sulit kainin."
+  },
+  {
+   "en": "Sensible man. Sometimes.",
+   "ref": "cuts_village.CUTS.after_hendra_refuses.script.26.3",
+   "who": "sari",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Matinong lalaki. Paminsan-minsan."
+  },
+  {
+   "en": "Koh, I think you've finally found the right price for that contract.",
+   "ref": "cuts_village.CUTS.after_hendra_refuses.script.27.3",
+   "who": "me",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Koh, sa tingin ko nahanap mo na rin ang tamang presyo para sa kontratang 'yan."
+  },
+  {
+   "en": "Two blocks of tofu. Exact. I never round. ...Pak Budi, your biscuits. In plain paper, out of respect.",
+   "ref": "cuts_village.CUTS.after_hendra_refuses.script.28.3",
+   "who": "hendra",
+   "mood": "proud",
+   "max": null,
+   "tr": "Dalawang bloke ng tokwa. Eksakto. Hindi ako nagra-round off. ...Pak Budi, ang biskwit n'yo. Sa plain na papel, bilang respeto."
+  },
+  {
+   "en": "Return to sender",
+   "ref": "cuts_village.CUTS.after_ndruru_faozi.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ibalik sa nagpadala"
+  },
+  {
+   "en": "Ina Yasokhi. The, er, the item. For a customer. On the round. A customer going to Batam. Hypothetically.",
+   "ref": "cuts_village.CUTS.after_ndruru_faozi.script.8.3",
+   "who": "ndruru",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Ina Yasokhi. 'Yung, ah, 'yung item. Para sa isang customer. Sa ruta. Customer na papuntang Batam. Hypothetically."
+  },
+  {
+   "en": "A customer with your ears, Pak. A Kawöla needs soil from the family yard. Did your customer bring any?",
+   "ref": "cuts_village.CUTS.after_ndruru_faozi.script.9.3",
+   "who": "ina_yasokhi",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Customer na kamukha ng tainga mo, Pak. Kailangan ng Kawöla ng lupa mula sa bakuran ng pamilya. May dala ba ang customer mo?"
+  },
+  {
+   "en": "Here. Ga'a Rosmini's yard, Talewu. In an envelope. Addressed. Stamped. Strictly confidential.",
+   "ref": "cuts_village.CUTS.after_ndruru_faozi.script.12.3",
+   "who": "ndruru",
+   "mood": "proud",
+   "max": null,
+   "tr": "Heto. Bakuran ni Ga'a Rosmini, Talewu. Nasa sobre. May address. May selyo. Strictly confidential."
+  },
+  {
+   "en": "Stamped soil. Forty years I've made these, and that's a first. Give it here.",
+   "ref": "cuts_village.CUTS.after_ndruru_faozi.script.13.3",
+   "who": "ina_yasokhi",
+   "mood": "happy",
+   "max": null,
+   "tr": "Lupang may selyo. Apatnapung taon ko nang ginagawa ang mga ito, at ngayon lang 'yan. Akin na."
+  },
+  {
+   "en": "The seed's from my jambu. Tell him: plant it when he's home. Not before. Not in Batam.",
+   "ref": "cuts_village.CUTS.after_ndruru_faozi.script.20.3",
+   "who": "ina_yasokhi",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Galing sa jambu ko ang buto. Sabihin mo sa kanya: itanim niya pagbalik niya. Hindi bago. Hindi sa Batam."
+  },
+  {
+   "en": "You gave it to him through the bus window.",
+   "ref": "cuts_village.CUTS.after_ndruru_faozi.script.44.3",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Iniabot n'yo po sa kanya sa bintana ng bus."
+  },
+  {
+   "en": "I delivered a small package. Routine post. It was nothing.",
+   "ref": "cuts_village.CUTS.after_ndruru_faozi.script.45.3",
+   "who": "ndruru",
+   "mood": "determined",
+   "max": null,
+   "tr": "Naghatid ako ng maliit na pakete. Routine na post. Wala 'yon."
+  },
+  {
+   "en": "I wrote on the tag: 'Faozi, Batam. If undelivered, return to Talewu.' So it knows the way back.",
+   "ref": "cuts_village.CUTS.after_ndruru_faozi.script.47.3",
+   "who": "ndruru",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Isinulat ko sa tag: 'Faozi, Batam. Kung hindi maihatid, ibalik sa Talewu.' Para alam nito ang daan pauwi."
+  },
+  {
+   "en": "That's not nothing, Pak.",
+   "ref": "cuts_village.CUTS.after_ndruru_faozi.script.48.3",
+   "who": "me",
+   "mood": "happy",
+   "max": null,
+   "tr": "Hindi po 'yan wala, Pak."
+  },
+  {
+   "en": "No. ...Sara, dua, tölu. Strictly confidential: it weighed about a ton.",
+   "ref": "cuts_village.CUTS.after_ndruru_faozi.script.49.3",
+   "who": "ndruru",
+   "mood": "sad",
+   "max": null,
+   "tr": "Hindi nga. ...Sara, dua, tölu. Strictly confidential: halos isang tonelada ang bigat."
+  },
+  {
+   "en": "Water first",
+   "ref": "cuts_village.CUTS.after_rina_belong.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tubig muna"
+  },
+  {
+   "en": "Third house past the well. Small shirts on the line again. ...Stay here? Where I can see you.",
+   "ref": "cuts_village.CUTS.after_rina_belong.script.4.3",
+   "who": "rina",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Ikatlong bahay paglampas ng balon. May maliliit na damit na naman sa sampayan. ...Dito ka lang? Kung saan kita nakikita."
+  },
+  {
+   "en": "I'm right here.",
+   "ref": "cuts_village.CUTS.after_rina_belong.script.11.3",
+   "who": "me",
+   "mood": "happy",
+   "max": null,
+   "tr": "Nandito lang ako."
+  },
+  {
+   "en": "dr. Rina? At my door? Is it my son? What did he eat?",
+   "ref": "cuts_village.CUTS.after_rina_belong.script.24.3",
+   "who": "dodo",
+   "mood": "shocked",
+   "max": null,
+   "tr": "dr. Rina? Sa pinto ko? Ang anak ko ba? Ano'ng kinain niya?"
+  },
+  {
+   "en": "No! Nobody's sick. I... my father grew up in this house. I think. Nikolas.",
+   "ref": "cuts_village.CUTS.after_rina_belong.script.25.3",
+   "who": "rina",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Hindi po! Walang may sakit. Ako... dito po lumaki ang tatay ko. Sa tingin ko. Si Nikolas."
+  },
+  {
+   "en": "Ama Nikolas's boy. The one who went to Medan and whistled all the way to the bus. ...Wait there.",
+   "ref": "cuts_village.CUTS.after_rina_belong.script.27.3",
+   "who": "dodo",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Ang anak ni Ama Nikolas. 'Yung pumunta sa Medan at sumisipol hanggang sa bus. ...Diyan ka lang."
+  },
+  {
+   "en": "We lived next door. When your grandparents passed, my father bought the house so the roof wouldn't fall in. My mother kept this on the good-plates shelf.",
+   "ref": "cuts_village.CUTS.after_rina_belong.script.45.3",
+   "who": "dodo",
+   "mood": "happy",
+   "max": null,
+   "tr": "Magkapitbahay kami. Nang pumanaw ang lolo't lola mo, binili ng tatay ko ang bahay para hindi gumuho ang bubong. Itinago ito ng nanay ko sa estante ng magagandang plato."
+  },
+  {
+   "en": "'Nikolas and Mariani. Medan, 1995. Please come.' ...He invited the whole street.",
+   "ref": "cuts_village.CUTS.after_rina_belong.script.46.3",
+   "who": "rina",
+   "mood": "crying",
+   "max": null,
+   "tr": "'Nikolas at Mariani. Medan, 1995. Sana'y makadalo kayo.' ...Inimbita niya ang buong kalye."
+  },
+  {
+   "en": "Nobody here could afford Medan. Everybody kept theirs anyway. Talewu keeps things.",
+   "ref": "cuts_village.CUTS.after_rina_belong.script.47.3",
+   "who": "dodo",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Walang may pamasahe rito papuntang Medan. Pero itinago pa rin ng lahat ang kani-kanilang imbitasyon. Ang Talewu, nagtatago ng mga bagay."
+  },
+  {
+   "en": "I'm the doctor. I'm supposed to be the one who knows everybody's family.",
+   "ref": "cuts_village.CUTS.after_rina_belong.script.48.3",
+   "who": "rina",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Ako ang doktor. Ako dapat ang nakakaalam ng pamilya ng lahat."
+  },
+  {
+   "en": "Now you do. Come in. Drink the water first. You've come a long road.",
+   "ref": "cuts_village.CUTS.after_rina_belong.script.49.3",
+   "who": "dodo",
+   "mood": "happy",
+   "max": null,
+   "tr": "Ngayon, alam mo na. Pasok. Inumin mo muna ang tubig. Malayo ang nilakbay mo."
+  },
+  {
+   "en": "Saohagölö, Ama. ...ö. Ö. I'm practising.",
+   "ref": "cuts_village.CUTS.after_rina_belong.script.52.3",
+   "who": "rina",
+   "mood": "happy",
+   "max": null,
+   "tr": "Saohagölö, Ama. ...ö. Ö. Nagpa-practice po ako."
+  },
+  {
+   "en": "She left the door open behind her. I think that's how they do it here.",
+   "ref": "cuts_village.CUTS.after_rina_belong.script.59.3",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Iniwan niyang bukas ang pinto sa likod niya. Sa tingin ko, ganoon ang paraan nila rito."
+  }
+ ]
+}

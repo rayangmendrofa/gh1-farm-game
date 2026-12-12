@@ -74,14 +74,14 @@
   const GROVE = [[436, 284], [604, 270], [448, 330], [620, 330], [530, 262], [580, 350]];
   const LAMPS = [[956, 712], [1146, 712], [856, 742], [1274, 748], [430, 696], [1300, 270], [1076, 744], [586, 696], [1334, 902], [1426, 962], [1376, 872]];
   const STOPS = {                                   // bus stops: where you stand, and where the bus drops you
-    lotu: {title: "Molaö terminal", sign: [1150, 733], at: [1200, 752]},
-    lahewa: {title: "Talewu harbour", sign: [432, 684], at: [440, 712]},
+    lotu: {title: t("Molaö terminal"), sign: [1150, 733], at: [1200, 752]},
+    lahewa: {title: t("Talewu harbour"), sign: [432, 684], at: [440, 712]},
     tuhemberua: {title: "Fanuwö", sign: [1292, 248], at: [1278, 272]},
-    farmroad: {title: "Farm road", sign: [1556, 812], at: [1540, 832]},
+    farmroad: {title: t("Farm road"), sign: [1556, 812], at: [1540, 832]},
   };
   const SIGNS = [
-    {key: "sign:farm", at: [1586, 810], lines: ["YOUR", "FARM >"], verb: "Walk home to the farm", run: () => Farmer.travel("farm")},
-    {key: "sign:south", at: [1054, 1094], lines: ["OYALU", "v"], verb: "Read the sign: Oyalu", run: () => toast("The road south runs through Oyalu to Gawalo. Pak Halawa's bus makes the trip on Mondays.")},
+    {key: "sign:farm", at: [1586, 810], lines: I18N.wrap(t("YOUR FARM >"), 6), verb: t("Walk home to the farm"), run: () => Farmer.travel("farm")},
+    {key: "sign:south", at: [1054, 1094], lines: ["OYALU", "v"], verb: t("Read the sign: Oyalu"), run: () => toast(t("The road south runs through Oyalu to Gawalo. Pak Halawa's bus makes the trip on Mondays."))},
   ];
   const FENCE = (() => {                            // the Zebua pasture fence, with a gate on the west side
     const [x, y, w, h] = PASTURE;
@@ -116,12 +116,12 @@
   const HOME = {faogoli: "elder", yasokhi: "cottage", dodo: "dodo", zebua: "ranch", hendra: "toko", mawar: "market", jeremy: "jeremy",
                 halawa: "terminal", sari: "sari", darto: "hut", yuni: "bengkel", ndruru: "lahewa3", lase: "church", zalukhu: "mosque",
                 ernita: "school", rina: "clinic", budi: "warung"};
-  const WHERE = {faogoli: "Molaö, the Löwatö square", yasokhi: "the cottage by the river", dodo: "Talewu harbour",
-                 zebua: "the ranch south of Molaö", hendra: "his trading post in Molaö", mawar: "Pasar Molaö, the market",
-                 jeremy: "the hill farm south-west", halawa: "the Molaö bus terminal", sari: "the paddies at Fanuwö",
-                 darto: "the grove up the hill", yuni: "her workshop in Molaö", ndruru: "the Molaö bus terminal, waiting for the post",
-                 lase: "Gereja Molaö, the church", zalukhu: "Masjid Talewu, above the harbour", ernita: "SD Molaö, the school",
-                 rina: "Puskesmas Molaö, the clinic", budi: "the warung kopi in Molaö"};
+  const WHERE = {faogoli: t("Molaö, the Löwatö square"), yasokhi: t("the cottage by the river"), dodo: t("Talewu harbour"),
+                 zebua: t("the ranch south of Molaö"), hendra: t("his trading post in Molaö"), mawar: t("Pasar Molaö, the market"),
+                 jeremy: t("the hill farm south-west"), halawa: t("the Molaö bus terminal"), sari: t("the paddies at Fanuwö"),
+                 darto: t("the grove up the hill"), yuni: t("her workshop in Molaö"), ndruru: t("the Molaö bus terminal, waiting for the post"),
+                 lase: t("Gereja Molaö, the church"), zalukhu: t("Masjid Talewu, above the harbour"), ernita: t("SD Molaö, the school"),
+                 rina: t("Puskesmas Molaö, the clinic"), budi: t("the warung kopi in Molaö")};
   const st = PEOPLE.map(p => ({...p, x: p.day[0], y: p.day[1], tx: p.day[0], ty: p.day[1], dir: "down", dist: 0, moving: false, next: 0, shown: true}));
 
   // ------------------------------------------------------------------ geometry helpers
@@ -393,8 +393,8 @@
     sign(x + w / 2 - 22, y - 9, "PASAR MOLAO", "#2a1c00", "#f2c14e", 44);
   }
   function sign(x, y, s, fg, bg, w) {      // a shop board; it grows about its middle if the name is longer than the board
-    const need = s.length * 4 + 5; if (need > w) { x -= Math.ceil((need - w) / 2); w = need; }
-    R(x, y, w, 9, "#3a2418"); R(x + 1, y + 1, w - 2, 7, bg); text(s, x + Math.floor((w - s.length * 4 + 1) / 2), y + 7, fg, 6);
+    const need = I18N.width(s) * 4 + 5; if (need > w) { x -= Math.ceil((need - w) / 2); w = need; }
+    R(x, y, w, 9, "#3a2418"); R(x + 1, y + 1, w - 2, 7, bg); text(s, x + Math.floor((w - I18N.width(s) * 4 + 1) / 2), y + 7, fg, 6);
   }
   function toko([x, y, w, h]) {
     shadow(x, y, w, h);
@@ -482,7 +482,7 @@
     R(x, y + 10, w, h - 10, "#4a6a4a"); R(x + 4, y + 16, w - 8, h - 20, "#2a3a2a");
     for (let k = 0; k < 5; k++) R(x + 6 + k * 6, y + h - 8, 4, 4, ["#e6b43c", "#7cc242", "#d8432f", "#f1ecd8", "#e8963c"][k]);
     for (let i = 0; i < 10; i++) R(x - 2, y + i, w + 4, 1, i % 2 ? "#2a3a2a" : "#3a4a3a");
-    sign(x + 1, y + 1, "FARM SHOP", "#f1ecd8", "#2a3a2a", w - 2);
+    sign(x + 1, y + 1, t("FARM SHOP"), "#f1ecd8", "#2a3a2a", w - 2);
   }
   function tractor([x, y, w, h]) {                  // a tractor far too big for a village lane
     shadow(x - 2, y + 4, w + 4, h - 4);
@@ -986,55 +986,56 @@
   const shop = (tab, why) => () => { if (why) toast(why); mtab = tab; openPop("market"); };
   const lore = s => () => guide(s, "thinking");
   const pick2 = a => a[Math.floor(Math.random() * a.length)];
+  const KID_HI = {rozi: t("Say hi to Rozi"), lina: t("Say hi to Lina"), dodo_kid: t("Say hi to little Dodo")};
   function things() {
     const out = [], add = (key, r, o) => out.push({key, r, ...o});
     for (const p of st) if (p.shown) add(`npc:${p.o}`, [p.x - 7 * (p.kid ? 0.75 : 1), p.y - (p.kid ? 22 : 28), p.kid ? 11 : 14, p.kid ? 22 : 28],
-      {verb: p.kid ? `Say hi to ${({rozi: "Rozi", lina: "Lina", dodo_kid: "little Dodo"})[p.o]}` : p.o === "ina_yasokhi" ? "Talk to Ina Yasokhi" : p.o === "ita" ? "Talk to Ita" : `Talk to ${npcName(p.id)}`, run: talk(p.id, p.o)});
+      {verb: p.kid ? KID_HI[p.o] : p.o === "ina_yasokhi" ? t("Talk to Ina Yasokhi") : p.o === "ita" ? t("Talk to Ita") : t("Talk to {name}", {name: npcName(p.id)}), run: talk(p.id, p.o)});
     const go = k => () => Interior.enter(k), knock = k => () => Interior.knock(k);
-    add("b:elder", B.elder, {verb: "Go into the elder's house", run: go("elder")});
-    add("b:hombo", B.hombo, {verb: "Hop off the Löwatö step", pose: "lift", ms: 900, run: () => { Farmer.hop(); guide("The Löwatö: every stone is somebody's promise. The kids hop off the bottom step. So did I. Twice.", "laugh");
+    add("b:elder", B.elder, {verb: t("Go into the elder's house"), run: go("elder")});
+    add("b:hombo", B.hombo, {verb: t("Hop off the Löwatö step"), pose: "lift", ms: 900, run: () => { Farmer.hop(); guide(t("The Löwatö: every stone is somebody's promise. The kids hop off the bottom step. So did I. Twice."), "laugh");
       const sy = S.farm.story; if (sy.keeps.includes("notebook") && !sy.notes.includes("mn_stone")) send({cmd: "story", action: "note", id: "lowato"}); }});   // Grandpa's margin about his own stone
-    add("b:stones", B.stones, {verb: "Look at the old stones", run: lore("Old name-stones and a stone seat, where Sowahau hosts once sat to watch their village eat. Ama Faogöli knows whose each one is.")});
-    add("b:market", B.market, {verb: "Go into Pasar Molaö", run: go("market")});
-    add("b:toko", B.toko, {verb: "Go into Toko Hendra", run: go("toko")});
-    add("b:bengkel", B.bengkel, {verb: "Go into Bengkel Yuni", run: go("bengkel")});
-    add("b:barn", B.barn, {verb: "Go into the Zebua barn", run: go("barn")});
-    add("b:ranch", B.ranch, {verb: "Knock at the Zebua house", run: knock("ranch")});
-    add("b:sty", B.sty, {verb: "Look at the pigs", run: lore("The Zebuas' pigs. Pak Zebua calls them his savings account. They don't pay interest, but they come when called.")});
-    add("b:stall", B.stall, {verb: "Ama Dodo's fish stall", run: talk("dodo")});
-    add("b:dodo", B.dodo, {verb: "Knock at Ama Dodo's house", run: knock("dodo")});
-    add("b:jetty", [JETTY[0], JETTY[1], 14, JETTY[3]], {verb: "Look out over the bay", run: lore("Talewu bay. Past the point it's the open Indian Ocean, all the way to Africa.")});
-    add("b:cottage", B.cottage, {verb: "Knock at the Yasokhi cottage", run: knock("cottage")});
-    add("b:hut", B.hut, {verb: "Knock at Pak Darto's hut", run: knock("hut")});
-    HIVES.forEach(([x, y], i) => add(`b:hive${i}`, [x, y, 10, 8], {verb: "Watch the bees", run: lore("Pak Darto's bees. They work the wildflowers, the mango blossom and, he says, your farm.")}));
-    add("b:jeremy", B.jeremy, {verb: "Knock at Pak Jeremi's house", run: knock("jeremy")});
-    add("b:shop", B.shop, {verb: "Go into Pak Jeremi's farm shop", run: go("shop")});
-    add("b:tractor", B.tractor, {verb: "Admire the giant tractor", run: lore("Pak Jeremi's tractor. It doesn't fit down the lane, the bridge or the barn. \"Magnificent,\" he says.")});
-    add("b:sari", B.sari, {verb: "Knock at Bu Sari's house", run: knock("sari")});
-    add("b:paddy", [PADDY[0], PADDY[1] + PADDY[3] - 8, PADDY[2], 8], {verb: "Look over the paddies", run: lore("Bu Sari's rice. Two harvests a year if the rains are kind. The ducks do the weeding.")});
-    add("b:bengkelpole", [B.bengkel[0] + B.bengkel[2] + 2, B.bengkel[1] - 10, 9, 10], {verb: "Check the transformer", tool: "meter", pose: "use", ms: 600, run: lore("230 V on every phase. Yuni keeps the village supply in good shape.")});
-    add("b:lighthouse", B.lighthouse, {verb: "Climb the lighthouse", run: lore("From the top you can see the whole north coast: Talewu, Molaö and the paddies at Fanuwö.")});
-    for (const k of Interior.generic) add(`b:${k}`, B[k], {verb: "Knock on the door", run: knock(k)});
-    add("b:church", B.church, {verb: "Go into the church", run: go("church")});
-    add("b:mosque", [B.mosque[0], B.mosque[1], B.mosque[2] + 12, B.mosque[3]], {verb: "Go into the mosque", run: go("mosque")});
-    add("b:school", B.school, {verb: "Go into the school", run: go("school")});
-    add("b:warung", B.warung, {verb: "Go into Warung Kopi", run: go("warung")});
-    add("b:clinic", B.clinic, {verb: "Go into the clinic", run: go("clinic")});
-    add("b:jgreen", B.jgreen, {verb: "Go into Pak Jeremi's greenhouse", run: go("jgreen")});
-    add("b:lumbung", B.lumbung, {verb: "Go into Bu Sari's rice barn", run: go("lumbung")});
-    add("b:gazebo", B.gazebo, {verb: "Sit in the gazebo", pose: "crouch", ms: 2400, run: lore("A breeze off the Indian Ocean, the lighthouse, and nothing on my to-do list for one whole minute.")});
-    add("b:tugu", B.tugu, {verb: "Read the monument", run: lore("Tugu Anak Molaö: a bronze kid hopping off a little stone stack, like the Löwatö step. The plaque thanks everyone who built Taman Molaö, the village park.")});
-    add("b:fountain", B.fountain, {verb: "Make a wish at the fountain", run: () => { tone({f: 1400, f2: 900, type: "sine", dur: 0.25, vol: 0.05}); guide(pick2(["I wish for rain on Tuesdays and sun on market days.", "I wish the PLC never needs a reset. Ever."]), "happy"); }});
-    add("b:swings", B.swings, {verb: "Have a go on the swings", pose: "crouch", ms: 1400, run: () => { Farmer.hop(); toast("Wheee! Nobody saw that. Probably."); }});
-    add("b:slide", B.slide, {verb: "Go down the slide", pose: "lift", ms: 600, run: () => { Farmer.hop(); tone({f: 900, f2: 300, type: "triangle", dur: 0.4, vol: 0.05}); }});
-    add("b:banyan", [B.banyan[0] - 8, B.banyan[1] - 6, 28, 16], {verb: "Rest under the banyan", pose: "crouch", ms: 1800, run: lore("The old banyan. Its roots hang like curtains; kids say it's older than the village. They might be right.")});
-    add("b:cart", B.cart, {verb: "Buy a bowl of bakso", run: () => night() ? toast("The bakso man has gone home. Tomorrow!") : (toast("Meatball soup with noodles and a spoon of sambal. Ahh."), Farmer.heart())});
-    add("b:pitch", [PITCH[0] + 40, PITCH[1] + 24, 32, 18], {verb: "Join the football game", pose: "lift", ms: 700, run: () => { Farmer.hop();
-      guide(night() || raining() ? "No game now. Just the goalposts and a lost flip-flop." : pick2(["I score! Into my own goal. The kids cheer anyway.", "The ball hits me in the face. Rozi says that counts as a header."]), "laugh"); }});
-    add("b:terminal", B.terminal, {verb: "Take the bus", run: () => openPop("bus", 0, "lotu")});
-    for (const [id, s] of Object.entries(STOPS)) add(`stop:${id}`, [s.sign[0] - 6, s.sign[1] - 20, 14, 20], {verb: `Bus stop: ${s.title}`, run: () => openPop("bus", 0, id)});
+    add("b:stones", B.stones, {verb: t("Look at the old stones"), run: lore(t("Old name-stones and a stone seat, where Sowahau hosts once sat to watch their village eat. Ama Faogöli knows whose each one is."))});
+    add("b:market", B.market, {verb: t("Go into Pasar Molaö"), run: go("market")});
+    add("b:toko", B.toko, {verb: t("Go into Toko Hendra"), run: go("toko")});
+    add("b:bengkel", B.bengkel, {verb: t("Go into Bengkel Yuni"), run: go("bengkel")});
+    add("b:barn", B.barn, {verb: t("Go into the Zebua barn"), run: go("barn")});
+    add("b:ranch", B.ranch, {verb: t("Knock at the Zebua house"), run: knock("ranch")});
+    add("b:sty", B.sty, {verb: t("Look at the pigs"), run: lore(t("The Zebuas' pigs. Pak Zebua calls them his savings account. They don't pay interest, but they come when called."))});
+    add("b:stall", B.stall, {verb: t("Ama Dodo's fish stall"), run: talk("dodo")});
+    add("b:dodo", B.dodo, {verb: t("Knock at Ama Dodo's house"), run: knock("dodo")});
+    add("b:jetty", [JETTY[0], JETTY[1], 14, JETTY[3]], {verb: t("Look out over the bay"), run: lore(t("Talewu bay. Past the point it's the open Indian Ocean, all the way to Africa."))});
+    add("b:cottage", B.cottage, {verb: t("Knock at the Yasokhi cottage"), run: knock("cottage")});
+    add("b:hut", B.hut, {verb: t("Knock at Pak Darto's hut"), run: knock("hut")});
+    HIVES.forEach(([x, y], i) => add(`b:hive${i}`, [x, y, 10, 8], {verb: t("Watch the bees"), run: lore(t("Pak Darto's bees. They work the wildflowers, the mango blossom and, he says, your farm."))}));
+    add("b:jeremy", B.jeremy, {verb: t("Knock at Pak Jeremi's house"), run: knock("jeremy")});
+    add("b:shop", B.shop, {verb: t("Go into Pak Jeremi's farm shop"), run: go("shop")});
+    add("b:tractor", B.tractor, {verb: t("Admire the giant tractor"), run: lore(t("Pak Jeremi's tractor. It doesn't fit down the lane, the bridge or the barn. \"Magnificent,\" he says."))});
+    add("b:sari", B.sari, {verb: t("Knock at Bu Sari's house"), run: knock("sari")});
+    add("b:paddy", [PADDY[0], PADDY[1] + PADDY[3] - 8, PADDY[2], 8], {verb: t("Look over the paddies"), run: lore(t("Bu Sari's rice. Two harvests a year if the rains are kind. The ducks do the weeding."))});
+    add("b:bengkelpole", [B.bengkel[0] + B.bengkel[2] + 2, B.bengkel[1] - 10, 9, 10], {verb: t("Check the transformer"), tool: "meter", pose: "use", ms: 600, run: lore(t("230 V on every phase. Yuni keeps the village supply in good shape."))});
+    add("b:lighthouse", B.lighthouse, {verb: t("Climb the lighthouse"), run: lore(t("From the top you can see the whole north coast: Talewu, Molaö and the paddies at Fanuwö."))});
+    for (const k of Interior.generic) add(`b:${k}`, B[k], {verb: t("Knock on the door"), run: knock(k)});
+    add("b:church", B.church, {verb: t("Go into the church"), run: go("church")});
+    add("b:mosque", [B.mosque[0], B.mosque[1], B.mosque[2] + 12, B.mosque[3]], {verb: t("Go into the mosque"), run: go("mosque")});
+    add("b:school", B.school, {verb: t("Go into the school"), run: go("school")});
+    add("b:warung", B.warung, {verb: t("Go into Warung Kopi"), run: go("warung")});
+    add("b:clinic", B.clinic, {verb: t("Go into the clinic"), run: go("clinic")});
+    add("b:jgreen", B.jgreen, {verb: t("Go into Pak Jeremi's greenhouse"), run: go("jgreen")});
+    add("b:lumbung", B.lumbung, {verb: t("Go into Bu Sari's rice barn"), run: go("lumbung")});
+    add("b:gazebo", B.gazebo, {verb: t("Sit in the gazebo"), pose: "crouch", ms: 2400, run: lore(t("A breeze off the Indian Ocean, the lighthouse, and nothing on my to-do list for one whole minute."))});
+    add("b:tugu", B.tugu, {verb: t("Read the monument"), run: lore(t("Tugu Anak Molaö: a bronze kid hopping off a little stone stack, like the Löwatö step. The plaque thanks everyone who built Taman Molaö, the village park."))});
+    add("b:fountain", B.fountain, {verb: t("Make a wish at the fountain"), run: () => { tone({f: 1400, f2: 900, type: "sine", dur: 0.25, vol: 0.05}); guide(pick2([t("I wish for rain on Tuesdays and sun on market days."), t("I wish the PLC never needs a reset. Ever.")]), "happy"); }});
+    add("b:swings", B.swings, {verb: t("Have a go on the swings"), pose: "crouch", ms: 1400, run: () => { Farmer.hop(); toast(t("Wheee! Nobody saw that. Probably.")); }});
+    add("b:slide", B.slide, {verb: t("Go down the slide"), pose: "lift", ms: 600, run: () => { Farmer.hop(); tone({f: 900, f2: 300, type: "triangle", dur: 0.4, vol: 0.05}); }});
+    add("b:banyan", [B.banyan[0] - 8, B.banyan[1] - 6, 28, 16], {verb: t("Rest under the banyan"), pose: "crouch", ms: 1800, run: lore(t("The old banyan. Its roots hang like curtains; kids say it's older than the village. They might be right."))});
+    add("b:cart", B.cart, {verb: t("Buy a bowl of bakso"), run: () => night() ? toast(t("The bakso man has gone home. Tomorrow!")) : (toast(t("Meatball soup with noodles and a spoon of sambal. Ahh.")), Farmer.heart())});
+    add("b:pitch", [PITCH[0] + 40, PITCH[1] + 24, 32, 18], {verb: t("Join the football game"), pose: "lift", ms: 700, run: () => { Farmer.hop();
+      guide(night() || raining() ? t("No game now. Just the goalposts and a lost flip-flop.") : pick2([t("I score! Into my own goal. The kids cheer anyway."), t("The ball hits me in the face. Rozi says that counts as a header.")]), "laugh"); }});
+    add("b:terminal", B.terminal, {verb: t("Take the bus"), run: () => openPop("bus", 0, "lotu")});
+    for (const [id, s] of Object.entries(STOPS)) add(`stop:${id}`, [s.sign[0] - 6, s.sign[1] - 20, 14, 20], {verb: t("Bus stop: {stop}", {stop: s.title}), run: () => openPop("bus", 0, id)});
     for (const s of SIGNS) add(s.key, [s.at[0] - 12, s.at[1] - 22, 26, 22], {verb: s.verb, run: s.run});
-    add("b:pasture", [PASTURE[0] + 40, PASTURE[1] + 30, 100, 60], {verb: "Pet a cow", pose: "crouch", ms: 700, run: () => { Farmer.heart(); toast("The cow leans into the scratch. Ita laughs."); }});
+    add("b:pasture", [PASTURE[0] + 40, PASTURE[1] + 30, 100, 60], {verb: t("Pet a cow"), pose: "crouch", ms: 700, run: () => { Farmer.heart(); toast(t("The cow leans into the scratch. Ita laughs.")); }});
     return out;
   }
   const near = id => st.some(p => p.id === id && p.shown && Math.hypot(Farmer.pos().x - p.x, Farmer.pos().y - p.y) < 60);
@@ -1113,12 +1114,12 @@
     return mapCache;
   }
   const PLACES = [                                  // labels on the island map: [x, y, label, kind]
-    [1040, 600, "Molaö", "town"], [400, 640, "Talewu harbour", "town"], [1250, 205, "Fanuwö", "town"], [1430, 396, "Rice paddies", "place"],
-    [536, 244, "Pak Darto's grove", "home"], [640, 404, "Yasokhi cottage", "home"], [470, 846, "Pak Jeremi's farm", "home"],
-    [1176, 1062, "Zebua ranch", "home"], [1200, 666, "Bus terminal", "place"], [994, 860, "Pasar Molaö", "place"], [212, 300, "Lighthouse", "place"],
+    [1040, 600, "Molaö", "town"], [400, 640, t("Talewu harbour"), "town"], [1250, 205, "Fanuwö", "town"], [1430, 396, t("Rice paddies"), "place"],
+    [536, 244, t("Pak Darto's grove"), "home"], [640, 404, t("Yasokhi cottage"), "home"], [470, 846, t("Pak Jeremi's farm"), "home"],
+    [1176, 1062, t("Zebua ranch"), "home"], [1200, 666, t("Bus terminal"), "place"], [994, 860, "Pasar Molaö", "place"], [212, 300, t("Lighthouse"), "place"],
     [1068, 386, "Gereja Molaö", "place"], [512, 556, "Masjid Talewu", "place"], [876, 396, "SD Molaö", "place"], [1400, 852, "Taman Molaö", "place"], [1526, 862, "Puskesmas", "place"],
     [1320, 722, "Warung Kopi", "place"],
-    [760, 950, "Protected forest", "wild"], [1460, 610, "Protected forest", "wild"], [600, 90, "Samudera Hindia", "sea"], [160, 760, "Talewu bay", "sea"],
+    [760, 950, t("Protected forest"), "wild"], [1460, 610, t("Protected forest"), "wild"], [600, 90, "Samudera Hindia", "sea"], [160, 760, t("Talewu bay"), "sea"],
   ];
 
   window.Village = {W, H, B, busAt: t => busAt(t), mapCanvas: () => { mapURL(); return mapCv; }, wilds, draw, front, solids, blocked, mask, things, near, exitAt, lights, mapURL, PLACES, STOPS, HOME, WHERE,

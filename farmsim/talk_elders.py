@@ -1,4 +1,5 @@
 """The elders' words: Ama Faogöli, the Yasokhi household and Ama Dodo's family. Shape as in dialogue.py."""
+from .i18n import localize
 
 POOLS = {
     # ------------------------------------------------------------------ Ama Faogöli, the Sotali
@@ -278,6 +279,7 @@ POOLS = {
         "act": "You sit on the jetty with Ama Dodo and little Dodo. Two catfish later, Dodo declares himself captain of the jetty, and his father lets him.",
     },
 }
+POOLS = localize("talk_elders.POOLS", POOLS)
 
 KIDS = {
     "ina_yasokhi": {
@@ -361,6 +363,7 @@ KIDS = {
         ),
     },
 }
+KIDS = localize("talk_elders.KIDS", KIDS)
 
 DISLIKES = {"faogoli": "lionsmane", "yasokhi": "shiitake", "dodo": "fish"}
 
@@ -493,6 +496,7 @@ CHOICES = {
         ),
     },
 }
+CHOICES = localize("talk_elders.CHOICES", CHOICES)
 
 BANTER = {
     # ---- Ama Faogöli speaks first
@@ -573,3 +577,4 @@ BANTER = {
                   ("dodo", "laugh", "The sea decides the catch. Ina Mawar decides the price. I just row.")),
     },
 }
+BANTER = localize("talk_elders.BANTER", BANTER)

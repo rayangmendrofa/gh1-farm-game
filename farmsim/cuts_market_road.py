@@ -5,6 +5,7 @@ Si Biru has no sprite on the stage, so the two bus scenes are set by the river b
 the left of the picture; the horns are heard, not seen. mawar_h7 and halawa_h7 each have a twin for players who made that person's honest
 choice (mawar_knows, halawa_truth); a noflag pair makes sure each player sees exactly one of the two.
 """
+from .i18n import localize
 
 CUTS = {
     # ---------------------------------------------------------------- Pak Zebua, 4 hearts: a calving at midnight
@@ -562,3 +563,4 @@ CUTS = {
         ),
     },
 }
+CUTS = localize("cuts_market_road.CUTS", CUTS)

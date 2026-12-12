@@ -377,41 +377,45 @@
   }
 
   // ------------------------------------------------------------------ things you can use, and how
-  const FIELD = ["P-201 shaft turning when its contactor is in", "Stock tank A at normal strength", "Zone 2 drippers all dripping evenly",
-                 "Zone 3 drippers all dripping evenly", "Zone 4 laterals intact (no wet patch)", "Main line dry outside (no burst)",
-                 "Vent moves when its motor runs", "Shade net moves when its motor runs", "Fog pump inlet pressure normal",
-                 "Refill valve passes water when open", "Rain sensor dry and its wiring intact", "Strainer before the zone header clean",
-                 "Return line quiet with XV-301 closed"];
+  const FIELD = [t("P-201 shaft turning when its contactor is in"), t("Stock tank A at normal strength"), t("Zone 2 drippers all dripping evenly"),
+                 t("Zone 3 drippers all dripping evenly"), t("Zone 4 laterals intact (no wet patch)"), t("Main line dry outside (no burst)"),
+                 t("Vent moves when its motor runs"), t("Shade net moves when its motor runs"), t("Fog pump inlet pressure normal"),
+                 t("Refill valve passes water when open"), t("Rain sensor dry and its wiring intact"), t("Strainer before the zone header clean"),
+                 t("Return line quiet with XV-301 closed")];
   const FAULT_AT = {p201_trip: "pump", ft201_reads_high: "pump", burst_pipe: "pipe", blocked_line: "strainer", xv301_passing: "valve",
                     stock_a_empty: "jugA", stock_a_weak: "jugA", acid_empty: "jugC", ph_b_drift: "tank", ec_reads_high: "tank",
                     z2_partly_clogged: "bed1", z3_clogged: "bed2", z4_leak: "bed3", vent_stuck: "vent", f602_trip: "fans",
                     pad_sump_low: "pad", st101_break: "sensors", rain_wire_break: "sensors", tt501_break: "thermo", tt501_reads_low: "thermo"};
-  const DEV = {tank: ["tank T-201", "feed"], jugA: ["stock jug A", "feed"], jugB: ["stock jug B", "feed"], jugC: ["the acid jug", "feed"],
-               pump: ["pump P-201", "water"], pipe: ["the main line", "water"], strainer: ["the strainer", "water"], valve: ["valve XV-301", "water"],
-               bed0: ["bed 1", "bed"], bed1: ["bed 2", "bed"], bed2: ["bed 3", "bed"], bed3: ["bed 4", "bed"], thermo: ["the thermometer", "climate"],
-               sensors: ["the weather sensors", "climate"], vent: ["the roof vent", "climate"], fans: ["the fans", "climate"], pad: ["the pad wall", "climate"]};
+  const DEV = {tank: [t("tank T-201"), "feed"], jugA: [t("stock jug A"), "feed"], jugB: [t("stock jug B"), "feed"], jugC: [t("the acid jug"), "feed"],
+               pump: [t("pump P-201"), "water"], pipe: [t("the main line"), "water"], strainer: [t("the strainer"), "water"], valve: [t("valve XV-301"), "water"],
+               bed0: [t("bed 1"), "bed"], bed1: [t("bed 2"), "bed"], bed2: [t("bed 3"), "bed"], bed3: [t("bed 4"), "bed"], thermo: [t("the thermometer"), "climate"],
+               sensors: [t("the weather sensors"), "climate"], vent: [t("the roof vent"), "climate"], fans: [t("the fans"), "climate"], pad: [t("the pad wall"), "climate"]};
+  const JUGS = [t("jug A"), t("jug B"), t("the acid jug")];
+  const PET = {hen: [t("Let the hen sleep"), t("Pet the hen"), t("Say hello to the hen")], pig: [t("Let the pig sleep"), t("Pet the pig"), t("Say hello to the pig")],
+               cow: [t("Let the cow sleep"), t("Pet the cow"), t("Say hello to the cow")], sheep: [t("Let the sheep sleep"), t("Pet the sheep"), t("Say hello to the sheep")]};
+  const fxd = (v, d) => v == null || isNaN(v) ? "--" : I18N.dec(v, d);   // fx(), with the language's decimal mark
   const notes = {};                      // what the multimeter found, per greenhouse, while a fault is being hunted
   const ASM_OF = {tank: "t201", jugA: "tka", jugB: "tkb", jugC: "tkac", pump: "p201", pipe: "main", strainer: "strainer", valve: "xv301",
                   bed0: "z1", bed1: "z2", bed2: "z3", bed3: "z4", thermo: "sbox", sensors: "wx", vent: "vent", fans: "fans", pad: "pad"};   // its part in the scene window
   const panel = (dev, i) => () => DEV[dev][1] === "bed" ? openPop("bed", i, +dev.slice(3)) : openPop(DEV[dev][1], i);
   function readings(i, dev) {           // [text, ok] rows: what you see on site next to what the PLC says
     const hs = S.houses[i], fd = hs.field, m = fd.meter, p = hs.plc, ck = fd.checks;
-    const cmp = (lab, a, b, tol, d, u = "") => [`${lab}: meter ${fx(a, d)}${u} · PLC ${fx(b, d)}${u}`, Math.abs(a - b) <= tol];
-    const jug = (n, v) => [`${n}: ${fx(v * 100, 0)} % full`, v > 0.05];
-    if (dev === "tank") return [cmp("Level", m.level, p.level, 5, 0, " %"), cmp("EC", m.ec, p.ec, 0.25, 2), cmp("pH", m.ph, p.ph, 0.25, 2), [FIELD[9], ck[9]]];
-    if (dev === "pump") return [[FIELD[0], ck[0]], cmp("Flow", m.flow, p.flow, Math.max(200, m.flow * 0.15), 0, " L/h"), cmp("Pressure", m.press, p.press, 0.3, 2, " bar")];
-    if (dev === "jugA") return [jug("Jug A", fd.jugs[0]), [FIELD[1], ck[1]]];
-    if (dev === "jugB") return [jug("Jug B", fd.jugs[1])];
-    if (dev === "jugC") return [jug("Acid jug", fd.jugs[2])];
-    if (dev.startsWith("bed")) { const z = +dev.slice(3); return [[`Drip line: ${fd.drip[z]} L/h`, true], ...(z ? [[FIELD[1 + z], ck[1 + z]]] : [])]; }
+    const cmp = (lab, a, b, tol, d, u = "") => [t("{label}: meter {a}{unit} · PLC {b}{unit}", {label: lab, a: fxd(a, d), b: fxd(b, d), unit: u}), Math.abs(a - b) <= tol];
+    const jug = (n, v) => [t("{jug}: {pct} % full", {jug: n, pct: fxd(v * 100, 0)}), v > 0.05];
+    if (dev === "tank") return [cmp(t("Level"), m.level, p.level, 5, 0, " %"), cmp("EC", m.ec, p.ec, 0.25, 2), cmp("pH", m.ph, p.ph, 0.25, 2), [FIELD[9], ck[9]]];
+    if (dev === "pump") return [[FIELD[0], ck[0]], cmp(t("Flow"), m.flow, p.flow, Math.max(200, m.flow * 0.15), 0, " L/h"), cmp(t("Pressure"), m.press, p.press, 0.3, 2, " bar")];
+    if (dev === "jugA") return [jug(t("Jug A"), fd.jugs[0]), [FIELD[1], ck[1]]];
+    if (dev === "jugB") return [jug(t("Jug B"), fd.jugs[1])];
+    if (dev === "jugC") return [jug(t("Acid jug"), fd.jugs[2])];
+    if (dev.startsWith("bed")) { const z = +dev.slice(3); return [[t("Drip line: {v} L/h", {v: fd.drip[z]}), true], ...(z ? [[FIELD[1 + z], ck[1 + z]]] : [])]; }
     if (dev === "pipe") return [[FIELD[5], ck[5]]];
     if (dev === "strainer") return [[FIELD[11], ck[11]]];
     if (dev === "valve") return [[FIELD[12], ck[12]]];
-    if (dev === "thermo") return [cmp("Air", m.t_in, p.t_in, 1.5, 1, " °C"), ["Sensor cable intact", !fd.wires.includes("temp")]];
-    if (dev === "sensors") return [[FIELD[10], ck[10]], ["Wind sensor cable intact", !fd.wires.includes("wind")]];
+    if (dev === "thermo") return [cmp(t("Air"), m.t_in, p.t_in, 1.5, 1, " °C"), [t("Sensor cable intact"), !fd.wires.includes("temp")]];
+    if (dev === "sensors") return [[FIELD[10], ck[10]], [t("Wind sensor cable intact"), !fd.wires.includes("wind")]];
     if (dev === "vent") return [[FIELD[6], ck[6]]];
-    if (dev === "fans") return [["Every fan runs when it is called", !fd.fan_trip.some(Boolean)]];
-    return [["Pad wall wet while cooling", !fd.pad_dry]];
+    if (dev === "fans") return [[t("Every fan runs when it is called"), !fd.fan_trip.some(Boolean)]];
+    return [[t("Pad wall wet while cooling"), !fd.pad_dry]];
   }
   function inspect(i, dev, x, y) {
     const rows = readings(i, dev), tr = S.farm.trouble;
@@ -427,9 +431,9 @@
   function devVerb(i, dev, normal, x, y) {
     const f = S.farm, rep = f.repairs.find(r => r.house === i && FAULT_AT[r.fault] === dev);
     if (rep) return rep.missing.length
-      ? {verb: `Needs ${rep.missing.map(nameOf).join(", ")}`, run: panel(dev, i)}
-      : {verb: `Repair: ${FT[rep.fault].title}`, tool: "wrench", pose: "use", ms: 600, spark: true, run: () => Games.play(rep.fault, i)};
-    if (f.trouble && f.trouble.house === i) return {verb: `Inspect ${DEV[dev][0]}`, tool: "meter", pose: "use", ms: 800,
+      ? {verb: t("Needs {items}", {items: rep.missing.map(nameOf).join(", ")}), run: panel(dev, i)}
+      : {verb: t("Repair: {fault}", {fault: FT[rep.fault].title}), tool: "wrench", pose: "use", ms: 600, spark: true, run: () => Games.play(rep.fault, i)};
+    if (f.trouble && f.trouble.house === i) return {verb: t("Inspect {device}", {device: DEV[dev][0]}), tool: "meter", pose: "use", ms: 800,
       run: () => window.Diagnose ? Diagnose.open(i, ASM_OF[dev]) : inspect(i, dev, x, y)};
     return normal;
   }
@@ -444,34 +448,34 @@
     S.houses.forEach((hs, i) => {
       if (animOf("house", i)) return;
       const [ox, oy] = ghXY(i), fd = hs.field, R4 = (x, y, w, h) => [ox + x, oy + y, w, h];
-      const dev = (k, r, normal) => { const c = [r[0] + r[2] / 2, r[1]]; add(`${k}:${i}`, r, devVerb(i, k, normal || {verb: `Check ${DEV[k][0]}`, pose: "use", tool: "meter", ms: 500, run: check(i, k, ...c)}, ...c)); };
+      const dev = (k, r, normal) => { const c = [r[0] + r[2] / 2, r[1]]; add(`${k}:${i}`, r, devVerb(i, k, normal || {verb: t("Check {device}", {device: DEV[k][0]}), pose: "use", tool: "meter", ms: 500, run: check(i, k, ...c)}, ...c)); };
       for (let z = 0; z < 4; z++) {
         const zo = hs.zones[z], r = R4(BED_X0, BED_Y[z], BED_X1 - BED_X0, 18), short = armed && shortName(armed.crop);
         let v;
-        if (zo.locked) v = {verb: "Build this bed", run: () => openPop("bed", i, z)};
-        else if (zo.stage === "ripe") v = {verb: "Harvest", tool: "sickle", pose: "use", ms: 600, run: () => send({cmd: "harvest", house: i, zone: z})};
-        else if (zo.pest) v = f.parts.neem ? {verb: "Spray neem oil", tool: "spray", pose: "use", ms: 700, run: () => send({cmd: "spray", house: i, zone: z})}
-                                           : {verb: "Pests! Needs neem oil", run: () => openPop("bed", i, z)};
-        else if (zo.stage === "dead") v = {verb: "Clear the dead crop", tool: "sickle", pose: "use", ms: 600, run: () => send({cmd: "harvest", house: i, zone: z})};
-        else if (!zo.crop) v = armed ? {verb: `Plant ${short}`, tool: "seeds", pose: "crouch", ms: 600, run: () => plantArmed(i, z)}
-                                     : {verb: "Pick a seed first", run: () => { toast("Pick a seed in the bar below, then plant it"); openPop("bed", i, z); }};
-        else if (zo.deficit > 30) v = {verb: "Water by hand", tool: "can", pose: "use", ms: 900, pour: true, run: () => send({cmd: "water", house: i, zone: z})};
-        else v = {verb: `Check the ${shortName(zo.crop).toLowerCase()}`, run: () => openPop("bed", i, z)};
+        if (zo.locked) v = {verb: t("Build this bed"), run: () => openPop("bed", i, z)};
+        else if (zo.stage === "ripe") v = {verb: t("Harvest"), tool: "sickle", pose: "use", ms: 600, run: () => send({cmd: "harvest", house: i, zone: z})};
+        else if (zo.pest) v = f.parts.neem ? {verb: t("Spray neem oil"), tool: "spray", pose: "use", ms: 700, run: () => send({cmd: "spray", house: i, zone: z})}
+                                           : {verb: t("Pests! Needs neem oil"), run: () => openPop("bed", i, z)};
+        else if (zo.stage === "dead") v = {verb: t("Clear the dead crop"), tool: "sickle", pose: "use", ms: 600, run: () => send({cmd: "harvest", house: i, zone: z})};
+        else if (!zo.crop) v = armed ? {verb: t("Plant {crop}", {crop: short}), tool: "seeds", pose: "crouch", ms: 600, run: () => plantArmed(i, z)}
+                                     : {verb: t("Pick a seed first"), run: () => { toast(t("Pick a seed in the bar below, then plant it")); openPop("bed", i, z); }};
+        else if (zo.deficit > 30) v = {verb: t("Water by hand"), tool: "can", pose: "use", ms: 900, pour: true, run: () => send({cmd: "water", house: i, zone: z})};
+        else v = {verb: t("Check the {crop}", {crop: shortName(zo.crop).toLowerCase()}), run: () => openPop("bed", i, z)};
         add(`bed:${i}:${z}`, r, z && !zo.locked ? devVerb(i, "bed" + z, v, r[0] + 100, r[1]) : v);
       }
-      dev("tank", R4(6, 58, 26, 44), {verb: "Read the sight glass", pose: "use", ms: 400, run: check(i, "tank", ox + 19, oy + 56)});
+      dev("tank", R4(6, 58, 26, 44), {verb: t("Read the sight glass"), pose: "use", ms: 400, run: check(i, "tank", ox + 19, oy + 56)});
       ["jugA", "jugB", "jugC"].forEach((k, j) => {
-        const lvl = fd.jugs[j], name = ["jug A", "jug B", "the acid jug"][j], need = j === 2 ? "acid" : "fertilizer";
+        const lvl = fd.jugs[j], name = JUGS[j], need = j === 2 ? "acid" : "fertilizer";
         dev(k, R4(6 + j * 10, 120, 8, 12), lvl < 0.9
-          ? (f.parts[need] ? {verb: `Refill ${name}`, tool: "sack", pose: "lift", ms: 900, run: () => send({cmd: "refill", house: i, tank: ["a", "b", "acid"][j]})}
-                           : {verb: `Refill ${name}: needs ${nameOf(need)}`, run: () => { mtab = "tools"; openPop("market"); }})
+          ? (f.parts[need] ? {verb: t("Refill {jug}", {jug: name}), tool: "sack", pose: "lift", ms: 900, run: () => send({cmd: "refill", house: i, tank: ["a", "b", "acid"][j]})}
+                           : {verb: t("Refill {jug}: needs {item}", {jug: name, item: nameOf(need)}), run: () => { mtab = "tools"; openPop("market"); }})
           : undefined);
       });
       dev("pump", R4(34, 102, 12, 12));
       dev("valve", R4(38, 64, 5, 30));
       dev("strainer", R4(62, 58, 8, 10));
       if (fd.burst || f.repairs.some(r => r.house === i && r.fault === "burst_pipe")) dev("pipe", R4(46, 104, 22, 10));
-      add(`cab:${i}`, R4(40, 120, 18, 26), {verb: "Open the PLC cabinet", pose: "use", ms: 400, run: () => openPop("cabinet", i)});
+      add(`cab:${i}`, R4(40, 120, 18, 26), {verb: t("Open the PLC cabinet"), pose: "use", ms: 400, run: () => openPop("cabinet", i)});
       dev("thermo", R4(186, 54, 8, 4));
       dev("sensors", R4(50, 20, 12, 14));
       dev("vent", R4(294, 36, 14, 10));
@@ -481,70 +485,70 @@
       const pid = HOUSE_PLOTS[i];
       if (!f.land.includes(pid) || animOf("house", i)) continue;
       const [ox, oy] = ghXY(i);
-      add(`lot:${i}`, [ox + 150, oy + 90, 80, 40], {verb: "Look at this lot", run: () => openPop("lot", i)});
+      add(`lot:${i}`, [ox + 150, oy + 90, 80, 40], {verb: t("Look at this lot"), run: () => openPop("lot", i)});
     }
     // the homestead
     const [hx, hy] = plotXY("home"), m = S.clock_min, late = m >= 18 * 60 || m < 5 * 60, H = (x, y, w, h) => [hx + x, hy + y, w, h];
-    add("door", H(196, doorY(f.level) - 2, 16, 6), {verb: late ? "Go inside (time for bed)" : "Go inside", run: () => travel("in:home")});
-    add("market", H(10, 88, 64, 58), {verb: "Market stall", run: () => openPop("market")});
+    add("door", H(196, doorY(f.level) - 2, 16, 6), {verb: late ? t("Go inside (time for bed)") : t("Go inside"), run: () => travel("in:home")});
+    add("market", H(10, 88, 64, 58), {verb: t("Market stall"), run: () => openPop("market")});
     if (f.shroom && (f.shroom.built || f.level >= META.shroom_build.level))
-      add("shroom", H(10, 6, 64, 46), {verb: f.shroom.built ? (f.shroom.ready ? "Pick the mushrooms" : "Mushroom house") : "Build a mushroom house", pose: "use", ms: 300, run: () => openPop("shroom")});
-    add("well", H(268, 86, 18, 14), {verb: "Drink from the well", pose: "crouch", ms: 700, run: () => { sfx2.splash(); card(hx + 277, hy + 84, "THE WELL", [["Cool, clean water. Ahh!", true]]); }});
-    if (f.today.merchant) add("merchant", H(124, 112, 46, 30), {verb: "Talk to the merchant", run: () => openPop("merchant")});
+      add("shroom", H(10, 6, 64, 46), {verb: f.shroom.built ? (f.shroom.ready ? t("Pick the mushrooms") : t("Mushroom house")) : t("Build a mushroom house"), pose: "use", ms: 300, run: () => openPop("shroom")});
+    add("well", H(268, 86, 18, 14), {verb: t("Drink from the well"), pose: "crouch", ms: 700, run: () => { sfx2.splash(); card(hx + 277, hy + 84, t("THE WELL"), [[t("Cool, clean water. Ahh!"), true]]); }});
+    if (f.today.merchant) add("merchant", H(124, 112, 46, 30), {verb: t("Talk to the merchant"), run: () => openPop("merchant")});
     if (f.order) {
       const o = f.order, can = o.product && f.produce[o.product] > 0;
-      add("order", H(84, 120, 34, 26), can ? {verb: `Deliver ${PRODUCT[o.product][0].toLowerCase()}`, tool: "basket", pose: "lift", ms: 700, run: () => send({cmd: "deliver"})}
-                                         : {verb: "Read the buyer's order", run: () => openPop("order")});
+      add("order", H(84, 120, 34, 26), can ? {verb: t("Deliver {product}", {product: PRODUCT[o.product][0].toLowerCase()}), tool: "basket", pose: "lift", ms: 700, run: () => send({cmd: "deliver"})}
+                                         : {verb: t("Read the buyer's order"), run: () => openPop("order")});
     }
-    if (f.style.decor.includes("decor:dog")) add("dog", H(214, 86, 16, 12), {verb: "Pat the dog", pose: "crouch", ms: 700, run: () => { heart(hx + 222, hy + 84); sfx2.bark(); }});
+    if (f.style.decor.includes("decor:dog")) add("dog", H(214, 86, 16, 12), {verb: t("Pat the dog"), pose: "crouch", ms: 700, run: () => { heart(hx + 222, hy + 84); sfx2.bark(); }});
     // pens, the pond and the grove
     for (const [pid, [pl, x0, y0, w, h]] of Object.entries(PEN_RECT)) {
       if (!f.land.includes(pl)) continue;
       const [ox, oy] = plotXY(pl), pen = f.ranch[pid], X = ox + x0, Y = oy + y0, title = META.pens[pid].title, An = META.animals[META.pens[pid].animal];
       const A = (act, extra = {}) => () => send({cmd: "animals", action: act, pen: pid, ...extra});
-      const look = {verb: `Check the ${title.toLowerCase()}`, run: () => openPop("pen", 0, pid)};
-      if (!pen) { add(`pen:${pid}`, [X + w / 2 - 32, Y + h / 2 - 12, 64, 24], {verb: `Build the ${title.toLowerCase()}`, run: () => openPop("pen", 0, pid)}); continue; }
+      const look = {verb: t("Check the {pen}", {pen: title.toLowerCase()}), run: () => openPop("pen", 0, pid)};
+      if (!pen) { add(`pen:${pid}`, [X + w / 2 - 32, Y + h / 2 - 12, 64, 24], {verb: t("Build the {pen}", {pen: title.toLowerCase()}), run: () => openPop("pen", 0, pid)}); continue; }
       const feed = META.parts.find(p => p.id === An.feed);
       const feedVerb = (label, tool = "bucket") => pen.feed < 85 && pen.n
-        ? (f.parts[An.feed] ? {verb: label, tool, pose: "use", ms: 800, run: A("feed")} : {verb: `${label}: needs ${feed ? feed.title : "feed"}`, run: () => { mtab = "ranch"; openPop("market"); }})
+        ? (f.parts[An.feed] ? {verb: label, tool, pose: "use", ms: 800, run: A("feed")} : {verb: t("{action}: needs {item}", {action: label, item: feed ? feed.title : t("feed")}), run: () => { mtab = "ranch"; openPop("market"); }})
         : null;
       if (pid === "pond") {
-        add(`feed:${pid}`, [X + w - 34, Y + 6, 10, 16], feedVerb("Feed the catfish") || look);
-        add(`water:${pid}`, [X + 12, Y + 18, w - 24, h - 34], pen.ready ? {verb: "Net the catfish", tool: "basket", pose: "lift", ms: 900, run: A("collect")}
-          : pen.clean < 70 && pen.n ? {verb: "Clean the pond", tool: "broom", pose: "use", ms: 900, run: A("clean")} : look);
+        add(`feed:${pid}`, [X + w - 34, Y + 6, 10, 16], feedVerb(t("Feed the catfish")) || look);
+        add(`water:${pid}`, [X + 12, Y + 18, w - 24, h - 34], pen.ready ? {verb: t("Net the catfish"), tool: "basket", pose: "lift", ms: 900, run: A("collect")}
+          : pen.clean < 70 && pen.n ? {verb: t("Clean the pond"), tool: "broom", pose: "use", ms: 900, run: A("clean")} : look);
         continue;
       }
       if (pid === "orchard") {
         for (let k = 0; k < 6; k++) {
           const tx = X + 40 + (k % 3) * 110, ty = Y + 50 + Math.floor(k / 3) * 90;
-          add(`tree:${k}`, [tx - 10, ty - 10, 20, 20], k >= pen.n ? {verb: "Plant a mango tree", run: () => openPop("pen", 0, pid)}
-            : pen.ready ? {verb: "Pick mangoes", tool: "basket", pose: "lift", ms: 800, run: A("collect")}
-            : feedVerb("Fertilise the trees", "sack") || (pen.clean < 70 ? {verb: "Pull the weeds", pose: "crouch", ms: 800, run: A("clean")} : look));
+          add(`tree:${k}`, [tx - 10, ty - 10, 20, 20], k >= pen.n ? {verb: t("Plant a mango tree"), run: () => openPop("pen", 0, pid)}
+            : pen.ready ? {verb: t("Pick mangoes"), tool: "basket", pose: "lift", ms: 800, run: A("collect")}
+            : feedVerb(t("Fertilise the trees"), "sack") || (pen.clean < 70 ? {verb: t("Pull the weeds"), pose: "crouch", ms: 800, run: A("clean")} : look));
         }
         continue;
       }
-      add(`feed:${pid}`, [X + w - 44, Y + 14, 34, 8], feedVerb("Fill the feeder") || look);
+      add(`feed:${pid}`, [X + w - 44, Y + 14, 34, 8], feedVerb(t("Fill the feeder")) || look);
       const spot = {coop: [10, 58, 24, 12], barn: [110, 14, 70, 14], pasture: [64, 18, 74, 12], pigs: [10, 54, 66, 10]}[pid];
-      if (pen.ready) add(`get:${pid}`, [X + spot[0], Y + spot[1], spot[2], spot[3]], {verb: `Collect ${PRODUCT[An.product][0].toLowerCase()}`, tool: "basket", pose: "lift", ms: 700, run: A("collect")});
+      if (pen.ready) add(`get:${pid}`, [X + spot[0], Y + spot[1], spot[2], spot[3]], {verb: t("Collect {product}", {product: PRODUCT[An.product][0].toLowerCase()}), tool: "basket", pose: "lift", ms: 700, run: A("collect")});
       const door = {coop: [26, 42, 12, 10], pigs: [25, 40, 12, 8], barn: [46, 56, 24, 12], pasture: [28, 36, 14, 8]}[pid];
-      add(`shed:${pid}`, [X + door[0], Y + door[1], door[2], door[3]], pen.sick && f.parts.vet_kit ? {verb: "Treat the sick ones", tool: "spray", pose: "use", ms: 900, run: A("treat")}
-        : pen.clean < 70 ? {verb: "Muck out", tool: "broom", pose: "use", ms: 900, run: A("clean")} : look);
+      add(`shed:${pid}`, [X + door[0], Y + door[1], door[2], door[3]], pen.sick && f.parts.vet_kit ? {verb: t("Treat the sick ones"), tool: "spray", pose: "use", ms: 900, run: A("treat")}
+        : pen.clean < 70 ? {verb: t("Muck out"), tool: "broom", pose: "use", ms: 900, run: A("clean")} : look);
       const kind = {coop: "hen", pigs: "pig", barn: "cow", pasture: "sheep"}[pid];
       for (const a of AG[pid] || []) {
         const ax = ox + a.x, ay = oy + a.y;
-        add(`pet:${pid}:${a.i}`, [ax - 7, ay - 10, 14, 10], a.act === "sleep" ? {verb: `Let the ${kind} sleep`, run: () => {}}
-          : !pen.petted ? {verb: `Pet the ${kind}`, pose: "crouch", ms: 800, run: () => { send({cmd: "animals", action: "pet", pen: pid}); heart(ax, ay - 14); }}
-          : {verb: `Say hello to the ${kind}`, pose: "crouch", ms: 600, run: () => { heart(ax, ay - 14); call(kind, pid); }});
+        add(`pet:${pid}:${a.i}`, [ax - 7, ay - 10, 14, 10], a.act === "sleep" ? {verb: PET[kind][0], run: () => {}}
+          : !pen.petted ? {verb: PET[kind][1], pose: "crouch", ms: 800, run: () => { send({cmd: "animals", action: "pet", pen: pid}); heart(ax, ay - 14); }}
+          : {verb: PET[kind][2], pose: "crouch", ms: 600, run: () => { heart(ax, ay - 14); call(kind, pid); }});
       }
     }
     for (const [pid, Pl] of Object.entries(META.plots)) {                   // land for sale: its sign
       if (f.land.includes(pid) || !f.shop.find(it => it.id === `land:${pid}`)) continue;
       const [ox, oy] = plotXY(pid);
-      add(`land:${pid}`, [ox + PW / 2 - 40, oy + PH / 2 - 16, 80, 26], {verb: `Land for sale: ${num(Pl.cost)}`, run: () => openPop("land", 0, pid)});
+      add(`land:${pid}`, [ox + PW / 2 - 40, oy + PH / 2 - 16, 80, 26], {verb: t("Land for sale: {cost}", {cost: num(Pl.cost)}), run: () => openPop("land", 0, pid)});
     }
-    if (NPC.who) add("npc", [NPC.x - 7, NPC.y - 26, 14, 28], {verb: `Talk to ${npcName(NPC.who)}`, run: () => talkTo(NPC.who)});
-    add("sign:village", [4, MAIN_Y - 14, 12, 28], {verb: "Walk to the village", run: () => travel("village")});
-    add("sign:city", [WORLD_W - 16, MAIN_Y - 14, 12, 28], {verb: hasCar() ? "Drive to Gawalo" : "Read the signpost", run: () => hasCar() ? openPop("city") : toast(CITY_SAY)});
+    if (NPC.who) add("npc", [NPC.x - 7, NPC.y - 26, 14, 28], {verb: t("Talk to {name}", {name: npcName(NPC.who)}), run: () => talkTo(NPC.who)});
+    add("sign:village", [4, MAIN_Y - 14, 12, 28], {verb: t("Walk to the village"), run: () => travel("village")});
+    add("sign:city", [WORLD_W - 16, MAIN_Y - 14, 12, 28], {verb: hasCar() ? t("Drive to Gawalo") : t("Read the signpost"), run: () => hasCar() ? openPop("city") : toast(CITY_SAY)});
     thingCache = out; thingT = now();
     return out;
   }
@@ -588,7 +592,7 @@
   }
   function walkTo(x, y, goal = null) {
     const path = findPath(x, y);
-    if (!path) { toast("I can't get there"); return false; }
+    if (!path) { toast(t("I can't get there")); return false; }
     P.path = path; P.goal = goal; P.free = false; P.stuck = 0;
     P.pathRun = Math.hypot(x - P.x, y - P.y) > 120;
     return true;
@@ -662,8 +666,8 @@
     P.free = false;
     if (!store.get("gh1-walk-tip")) {
       store.set("gh1-walk-tip", "1");
-      guide(touch ? "That's me on the farm! Walk with the stick at the bottom left, or tap where you want me to go. Tap a thing to walk over and use it, or press the big button when I'm next to it."
-                  : "That's me on the farm! Walk with WASD or the arrow keys (hold Shift to run), or click where you want me to go. Press E or Space to use what's in front of me. Clicking a thing walks me over and uses it.", "wave_hat");
+      guide(touch ? t("That's me on the farm! Walk with the stick at the bottom left, or tap where you want me to go. Tap a thing to walk over and use it, or press the big button when I'm next to it.")
+                  : t("That's me on the farm! Walk with WASD or the arrow keys (hold Shift to run), or click where you want me to go. Press E or Space to use what's in front of me. Clicking a thing walks me over and uses it."), "wave_hat");
     }
   }
   function sleep(at) {                  // in your own bed you wake up in the house; anywhere else, at the front door
@@ -672,7 +676,7 @@
   }
   // ------------------------------------------------------------------ going out: the main road in front of the house, west to the village and east to the city
   const EXIT = [14, MAIN_Y], CITY = [WORLD_W - 14, MAIN_Y];
-  const CITY_SAY = "Gawalo, 34 km. The city's a long way on foot: the bus from Molaö goes there, and the buyers' trucks come from there.";
+  const CITY_SAY = t("Gawalo, 34 km. The city's a long way on foot: the bus from Molaö goes there, and the buyers' trucks come from there.");
   function travel(to, at) {
     if (P.trip || !S) return;
     const door = to.startsWith("in:") || indoor();   // through a door: just the iris, no painted splash
@@ -691,7 +695,7 @@
       P.free = false; cam.x = cam.tx = clampX(P.x - VW / 2); cam.y = cam.ty = clampY(P.y - VH / 2);
       if (to === "village" && !store.get("gh1-village-tip")) {
         store.set("gh1-village-tip", "1");
-        guide("The village! Molaö is just west of here, with the market and the bus terminal. Talewu harbour is far west, the paddies are up north. Everyone has a spot they like: walk up and say hello. The road east takes me home.", "wave_hat");
+        guide(t("The village! Molaö is just west of here, with the market and the bus terminal. Talewu harbour is far west, the paddies are up north. Everyone has a spot they like: walk up and say hello. The road east takes me home."), "wave_hat");
       }
     }, 450);
   }
@@ -926,44 +930,44 @@
     while (b > a + 1 && !ST[b - 1].trim()) b--;
     return {from: a, lines: ST.slice(a, b)};
   }
-  const STEP_WHY = {0: "Waiting. A cycle starts when enough sunlight has fallen since the last one (rad_sum ≥ SP_RAD_SUM), or the longest gap runs out.",
-                    10: "Pump P-201 circulates through return valve XV-301 while the dosing pumps bring EC and pH into their bands.",
-                    20: "A bed's valve is open and flow meter FT-201 counts the shot into it, bed after bed.",
-                    25: "EC or pH drifted out of band, so the water goes back round the tank. The shot so far is kept.",
-                    40: "Dosing stops, the bed valve closes at 2 s and the pump stops at 5 s.",
-                    80: "Paused by STOP. START carries on, Abort drops the cycle.",
-                    99: "A trip stopped irrigation. Fix the cause, then RESET."};
-  const MAN = [["XV201", "Refill XV-201", "refill"], ["P201", "Pump P-201", "pump"], ["XV301", "Return XV-301", "return"],
-               ["XV401", "Bed 1 XV-401", "zone"], ["XV402", "Bed 2 XV-402", "zone"], ["XV403", "Bed 3 XV-403", "zone"], ["XV404", "Bed 4 XV-404", "zone"]];
+  const STEP_WHY = {0: t("Waiting. A cycle starts when enough sunlight has fallen since the last one (rad_sum ≥ SP_RAD_SUM), or the longest gap runs out."),
+                    10: t("Pump P-201 circulates through return valve XV-301 while the dosing pumps bring EC and pH into their bands."),
+                    20: t("A bed's valve is open and flow meter FT-201 counts the shot into it, bed after bed."),
+                    25: t("EC or pH drifted out of band, so the water goes back round the tank. The shot so far is kept."),
+                    40: t("Dosing stops, the bed valve closes at 2 s and the pump stops at 5 s."),
+                    80: t("Paused by STOP. START carries on, Abort drops the cycle."),
+                    99: t("A trip stopped irrigation. Fix the cause, then RESET.")};
+  const MAN = [["XV201", t("Refill XV-201"), "refill"], ["P201", t("Pump P-201"), "pump"], ["XV301", t("Return XV-301"), "return"],
+               ["XV401", t("Bed 1 XV-401"), "zone"], ["XV402", t("Bed 2 XV-402"), "zone"], ["XV403", t("Bed 3 XV-403"), "zone"], ["XV404", t("Bed 4 XV-404"), "zone"]];
   const manOn = {};
   POPS.cabinet = h => {
     const hs = S.houses[h], p = hs.plc, man = p.manual, step = p.step, idle = step === 0 || step === 99, ilk = p.interlocks || {};
     if (!man) manOn[h] = new Set();
     const on = manOn[h] || (manOn[h] = new Set()), br = stBranch(step);
     const led = ([k, v]) => `<span class="led ${v ? "on" : ""}">${esc(k)}</span>`;
-    let html = `<div class="kv">${kv("Irrigation", "st")}${kv("Mode", "mode")}${kv("Bed", "zone")}${kv("Climate", "clim")}</div>
+    let html = `<div class="kv">${kv(t("Irrigation"), "st")}${kv(t("Mode"), "mode")}${kv(t("Bed"), "zone")}${kv(t("Climate"), "clim")}</div>
       <div class="note" style="margin-top:6px" data-k="why"></div>
-      <h3>PUSHBUTTONS</h3><div class="row">
+      <h3>${esc(t("PUSHBUTTONS"))}</h3><div class="row">
         <button class="btn go sm" data-act="cab" data-v="hmi:start" data-h="${h}">START</button><button class="btn bad sm" data-act="cab" data-v="hmi:stop" data-h="${h}">STOP</button>
-        <button class="btn warn sm" data-act="cab" data-v="hmi:reset" data-h="${h}">RESET</button><button class="btn sm" data-act="cab" data-v="hmi:abort" data-h="${h}">Abort</button>
-        <button class="btn sm" data-act="cab" data-v="hmi:irrigate_now" data-h="${h}">Irrigate now</button></div>
-      <h3>IRRIGATION MODE</h3><div class="row">
+        <button class="btn warn sm" data-act="cab" data-v="hmi:reset" data-h="${h}">RESET</button><button class="btn sm" data-act="cab" data-v="hmi:abort" data-h="${h}">${esc(t("Abort"))}</button>
+        <button class="btn sm" data-act="cab" data-v="hmi:irrigate_now" data-h="${h}">${esc(t("Irrigate now"))}</button></div>
+      <h3>${esc(t("IRRIGATION MODE"))}</h3><div class="row">
         <button class="btn sm ${man ? "" : "on"}" data-act="cab" data-v="hmi:irr_auto" data-h="${h}">AUTO</button>
         <button class="btn sm ${man ? "on" : ""}" data-act="cab" data-v="hmi:irr_manual" data-h="${h}" ${man || idle ? "" : "disabled"}>MAN</button></div>`;
-    if (man) html += `<div class="note">You drive the outputs now. The PLC still checks every interlock before it lets one run.</div>
-      <div class="sheet-grid" style="margin-top:6px">${MAN.map(([k, l, grp]) => `<button class="btn sm ${on.has(k) ? "on" : ""}" data-act="cab" data-v="man:${k}" data-h="${h}">${l}</button>`).join("")}</div>
-      ${["refill", "pump", "return", "zone"].filter(g => (ilk[g] || []).length).map(g => `<div class="small" style="color:#ff9f93">Blocked (${g}): ${esc(ilk[g].join(", "))}</div>`).join("")}`;
-    else html += `<div class="note">${idle ? "MAN hands the pump and valves to you. Try it: open the return valve, then start the pump."
-                                          : "The PLC only hands over when irrigation is IDLE or in FAULT. Press STOP, then Abort, then MAN."}</div>`;
-    html += `<h3>INPUTS</h3><div class="io">${Object.entries(p.inputs || {}).map(led).join("")}</div>
-      <h3>OUTPUTS</h3><div class="io">${Object.entries(p.outputs || {}).map(led).join("")}</div>
-      <h3>LIVE LOGIC · greenhouse.st</h3>
-      <div class="stsrc">${br ? br.lines.map((l, j) => `<div class="${j ? "" : "hl"}"><i>${br.from + j + 1}</i>${esc(l)}</div>`).join("") : '<div class="small">Loading the program…</div>'}</div>
-      <div class="note">This is the code the PLC is running right now, step ${step} of the irrigation sequence.</div>
-      <div class="row"><button class="btn sm" data-act="cab" data-v="plc" data-h="${h}">Alarms, diagnosis and practice</button></div>`;
-    return {title: `${META.house_names[h]} · PLC CABINET`, html,
+    if (man) html += `<div class="note">${esc(t("You drive the outputs now. The PLC still checks every interlock before it lets one run."))}</div>
+      <div class="sheet-grid" style="margin-top:6px">${MAN.map(([k, l, grp]) => `<button class="btn sm ${on.has(k) ? "on" : ""}" data-act="cab" data-v="man:${k}" data-h="${h}">${esc(l)}</button>`).join("")}</div>
+      ${["refill", "pump", "return", "zone"].filter(g => (ilk[g] || []).length).map(g => `<div class="small" style="color:#ff9f93">${esc(t("Blocked ({group}): {list}", {group: g, list: ilk[g].join(", ")}))}</div>`).join("")}`;
+    else html += `<div class="note">${esc(idle ? t("MAN hands the pump and valves to you. Try it: open the return valve, then start the pump.")
+                                          : t("The PLC only hands over when irrigation is IDLE or in FAULT. Press STOP, then Abort, then MAN."))}</div>`;
+    html += `<h3>${esc(t("INPUTS"))}</h3><div class="io">${Object.entries(p.inputs || {}).map(led).join("")}</div>
+      <h3>${esc(t("OUTPUTS"))}</h3><div class="io">${Object.entries(p.outputs || {}).map(led).join("")}</div>
+      <h3>${esc(t("LIVE LOGIC · greenhouse.st"))}</h3>
+      <div class="stsrc">${br ? br.lines.map((l, j) => `<div class="${j ? "" : "hl"}"><i>${br.from + j + 1}</i>${esc(l)}</div>`).join("") : `<div class="small">${esc(t("Loading the program…"))}</div>`}</div>
+      <div class="note">${esc(t("This is the code the PLC is running right now, step {step} of the irrigation sequence.", {step}))}</div>
+      <div class="row"><button class="btn sm" data-act="cab" data-v="plc" data-h="${h}">${esc(t("Alarms, diagnosis and practice"))}</button></div>`;
+    return {title: t("{house} · PLC CABINET", {house: META.house_names[h]}), html,
       key: JSON.stringify([man, idle, step, [...on], p.inputs, p.outputs, ilk, !!ST]),
-      vals: {st: p.step_name + (p.enabled ? "" : " (off)"), mode: man ? "MAN" : "AUTO", zone: p.zone || "–", clim: p.clim, why: STEP_WHY[step] || ""}};
+      vals: {st: p.enabled ? p.step_name : t("{step} (off)", {step: p.step_name}), mode: man ? "MAN" : "AUTO", zone: p.zone || "–", clim: p.clim, why: STEP_WHY[step] || ""}};
   };
   $("pop").addEventListener("click", e => {
     const b = e.target.closest('[data-act="cab"]');
@@ -994,10 +998,10 @@
     state: () => { thingCache = null; },
     reply(c, r) {
       if (!r.ok) return;
-      if (c.cmd === "water") { toast("Watered by hand"); floaters.push({text: "💧", x: P.x - 4, y: P.y - 30, t0: now()}); }
-      else if (c.cmd === "refill") { toast(`Refilled ${{a: "jug A", b: "jug B", acid: "the acid jug"}[c.tank]}`); sfx.collect(); }
-      else if (c.cmd === "animals" && c.action === "pet") toast("They loved that (health +10)");
-      else if (c.cmd === "repair" && r.xp) toast(c.clean ? `Clean fix! +${r.xp} xp` : `Repaired · +${r.xp} xp`);
+      if (c.cmd === "water") { toast(t("Watered by hand")); floaters.push({text: "💧", x: P.x - 4, y: P.y - 30, t0: now()}); }
+      else if (c.cmd === "refill") { toast(t("Refilled {jug}", {jug: {a: JUGS[0], b: JUGS[1], acid: JUGS[2]}[c.tank]})); sfx.collect(); }
+      else if (c.cmd === "animals" && c.action === "pet") toast(t("They loved that (health +10)"));
+      else if (c.cmd === "repair" && r.xp) toast(c.clean ? t("Clean fix! +{xp} xp", {xp: num(r.xp)}) : t("Repaired · +{xp} xp", {xp: num(r.xp)}));
       else if (c.cmd === "neighbour" && c.action === "activity") { heart(P.x, P.y - 34); P.act = {pose: "use", tool: "", until: now() + 900, t0: now()}; say2(c.who, ((META.talk && META.talk.pools[c.who]) || {}).act || NB_TALK[c.who].act, "laugh"); }
       else if (c.cmd === "neighbour" && c.action === "gift") say2(c.who, r.declined ? r.line : Talk.gift(c.who, r.liked, r.disliked), r.declined ? "thinking" : r.liked ? "starstruck" : r.disliked ? "confused" : "happy");   // declined: kept, and today's present still free
       else if (c.cmd === "neighbour" && c.action === "ride") { const s = Village.STOPS[c.stop]; if (s) { sfx2.yawn(); travel("village", s.at); } }
@@ -1005,8 +1009,8 @@
     notes(h) {                           // the diagnosis panel lists what the meter found on site
       const tr = S.farm.trouble, n = notes[h];
       if (!tr || !n || n.key !== JSON.stringify([tr.kind, tr.item, tr.title]) || !n.list.length)
-        return `<div class="note" style="margin-top:6px">Walk round with the multimeter: use the tank, jugs, pump, valves, beds and sensors (E or tap) to compare what's really there with what the PLC reads.</div>`;
-      return `<div class="result small"><b>FIELD NOTES</b>${n.list.map(x => `<div><b>${esc(DEV[x.dev][0])}</b>: ${x.rows.map(([s, ok]) => `${ok ? "✔" : "<b style='color:var(--red)'>✘</b>"} ${esc(s)}`).join(" · ")}</div>`).join("")}</div>`;
+        return `<div class="note" style="margin-top:6px">${esc(t("Walk round with the multimeter: use the tank, jugs, pump, valves, beds and sensors (E or tap) to compare what's really there with what the PLC reads."))}</div>`;
+      return `<div class="result small"><b>${esc(t("FIELD NOTES"))}</b>${n.list.map(x => `<div><b>${esc(DEV[x.dev][0])}</b>: ${x.rows.map(([s, ok]) => `${ok ? "✔" : "<b style='color:var(--red)'>✘</b>"} ${esc(s)}`).join(" · ")}</div>`).join("")}</div>`;
     },
     notesKey: h => JSON.stringify(notes[h] || null),
     reset() { store.set("gh1-player", null); if (S) spawn(); P.path = null; P.goal = null; P.free = false; },

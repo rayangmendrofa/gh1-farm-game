@@ -7,6 +7,7 @@ Panel designations follow the electrical drawings (docs/drawings): -Q main/motor
 -K contactors and relays, -F fuses/MCBs, -K0 safety relay, -A1 remote I/O coupler.
 """
 from .plant import FAULTS
+from .i18n import localize
 
 # level: 1 = an alarm points at it, 2 = an alarm, but the cause needs reasoning,
 #        3 = no alarm at all: trends and a field check find it
@@ -333,6 +334,7 @@ FAULT_INFO = {
         cause="Sensor drift, failed aspiration fan (sensor heats unevenly), wrong scaling after replacement.",
         fix="Recalibrate or replace; review the crop for heat stress since the last good calibration."),
 }
+FAULT_INFO = localize("faults.FAULT_INFO", FAULT_INFO)
 
 assert set(FAULT_INFO) == set(FAULTS), set(FAULT_INFO) ^ set(FAULTS)
 

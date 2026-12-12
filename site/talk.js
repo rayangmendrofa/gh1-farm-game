@@ -53,8 +53,8 @@ const Talk = (() => {
   }
   function gift(who, liked, disliked) {
     const P = D().pools[who] || {}, T = (typeof NB_TALK !== "undefined" && NB_TALK[who]) || {};
-    if (disliked) return P.dislike || "Oh. Thank you. I'll... find a use for it.";
-    return liked ? (P.love || T.love || "Oh! My favourite! Saohagölö!") : (P.like || T.ok || "For me? That's kind of you. Saohagölö.");
+    if (disliked) return P.dislike || t("Oh. Thank you. I'll... find a use for it.");
+    return liked ? (P.love || T.love || t("Oh! My favourite! Saohagölö!")) : (P.like || T.ok || t("For me? That's kind of you. Saohagölö."));
   }
   // ---------------------------------------------------------------- replies in the speech box
   const box = document.createElement("div");
@@ -129,7 +129,7 @@ const Talk = (() => {
       const at = {scene, x: P.x, y: P.y};
       say.queue = b.lines.map(([w, m, text]) => ({text, m, scene: true, who: {id: w, face: w, name: FACE_NAME[w] || npcName(w), at}}))
         .concat(say.queue.filter(n => !n.scene));
-      nextLine(); $("guide").classList.remove("min"); $("sayHide").textContent = "Hide";
+      nextLine(); $("guide").classList.remove("min"); $("sayHide").textContent = I18N.t("Hide");   // (t is the clock here)
       return;
     }
   }

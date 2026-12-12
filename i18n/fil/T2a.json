@@ -1,0 +1,1905 @@
+{
+ "_meta": {
+  "chunk": "T2a",
+  "lang": "fil",
+  "source_rev": "1c03b37"
+ },
+ "entries": [
+  {
+   "en": "Ya'ahowu. I am Faogöli, the Sotali of Molaö: I keep the cord, the stories and the Löwatö. Sit. Drink the water first.",
+   "ref": "talk_elders.POOLS.faogoli.greet.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ya'ahowu. Ako si Faogöli, ang Sotali ng Molaö: ako ang nag-iingat ng lubid, ng mga kuwento at ng Löwatö. Umupo ka. Inumin mo muna ang tubig."
+  },
+  {
+   "en": "You are Alidar's grandchild. Same forehead. He also stood there like that, deciding whether to listen.",
+   "ref": "talk_elders.POOLS.faogoli.greet.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ikaw ang apo ni Alidar. Kapareho ng noo. Ganyan din siyang tumayo diyan noon, nag-iisip kung makikinig ba."
+  },
+  {
+   "en": "Ah. The one who listens. Sit, the step is warm and the story is short. Medium.",
+   "ref": "talk_elders.POOLS.faogoli.greet.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ah. Ang marunong makinig. Umupo ka, mainit ang baitang at maikli ang kuwento. Katamtaman."
+  },
+  {
+   "en": "Good morning, cucu. Did you greet the Löwatö on your way? It noticed if you didn't.",
+   "ref": "talk_elders.POOLS.faogoli.greet.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Magandang umaga, cucu. Binati mo ba ang Löwatö sa daan? Napapansin nito kung hindi."
+  },
+  {
+   "en": "Ah, cucu. Ina Faogöli asked if you'd eaten. I said yes, so now you must eat again to make me honest.",
+   "ref": "talk_elders.POOLS.faogoli.greet.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ah, cucu. Tinanong ni Ina Faogöli kung kumain ka na. Sabi ko oo, kaya kumain ka ulit para hindi ako maging sinungaling."
+  },
+  {
+   "en": "Sit by me. Not that side, that's the deaf ear. Good. Now I can pretend not to hear the important parts.",
+   "ref": "talk_elders.POOLS.faogoli.greet.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tabi ka sa akin. Hindi diyan, iyan ang binging tainga. Ayan. Ngayon puwede na akong magkunwaring hindi naririnig ang mahahalagang bahagi."
+  },
+  {
+   "en": "Cucu. I was hoping it would be you on the road, and not a man with a clipboard.",
+   "ref": "talk_elders.POOLS.faogoli.greet.3.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Cucu. Umaasa akong ikaw ang nasa daan, at hindi isang lalaking may dalang clipboard."
+  },
+  {
+   "en": "Sit. No story today. Old men need someone to sit with more than they need to talk. That one is mine.",
+   "ref": "talk_elders.POOLS.faogoli.greet.3.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Umupo ka. Walang kuwento ngayon. Mas kailangan ng matatanda ang may kasamang nakaupo kaysa ang magsalita. Akin ang kasabihang iyan."
+  },
+  {
+   "en": "Every one of us carried a stone up the Löwatö and said a promise out loud. Your stone is that greenhouse. Mind you keep it.",
+   "ref": "talk_elders.POOLS.faogoli.chat.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bawat isa sa amin ay nagbuhat ng bato paakyat sa Löwatö at binigkas nang malakas ang isang pangako. Ang bato mo ay ang greenhouse na iyan. Ingatan mo."
+  },
+  {
+   "en": "The old houses stand on posts and braces, so when the earth shakes the house dances. Build like that. That one is the ancestors', not mine.",
+   "ref": "talk_elders.POOLS.faogoli.chat.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nakatayo sa mga poste at tukod ang mga lumang bahay, kaya kapag lumindol, sumasayaw ang bahay. Ganyan ka magtayo. Sa mga ninuno ang kasabihang iyan, hindi akin."
+  },
+  {
+   "en": "Ina Faogöli and I have argued since 1972 about which of us is deafer. Neither of us has heard the other's case.",
+   "ref": "talk_elders.POOLS.faogoli.chat.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mula 1972 nagtatalo kami ni Ina Faogöli kung sino sa amin ang mas bingi. Wala pa ni isa sa amin ang nakarinig sa katwiran ng isa."
+  },
+  {
+   "en": "Fridays I walk to Talewu for tea with Pak Imam. Since before you were born. We have agreed on nothing and finished every pot.",
+   "ref": "talk_elders.POOLS.faogoli.chat.3",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tuwing Biyernes, naglalakad ako papuntang Talewu para magtsaa kasama si Pak Imam. Mula pa bago ka ipinanganak. Wala kaming napagkasunduan, pero naubos namin ang bawat tsarera."
+  },
+  {
+   "en": "Bu Guru Ernita says in the south they leap from their stones into the sea. In the north we greet ours. Both get wet in the rain.",
+   "ref": "talk_elders.POOLS.faogoli.chat.4",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sabi ni Bu Guru Ernita, sa timog tumatalon sila mula sa kanilang bato papunta sa dagat. Dito sa hilaga, binabati namin ang amin. Pareho namang nababasa sa ulan."
+  },
+  {
+   "en": "Pak Jeremi wants us to call him 'Bang Jeremi'. A man is called after his children. That is how we know he had some. Ama Daniel.",
+   "ref": "talk_elders.POOLS.faogoli.chat.5",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Gusto ni Pak Jeremi na tawagin siyang 'Bang Jeremi'. Ang lalaki ay tinatawag ayon sa kanyang mga anak. Ganoon namin nalalamang may anak siya. Ama Daniel."
+  },
+  {
+   "en": "My grandson Nando plays guitar at every Olayo and looks at Ita Zebua between verses. The guitar is out of tune. So is he.",
+   "ref": "talk_elders.POOLS.faogoli.chat.6",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tumutugtog ng gitara ang apo kong si Nando sa bawat Olayo at sumusulyap kay Ita Zebua sa pagitan ng mga taludtod. Wala sa tono ang gitara. Siya rin."
+  },
+  {
+   "en": "A farm is like a village: look after it a little every day, not a lot once. That one is mine. The ancestors were busy.",
+   "ref": "talk_elders.POOLS.faogoli.chat.7",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang bukid ay parang baryo: alagaan mo nang kaunti araw-araw, hindi nang marami minsanan. Akin ang kasabihang iyan. Abala ang mga ninuno."
+  },
+  {
+   "en": "One knot holds a boat; a hundred knots hold a village, as we say here. Tie small ones often. The big ones fray.",
+   "ref": "talk_elders.POOLS.faogoli.chat.8",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Isang buhol ang humahawak sa bangka; isang daang buhol ang humahawak sa baryo, sabi namin dito. Magtali ka ng maliliit nang madalas. Ang malalaki ang unang nanunusnos."
+  },
+  {
+   "en": "My son weighs octopus at the Gawalo port and comes home once a month smelling of ice. Ina Faogöli makes him wash in the yard.",
+   "ref": "talk_elders.POOLS.faogoli.chat.9",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nagtitimbang ng pugita ang anak ko sa daungan ng Gawalo at umuuwi minsan isang buwan na amoy-yelo. Pinaliliguan siya ni Ina Faogöli sa bakuran."
+  },
+  {
+   "en": "A phone call is not a greeting. If you want to greet me, come and stand where I can see your shoes.",
+   "ref": "talk_elders.POOLS.faogoli.chat.10",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hindi pagbati ang tawag sa telepono. Kung gusto mo akong batiin, pumunta ka at tumayo kung saan kita ko ang sapatos mo."
+  },
+  {
+   "en": "Pak Zebua answers everything with 'Hm'. In my grandfather's day that made a man a wise elder. Today it makes him a man with pigs.",
+   "ref": "talk_elders.POOLS.faogoli.chat.11",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "'Hm' ang sagot ni Pak Zebua sa lahat. Noong panahon ng lolo ko, iyan ang tanda ng marunong na matanda. Ngayon, tanda iyan ng lalaking may mga baboy."
+  },
+  {
+   "en": "I told the rain it was late. It doesn't listen either. Like my grandson.",
+   "ref": "talk_elders.POOLS.faogoli.lines.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sinabihan ko ang ulan na huli na siya. Hindi rin siya nakikinig. Parang apo ko."
+  },
+  {
+   "en": "Storm. Stay in, cucu. The Löwatö has stood through worse wind than this, and so has your grandfather's roof.",
+   "ref": "talk_elders.POOLS.faogoli.lines.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bagyo. Diyan ka lang sa loob, cucu. Mas malakas na hangin pa ang nalampasan ng Löwatö, at ganoon din ang bubong ng lolo mo."
+  },
+  {
+   "en": "Clear sky. A good day to air the festival cloths. Ina Faogöli will make me hold one end for an hour.",
+   "ref": "talk_elders.POOLS.faogoli.lines.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Maaliwalas ang langit. Magandang araw para ipahangin ang mga tela ng pista. Papahawakin ako ni Ina Faogöli ng isang dulo nang isang oras."
+  },
+  {
+   "en": "This heat. When I was young... no, it was hot then too. We just complained in the shade. Like this. Sit.",
+   "ref": "talk_elders.POOLS.faogoli.lines.3.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang init na ito. Noong bata pa ako... hindi, mainit din noon. Nagrereklamo lang kami sa lilim. Ganito. Umupo ka."
+  },
+  {
+   "en": "Rain, and you came anyway. Your grandfather did that. Sit, Ina Faogöli is frying bakwan; rain makes her generous.",
+   "ref": "talk_elders.POOLS.faogoli.lines.4.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Umuulan, pero dumating ka pa rin. Ganyan din ang lolo mo. Umupo ka, nagpiprito ng bakwan si Ina Faogöli; nagiging bukas-palad siya kapag umuulan."
+  },
+  {
+   "en": "Kemarau. The river shows its stones. The children hunt for the one Sowaya carried. It's on top of the Löwatö, I tell them.",
+   "ref": "talk_elders.POOLS.faogoli.lines.5.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kemarau, ang tag-init. Ipinapakita ng ilog ang mga bato nito. Hinahanap ng mga bata ang batong binuhat ni Sowaya. Nasa tuktok ng Löwatö, sabi ko sa kanila."
+  },
+  {
+   "en": "The dry season is for mending: roofs, nets, quarrels. Bring me your quarrels before the rain comes.",
+   "ref": "talk_elders.POOLS.faogoli.lines.6.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang tag-init ay para sa pagkukumpuni: bubong, lambat, away. Dalhin mo sa akin ang mga away mo bago dumating ang ulan."
+  },
+  {
+   "en": "Pancaroba. The sea is louder in the mornings. If it roars, rain in two days. Write that in your notebook.",
+   "ref": "talk_elders.POOLS.faogoli.lines.7.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pancaroba. Mas maingay ang dagat tuwing umaga. Kapag umuungol ito, uulan sa loob ng dalawang araw. Isulat mo iyan sa kuwaderno mo."
+  },
+  {
+   "en": "The first winds are coming. Soon the kites, soon the stones. The young ones are already choosing promises they can't keep.",
+   "ref": "talk_elders.POOLS.faogoli.lines.8.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Paparating na ang mga unang hangin. Malapit na ang mga saranggola, malapit na ang mga bato. Pumipili na ang mga kabataan ng mga pangakong hindi nila matutupad."
+  },
+  {
+   "en": "Hujan. The river wants its road back. We never built in it. That is all of Sowaya's story, if you're in a hurry.",
+   "ref": "talk_elders.POOLS.faogoli.lines.9.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hujan, ang tag-ulan. Gusto ng ilog na bawiin ang daan niya. Hindi kami kailanman nagtayo roon. Iyan na ang buong kuwento ni Sowaya, kung nagmamadali ka."
+  },
+  {
+   "en": "In the wet season the old knots in the cord swell. Feel. They hold tighter in the rain. So do people.",
+   "ref": "talk_elders.POOLS.faogoli.lines.10.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sa tag-ulan, namamaga ang mga lumang buhol sa lubid. Hawakan mo. Mas humihigpit sila sa ulan. Ganoon din ang mga tao."
+  },
+  {
+   "en": "The rains are leaving. Pekan Talewu soon. Pak Imam will sell me fish I don't need, and I'll buy it.",
+   "ref": "talk_elders.POOLS.faogoli.lines.11.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Paalis na ang ulan. Malapit na ang Pekan Talewu. Bebentahan ako ni Pak Imam ng isdang hindi ko kailangan, at bibilhin ko naman."
+  },
+  {
+   "en": "End of the rains. The paddies are full, the people are tired, and the cord has three new knots this year.",
+   "ref": "talk_elders.POOLS.faogoli.lines.12.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Katapusan ng tag-ulan. Puno ang palayan, pagod ang mga tao, at may tatlong bagong buhol ang lubid ngayong taon."
+  },
+  {
+   "en": "Hari Sowaya. Full baskets at the market and an Olayo for the biggest pumpkin. I make the verse. The pumpkin never laughs.",
+   "ref": "talk_elders.POOLS.faogoli.lines.13.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hari Sowaya. Punong mga basket sa palengke at isang Olayo para sa pinakamalaking kalabasa. Ako ang gumagawa ng berso. Hindi kailanman tumatawa ang kalabasa."
+  },
+  {
+   "en": "Hari Ulayang. Kites over the Löwatö, three young ones with stones. I ask 'who will remind you?' and pray someone answers.",
+   "ref": "talk_elders.POOLS.faogoli.lines.14.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hari Ulayang. Mga saranggola sa ibabaw ng Löwatö, tatlong kabataang may bato. Tinatanong ko, 'sino ang magpapaalala sa iyo?' at nagdarasal akong may sumagot."
+  },
+  {
+   "en": "Stand near me when they carry. If a stone slips, you catch it. Your grandfather caught two. He told everyone four.",
+   "ref": "talk_elders.POOLS.faogoli.lines.15.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tumayo ka malapit sa akin habang nagbubuhat sila. Kapag may batong dumulas, saluhin mo. Dalawa ang nasalo ng lolo mo. Apat ang ikinuwento niya sa lahat."
+  },
+  {
+   "en": "Hari Sowuli. Quiet this morning: we plant for the ones we lost. Loud this afternoon: we plant everybody's fields.",
+   "ref": "talk_elders.POOLS.faogoli.lines.16.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hari Sowuli. Tahimik ngayong umaga: nagtatanim kami para sa mga yumao. Maingay mamayang hapon: itinatanim namin ang bukid ng lahat."
+  },
+  {
+   "en": "Your grandfather's place in the Sowuli rows is still empty. We don't plant for someone until the family comes home. Well. Look who's home.",
+   "ref": "talk_elders.POOLS.faogoli.lines.17.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bakante pa rin ang puwesto ng lolo mo sa mga hanay ng Sowuli. Hindi kami nagtatanim para sa isang tao hangga't hindi umuuwi ang pamilya. Aba. Tingnan mo kung sino ang nakauwi."
+  },
+  {
+   "en": "Pekan Talewu. I sit on the jetty and pretend to judge the painted boats. Ama Dodo's always wins. He pretends not to care.",
+   "ref": "talk_elders.POOLS.faogoli.lines.18.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pekan Talewu. Umuupo ako sa pantalan at nagkukunwaring hinuhusgahan ang mga pinintahang bangka. Laging panalo ang kay Ama Dodo. Nagkukunwari siyang walang pakialam."
+  },
+  {
+   "en": "Malam Sinaru. One lamp for every one of ours who is away. Mine faces Gawalo, for my son. The island still answers.",
+   "ref": "talk_elders.POOLS.faogoli.lines.19.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Malam Sinaru. Isang ilaw para sa bawat isa sa amin na malayo. Nakaharap sa Gawalo ang akin, para sa anak ko. Sumasagot pa rin ang isla."
+  },
+  {
+   "en": "Tonight we tie the year's knot. Sit on the mat with us. You won't hold the cord yet, but you'll see where your hand would go.",
+   "ref": "talk_elders.POOLS.faogoli.lines.20.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ngayong gabi, itatali namin ang buhol ng taon. Umupo ka sa banig kasama namin. Hindi mo pa mahahawakan ang lubid, pero makikita mo kung saan lalapat ang kamay mo."
+  },
+  {
+   "en": "Still walking at this hour? Go home, cucu. The stories are better in the morning, and so is my temper.",
+   "ref": "talk_elders.POOLS.faogoli.lines.21.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Naglalakad ka pa sa ganitong oras? Umuwi ka na, cucu. Mas maganda ang mga kuwento sa umaga, pati ang ugali ko."
+  },
+  {
+   "en": "At night I count the lamps along the coast. Fewer every year. Then one comes back. That's a good night.",
+   "ref": "talk_elders.POOLS.faogoli.lines.22.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sa gabi, binibilang ko ang mga ilaw sa baybayin. Paunti nang paunti bawat taon. Tapos may isang bumabalik. Magandang gabi iyon."
+  },
+  {
+   "en": "Morning. I've greeted every house already. You're the last. Don't be proud of it.",
+   "ref": "talk_elders.POOLS.faogoli.lines.23.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Umaga. Nabati ko na ang bawat bahay. Ikaw ang huli. Huwag mong ipagmalaki."
+  },
+  {
+   "en": "You have his photograph now. Did you see the lever? A coconut trunk, two ropes and a lot of shouting. That was his engineering.",
+   "ref": "talk_elders.POOLS.faogoli.lines.24.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nasa iyo na ang litrato niya. Nakita mo ba ang pingga? Isang puno ng niyog, dalawang lubid at maraming sigawan. Iyon ang engineering niya."
+  },
+  {
+   "en": "Since I told you about 1971, Ina Faogöli says I tell it to everyone again. As if I had ever stopped.",
+   "ref": "talk_elders.POOLS.faogoli.lines.25.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mula nang ikuwento ko sa iyo ang 1971, sabi ni Ina Faogöli, ikinukuwento ko na naman daw sa lahat. Para bang tumigil ako kahit minsan."
+  },
+  {
+   "en": "The cooks still talk about your truffles at the Ulayang feast. They say the Mendrofa farm brought luck. I say it brought truffles. Luck is harder to grate.",
+   "ref": "talk_elders.POOLS.faogoli.lines.26.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pinag-uusapan pa rin ng mga kusinero ang truffles mo sa piging ng Ulayang. Sabi nila, suwerte ang dala ng bukid ng Mendrofa. Sabi ko, truffles ang dala. Mas mahirap kudkurin ang suwerte."
+  },
+  {
+   "en": "You asked if you should carry a stone. You're still asking with your face. Wait for the right promise.",
+   "ref": "talk_elders.POOLS.faogoli.lines.27.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tinanong mo kung dapat kang magbuhat ng bato. Nagtatanong ka pa rin, sa mukha mo. Hintayin mo ang tamang pangako."
+  },
+  {
+   "en": "The Mendrofa farm has its knot in the cord now. When I hold it, my thumb finds yours. Seventh from the end.",
+   "ref": "talk_elders.POOLS.faogoli.lines.28.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "May buhol na ang bukid ng Mendrofa sa lubid. Kapag hawak ko ito, nahahanap ng hinlalaki ko ang sa iyo. Ikapito mula sa dulo."
+  },
+  {
+   "en": "Since the knot, you don't ask to sit on the Balai Desa mat. You just sit. Funny, what one knot does.",
+   "ref": "talk_elders.POOLS.faogoli.lines.29.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mula nang magkabuhol ka, hindi ka na nagpapaalam umupo sa banig ng Balai Desa. Umuupo ka na lang. Nakakatuwa, ang nagagawa ng isang buhol."
+  },
+  {
+   "en": "Yuni tells me the sun waters your plants now. When I was a boy the sun only dried them. Progress.",
+   "ref": "talk_elders.POOLS.faogoli.lines.30.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sabi ni Yuni, ang araw na raw ang nagdidilig sa mga tanim mo. Noong bata ako, pinatutuyo lang sila ng araw. Pag-unlad."
+  },
+  {
+   "en": "The resort man came to your gate and left with his money. Good. Don't sell the hill to buy the view. That one is the ancestors'.",
+   "ref": "talk_elders.POOLS.faogoli.lines.31.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dumating sa gate mo ang taga-resort at umalis dala ang pera niya. Mabuti. Huwag mong ibenta ang burol para bilhin ang tanawin. Sa mga ninuno ang kasabihang iyan."
+  },
+  {
+   "en": "Aminah came back to Molaö, even for a day. She stood at the Löwatö and touched his stone. I didn't watch. I watched.",
+   "ref": "talk_elders.POOLS.faogoli.lines.32.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bumalik si Aminah sa Molaö, kahit isang araw lang. Tumayo siya sa Löwatö at hinawakan ang bato niya. Hindi ako tumingin. Tumingin ako."
+  },
+  {
+   "en": "They say your farm ran through the storm with nobody touching it. Your grandfather drew that on a cigarette packet, years ago.",
+   "ref": "talk_elders.POOLS.faogoli.lines.33.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sabi nila, tumakbo ang bukid mo sa gitna ng bagyo nang walang humahawak. Iginuhit iyan ng lolo mo sa kaha ng sigarilyo, ilang taon na ang nakaraan."
+  },
+  {
+   "en": "Three keepers, and each said the promise out loud. That is how it is done here. You learned it without being told.",
+   "ref": "talk_elders.POOLS.faogoli.lines.34.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tatlong tagabantay, at bawat isa ay binigkas nang malakas ang pangako. Ganyan ito ginagawa rito. Natutunan mo nang hindi sinasabihan."
+  },
+  {
+   "en": "When I go, the old words go into Nando's phone. A phone doesn't pause in the right places. You do. I noticed.",
+   "ref": "talk_elders.POOLS.faogoli.lines.35.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pagkawala ko, mapupunta ang mga lumang salita sa phone ni Nando. Hindi humihinto ang phone sa tamang mga bahagi. Ikaw, oo. Napansin ko."
+  },
+  {
+   "en": "Alidar and I were born the same dry season. I carried my stone first, I married first. He let me. Then he went first in this. Show-off.",
+   "ref": "talk_elders.POOLS.faogoli.lines.36.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ipinanganak kami ni Alidar sa iisang tag-init. Ako ang unang nagbuhat ng bato, ako ang unang nag-asawa. Pinagbigyan niya ako. Tapos siya ang nauna rito. Mayabang."
+  },
+  {
+   "en": "You flew to Jakarta and the farm kept going. Good. A village is not where you stay. It's where somebody answers when you call.",
+   "ref": "talk_elders.POOLS.faogoli.lines.37.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lumipad ka papuntang Jakarta at tuloy pa rin ang bukid. Mabuti. Ang baryo ay hindi kung saan ka namamalagi. Ito ay kung saan may sumasagot kapag tumawag ka."
+  },
+  {
+   "en": "Nando recorded the Sowaya story last night. Forty minutes. He says the phone is full now. Full of me.",
+   "ref": "talk_elders.POOLS.faogoli.lines.38.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ni-record ni Nando ang kuwento ni Sowaya kagabi. Apatnapung minuto. Puno na raw ang phone niya. Ako ang laman."
+  },
+  {
+   "en": "Nando sat and listened last night, no phone. Then he asked me to tell it again so he could record it. Both. Good boy.",
+   "ref": "talk_elders.POOLS.faogoli.lines.39.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Umupo at nakinig si Nando kagabi, walang phone. Tapos pinaulit niya sa akin ang kuwento para ma-record niya. Pareho. Mabait na bata."
+  },
+  {
+   "en": "I told Nando the stories travel with him. He laughed and said he'll pack them carefully. Between his socks.",
+   "ref": "talk_elders.POOLS.faogoli.lines.40.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sinabi ko kay Nando na kasama niyang maglalakbay ang mga kuwento. Tumawa siya at sabing iimpakihin daw niya nang maingat. Sa pagitan ng mga medyas niya."
+  },
+  {
+   "en": "I used your line on Nando: 'I left home too.' He knew it wasn't mine. He knew whose it was. He listened anyway.",
+   "ref": "talk_elders.POOLS.faogoli.lines.41.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ginamit ko ang linya mo kay Nando: 'Umalis din ako ng bahay.' Alam niyang hindi akin iyon. Alam niya kung kanino. Nakinig pa rin siya."
+  },
+  {
+   "en": "Hari Ulayang. You said yes to a stone. I have not forgotten. Neither has my knee.",
+   "ref": "talk_elders.POOLS.faogoli.lines.42.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hari Ulayang. Pumayag kang magbuhat ng bato. Hindi ko nakakalimutan. Ni ang tuhod ko."
+  },
+  {
+   "en": "Still deciding what to promise? Good. Sowaya took a whole wet season to decide hers.",
+   "ref": "talk_elders.POOLS.faogoli.lines.43.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nag-iisip ka pa kung ano ang ipapangako? Mabuti. Isang buong tag-ulan bago nakapagpasya si Sowaya."
+  },
+  {
+   "en": "You remembered what I like. Ina Faogöli will say you spoil me. Let her say it. She'll eat half.",
+   "ref": "talk_elders.POOLS.faogoli.love",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Naalala mo ang gusto ko. Sasabihin ni Ina Faogöli na sinisira mo ako sa layaw. Hayaan mo siya. Kakainin niya ang kalahati."
+  },
+  {
+   "en": "A gift for an old man. Saohagölö. I'll set it beside the cord so it feels important.",
+   "ref": "talk_elders.POOLS.faogoli.like",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Regalo para sa matanda. Saohagölö. Ilalagay ko ito sa tabi ng lubid para pakiramdam nito ay mahalaga siya."
+  },
+  {
+   "en": "Lion's mane? It looks like my hair did in 1966. I'm not eating my own youth, cucu. Give it to someone younger.",
+   "ref": "talk_elders.POOLS.faogoli.dislike",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lion's mane? Kamukha ng buhok ko noong 1966. Hindi ko kakainin ang sarili kong kabataan, cucu. Ibigay mo sa mas bata."
+  },
+  {
+   "en": "The cord",
+   "ref": "talk_elders.POOLS.faogoli.topics.cord.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang lubid"
+  },
+  {
+   "en": "As Sotali, I hold the cord more than I speak. That's the trick of looking wise. Also, I'm deaf in this ear.",
+   "ref": "talk_elders.POOLS.faogoli.topics.you.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bilang Sotali, mas madalas akong humawak ng lubid kaysa magsalita. Iyan ang lihim para magmukhang marunong. Saka, bingi ako sa tainga na ito."
+  },
+  {
+   "en": "I carried my stone up the Löwatö in 1966 and promised to keep the stories. My knees remember the stone. I remember the promise.",
+   "ref": "talk_elders.POOLS.faogoli.topics.you.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Binuhat ko ang bato ko paakyat sa Löwatö noong 1966 at nangakong iingatan ang mga kuwento. Tanda ng tuhod ko ang bato. Tanda ko ang pangako."
+  },
+  {
+   "en": "Ina Faogöli and I married in 1972. She finishes my stories. Sometimes she starts them too, and I just nod.",
+   "ref": "talk_elders.POOLS.faogoli.topics.you.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nagpakasal kami ni Ina Faogöli noong 1972. Siya ang tumatapos ng mga kuwento ko. Minsan siya rin ang nagsisimula, at tumatango na lang ako."
+  },
+  {
+   "en": "Three young ones will carry their stones at Hari Ulayang. One has changed his promise twice already. Kids.",
+   "ref": "talk_elders.POOLS.faogoli.topics.news.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tatlong kabataan ang magbubuhat ng bato sa Hari Ulayang. Dalawang beses nang nagpalit ng pangako ang isa. Mga bata talaga."
+  },
+  {
+   "en": "Ama Daniel brought a megaphone to the Balai Desa. I told him to hold the cord like everyone else. He held it like a microphone.",
+   "ref": "talk_elders.POOLS.faogoli.topics.news.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nagdala si Ama Daniel ng megaphone sa Balai Desa. Sabi ko, hawakan niya ang lubid tulad ng iba. Hinawakan niya na parang mikropono."
+  },
+  {
+   "en": "My grandson's porch lamp broke again. Third time this month. Kak Yuni came with her ladder. I am deaf, cucu, not blind.",
+   "ref": "talk_elders.POOLS.faogoli.topics.news.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nasira na naman ang ilaw sa beranda ng apo ko. Pangatlong beses ngayong buwan. Dumating si Kak Yuni dala ang hagdan niya. Bingi ako, cucu, hindi bulag."
+  },
+  {
+   "en": "The village cord has a knot for every agreement we ever made. The oldest are black with hands. You speak only while you hold it.",
+   "ref": "talk_elders.POOLS.faogoli.topics.cord.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "May buhol ang lubid ng baryo para sa bawat kasunduang ginawa namin. Itim na sa kamay ang pinakamatatanda. Makakapagsalita ka lang habang hawak mo ito."
+  },
+  {
+   "en": "We don't untie a knot. If we were wrong, we tie a better one after it. That is the hardest rule, and the best.",
+   "ref": "talk_elders.POOLS.faogoli.topics.cord.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hindi kami nagkakalas ng buhol. Kung nagkamali kami, nagtatali kami ng mas mabuti kasunod nito. Iyan ang pinakamahirap na patakaran, at ang pinakamaganda."
+  },
+  {
+   "en": "An outsider speaks only if one of us hands them the cord. Remember that. One day someone may decide whether to hand it to you.",
+   "ref": "talk_elders.POOLS.faogoli.topics.cord.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Makakapagsalita lang ang dayo kung iaabot sa kanya ng isa sa amin ang lubid. Tandaan mo iyan. Balang araw, may magpapasya kung iaabot ito sa iyo."
+  },
+  {
+   "en": "The cooks for the next feast need {what} by day {day}. Can the Mendrofa farm carry its share, like before?",
+   "ref": "talk_elders.POOLS.faogoli.ask",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kailangan ng mga kusinero sa susunod na piging ng {what} pagsapit ng araw {day}. Kaya bang dalhin ng bukid ng Mendrofa ang bahagi nito, tulad ng dati?"
+  },
+  {
+   "en": "The village will remember this, and I will remind it. That's my job. Saohagölö, cucu.",
+   "ref": "talk_elders.POOLS.faogoli.thanks",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tatandaan ito ng baryo, at ipapaalala ko. Trabaho ko iyan. Saohagölö, cucu."
+  },
+  {
+   "en": "Ama Faogöli tells the story of Sowaya and the first stone of the Löwatö, and why nobody stands on the top one. It takes all afternoon. It is worth it.",
+   "ref": "talk_elders.POOLS.faogoli.act",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ikinukuwento ni Ama Faogöli ang tungkol kay Sowaya at sa unang bato ng Löwatö, at kung bakit walang tumatayo sa pinakaitaas. Inaabot ito ng buong hapon. Sulit."
+  },
+  {
+   "en": "Hadia duria? I'm Ama Yasokhi, the old carpenter by the river. You're Aminah's grandchild. Too thin. Ina! Too thin!",
+   "ref": "talk_elders.POOLS.yasokhi.greet.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hadia duria? Ako si Ama Yasokhi, ang matandang karpintero sa tabi ng ilog. Ikaw ang apo ni Aminah. Masyadong payat. Ina! Masyadong payat!"
+  },
+  {
+   "en": "Come up, sit on the porch. I built it in 1977, it'll hold you. The grandchildren are at school, thank Lowalangi. I can hear myself think.",
+   "ref": "talk_elders.POOLS.yasokhi.greet.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Akyat ka, umupo ka sa beranda. Ginawa ko iyan noong 1977, kakayanin ka niyan. Nasa eskuwela ang mga apo, salamat kay Lowalangi. Naririnig ko ang sarili kong mag-isip."
+  },
+  {
+   "en": "Hadia duria, farmer? Sit, Ina's tea is coming whether you want it or not.",
+   "ref": "talk_elders.POOLS.yasokhi.greet.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hadia duria, magsasaka? Umupo ka, darating ang tsaa ni Ina gustuhin mo man o hindi."
+  },
+  {
+   "en": "Ah, you again. Good. Rozi's been beeping at the door since breakfast, waiting for you.",
+   "ref": "talk_elders.POOLS.yasokhi.greet.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ah, ikaw ulit. Mabuti. Kanina pa nagbe-beep si Rozi sa pinto mula almusal, hinihintay ka."
+  },
+  {
+   "en": "There's our farmer! Ina sets a plate now when she hears your boots. Don't be late, she'll make me eat it.",
+   "ref": "talk_elders.POOLS.yasokhi.greet.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ayan ang magsasaka natin! Naghahain na ng plato si Ina kapag naririnig ang bota mo. Huwag kang mahuli, ipapakain niya sa akin."
+  },
+  {
+   "en": "Come up, come up. In my day a visitor brought news. You bring eggs. Better.",
+   "ref": "talk_elders.POOLS.yasokhi.greet.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Akyat, akyat. Noong panahon ko, balita ang dala ng bisita. Itlog ang dala mo. Mas mabuti."
+  },
+  {
+   "en": "Sit there, the good chair. I made it for Ferry when he was ten. He'd forgive you. He forgives everyone but me.",
+   "ref": "talk_elders.POOLS.yasokhi.greet.3.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Diyan ka umupo, sa magandang upuan. Ginawa ko iyan para kay Ferry noong sampung taon siya. Patatawarin ka niya. Pinapatawad niya ang lahat maliban sa akin."
+  },
+  {
+   "en": "How are you? No, really. Old men ask for the news so they don't have to ask that. I'm asking.",
+   "ref": "talk_elders.POOLS.yasokhi.greet.3.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kumusta ka? Hindi, seryoso. Nagtatanong ng balita ang matatanda para hindi na nila kailangang itanong iyan. Itinatanong ko."
+  },
+  {
+   "en": "In my day kites reached the clouds. Ina says the coconut tree, same as now. She wasn't looking properly.",
+   "ref": "talk_elders.POOLS.yasokhi.chat.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Noong panahon ko, umaabot sa ulap ang mga saranggola. Sabi ni Ina, hanggang puno ng niyog lang, tulad ngayon. Hindi siya tumingin nang maayos."
+  },
+  {
+   "en": "Over fifty years married, and Ina has never once been wrong. I check. Every year.",
+   "ref": "talk_elders.POOLS.yasokhi.chat.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mahigit limampung taon nang kasal, at ni minsan hindi nagkamali si Ina. Sinusuri ko. Taon-taon."
+  },
+  {
+   "en": "Rozi's career this week is pilot. Last week, tractor. Not driving one: being one. Ina writes them on the fridge in pencil.",
+   "ref": "talk_elders.POOLS.yasokhi.chat.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Piloto ang career ni Rozi ngayong linggo. Noong isang linggo, traktora. Hindi nagmamaneho: siya mismo ang traktora. Isinusulat ni Ina sa ref nang lapis."
+  },
+  {
+   "en": "Lina has wanted to be dr. Rina since she was four. She took my pulse at breakfast and said 'very old but still going'.",
+   "ref": "talk_elders.POOLS.yasokhi.chat.3",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Gusto nang maging dr. Rina ni Lina mula apat na taon pa siya. Kinuha niya ang pulso ko sa almusal at sinabing 'napakatanda pero tumatakbo pa'."
+  },
+  {
+   "en": "Our eldest, Yasokhi, is a midwife in Gawalo. Half the babies on this coast arrived in her hands. She still asks me to fix her sandals.",
+   "ref": "talk_elders.POOLS.yasokhi.chat.4",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang panganay namin, si Yasokhi, ay komadrona sa Gawalo. Kalahati ng mga sanggol sa baybaying ito ay sa kamay niya lumabas. Ako pa rin ang pinagagawa niya ng sandalyas."
+  },
+  {
+   "en": "Plastic! On a roof! In my day we used ironwood and shame. Pak Zebua put plastic on his pig shed. I don't greet the shed.",
+   "ref": "talk_elders.POOLS.yasokhi.chat.5",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Plastik! Sa bubong! Noong panahon ko, ironwood at hiya ang gamit namin. Nilagyan ni Pak Zebua ng plastik ang kulungan ng baboy niya. Hindi ko binabati ang kulungan."
+  },
+  {
+   "en": "After the big quake your grandfather and I roofed each other's houses by torchlight. His was straighter. Don't tell Ina I said so.",
+   "ref": "talk_elders.POOLS.yasokhi.chat.6",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pagkatapos ng malaking lindol, binubungan namin ng lolo mo ang bahay ng isa't isa sa liwanag ng sulo. Mas tuwid ang kanya. Huwag mong sabihin kay Ina."
+  },
+  {
+   "en": "In my day we read the river: brown water means rain up the hill. Still true. Some things don't need a PLC.",
+   "ref": "talk_elders.POOLS.yasokhi.chat.7",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Noong panahon ko, binabasa namin ang ilog: kapag kayumanggi ang tubig, umuulan sa may burol. Totoo pa rin. May mga bagay na hindi kailangan ng PLC."
+  },
+  {
+   "en": "Pak Halawa waits for Ina at the stop, ten minutes, fifteen. The bus is his, but the front seat is hers. Everyone knows.",
+   "ref": "talk_elders.POOLS.yasokhi.chat.8",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hinihintay ni Pak Halawa si Ina sa hintuan, sampung minuto, labinlima. Kanya ang bus, pero kay Ina ang upuan sa harap. Alam ng lahat."
+  },
+  {
+   "en": "Rozi and Lina's papa welds ships in Batam, their mama sews there. They call the children on Sundays. I sit near the phone and pretend to read.",
+   "ref": "talk_elders.POOLS.yasokhi.chat.9",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nagwe-weld ng barko sa Batam ang papa nina Rozi at Lina, nananahi roon ang mama nila. Tinatawagan nila ang mga bata tuwing Linggo. Umuupo ako malapit sa telepono at nagkukunwaring nagbabasa."
+  },
+  {
+   "en": "A carpenter learns one thing: measure twice. A grandfather learns another: the child will cut once anyway.",
+   "ref": "talk_elders.POOLS.yasokhi.chat.10",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Isang bagay ang natututunan ng karpintero: sukatin nang dalawang beses. Iba naman ang natututunan ng lolo: puputulin pa rin ng bata nang isang beses."
+  },
+  {
+   "en": "Ina makes ginger tea for the whole street when it rains. Ina Mawar sells the leftovers as medicine. Nobody has died. Proof!",
+   "ref": "talk_elders.POOLS.yasokhi.chat.11",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Gumagawa si Ina ng salabat para sa buong kalye kapag umuulan. Ibinebenta ni Ina Mawar ang tira bilang gamot. Walang namatay. Patunay!"
+  },
+  {
+   "en": "Bucket under the leak, bucket under the other leak. Ferry would have fixed it in the rain. That boy loved a wet roof.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Timba sa ilalim ng tulo, timba sa ilalim ng isa pang tulo. Naayos sana iyan ni Ferry kahit umuulan. Mahal ng batang iyon ang basang bubong."
+  },
+  {
+   "en": "Storm. Ina has the children under the table with a lamp and a story. My story. She's telling it wrong.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bagyo. Nasa ilalim ng mesa ang mga bata kasama si Ina, may lampara at kuwento. Kuwento ko. Mali ang pagkukuwento niya."
+  },
+  {
+   "en": "Clear and windy. Kite weather. A red dot over the river is ours. A red dot in the tree is Rozi's.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Maaliwalas at mahangin. Panahon ng saranggola. Ang pulang tuldok sa ibabaw ng ilog ay amin. Ang pulang tuldok sa puno ay kay Rozi."
+  },
+  {
+   "en": "Hot! In my day it was hotter. We roofed in it. Now I sit in it, which is harder: I can't blame the work.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.3.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mainit! Noong panahon ko, mas mainit. Nagbububong kami sa init. Ngayon nakaupo lang ako rito, mas mahirap: wala akong masisising trabaho."
+  },
+  {
+   "en": "Rain, and no bucket. Ferry fixed the roof. I miss the bucket a little. I used to talk to it.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.4.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Umuulan, at walang timba. Inayos ni Ferry ang bubong. Medyo nami-miss ko ang timba. Kinakausap ko iyon dati."
+  },
+  {
+   "en": "Kemarau. The river's low, you can see the stones. Rozi wants to build a dam. I said carpenters don't build dams. He said: beep.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.5.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kemarau, ang tag-init. Mababa ang ilog, kita ang mga bato. Gustong gumawa ni Rozi ng dam. Sabi ko, hindi gumagawa ng dam ang karpintero. Sabi niya: beep."
+  },
+  {
+   "en": "Dry season, good for timber. Wood cut in the wet sulks for years. Like a son.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.6.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tag-init, mainam sa troso. Ang kahoy na pinutol sa tag-ulan ay nagtatampo nang ilang taon. Parang anak."
+  },
+  {
+   "en": "Pancaroba. The wind turns to the sea. Lina checks her kite string every hour, like a doctor with a pulse.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.7.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pancaroba. Pumipihit ang hangin papuntang dagat. Tsine-check ni Lina ang tali ng saranggola niya bawat oras, parang doktor na kumukuha ng pulso."
+  },
+  {
+   "en": "Rains coming. I was up the ladder fixing the gutter. Ina was at the bottom saying 'Elias' in that voice.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.8.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Paparating ang ulan. Nasa hagdan ako, inaayos ang alulod. Nasa ibaba si Ina, sinasabing 'Elias' sa ganoong boses."
+  },
+  {
+   "en": "Hujan, hujan. The river's brown: rain up the hill, like I said. Write it down, nobody believes me.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.9.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hujan, hujan, ulan. Kayumanggi ang ilog: umuulan sa may burol, tulad ng sabi ko. Isulat mo, walang naniniwala sa akin."
+  },
+  {
+   "en": "Wet season. The children do homework under Yuni's lamp at the end of the porch. Best light in Molaö.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.10.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tag-ulan. Nag-aaral ang mga bata sa ilalim ng ilaw ni Yuni sa dulo ng beranda. Pinakamagandang ilaw sa Molaö."
+  },
+  {
+   "en": "The rains are going. Time to air the mattresses and the grudges. Ina does the mattresses. I keep the grudges. Bad deal.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.11.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Paalis na ang ulan. Oras na para ipahangin ang mga kutson at ang mga sama ng loob. Kay Ina ang mga kutson. Akin ang sama ng loob. Lugi ako."
+  },
+  {
+   "en": "Rains ending. Soon the river path dries and the children walk to school with clean feet. For one day.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.12.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Patapos na ang ulan. Malapit nang matuyo ang daan sa ilog at papasok ang mga bata sa eskuwela nang malinis ang paa. Isang araw lang."
+  },
+  {
+   "en": "Hari Sowaya! Ina's taking her best eggs to the market. Last year she lost to a pumpkin. She's not over it.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.13.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hari Sowaya! Dadalhin ni Ina sa palengke ang pinakamagaganda niyang itlog. Noong isang taon, natalo siya ng kalabasa. Hindi pa siya nakaka-move on."
+  },
+  {
+   "en": "Hari Ulayang! My kite string from 1978 on a brand-new kite. The kite is always new. The string holds.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.14.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hari Ulayang! Ang tali ko ng saranggola mula 1978, sa bagong-bagong saranggola. Laging bago ang saranggola. Matibay pa rin ang tali."
+  },
+  {
+   "en": "Watch the Löwatö today. In 1968 I carried a stone twice the size of anyone's. Ina says it was a normal stone. Ina wasn't there.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.15.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Panoorin mo ang Löwatö ngayon. Noong 1968, nagbuhat ako ng batong doble ng laki ng sa iba. Sabi ni Ina, karaniwang bato lang daw. Wala naman si Ina roon."
+  },
+  {
+   "en": "Hari Sowuli. Every year I plant a mango for my brother. He'd hate it. He liked durian. That's why I do it.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.16.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hari Sowuli. Taon-taon, nagtatanim ako ng mangga para sa kapatid ko. Ayaw sana niya nito. Durian ang gusto niya. Kaya ko nga ginagawa."
+  },
+  {
+   "en": "Pekan Talewu. Ina tells me which fish, which seller and which price. I carry the bag. Fifty years, same job.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.17.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pekan Talewu. Sinasabi ni Ina kung aling isda, aling tindera at anong presyo. Ako ang nagbubuhat ng bayong. Limampung taon, parehong trabaho."
+  },
+  {
+   "en": "Malam Sinaru. Lamps on the porch: one for Ferry, one for the children's mama, one for Yasokhi on night shift. Bright porch.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.18.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Malam Sinaru. Mga ilaw sa beranda: isa para kay Ferry, isa para sa mama ng mga bata, isa para kay Yasokhi na naka-night shift. Maliwanag na beranda."
+  },
+  {
+   "en": "Malam Sinaru, and Ferry's here. Ina put his lamp out anyway. 'For practice,' she said.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.19.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Malam Sinaru, at nandito si Ferry. Inilabas pa rin ni Ina ang ilaw niya. 'Pampraktis,' sabi niya."
+  },
+  {
+   "en": "Can't sleep? Me neither. Old carpenters lie awake measuring the ceiling. It's still the same. I check.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.20.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hindi makatulog? Ako rin. Gising ang matatandang karpintero, sinusukat ang kisame. Pareho pa rin. Sinusuri ko."
+  },
+  {
+   "en": "Shh. Children asleep, Ina asleep. This is the only hour I can tell a story without being corrected.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.21.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Shh. Tulog ang mga bata, tulog si Ina. Ito lang ang oras na makakapagkuwento ako nang walang nagtatama."
+  },
+  {
+   "en": "Morning! I walked the children to school. Rozi was a pilot the whole way. Lina listened to my heart at the gate.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.22.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Magandang umaga! Inihatid ko ang mga bata sa eskuwela. Piloto si Rozi buong daan. Pinakinggan ni Lina ang puso ko sa gate."
+  },
+  {
+   "en": "You posted the letter. Ina counts the days on the calendar. I don't. Eleven days. I don't count.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.23.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Naipadala mo ang liham. Binibilang ni Ina ang mga araw sa kalendaryo. Ako, hindi. Labing-isang araw. Hindi ako nagbibilang."
+  },
+  {
+   "en": "Did I really say 'write that the roof leaks'? I meant 'come home'. A roof is easier to say.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.24.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sinabi ko ba talaga ang 'isulat mong tumutulo ang bubong'? Ang ibig kong sabihin ay 'umuwi ka na'. Mas madaling sabihin ang bubong."
+  },
+  {
+   "en": "The school play! Rozi beeped for an hour. The child playing you had very crooked rows. 'Accurate,' Ina says.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.25.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang dula sa eskuwela! Isang oras nag-beep si Rozi. Napakabaluktot ng mga hanay ng batang gumanap bilang ikaw. 'Tumpak,' sabi ni Ina."
+  },
+  {
+   "en": "Lina sleeps in the sheep costume now. Your wool. So you're half the reason she's warm. Saohagölö.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.26.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Natutulog na si Lina suot ang kostyum na tupa. Ang lana mo. Kaya kalahati ng dahilan kung bakit siya mainit ay ikaw. Saohagölö."
+  },
+  {
+   "en": "Ferry came home and fixed my roof without a word. That is a word, I suppose. A long one.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.27.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Umuwi si Ferry at inayos ang bubong ko nang walang salita. Salita na rin iyon, siguro. Isang mahaba."
+  },
+  {
+   "en": "Ferry and I talk now. About wood, mostly. Yesterday about rain. Next year, who knows, maybe about the field.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.28.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nag-uusap na kami ni Ferry. Tungkol sa kahoy, kadalasan. Kahapon, tungkol sa ulan. Sa susunod na taon, sino'ng nakakaalam, baka tungkol sa bukid."
+  },
+  {
+   "en": "They say the sun drives your pump now. In my day the sun drove me. Up the ladder, down the ladder.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.29.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang araw na raw ang nagpapatakbo sa bomba mo. Noong panahon ko, ang araw ang nagpapatakbo sa akin. Akyat sa hagdan, baba sa hagdan."
+  },
+  {
+   "en": "Ferry wanted to sell. You came to sell. Then a city man stood at your gate with money, and you stayed. I'm still thinking about that.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.30.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Gustong magbenta ni Ferry. Pumunta ka rito para magbenta. Tapos may taga-lungsod na tumayo sa gate mo dala ang pera, at nanatili ka. Iniisip ko pa rin iyon."
+  },
+  {
+   "en": "Ina and Aminah sat on my porch and laughed like it was 1974. I sat inside. Not invited. Fifty years, still not invited.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.31.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Umupo sina Ina at Aminah sa beranda ko at nagtawanan na parang 1974. Nasa loob ako. Hindi imbitado. Limampung taon, hindi pa rin imbitado."
+  },
+  {
+   "en": "A storm like that, and nobody up a ladder at your place. Your grandfather would have stayed up anyway, watching it not need him.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.32.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ganoong bagyo, at walang nasa hagdan sa inyo. Gising pa rin sana ang lolo mo, pinapanood itong hindi siya kailangan."
+  },
+  {
+   "en": "Three keepers! Wires, animals, the rest. In my day we'd have needed thirty men and a buffalo.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.33.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tatlong tagabantay! Wiring, hayop, at ang iba pa. Noong panahon ko, kakailanganin namin ng tatlumpung lalaki at isang kalabaw."
+  },
+  {
+   "en": "I made your grandfather a stool once, for his step. Did you find it? Sit on it. A stool is for sitting, not for missing someone.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.34.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Iginawa ko minsan ang lolo mo ng bangkito, para sa baitang niya. Nakita mo ba? Upuan mo. Ang bangkito ay para upuan, hindi para pangulilaan."
+  },
+  {
+   "en": "I said 'too thin' the first day. You're still thin. But you're ours now. That's not about weight.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.35.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sinabi kong 'masyadong payat' noong unang araw. Payat ka pa rin. Pero amin ka na ngayon. Hindi iyon tungkol sa timbang."
+  },
+  {
+   "en": "Jakarta has you back. Ina still sets your plate on Sundays. I eat it. Someone has to, or she worries.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.36.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nasa Jakarta ka na ulit. Naghahain pa rin si Ina ng plato mo tuwing Linggo. Kinakain ko. May kailangang kumain, o mag-aalala siya."
+  },
+  {
+   "en": "'Louder than him.' I hear it every time I hammer. Every nail. Ferry, louder. Ferry, louder.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.37.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "'Mas malakas pa sa kanya.' Naririnig ko iyan tuwing nagmamartilyo ako. Bawat pako. Ferry, mas malakas. Ferry, mas malakas."
+  },
+  {
+   "en": "Nobody shouted you into staying. I've been trying it. Not shouting. My throat hurts from the effort.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.38.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Walang sumigaw para manatili ka. Sinusubukan ko iyan. Ang hindi sumigaw. Masakit ang lalamunan ko sa pagpipigil."
+  },
+  {
+   "en": "Ina has told the whole street you took her side. She saved you the big piece twice. Traitor. Eat it.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.39.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ikinalat na ni Ina sa buong kalye na kumampi ka sa kanya. Dalawang beses ka niyang itinabi ng malaking piraso. Traydor. Kainin mo."
+  },
+  {
+   "en": "Ferry reads the letters, one a night, with his finger, like me. He's at March. I wrote a lot about rain.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.40.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Binabasa ni Ferry ang mga liham, isa bawat gabi, gamit ang daliri, tulad ko. Nasa Marso na siya. Marami akong isinulat tungkol sa ulan."
+  },
+  {
+   "en": "I read Ferry the first letter. Out loud. Ina cried, Lina took my pulse, Rozi beeped. Ferry said: 'Again, Bapak.'",
+   "ref": "talk_elders.POOLS.yasokhi.lines.41.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Binasa ko kay Ferry ang unang liham. Nang malakas. Umiyak si Ina, kinuha ni Lina ang pulso ko, nag-beep si Rozi. Sabi ni Ferry: 'Ulit, Bapak.'"
+  },
+  {
+   "en": "Ina will turn this into something and make you eat half of it. That's how a gift works in this house. Saohagölö.",
+   "ref": "talk_elders.POOLS.yasokhi.love",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Gagawin itong kung ano ni Ina at ipapakain sa iyo ang kalahati. Ganyan ang regalo sa bahay na ito. Saohagölö."
+  },
+  {
+   "en": "For us? Ina! The farmer brought something! ...She'll say it's too much. It isn't. Thank you.",
+   "ref": "talk_elders.POOLS.yasokhi.like",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Para sa amin? Ina! May dala ang magsasaka! ...Sasabihin niyang sobra. Hindi naman. Salamat."
+  },
+  {
+   "en": "Mushrooms like this? Ina says too chewy, she's only got the teeth she's got. I agree with her. Out loud. For peace.",
+   "ref": "talk_elders.POOLS.yasokhi.dislike",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ganitong kabute? Sabi ni Ina, masyadong makunat, iyon lang ang ngipin niya. Sang-ayon ako sa kanya. Nang malakas. Para sa kapayapaan."
+  },
+  {
+   "en": "Ferry",
+   "ref": "talk_elders.POOLS.yasokhi.topics.ferry.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ferry"
+  },
+  {
+   "en": "Fifty years in this cottage. The river has moved more than we have. Ina says that's her line and she said it first.",
+   "ref": "talk_elders.POOLS.yasokhi.topics.you.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Limampung taon sa kubong ito. Mas madalas pang lumipat ang ilog kaysa sa amin. Sabi ni Ina, linya niya iyan at siya ang unang nagsabi."
+  },
+  {
+   "en": "Forty years a carpenter. Every house on this road has a beam I swore at. They're all still standing.",
+   "ref": "talk_elders.POOLS.yasokhi.topics.you.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Apatnapung taong karpintero. Bawat bahay sa daang ito ay may biga na minura ko. Nakatayo pa rin silang lahat."
+  },
+  {
+   "en": "Ina cooks, I taste. A fair division of labour. She says it isn't. That's also part of the division.",
+   "ref": "talk_elders.POOLS.yasokhi.topics.you.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Si Ina ang nagluluto, ako ang tumitikim. Patas na hatian ng trabaho. Sabi niya, hindi. Bahagi rin iyon ng hatian."
+  },
+  {
+   "en": "Lina gave Pak Halawa a check-up at the bus stop. She says his heart is 'loud, like the bus'. He was very proud.",
+   "ref": "talk_elders.POOLS.yasokhi.topics.news.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ini-check-up ni Lina si Pak Halawa sa hintuan ng bus. Ang puso raw niya ay 'maingay, parang bus'. Proud na proud siya."
+  },
+  {
+   "en": "Rozi wants to drive Pak Jeremi's tractor. Pak Jeremi said yes. I said no. Ina said 'over my body'. Rozi said beep.",
+   "ref": "talk_elders.POOLS.yasokhi.topics.news.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Gustong imaneho ni Rozi ang traktora ni Pak Jeremi. Pumayag si Pak Jeremi. Sabi ko, hindi. Sabi ni Ina, 'dadaan ka muna sa katawan ko'. Sabi ni Rozi, beep."
+  },
+  {
+   "en": "Pak Ndruru delivered a letter to the wrong house and stayed for tea. Then lunch. The letter was for him.",
+   "ref": "talk_elders.POOLS.yasokhi.topics.news.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Naghatid si Pak Ndruru ng liham sa maling bahay at nakitsaa. Tapos nananghalian. Para sa kanya pala ang liham."
+  },
+  {
+   "en": "Ferry is our second. He wanted to sell the river field. I said a field is not sold. He said I loved it more than him.",
+   "ref": "talk_elders.POOLS.yasokhi.topics.ferry.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Si Ferry ang pangalawa namin. Gusto niyang ibenta ang bukid sa tabi ng ilog. Sabi ko, hindi ibinebenta ang bukid. Sabi niya, mas mahal ko raw iyon kaysa sa kanya."
+  },
+  {
+   "en": "He welds ships in Batam. Three years now. He calls the children, not me. I sit by the phone with the paper upside down.",
+   "ref": "talk_elders.POOLS.yasokhi.topics.ferry.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nagwe-weld siya ng barko sa Batam. Tatlong taon na. Ang mga bata ang tinatawagan niya, hindi ako. Umuupo ako sa tabi ng telepono, baligtad ang hawak na diyaryo."
+  },
+  {
+   "en": "He used to fix the roof every rain without being asked. Now it leaks and I let it. I don't know why. Yes, I do.",
+   "ref": "talk_elders.POOLS.yasokhi.topics.ferry.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dati, inaayos niya ang bubong tuwing umuulan nang hindi inuutusan. Ngayon tumutulo at hinahayaan ko. Hindi ko alam kung bakit. Alam ko pala."
+  },
+  {
+   "en": "Ina wants to cook for the grandchildren: could you bring {what} by day {day}? In my day I'd fetch it myself. Knees.",
+   "ref": "talk_elders.POOLS.yasokhi.ask",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Gustong ipagluto ni Ina ang mga apo: puwede mo bang dalhin ang {what} pagsapit ng araw {day}? Noong panahon ko, ako mismo ang kukuha. Tuhod."
+  },
+  {
+   "en": "Bless you! Rozi, Lina, say thank you to the farmer! ...Louder. Rozi, in words, not beeps.",
+   "ref": "talk_elders.POOLS.yasokhi.thanks",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pagpalain ka! Rozi, Lina, magpasalamat kayo sa magsasaka! ...Mas malakas. Rozi, sa salita, hindi sa beep."
+  },
+  {
+   "en": "Rozi holds the string, Lina runs, and the kite climbs on the sea breeze until it's a red dot over the river. Ina claps from the porch.",
+   "ref": "talk_elders.POOLS.yasokhi.act",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hawak ni Rozi ang tali, tumatakbo si Lina, at umaakyat ang saranggola sa simoy ng dagat hanggang maging pulang tuldok sa ibabaw ng ilog. Pumapalakpak si Ina mula sa beranda."
+  },
+  {
+   "en": "Ama Dodo, from the harbour. Dodo's father, so: Ama Dodo. The tax office has my other name. You'll want fish cheap.",
+   "ref": "talk_elders.POOLS.dodo.greet.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ama Dodo, taga-daungan. Tatay ni Dodo, kaya: Ama Dodo. Nasa opisina ng buwis ang iba kong pangalan. Gusto mo siguro ng murang isda."
+  },
+  {
+   "en": "Farmer. Sit on the jetty. The fish are thinking about it.",
+   "ref": "talk_elders.POOLS.dodo.greet.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Magsasaka. Umupo ka sa pantalan. Pinag-iisipan pa ng mga isda."
+  },
+  {
+   "en": "Ah, the farmer. The fish were biting today. Then Dodo sang.",
+   "ref": "talk_elders.POOLS.dodo.greet.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ah, ang magsasaka. Kumakagat ang mga isda kanina. Tapos kumanta si Dodo."
+  },
+  {
+   "en": "Assalamualaikum, farmer. Mud on your hands. Good. Mud is honest. Like fish.",
+   "ref": "talk_elders.POOLS.dodo.greet.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Assalamualaikum, magsasaka. May putik ang mga kamay mo. Mabuti. Tapat ang putik. Parang isda."
+  },
+  {
+   "en": "My friend. Sit, the evening is the best part. Halimah sent smoked fish. Six. I ate one. Five.",
+   "ref": "talk_elders.POOLS.dodo.greet.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kaibigan. Umupo ka, ang gabi ang pinakamagandang bahagi. Nagpadala si Halimah ng tinapang isda. Anim. Kumain ako ng isa. Lima."
+  },
+  {
+   "en": "Farmer. Good. I need someone to agree with me about the weather. Dodo disagrees with everything now. He's twelve.",
+   "ref": "talk_elders.POOLS.dodo.greet.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Magsasaka. Mabuti. Kailangan ko ng sasang-ayon sa akin tungkol sa panahon. Kinokontra na ni Dodo ang lahat ngayon. Labindalawa na siya."
+  },
+  {
+   "en": "You. Sit. The sea is flat, nothing to say. That's the best kind of day, with the right person.",
+   "ref": "talk_elders.POOLS.dodo.greet.3.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ikaw. Umupo ka. Patag ang dagat, walang masabi. Iyan ang pinakamagandang klase ng araw, kasama ang tamang tao."
+  },
+  {
+   "en": "There's always a seat for you on the Harapan Baru. Not the front. That's Dodo's. But a seat.",
+   "ref": "talk_elders.POOLS.dodo.greet.3.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Laging may upuan para sa iyo sa Harapan Baru. Hindi sa harap. Kay Dodo iyon. Pero upuan."
+  },
+  {
+   "en": "The sea decides. I just show up early so it can't say I wasn't there.",
+   "ref": "talk_elders.POOLS.dodo.chat.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang dagat ang nagpapasya. Maaga lang akong dumarating para hindi niya masabing wala ako."
+  },
+  {
+   "en": "Don't say 'seafood'. It's fish. Octopus. Crab. Nobody calls your kangkung 'landfood'.",
+   "ref": "talk_elders.POOLS.dodo.chat.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Huwag mong sabihing 'seafood'. Isda iyan. Pugita. Alimango. Walang tumatawag sa kangkung mo na 'landfood'."
+  },
+  {
+   "en": "My boat is older than me in spirit. We don't discuss it.",
+   "ref": "talk_elders.POOLS.dodo.chat.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mas matanda pa sa akin ang bangka ko, sa diwa. Hindi namin iyon pinag-uusapan."
+  },
+  {
+   "en": "Halimah smokes fish behind the house and sells it next to Ina Mawar. Two loud women. One quiet fish.",
+   "ref": "talk_elders.POOLS.dodo.chat.3",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nagtitinapa ng isda si Halimah sa likod ng bahay at nagtitinda katabi ni Ina Mawar. Dalawang maingay na babae. Isang tahimik na isda."
+  },
+  {
+   "en": "Pak Imam prays before a trip, then blames the weather anyway. I blame the weather first. Saves time.",
+   "ref": "talk_elders.POOLS.dodo.chat.4",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nagdarasal si Pak Imam bago pumalaot, tapos sinisisi pa rin ang panahon. Ako, inuuna ko nang sisihin ang panahon. Tipid sa oras."
+  },
+  {
+   "en": "Pak Darto says bees are smarter than fish. I say bees never fed a harbour. He brings honey to prove it. I eat it. Still wrong.",
+   "ref": "talk_elders.POOLS.dodo.chat.5",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sabi ni Pak Darto, mas matalino ang bubuyog kaysa isda. Sabi ko, kailanman ay hindi nakapagpakain ng daungan ang bubuyog. Nagdadala siya ng pulot para patunayan. Kinakain ko. Mali pa rin siya."
+  },
+  {
+   "en": "Talewu bay is calm, but past the point it's open ocean. Respect it. It won't respect you back.",
+   "ref": "talk_elders.POOLS.dodo.chat.6",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kalmado ang look ng Talewu, pero lampas sa tangos, laot na. Igalang mo iyon. Hindi ka nito igagalang pabalik."
+  },
+  {
+   "en": "Pak Halawa's father skippered the boat my father crewed. Now Halawa drives a bus. The sea let him go. Lucky man. Or not.",
+   "ref": "talk_elders.POOLS.dodo.chat.7",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang tatay ni Pak Halawa ang kapitan ng bangkang pinagtatrabahuhan ng tatay ko. Ngayon, nagmamaneho ng bus si Halawa. Pinakawalan siya ng dagat. Suwerte. O hindi."
+  },
+  {
+   "en": "Dodo worships Yuni's brother Dani. Dani crews the Sibolga run with an anchor drawn on his arm. In pen. I worship pens that wash off.",
+   "ref": "talk_elders.POOLS.dodo.chat.8",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sinasamba ni Dodo si Dani, ang kuya ni Yuni. Tripulante si Dani sa biyaheng Sibolga, may angklang nakaguhit sa braso. Gamit ang ballpen. Ang sinasamba ko, ballpen na nabubura."
+  },
+  {
+   "en": "The old story says the island called 'Olayo! Here!' to two lost fishermen. My version: a very loud goat. Faogöli won't let me tell it.",
+   "ref": "talk_elders.POOLS.dodo.chat.9",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sabi ng lumang kuwento, sumigaw ang isla ng 'Olayo! Dito!' sa dalawang naligaw na mangingisda. Ang bersyon ko: isang napakaingay na kambing. Ayaw akong pakuwentuhin ni Faogöli."
+  },
+  {
+   "en": "Octopus goes on ice to Gawalo, then the ferry to Sibolga. The octopus travels more than I do. It's earned it.",
+   "ref": "talk_elders.POOLS.dodo.chat.10",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Isinasakay sa yelo ang pugita papuntang Gawalo, tapos sa ferry papuntang Sibolga. Mas malayo pa ang nalalakbay ng pugita kaysa sa akin. Karapat-dapat naman."
+  },
+  {
+   "en": "Dodo's real name is Muhammad Ridho. As a baby he couldn't say Ridho. He said Dodo. Now the whole coast can't say it either.",
+   "ref": "talk_elders.POOLS.dodo.chat.11",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang tunay na pangalan ni Dodo ay Muhammad Ridho. Noong sanggol siya, hindi niya masabi ang Ridho. Dodo ang nasabi niya. Ngayon, hindi na rin ito masabi ng buong baybayin."
+  },
+  {
+   "en": "Rain. The fish don't mind. Halimah minds, for the smoking racks. So I mind.",
+   "ref": "talk_elders.POOLS.dodo.lines.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ulan. Walang pakialam ang mga isda. May pakialam si Halimah, dahil sa patuyuan ng tinapa. Kaya may pakialam ako."
+  },
+  {
+   "en": "Storm. The sea decided no. Boats tied, nets in, Dodo sulking. Everything in its place.",
+   "ref": "talk_elders.POOLS.dodo.lines.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bagyo. Nagpasya ang dagat: hindi. Nakatali ang mga bangka, nasa loob ang mga lambat, nagtatampo si Dodo. Lahat nasa lugar."
+  },
+  {
+   "en": "Flat sea, clear sky. Alhamdulillah. No fish today, it's you, not the weather. I'll still blame the weather.",
+   "ref": "talk_elders.POOLS.dodo.lines.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Patag ang dagat, maaliwalas ang langit. Alhamdulillah. Walang isda ngayon, ikaw ang may kasalanan, hindi ang panahon. Sisisihin ko pa rin ang panahon."
+  },
+  {
+   "en": "Hot. The fish go deep. I'd go deep too, if I could swim more than... if I wanted to.",
+   "ref": "talk_elders.POOLS.dodo.lines.3.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mainit. Lumalalim ang mga isda. Lalalim din ako, kung kaya kong lumangoy nang higit sa... kung gusto ko."
+  },
+  {
+   "en": "Can't sleep before a trip either? Lie still and listen. If the palms are quiet, we go. Tonight they're quiet. Come.",
+   "ref": "talk_elders.POOLS.dodo.lines.4.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hindi ka rin makatulog bago pumalaot? Humiga ka lang at makinig. Kapag tahimik ang mga palma, aalis tayo. Tahimik sila ngayong gabi. Halika."
+  },
+  {
+   "en": "Dry season. Calm mornings, long days, octopus. My hands smell of it until the rains. Halimah sleeps facing the wall.",
+   "ref": "talk_elders.POOLS.dodo.lines.5.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tag-init. Kalmadong umaga, mahahabang araw, pugita. Amoy-pugita ang kamay ko hanggang tag-ulan. Nakaharap sa pader kung matulog si Halimah."
+  },
+  {
+   "en": "Kemarau. The river mouth goes shallow and the catfish crowd in. Don't tell anyone. Except you.",
+   "ref": "talk_elders.POOLS.dodo.lines.6.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kemarau, ang tag-init. Bumababaw ang bunganga ng ilog at nagsisiksikan ang hito. Huwag mong sabihin kahit kanino. Maliban sa iyo."
+  },
+  {
+   "en": "Pancaroba. The wind can't decide. Neither can the fish. Neither can I. We wait together.",
+   "ref": "talk_elders.POOLS.dodo.lines.7.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pancaroba. Hindi makapagpasya ang hangin. Ganoon din ang mga isda. Ganoon din ako. Sabay kaming naghihintay."
+  },
+  {
+   "en": "South-west swell coming. Soon it's home, nets, and arguing with the radio. The radio wins. It has a louder voice.",
+   "ref": "talk_elders.POOLS.dodo.lines.8.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Paparating ang alon mula timog-kanluran. Malapit nang uwian, lambat, at pakikipagtalo sa radyo. Ang radyo ang nananalo. Mas malakas ang boses niya."
+  },
+  {
+   "en": "Wet season. Half the days on the water, half on the harbour wall mending nets with Pak Imam. He talks, I knot.",
+   "ref": "talk_elders.POOLS.dodo.lines.9.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tag-ulan. Kalahati ng mga araw sa tubig, kalahati sa pader ng daungan, nagtatahi ng lambat kasama si Pak Imam. Siya ang nagsasalita, ako ang nagbubuhol."
+  },
+  {
+   "en": "Swell from the south-west. The sea said no. Halimah said good, fix the roof. The sea is easier to argue with.",
+   "ref": "talk_elders.POOLS.dodo.lines.10.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Alon mula sa timog-kanluran. Sabi ng dagat, hindi. Sabi ni Halimah, mabuti, ayusin mo ang bubong. Mas madaling makipagtalo sa dagat."
+  },
+  {
+   "en": "Rains ending. Boats getting washed for Pekan Talewu. Dodo has painted our name three times. It's getting thicker.",
+   "ref": "talk_elders.POOLS.dodo.lines.11.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Patapos na ang ulan. Hinuhugasan ang mga bangka para sa Pekan Talewu. Tatlong beses nang pininturahan ni Dodo ang pangalan namin. Kumakapal na."
+  },
+  {
+   "en": "End of the rains. The turtles come back to the beach soon. They don't need a ticket. Remember that.",
+   "ref": "talk_elders.POOLS.dodo.lines.12.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Katapusan ng tag-ulan. Babalik na ang mga pawikan sa dalampasigan. Hindi nila kailangan ng tiket. Tandaan mo iyan."
+  },
+  {
+   "en": "Hari Sowaya. Your market day, not mine. But Halimah sells smoked fish to the full baskets. Everybody eats fish on a farmer's day.",
+   "ref": "talk_elders.POOLS.dodo.lines.13.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hari Sowaya. Araw mo sa palengke, hindi akin. Pero nagbebenta si Halimah ng tinapa sa mga punong basket. Kumakain ng isda ang lahat sa araw ng magsasaka."
+  },
+  {
+   "en": "Hari Ulayang. Dodo flew a kite off the boat once. Caught a gull. Let it go. The gull wasn't grateful.",
+   "ref": "talk_elders.POOLS.dodo.lines.14.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hari Ulayang. Minsan, nagpalipad si Dodo ng saranggola mula sa bangka. Nakahuli ng ibong-dagat. Pinakawalan niya. Hindi nagpasalamat ang ibon."
+  },
+  {
+   "en": "Hari Sowuli. I bring a coconut seedling every year. Fishermen plant coconuts. They float home if they have to.",
+   "ref": "talk_elders.POOLS.dodo.lines.15.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hari Sowuli. Nagdadala ako ng punla ng niyog taon-taon. Niyog ang itinatanim ng mangingisda. Lumulutang itong pauwi kung kailangan."
+  },
+  {
+   "en": "Pekan Talewu. Our day. Boats shining, jetty full, and Ina Mawar selling my fish for more than I do. Next to my wife.",
+   "ref": "talk_elders.POOLS.dodo.lines.16.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pekan Talewu. Araw namin. Makikinang ang mga bangka, puno ang pantalan, at ibinebenta ni Ina Mawar ang isda ko nang mas mahal kaysa sa akin. Katabi ng asawa ko."
+  },
+  {
+   "en": "This year they read the Odulö names on the jetty. One of them is Muhammad Ridho. My son. I'm fine. It's the diesel.",
+   "ref": "talk_elders.POOLS.dodo.lines.17.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ngayong taon, binasa nila sa pantalan ang mga pangalan para sa Odulö. Isa roon si Muhammad Ridho. Anak ko. Ayos lang ako. Usok lang ng krudo iyan."
+  },
+  {
+   "en": "Malam Sinaru. Dodo wants to float his lamp from the boat. I said from the jetty. He heard 'boat'.",
+   "ref": "talk_elders.POOLS.dodo.lines.18.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Malam Sinaru. Gusto ni Dodo na palutangin ang ilaw niya mula sa bangka. Sabi ko, mula sa pantalan. 'Bangka' ang narinig niya."
+  },
+  {
+   "en": "Night. I sleep early. The sea gets up at four, and it doesn't wait for anybody.",
+   "ref": "talk_elders.POOLS.dodo.lines.19.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Gabi. Maaga akong matulog. Bumabangon ang dagat nang alas-kuwatro, at wala itong hinihintay."
+  },
+  {
+   "en": "The lighthouse blinks, the boats knock together, Halimah snores. Talewu's lullaby. Don't tell her I said snores.",
+   "ref": "talk_elders.POOLS.dodo.lines.20.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kumikislap ang parola, nagbabanggaan ang mga bangka, humihilik si Halimah. Ang oyayi ng Talewu. Huwag mong sabihin sa kanyang sinabi kong humihilik siya."
+  },
+  {
+   "en": "Morning. Already back. Three octopus, one argument with Pak Imam. Alhamdulillah for both.",
+   "ref": "talk_elders.POOLS.dodo.lines.21.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Umaga. Nakabalik na ako. Tatlong pugita, isang pagtatalo kay Pak Imam. Alhamdulillah sa dalawa."
+  },
+  {
+   "en": "The engine purrs now. Your grandfather rebuilt it once on his kitchen floor. Your grandmother stepped over pistons for a month.",
+   "ref": "talk_elders.POOLS.dodo.lines.22.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Umuugong na nang maayos ang makina. Minsan itong binuo ulit ng lolo mo sa sahig ng kusina niya. Isang buwang humahakbang sa mga piston si Nenek."
+  },
+  {
+   "en": "Halimah asked how the farmer fixed in an hour what coughed for a year. I said: the sea decides. She didn't accept that.",
+   "ref": "talk_elders.POOLS.dodo.lines.23.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tinanong ni Halimah kung paano naayos ng magsasaka sa isang oras ang umuubo nang isang taon. Sabi ko: ang dagat ang nagpapasya. Hindi niya tinanggap iyon."
+  },
+  {
+   "en": "Past the reef, and he didn't need me. Not once. A father should be happy. I am. Leave me alone a minute.",
+   "ref": "talk_elders.POOLS.dodo.lines.24.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lampas sa bahura, at hindi niya ako kinailangan. Ni minsan. Dapat masaya ang ama. Masaya ako. Iwan mo muna ako sandali."
+  },
+  {
+   "en": "You needed a bucket out there. Twice. Dodo told the whole harbour. They call you 'the bucket' now. With respect.",
+   "ref": "talk_elders.POOLS.dodo.lines.25.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kinailangan mo ng timba roon. Dalawang beses. Ikinuwento ni Dodo sa buong daungan. 'Ang timba' na ang tawag nila sa iyo. Nang may paggalang."
+  },
+  {
+   "en": "Dodo's first catch as captain. The first fish went up the street uncleaned, to the oldest man who can't fish. Odulö. Proper.",
+   "ref": "talk_elders.POOLS.dodo.lines.26.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Unang huli ni Dodo bilang kapitan. Dinala paakyat ng kalye ang unang isda nang hindi nililinis, sa pinakamatandang lalaking hindi na makapangisda. Odulö. Tama."
+  },
+  {
+   "en": "Six of his fish are in your pond. He visits them. He says hello to them. Twelve years old. Hello, to fish.",
+   "ref": "talk_elders.POOLS.dodo.lines.27.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Anim sa mga isda niya ang nasa pond mo. Binibisita niya sila. Kinakamusta niya. Labindalawang taon. Kinakamusta, ang isda."
+  },
+  {
+   "en": "The sun runs your pump now, I hear. On the water the sun just runs me into the ground. Good for you.",
+   "ref": "talk_elders.POOLS.dodo.lines.28.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang araw na raw ang nagpapatakbo sa bomba mo. Sa tubig, pinapatakbo lang ako ng araw hanggang bumagsak. Mabuti para sa iyo."
+  },
+  {
+   "en": "Fifty thousand at your gate, and you said no. The harbour heard by dark. The harbour approves. Quietly.",
+   "ref": "talk_elders.POOLS.dodo.lines.29.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Limampung libo sa gate mo, at tumanggi ka. Narinig ng daungan bago dumilim. Sang-ayon ang daungan. Nang tahimik."
+  },
+  {
+   "en": "Your grandmother asked Halimah after the engine. She remembers the pistons. Forty-eight, she says. There are four.",
+   "ref": "talk_elders.POOLS.dodo.lines.30.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kinumusta ni Nenek kay Halimah ang makina. Naaalala niya ang mga piston. Apatnapu't walo raw. Apat lang iyon."
+  },
+  {
+   "en": "Storm night, and your farm didn't need you. Like Dodo past the reef. Hard thing to watch. Good thing to have.",
+   "ref": "talk_elders.POOLS.dodo.lines.31.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Gabi ng bagyo, at hindi ka kinailangan ng bukid mo. Parang si Dodo lampas sa bahura. Mahirap panoorin. Magandang magkaroon."
+  },
+  {
+   "en": "Three keepers, promised out loud. On the water we'd say: crew. Pick crew like that and you can sleep.",
+   "ref": "talk_elders.POOLS.dodo.lines.32.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tatlong tagabantay, nangako nang malakas. Sa tubig, ang tawag namin: tripulante. Pumili ka ng ganyang tripulante at makakatulog ka."
+  },
+  {
+   "en": "Twenty-five years on the water. I can swim four strokes. Five if a shark is watching. Halimah knows. Now you. And the shark.",
+   "ref": "talk_elders.POOLS.dodo.lines.33.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dalawampu't limang taon sa tubig. Kaya kong lumangoy nang apat na kampay. Lima kung may nanonood na pating. Alam ni Halimah. Ngayon, ikaw. At ang pating."
+  },
+  {
+   "en": "Your grandfather prayed beside me at Jumat, third row. I keep his place empty. Pak Imam lets me. Some Fridays, you could sit there.",
+   "ref": "talk_elders.POOLS.dodo.lines.34.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Katabi ko sa pagdarasal ang lolo mo tuwing Jumat, ikatlong hanay. Iniiwan kong bakante ang puwesto niya. Pumapayag si Pak Imam. May mga Biyernes na puwede kang umupo roon."
+  },
+  {
+   "en": "Jakarta has you, the farm runs itself, and I have your fish. Every Friday, the first one, like with him. It waits in the ice.",
+   "ref": "talk_elders.POOLS.dodo.lines.35.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nasa Jakarta ka, kusang tumatakbo ang bukid, at nasa akin ang isda mo. Tuwing Biyernes, ang unang huli, tulad ng sa kanya. Naghihintay ito sa yelo."
+  },
+  {
+   "en": "Wore the vest today. Dodo wore two. Halimah laughed so hard she dropped the smoked fish. Orange is still terrible.",
+   "ref": "talk_elders.POOLS.dodo.lines.36.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Isinuot ko ang vest ngayon. Dalawa ang suot ni Dodo. Tawang-tawa si Halimah, nabitawan niya ang tinapa. Pangit pa rin ang orange."
+  },
+  {
+   "en": "Calm water today. Perfect for... fishing. Stop looking at me like that, you and your questions.",
+   "ref": "talk_elders.POOLS.dodo.lines.37.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kalmado ang tubig ngayon. Perpekto para sa... pangingisda. Huwag mo akong tingnan nang ganyan, ikaw at ang mga tanong mo."
+  },
+  {
+   "en": "I asked Dodo what he'd rather carry. He said the net. Then Aisyah. Then the net again. A good order.",
+   "ref": "talk_elders.POOLS.dodo.lines.38.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tinanong ko si Dodo kung ano ang mas gusto niyang buhatin. Sabi niya, ang lambat. Tapos si Aisyah. Tapos ang lambat ulit. Magandang pagkakasunod."
+  },
+  {
+   "en": "I asked the harbour, like you said. Forty men, one argument, Pak Imam's tea. Nobody agrees yet. Everybody came.",
+   "ref": "talk_elders.POOLS.dodo.lines.39.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tinanong ko ang daungan, tulad ng sabi mo. Apatnapung lalaki, isang pagtatalo, tsaa ni Pak Imam. Wala pang nagkakasundo. Dumating ang lahat."
+  },
+  {
+   "en": "Told Dodo: one season, and he calls every Friday. He's practising the call already. Into a coconut. 'Papa, I'm fine.'",
+   "ref": "talk_elders.POOLS.dodo.lines.40.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sabi ko kay Dodo: isang season, at tatawag siya tuwing Biyernes. Nagpapraktis na siya ng tawag. Sa niyog. 'Papa, ayos lang ako.'"
+  },
+  {
+   "en": "My son is teaching the Pendeta to float. I watch from the boat and take notes. For a friend.",
+   "ref": "talk_elders.POOLS.dodo.lines.41.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tinuturuan ng anak ko ang Pendeta na lumutang. Nanonood ako mula sa bangka at nagsusulat ng tala. Para sa isang kaibigan."
+  },
+  {
+   "en": "I told him I was scared. He hugged me on the jetty, smelling of bait. Everyone saw. I didn't mind. Don't tell them.",
+   "ref": "talk_elders.POOLS.dodo.lines.42.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sinabi kong natatakot ako. Niyakap niya ako sa pantalan, amoy-pain. Nakita ng lahat. Hindi ko inintindi. Huwag mong sasabihin sa kanila."
+  },
+  {
+   "en": "For me? Halimah will say I'm spoiled. I am. Alhamdulillah. Don't stop.",
+   "ref": "talk_elders.POOLS.dodo.love",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Para sa akin? Sasabihin ni Halimah na spoiled ako. Totoo. Alhamdulillah. Huwag kang titigil."
+  },
+  {
+   "en": "Thank you. In return, one fish story, true and small. Every fish story is small when it's true.",
+   "ref": "talk_elders.POOLS.dodo.like",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Salamat. Kapalit nito, isang kuwento ng isda, totoo at maliit. Maliit ang bawat kuwento ng isda kapag totoo."
+  },
+  {
+   "en": "Fish. You brought a fisherman fish. That's sand to the beach. ...Halimah will smoke it. Thank you. I think.",
+   "ref": "talk_elders.POOLS.dodo.dislike",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Isda. Dinalhan mo ng isda ang mangingisda. Parang nagdala ka ng buhangin sa dalampasigan. ...Titinapain iyan ni Halimah. Salamat. Siguro."
+  },
+  {
+   "en": "The sea",
+   "ref": "talk_elders.POOLS.dodo.topics.sea.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang dagat"
+  },
+  {
+   "en": "The sea pays, but only on its own days. A fisherman learns patience or goes hungry. I learned both.",
+   "ref": "talk_elders.POOLS.dodo.topics.you.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nagbabayad ang dagat, pero sa sarili lang nitong mga araw. Natututo ng pasensya ang mangingisda o nagugutom. Natutunan ko pareho."
+  },
+  {
+   "en": "Halimah, Dodo, Aisyah, the Harapan Baru. In that order. Don't tell the boat.",
+   "ref": "talk_elders.POOLS.dodo.topics.you.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Si Halimah, si Dodo, si Aisyah, ang Harapan Baru. Sa ganyang pagkakasunod. Huwag mong sasabihin sa bangka."
+  },
+  {
+   "en": "I want Dodo to finish SMP and be a captain, not crew on another man's boat. His own name on the bow.",
+   "ref": "talk_elders.POOLS.dodo.topics.you.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Gusto kong matapos ni Dodo ang SMP at maging kapitan, hindi tripulante sa bangka ng iba. Sariling pangalan sa unahan ng bangka."
+  },
+  {
+   "en": "I threw a fish back yesterday. It looked sad. Pak Imam has told the whole harbour. A fisherman may have feelings, once a year.",
+   "ref": "talk_elders.POOLS.dodo.topics.news.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ibinalik ko sa dagat ang isang isda kahapon. Mukha siyang malungkot. Ikinalat na ni Pak Imam sa buong daungan. Puwedeng may damdamin ang mangingisda, minsan isang taon."
+  },
+  {
+   "en": "There's a new yellow sail on the water. Very fancy, very slow. The fish laugh at it. I heard them.",
+   "ref": "talk_elders.POOLS.dodo.topics.news.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "May bagong dilaw na layag sa tubig. Napaka-sosyal, napakabagal. Pinagtatawanan ito ng mga isda. Narinig ko."
+  },
+  {
+   "en": "Pak Darto says honey beats fish. I asked him to fry some honey. He's still thinking about it.",
+   "ref": "talk_elders.POOLS.dodo.topics.news.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sabi ni Pak Darto, mas magaling ang pulot kaysa isda. Sabi ko, iprito nga niya ang pulot. Pinag-iisipan pa niya."
+  },
+  {
+   "en": "My father taught me the swell on the turtle beach. You stand in the water and feel which way it pulls. No book does that.",
+   "ref": "talk_elders.POOLS.dodo.topics.sea.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Itinuro sa akin ng tatay ko ang alon sa dalampasigan ng mga pawikan. Tatayo ka sa tubig at mararamdaman mo kung saan ito humihila. Walang librong nakakagawa niyan."
+  },
+  {
+   "en": "Every year the turtles come up that beach in the dark. Nobody invites them, nobody sells them tickets. That's how a beach should be.",
+   "ref": "talk_elders.POOLS.dodo.topics.sea.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Taon-taon, umaakyat ang mga pawikan sa dalampasigang iyon sa dilim. Walang nag-iimbita, walang nagbebenta ng tiket. Ganyan dapat ang dalampasigan."
+  },
+  {
+   "en": "The big quake took my father's boat and half the jetty. We built both again. The sea owes us nothing. We owe it attention.",
+   "ref": "talk_elders.POOLS.dodo.topics.sea.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tinangay ng malaking lindol ang bangka ng tatay ko at ang kalahati ng pantalan. Itinayo namin ulit pareho. Walang utang sa amin ang dagat. Atensyon ang utang namin dito."
+  },
+  {
+   "en": "A boat from Sibolga wants {what} by day {day}. Can you help a fisherman? I'll pay. In money, not fish. Probably.",
+   "ref": "talk_elders.POOLS.dodo.ask",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "May bangka mula Sibolga na nangangailangan ng {what} pagsapit ng araw {day}. Matutulungan mo ba ang isang mangingisda? Magbabayad ako. Pera, hindi isda. Siguro."
+  },
+  {
+   "en": "Good. That's one I owe you. On the water we count, so I'll remember. Alhamdulillah.",
+   "ref": "talk_elders.POOLS.dodo.thanks",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mabuti. May utang ako sa iyo. Sa tubig, nagbibilang kami, kaya tatandaan ko. Alhamdulillah."
+  },
+  {
+   "en": "You sit on the jetty with Ama Dodo and little Dodo. Two catfish later, Dodo declares himself captain of the jetty, and his father lets him.",
+   "ref": "talk_elders.POOLS.dodo.act",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Umupo ka sa pantalan kasama si Ama Dodo at si Munting Dodo. Pagkaraan ng dalawang hito, idineklara ni Dodo ang sarili bilang kapitan ng pantalan, at hinayaan siya ng tatay niya."
+  }
+ ]
+}

@@ -1,0 +1,3073 @@
+{
+ "_meta": {
+  "chunk": "T4",
+  "lang": "ms",
+  "source_rev": "1c03b37"
+ },
+ "entries": [
+  {
+   "en": "Good mooorning, Molaö! Jeremi Gulö, forty years a radio voice in Medan, now farming the windy hill. Call me Bang Jeremi. Nobody does.",
+   "ref": "talk_road.POOLS.jeremy.greet.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Selamaaat pagi, Molaö! Jeremi Gulö, empat puluh tahun jadi suara radio di Medan, kini bertani di bukit berangin. Panggil saya Bang Jeremi. Tiada siapa pun panggil."
+  },
+  {
+   "en": "Ah! A new voice on the frequency! Jeremi Gulö, the hill with the enormous tractor. Yes, she's mine. No, she doesn't fit.",
+   "ref": "talk_road.POOLS.jeremy.greet.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ah! Suara baharu di frekuensi! Jeremi Gulö, bukit dengan traktor gergasi itu. Ya, dia milik saya. Tidak, dia tak muat."
+  },
+  {
+   "en": "Good aaafternoon, farmer! Today's listener of the day: you. Prize: nothing. Congratulations.",
+   "ref": "talk_road.POOLS.jeremy.greet.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Selamaaat petang, petani! Pendengar hari ini: kamu. Hadiah: tiada. Tahniah."
+  },
+  {
+   "en": "My co-host! Pull up a crate. Si Gajah is resting. By resting I mean stuck.",
+   "ref": "talk_road.POOLS.jeremy.greet.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Rakan juruacara saya! Tarik peti, duduk. Si Gajah sedang berehat. Berehat maksudnya tersangkut."
+  },
+  {
+   "en": "Ah, you. The elders call me Ama Daniel, the sheep call me nothing, and you call me by my name. Stay a while.",
+   "ref": "talk_road.POOLS.jeremy.greet.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ah, kamu. Orang tua-tua panggil saya Ama Daniel, biri-biri tak panggil apa-apa, dan kamu panggil nama saya. Duduklah sekejap."
+  },
+  {
+   "en": "Ya'ahowu, my friend! I practised that all morning. Pak Halawa says I still say it like a man from Medan.",
+   "ref": "talk_road.POOLS.jeremy.greet.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ya'ahowu, kawan! Saya berlatih sepanjang pagi. Pak Halawa kata saya masih sebut macam orang Medan."
+  },
+  {
+   "en": "You know, on air I always pictured one listener. Now I know what they look like. Muddier than I imagined.",
+   "ref": "talk_road.POOLS.jeremy.greet.3.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tahu tak, masa di udara saya selalu bayangkan seorang pendengar. Sekarang saya tahu rupanya. Lebih berlumpur daripada sangkaan."
+  },
+  {
+   "en": "Come up the hill, the wind's good and the kopi's better. No segments today. Just two people talking.",
+   "ref": "talk_road.POOLS.jeremy.greet.3.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Naiklah ke bukit, angin elok dan kopinya lebih elok. Tiada segmen hari ini. Dua orang berbual saja."
+  },
+  {
+   "en": "Bu Lusi says I bought the tractor first and the farm second. She's the accountant. She's right, and she's written it down.",
+   "ref": "talk_road.POOLS.jeremy.chat.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bu Lusi kata saya beli traktor dulu, ladang kemudian. Dia akauntan. Dia betul, dan dia dah catat."
+  },
+  {
+   "en": "I named her Si Gajah, the Elephant. She doesn't fit anywhere either. We understand each other.",
+   "ref": "talk_road.POOLS.jeremy.chat.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Saya namakan dia Si Gajah. Dia pun tak muat di mana-mana. Kami saling faham."
+  },
+  {
+   "en": "Si Gajah has three gears: slow, slower, and through the hedge.",
+   "ref": "talk_road.POOLS.jeremy.chat.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Si Gajah ada tiga gear: perlahan, lebih perlahan, dan tembus pagar hidup."
+  },
+  {
+   "en": "Somebody at the market called me 'the Medan man'. I was born two hundred metres from that market. Bah!",
+   "ref": "talk_road.POOLS.jeremy.chat.3",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ada orang di pasar panggil saya 'orang Medan'. Saya lahir dua ratus meter dari pasar itu. Bah!"
+  },
+  {
+   "en": "Voice exercises at half past five, aimed at the sheep. They've stopped running away. I'm choosing to call it respect.",
+   "ref": "talk_road.POOLS.jeremy.chat.4",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Latihan suara pukul lima setengah, dihalakan ke biri-biri. Mereka dah tak lari. Saya pilih untuk panggil itu hormat."
+  },
+  {
+   "en": "Kak Yuni says it's 'Kak', not 'Mbak'. Forty years in Medan, the word just falls out. She's very patient. Then she isn't.",
+   "ref": "talk_road.POOLS.jeremy.chat.5",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kak Yuni kata 'Kak', bukan 'Mbak'. Empat puluh tahun di Medan, perkataan itu terkeluar sendiri. Dia sangat sabar. Lepas itu tidak."
+  },
+  {
+   "en": "Pak Halawa still calls me Remi, like in SD. Fifty years, and the man has never once used my stage name.",
+   "ref": "talk_road.POOLS.jeremy.chat.6",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pak Halawa masih panggil saya Remi, macam zaman SD. Lima puluh tahun, tak sekali pun dia guna nama pentas saya."
+  },
+  {
+   "en": "On the radio you never let it go quiet. Dead air, we called it. Up here the silence is full of crickets. I'm learning to leave it.",
+   "ref": "talk_road.POOLS.jeremy.chat.7",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Di radio, jangan sesekali biar senyap. 'Udara mati', kami panggil. Di atas sini senyapnya penuh cengkerik. Saya sedang belajar membiarkannya."
+  },
+  {
+   "en": "Advice from a beginner: measure the gate before you buy the tractor. Then measure it again. Then buy a smaller tractor.",
+   "ref": "talk_road.POOLS.jeremy.chat.8",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nasihat daripada orang baru: ukur pintu pagar sebelum beli traktor. Kemudian ukur lagi. Kemudian beli traktor yang lebih kecil."
+  },
+  {
+   "en": "My farm shop has two shelves and a bell. I narrate every sale. Ina Mawar says it frightens customers. They come back, Ina.",
+   "ref": "talk_road.POOLS.jeremy.chat.9",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kedai ladang saya ada dua rak dan satu loceng. Setiap jualan saya ulas macam siaran langsung. Ina Mawar kata pelanggan takut. Mereka datang balik, Ina."
+  },
+  {
+   "en": "dr. Rina says wear a hat. I say a broadcaster's hair is his signal. She has a stethoscope, so she wins.",
+   "ref": "talk_road.POOLS.jeremy.chat.10",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "dr. Rina suruh pakai topi. Saya kata rambut penyiar ialah isyaratnya. Dia ada stetoskop, jadi dia menang."
+  },
+  {
+   "en": "Pak Darto told me wrong-season potatoes are a lesson, not a crop. I've had a very educational year.",
+   "ref": "talk_road.POOLS.jeremy.chat.11",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pak Darto kata kentang salah musim itu pelajaran, bukan tanaman. Tahun ini saya sangat terpelajar."
+  },
+  {
+   "en": "Weather for Molaö: wet. Outlook: wetter. Back to you, sheep.",
+   "ref": "talk_road.POOLS.jeremy.lines.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Cuaca untuk Molaö: basah. Ramalan: lebih basah. Kembali kepada kamu, biri-biri."
+  },
+  {
+   "en": "A storm! On air I'd play something soothing. Up here I've put Si Gajah in the shed and I'm talking to the roof.",
+   "ref": "talk_road.POOLS.jeremy.lines.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ribut! Di udara saya akan pasang lagu yang menenangkan. Di sini Si Gajah dah masuk bangsal dan saya bercakap dengan bumbung."
+  },
+  {
+   "en": "Clear skies over Bukit Angin. You can see Talewu lighthouse from my gate. What's left of my gate.",
+   "ref": "talk_road.POOLS.jeremy.lines.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Langit cerah di Bukit Angin. Rumah api Talewu nampak dari pintu pagar saya. Apa yang tinggal daripada pintu pagar saya."
+  },
+  {
+   "en": "Thirty-four degrees, and dr. Rina is watching from the road. Fine. A hat. For the ratings.",
+   "ref": "talk_road.POOLS.jeremy.lines.3.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tiga puluh empat darjah, dan dr. Rina memerhati dari jalan. Baiklah. Topi. Demi rating."
+  },
+  {
+   "en": "Rain on the tin roof. On air I'd have called it applause. With you sitting here, I'll just call it rain.",
+   "ref": "talk_road.POOLS.jeremy.lines.4.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hujan atas bumbung zink. Di udara saya akan panggil itu tepukan. Dengan kamu duduk di sini, saya panggil hujan saja."
+  },
+  {
+   "en": "Kemarau on the hill. The grass goes gold and the sheep go looking for greener opinions.",
+   "ref": "talk_road.POOLS.jeremy.lines.5.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kemarau di bukit. Rumput jadi keemasan dan biri-biri pergi mencari pendapat yang lebih hijau."
+  },
+  {
+   "en": "In Medan the dry season was traffic and dust. Here it's dust and Pak Halawa's bus throwing it at me. I missed it.",
+   "ref": "talk_road.POOLS.jeremy.lines.6.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Di Medan, musim kering bermaksud jem dan debu. Di sini debu dan bas Pak Halawa yang lontarkannya ke muka saya. Saya rindu."
+  },
+  {
+   "en": "Pancaroba. The wind turns round, and so does Si Gajah, without asking me first.",
+   "ref": "talk_road.POOLS.jeremy.lines.7.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pancaroba. Angin berpusing, begitu juga Si Gajah, tanpa minta izin saya dulu."
+  },
+  {
+   "en": "The first sea winds! Bukit Angin earns its name. I've weighed down the farm shop with two rocks and myself.",
+   "ref": "talk_road.POOLS.jeremy.lines.8.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Angin laut pertama! Bukit Angin layak dengan namanya. Saya tambat kedai ladang dengan dua ketul batu dan diri saya sendiri."
+  },
+  {
+   "en": "Wet season. Si Gajah sinks a hand's width a day. By the end of the rains she'll be a monument.",
+   "ref": "talk_road.POOLS.jeremy.lines.9.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Musim hujan. Si Gajah tenggelam sejengkal sehari. Hujan habis nanti, dia dah jadi tugu."
+  },
+  {
+   "en": "The mud up here eats sandals. I've lost three. Pak Ndruru says he'll deliver them if they ever turn up.",
+   "ref": "talk_road.POOLS.jeremy.lines.10.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lumpur di atas sini makan selipar. Dah tiga hilang. Pak Ndruru kata dia akan hantar kalau jumpa."
+  },
+  {
+   "en": "The rain's packing up. The hill smells green and my sheep look almost clean. Almost.",
+   "ref": "talk_road.POOLS.jeremy.lines.11.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hujan dah berkemas. Bukit berbau hijau dan biri-biri saya nampak hampir bersih. Hampir."
+  },
+  {
+   "en": "Half sun, half shower, all mud. Like the weather segment the night our weatherman fell asleep.",
+   "ref": "talk_road.POOLS.jeremy.lines.12.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Separuh cerah, separuh hujan, semuanya lumpur. Macam segmen cuaca malam juruhebah cuaca kami tertidur."
+  },
+  {
+   "en": "Hari Sowaya! The Olayo contest at the market. Ina Mawar will win. I'll come second, loudly.",
+   "ref": "talk_road.POOLS.jeremy.lines.13.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hari Sowaya! Pertandingan Olayo di pasar. Ina Mawar akan menang. Saya tempat kedua, dengan lantang."
+  },
+  {
+   "en": "Full-basket day. My basket holds two eggs and one very proud cucumber. It's about taking part.",
+   "ref": "talk_road.POOLS.jeremy.lines.14.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hari bakul penuh. Bakul saya ada dua biji telur dan sebiji timun yang sangat bangga. Yang penting menyertai."
+  },
+  {
+   "en": "Hari Ulayang, and every kite goes up from MY hill. Forty years I pictured it. Today I'm holding the strings.",
+   "ref": "talk_road.POOLS.jeremy.lines.15.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hari Ulayang, dan setiap layang-layang naik dari bukit SAYA. Empat puluh tahun saya bayangkan. Hari ini saya pegang talinya."
+  },
+  {
+   "en": "The young ones carry their stones to the Löwatö today. I never carried mine. At seventeen I was on a boat.",
+   "ref": "talk_road.POOLS.jeremy.lines.16.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Anak-anak muda bawa batu mereka ke Löwatö hari ini. Saya tak pernah bawa batu saya. Umur tujuh belas saya dah atas kapal."
+  },
+  {
+   "en": "Hari Sowuli. The morning is for the ones we lost this year. I'll be quiet. You'll see. I can be quiet.",
+   "ref": "talk_road.POOLS.jeremy.lines.17.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hari Sowuli. Pagi ini untuk mereka yang pergi tahun ini. Saya akan diam. Kamu tengoklah. Saya boleh diam."
+  },
+  {
+   "en": "Pekan Talewu! I'm reading the Odulö names out on the jetty. Ama Faogöli says no megaphone. It's broadcast quality, Ama.",
+   "ref": "talk_road.POOLS.jeremy.lines.18.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pekan Talewu! Saya bacakan nama-nama Odulö di jeti. Ama Faogöli kata jangan guna pembesar suara. Kualiti siaran ini, Ama."
+  },
+  {
+   "en": "Malam Sinaru. Forty years my mother put out a lamp for me, facing the sea. This year nobody needs one for me. Strange.",
+   "ref": "talk_road.POOLS.jeremy.lines.19.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Malam Sinaru. Empat puluh tahun emak pasang pelita untuk saya, menghadap laut. Tahun ini tiada siapa perlu pasang untuk saya. Pelik."
+  },
+  {
+   "en": "One lamp for Bu Lusi in Medan, one for Daniel, two small ones for the grandchildren. My porch looks like a studio.",
+   "ref": "talk_road.POOLS.jeremy.lines.20.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Satu pelita untuk Bu Lusi di Medan, satu untuk Daniel, dua yang kecil untuk cucu-cucu. Anjung saya dah macam studio."
+  },
+  {
+   "en": "Good evening, Molaö, this is... nobody. Habit. Forty years of night shows. I still can't sleep before two.",
+   "ref": "talk_road.POOLS.jeremy.lines.21.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Selamat malam, Molaö, inilah... tiada siapa. Tabiat. Empat puluh tahun rancangan malam. Saya masih tak boleh tidur sebelum pukul dua."
+  },
+  {
+   "en": "Old cassettes on the porch. Want to hear 1987? It was a good year. My hair was in it.",
+   "ref": "talk_road.POOLS.jeremy.lines.22.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kaset lama di anjung. Nak dengar 1987? Tahun yang bagus. Rambut saya ada dalamnya."
+  },
+  {
+   "en": "Good mooorning, Molaö! Voice exercises done. The sheep applauded. One of them, anyway. Possibly a cough.",
+   "ref": "talk_road.POOLS.jeremy.lines.23.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Selamaaat pagi, Molaö! Latihan suara selesai. Biri-biri bertepuk tangan. Seekor, sekurang-kurangnya. Mungkin batuk."
+  },
+  {
+   "en": "The gate's wide enough now. One gatepost short, but Si Gajah comes and goes like a lady. Thank you, co-host.",
+   "ref": "talk_road.POOLS.jeremy.lines.24.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pintu pagar dah cukup lebar sekarang. Kurang satu tiang, tapi Si Gajah keluar masuk macam wanita terhormat. Terima kasih, rakan juruacara."
+  },
+  {
+   "en": "I hung the broken gatepost over the shop door. A trophy. Bu Lusi calls it evidence.",
+   "ref": "talk_road.POOLS.jeremy.lines.25.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Saya gantung tiang pagar yang patah di atas pintu kedai. Trofi. Bu Lusi panggil itu bahan bukti."
+  },
+  {
+   "en": "Fence first, then buy things. I painted it on the shed. In big letters. Above the new thing I bought.",
+   "ref": "talk_road.POOLS.jeremy.lines.26.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pagar dulu, baru beli barang. Saya cat di dinding bangsal. Huruf besar. Di atas barang baru yang saya beli."
+  },
+  {
+   "en": "The sheep stay in now. I count them every morning. Twelve. The first audience I've ever been able to count.",
+   "ref": "talk_road.POOLS.jeremy.lines.27.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Biri-biri duduk dalam sekarang. Saya kira setiap pagi. Dua belas. Penonton pertama yang pernah saya dapat kira."
+  },
+  {
+   "en": "Did you play the record? Loudly? Good. That was the last song my station played with a person at the desk.",
+   "ref": "talk_road.POOLS.jeremy.lines.28.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kamu dah pasang piring hitam itu? Kuat-kuat? Bagus. Itulah lagu terakhir stesen saya putarkan dengan manusia di meja siaran."
+  },
+  {
+   "en": "No restaurant. Fine. Next time I'll ask before I announce. Ama Faogöli nearly fainted at the novelty.",
+   "ref": "talk_road.POOLS.jeremy.lines.29.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tiada restoran. Baiklah. Lain kali saya tanya dulu sebelum umumkan. Ama Faogöli hampir pengsan dengan benda baharu itu."
+  },
+  {
+   "en": "Your greenhouse waters itself now, on sunshine. Bah! On air the only thing that ran on sunshine was my breakfast show.",
+   "ref": "talk_road.POOLS.jeremy.lines.30.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Rumah hijau kamu siram sendiri sekarang, guna cahaya matahari. Bah! Masa di udara, satu-satunya benda yang berjalan dengan cahaya matahari ialah rancangan sarapan saya."
+  },
+  {
+   "en": "More land! And Pak Budi circling it in a rental car. I sold his kind adverts for forty years. Count your fingers after.",
+   "ref": "talk_road.POOLS.jeremy.lines.31.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tanah lagi! Dan Pak Budi berlegar keliling dengan kereta sewa. Empat puluh tahun saya jual iklan kepada orang macam dia. Kira jari kamu lepas bersalam."
+  },
+  {
+   "en": "Half of Molaö came out for your grandmother. I didn't even need the megaphone. Well. I brought it.",
+   "ref": "talk_road.POOLS.jeremy.lines.32.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Separuh Molaö keluar untuk Nenek kamu. Saya tak perlu pun pembesar suara. Yalah. Saya bawa juga."
+  },
+  {
+   "en": "A farm that ran itself through a storm. Impressive. Also, between us, a little frightening. I know what machines replace.",
+   "ref": "talk_road.POOLS.jeremy.lines.33.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ladang yang berjalan sendiri menempuh ribut. Hebat. Juga, antara kita, sedikit menakutkan. Saya tahu apa yang mesin gantikan."
+  },
+  {
+   "en": "If the farm runs itself, someone should still talk to it at night. Leave me the night shift. I'm qualified.",
+   "ref": "talk_road.POOLS.jeremy.lines.34.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kalau ladang berjalan sendiri, seseorang masih patut bercakap dengannya waktu malam. Beri saya syif malam. Saya berkelayakan."
+  },
+  {
+   "en": "Yuni, Ita and Halawa to keep the farm. Good picks. Remi will run it like a timetable and love every minute.",
+   "ref": "talk_road.POOLS.jeremy.lines.35.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Yuni, Ita dan Halawa jaga ladang. Pilihan bagus. Remi akan uruskannya macam jadual bas dan suka setiap minitnya."
+  },
+  {
+   "en": "My mother died in 1999 while I was on air. The show didn't stop. I read the weather. I've never told anyone up here.",
+   "ref": "talk_road.POOLS.jeremy.lines.36.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Emak saya meninggal pada 1999 masa saya sedang di udara. Rancangan tak berhenti. Saya bacakan cuaca. Saya tak pernah beritahu sesiapa di sini."
+  },
+  {
+   "en": "Every June a text came in to my request line: 'For Aminah. Any song.' Eight Junes. Funny, what you keep.",
+   "ref": "talk_road.POOLS.jeremy.lines.37.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Setiap Jun, satu mesej masuk ke talian permintaan saya: 'Untuk Aminah. Apa-apa lagu.' Lapan kali Jun. Lucu, benda yang kita simpan."
+  },
+  {
+   "en": "You're back! Molaö, we have a guest in the studio! Sit. The farm's fine. I drive past it every morning, slowly, waving.",
+   "ref": "talk_road.POOLS.jeremy.lines.38.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kamu dah balik! Molaö, kita ada tetamu di studio! Duduk. Ladang baik saja. Saya lalu depannya setiap pagi, perlahan-lahan, melambai."
+  },
+  {
+   "en": "You asked me why I bought her. Nobody else asked. So people could see me. It's easier to say the second time.",
+   "ref": "talk_road.POOLS.jeremy.lines.39.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kamu tanya kenapa saya beli dia. Tiada orang lain tanya. Supaya orang nampak saya. Kali kedua lebih senang nak sebut."
+  },
+  {
+   "en": "'Ambitious,' you said. I told Bu Lusi. She said 'expensive' is also a word. I prefer yours.",
+   "ref": "talk_road.POOLS.jeremy.lines.40.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "'Bercita-cita tinggi,' kamu kata. Saya beritahu Bu Lusi. Dia kata 'mahal' pun satu perkataan juga. Saya lebih suka perkataan kamu."
+  },
+  {
+   "en": "'Molaö's only just starting to remember you.' I wrote it on a cassette label. It's on the shelf by my bed.",
+   "ref": "talk_road.POOLS.jeremy.lines.41.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "'Molaö baru mula ingat Bapak semula.' Saya tulis di label kaset. Ada di rak sebelah katil saya."
+  },
+  {
+   "en": "Wet day. I keep hearing you: forty years doesn't just go. It helps, on days like this.",
+   "ref": "talk_road.POOLS.jeremy.lines.42.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hari basah. Kata-kata kamu terngiang-ngiang: empat puluh tahun tak hilang begitu saja. Membantu, pada hari macam ini."
+  },
+  {
+   "en": "Five watts, Kak Yuni says. The harbour, the school, Fanuwö on a good day. I've started writing a first sentence.",
+   "ref": "talk_road.POOLS.jeremy.lines.43.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lima watt, kata Kak Yuni. Pelabuhan, sekolah, Fanuwö kalau nasib baik. Saya dah mula tulis ayat pertama."
+  },
+  {
+   "en": "Time for each other, you said. I took Pak Halawa a cassette. He pretended to hate it. He kept it.",
+   "ref": "talk_road.POOLS.jeremy.lines.44.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Masa untuk satu sama lain, kamu kata. Saya bawakan Pak Halawa sebuah kaset. Dia buat-buat benci. Dia simpan."
+  },
+  {
+   "en": "Milk for my kopi, truffles for my vanity! You've studied the talent. Saohagölö! Did I say that right? Don't tell Remi.",
+   "ref": "talk_road.POOLS.jeremy.love",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Susu untuk kopi saya, trufel untuk kesombongan saya! Kamu dah kaji si bintang. Saohagölö! Betul tak sebutan saya? Jangan beritahu Remi."
+  },
+  {
+   "en": "A present! Ladies and gentlemen, the farmer is generous. I'll ring the shop bell in your honour.",
+   "ref": "talk_road.POOLS.jeremy.like",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hadiah! Tuan-tuan dan puan-puan, petani ini pemurah. Saya bunyikan loceng kedai sebagai penghormatan."
+  },
+  {
+   "en": "Oysters. Bah. They look like ears. Forty years I worried about ears. Take it back, gently.",
+   "ref": "talk_road.POOLS.jeremy.dislike",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tiram. Bah. Rupa macam telinga. Empat puluh tahun saya risaukan telinga. Ambil balik, perlahan-lahan."
+  },
+  {
+   "en": "The radio",
+   "ref": "talk_road.POOLS.jeremy.topics.radio.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Radio"
+  },
+  {
+   "en": "Forty years on the night show in Medan. Truck drivers, nurses, lonely students. I talked to all of them and knew none.",
+   "ref": "talk_road.POOLS.jeremy.topics.you.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Empat puluh tahun rancangan malam di Medan. Pemandu lori, jururawat, pelajar yang kesunyian. Saya bercakap dengan semua dan tak kenal seorang pun."
+  },
+  {
+   "en": "I left Molaö at seventeen on the boat from Gawalo. Came home at sixty-two with a tractor. Some men buy a sports car.",
+   "ref": "talk_road.POOLS.jeremy.topics.you.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Saya tinggalkan Molaö umur tujuh belas, naik kapal dari Gawalo. Balik umur enam puluh dua dengan traktor. Ada lelaki beli kereta sport."
+  },
+  {
+   "en": "My son Daniel works in advertising and thinks his father has lost his mind. He's half right. The good half.",
+   "ref": "talk_road.POOLS.jeremy.topics.you.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Anak saya Daniel kerja dalam pengiklanan dan fikir ayahnya dah hilang akal. Separuh betul. Separuh yang bagus."
+  },
+  {
+   "en": "Pak Zebua named a calf Jeremi. The finest honour of my career, and I once interviewed a governor's cousin.",
+   "ref": "talk_road.POOLS.jeremy.topics.news.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pak Zebua namakan seekor anak lembu Jeremi. Penghormatan terbesar dalam kerjaya saya, dan saya pernah temu ramah sepupu gabenor."
+  },
+  {
+   "en": "Pak Ndruru brought my cassette parcel and stayed an hour. He sang along. Terrible bass. Wonderful listener.",
+   "ref": "talk_road.POOLS.jeremy.topics.news.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pak Ndruru hantar bungkusan kaset saya dan duduk sejam. Dia menyanyi sekali. Suara bes teruk. Pendengar hebat."
+  },
+  {
+   "en": "Koh Hendra wants me to record an advert for his shop. I've asked to be paid in truffles. Negotiations continue.",
+   "ref": "talk_road.POOLS.jeremy.topics.news.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Koh Hendra nak saya rakam iklan untuk kedainya. Saya minta dibayar dengan trufel. Rundingan diteruskan."
+  },
+  {
+   "en": "On air you learn the gaps matter. Leave three seconds of silence and every listener leans in. Farming's the same. Wait.",
+   "ref": "talk_road.POOLS.jeremy.topics.radio.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Di udara kamu belajar jeda itu penting. Biar senyap tiga saat dan setiap pendengar mendekat. Bertani pun sama. Tunggu."
+  },
+  {
+   "en": "My last night, I played the final record and said 'Jeremi, off air.' Then a machine read the time. I left before the news.",
+   "ref": "talk_road.POOLS.jeremy.topics.radio.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Malam terakhir, saya putarkan piring hitam terakhir dan kata 'Jeremi, tamat siaran.' Lepas itu mesin bacakan waktu. Saya keluar sebelum berita."
+  },
+  {
+   "en": "Kak Yuni says she could build a little transmitter. Five watts. Don't say it near me. I'll get excited and buy a tower.",
+   "ref": "talk_road.POOLS.jeremy.topics.radio.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kak Yuni kata dia boleh bina pemancar kecil. Lima watt. Jangan sebut depan saya. Nanti saya teruja dan beli menara."
+  },
+  {
+   "en": "The farm shop needs {what} by day {day}. I announced the special before I checked the shelf. And Bang Jeremi... has made an error.",
+   "ref": "talk_road.POOLS.jeremy.ask",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kedai ladang perlukan {what} menjelang hari {day}. Saya umumkan tawaran istimewa sebelum periksa rak. Dan Bang Jeremi... telah tersilap."
+  },
+  {
+   "en": "Ladies and gentlemen, they delivered! Molaö's finest neighbour. I'll announce it from the hill. Jeremi, off air.",
+   "ref": "talk_road.POOLS.jeremy.thanks",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tuan-tuan dan puan-puan, dia dah hantar! Jiran terbaik Molaö. Saya umumkan dari bukit. Jeremi, tamat siaran."
+  },
+  {
+   "en": "You hold the choke while Pak Jeremi turns the key. Si Gajah coughs, roars and drives straight through his hedge. He narrates it as a triumph.",
+   "ref": "talk_road.POOLS.jeremy.act",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Awak pegang cok sementara Pak Jeremi pulas kunci. Si Gajah terbatuk, menderum dan terus merempuh pagar hidupnya. Dia mengulasnya macam kemenangan besar."
+  },
+  {
+   "en": "Mofanö ita! Halawa. Ama Natal, if you're from here. I drive the blue bus: Sinalu, Fanuwö, Molaö, Talewu, round again.",
+   "ref": "talk_road.POOLS.halawa.greet.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mofanö ita! Halawa. Ama Natal, kalau kamu orang sini. Saya bawa bas biru: Sinalu, Fanuwö, Molaö, Talewu, pusing lagi."
+  },
+  {
+   "en": "Alidar's grandchild. Same squint at a timetable. Front seat's taken. Ina Yasokhi. She won't move.",
+   "ref": "talk_road.POOLS.halawa.greet.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Cucu Alidar. Kerut mata yang sama depan jadual. Kerusi depan dah ada orang. Ina Yasokhi. Dia takkan berganjak."
+  },
+  {
+   "en": "Morning. Bus is on time. Don't get used to it.",
+   "ref": "talk_road.POOLS.halawa.greet.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pagi. Bas tepat waktu. Jangan biasakan diri."
+  },
+  {
+   "en": "On you get, farmer. Hold the rail at pothole twelve.",
+   "ref": "talk_road.POOLS.halawa.greet.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Naik, petani. Pegang palang di lubang jalan nombor dua belas."
+  },
+  {
+   "en": "There's my regular. I'd save you a seat, but Ina Yasokhi would hear about it.",
+   "ref": "talk_road.POOLS.halawa.greet.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Itu dia penumpang tetap saya. Nak saja saya simpankan kerusi, tapi nanti Ina Yasokhi dengar."
+  },
+  {
+   "en": "Tiit-tiit-tiit. That one was for you. The bridge only gets two.",
+   "ref": "talk_road.POOLS.halawa.greet.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tiit-tiit-tiit. Itu untuk kamu. Jambatan dapat dua saja."
+  },
+  {
+   "en": "Sit up front. Not as a passenger. As the one who tells me when I'm being stubborn.",
+   "ref": "talk_road.POOLS.halawa.greet.3.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Duduk depan. Bukan sebagai penumpang. Sebagai orang yang beritahu bila saya degil."
+  },
+  {
+   "en": "Next stop: your porch, for coffee. Unscheduled. Don't tell Ina Natal I can do unscheduled.",
+   "ref": "talk_road.POOLS.halawa.greet.3.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Perhentian seterusnya: anjung kamu, minum kopi. Luar jadual. Jangan beritahu Ina Natal saya pandai buat luar jadual."
+  },
+  {
+   "en": "Thirty-five potholes from Molaö to Talewu. All named. Number twelve, by the bridge, is Pak Gubernur. He promised to fix it.",
+   "ref": "talk_road.POOLS.halawa.chat.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tiga puluh lima lubang dari Molaö ke Talewu. Semua bernama. Nombor dua belas, dekat jambatan, namanya Pak Gubernur. Dia janji nak tampal."
+  },
+  {
+   "en": "The bus waits for no one. Except Ina Yasokhi. Everyone waits for Ina Yasokhi. Even the sun.",
+   "ref": "talk_road.POOLS.halawa.chat.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bas tak tunggu sesiapa. Kecuali Ina Yasokhi. Semua orang tunggu Ina Yasokhi. Matahari pun."
+  },
+  {
+   "en": "You flag a bus to ask the time? It's bus o'clock. On or off.",
+   "ref": "talk_road.POOLS.halawa.chat.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kamu tahan bas untuk tanya pukul berapa? Sekarang pukul bas. Naik atau turun."
+  },
+  {
+   "en": "Ina Natal runs the bus from her phone at the terminal, between fried bananas. I just drive where the phone says.",
+   "ref": "talk_road.POOLS.halawa.chat.3",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ina Natal uruskan bas dari telefonnya di terminal, sambil goreng pisang. Saya pandu saja ke mana telefon suruh."
+  },
+  {
+   "en": "Bapak called the stops for ten years, from that step by the door. Some mornings I still wait for his voice at the bridge.",
+   "ref": "talk_road.POOLS.halawa.chat.4",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bapak laungkan nama perhentian sepuluh tahun, dari anak tangga tepi pintu itu. Ada pagi saya masih tunggu suaranya di jambatan."
+  },
+  {
+   "en": "Remi left on the boat at seventeen. I stayed and drove. He got a microphone, I got a horn. Mine's louder.",
+   "ref": "talk_road.POOLS.halawa.chat.5",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Remi pergi naik kapal umur tujuh belas. Saya tinggal dan memandu. Dia dapat mikrofon, saya dapat hon. Hon saya lebih kuat."
+  },
+  {
+   "en": "Pak Ndruru says the post is never late. The post is late. The bus is on time. Draw your conclusions.",
+   "ref": "talk_road.POOLS.halawa.chat.6",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pak Ndruru kata pos tak pernah lewat. Pos lewat. Bas tepat waktu. Buat kesimpulan sendiri."
+  },
+  {
+   "en": "Fridays I wait outside the mosque in Talewu after Jumat. The old men walk slow. So does the bus. We suit each other.",
+   "ref": "talk_road.POOLS.halawa.chat.7",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hari Jumaat saya tunggu depan masjid di Talewu lepas solat Jumat. Orang tua jalan perlahan. Bas pun sama. Kami serasi."
+  },
+  {
+   "en": "Rain? Free ride for anyone wet. Which is everyone. Don't tell Ina Natal.",
+   "ref": "talk_road.POOLS.halawa.chat.8",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hujan? Naik percuma untuk sesiapa yang basah. Iaitu semua orang. Jangan beritahu Ina Natal."
+  },
+  {
+   "en": "A farm's just a bus route that grows. Same stops every day, and somebody's always late.",
+   "ref": "talk_road.POOLS.halawa.chat.9",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ladang cuma laluan bas yang tumbuh. Perhentian sama setiap hari, dan selalu ada orang lewat."
+  },
+  {
+   "en": "Best stretch: Talewu at sunset. Worst: behind Pak Jeremi's tractor, uphill, with a full load of chickens.",
+   "ref": "talk_road.POOLS.halawa.chat.10",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Laluan terbaik: Talewu waktu senja. Terburuk: belakang traktor Pak Jeremi, mendaki, dengan bas penuh ayam."
+  },
+  {
+   "en": "Koh Hendra counts his till twice. I count my passengers twice. Two careful men on one bad road.",
+   "ref": "talk_road.POOLS.halawa.chat.11",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Koh Hendra kira duit lacinya dua kali. Saya kira penumpang dua kali. Dua lelaki berhati-hati atas satu jalan teruk."
+  },
+  {
+   "en": "Rain. Wipers on, speed down, anyone wet rides free. Next stop: dry.",
+   "ref": "talk_road.POOLS.halawa.lines.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hujan. Pengelap hidup, laju turun, yang basah naik percuma. Perhentian seterusnya: kering."
+  },
+  {
+   "en": "Storm. Bus stays at the terminal. Thirty years, never lost a passenger. Not starting today.",
+   "ref": "talk_road.POOLS.halawa.lines.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ribut. Bas tinggal di terminal. Tiga puluh tahun, tak pernah hilang seorang penumpang. Takkan mula hari ini."
+  },
+  {
+   "en": "Clear day. From the top of the hill you can see the banyan at Sinalu. Bapak called it the green umbrella.",
+   "ref": "talk_road.POOLS.halawa.lines.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hari cerah. Dari puncak bukit nampak pokok beringin di Sinalu. Bapak panggil ia payung hijau."
+  },
+  {
+   "en": "Hot. Windows down. Ina Natal's fried bananas on the dashboard keep warm by themselves.",
+   "ref": "talk_road.POOLS.halawa.lines.3.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Panas. Tingkap turun. Pisang goreng Ina Natal atas papan pemuka panas sendiri."
+  },
+  {
+   "en": "You're wet. You ride free. You'd ride free dry, too. That's not policy. That's you.",
+   "ref": "talk_road.POOLS.halawa.lines.4.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kamu basah. Kamu naik percuma. Kering pun kamu naik percuma. Itu bukan polisi. Itu sebab kamu."
+  },
+  {
+   "en": "Dry season. Dust on the road, dust on the seats, dust in my coffee. Good driving, though.",
+   "ref": "talk_road.POOLS.halawa.lines.5.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Musim kering. Debu di jalan, debu di kerusi, debu dalam kopi saya. Tapi pemanduan bagus."
+  },
+  {
+   "en": "Kemarau. The paddies at Fanuwö go quiet. My mother's frogs take a holiday. I never get one.",
+   "ref": "talk_road.POOLS.halawa.lines.6.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kemarau. Sawah di Fanuwö jadi sunyi. Katak emak saya pergi bercuti. Saya tak pernah dapat cuti."
+  },
+  {
+   "en": "Pancaroba. Sun at one stop, rain at the next. I keep an umbrella by the door for the ones who don't believe me.",
+   "ref": "talk_road.POOLS.halawa.lines.7.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pancaroba. Cerah di satu perhentian, hujan di perhentian berikutnya. Saya simpan payung tepi pintu untuk yang tak percaya cakap saya."
+  },
+  {
+   "en": "Wind's turning. Kites next week. The kids will want the windows open. Kids always want the windows open.",
+   "ref": "talk_road.POOLS.halawa.lines.8.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Angin bertukar arah. Layang-layang minggu depan. Budak-budak nak tingkap terbuka. Budak-budak memang selalu nak tingkap terbuka."
+  },
+  {
+   "en": "Wet season. The ford at Fanuwö comes up to the hubcaps. Everyone lifts their feet. Nobody complains. Except Ina Yasokhi.",
+   "ref": "talk_road.POOLS.halawa.lines.9.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Musim hujan. Air di lintasan Fanuwö naik sampai tukup roda. Semua angkat kaki. Tiada siapa mengeluh. Kecuali Ina Yasokhi."
+  },
+  {
+   "en": "Mud on the south road. The Monday run to Gawalo takes an hour longer. I sing the bass line of every hymn I know. Twice.",
+   "ref": "talk_road.POOLS.halawa.lines.10.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lumpur di jalan selatan. Perjalanan hari Isnin ke Gawalo lambat sejam. Saya nyanyi bahagian bes setiap lagu pujian yang saya tahu. Dua kali."
+  },
+  {
+   "en": "Rains are leaving. The road dries in patches. Like a bad haircut.",
+   "ref": "talk_road.POOLS.halawa.lines.11.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hujan dah nak pergi. Jalan kering bertompok-tompok. Macam potongan rambut yang teruk."
+  },
+  {
+   "en": "End of the wet. Time to wash the bus properly. Once for me, once for Ina Natal's inspection.",
+   "ref": "talk_road.POOLS.halawa.lines.12.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hujung musim basah. Masa basuh bas betul-betul. Sekali untuk saya, sekali untuk pemeriksaan Ina Natal."
+  },
+  {
+   "en": "Hari Sowaya. First bus is all baskets. The biggest pumpkin rides in the front seat. Ina Yasokhi is not pleased.",
+   "ref": "talk_road.POOLS.halawa.lines.13.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hari Sowaya. Bas pertama penuh bakul. Labu paling besar duduk di kerusi depan. Ina Yasokhi tak suka."
+  },
+  {
+   "en": "Hari Ulayang. Half the coast walks up Remi's hill. I park at the bottom. I'm not driving up that.",
+   "ref": "talk_road.POOLS.halawa.lines.14.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hari Ulayang. Separuh pesisir jalan kaki naik bukit Remi. Saya letak bas di kaki bukit. Saya takkan pandu naik situ."
+  },
+  {
+   "en": "Kids carrying stones for the Löwatö ride free today. Heavy promise, light fare. My rule.",
+   "ref": "talk_road.POOLS.halawa.lines.15.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Budak-budak yang bawa batu ke Löwatö naik percuma hari ini. Janji berat, tambang ringan. Peraturan saya."
+  },
+  {
+   "en": "Hari Sowuli. In the morning I drive the seedlings out to the river rows. The bus smells of mango leaves for a week.",
+   "ref": "talk_road.POOLS.halawa.lines.16.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hari Sowuli. Pagi saya bawa anak benih ke barisan tepi sungai. Bas berbau daun mangga seminggu."
+  },
+  {
+   "en": "Pekan Talewu. Every family on the coast wants the five o'clock bus. I added a second run. Ina Natal added a second price.",
+   "ref": "talk_road.POOLS.halawa.lines.17.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pekan Talewu. Setiap keluarga di pesisir nak bas pukul lima. Saya tambah satu perjalanan lagi. Ina Natal tambah satu harga lagi."
+  },
+  {
+   "en": "Malam Sinaru. Last bus at ten. Ten means whenever Ina Yasokhi is ready.",
+   "ref": "talk_road.POOLS.halawa.lines.18.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Malam Sinaru. Bas terakhir pukul sepuluh. Pukul sepuluh maksudnya bila-bila Ina Yasokhi dah siap."
+  },
+  {
+   "en": "One lamp on our porch for Natal in Pekanbaru. Ina Natal lights it. I check it. Twice.",
+   "ref": "talk_road.POOLS.halawa.lines.19.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Satu pelita di anjung kami untuk Natal di Pekanbaru. Ina Natal yang nyalakan. Saya yang periksa. Dua kali."
+  },
+  {
+   "en": "Washing the bus. She's older than you and in better shape. Don't tell her I said older.",
+   "ref": "talk_road.POOLS.halawa.lines.20.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Basuh bas. Dia lebih tua daripada kamu dan lebih sihat. Jangan beritahu dia saya kata tua."
+  },
+  {
+   "en": "Terminal's empty. I sit in the driver's seat a minute before I go home. Just to hear the engine tick.",
+   "ref": "talk_road.POOLS.halawa.lines.21.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Terminal kosong. Saya duduk di kerusi pemandu seminit sebelum balik. Sekadar nak dengar enjin berdetik."
+  },
+  {
+   "en": "Five o'clock run done. Fish-women out to Talewu, Ina Mawar's crates back. Now coffee.",
+   "ref": "talk_road.POOLS.halawa.lines.22.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Perjalanan pukul lima selesai. Mak cik ikan ke Talewu, peti Ina Mawar balik. Sekarang kopi."
+  },
+  {
+   "en": "Your grandfather sat behind me every Monday. Seeds out to Gawalo, Nenek's cake back. Held the tin on his knees like eggs.",
+   "ref": "talk_road.POOLS.halawa.lines.23.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kakek kamu duduk belakang saya setiap Isnin. Benih ke Gawalo, kuih Nenek balik. Pegang tin atas lutut macam telur."
+  },
+  {
+   "en": "Once he made the bus wait twenty minutes at Fanuwö to fix a stranger's pump. Everyone got off to watch. Best late I ever ran.",
+   "ref": "talk_road.POOLS.halawa.lines.24.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sekali dia buat bas tunggu dua puluh minit di Fanuwö sebab nak baiki pam orang yang dia tak kenal. Semua turun menonton. Lewat paling bagus pernah saya buat."
+  },
+  {
+   "en": "The whole coast waved. Ten thousand loops, one goodbye. Then Monday came and I was at the wheel. Retiring is slower than it looks.",
+   "ref": "talk_road.POOLS.halawa.lines.25.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Seluruh pesisir melambai. Sepuluh ribu pusingan, satu selamat tinggal. Lepas itu datang Isnin dan saya di stereng lagi. Bersara lebih lambat daripada yang disangka."
+  },
+  {
+   "en": "You rode the whole route with me. Sinalu to Talewu. I didn't say it then. Saohagölö. There. Now don't mention it.",
+   "ref": "talk_road.POOLS.halawa.lines.26.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kamu naik seluruh laluan dengan saya. Sinalu ke Talewu. Saya tak cakap masa itu. Saohagölö. Dah. Sekarang jangan sebut lagi."
+  },
+  {
+   "en": "Your manager, reporting. Timetables, deliveries, people. A farm's just a bus route that grows.",
+   "ref": "talk_road.POOLS.halawa.lines.27.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pengurus kamu, melapor. Jadual, penghantaran, orang. Ladang cuma laluan bas yang tumbuh."
+  },
+  {
+   "en": "Practising the motorbike? Let the clutch out slow, like a bus door. And use the horn. Three times. People like to know.",
+   "ref": "talk_road.POOLS.halawa.lines.28.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Berlatih naik motosikal? Lepas klac perlahan-lahan, macam pintu bas. Dan bunyikan hon. Tiga kali. Orang suka tahu."
+  },
+  {
+   "en": "Your greenhouse waters itself. Alidar talked about that on my bus for years, Monday after Monday. I thought it was a story.",
+   "ref": "talk_road.POOLS.halawa.lines.29.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Rumah hijau kamu siram sendiri. Alidar cerita pasal itu dalam bas saya bertahun-tahun, Isnin demi Isnin. Saya ingat itu cerita saja."
+  },
+  {
+   "en": "Pak Budi asked me how much the bus costs. Not the fare. The bus. I told him she's married.",
+   "ref": "talk_road.POOLS.halawa.lines.30.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pak Budi tanya saya berapa harga bas. Bukan tambang. Basnya. Saya kata dia dah berkahwin."
+  },
+  {
+   "en": "Nenek Aminah rode out on my bus. Front seat. She didn't pay. She never has. She never will. That's settled.",
+   "ref": "talk_road.POOLS.halawa.lines.31.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nenek Aminah naik bas saya. Kerusi depan. Dia tak bayar. Tak pernah. Takkan pernah. Itu muktamad."
+  },
+  {
+   "en": "Storm night, and your farm ran itself. I drove past at five. Lights on, vents shut, nobody about. Didn't like it. Then I did.",
+   "ref": "talk_road.POOLS.halawa.lines.32.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Malam ribut, dan ladang kamu berjalan sendiri. Saya lalu pukul lima. Lampu menyala, bolong tertutup, tiada orang. Saya tak suka. Kemudian saya suka."
+  },
+  {
+   "en": "So. I'm a keeper. Ina Natal laughed for a full minute. Then she sewed me a lanyard for the farm keys.",
+   "ref": "talk_road.POOLS.halawa.lines.33.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Jadi. Saya seorang penjaga. Ina Natal ketawa seminit penuh. Lepas itu dia jahitkan saya tali untuk kunci ladang."
+  },
+  {
+   "en": "Not the bus keys. The farm keys. Those I'll take from you. And those I'll give back, every time you come home.",
+   "ref": "talk_road.POOLS.halawa.lines.34.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bukan kunci bas. Kunci ladang. Yang itu saya ambil daripada kamu. Dan yang itu saya pulangkan, setiap kali kamu balik."
+  },
+  {
+   "en": "Two years ago I filled in my retirement form. Then Natal said he wasn't coming home. I tore it up. Don't tell him why.",
+   "ref": "talk_road.POOLS.halawa.lines.35.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dua tahun lepas saya isi borang persaraan. Lepas itu Natal kata dia tak balik. Saya koyak borang itu. Jangan beritahu dia sebabnya."
+  },
+  {
+   "en": "Mesra sees your Nenek at the RSUD every month. Sugar's good, knees are bad. She asks about you before she asks about me.",
+   "ref": "talk_road.POOLS.halawa.lines.36.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mesra jumpa Nenek kamu di RSUD setiap bulan. Gula elok, lutut teruk. Dia tanya pasal kamu dulu sebelum tanya pasal saya."
+  },
+  {
+   "en": "Mofanö ita, visitor! Farm's on time. The robot picked thirty-eight kilos Tuesday. It's all in my weekly report. You read it?",
+   "ref": "talk_road.POOLS.halawa.lines.37.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mofanö ita, pelawat! Ladang tepat waktu. Robot petik tiga puluh lapan kilo hari Selasa. Semua ada dalam laporan mingguan saya. Kamu baca?"
+  },
+  {
+   "en": "You said it straight: Natal only comes home if I let go of the wheel. Nobody says things straight to me. Thank you. I think.",
+   "ref": "talk_road.POOLS.halawa.lines.38.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kamu cakap terus terang: Natal hanya balik kalau saya lepaskan stereng. Tiada siapa cakap terus terang dengan saya. Terima kasih. Rasanya."
+  },
+  {
+   "en": "Monday I stopped at the RSUD. Watched Mesra through the glass in her white shoes. Didn't go in. Next time. Next stop.",
+   "ref": "talk_road.POOLS.halawa.lines.39.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Isnin saya singgah di RSUD. Tengok Mesra dari balik kaca dengan kasut putihnya. Tak masuk. Lain kali. Perhentian seterusnya."
+  },
+  {
+   "en": "Somewhere I never had a stop, you said. I looked at the map. That's most places. Ina Natal is already packing.",
+   "ref": "talk_road.POOLS.halawa.lines.40.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tempat yang tak pernah ada perhentian saya, kamu kata. Saya tengok peta. Itu kebanyakan tempat. Ina Natal dah mula berkemas."
+  },
+  {
+   "en": "You kept your word. Still riding. Jakarta people usually buy a motorbike by the third week.",
+   "ref": "talk_road.POOLS.halawa.lines.41.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kamu tepati janji. Masih naik bas. Orang Jakarta biasanya beli motosikal masuk minggu ketiga."
+  },
+  {
+   "en": "You said 'probably'. So I watch the road for a new motorbike with your face on it. Not yet. Good.",
+   "ref": "talk_road.POOLS.halawa.lines.42.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kamu kata 'mungkin'. Jadi saya perhati jalan, cari motosikal baharu dengan muka kamu di atasnya. Belum lagi. Bagus."
+  },
+  {
+   "en": "A farm kept on time, you said. I've been thinking about it. Don't say it again. I'm still thinking.",
+   "ref": "talk_road.POOLS.halawa.lines.43.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ladang yang tepat waktu, kamu kata. Saya dah fikir pasal itu. Jangan sebut lagi. Saya masih berfikir."
+  },
+  {
+   "en": "For the route! Ina Natal will say you're spoiling me. Let her talk. I'll eat it at the Fanuwö stop, where nobody's looking.",
+   "ref": "talk_road.POOLS.halawa.love",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Untuk laluan! Ina Natal akan kata kamu memanjakan saya. Biar dia cakap. Saya makan di perhentian Fanuwö, tempat tiada siapa tengok."
+  },
+  {
+   "en": "For me? Thank you. It rides up front, next to Ina Yasokhi's basket.",
+   "ref": "talk_road.POOLS.halawa.like",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Untuk saya? Terima kasih. Ia duduk di depan, sebelah bakul Ina Yasokhi."
+  },
+  {
+   "en": "Milk? On a bumpy road? I've cleaned that seat once. Once. Take it home.",
+   "ref": "talk_road.POOLS.halawa.dislike",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Susu? Atas jalan berlubang? Saya dah pernah cuci kerusi itu sekali. Sekali. Bawa balik."
+  },
+  {
+   "en": "Si Biru",
+   "ref": "talk_road.POOLS.halawa.topics.bus.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Si Biru"
+  },
+  {
+   "en": "Born in Fanuwö, beside the paddies. The frogs there sing louder than our choir. I sing bass, so I'd know.",
+   "ref": "talk_road.POOLS.halawa.topics.you.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lahir di Fanuwö, tepi sawah. Katak di sana menyanyi lebih kuat daripada koir kami. Saya suara bes, jadi saya tahu."
+  },
+  {
+   "en": "The cap was my father's. He ran a boat out of Talewu, then rode with me as kernet and called every stop. I never let him drive.",
+   "ref": "talk_road.POOLS.halawa.topics.you.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Topi ini kepunyaan ayah saya. Dia bawa bot dari Talewu, lepas itu ikut saya sebagai konduktor dan laungkan setiap perhentian. Saya tak pernah benarkan dia memandu."
+  },
+  {
+   "en": "Natal drives trucks in Pekanbaru. Mesra's a nurse in Gawalo. Both on the road all day. Wonder where they got that.",
+   "ref": "talk_road.POOLS.halawa.topics.you.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Natal bawa lori di Pekanbaru. Mesra jururawat di Gawalo. Dua-dua atas jalan sepanjang hari. Entah dari mana mereka dapat perangai itu."
+  },
+  {
+   "en": "Someone brought a goat on the bus. It paid the fare. In goat. Ina Natal kept the receipt.",
+   "ref": "talk_road.POOLS.halawa.topics.news.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ada orang bawa kambing naik bas. Kambing itu bayar tambang. Dalam bentuk kambing. Ina Natal simpan resitnya."
+  },
+  {
+   "en": "Bu Guru Ernita asked if Natal's coming home soon. Just asking, she said. Three times. Just asking.",
+   "ref": "talk_road.POOLS.halawa.topics.news.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bu Guru Ernita tanya kalau Natal akan balik tak lama lagi. Saja tanya, katanya. Tiga kali. Saja tanya."
+  },
+  {
+   "en": "Ama Dodo says the catfish are biting at the river mouth. Every fisherman on my bus says so. That's how you know it's false.",
+   "ref": "talk_road.POOLS.halawa.topics.news.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ama Dodo kata ikan keli tengah makan umpan di kuala sungai. Setiap nelayan dalam bas saya kata begitu. Itu tandanya tak betul."
+  },
+  {
+   "en": "Si Biru. Blue, 1996, second-hand from Medan. Four hundred thousand kilometres and one wedding in the back seat.",
+   "ref": "talk_road.POOLS.halawa.topics.bus.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Si Biru. Biru, 1996, terpakai dari Medan. Empat ratus ribu kilometer dan satu majlis kahwin di kerusi belakang."
+  },
+  {
+   "en": "Every horn means something. Two at the bridge, for luck. Three for hello. One long one: the goat's on the road again.",
+   "ref": "talk_road.POOLS.halawa.topics.bus.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Setiap hon ada maksud. Dua di jambatan, untuk tuah. Tiga untuk helo. Satu panjang: kambing atas jalan lagi."
+  },
+  {
+   "en": "Your grandfather once fixed her fuel pump with a strip of inner tube and a prayer. My inner tube. His prayer. Ran a month.",
+   "ref": "talk_road.POOLS.halawa.topics.bus.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kakek kamu pernah baiki pam minyaknya dengan secebis tiub dalam dan sepotong doa. Tiub dalam saya. Doa dia. Tahan sebulan."
+  },
+  {
+   "en": "Ina Natal wants {what} by day {day} for her stall at the terminal. Help me keep the peace? Bring it to the mango tree.",
+   "ref": "talk_road.POOLS.halawa.ask",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ina Natal nak {what} menjelang hari {day} untuk gerainya di terminal. Tolong saya jaga keamanan? Bawa ke pokok mangga."
+  },
+  {
+   "en": "On time. Good. Ina Natal says thank you. I say it too, quieter. Ride free this week.",
+   "ref": "talk_road.POOLS.halawa.thanks",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tepat waktu. Bagus. Ina Natal ucap terima kasih. Saya pun, lebih perlahan. Naik percuma minggu ini."
+  },
+  {
+   "en": "You ride up front and call every stop from his father's old step. Pak Halawa honks three times at the bridge and says your 'Talewu!' needs more bass.",
+   "ref": "talk_road.POOLS.halawa.act",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Awak duduk depan dan laungkan setiap perhentian dari anak tangga lama ayahnya. Pak Halawa bunyikan hon tiga kali di jambatan dan kata laungan 'Talewu!' awak perlukan lebih bes."
+  },
+  {
+   "en": "Mendrofa, farm, Molaö! An address occupied again. Pak Ndruru, Pos Molaö. If it has a stamp, I've carried it.",
+   "ref": "talk_road.POOLS.ndruru.greet.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mendrofa, ladang, Molaö! Alamat berpenghuni semula. Pak Ndruru, Pos Molaö. Kalau ada setem, saya pernah bawa."
+  },
+  {
+   "en": "You're the new name on the Mendrofa box. Good. I hate delivering to an empty house. The letters get lonely.",
+   "ref": "talk_road.POOLS.ndruru.greet.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kamu nama baharu di peti surat Mendrofa. Bagus. Saya benci hantar ke rumah kosong. Surat-surat jadi sunyi."
+  },
+  {
+   "en": "Mendrofa, farm, Molaö! Nothing for you today. I came anyway. Route efficiency.",
+   "ref": "talk_road.POOLS.ndruru.greet.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mendrofa, ladang, Molaö! Tiada apa untuk kamu hari ini. Saya datang juga. Kecekapan laluan."
+  },
+  {
+   "en": "Morning! A letter from your Nenek? Not today. Tomorrow, maybe. She writes like the post was invented for her.",
+   "ref": "talk_road.POOLS.ndruru.greet.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pagi! Surat daripada Nenek kamu? Bukan hari ini. Esok, mungkin. Dia menulis macam pos dicipta untuk dia."
+  },
+  {
+   "en": "Top of my round! I saved you the best gossip, and a stamp. The stamp's from Sabah. The gossip is local.",
+   "ref": "talk_road.POOLS.ndruru.greet.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hentian pertama pusingan saya! Saya simpankan kamu gosip terbaik, dan setem. Setemnya dari Sabah. Gosipnya tempatan."
+  },
+  {
+   "en": "Hadia duria? Ha, I sound like Ina Mawar. Don't tell her. Actually, tell her. No. Don't.",
+   "ref": "talk_road.POOLS.ndruru.greet.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hadia duria? Ha, saya bunyi macam Ina Mawar. Jangan beritahu dia. Sebenarnya, beritahu. Tidak. Jangan."
+  },
+  {
+   "en": "Ah. I took the long way round to pass your gate. Don't log it. Strictly confidential.",
+   "ref": "talk_road.POOLS.ndruru.greet.3.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ah. Saya ambil jalan jauh supaya lalu pintu pagar kamu. Jangan catat. Sulit dan rahsia."
+  },
+  {
+   "en": "Ya'ahowu, Mendrofa. Sit with me a minute. The post can wait. Write that down, it's never happened before.",
+   "ref": "talk_road.POOLS.ndruru.greet.3.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ya'ahowu, Mendrofa. Duduk dengan saya sekejap. Pos boleh tunggu. Tulis itu, tak pernah berlaku sebelum ini."
+  },
+  {
+   "en": "Twenty-two years on Si Tua. She coughs, I cough, we get there.",
+   "ref": "talk_road.POOLS.ndruru.chat.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dua puluh dua tahun atas Si Tua. Dia batuk, saya batuk, kami sampai juga."
+  },
+  {
+   "en": "Your Nenek's handwriting is the neatest on the island. I can read it from the bike. At speed.",
+   "ref": "talk_road.POOLS.ndruru.chat.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tulisan tangan Nenek kamu paling kemas di pulau ini. Saya boleh baca dari atas motosikal. Tengah laju."
+  },
+  {
+   "en": "Never deliver to the Zebuas at milking time. Ita throws things. Accurately.",
+   "ref": "talk_road.POOLS.ndruru.chat.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Jangan sesekali hantar surat ke rumah Zebua masa memerah susu. Ita baling barang. Tepat."
+  },
+  {
+   "en": "I know who writes to whom. I never tell. Well. Rarely. Well. On Tuesdays.",
+   "ref": "talk_road.POOLS.ndruru.chat.3",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Saya tahu siapa tulis kepada siapa. Saya tak pernah beritahu. Yalah. Jarang. Yalah. Hari Selasa."
+  },
+  {
+   "en": "'Behind the big mango tree, Molaö.' Sir, there are four hundred big mango trees. I have counted them. Personally.",
+   "ref": "talk_road.POOLS.ndruru.chat.4",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "'Belakang pokok mangga besar, Molaö.' Encik, ada empat ratus pokok mangga besar. Saya dah kira. Sendiri."
+  },
+  {
+   "en": "Strictly confidential: Pak Jeremi ordered a second megaphone. Tell nobody. Tell Ina Mawar.",
+   "ref": "talk_road.POOLS.ndruru.chat.5",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sulit dan rahsia: Pak Jeremi pesan pembesar suara kedua. Jangan beritahu sesiapa. Beritahu Ina Mawar."
+  },
+  {
+   "en": "Everybody WhatsApps now. The post is online-shop parcels and your grandmother. I love them both. Mostly your grandmother.",
+   "ref": "talk_road.POOLS.ndruru.chat.6",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Semua orang guna WhatsApp sekarang. Pos tinggal parsel kedai dalam talian dan Nenek kamu. Saya sayang dua-dua. Lebih-lebih lagi Nenek kamu."
+  },
+  {
+   "en": "Sara, dua, tölu... I count the post in our language. Counting in Indonesian feels like paying tax.",
+   "ref": "talk_road.POOLS.ndruru.chat.7",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sara, dua, tölu... Saya kira surat dalam bahasa kami. Mengira dalam bahasa Indonesia rasa macam bayar cukai."
+  },
+  {
+   "en": "My nephew Faozi says he'll name his first boat Filemon. A boat, named for me. Ga'a says it'll sink from pride.",
+   "ref": "talk_road.POOLS.ndruru.chat.8",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Anak saudara saya Faozi kata dia nak namakan bot pertamanya Filemon. Sebuah bot, sempena nama saya. Ga'a kata bot itu akan tenggelam sebab bangga."
+  },
+  {
+   "en": "Ga'a Rosmini phones me every day from Talewu to ask if I've eaten. I'm fifty-two. I haven't.",
+   "ref": "talk_road.POOLS.ndruru.chat.9",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ga'a Rosmini telefon saya setiap hari dari Talewu tanya saya dah makan ke belum. Saya lima puluh dua tahun. Belum."
+  },
+  {
+   "en": "I buy one onion at Ina Mawar's stall every afternoon. One. I have a great many onions, Mendrofa.",
+   "ref": "talk_road.POOLS.ndruru.chat.10",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Saya beli sebiji bawang di gerai Ina Mawar setiap petang. Sebiji. Bawang saya dah banyak sangat, Mendrofa."
+  },
+  {
+   "en": "Kak Yuni says Si Tua is held together by stamps and hope. I've seen the inside. She's being generous about the hope.",
+   "ref": "talk_road.POOLS.ndruru.chat.11",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kak Yuni kata Si Tua bertahan dengan setem dan harapan. Saya dah tengok dalamnya. Dia bermurah hati pasal harapan itu."
+  },
+  {
+   "en": "The post is in rice sacks. I am in a rice sack. Everything's dry except the postman.",
+   "ref": "talk_road.POOLS.ndruru.lines.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Surat dalam guni beras. Saya dalam guni beras. Semua kering kecuali posmen."
+  },
+  {
+   "en": "Storm. Si Tua stays in. A letter that waits a day is still a letter. A wet one is soup.",
+   "ref": "talk_road.POOLS.ndruru.lines.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ribut. Si Tua duduk rumah. Surat yang tunggu sehari tetap surat. Yang basah jadi bubur."
+  },
+  {
+   "en": "Clear day! Letters dry, stamps stick, dogs sleep. Postman's weather.",
+   "ref": "talk_road.POOLS.ndruru.lines.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hari cerah! Surat kering, setem melekat, anjing tidur. Cuaca posmen."
+  },
+  {
+   "en": "Hot. The stamps curl up like little leaves. I keep them inside my shirt. Very official.",
+   "ref": "talk_road.POOLS.ndruru.lines.3.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Panas. Setem bergulung macam daun kecil. Saya simpan dalam baju. Sangat rasmi."
+  },
+  {
+   "en": "Rain! Come under the post office awning. Room for two and the parcels. Strictly confidential awning.",
+   "ref": "talk_road.POOLS.ndruru.lines.4.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hujan! Mari bawah kanopi pejabat pos. Muat dua orang dan parsel. Kanopi sulit dan rahsia."
+  },
+  {
+   "en": "Dry roads, fast round. I'm home by one and don't know what to do with myself. So I write letters.",
+   "ref": "talk_road.POOLS.ndruru.lines.5.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Jalan kering, pusingan laju. Pukul satu dah sampai rumah dan tak tahu nak buat apa. Jadi saya tulis surat."
+  },
+  {
+   "en": "Kemarau. The dust on the Fanuwö road gets into the envelopes. Everybody's letters arrive a little beige.",
+   "ref": "talk_road.POOLS.ndruru.lines.6.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kemarau. Debu jalan Fanuwö masuk dalam sampul. Surat semua orang sampai agak kekuningan."
+  },
+  {
+   "en": "Pancaroba. Sun on the way out, rain on the way back. I pack two of everything, including socks.",
+   "ref": "talk_road.POOLS.ndruru.lines.7.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pancaroba. Cerah masa pergi, hujan masa balik. Saya bawa dua untuk semua benda, termasuk stoking."
+  },
+  {
+   "en": "Kite season coming. Everyone orders string from Gawalo. Forty-one parcels of string. The bag hums.",
+   "ref": "talk_road.POOLS.ndruru.lines.8.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Musim layang-layang dah dekat. Semua orang pesan tali dari Gawalo. Empat puluh satu bungkusan tali. Beg saya berdengung."
+  },
+  {
+   "en": "Wet season. The river at Fanuwö gets ideas. I know exactly how high it gets. Never mind how.",
+   "ref": "talk_road.POOLS.ndruru.lines.9.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Musim hujan. Sungai di Fanuwö mula buat hal. Saya tahu betul setinggi mana airnya naik. Jangan tanya macam mana."
+  },
+  {
+   "en": "Rain on the round. I knock, they open, I drip. Ina Yasokhi gives me ginger tea. That's why her house is first.",
+   "ref": "talk_road.POOLS.ndruru.lines.10.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hujan masa pusingan. Saya ketuk, mereka buka, saya menitis. Ina Yasokhi beri saya teh halia. Sebab itu rumahnya yang pertama."
+  },
+  {
+   "en": "The rains are leaving. Si Tua's spark plug breathes again. So do I.",
+   "ref": "talk_road.POOLS.ndruru.lines.11.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hujan dah nak pergi. Palam pencucuh Si Tua bernafas semula. Saya pun."
+  },
+  {
+   "en": "End of the wet. Everyone posts their harbour-fair orders at once. Sara, dua, tölu... I lose count at sixty.",
+   "ref": "talk_road.POOLS.ndruru.lines.12.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hujung musim basah. Semua orang pos pesanan pesta pelabuhan serentak. Sara, dua, tölu... Saya hilang kiraan di enam puluh."
+  },
+  {
+   "en": "Hari Sowaya! Cake tins going out in every direction. Gawalo smells of the north coast for a week.",
+   "ref": "talk_road.POOLS.ndruru.lines.13.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hari Sowaya! Tin kuih keluar ke semua arah. Gawalo berbau pantai utara seminggu."
+  },
+  {
+   "en": "Hari Ulayang. Kite string, kite paper, and a parcel for Pak Jeremi labelled MEGAPHONE. I didn't look. It's labelled.",
+   "ref": "talk_road.POOLS.ndruru.lines.14.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hari Ulayang. Tali layang-layang, kertas layang-layang, dan satu bungkusan untuk Pak Jeremi berlabel MEGAFON. Saya tak intai. Ada label."
+  },
+  {
+   "en": "Hari Sowuli. Morning, I carry a seedling like everyone. Afternoon, letters from the ones who couldn't come home.",
+   "ref": "talk_road.POOLS.ndruru.lines.15.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hari Sowuli. Pagi, saya bawa anak benih macam orang lain. Petang, surat daripada mereka yang tak dapat balik."
+  },
+  {
+   "en": "Pekan Talewu! My sister's stall, my nephew's boat, two hundred parcels for the harbour. My home crowd!",
+   "ref": "talk_road.POOLS.ndruru.lines.16.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pekan Talewu! Gerai kakak saya, bot anak saudara saya, dua ratus bungkusan untuk pelabuhan. Penyokong tempatan saya!"
+  },
+  {
+   "en": "Malam Sinaru cards. Sara, dua, tölu... two hundred and six. My best night of the year.",
+   "ref": "talk_road.POOLS.ndruru.lines.17.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kad Malam Sinaru. Sara, dua, tölu... dua ratus enam. Malam terbaik saya sepanjang tahun."
+  },
+  {
+   "en": "Lamps for the ones away. Every porch I pass, I know who it's for. Batam, Medan, Sabah. I've carried all their letters.",
+   "ref": "talk_road.POOLS.ndruru.lines.18.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pelita untuk mereka yang jauh. Setiap anjung yang saya lalu, saya tahu untuk siapa. Batam, Medan, Sabah. Semua surat mereka saya pernah bawa."
+  },
+  {
+   "en": "Evening. I write letters at night. To whom? Strictly confidential. Mostly my sister. Mostly.",
+   "ref": "talk_road.POOLS.ndruru.lines.19.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Malam. Saya tulis surat waktu malam. Kepada siapa? Sulit dan rahsia. Kebanyakannya kakak saya. Kebanyakannya."
+  },
+  {
+   "en": "Can't sleep. When you carry words all day, some of them follow you home.",
+   "ref": "talk_road.POOLS.ndruru.lines.20.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tak boleh tidur. Bila sepanjang hari kamu bawa kata-kata, ada yang ikut kamu balik."
+  },
+  {
+   "en": "Six o'clock, sorting. Sara, dua, tölu... anything for you? No. Something for Ina Mawar. No, not that kind.",
+   "ref": "talk_road.POOLS.ndruru.lines.21.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pukul enam, mengasingkan surat. Sara, dua, tölu... ada untuk kamu? Tiada. Ada untuk Ina Mawar. Bukan, bukan yang macam itu."
+  },
+  {
+   "en": "Did the cake tin go back full? It must go back full. Your Nenek counts. So do I. Professionally.",
+   "ref": "talk_road.POOLS.ndruru.lines.22.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tin kuih itu dah dipulangkan penuh? Mesti pulang penuh. Nenek kamu kira. Saya pun. Secara profesional."
+  },
+  {
+   "en": "Every parcel from A. Telaumbanua, Gawalo, is a cake tin, and every tin has a note. I've never read a note. Not on purpose.",
+   "ref": "talk_road.POOLS.ndruru.lines.23.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Setiap bungkusan daripada A. Telaumbanua, Gawalo, ialah tin kuih, dan setiap tin ada nota. Saya tak pernah baca nota itu. Tak sengaja pun."
+  },
+  {
+   "en": "About the river. You saw nothing. That letter you held, 'Elisabet'. If anyone asks, it was a seed catalogue.",
+   "ref": "talk_road.POOLS.ndruru.lines.24.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pasal sungai itu. Kamu tak nampak apa-apa. Surat yang kamu pegang itu, 'Elisabet'. Kalau ada yang tanya, itu katalog benih."
+  },
+  {
+   "en": "Six letters. One every Christmas, into her cash tin, by my own hand. No answer. In the post business, that's an answer.",
+   "ref": "talk_road.POOLS.ndruru.lines.25.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Enam surat. Satu setiap Krismas, masuk ke dalam tin wangnya, dengan tangan saya sendiri. Tiada jawapan. Dalam urusan pos, itulah jawapannya."
+  },
+  {
+   "en": "Si Tua starts first kick now! Kak Yuni says it was the calibration. I say it was you. We're both right.",
+   "ref": "talk_road.POOLS.ndruru.lines.26.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Si Tua hidup sekali tendang sekarang! Kak Yuni kata sebab penentukuran. Saya kata sebab kamu. Kami dua-dua betul."
+  },
+  {
+   "en": "The post is on time every day this week. Pak Halawa checked. He's furious. Best week of my career.",
+   "ref": "talk_road.POOLS.ndruru.lines.27.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pos tepat waktu setiap hari minggu ini. Pak Halawa dah periksa. Dia berang. Minggu terbaik dalam kerjaya saya."
+  },
+  {
+   "en": "So that's what was in the box. Thirty-four kilometres from Gawalo on my back, and now it waters plants. Worth every pothole.",
+   "ref": "talk_road.POOLS.ndruru.lines.28.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Jadi itulah isi kotak itu. Tiga puluh empat kilometer dari Gawalo atas belakang saya, dan sekarang ia siram pokok. Berbaloi setiap lubang jalan."
+  },
+  {
+   "en": "A man in city shoes asked which houses get bank letters. I said the post is private. He tipped me. I posted the tip back.",
+   "ref": "talk_road.POOLS.ndruru.lines.29.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Seorang lelaki berkasut bandar tanya rumah mana dapat surat bank. Saya kata pos itu peribadi. Dia beri saya tip. Saya poskan tip itu balik kepadanya."
+  },
+  {
+   "en": "Your Nenek came in person! I nearly saluted. Years of that handwriting, and there she was, holding a cake tin.",
+   "ref": "talk_road.POOLS.ndruru.lines.30.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nenek kamu datang sendiri! Hampir saya tabik hormat. Bertahun-tahun tulisan tangan itu, dan di situ dia, pegang tin kuih."
+  },
+  {
+   "en": "Your farm keeps its own time now. I'm almost jealous. Si Tua keeps hers too. Roughly. Within the day.",
+   "ref": "talk_road.POOLS.ndruru.lines.31.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ladang kamu jaga waktunya sendiri sekarang. Saya hampir cemburu. Si Tua pun jaga waktunya sendiri. Lebih kurang. Dalam hari yang sama."
+  },
+  {
+   "en": "Kak Yuni, Ita, Pak Halawa. I've changed the book: 'Mendrofa, farm, Molaö, care of three good people.' Very official.",
+   "ref": "talk_road.POOLS.ndruru.lines.32.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kak Yuni, Ita, Pak Halawa. Saya dah ubah buku: 'Mendrofa, ladang, Molaö, d/a tiga orang baik.' Sangat rasmi."
+  },
+  {
+   "en": "A money order comes to a house by the river every month with no name on it. I know whose slant that is. I never tell.",
+   "ref": "talk_road.POOLS.ndruru.lines.33.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Satu kiriman wang sampai ke sebuah rumah tepi sungai setiap bulan tanpa nama. Saya tahu tulisan condong siapa itu. Saya tak pernah beritahu."
+  },
+  {
+   "en": "Fifty-two and still Pak. I'd made my peace with it. Then you came, and some days I feel like somebody's Ama anyway.",
+   "ref": "talk_road.POOLS.ndruru.lines.34.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lima puluh dua dan masih Pak. Saya dah reda. Lepas itu kamu datang, dan ada hari saya rasa macam Ama seseorang juga."
+  },
+  {
+   "en": "If I ever ask her out loud, will you stand next to me? Close. So I don't run. Postmen are very fast.",
+   "ref": "talk_road.POOLS.ndruru.lines.35.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kalau saya tanya dia terus terang nanti, kamu sudi berdiri sebelah saya? Rapat. Supaya saya tak lari. Posmen sangat laju."
+  },
+  {
+   "en": "Mendrofa, farm, Molaö! Occupied again, for a week at least. I kept your box polished. There's a stack. Mostly your Nenek.",
+   "ref": "talk_road.POOLS.ndruru.lines.36.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mendrofa, ladang, Molaö! Berpenghuni semula, sekurang-kurangnya seminggu. Saya gilap peti surat kamu. Ada satu timbunan. Kebanyakannya Nenek kamu."
+  },
+  {
+   "en": "You said you'd write me a letter. I check my own box every day now. No pressure. Some pressure.",
+   "ref": "talk_road.POOLS.ndruru.lines.37.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kamu kata nak tulis surat kepada saya. Sekarang saya periksa peti sendiri setiap hari. Tiada tekanan. Ada sikit tekanan."
+  },
+  {
+   "en": "A letter in your hand to A. Telaumbanua, Gawalo! I gave it the best stamp. The one with the bird.",
+   "ref": "talk_road.POOLS.ndruru.lines.38.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Surat dengan tulisan tangan kamu kepada A. Telaumbanua, Gawalo! Saya beri setem terbaik. Yang ada gambar burung."
+  },
+  {
+   "en": "Not until I've asked out loud, you said. I practise in the mirror. The mirror says yes. The mirror isn't the problem.",
+   "ref": "talk_road.POOLS.ndruru.lines.39.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Jangan sebelum tanya terus terang, kamu kata. Saya berlatih depan cermin. Cermin kata ya. Bukan cermin masalahnya."
+  },
+  {
+   "en": "Maybe she never read them, you said. I keep thinking. She reads prices beautifully. Prices are numbers.",
+   "ref": "talk_road.POOLS.ndruru.lines.40.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mungkin dia tak pernah baca, kamu kata. Saya asyik terfikir. Dia baca harga dengan cantik sekali. Harga itu nombor."
+  },
+  {
+   "en": "Faozi calls me Ama now. Just Ama. Ga'a pretends to be annoyed. She made his Kawöla anyway.",
+   "ref": "talk_road.POOLS.ndruru.lines.41.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Faozi panggil saya Ama sekarang. Ama saja. Ga'a buat-buat marah. Dia buatkan juga Kawöla untuknya."
+  },
+  {
+   "en": "Faozi's first letter from Batam! Two pages, terrible spelling, all by hand. I delivered it to myself. Twice.",
+   "ref": "talk_road.POOLS.ndruru.lines.42.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Surat pertama Faozi dari Batam! Dua muka surat, ejaan teruk, semua tulisan tangan. Saya hantar kepada diri sendiri. Dua kali."
+  },
+  {
+   "en": "Postman's wages! Kopi susu for the round, mangoes for the cake tin. You've read my address perfectly.",
+   "ref": "talk_road.POOLS.ndruru.love",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Gaji posmen! Kopi susu untuk pusingan, mangga untuk tin kuih. Alamat saya kamu baca dengan sempurna."
+  },
+  {
+   "en": "For me? Signed for, received in good order. I'll log it under 'kindness, local'.",
+   "ref": "talk_road.POOLS.ndruru.like",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Untuk saya? Ditandatangani, diterima dalam keadaan baik. Saya catat di bawah 'budi, tempatan'."
+  },
+  {
+   "en": "Wool. It sheds in the bag. Every letter arrives with a beard. Thank you, truly. Somewhere else.",
+   "ref": "talk_road.POOLS.ndruru.dislike",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bulu biri-biri. Gugur dalam beg. Setiap surat sampai berjanggut. Terima kasih, sungguh. Di tempat lain."
+  },
+  {
+   "en": "The post",
+   "ref": "talk_road.POOLS.ndruru.topics.post.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pos"
+  },
+  {
+   "en": "Born in Talewu, harbour side. My father mended nets, my mother sold them back to him. I chose paper. It doesn't smell.",
+   "ref": "talk_road.POOLS.ndruru.topics.you.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lahir di Talewu, sebelah pelabuhan. Ayah saya tampal jala, emak saya jual balik kepadanya. Saya pilih kertas. Tak berbau."
+  },
+  {
+   "en": "Twenty-two years on the round. I know every door from Sinalu to Talewu, and which dogs mean it.",
+   "ref": "talk_road.POOLS.ndruru.topics.you.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dua puluh dua tahun dalam pusingan ini. Saya kenal setiap pintu dari Sinalu ke Talewu, dan anjing mana yang serius."
+  },
+  {
+   "en": "No wife, no children, so no 'Ama'. Just Pak. Ga'a Rosmini says I married the post. The post never writes back.",
+   "ref": "talk_road.POOLS.ndruru.topics.you.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tiada isteri, tiada anak, jadi tiada 'Ama'. Pak saja. Ga'a Rosmini kata saya berkahwin dengan pos. Pos tak pernah balas surat."
+  },
+  {
+   "en": "Strictly confidential: Koh Hendra posted a parcel to himself to time us. Two days. He's lodged a complaint. With me.",
+   "ref": "talk_road.POOLS.ndruru.topics.news.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sulit dan rahsia: Koh Hendra poskan bungkusan kepada dirinya sendiri untuk uji masa kami. Dua hari. Dia buat aduan. Kepada saya."
+  },
+  {
+   "en": "Pendeta Lase's new hymn books came. Three hundred. My back sang every one of them.",
+   "ref": "talk_road.POOLS.ndruru.topics.news.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Buku lagu pujian baharu Pendeta Lase dah sampai. Tiga ratus. Belakang saya nyanyikan setiap satu."
+  },
+  {
+   "en": "Bu Guru Ernita's class writes to a school in Tanjung Faya. The southern kids write back in capitals. The north is offended.",
+   "ref": "talk_road.POOLS.ndruru.topics.news.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kelas Bu Guru Ernita berutus surat dengan sekolah di Tanjung Faya. Budak selatan balas dengan huruf besar. Orang utara tersinggung."
+  },
+  {
+   "en": "A letter is the only thing you can hold that someone else held first. That's why I carry them by hand.",
+   "ref": "talk_road.POOLS.ndruru.topics.post.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Surat ialah satu-satunya benda yang kamu boleh pegang yang orang lain pegang dulu. Sebab itu saya bawa dengan tangan."
+  },
+  {
+   "en": "In 2019 I strapped a box to my back in Gawalo. Your grandfather opened it on the porch and hugged it. Nobody hugs a parcel.",
+   "ref": "talk_road.POOLS.ndruru.topics.post.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pada 2019 saya ikat sebuah kotak di belakang saya di Gawalo. Kakek kamu buka di anjung dan peluk kotak itu. Tiada siapa peluk bungkusan."
+  },
+  {
+   "en": "Pos says the round might fold into Talewu one day. One van, once a week. A van doesn't know whose pension to read aloud.",
+   "ref": "talk_road.POOLS.ndruru.topics.post.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pos kata pusingan ini mungkin digabungkan ke Talewu satu hari nanti. Satu van, seminggu sekali. Van tak tahu pencen siapa yang perlu dibacakan."
+  },
+  {
+   "en": "Ga'a Rosmini in Talewu wants {what} by day {day}. She'll pay, and she'll stop phoning me. Strictly confidential: mostly that.",
+   "ref": "talk_road.POOLS.ndruru.ask",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ga'a Rosmini di Talewu nak {what} menjelang hari {day}. Dia akan bayar, dan dia akan berhenti telefon saya. Sulit dan rahsia: terutamanya yang itu."
+  },
+  {
+   "en": "Delivered! Faster than the post. Don't tell anyone I said that. Especially Pak Halawa.",
+   "ref": "talk_road.POOLS.ndruru.thanks",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dah dihantar! Lebih laju daripada pos. Jangan beritahu sesiapa saya cakap begitu. Terutamanya Pak Halawa."
+  },
+  {
+   "en": "You sort the post with Pak Ndruru: Molaö, Talewu, Fanuwö, and a parcel for the Mendrofa farm. He counts under his breath and winks at the last one.",
+   "ref": "talk_road.POOLS.ndruru.act",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Awak asingkan surat dengan Pak Ndruru: Molaö, Talewu, Fanuwö, dan satu bungkusan untuk ladang Mendrofa. Dia mengira perlahan-lahan dan mengenyit mata pada yang terakhir."
+  },
+  {
+   "en": "Be honest with me, co-host. Is Si Gajah too big?",
+   "ref": "talk_road.CHOICES.jeremy_toobig.line",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Jujur dengan saya, rakan juruacara. Si Gajah terlalu besar ke?"
+  },
+  {
+   "en": "She's ambitious. Like you.",
+   "ref": "talk_road.CHOICES.jeremy_toobig.opts.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dia bercita-cita tinggi. Macam Pak."
+  },
+  {
+   "en": "Not if we move the village.",
+   "ref": "talk_road.CHOICES.jeremy_toobig.opts.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tak, kalau kita pindahkan kampung."
+  },
+  {
+   "en": "Yes. Why did you really buy her?",
+   "ref": "talk_road.CHOICES.jeremy_toobig.opts.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ya. Kenapa Pak beli dia sebenarnya?"
+  },
+  {
+   "en": "She's not too big, Pak. She's ambitious. Like her owner.",
+   "ref": "talk_road.CHOICES.jeremy_toobig.opts.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dia tak terlalu besar, Pak. Dia bercita-cita tinggi. Macam tuannya."
+  },
+  {
+   "en": "Not too big at all. We just need to move the village a bit.",
+   "ref": "talk_road.CHOICES.jeremy_toobig.opts.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Langsung tak terlalu besar. Kita cuma perlu alihkan kampung sikit."
+  },
+  {
+   "en": "Yes, Pak. Far too big. Why did you really buy her?",
+   "ref": "talk_road.CHOICES.jeremy_toobig.opts.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ya, Pak. Terlalu besar. Kenapa Pak beli dia sebenarnya?"
+  },
+  {
+   "en": "Ambitious! Did you hear that, sheep? Ambitious. That's going on the shop sign.",
+   "ref": "talk_road.CHOICES.jeremy_toobig.opts.0.2.0.1",
+   "who": "proud",
+   "mood": null,
+   "max": null,
+   "tr": "Bercita-cita tinggi! Dengar tak, biri-biri? Bercita-cita tinggi. Itu masuk papan tanda kedai."
+  },
+  {
+   "en": "Ha! I'll propose it at the next meeting. Ama Faogöli will love it. He'll say no, but he'll love it.",
+   "ref": "talk_road.CHOICES.jeremy_toobig.opts.1.2.0.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": "Ha! Saya usulkan di mesyuarat akan datang. Ama Faogöli mesti suka. Dia akan kata tidak, tapi dia akan suka."
+  },
+  {
+   "en": "Why. Nobody asks why. They ask how much.",
+   "ref": "talk_road.CHOICES.jeremy_toobig.opts.2.2.0.1",
+   "who": "thinking",
+   "mood": null,
+   "max": null,
+   "tr": "Kenapa. Tiada siapa tanya kenapa. Mereka tanya berapa harga."
+  },
+  {
+   "en": "Forty years I was a voice in a box. I wanted something people could see coming from a kilometre away.",
+   "ref": "talk_road.CHOICES.jeremy_toobig.opts.2.2.1.1",
+   "who": "sad",
+   "mood": null,
+   "max": null,
+   "tr": "Empat puluh tahun saya cuma suara dalam kotak. Saya mahu sesuatu yang orang nampak datang dari sekilometer jauhnya."
+  },
+  {
+   "en": "Do you think Medan has forgotten me already? A year and a half off air. That's a long time in radio.",
+   "ref": "talk_road.CHOICES.jeremy_medan.line",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kamu rasa Medan dah lupakan saya? Setahun setengah tak ke udara. Itu lama dalam dunia radio."
+  },
+  {
+   "en": "Forty years doesn't just go.",
+   "ref": "talk_road.CHOICES.jeremy_medan.opts.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Empat puluh tahun tak hilang begitu saja."
+  },
+  {
+   "en": "Medan's still recovering.",
+   "ref": "talk_road.CHOICES.jeremy_medan.opts.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Medan masih dalam pemulihan."
+  },
+  {
+   "en": "Maybe. But Molaö's just started.",
+   "ref": "talk_road.CHOICES.jeremy_medan.opts.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mungkin. Tapi Molaö baru bermula."
+  },
+  {
+   "en": "Forty years of your voice doesn't just go, Pak. Somebody's still humming you.",
+   "ref": "talk_road.CHOICES.jeremy_medan.opts.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Empat puluh tahun suara Pak tak hilang begitu saja. Masih ada yang bersenandung lagu Pak."
+  },
+  {
+   "en": "Medan's still recovering from your singing. Give it time.",
+   "ref": "talk_road.CHOICES.jeremy_medan.opts.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Medan masih pulih daripada nyanyian Pak. Beri masa."
+  },
+  {
+   "en": "Maybe Medan has. But Molaö is only just starting to remember you.",
+   "ref": "talk_road.CHOICES.jeremy_medan.opts.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mungkin Medan dah lupa. Tapi Molaö baru mula ingat Bapak semula."
+  },
+  {
+   "en": "Humming me. I like that. I'll take humming.",
+   "ref": "talk_road.CHOICES.jeremy_medan.opts.0.2.0.1",
+   "who": "happy",
+   "mood": null,
+   "max": null,
+   "tr": "Bersenandung lagu saya. Saya suka itu. Senandung pun jadilah."
+  },
+  {
+   "en": "Bah! My singing was a public service. It got the truck drivers home early.",
+   "ref": "talk_road.CHOICES.jeremy_medan.opts.1.2.0.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": "Bah! Nyanyian saya itu khidmat masyarakat. Pemandu lori semua balik awal."
+  },
+  {
+   "en": "Oh. Well. Nobody's said that to me before.",
+   "ref": "talk_road.CHOICES.jeremy_medan.opts.2.2.0.1",
+   "who": "shocked",
+   "mood": null,
+   "max": null,
+   "tr": "Oh. Yalah. Tak pernah ada orang cakap begitu kepada saya."
+  },
+  {
+   "en": "A smaller audience. Better reception. I think I'd like that programme.",
+   "ref": "talk_road.CHOICES.jeremy_medan.opts.2.2.1.1",
+   "who": "thinking",
+   "mood": null,
+   "max": null,
+   "tr": "Penonton lebih kecil. Penerimaan lebih jelas. Rasanya saya suka rancangan itu."
+  },
+  {
+   "en": "Can I tell you something? The station didn't retire me. They bought a computer that plays songs and never coughs.",
+   "ref": "talk_road.CHOICES.jeremy_machine.line",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Boleh saya beritahu sesuatu? Stesen bukan bersarakan saya. Mereka beli komputer yang putar lagu dan tak pernah batuk."
+  },
+  {
+   "en": "The farm runs so people have time.",
+   "ref": "talk_road.CHOICES.jeremy_machine.opts.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ladang jalan supaya orang ada masa."
+  },
+  {
+   "en": "No computer could drive Si Gajah.",
+   "ref": "talk_road.CHOICES.jeremy_machine.opts.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tiada komputer boleh pandu Si Gajah."
+  },
+  {
+   "en": "Then do what it can't.",
+   "ref": "talk_road.CHOICES.jeremy_machine.opts.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Jadi buat apa yang ia tak boleh."
+  },
+  {
+   "en": "My farm runs itself so the people have time for each other. That's the point, Pak.",
+   "ref": "talk_road.CHOICES.jeremy_machine.opts.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ladang saya berjalan sendiri supaya orang ada masa untuk satu sama lain. Itulah tujuannya, Pak."
+  },
+  {
+   "en": "Don't worry. No computer could ever drive Si Gajah.",
+   "ref": "talk_road.CHOICES.jeremy_machine.opts.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Jangan risau. Tiada komputer yang mampu pandu Si Gajah."
+  },
+  {
+   "en": "Then do what a machine can't. Talk to people who want to hear you.",
+   "ref": "talk_road.CHOICES.jeremy_machine.opts.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Jadi buatlah apa yang mesin tak boleh. Bercakap dengan orang yang nak dengar suara Pak."
+  },
+  {
+   "en": "Time for each other. Your grandfather said something like that once, on the back of a motorbike. I didn't listen.",
+   "ref": "talk_road.CHOICES.jeremy_machine.opts.0.2.0.1",
+   "who": "thinking",
+   "mood": null,
+   "max": null,
+   "tr": "Masa untuk satu sama lain. Kakek kamu pernah cakap macam itu, di belakang motosikal. Saya tak dengar."
+  },
+  {
+   "en": "True! She'd eat it. She ate a fence post last week. Technology is no match for her.",
+   "ref": "talk_road.CHOICES.jeremy_machine.opts.1.2.0.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": "Betul! Dia akan makan komputer itu. Minggu lepas dia makan tiang pagar. Teknologi bukan tandingannya."
+  },
+  {
+   "en": "What a machine can't. A voice that knows your name. Five watts, Kak Yuni said. Five watts would do it.",
+   "ref": "talk_road.CHOICES.jeremy_machine.opts.2.2.0.1",
+   "who": "determined",
+   "mood": null,
+   "max": null,
+   "tr": "Apa yang mesin tak boleh. Suara yang tahu nama kamu. Lima watt, kata Kak Yuni. Lima watt pun cukup."
+  },
+  {
+   "en": "Jeremi... back on air. Eventually. Don't tell anyone yet. Tell Pak Ndruru, so everyone knows.",
+   "ref": "talk_road.CHOICES.jeremy_machine.opts.2.2.1.1",
+   "who": "proud",
+   "mood": null,
+   "max": null,
+   "tr": "Jeremi... kembali ke udara. Akhirnya nanti. Jangan beritahu sesiapa lagi. Beritahu Pak Ndruru, supaya semua orang tahu."
+  },
+  {
+   "en": "Jakarta people ride the bus once, then buy a motorbike. You'll be the same?",
+   "ref": "talk_road.CHOICES.halawa_motorbike.line",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Orang Jakarta naik bas sekali, lepas itu beli motosikal. Kamu pun sama?"
+  },
+  {
+   "en": "I'll ride till you throw me off.",
+   "ref": "talk_road.CHOICES.halawa_motorbike.opts.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Saya naik sampai Pak halau saya."
+  },
+  {
+   "en": "Only if it has your horn.",
+   "ref": "talk_road.CHOICES.halawa_motorbike.opts.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kalau ada hon macam Pak saja."
+  },
+  {
+   "en": "Probably. I like my own hours.",
+   "ref": "talk_road.CHOICES.halawa_motorbike.opts.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mungkin. Saya suka masa sendiri."
+  },
+  {
+   "en": "I'll ride your bus until you throw me off, Pak.",
+   "ref": "talk_road.CHOICES.halawa_motorbike.opts.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Saya akan naik bas Pak sampai Pak halau saya turun."
+  },
+  {
+   "en": "Only if the motorbike comes with a horn like yours.",
+   "ref": "talk_road.CHOICES.halawa_motorbike.opts.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kalau motosikal itu datang dengan hon macam Pak punya saja."
+  },
+  {
+   "en": "Honestly? Probably. I like keeping my own hours.",
+   "ref": "talk_road.CHOICES.halawa_motorbike.opts.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Jujurnya? Mungkin. Saya suka tentukan masa sendiri."
+  },
+  {
+   "en": "Hm. Front seat, then. Behind Ina Yasokhi. Best I can do.",
+   "ref": "talk_road.CHOICES.halawa_motorbike.opts.0.2.0.1",
+   "who": "happy",
+   "mood": null,
+   "max": null,
+   "tr": "Hm. Kerusi depan, kalau begitu. Belakang Ina Yasokhi. Itu yang terbaik saya boleh."
+  },
+  {
+   "en": "Tiit-tiit-tiit. That horn costs more than a motorbike, farmer. It has a family.",
+   "ref": "talk_road.CHOICES.halawa_motorbike.opts.1.2.0.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": "Tiit-tiit-tiit. Hon itu lebih mahal daripada motosikal, petani. Ia ada keluarga."
+  },
+  {
+   "en": "Honest. Good. Honest passengers I can work with. Liars I drop at Sinalu.",
+   "ref": "talk_road.CHOICES.halawa_motorbike.opts.2.2.0.1",
+   "who": "thinking",
+   "mood": null,
+   "max": null,
+   "tr": "Jujur. Bagus. Penumpang jujur saya boleh layan. Penipu saya turunkan di Sinalu."
+  },
+  {
+   "en": "Ina Natal says I should retire properly now. Retire? Me? What would I do, sit?",
+   "ref": "talk_road.CHOICES.halawa_retire.line",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ina Natal kata saya patut bersara betul-betul sekarang. Bersara? Saya? Nak buat apa, duduk?"
+  },
+  {
+   "en": "You'd keep a farm on time.",
+   "ref": "talk_road.CHOICES.halawa_retire.opts.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pak boleh jaga jadual ladang."
+  },
+  {
+   "en": "Ride Natal's bus and complain.",
+   "ref": "talk_road.CHOICES.halawa_retire.opts.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Naik bas Natal dan merungut."
+  },
+  {
+   "en": "Natal comes home if you let go.",
+   "ref": "talk_road.CHOICES.halawa_retire.opts.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Natal balik kalau Pak lepaskan."
+  },
+  {
+   "en": "You could keep a farm on time, Pak. Mine needs it.",
+   "ref": "talk_road.CHOICES.halawa_retire.opts.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pak boleh pastikan ladang tepat waktu. Ladang saya perlukannya."
+  },
+  {
+   "en": "Ride someone else's bus and complain about the driving.",
+   "ref": "talk_road.CHOICES.halawa_retire.opts.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Naik bas orang lain dan merungut pasal cara dia memandu."
+  },
+  {
+   "en": "Natal only comes home if you let go of the wheel, Pak.",
+   "ref": "talk_road.CHOICES.halawa_retire.opts.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Natal hanya balik kalau Pak lepaskan stereng, Pak."
+  },
+  {
+   "en": "A farm. Timetables, deliveries, people. Hm. Don't say it again. I'll start thinking about it.",
+   "ref": "talk_road.CHOICES.halawa_retire.opts.0.2.0.1",
+   "who": "thinking",
+   "mood": null,
+   "max": null,
+   "tr": "Ladang. Jadual, penghantaran, orang. Hm. Jangan sebut lagi. Nanti saya mula fikir."
+  },
+  {
+   "en": "That's not retirement. That's every passenger I ever had.",
+   "ref": "talk_road.CHOICES.halawa_retire.opts.1.2.0.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": "Itu bukan bersara. Itu setiap penumpang yang pernah saya ada."
+  },
+  {
+   "en": "That's... Who told you that?",
+   "ref": "talk_road.CHOICES.halawa_retire.opts.2.2.0.1",
+   "who": "shocked",
+   "mood": null,
+   "max": null,
+   "tr": "Itu... Siapa yang beritahu kamu?"
+  },
+  {
+   "en": "Nobody told you. You worked it out. Bus drivers aren't the only ones who read the road.",
+   "ref": "talk_road.CHOICES.halawa_retire.opts.2.2.1.1",
+   "who": "sad",
+   "mood": null,
+   "max": null,
+   "tr": "Tiada siapa beritahu. Kamu fikir sendiri. Bukan pemandu bas saja yang pandai membaca jalan."
+  },
+  {
+   "en": "Ina Natal says I need a holiday. Where does a bus driver go on holiday?",
+   "ref": "talk_road.CHOICES.halawa_holiday.line",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ina Natal kata saya perlu bercuti. Pemandu bas pergi bercuti ke mana?"
+  },
+  {
+   "en": "Somewhere you never had a stop.",
+   "ref": "talk_road.CHOICES.halawa_holiday.opts.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tempat yang tak pernah ada perhentian Pak."
+  },
+  {
+   "en": "Ride a bus in Medan and judge.",
+   "ref": "talk_road.CHOICES.halawa_holiday.opts.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Naik bas di Medan dan menilai."
+  },
+  {
+   "en": "Gawalo. Go and watch Mesra work.",
+   "ref": "talk_road.CHOICES.halawa_holiday.opts.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Gawalo. Pergi tengok Mesra bekerja."
+  },
+  {
+   "en": "Somewhere you never had a stop. Somewhere off the route.",
+   "ref": "talk_road.CHOICES.halawa_holiday.opts.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tempat yang tak pernah ada perhentian Pak. Di luar laluan."
+  },
+  {
+   "en": "Ride a bus in Medan and criticise the driver.",
+   "ref": "talk_road.CHOICES.halawa_holiday.opts.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Naik bas di Medan dan kritik pemandunya."
+  },
+  {
+   "en": "Gawalo. Go and watch Mesra at work. She'd like that.",
+   "ref": "talk_road.CHOICES.halawa_holiday.opts.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Gawalo. Pergi tengok Mesra bekerja. Dia mesti suka."
+  },
+  {
+   "en": "Somewhere with no stop. Ha. I'll hate it for two days, then I'll like it. Ina Natal will like it at once.",
+   "ref": "talk_road.CHOICES.halawa_holiday.opts.0.2.0.1",
+   "who": "happy",
+   "mood": null,
+   "max": null,
+   "tr": "Tempat tanpa perhentian. Ha. Dua hari saya benci, lepas itu saya suka. Ina Natal terus suka."
+  },
+  {
+   "en": "That's not a holiday, that's a research trip. Ina Natal would leave me there.",
+   "ref": "talk_road.CHOICES.halawa_holiday.opts.1.2.0.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": "Itu bukan bercuti, itu lawatan kajian. Ina Natal akan tinggalkan saya di sana."
+  },
+  {
+   "en": "Mesra. In her white shoes. I drive past the RSUD every Monday and never stop.",
+   "ref": "talk_road.CHOICES.halawa_holiday.opts.2.2.0.1",
+   "who": "sad",
+   "mood": null,
+   "max": null,
+   "tr": "Mesra. Dengan kasut putihnya. Saya lalu depan RSUD setiap Isnin dan tak pernah berhenti."
+  },
+  {
+   "en": "Next stop: RSUD. Don't look at me like that.",
+   "ref": "talk_road.CHOICES.halawa_holiday.opts.2.2.1.1",
+   "who": "determined",
+   "mood": null,
+   "max": null,
+   "tr": "Perhentian seterusnya: RSUD. Jangan pandang saya macam itu."
+  },
+  {
+   "en": "Nobody your age writes letters, Mendrofa. You send little blue ticks. Where's the handwriting in that?",
+   "ref": "talk_road.CHOICES.ndruru_letters.line",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Orang sebaya kamu tak tulis surat, Mendrofa. Kamu hantar tanda biru kecil. Mana tulisan tangannya?"
+  },
+  {
+   "en": "I'll write you one.",
+   "ref": "talk_road.CHOICES.ndruru_letters.opts.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Saya akan tulis satu untuk Pak."
+  },
+  {
+   "en": "Emails never fall in rivers.",
+   "ref": "talk_road.CHOICES.ndruru_letters.opts.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "E-mel tak pernah jatuh ke sungai."
+  },
+  {
+   "en": "I should write to Nenek.",
+   "ref": "talk_road.CHOICES.ndruru_letters.opts.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Saya patut tulis surat kepada Nenek."
+  },
+  {
+   "en": "Then I'll write you one. A real one, with a stamp.",
+   "ref": "talk_road.CHOICES.ndruru_letters.opts.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kalau begitu saya tulis satu untuk Pak. Surat betul, dengan setem."
+  },
+  {
+   "en": "Emails are just letters that never fall in a river.",
+   "ref": "talk_road.CHOICES.ndruru_letters.opts.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "E-mel cuma surat yang tak pernah jatuh ke sungai."
+  },
+  {
+   "en": "Honestly? I should be writing to Nenek, not texting her.",
+   "ref": "talk_road.CHOICES.ndruru_letters.opts.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Jujurnya? Saya patut tulis surat kepada Nenek, bukan hantar mesej."
+  },
+  {
+   "en": "A letter. Addressed to me. I'll have to deliver it to myself. I'll do it properly.",
+   "ref": "talk_road.CHOICES.ndruru_letters.opts.0.2.0.1",
+   "who": "starstruck",
+   "mood": null,
+   "max": null,
+   "tr": "Surat. Dialamatkan kepada saya. Saya kena hantar kepada diri sendiri. Saya akan buat dengan betul."
+  },
+  {
+   "en": "Or get delivered by a handsome man. Weigh it up, Mendrofa.",
+   "ref": "talk_road.CHOICES.ndruru_letters.opts.1.2.0.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": "Atau dihantar oleh lelaki kacak. Timbang-timbangkan, Mendrofa."
+  },
+  {
+   "en": "Yes. Yes, you should. She checks her box before breakfast. I know. I see the curtain move.",
+   "ref": "talk_road.CHOICES.ndruru_letters.opts.2.2.0.1",
+   "who": "happy",
+   "mood": null,
+   "max": null,
+   "tr": "Ya. Ya, memang patut. Dia periksa peti surat sebelum sarapan. Saya tahu. Saya nampak langsir bergerak."
+  },
+  {
+   "en": "Six letters, six Christmases, no answer. Should I give up on her, Mendrofa?",
+   "ref": "talk_road.CHOICES.ndruru_giveup.line",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Enam surat, enam Krismas, tiada jawapan. Patutkah saya putus asa, Mendrofa?"
+  },
+  {
+   "en": "Not until you've asked out loud.",
+   "ref": "talk_road.CHOICES.ndruru_giveup.opts.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Jangan sebelum Pak tanya terus terang."
+  },
+  {
+   "en": "Send the seventh registered.",
+   "ref": "talk_road.CHOICES.ndruru_giveup.opts.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hantar yang ketujuh pos berdaftar."
+  },
+  {
+   "en": "Maybe she never read them.",
+   "ref": "talk_road.CHOICES.ndruru_giveup.opts.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mungkin dia tak pernah baca."
+  },
+  {
+   "en": "Not until you've asked her out loud. Paper's easy to ignore.",
+   "ref": "talk_road.CHOICES.ndruru_giveup.opts.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Jangan sebelum Pak tanya dia terus terang. Kertas senang diabaikan."
+  },
+  {
+   "en": "Send the seventh one registered post. She'll have to sign.",
+   "ref": "talk_road.CHOICES.ndruru_giveup.opts.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hantar surat ketujuh dengan pos berdaftar. Dia terpaksa tandatangan."
+  },
+  {
+   "en": "Maybe she never read them, Pak. Have you thought of that?",
+   "ref": "talk_road.CHOICES.ndruru_giveup.opts.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mungkin dia tak pernah baca, Pak. Pernah terfikir?"
+  },
+  {
+   "en": "Out loud. With my mouth. In front of the onions.",
+   "ref": "talk_road.CHOICES.ndruru_giveup.opts.0.2.0.1",
+   "who": "nervous",
+   "mood": null,
+   "max": null,
+   "tr": "Terus terang. Dengan mulut saya. Depan bawang-bawang."
+  },
+  {
+   "en": "Fine. Not yet. I'm not asking yet, but I'm not giving up either.",
+   "ref": "talk_road.CHOICES.ndruru_giveup.opts.0.2.1.1",
+   "who": "determined",
+   "mood": null,
+   "max": null,
+   "tr": "Baiklah. Belum lagi. Saya belum nak tanya, tapi saya tak putus asa juga."
+  },
+  {
+   "en": "Ha! Proof of delivery! Romance, with a receipt. Ga'a would never let me hear the end of it.",
+   "ref": "talk_road.CHOICES.ndruru_giveup.opts.1.2.0.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": "Ha! Bukti penghantaran! Cinta, beresit. Ga'a takkan biar saya lupa sampai bila-bila."
+  },
+  {
+   "en": "Never read them? Who doesn't read a letter?",
+   "ref": "talk_road.CHOICES.ndruru_giveup.opts.2.2.0.1",
+   "who": "shocked",
+   "mood": null,
+   "max": null,
+   "tr": "Tak pernah baca? Siapa yang tak baca surat?"
+  },
+  {
+   "en": "She reads prices faster than anyone on the coast. Words, she always hands to someone else. Oh.",
+   "ref": "talk_road.CHOICES.ndruru_giveup.opts.2.2.1.1",
+   "who": "thinking",
+   "mood": null,
+   "max": null,
+   "tr": "Dia baca harga lebih laju daripada sesiapa di pesisir. Perkataan, dia selalu serahkan kepada orang lain. Oh."
+  },
+  {
+   "en": "My nephew Faozi wants to go to Batam for work. He asked me, not his mother. Me! What does an uncle say?",
+   "ref": "talk_road.CHOICES.ndruru_nephew.line",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Anak saudara saya Faozi nak pergi kerja di Batam. Dia tanya saya, bukan emaknya. Saya! Apa patut seorang pak cik cakap?"
+  },
+  {
+   "en": "Tell him to go, and to write.",
+   "ref": "talk_road.CHOICES.ndruru_nephew.opts.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Suruh dia pergi, dan menulis."
+  },
+  {
+   "en": "Batam has no postman like you.",
+   "ref": "talk_road.CHOICES.ndruru_nephew.opts.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Batam tiada posmen macam Pak."
+  },
+  {
+   "en": "He asked you. You're his Ama.",
+   "ref": "talk_road.CHOICES.ndruru_nephew.opts.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dia tanya Pak. Pak Ama dia."
+  },
+  {
+   "en": "Tell him to go. And to write to you every month. By hand.",
+   "ref": "talk_road.CHOICES.ndruru_nephew.opts.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Suruh dia pergi. Dan tulis surat kepada Pak setiap bulan. Tulisan tangan."
+  },
+  {
+   "en": "Tell him Batam doesn't have a postman half as handsome.",
+   "ref": "talk_road.CHOICES.ndruru_nephew.opts.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Beritahu dia Batam tiada posmen yang separuh kacak pun."
+  },
+  {
+   "en": "He asked you, not his mother. Pak, that's what an Ama is for.",
+   "ref": "talk_road.CHOICES.ndruru_nephew.opts.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dia tanya Pak, bukan emaknya. Pak, itulah gunanya seorang Ama."
+  },
+  {
+   "en": "Go, and write. Yes. I'll give him stamps. A whole sheet. Pre-licked. No. Not pre-licked.",
+   "ref": "talk_road.CHOICES.ndruru_nephew.opts.0.2.0.1",
+   "who": "happy",
+   "mood": null,
+   "max": null,
+   "tr": "Pergi, dan menulis. Ya. Saya beri dia setem. Sehelai penuh. Siap dijilat. Tidak. Bukan siap dijilat."
+  },
+  {
+   "en": "True, and he knows it. But he's young. He thinks handsome grows anywhere.",
+   "ref": "talk_road.CHOICES.ndruru_nephew.opts.1.2.0.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": "Betul, dan dia tahu. Tapi dia muda. Dia ingat kacak tumbuh di mana-mana."
+  },
+  {
+   "en": "Don't. Don't say that at the post office. People will think the letters are sad.",
+   "ref": "talk_road.CHOICES.ndruru_nephew.opts.2.2.0.1",
+   "who": "crying",
+   "mood": null,
+   "max": null,
+   "tr": "Jangan. Jangan cakap begitu di pejabat pos. Nanti orang ingat surat-surat itu sedih."
+  },
+  {
+   "en": "He asked me. Then I'll tell him: go, Ga'a will make you a Kawöla, and you bring it home.",
+   "ref": "talk_road.CHOICES.ndruru_nephew.opts.2.2.1.1",
+   "who": "proud",
+   "mood": null,
+   "max": null,
+   "tr": "Dia tanya saya. Jadi saya akan kata: pergilah, Ga'a akan buatkan kamu Kawöla, dan kamu bawa balik."
+  },
+  {
+   "en": "Pak Halawa! Did you hear my weather report this morning? From the hill?",
+   "ref": "talk_road.BANTER.jeremy_halawa_remi.lines.0.2",
+   "who": "jeremy",
+   "mood": "proud",
+   "max": null,
+   "tr": "Pak Halawa! Dengar tak laporan cuaca saya pagi tadi? Dari bukit?"
+  },
+  {
+   "en": "Heard it from Fanuwö, Remi. With the bus windows shut.",
+   "ref": "talk_road.BANTER.jeremy_halawa_remi.lines.1.2",
+   "who": "halawa",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Dengar dari Fanuwö, Remi. Dengan tingkap bas tertutup."
+  },
+  {
+   "en": "Bang Jeremi, please. Forty years of professional broadcasting.",
+   "ref": "talk_road.BANTER.jeremy_halawa_remi.lines.2.2",
+   "who": "jeremy",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Bang Jeremi, tolong. Empat puluh tahun penyiaran profesional."
+  },
+  {
+   "en": "Fifty years ago you cried because a goat ate your exercise book. Remi.",
+   "ref": "talk_road.BANTER.jeremy_halawa_remi.lines.3.2",
+   "who": "halawa",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Lima puluh tahun dulu kamu menangis sebab kambing makan buku latihan kamu. Remi."
+  },
+  {
+   "en": "It was a very good exercise book.",
+   "ref": "talk_road.BANTER.jeremy_halawa_remi.lines.4.2",
+   "who": "jeremy",
+   "mood": "sad",
+   "max": null,
+   "tr": "Buku latihan itu sangat bagus."
+  },
+  {
+   "en": "Good mooorning, Ama Faogöli! Bang Jeremi, at your service.",
+   "ref": "talk_road.BANTER.jeremy_faogoli_name.lines.0.2",
+   "who": "jeremy",
+   "mood": "proud",
+   "max": null,
+   "tr": "Selamaaat pagi, Ama Faogöli! Bang Jeremi, sedia berkhidmat."
+  },
+  {
+   "en": "Good morning, Ama Daniel.",
+   "ref": "talk_road.BANTER.jeremy_faogoli_name.lines.1.2",
+   "who": "faogoli",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Selamat pagi, Ama Daniel."
+  },
+  {
+   "en": "Ama, in Medan a hundred thousand people called me Bang Jeremi.",
+   "ref": "talk_road.BANTER.jeremy_faogoli_name.lines.2.2",
+   "who": "jeremy",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Ama, di Medan seratus ribu orang panggil saya Bang Jeremi."
+  },
+  {
+   "en": "And here, one son calls you Bapak. Which is the bigger audience?",
+   "ref": "talk_road.BANTER.jeremy_faogoli_name.lines.3.2",
+   "who": "faogoli",
+   "mood": "happy",
+   "max": null,
+   "tr": "Dan di sini, seorang anak panggil kamu Bapak. Yang mana penonton lebih besar?"
+  },
+  {
+   "en": "I'm going to need a quiet minute with that one, Ama.",
+   "ref": "talk_road.BANTER.jeremy_faogoli_name.lines.4.2",
+   "who": "jeremy",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Saya perlukan seminit sunyi untuk yang itu, Ama."
+  },
+  {
+   "en": "dr. Rina! A new bruise for your collection. Si Gajah's left mirror. Very artistic.",
+   "ref": "talk_road.BANTER.jeremy_rina_hat.lines.0.2",
+   "who": "jeremy",
+   "mood": "proud",
+   "max": null,
+   "tr": "dr. Rina! Lebam baharu untuk koleksi doktor. Cermin kiri Si Gajah. Sangat artistik."
+  },
+  {
+   "en": "Sit. And where is your hat, Pak Jeremi?",
+   "ref": "talk_road.BANTER.jeremy_rina_hat.lines.1.2",
+   "who": "rina",
+   "mood": "determined",
+   "max": null,
+   "tr": "Duduk. Dan mana topi Pak, Pak Jeremi?"
+  },
+  {
+   "en": "A broadcaster's hair is his signal, Dokter.",
+   "ref": "talk_road.BANTER.jeremy_rina_hat.lines.2.2",
+   "who": "jeremy",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Rambut penyiar ialah isyaratnya, Doktor."
+  },
+  {
+   "en": "Then your signal is getting sunburnt. Hat, or I phone Bu Lusi.",
+   "ref": "talk_road.BANTER.jeremy_rina_hat.lines.3.2",
+   "who": "rina",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Kalau begitu isyarat Pak sedang terbakar matahari. Topi, atau saya telefon Bu Lusi."
+  },
+  {
+   "en": "You wouldn't. ...You have her number. Of course you have her number.",
+   "ref": "talk_road.BANTER.jeremy_rina_hat.lines.4.2",
+   "who": "jeremy",
+   "mood": "shocked",
+   "max": null,
+   "tr": "Doktor tak berani. ...Doktor ada nombornya. Mestilah doktor ada nombornya."
+  },
+  {
+   "en": "Pak Ndruru. The post was late today.",
+   "ref": "talk_road.BANTER.halawa_ndruru_late.lines.0.2",
+   "who": "halawa",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Pak Ndruru. Pos lewat hari ini."
+  },
+  {
+   "en": "Delayed by rain, Pak. Strictly the weather's fault.",
+   "ref": "talk_road.BANTER.halawa_ndruru_late.lines.1.2",
+   "who": "ndruru",
+   "mood": "determined",
+   "max": null,
+   "tr": "Tertangguh sebab hujan, Pak. Salah cuaca semata-mata."
+  },
+  {
+   "en": "Bus was on time. Same rain.",
+   "ref": "talk_road.BANTER.halawa_ndruru_late.lines.2.2",
+   "who": "halawa",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Bas tepat waktu. Hujan yang sama."
+  },
+  {
+   "en": "The bus doesn't have to read every address twice.",
+   "ref": "talk_road.BANTER.halawa_ndruru_late.lines.3.2",
+   "who": "ndruru",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Bas tak perlu baca setiap alamat dua kali."
+  },
+  {
+   "en": "The bus reads thirty-five potholes. Draw your conclusions.",
+   "ref": "talk_road.BANTER.halawa_ndruru_late.lines.4.2",
+   "who": "halawa",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Bas baca tiga puluh lima lubang jalan. Buat kesimpulan sendiri."
+  },
+  {
+   "en": "Pak Budi. You're in Ina Yasokhi's seat.",
+   "ref": "talk_road.BANTER.halawa_budi_seat.lines.0.2",
+   "who": "halawa",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Pak Budi. Kamu duduk di kerusi Ina Yasokhi."
+  },
+  {
+   "en": "Then I'll pay for two seats. Business class, eh?",
+   "ref": "talk_road.BANTER.halawa_budi_seat.lines.1.2",
+   "who": "budi",
+   "mood": "happy",
+   "max": null,
+   "tr": "Kalau begitu saya bayar dua kerusi. Kelas perniagaan, ya?"
+  },
+  {
+   "en": "No business class. There's the roof.",
+   "ref": "talk_road.BANTER.halawa_budi_seat.lines.2.2",
+   "who": "halawa",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Tiada kelas perniagaan. Ada bumbung."
+  },
+  {
+   "en": "You're joking. ...You're not joking.",
+   "ref": "talk_road.BANTER.halawa_budi_seat.lines.3.2",
+   "who": "budi",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Pak bergurau. ...Pak tak bergurau."
+  },
+  {
+   "en": "Ina Yasokhi gets on at the next stop. I'd pick the roof.",
+   "ref": "talk_road.BANTER.halawa_budi_seat.lines.4.2",
+   "who": "halawa",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Ina Yasokhi naik di perhentian berikutnya. Kalau saya, saya pilih bumbung."
+  },
+  {
+   "en": "One onion, please, Ina Mawar. Your best one.",
+   "ref": "talk_road.BANTER.ndruru_mawar_onion.lines.0.2",
+   "who": "ndruru",
+   "mood": "happy",
+   "max": null,
+   "tr": "Sebiji bawang, Ina Mawar. Yang paling elok."
+  },
+  {
+   "en": "One onion. Every day for a year, Pak Ndruru. What do you do with them?",
+   "ref": "talk_road.BANTER.ndruru_mawar_onion.lines.1.2",
+   "who": "mawar",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Sebiji bawang. Setiap hari selama setahun, Pak Ndruru. Buat apa dengan semua itu?"
+  },
+  {
+   "en": "I make a very large soup. Strictly confidential soup.",
+   "ref": "talk_road.BANTER.ndruru_mawar_onion.lines.2.2",
+   "who": "ndruru",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Saya masak sup yang sangat besar. Sup sulit dan rahsia."
+  },
+  {
+   "en": "Three hundred and sixty-five onions is a lot of soup.",
+   "ref": "talk_road.BANTER.ndruru_mawar_onion.lines.3.2",
+   "who": "mawar",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Tiga ratus enam puluh lima biji bawang, banyak tu sup."
+  },
+  {
+   "en": "It's a very slow soup.",
+   "ref": "talk_road.BANTER.ndruru_mawar_onion.lines.4.2",
+   "who": "ndruru",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Supnya sangat perlahan."
+  },
+  {
+   "en": "Gulö, hill, Molaö! A parcel, rattling. Labelled 'cassettes, fragile, do not drop'.",
+   "ref": "talk_road.BANTER.ndruru_jeremy_parcel.lines.0.2",
+   "who": "ndruru",
+   "mood": "proud",
+   "max": null,
+   "tr": "Gulö, bukit, Molaö! Satu bungkusan, berdetak-detak. Berlabel 'kaset, mudah pecah, jangan jatuhkan'."
+  },
+  {
+   "en": "My 1987 collection, from Medan! Pak, you're a hero of broadcasting.",
+   "ref": "talk_road.BANTER.ndruru_jeremy_parcel.lines.1.2",
+   "who": "jeremy",
+   "mood": "starstruck",
+   "max": null,
+   "tr": "Koleksi 1987 saya, dari Medan! Pak, kamu wira penyiaran."
+  },
+  {
+   "en": "I may have dropped it once. Only at Pak Gubernur.",
+   "ref": "talk_road.BANTER.ndruru_jeremy_parcel.lines.2.2",
+   "who": "ndruru",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Mungkin saya terjatuhkan sekali. Di Pak Gubernur saja."
+  },
+  {
+   "en": "Pak Gubernur! That pothole has ruined more careers than any election.",
+   "ref": "talk_road.BANTER.ndruru_jeremy_parcel.lines.3.2",
+   "who": "jeremy",
+   "mood": "shocked",
+   "max": null,
+   "tr": "Pak Gubernur! Lubang itu dah musnahkan lebih banyak kerjaya daripada mana-mana pilihan raya."
+  },
+  {
+   "en": "Strictly confidential: I listened to one on the way. You were very good at night.",
+   "ref": "talk_road.BANTER.ndruru_jeremy_parcel.lines.4.2",
+   "who": "ndruru",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Sulit dan rahsia: saya dengar satu dalam perjalanan. Kamu sangat hebat waktu malam."
+  },
+  {
+   "en": "Pendeta, honestly. Was my bass flat on Sunday?",
+   "ref": "talk_road.BANTER.ndruru_lase_bass.lines.0.2",
+   "who": "ndruru",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Pendeta, jujurlah. Suara bes saya sumbang tak hari Ahad?"
+  },
+  {
+   "en": "Pak Ndruru, it was faithful. Faithful to a note of its own.",
+   "ref": "talk_road.BANTER.ndruru_lase_bass.lines.1.2",
+   "who": "lase",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Pak Ndruru, ia setia. Setia kepada nadanya sendiri."
+  },
+  {
+   "en": "Pak Halawa says I sing like a parcel falling down the stairs.",
+   "ref": "talk_road.BANTER.ndruru_lase_bass.lines.2.2",
+   "who": "ndruru",
+   "mood": "sad",
+   "max": null,
+   "tr": "Pak Halawa kata saya menyanyi macam bungkusan jatuh tangga."
+  },
+  {
+   "en": "Pak Halawa stands right next to you. He's why you can't hear yourself.",
+   "ref": "talk_road.BANTER.ndruru_lase_bass.lines.3.2",
+   "who": "lase",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Pak Halawa berdiri betul-betul sebelah kamu. Dialah sebab kamu tak dengar suara sendiri."
+  },
+  {
+   "en": "So I'm flat and he's loud. That's a choir!",
+   "ref": "talk_road.BANTER.ndruru_lase_bass.lines.4.2",
+   "who": "ndruru",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Jadi saya sumbang dan dia kuat. Itulah koir!"
+  },
+  {
+   "en": "Pak Darto. You ride my bus every Friday and you never sit down.",
+   "ref": "talk_road.BANTER.halawa_darto_return.lines.0.2",
+   "who": "halawa",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Pak Darto. Kamu naik bas saya setiap Jumaat dan tak pernah duduk."
+  },
+  {
+   "en": "Twelve years on a plantation truck, Pak. Standing is how I ride, lah.",
+   "ref": "talk_road.BANTER.halawa_darto_return.lines.1.2",
+   "who": "darto",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Dua belas tahun atas lori ladang, Pak. Berdiri cara saya menumpang, lah."
+  },
+  {
+   "en": "I drove you to the Gawalo ferry when you left. Front seat. You cried at Fanuwö.",
+   "ref": "talk_road.BANTER.halawa_darto_return.lines.2.2",
+   "who": "halawa",
+   "mood": "happy",
+   "max": null,
+   "tr": "Saya hantar kamu ke feri Gawalo masa kamu pergi. Kerusi depan. Kamu menangis di Fanuwö."
+  },
+  {
+   "en": "That was dust. Fanuwö is very dusty.",
+   "ref": "talk_road.BANTER.halawa_darto_return.lines.3.2",
+   "who": "darto",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Itu debu. Fanuwö sangat berdebu."
+  },
+  {
+   "en": "It was the wet season. Sit down, Darto. You're home. The bus says so.",
+   "ref": "talk_road.BANTER.halawa_darto_return.lines.4.2",
+   "who": "halawa",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Masa itu musim hujan. Duduk, Darto. Kamu dah balik. Bas pun kata begitu."
+  }
+ ]
+}

@@ -255,7 +255,7 @@ const Scenes = (() => {
     const windows = [[54, 103, 9, 9], [91, 103, 9, 9], [73, 86, 6, 5]];
     return {
       horizon: 100,
-      title: "GH-1 FARM", sub: "Home: the greenhouse, the PLC and the fields",
+      title: "GH-1 FARM", sub: t("Home: the greenhouse, the PLC and the fields"),
       draw(t, mode, rain, o) {
         paintOn(o, () => {
           g.clearRect(0, 0, W, H);
@@ -385,7 +385,7 @@ const Scenes = (() => {
     const windows = [[104, 115, 64, 5], [193, 115, 6, 5], [211, 115, 6, 5], [292, 45, 10, 7]];
     return {
       horizon: 77,
-      title: "MOLAÖ VILLAGE", sub: "The market, the harbour and the Löwatö",
+      title: t("MOLAÖ VILLAGE"), sub: t("The market, the harbour and the Löwatö"),
       draw(t, mode, rain, o) {
         paintOn(o, () => {
           g.clearRect(0, 0, W, H);
@@ -451,5 +451,5 @@ const Scenes = (() => {
     });
     return sc;
   }
-  return {W, H, render, modeNow, kit: {poly, ell, line, heavens, birds, glow, palmCrown, trunk}, info: w => w === "village" ? {title: "MOLAÖ VILLAGE", sub: "The market, the harbour and the Löwatö"} : {title: "GH-1 FARM", sub: "Home: the greenhouse, the PLC and the fields"}};
+  return {W, H, render, modeNow, kit: {poly, ell, line, heavens, birds, glow, palmCrown, trunk}, info: w => w === "village" ? {title: t("MOLAÖ VILLAGE"), sub: t("The market, the harbour and the Löwatö")} : {title: "GH-1 FARM", sub: t("Home: the greenhouse, the PLC and the fields")}};
 })();

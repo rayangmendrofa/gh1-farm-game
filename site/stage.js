@@ -35,7 +35,7 @@ const Stage = (() => {
     document.head.append(css);
     el = document.createElement("div"); el.id = "stage"; el.hidden = true;
     el.innerHTML = `<div class="stArt"><canvas width="${W}" height="${H}"></canvas><div class="stTitle"><div class="ctKick"></div><div class="ctBig"></div></div></div>
-      <button class="btn sm stSkip">Skip ▸▸</button>`;
+      <button class="btn sm stSkip">${esc(t("Skip ▸▸"))}</button>`;
     ($("app") || document.body).appendChild(el);    // inside the game's layer, so the speech box can sit over it
     cv = el.querySelector("canvas"); bg = canvas2(W, H);
     el.querySelector(".stSkip").onclick = e => { e.stopPropagation(); if (run) finish(); };
@@ -227,8 +227,8 @@ const Stage = (() => {
     run = null;
     say.queue = r.stash.concat(say.queue.filter(n => !n.stage && !r.stash.includes(n)));
     if (say.cur && (say.cur.stage || r.stash.includes(say.cur))) { if (say.queue.length) nextLine(); else say.cur = null; }
-    if (!r.guideOpen || !say.cur) { $("guide").classList.add("min"); $("guide").classList.remove("npc"); $("sayHide").textContent = "Show farmer"; }
-    else { $("guide").classList.remove("min"); $("sayHide").textContent = "Hide"; }
+    if (!r.guideOpen || !say.cur) { $("guide").classList.add("min"); $("guide").classList.remove("npc"); $("sayHide").textContent = t("Show farmer"); }
+    else { $("guide").classList.remove("min"); $("sayHide").textContent = t("Hide"); }
     if (r.speed0 !== 0 && speed === 0) setSpeed(r.speed0);
     try { lastCut = absMin(); } catch { /* no farm yet */ }
     el.classList.add("out");

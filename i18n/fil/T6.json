@@ -1,0 +1,2185 @@
+{
+ "_meta": {
+  "chunk": "T6",
+  "lang": "fil",
+  "source_rev": "1c03b37"
+ },
+ "entries": [
+  {
+   "en": "Kek mana? I'm dr. Rina, from the Puskesmas. Don't say 'fine', I'll check anyway.",
+   "ref": "talk_outsiders.POOLS.rina.greet.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kek mana? Ako si dr. Rina, taga-Puskesmas. 'Wag mong sabihing 'okay lang', titingnan ko pa rin."
+  },
+  {
+   "en": "You're the Mendrofa grandchild. I have your grandfather's file. You have his habit of no hat.",
+   "ref": "talk_outsiders.POOLS.rina.greet.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ikaw ang apo ng Mendrofa. Nasa akin ang file ng lolo mo. Namana mo ang ugali niyang walang sombrero."
+  },
+  {
+   "en": "Kek mana? Show me your hands. Blisters, sunburn, one splinter. Normal. Drink.",
+   "ref": "talk_outsiders.POOLS.rina.greet.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kek mana? Patingin ng kamay. Paltos, sunog sa araw, isang tinik. Normal. Uminom ka."
+  },
+  {
+   "en": "Oh good, it's you. Sit a minute. I've talked to thirty people today and all of them about knees.",
+   "ref": "talk_outsiders.POOLS.rina.greet.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Uy, buti ikaw. Upo ka muna. Tatlumpung tao na ang kausap ko ngayon, at puro tuhod ang usapan."
+  },
+  {
+   "en": "There's my favourite non-compliant patient. Hat? ...Hat. Thank you.",
+   "ref": "talk_outsiders.POOLS.rina.greet.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ayan na ang paborito kong pasyenteng ayaw sumunod. Sombrero? ...Sombrero. Salamat."
+  },
+  {
+   "en": "Saohagölö for coming by. Saohagölö... ö. Ö. Ina Mawar still laughs, but nicely now.",
+   "ref": "talk_outsiders.POOLS.rina.greet.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Saohagölö sa pagdaan. Saohagölö... ö. Ö. Tumatawa pa rin si Ina Mawar, pero mabait na ngayon."
+  },
+  {
+   "en": "You. Good. I saved you the chair that doesn't squeak. Don't tell Pendeta Lase, it's his.",
+   "ref": "talk_outsiders.POOLS.rina.greet.3.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ikaw. Mabuti. Itinabi ko sa 'yo ang upuang hindi lumalangitngit. 'Wag mong sabihin kay Pendeta Lase, kanya 'yan."
+  },
+  {
+   "en": "Ya'ahowu. Papa said it to me on the phone once and I laughed. I'd give a lot to say it back now.",
+   "ref": "talk_outsiders.POOLS.rina.greet.3.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ya'ahowu. Minsan itong sinabi sa akin ni Papa sa telepono at tinawanan ko. Ibibigay ko ang kahit ano para masabi itong pabalik ngayon."
+  },
+  {
+   "en": "Sunburn, a sickle cut, a cough: a normal Tuesday. Wednesday it's the same people, explaining they felt better.",
+   "ref": "talk_outsiders.POOLS.rina.chat.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sunog sa araw, hiwa ng karit, ubo: normal na Martes. Sa Miyerkules, sila ring mga tao, nagpapaliwanag na gumaan na raw ang pakiramdam nila."
+  },
+  {
+   "en": "Pak Jeremi's tractor bruise has its own folder now. Thicker than his patient file.",
+   "ref": "talk_outsiders.POOLS.rina.chat.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "May sarili nang folder ang pasa ni Pak Jeremi mula sa traktora. Mas makapal pa sa patient file niya."
+  },
+  {
+   "en": "In Medan I saw a hundred patients a day and remembered none. Here I see thirty and know all their grandmothers.",
+   "ref": "talk_outsiders.POOLS.rina.chat.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sa Medan, isandaang pasyente ang nakikita ko araw-araw at wala akong natatandaan. Dito, tatlumpu lang, pero kilala ko lahat ng lola nila."
+  },
+  {
+   "en": "Ina Yuni pays for her check-ups in fried bananas. I said it's bad for her sugar. She said that's why she gives them to me.",
+   "ref": "talk_outsiders.POOLS.rina.chat.3",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pritong saging ang ibinabayad ni Ina Yuni sa check-up niya. Sabi ko, masama 'yan sa asukal niya. Sabi niya, kaya nga sa akin niya ibinibigay."
+  },
+  {
+   "en": "Antibiotics stopped early because you felt better? So did the bacteria, Pak. Now they're having a party.",
+   "ref": "talk_outsiders.POOLS.rina.chat.4",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Itinigil ang antibiotics dahil gumaan na ang pakiramdam? Ganoon din ang bacteria, Pak. Ngayon, nagpa-party sila."
+  },
+  {
+   "en": "Ita Zebua translates for me. An old Ina talks for five minutes, Ita says 'her knee hurts'. I know there was more.",
+   "ref": "talk_outsiders.POOLS.rina.chat.5",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Si Ita Zebua ang tagasalin ko. Limang minutong nagsasalita ang isang matandang Ina, sasabihin ni Ita, 'masakit ang tuhod niya.' Alam kong may iba pa."
+  },
+  {
+   "en": "The stars here are ridiculous. In Medan I had one star, and it was a plane.",
+   "ref": "talk_outsiders.POOLS.rina.chat.6",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sobra ang mga bituin dito. Sa Medan, isa lang ang bituin ko, at eroplano pala."
+  },
+  {
+   "en": "Ina Mawar asked me to check her blood pressure 'quickly, sayang'. Then she sold me four eggs and the news of six families.",
+   "ref": "talk_outsiders.POOLS.rina.chat.7",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nagpa-check ng blood pressure si Ina Mawar, 'mabilis lang, sayang.' Tapos binentahan niya ako ng apat na itlog at ng balita ng anim na pamilya."
+  },
+  {
+   "en": "Pendeta Lase walks to the harbour every morning because I told him to. The first patient in history who obeys me. Suspicious.",
+   "ref": "talk_outsiders.POOLS.rina.chat.8",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Naglalakad si Pendeta Lase papuntang daungan tuwing umaga dahil sinabi ko. Ang unang pasyente sa kasaysayan na sumunod sa akin. Kahina-hinala."
+  },
+  {
+   "en": "Lina Yasokhi listened to my heart with her toy stethoscope and said, 'You're sad, doctor.' She's seven. She's not wrong.",
+   "ref": "talk_outsiders.POOLS.rina.chat.9",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pinakinggan ni Lina Yasokhi ang puso ko gamit ang laruang stethoscope niya at sinabing, 'Malungkot ka, doktora.' Pitong taon siya. Hindi siya mali."
+  },
+  {
+   "en": "Farm advice from a doctor: your crops get shade at noon and a drink at dawn. You get neither. Fix one.",
+   "ref": "talk_outsiders.POOLS.rina.chat.10",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Payo sa bukid mula sa doktor: may lilim ang tanim mo sa tanghali at inom sa madaling-araw. Ikaw, wala pareho. Ayusin mo ang isa."
+  },
+  {
+   "en": "My mother calls every night at nine. If I'm late, she calls Ina Mawar. They've never met. They're best friends.",
+   "ref": "talk_outsiders.POOLS.rina.chat.11",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tumatawag si Mama gabi-gabi nang alas-nuwebe. Kapag late ako, si Ina Mawar ang tinatawagan niya. Hindi pa sila nagkikita. Best friends sila."
+  },
+  {
+   "en": "The clinic's a river again. Bring your fever, leave your sandals at the door. They float, so tie them.",
+   "ref": "talk_outsiders.POOLS.rina.lines.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ilog na naman ang klinika. Dalhin ang lagnat, iwan ang tsinelas sa pinto. Lumulutang sila, kaya itali n'yo."
+  },
+  {
+   "en": "Storm night means somebody's roof, somebody's ladder and somebody's ankle. I've laid the splints out already.",
+   "ref": "talk_outsiders.POOLS.rina.lines.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Gabi ng bagyo: bubong ng isa, hagdan ng isa, bukung-bukong ng isa. Nakalatag na ang mga splint ko."
+  },
+  {
+   "en": "Clear sky. Tonight it's me on the clinic roof with the stars and my mother on speakerphone. She hates heights.",
+   "ref": "talk_outsiders.POOLS.rina.lines.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Maaliwalas. Mamayang gabi, ako sa bubong ng klinika kasama ang mga bituin at si Mama sa speakerphone. Takot siya sa matataas."
+  },
+  {
+   "en": "Heat. Drink. Shade. Sit. That's the whole lecture today. It's too hot for the long version.",
+   "ref": "talk_outsiders.POOLS.rina.lines.3.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Init. Inom. Lilim. Upo. 'Yan na ang buong lecture ngayon. Masyadong mainit para sa mahabang bersyon."
+  },
+  {
+   "en": "A waiting room full of wet aunties and a door that sticks. Stay and hold it? I'll call it a check-up.",
+   "ref": "talk_outsiders.POOLS.rina.lines.4.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Waiting room na puno ng basang mga tita at pintong sumasabit. Pakihawakan mo? Ilalagay kong check-up."
+  },
+  {
+   "en": "Fourteen farmers asked me about shade nets this week. I just point at your roof. Best prescription I ever wrote.",
+   "ref": "talk_outsiders.POOLS.rina.lines.5.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Labing-apat na magsasaka ang nagtanong sa akin tungkol sa shade net ngayong linggo. Itinuturo ko lang ang bubong mo. Pinakamagandang reseta na naisulat ko."
+  },
+  {
+   "en": "Kemarau. Dust in every throat on the coast. I'm out of lozenges, and Ina Mawar's out of patience.",
+   "ref": "talk_outsiders.POOLS.rina.lines.6.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kemarau, tag-init. Alikabok sa bawat lalamunan sa baybayin. Ubos na ang lozenges ko, at ubos na ang pasensya ni Ina Mawar."
+  },
+  {
+   "en": "Dry season: heat cramps and cracked heels. I could write the whole island one prescription: sit down at noon.",
+   "ref": "talk_outsiders.POOLS.rina.lines.7.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tag-init: pulikat sa init at bitak na sakong. Puwede kong bigyan ang buong isla ng iisang reseta: umupo pagtanghali."
+  },
+  {
+   "en": "Rains coming, then mosquitoes. Empty your buckets, turn your pots over. I'll say it at church, at the market, in my sleep.",
+   "ref": "talk_outsiders.POOLS.rina.lines.8.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Paparating ang ulan, tapos ang lamok. Itaob ang mga timba at paso. Sasabihin ko 'yan sa simbahan, sa palengke, kahit sa pagtulog."
+  },
+  {
+   "en": "Pancaroba. Half the village has a cough and the other half is about to. Pak Halawa coughs in time with his wipers.",
+   "ref": "talk_outsiders.POOLS.rina.lines.9.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pancaroba. Kalahati ng baryo may ubo, at ang kalahati, malapit na. Umuubo si Pak Halawa nang sabay sa wiper niya."
+  },
+  {
+   "en": "Wet season. The road to Fanuwö is soup and my borrowed motorbike has opinions. I walk the last bit with my bag on my head.",
+   "ref": "talk_outsiders.POOLS.rina.lines.10.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tag-ulan. Sabaw na ang daan papuntang Fanuwö at may sariling opinyon ang hiniram kong motor. Nilalakad ko ang huling bahagi, bag sa ulo."
+  },
+  {
+   "en": "Fever season. If anyone on your farm runs hot for two days, bring them. Don't wait for three. Three is too late.",
+   "ref": "talk_outsiders.POOLS.rina.lines.11.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Panahon ng lagnat. Kung may nilalagnat sa bukid mo nang dalawang araw, dalhin mo. 'Wag nang hintayin ang tatlo. Huli na ang tatlo."
+  },
+  {
+   "en": "Rains ending. The paddies smell sweet and everyone's sneezing. Allergies or happiness, hard to tell.",
+   "ref": "talk_outsiders.POOLS.rina.lines.12.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Humuhupa ang ulan. Matamis ang amoy ng palayan at bumabahing ang lahat. Allergy o saya, mahirap sabihin."
+  },
+  {
+   "en": "Mama says Medan has seasons too: hot, and traffic. I miss both. A little. Don't tell her I said a little.",
+   "ref": "talk_outsiders.POOLS.rina.lines.13.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sabi ni Mama, may seasons din sa Medan: mainit, at traffic. Nami-miss ko pareho. Konti. 'Wag mong sabihin sa kanyang konti lang."
+  },
+  {
+   "en": "Hari Sowaya. I've put the blood-pressure stand next to the fried banana stall. Strategic. They come for one, get both.",
+   "ref": "talk_outsiders.POOLS.rina.lines.14.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hari Sowaya. Itinabi ko ang blood-pressure stand sa tindahan ng pritong saging. Diskarte. Pupunta sila para sa isa, makukuha pareho."
+  },
+  {
+   "en": "Hari Ulayang. Kites up, young people carrying stones from the river. I'm on standby for backs. Every year, backs.",
+   "ref": "talk_outsiders.POOLS.rina.lines.15.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hari Ulayang. Lipad ang mga saranggola, may mga kabataang nagbubuhat ng bato mula sa ilog. Naka-standby ako para sa likod. Taon-taon, likod."
+  },
+  {
+   "en": "Nobody told me the Löwatö stones are carried, not wheeled. I brought a wheelbarrow. Ama Faogöli is still laughing.",
+   "ref": "talk_outsiders.POOLS.rina.lines.16.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Walang nagsabi sa akin na binubuhat ang mga bato ng Löwatö, hindi kinakartilya. Nagdala ako ng kartilya. Tumatawa pa rin si Ama Faogöli."
+  },
+  {
+   "en": "Hari Sowuli. Everyone plants everyone's field this afternoon. I've brought the plaster kit. Gotong royong comes with blisters.",
+   "ref": "talk_outsiders.POOLS.rina.lines.17.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hari Sowuli. Tinataniman ng lahat ang bukid ng lahat ngayong hapon. Dala ko ang plaster kit. May kasamang paltos ang gotong royong."
+  },
+  {
+   "en": "Ama Faogöli says a family that comes home may plant a Sowuli tree. I planted a mango for Papa. I didn't know I counted.",
+   "ref": "talk_outsiders.POOLS.rina.lines.18.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sabi ni Ama Faogöli, puwedeng magtanim ng puno ng Sowuli ang pamilyang umuwi. Nagtanim ako ng mangga para kay Papa. Hindi ko alam na kasama pala ako."
+  },
+  {
+   "en": "Pekan Talewu. Ita's at the milk stall, I'm in the first-aid tent, and the whole coast is eating fried things at me.",
+   "ref": "talk_outsiders.POOLS.rina.lines.19.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pekan Talewu. Si Ita sa tindahan ng gatas, ako sa first-aid tent, at ang buong baybayin, kumakain ng pritong pagkain sa harap ko."
+  },
+  {
+   "en": "Malam Sinaru. A lamp for each one away. One for Mama in Medan. And one for Papa, facing the sea. He'd have liked that.",
+   "ref": "talk_outsiders.POOLS.rina.lines.20.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Malam Sinaru. Isang ilaw para sa bawat malayo. Isa para kay Mama sa Medan. At isa para kay Papa, nakaharap sa dagat. Magugustuhan niya 'yon."
+  },
+  {
+   "en": "Night calls are the worst and the best. Last week, a baby at two a.m. in Fanuwö. Twins, actually. Surprise.",
+   "ref": "talk_outsiders.POOLS.rina.lines.21.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pinakamasama at pinakamaganda ang tawag sa gabi. Noong isang linggo, sanggol nang alas-dos ng madaling-araw sa Fanuwö. Kambal pala. Surpresa."
+  },
+  {
+   "en": "Still up? Bad for you. I'm still up too, which is worse, because I know better.",
+   "ref": "talk_outsiders.POOLS.rina.lines.22.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Gising ka pa? Masama 'yan. Gising din ako, mas malala, kasi alam ko dapat."
+  },
+  {
+   "en": "If you see a torch on the clinic roof at midnight, that's me and the stars. Bring kopi, not questions.",
+   "ref": "talk_outsiders.POOLS.rina.lines.23.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kung may makita kang flashlight sa bubong ng klinika nang hatinggabi, ako 'yon at ang mga bituin. Magdala ng kopi, hindi tanong."
+  },
+  {
+   "en": "Half past seven and there's a queue already. Ina Yuni is first, as always, holding fried bananas like a ticket.",
+   "ref": "talk_outsiders.POOLS.rina.lines.24.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Alas-siyete y medya, may pila na. Si Ina Yuni ang una, gaya ng dati, hawak ang pritong saging na parang tiket."
+  },
+  {
+   "en": "That coffee helped. I went home and didn't cry on the phone to Mama. I cried after we hung up. That's progress.",
+   "ref": "talk_outsiders.POOLS.rina.lines.25.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nakatulong ang kape na 'yon. Umuwi ako at hindi umiyak sa telepono kay Mama. Umiyak ako pagkababa namin. Progreso 'yon."
+  },
+  {
+   "en": "You came to sell a farm and stayed. I came for two years and counted the days. Since our coffee I've stopped counting. Mostly.",
+   "ref": "talk_outsiders.POOLS.rina.lines.26.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pumunta ka para magbenta ng bukid at nanatili ka. Ako, pumunta para sa dalawang taon at binilang ang mga araw. Mula nang magkape tayo, tumigil na akong magbilang. Halos."
+  },
+  {
+   "en": "Since your shade net went up, three farmers made their own from fishing net. One used Ama Dodo's best net. There was a meeting.",
+   "ref": "talk_outsiders.POOLS.rina.lines.27.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mula nang itayo mo ang shade net, tatlong magsasaka ang gumawa ng sarili mula sa lambat. Ginamit ng isa ang pinakamagandang lambat ni Ama Dodo. Nagkaroon ng pulong."
+  },
+  {
+   "en": "No heat-stroke cases this week, the first since I came. I wrote 'Mendrofa roof' in the log as the cause.",
+   "ref": "talk_outsiders.POOLS.rina.lines.28.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Walang heat stroke ngayong linggo, unang beses mula nang dumating ako. Isinulat ko sa log ang sanhi: 'bubong ng Mendrofa'."
+  },
+  {
+   "en": "I'm staying. I told Mama. She cried, then asked if the clinic fridge has room for her rendang. Priorities.",
+   "ref": "talk_outsiders.POOLS.rina.lines.29.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mananatili ako. Sinabi ko kay Mama. Umiyak siya, tapos nagtanong kung may puwang sa ref ng klinika para sa rendang niya. Priorities."
+  },
+  {
+   "en": "Medan said they'd hold my specialist place for two years. Maybe. I've stopped checking the email. That's how I know.",
+   "ref": "talk_outsiders.POOLS.rina.lines.30.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sabi ng Medan, hahawakan nila ang specialist slot ko nang dalawang taon. Siguro. Hindi ko na tinitingnan ang email. Doon ko nalaman."
+  },
+  {
+   "en": "Watering by the sun, not the clock. Your grandfather's file says he never drank by either. I wish he'd had a sensor.",
+   "ref": "talk_outsiders.POOLS.rina.lines.31.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nagdidilig ayon sa araw, hindi sa orasan. Sabi ng file ng lolo mo, hindi siya uminom ayon sa alinman. Sana nagka-sensor siya."
+  },
+  {
+   "en": "Two new fields! And I treated Pak Budi's blister: city shoes on a farm road. He tipped me. It's in the clinic tin.",
+   "ref": "talk_outsiders.POOLS.rina.lines.32.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dalawang bagong bukid! At ginamot ko ang paltos ni Pak Budi: sapatos-siyudad sa daang-bukid. Nag-tip siya. Nasa lata ng klinika."
+  },
+  {
+   "en": "Your grandmother came through on the bus. Pak Halawa wouldn't take her fare, and I wouldn't let her skip her sugar test.",
+   "ref": "talk_outsiders.POOLS.rina.lines.33.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dumaan ang lola mo sakay ng bus. Ayaw tanggapin ni Pak Halawa ang pamasahe niya, at ayaw kong palampasin niya ang sugar test niya."
+  },
+  {
+   "en": "Storm night and your farm ran itself? Good. Did you sleep? No. I can see it from here. Sit.",
+   "ref": "talk_outsiders.POOLS.rina.lines.34.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Gabi ng bagyo at kusang tumakbo ang bukid mo? Mabuti. Nakatulog ka ba? Hindi. Kita ko mula rito. Upo."
+  },
+  {
+   "en": "Yuni, Ita, Pak Halawa: you chose keepers I'd trust with a patient. Ita most. 'Hold still,' she tells the cows. They do.",
+   "ref": "talk_outsiders.POOLS.rina.lines.35.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Si Yuni, si Ita, si Pak Halawa: pumili ka ng mga tagapag-alagang pagkakatiwalaan ko ng pasyente. Si Ita lalo. 'Huwag kang gagalaw,' sabi niya sa mga baka. Sumusunod sila."
+  },
+  {
+   "en": "Your list of keepers. Put me on it, under 'medical'. Unpaid. I accept mangoes.",
+   "ref": "talk_outsiders.POOLS.rina.lines.36.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang listahan mo ng mga tagapag-alaga. Isama mo ako, sa ilalim ng 'medical'. Walang bayad. Tumatanggap ako ng mangga."
+  },
+  {
+   "en": "Papa never taught me the island tongue. He said it was for home, and home was gone. I think he meant he was sorry he left.",
+   "ref": "talk_outsiders.POOLS.rina.lines.37.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hindi ako tinuruan ni Papa ng wika ng isla. Para raw sa bahay 'yon, at wala na ang bahay. Sa tingin ko, ibig niyang sabihin, nagsisisi siyang umalis."
+  },
+  {
+   "en": "You're the first person here I've let look after me. Don't make that face. It's in your file now.",
+   "ref": "talk_outsiders.POOLS.rina.lines.38.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ikaw ang unang tao rito na hinayaan kong mag-alaga sa akin. 'Wag kang ganyan ng mukha. Nasa file mo na 'yan."
+  },
+  {
+   "en": "On clear nights I count stars I don't know the island names for. Papa knew them. I'll learn one, for him.",
+   "ref": "talk_outsiders.POOLS.rina.lines.39.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sa maaliwalas na gabi, binibilang ko ang mga bituing hindi ko alam ang pangalan sa isla. Alam ni Papa. Mag-aaral ako ng isa, para sa kanya."
+  },
+  {
+   "en": "You're back! Let me see. Tanned, rested, and still no hat. Some things the farm can't do for you.",
+   "ref": "talk_outsiders.POOLS.rina.lines.40.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bumalik ka! Patingin. Kayumanggi, pahinga, at wala pa ring sombrero. May mga bagay na hindi kayang gawin ng bukid para sa 'yo."
+  },
+  {
+   "en": "'To see what he saw,' you said. I walked up your hill at dusk to look. Tomatoes. Then the sea. I understood.",
+   "ref": "talk_outsiders.POOLS.rina.lines.41.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "'Para makita ang nakita niya,' sabi mo. Inakyat ko ang burol mo nang dapithapon para tumingin. Kamatis. Tapos ang dagat. Naintindihan ko."
+  },
+  {
+   "en": "You told me you missed his burial. I think about it on home visits. People here wait for family. They waited for you.",
+   "ref": "talk_outsiders.POOLS.rina.lines.42.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sinabi mong hindi mo naabutan ang libing niya. Naiisip ko 'yon sa mga home visit. Hinihintay ng mga tao rito ang pamilya. Hinintay ka nila."
+  },
+  {
+   "en": "I walked past the house in Talewu again. Washing on the line, small shirts. Cousins, maybe. I have cousins. Maybe.",
+   "ref": "talk_outsiders.POOLS.rina.lines.43.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dumaan ulit ako sa bahay sa Talewu. May sampay, maliliit na damit. Mga pinsan, siguro. May mga pinsan ako. Siguro."
+  },
+  {
+   "en": "If I ever knock, will you stand at the gate? Not inside. Just where I can see you.",
+   "ref": "talk_outsiders.POOLS.rina.lines.44.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kung kumatok ako balang araw, tatayo ka ba sa tarangkahan? Hindi sa loob. Doon lang kung saan kita makikita."
+  },
+  {
+   "en": "Ina Mawar called me 'our doctor' today, to a stranger from Gawalo. I nearly dropped the thermometer.",
+   "ref": "talk_outsiders.POOLS.rina.lines.45.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tinawag akong 'doktora namin' ni Ina Mawar ngayon, sa isang dayo mula Gawalo. Muntik kong mabitawan ang thermometer."
+  },
+  {
+   "en": "My prescription this week: one visit from you, taken with kopi. I've been very compliant. Note it.",
+   "ref": "talk_outsiders.POOLS.rina.lines.46.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Reseta ko ngayong linggo: isang bisita mula sa 'yo, inumin kasama ng kopi. Sumusunod ako nang husto. Itala mo."
+  },
+  {
+   "en": "I let Pendeta Lase lecture me about rest. Twenty minutes, four points out of three. He was so happy.",
+   "ref": "talk_outsiders.POOLS.rina.lines.47.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hinayaan kong pagsabihan ako ni Pendeta Lase tungkol sa pahinga. Dalawampung minuto, apat na punto sa tatlo. Tuwang-tuwa siya."
+  },
+  {
+   "en": "You asked Ita what I like, didn't you? Calcium, and something I can fry. Thank you. Properly thank you.",
+   "ref": "talk_outsiders.POOLS.rina.love",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tinanong mo si Ita kung ano'ng gusto ko, 'no? Calcium, at kahit anong maipiprito ko. Salamat. Salamat talaga."
+  },
+  {
+   "en": "For the clinic fridge, or for me? I'll decide later. Probably me. Thank you, truly.",
+   "ref": "talk_outsiders.POOLS.rina.like",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Para sa ref ng klinika, o para sa akin? Pagpapasyahan ko mamaya. Malamang ako. Salamat, totoo."
+  },
+  {
+   "en": "Truffles? On a Puskesmas salary? If I learn to like those, I'm ruined. Take it to Pak Budi.",
+   "ref": "talk_outsiders.POOLS.rina.dislike",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Truffles? Sa sweldo ng Puskesmas? Kung matutunan kong magustuhan 'yan, sira na ako. Dalhin mo kay Pak Budi."
+  },
+  {
+   "en": "Papa",
+   "ref": "talk_outsiders.POOLS.rina.topics.papa.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Papa"
+  },
+  {
+   "en": "Medan girl, island blood, Javanese mother. At the market they ask where I'm from. I say: the clinic.",
+   "ref": "talk_outsiders.POOLS.rina.topics.you.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Taga-Medan, dugong-isla, Javanese ang nanay. Sa palengke, tinatanong kung taga-saan ako. Sagot ko: taga-klinika."
+  },
+  {
+   "en": "I love the stars, mango, and a patient who comes back well. The last one is the rarest.",
+   "ref": "talk_outsiders.POOLS.rina.topics.you.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mahal ko ang mga bituin, mangga, at pasyenteng bumabalik nang magaling. Ang huli ang pinakabihira."
+  },
+  {
+   "en": "Two-year posting, four months in when you arrived. I wanted to be 'our doctor', not 'the doctor from Medan'. Working on it.",
+   "ref": "talk_outsiders.POOLS.rina.topics.you.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dalawang taong posting, apat na buwan na nang dumating ka. Gusto kong maging 'doktora namin', hindi 'ang doktorang taga-Medan'. Inaayos ko pa."
+  },
+  {
+   "en": "Pak Jeremi came in with a megaphone injury. I didn't know that was possible. It's possible.",
+   "ref": "talk_outsiders.POOLS.rina.topics.news.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pumasok si Pak Jeremi na may pinsala mula sa megaphone. Hindi ko alam na posible 'yon. Posible pala."
+  },
+  {
+   "en": "Lina Yasokhi wants to be a doctor. She examined Rozi, diagnosed 'too loud' and prescribed a nap. I'd hire her.",
+   "ref": "talk_outsiders.POOLS.rina.topics.news.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Gustong maging doktor ni Lina Yasokhi. Sinuri niya si Rozi, diyagnosis: 'masyadong maingay', reseta: idlip. Kukunin ko siya."
+  },
+  {
+   "en": "Pak Halawa honks three times outside the clinic so I know the bus is in. The patients inside think it's an emergency.",
+   "ref": "talk_outsiders.POOLS.rina.topics.news.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tatlong beses bumubusina si Pak Halawa sa labas ng klinika para malaman kong dumating na ang bus. Akala ng mga pasyente sa loob, emergency."
+  },
+  {
+   "en": "Papa left Talewu in 1986 for Medan and ran a print shop. He printed everyone's wedding invitations. His own came out crooked.",
+   "ref": "talk_outsiders.POOLS.rina.topics.papa.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Umalis si Papa sa Talewu noong 1986 papuntang Medan at nagpatakbo ng printing shop. Siya ang nag-print ng wedding invitation ng lahat. Ang sa kanya, lumabas na baluktot."
+  },
+  {
+   "en": "He said Talewu had the bluest water in the world. He was right, and I can't tell him.",
+   "ref": "talk_outsiders.POOLS.rina.topics.papa.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sabi niya, nasa Talewu ang pinakaasul na tubig sa mundo. Tama siya, at hindi ko na masabi sa kanya."
+  },
+  {
+   "en": "He died in 2023. I still have his old ID card, with the family address in Talewu. I take it out. I put it back.",
+   "ref": "talk_outsiders.POOLS.rina.topics.papa.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Namatay siya noong 2023. Nasa akin pa ang lumang ID niya, nakasulat ang address ng pamilya sa Talewu. Inilalabas ko. Ibinabalik ko."
+  },
+  {
+   "en": "The clinic is short of {what} for the patients by day {day}. Can you bring some? Doctor's orders. Please.",
+   "ref": "talk_outsiders.POOLS.rina.ask",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kulang ang klinika ng {what} para sa mga pasyente pagsapit ng araw {day}. Makakapagdala ka ba? Utos ng doktor. Pakiusap."
+  },
+  {
+   "en": "Thank you. Prescription: the afternoon off. I know you won't take it. Take half.",
+   "ref": "talk_outsiders.POOLS.rina.thanks",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Salamat. Reseta: day off ngayong hapon. Alam kong hindi mo susundin. Kalahati man lang."
+  },
+  {
+   "en": "You hand dr. Rina bandages and keep the queue moving. Nobody faints, and Ina Yuni tips you a fried banana.",
+   "ref": "talk_outsiders.POOLS.rina.act",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Inaabot mo kay dr. Rina ang mga benda at pinapausad ang pila. Walang nahimatay, at nag-tip si Ina Yuni ng pritong saging."
+  },
+  {
+   "en": "Budi Santoso, Santoso Coastal Resorts. Kopi? My treat. No strings. Well. One string.",
+   "ref": "talk_outsiders.POOLS.budi.greet.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Budi Santoso, Santoso Coastal Resorts. Kopi? Libre ko. Walang kapalit. Well. Isang kapalit."
+  },
+  {
+   "en": "Ah, the Mendrofa grandchild. Lovely land. Sea view, flat, a road. I mean that as a compliment. Mostly.",
+   "ref": "talk_outsiders.POOLS.budi.greet.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ah, ang apo ng Mendrofa. Magandang lupa. Tanaw ang dagat, patag, may daan. Papuri 'yan. Halos."
+  },
+  {
+   "en": "Kopi? I've stopped asking your price. For today. Call it a ceasefire with sugar.",
+   "ref": "talk_outsiders.POOLS.budi.greet.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kopi? Hindi ko na tinatanong ang presyo mo. Ngayong araw. Tawagin nating tigil-putukan na may asukal."
+  },
+  {
+   "en": "Bos! Sit, sit, monggo. The warung gives me the city price and you the neighbour price. I'm learning.",
+   "ref": "talk_outsiders.POOLS.budi.greet.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bos! Upo, upo, monggo. City price ang binibigay sa akin ng warung, at neighbour price sa 'yo. Natututo ako."
+  },
+  {
+   "en": "Still not selling? I know. I only ask out of habit now, like a jingle you can't stop humming.",
+   "ref": "talk_outsiders.POOLS.budi.greet.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hindi pa rin nagbebenta? Alam ko. Nagtatanong na lang ako dahil sa ugali, parang jingle na hindi mo mapigilang i-hum."
+  },
+  {
+   "en": "There you are. I told my wife about you. She said, 'So you're losing.' I said, 'Not losing. Outnumbered.'",
+   "ref": "talk_outsiders.POOLS.budi.greet.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nandiyan ka pala. Ikinuwento kita sa asawa ko. Sabi niya, 'So talo ka.' Sabi ko, 'Hindi talo. Dehado sa dami.'"
+  },
+  {
+   "en": "Bos. You're the only person here who never sold me anything. Even Koh Hendra sells me things.",
+   "ref": "talk_outsiders.POOLS.budi.greet.3.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bos. Ikaw lang ang tao rito na hindi pa ako binentahan ng kahit ano. Pati si Koh Hendra, binebentahan ako."
+  },
+  {
+   "en": "Let's be honest, and this time I mean honest: I look forward to this kopi more than any meeting I have.",
+   "ref": "talk_outsiders.POOLS.budi.greet.3.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Maging tapat tayo, at ngayon, tapat talaga: mas inaabangan ko ang kopi na ito kaysa sa kahit anong meeting ko."
+  },
+  {
+   "en": "No signal at my guesthouse. Koh Hendra says it improves if I buy something. I've bought eleven things. I own a lot of rope.",
+   "ref": "talk_outsiders.POOLS.budi.chat.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Walang signal sa guesthouse ko. Sabi ni Koh Hendra, lalakas daw kapag may binili ako. Labing-isang bagay na ang nabili ko. Ang dami ko nang lubid."
+  },
+  {
+   "en": "My father farmed rice and catfish in Klaten. I swore I'd never get mud on my shoes. Look at my shoes now.",
+   "ref": "talk_outsiders.POOLS.budi.chat.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Palay at hito ang sinasaka ng tatay ko sa Klaten. Nanumpa akong hindi kailanman mapuputikan ang sapatos ko. Tingnan mo ang sapatos ko ngayon."
+  },
+  {
+   "en": "In Jakarta rain means traffic. Here it means people sit with me under the warung roof. I prefer this. Don't quote me.",
+   "ref": "talk_outsiders.POOLS.budi.chat.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sa Jakarta, ang ulan ay traffic. Dito, ibig sabihin, may mga taong uupo kasama ko sa ilalim ng bubong ng warung. Mas gusto ko ito. 'Wag mo akong i-quote."
+  },
+  {
+   "en": "Friday is my report to my brother. One hour. I'd rather wade through an empang in these shoes.",
+   "ref": "talk_outsiders.POOLS.budi.chat.3",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Biyernes ang report ko sa kapatid ko. Isang oras. Mas gugustuhin ko pang lumusong sa empang suot ang sapatos na ito."
+  },
+  {
+   "en": "Ina Mawar sold me a bunch of kangkung and then told me what I paid for my car. To the rupiah. Frightening woman.",
+   "ref": "talk_outsiders.POOLS.budi.chat.4",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Binentahan ako ni Ina Mawar ng isang tali ng kangkung, tapos sinabi niya kung magkano ang binayad ko sa kotse ko. Eksakto hanggang rupiah. Nakakatakot na babae."
+  },
+  {
+   "en": "My kids think Papa is on a beach holiday. I send them sunsets. I don't send them spreadsheets.",
+   "ref": "talk_outsiders.POOLS.budi.chat.5",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Akala ng mga anak ko, nagbabakasyon sa beach si Papa. Pinapadalhan ko sila ng sunset. Hindi ko sila pinapadalhan ng spreadsheet."
+  },
+  {
+   "en": "Pak Jeremi keeps selling me radio adverts. I said his signal can't reach Jakarta. He said, 'Yet.'",
+   "ref": "talk_outsiders.POOLS.budi.chat.6",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Binebentahan ako ni Pak Jeremi ng radio ads. Sabi ko, hindi aabot sa Jakarta ang signal niya. Sabi niya, 'Sa ngayon.'"
+  },
+  {
+   "en": "Let's be honest: Ama Dodo's boat at sunrise is the best view on this coast. My board wanted it without the fishermen.",
+   "ref": "talk_outsiders.POOLS.budi.chat.7",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Maging tapat tayo: ang bangka ni Ama Dodo sa pagsikat ng araw ang pinakamagandang tanawin sa baybaying ito. Gusto ng board ko, wala ang mga mangingisda."
+  },
+  {
+   "en": "I jog the beach at seven in shoes that cost more than a boat engine. The crabs are not impressed.",
+   "ref": "talk_outsiders.POOLS.budi.chat.8",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nagja-jogging ako sa beach nang alas-siyete, suot ang sapatos na mas mahal pa sa makina ng bangka. Hindi impressed ang mga alimango."
+  },
+  {
+   "en": "Advice from a city man: never let a buyer see you need the money. Your grandfather never did. Infuriating, honestly.",
+   "ref": "talk_outsiders.POOLS.budi.chat.9",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Payo mula sa taga-siyudad: huwag ipakita sa buyer na kailangan mo ang pera. Hindi kailanman ipinakita ng lolo mo. Nakakainis, totoo lang."
+  },
+  {
+   "en": "Bu Sari looked at my shoes and said 'sensible'. Then she looked at me and didn't say it.",
+   "ref": "talk_outsiders.POOLS.budi.chat.10",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tiningnan ni Bu Sari ang sapatos ko at sinabing 'sensible'. Tapos tiningnan niya ako, at hindi na niya sinabi."
+  },
+  {
+   "en": "The kopi here is better than Jakarta's. Don't tell Jakarta. Jakarta is very sensitive.",
+   "ref": "talk_outsiders.POOLS.budi.chat.11",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mas masarap ang kopi rito kaysa sa Jakarta. 'Wag mong sabihin sa Jakarta. Sensitive ang Jakarta."
+  },
+  {
+   "en": "Rain! Hop in, I'm driving everyone today. So far: Ina Mawar, two sacks of rice and a goat. The rental firm must never know.",
+   "ref": "talk_outsiders.POOLS.budi.lines.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ulan! Sakay na, ako ang driver ng lahat ngayon. Sa ngayon: si Ina Mawar, dalawang sako ng bigas at isang kambing. Hindi dapat malaman ng rental company."
+  },
+  {
+   "en": "Storm. My rental car is stuck on the beach road and my phone has one bar. Let's be honest, I'm hiding at Koh Hendra's.",
+   "ref": "talk_outsiders.POOLS.budi.lines.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bagyo. Naipit ang rental car ko sa beach road at isang bar lang ang phone ko. Maging tapat tayo, nagtatago ako kina Koh Hendra."
+  },
+  {
+   "en": "Clear sky, flat sea. In a brochure this costs two million a night. Here it's free and nobody's even looking at it.",
+   "ref": "talk_outsiders.POOLS.budi.lines.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Maaliwalas, payapa ang dagat. Sa brochure, dalawang milyon ito kada gabi. Dito, libre, at walang tumitingin."
+  },
+  {
+   "en": "This heat! In Jakarta I go car, office, car. Here the sun follows me personally, like an auditor.",
+   "ref": "talk_outsiders.POOLS.budi.lines.3.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang init! Sa Jakarta: kotse, opisina, kotse. Dito, sinusundan ako ng araw, personal, parang auditor."
+  },
+  {
+   "en": "I gave Pendeta Lase a lift in the rain. He blessed the car in three points, then a fourth. It starts first time now.",
+   "ref": "talk_outsiders.POOLS.budi.lines.4.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Isinakay ko si Pendeta Lase sa ulan. Binasbasan niya ang kotse sa tatlong punto, tapos pang-apat. Umaandar na ito sa unang pihit."
+  },
+  {
+   "en": "Kemarau. Dust on my shoes by eight. I've stopped wiping them. Bu Sari says it's the first sensible thing I've done.",
+   "ref": "talk_outsiders.POOLS.budi.lines.5.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kemarau, tag-init. Maalikabok na ang sapatos ko pagsapit ng alas-otso. Tumigil na akong punasan. Sabi ni Bu Sari, 'yon ang unang sensible na ginawa ko."
+  },
+  {
+   "en": "Dry season, and the sea at its bluest. My wife could draw this view in an afternoon. I asked her to draw a resort instead.",
+   "ref": "talk_outsiders.POOLS.budi.lines.6.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tag-init, at pinakaasul ang dagat. Kayang iguhit ng asawa ko ang tanawing ito sa isang hapon. Pinaguhit ko siya ng resort sa halip."
+  },
+  {
+   "en": "Rains coming, the fishermen said. I checked three apps. The fishermen were a day earlier, and free.",
+   "ref": "talk_outsiders.POOLS.budi.lines.7.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Paparating ang ulan, sabi ng mga mangingisda. Tatlong app ang tiningnan ko. Mas maaga ng isang araw ang mga mangingisda, at libre pa."
+  },
+  {
+   "en": "Pancaroba. The wind turns and every boat in Talewu knows before my forecast does. Very humbling, Bos.",
+   "ref": "talk_outsiders.POOLS.budi.lines.8.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pancaroba. Lumiliko ang hangin at alam na ng bawat bangka sa Talewu bago pa ang forecast ko. Nakakapagpakumbaba, Bos."
+  },
+  {
+   "en": "Wet season. My shoes have given up. I'm in Koh Hendra's rubber sandals now. He charged me resort prices.",
+   "ref": "talk_outsiders.POOLS.budi.lines.9.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tag-ulan. Sumuko na ang sapatos ko. Naka-goma na akong tsinelas ni Koh Hendra. Resort price ang singil niya."
+  },
+  {
+   "en": "Smell that? Wet paddy. My father's fields smelled exactly like that. If my board asks, I stopped the car for a phone call.",
+   "ref": "talk_outsiders.POOLS.budi.lines.10.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Naaamoy mo? Basang palayan. Ganyang-ganyan ang amoy ng bukid ng tatay ko. Kung magtanong ang board, huminto ako para sa phone call."
+  },
+  {
+   "en": "Rains ending, roads drying, my brother calling. All three at once, like a bad sinetron.",
+   "ref": "talk_outsiders.POOLS.budi.lines.11.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Humuhupa ang ulan, natutuyo ang daan, tumatawag ang kapatid ko. Sabay-sabay, parang pangit na sinetron."
+  },
+  {
+   "en": "In Klaten my mother is drying rice on the road right now. She'll ask if I helped anyone this year. I'd like to say yes.",
+   "ref": "talk_outsiders.POOLS.budi.lines.12.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sa Klaten, nagpapatuyo ng palay sa kalsada ang nanay ko ngayon mismo. Itatanong niya kung may natulungan ako ngayong taon. Gusto kong masabing oo."
+  },
+  {
+   "en": "Hari Sowaya! I entered the biggest-basket contest with a basket from Koh Hendra's. Ina Mawar made a verse about it. Brutal.",
+   "ref": "talk_outsiders.POOLS.budi.lines.13.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hari Sowaya! Sumali ako sa biggest-basket contest gamit ang basket mula kina Koh Hendra. Gumawa si Ina Mawar ng berso tungkol dito. Brutal."
+  },
+  {
+   "en": "Hari Ulayang. My logo kite lasted ten seconds against Lina's hornbill. Win-win: she won, I learned.",
+   "ref": "talk_outsiders.POOLS.budi.lines.14.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hari Ulayang. Sampung segundo lang tumagal ang saranggola kong may logo laban sa kalaw ni Lina. Win-win: nanalo siya, natuto ako."
+  },
+  {
+   "en": "They carried stones to the Löwatö and said their promises out loud. In Jakarta we use a notary. It's less moving.",
+   "ref": "talk_outsiders.POOLS.budi.lines.15.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nagbuhat sila ng bato papunta sa Löwatö at binigkas nang malakas ang mga pangako nila. Sa Jakarta, notaryo ang gamit namin. Hindi gaanong nakakaantig."
+  },
+  {
+   "en": "Hari Sowuli. Everyone plants everyone's field. I was handed a hoe and held it like a microphone. Bu Sari took it back.",
+   "ref": "talk_outsiders.POOLS.budi.lines.16.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hari Sowuli. Tinataniman ng lahat ang bukid ng lahat. Inabutan ako ng asarol at hinawakan ko itong parang mikropono. Binawi ni Bu Sari."
+  },
+  {
+   "en": "Pekan Talewu! Boats repainted, a hundred stalls, and not one takes a card. I've never felt so poor in my life.",
+   "ref": "talk_outsiders.POOLS.budi.lines.17.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pekan Talewu! Bagong pintura ang mga bangka, isandaang tindahan, at walang tumatanggap ng card. Ngayon lang ako nakaramdam ng ganitong kahirapan."
+  },
+  {
+   "en": "Pekan Talewu, and this year I'm only here to shop. I bought a fish. Me. Don't tell my mother.",
+   "ref": "talk_outsiders.POOLS.budi.lines.18.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pekan Talewu, at ngayong taon, pamimili lang ang pakay ko. Bumili ako ng isda. Ako. 'Wag mong sabihin sa nanay ko."
+  },
+  {
+   "en": "Malam Sinaru. A lamp for everyone away. I put one out at the guesthouse for my kids. Nobody stopped me, so it counts.",
+   "ref": "talk_outsiders.POOLS.budi.lines.19.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Malam Sinaru. Isang ilaw para sa bawat malayo. Naglagay ako ng isa sa guesthouse para sa mga anak ko. Walang pumigil sa akin, kaya bilang."
+  },
+  {
+   "en": "I put out a lamp for my father this year. He never came here. He'd have liked your paddies. He'd have hated my shoes.",
+   "ref": "talk_outsiders.POOLS.budi.lines.20.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Naglagay ako ng ilaw para sa tatay ko ngayong taon. Hindi siya nakapunta rito. Magugustuhan niya ang palayan mo. Kamumuhian niya ang sapatos ko."
+  },
+  {
+   "en": "Up late? Me too. My brother sends emails at midnight so I know he works harder than me.",
+   "ref": "talk_outsiders.POOLS.budi.lines.21.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Gising pa? Ako rin. Nag-e-email ang kapatid ko nang hatinggabi para malaman kong mas masipag siya sa akin."
+  },
+  {
+   "en": "Nights here are so dark you can hear the stars. Please don't repeat that a developer said that.",
+   "ref": "talk_outsiders.POOLS.budi.lines.22.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sobrang dilim ng gabi rito, naririnig mo ang mga bituin. Pakiusap, 'wag mong ikalat na developer ang nagsabi niyan."
+  },
+  {
+   "en": "Morning jog, done. Sand in my shoes, a crab in my sock. Kopi? I need it more than you do.",
+   "ref": "talk_outsiders.POOLS.budi.lines.23.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Morning jog, tapos. Buhangin sa sapatos, alimango sa medyas. Kopi? Mas kailangan ko 'to kaysa sa 'yo."
+  },
+  {
+   "en": "You said 'never' the way your grandfather did. Same pause before it. I've heard that pause twice now.",
+   "ref": "talk_outsiders.POOLS.budi.lines.24.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sinabi mo ang 'hindi kailanman' gaya ng lolo mo. Parehong hinto bago nito. Dalawang beses ko nang narinig ang hintong 'yon."
+  },
+  {
+   "en": "After you said never, I took a walk on your farm road. I don't take walks. I take meetings that walk.",
+   "ref": "talk_outsiders.POOLS.budi.lines.25.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pagkasabi mo ng hindi kailanman, naglakad ako sa daang-bukid mo. Hindi ako naglalakad. Nagmi-meeting ako nang naglalakad."
+  },
+  {
+   "en": "It runs itself. I still think about those vents closing on their own, as if the farm was being polite to the weather.",
+   "ref": "talk_outsiders.POOLS.budi.lines.26.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kusang tumatakbo. Naiisip ko pa rin ang mga vent na kusang sumasara, na para bang magalang ang bukid sa panahon."
+  },
+  {
+   "en": "I drew your farm on a napkin for my wife. She said the drawing was bad and the idea was good. Her highest praise.",
+   "ref": "talk_outsiders.POOLS.budi.lines.27.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Iginuhit ko ang bukid mo sa napkin para sa asawa ko. Sabi niya, pangit ang drawing at maganda ang ideya. Pinakamataas niyang papuri."
+  },
+  {
+   "en": "No golf course. I told the board. They wept. I sent them a photo of a goat and said 'win-win'. Nobody laughed.",
+   "ref": "talk_outsiders.POOLS.budi.lines.28.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Walang golf course. Sinabi ko sa board. Umiyak sila. Pinadalhan ko sila ng litrato ng kambing at sinabing 'win-win'. Walang tumawa."
+  },
+  {
+   "en": "Honest, not the sales kind: the turtle beach was never mine to draw on. If Molaö ever hands me the cord, I'll say so.",
+   "ref": "talk_outsiders.POOLS.budi.lines.29.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tapat, hindi 'yung pang-sales: hindi kailanman akin ang turtle beach para iguhitan. Kung iabot man sa akin ng Molaö ang lubid, sasabihin ko 'yan."
+  },
+  {
+   "en": "When you're ready to build, I put up half. An empang where kids fish. My father would laugh, then ask the price of fry.",
+   "ref": "talk_outsiders.POOLS.budi.lines.30.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kapag handa ka nang magtayo, sagot ko ang kalahati. Isang empang kung saan nangingisda ang mga bata. Tatawa ang tatay ko, tapos itatanong ang presyo ng semilya."
+  },
+  {
+   "en": "A sun sensor decides when to water? In my office nothing is decided until the board decides. Your plants have more freedom.",
+   "ref": "talk_outsiders.POOLS.budi.lines.31.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sun sensor ang nagpapasya kung kailan magdidilig? Sa opisina ko, walang napapasya hangga't hindi nagpapasya ang board. Mas malaya pa ang mga halaman mo."
+  },
+  {
+   "en": "Two new fields. I stood at your gate with fifty thousand and a smile, and you went and bought more land. That stung.",
+   "ref": "talk_outsiders.POOLS.budi.lines.32.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dalawang bagong bukid. Nakatayo ako sa tarangkahan mo na may limampung libo at ngiti, at bumili ka pa ng lupa. Masakit 'yon."
+  },
+  {
+   "en": "Your grandmother came to the farm. I stayed in my car until her bus left. I'm scared of exactly one person here.",
+   "ref": "talk_outsiders.POOLS.budi.lines.33.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pumunta ang lola mo sa bukid. Nanatili ako sa kotse hanggang umalis ang bus niya. Isang tao lang ang kinatatakutan ko rito."
+  },
+  {
+   "en": "That storm! I sat up in my guesthouse waiting for the roof to leave. Yours never blinked. My board would call it 'resilience'.",
+   "ref": "talk_outsiders.POOLS.budi.lines.34.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang bagyong 'yon! Gising ako sa guesthouse, hinihintay na lumipad ang bubong. Ang sa 'yo, hindi man lang kumurap. 'Resilience' ang tawag diyan ng board ko."
+  },
+  {
+   "en": "Yuni for the wires, Ita for the animals, Pak Halawa for the rest. My board calls local keepers a risk. I call it the only plan.",
+   "ref": "talk_outsiders.POOLS.budi.lines.35.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Si Yuni sa mga wire, si Ita sa mga hayop, si Pak Halawa sa iba pa. Risk ang tawag ng board ko sa lokal na tagapag-alaga. Para sa akin, 'yon lang ang plano."
+  },
+  {
+   "en": "My father's hands looked like yours. I spent my whole career making sure mine didn't. Now I check them for blisters. Hopefully.",
+   "ref": "talk_outsiders.POOLS.budi.lines.36.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kamukha ng kamay mo ang kamay ng tatay ko. Buong career ko, siniguro kong hindi magiging ganoon ang akin. Ngayon, tinitingnan ko kung may paltos. Sana meron."
+  },
+  {
+   "en": "Your grandfather gave me a mango on my first trip and said, 'Your hands have farmed. Your shoes haven't.' I kept the seed.",
+   "ref": "talk_outsiders.POOLS.budi.lines.37.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Binigyan ako ng lolo mo ng mangga sa unang biyahe ko at sinabing, 'Nakapagsaka na ang kamay mo. Ang sapatos mo, hindi pa.' Itinago ko ang buto."
+  },
+  {
+   "en": "Bos! Back from Jakarta? Kopi, my treat. No strings. Actually none. I checked my pockets.",
+   "ref": "talk_outsiders.POOLS.budi.lines.38.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bos! Galing Jakarta? Kopi, libre ko. Walang kapalit. Wala talaga. Kinapkapan ko ang bulsa ko."
+  },
+  {
+   "en": "Please give your grandmother my salam. From a safe distance. A respectful, very safe distance.",
+   "ref": "talk_outsiders.POOLS.budi.lines.39.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pakisabi ang salam ko sa lola mo. Mula sa ligtas na layo. Magalang at napakaligtas na layo."
+  },
+  {
+   "en": "I keep thinking about your father in Jakarta. Let's be honest: I could call him. I haven't. Remember that I haven't.",
+   "ref": "talk_outsiders.POOLS.budi.lines.40.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Naiisip ko ang tatay mo sa Jakarta. Maging tapat tayo: kaya ko siyang tawagan. Hindi ko pa ginagawa. Tandaan mong hindi ko pa ginagawa."
+  },
+  {
+   "en": "First person who ever gave an envelope back. I kept it, empty, in my wallet. Like a medal I didn't earn.",
+   "ref": "talk_outsiders.POOLS.budi.lines.41.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Unang taong nagbalik ng sobre. Itinago ko, walang laman, sa wallet ko. Parang medalyang hindi ko pinaghirapan."
+  },
+  {
+   "en": "Bu Guru's class sent a thank-you: a drawing of me holding a shovel. My board has never once drawn me with a shovel.",
+   "ref": "talk_outsiders.POOLS.budi.lines.42.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nagpadala ng thank-you ang klase ni Bu Guru: drawing ko na may hawak na pala. Kahit minsan, hindi pa ako iginuhit ng board ko na may pala."
+  },
+  {
+   "en": "I stood at the edge of Bu Sari's paddy yesterday. Shoes on. I just stood there. She called it progress.",
+   "ref": "talk_outsiders.POOLS.budi.lines.43.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tumayo ako sa gilid ng palayan ni Bu Sari kahapon. Naka-sapatos. Tumayo lang ako roon. Progreso raw 'yon, sabi niya."
+  },
+  {
+   "en": "I wrote down what you said, about what selling land does. It's in my phone, next to my daughter's voice notes.",
+   "ref": "talk_outsiders.POOLS.budi.lines.44.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Isinulat ko ang sinabi mo, tungkol sa nagagawa ng pagbebenta ng lupa. Nasa phone ko, katabi ng mga voice note ng anak kong babae."
+  },
+  {
+   "en": "City luxuries, grown on your own farm? Let's be honest, I'm touched. And hungry. Thank you, Bos.",
+   "ref": "talk_outsiders.POOLS.budi.love",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Luho ng siyudad, tinanim sa sarili mong bukid? Maging tapat tayo, naantig ako. At gutom. Salamat, Bos."
+  },
+  {
+   "en": "For me? No contract attached? ...You're sure? Then thank you. I'll pretend this is normal.",
+   "ref": "talk_outsiders.POOLS.budi.like",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Para sa akin? Walang kasamang kontrata? ...Sigurado ka? Kung gayon, salamat. Magkukunwari akong normal ito."
+  },
+  {
+   "en": "Fish. Catfish was my father's ponds, and I swore off it. ...It smells good, actually. Don't tell my mother.",
+   "ref": "talk_outsiders.POOLS.budi.dislike",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Isda. Hito ang mga palaisdaan ng tatay ko, at isinumpa ko 'yan. ...Mabango pala. 'Wag mong sabihin sa nanay ko."
+  },
+  {
+   "en": "Klaten",
+   "ref": "talk_outsiders.POOLS.budi.topics.klaten.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Klaten"
+  },
+  {
+   "en": "Santoso Coastal Resorts. My brother is chairman. I'm 'development director', which means I'm the one sent where the mud is.",
+   "ref": "talk_outsiders.POOLS.budi.topics.you.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Santoso Coastal Resorts. Chairman ang kapatid ko. Ako ang 'development director', ibig sabihin, ako ang ipinapadala kung nasaan ang putik."
+  },
+  {
+   "en": "I love good kopi, deals where everybody wins, and my kids' voice notes. My daughter does a weather report. Better than the apps.",
+   "ref": "talk_outsiders.POOLS.budi.topics.you.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mahal ko ang masarap na kopi, mga deal na panalo ang lahat, at ang voice notes ng mga anak ko. Nagwe-weather report ang anak kong babae. Mas magaling pa sa mga app."
+  },
+  {
+   "en": "My wife is an architect. She says my best quality is that I can be talked out of things. Slowly. With kopi.",
+   "ref": "talk_outsiders.POOLS.budi.topics.you.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Arkitekto ang asawa ko. Sabi niya, pinakamaganda kong katangian na kaya akong kumbinsihing umatras. Dahan-dahan. May kopi."
+  },
+  {
+   "en": "Koh Hendra sold me a raincoat in the dry season. 'Forecasting,' he said. It rained next day. I hate that man. I love that shop.",
+   "ref": "talk_outsiders.POOLS.budi.topics.news.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Binentahan ako ni Koh Hendra ng kapote noong tag-init. 'Forecasting,' sabi niya. Umulan kinabukasan. Inis ako sa taong 'yon. Mahal ko ang tindahang 'yon."
+  },
+  {
+   "en": "Ina Mawar knows what I order, who I call and my shoe size. She's better than our security firm, and cheaper.",
+   "ref": "talk_outsiders.POOLS.budi.topics.news.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Alam ni Ina Mawar ang order ko, sino ang tinatawagan ko at ang size ng sapatos ko. Mas magaling pa siya sa security firm namin, at mas mura."
+  },
+  {
+   "en": "Pak Halawa won't take my bus fare. He says the bus is for people. I asked what I am. He said, 'Next stop: we'll see.'",
+   "ref": "talk_outsiders.POOLS.budi.topics.news.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ayaw tanggapin ni Pak Halawa ang pamasahe ko. Para raw sa tao ang bus. Tinanong ko kung ano ako. Sabi niya, 'Susunod na hinto: tingnan natin.'"
+  },
+  {
+   "en": "Klaten, Central Java. Rice and catfish ponds. My mother still lives in the village and won't leave. She's seventy-six. She's winning.",
+   "ref": "talk_outsiders.POOLS.budi.topics.klaten.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Klaten, Central Java. Palay at palaisdaan ng hito. Nasa baryo pa rin ang nanay ko at ayaw umalis. Pitumpu't anim na siya. Siya ang panalo."
+  },
+  {
+   "en": "The crisis took my father's sawah. It's a petrol station now. I fill up there when I visit. I don't know why I do that.",
+   "ref": "talk_outsiders.POOLS.budi.topics.klaten.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kinuha ng krisis ang sawah ng tatay ko. Gasolinahan na ngayon. Doon ako nagpapakarga kapag bumibisita. Hindi ko alam kung bakit."
+  },
+  {
+   "en": "My father died in debt when I was twenty. I swore I'd never lose land. Then I made a career of taking it. Funny, Bos.",
+   "ref": "talk_outsiders.POOLS.budi.topics.klaten.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Namatay ang tatay ko nang baon sa utang noong bente anyos ako. Nanumpa akong hindi kailanman mawawalan ng lupa. Tapos ginawa kong career ang pagkuha nito. Nakakatawa, Bos."
+  },
+  {
+   "en": "Kopi deal: my office wants {what} by day {day}, 'local and authentic'. Bring it and I'll tell them it's from a friend.",
+   "ref": "talk_outsiders.POOLS.budi.ask",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kopi deal: gusto ng opisina ko ng {what} pagsapit ng araw {day}, 'lokal at authentic'. Dalhin mo at sasabihin kong galing sa kaibigan."
+  },
+  {
+   "en": "Perfect. My office is thrilled. They think I have a supplier. Let's be honest, I have a neighbour.",
+   "ref": "talk_outsiders.POOLS.budi.thanks",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Perpekto. Tuwang-tuwa ang opisina ko. Akala nila may supplier ako. Maging tapat tayo, may kapitbahay ako."
+  },
+  {
+   "en": "You drink a kopi with Pak Budi at the warung. He talks about the empang, you talk about tomatoes. He listens, then insists on paying.",
+   "ref": "talk_outsiders.POOLS.budi.act",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nagkakape ka kasama si Pak Budi sa warung. Siya, tungkol sa empang; ikaw, tungkol sa kamatis. Nakikinig siya, tapos ipinipilit na siya ang magbabayad."
+  },
+  {
+   "en": "Why come in person? Nobody sells a farm in person. They send a lawyer and a scanner.",
+   "ref": "talk_outsiders.CHOICES.rina_why_come.line",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bakit personal kang pumunta? Walang nagbebenta ng bukid nang personal. Nagpapadala sila ng abogado at scanner."
+  },
+  {
+   "en": "For Grandpa.",
+   "ref": "talk_outsiders.CHOICES.rina_why_come.opts.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Para kay Lolo."
+  },
+  {
+   "en": "Flights were cheaper than a lawyer.",
+   "ref": "talk_outsiders.CHOICES.rina_why_come.opts.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mas mura ang flight kaysa abogado."
+  },
+  {
+   "en": "I missed his burial.",
+   "ref": "talk_outsiders.CHOICES.rina_why_come.opts.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hindi ko naabutan ang libing."
+  },
+  {
+   "en": "For Grandpa. I wanted to see what he saw.",
+   "ref": "talk_outsiders.CHOICES.rina_why_come.opts.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Para kay Lolo. Gusto kong makita ang nakita niya."
+  },
+  {
+   "en": "Honestly? The flight was cheaper than a lawyer.",
+   "ref": "talk_outsiders.CHOICES.rina_why_come.opts.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Totoo? Mas mura ang flight kaysa abogado."
+  },
+  {
+   "en": "I missed his burial. My flight landed the next morning.",
+   "ref": "talk_outsiders.CHOICES.rina_why_come.opts.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hindi ko naabutan ang libing niya. Kinaumagahan na lumapag ang flight ko."
+  },
+  {
+   "en": "Good answer. Wrong for a lawyer, right for a grandchild.",
+   "ref": "talk_outsiders.CHOICES.rina_why_come.opts.0.2.0.1",
+   "who": "happy",
+   "mood": null,
+   "max": null,
+   "tr": "Magandang sagot. Mali para sa abogado, tama para sa apo."
+  },
+  {
+   "en": "On this route? Then you got a miracle, not a ticket. Which airline?",
+   "ref": "talk_outsiders.CHOICES.rina_why_come.opts.1.2.0.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": "Sa rutang ito? Himala ang nakuha mo, hindi tiket. Anong airline?"
+  },
+  {
+   "en": "Then you came for this. Not for the papers.",
+   "ref": "talk_outsiders.CHOICES.rina_why_come.opts.2.2.0.1",
+   "who": "sad",
+   "mood": null,
+   "max": null,
+   "tr": "Kung gayon, ito ang ipinunta mo. Hindi ang mga papeles."
+  },
+  {
+   "en": "Four months here and I haven't knocked on my own father's family's door in Talewu. There. Now we've both said one.",
+   "ref": "talk_outsiders.CHOICES.rina_why_come.opts.2.2.1.1",
+   "who": "thinking",
+   "mood": null,
+   "max": null,
+   "tr": "Apat na buwan na ako rito at hindi ko pa kinakatok ang pinto ng pamilya ng sarili kong ama sa Talewu. Ayan. Pareho na tayong may naamin."
+  },
+  {
+   "en": "Mama wants me home. Medan wants me back. Molaö wants a doctor. Sundays I sit on Talewu beach staring at one house. What do I want?",
+   "ref": "talk_outsiders.CHOICES.rina_what_want.line",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Gusto ni Mama na umuwi ako. Gusto ng Medan na bumalik ako. Gusto ng Molaö ng doktor. Tuwing Linggo, nakaupo ako sa beach ng Talewu, nakatitig sa isang bahay. Ano'ng gusto ko?"
+  },
+  {
+   "en": "Somewhere you're not the outsider.",
+   "ref": "talk_outsiders.CHOICES.rina_what_want.opts.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lugar na hindi ka dayo."
+  },
+  {
+   "en": "A hat that fits Pak Jeremi.",
+   "ref": "talk_outsiders.CHOICES.rina_what_want.opts.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sombrerong kasya kay Pak Jeremi."
+  },
+  {
+   "en": "You want to knock on that door.",
+   "ref": "talk_outsiders.CHOICES.rina_what_want.opts.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Gusto mong kumatok sa pintong 'yon."
+  },
+  {
+   "en": "Somewhere you're not the outsider. Same as me.",
+   "ref": "talk_outsiders.CHOICES.rina_what_want.opts.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lugar na hindi ka dayo. Gaya ko."
+  },
+  {
+   "en": "A hat that fits Pak Jeremi's head.",
+   "ref": "talk_outsiders.CHOICES.rina_what_want.opts.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sombrerong kasya sa ulo ni Pak Jeremi."
+  },
+  {
+   "en": "You want to knock on that door. You just said so.",
+   "ref": "talk_outsiders.CHOICES.rina_what_want.opts.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Gusto mong kumatok sa pintong 'yon. Kasasabi mo lang."
+  },
+  {
+   "en": "Same as you. Hm. That's a diagnosis, not a cure. But it helps.",
+   "ref": "talk_outsiders.CHOICES.rina_what_want.opts.0.2.0.1",
+   "who": "thinking",
+   "mood": null,
+   "max": null,
+   "tr": "Gaya mo. Hm. Diyagnosis 'yan, hindi lunas. Pero nakakatulong."
+  },
+  {
+   "en": "Nothing fits Pak Jeremi's head. I've measured. For medical reasons.",
+   "ref": "talk_outsiders.CHOICES.rina_what_want.opts.1.2.0.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": "Walang kasya sa ulo ni Pak Jeremi. Sinukat ko na. Para sa medical na dahilan."
+  },
+  {
+   "en": "I... did, didn't I. Out loud.",
+   "ref": "talk_outsiders.CHOICES.rina_what_want.opts.2.2.0.1",
+   "who": "shocked",
+   "mood": null,
+   "max": null,
+   "tr": "Ako... sinabi ko nga, 'no? Nang malakas."
+  },
+  {
+   "en": "Papa's family. Third house past the well. I've walked past it eleven times.",
+   "ref": "talk_outsiders.CHOICES.rina_what_want.opts.2.2.1.1",
+   "who": "sad",
+   "mood": null,
+   "max": null,
+   "tr": "Pamilya ni Papa. Ikatlong bahay paglampas ng balon. Labing-isang beses ko na itong dinaanan."
+  },
+  {
+   "en": "You keep bringing me milk and asking if I've eaten. I'm the doctor. I'm meant to look after you. It's unsettling.",
+   "ref": "talk_outsiders.CHOICES.rina_care.line",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lagi mo akong dinadalhan ng gatas at tinatanong kung kumain na ako. Ako ang doktor. Ako dapat ang nag-aalaga sa 'yo. Nakakailang."
+  },
+  {
+   "en": "Let someone look after you.",
+   "ref": "talk_outsiders.CHOICES.rina_care.opts.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Magpaalaga ka naman."
+  },
+  {
+   "en": "It's a bribe for the good chair.",
+   "ref": "talk_outsiders.CHOICES.rina_care.opts.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Suhol 'yan para sa magandang upuan."
+  },
+  {
+   "en": "You lecture everyone. Nobody you.",
+   "ref": "talk_outsiders.CHOICES.rina_care.opts.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pinagsasabihan mo lahat. Ikaw, walang nagsasabi."
+  },
+  {
+   "en": "Let someone look after you, for once.",
+   "ref": "talk_outsiders.CHOICES.rina_care.opts.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Magpaalaga ka naman, kahit minsan."
+  },
+  {
+   "en": "It's a bribe. I want the chair that doesn't squeak.",
+   "ref": "talk_outsiders.CHOICES.rina_care.opts.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Suhol 'yan. Gusto ko ang upuang hindi lumalangitngit."
+  },
+  {
+   "en": "You lecture everyone. Nobody's allowed to lecture you.",
+   "ref": "talk_outsiders.CHOICES.rina_care.opts.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pinagsasabihan mo ang lahat. Pero walang puwedeng magsabi sa 'yo."
+  },
+  {
+   "en": "Don't. I'll cry on the patient chair, and it squeaks.",
+   "ref": "talk_outsiders.CHOICES.rina_care.opts.0.2.0.1",
+   "who": "crying",
+   "mood": null,
+   "max": null,
+   "tr": "'Wag. Iiyak ako sa upuan ng pasyente, at lumalangitngit 'yon."
+  },
+  {
+   "en": "Fine. Once a week. I'm writing it as a prescription so I'll obey it.",
+   "ref": "talk_outsiders.CHOICES.rina_care.opts.0.2.1.1",
+   "who": "happy",
+   "mood": null,
+   "max": null,
+   "tr": "Sige. Isang beses kada linggo. Isusulat ko bilang reseta para sundin ko."
+  },
+  {
+   "en": "That chair is Pendeta Lase's. You'd have to out-sit him. Nobody out-sits a pastor.",
+   "ref": "talk_outsiders.CHOICES.rina_care.opts.1.2.0.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": "Kay Pendeta Lase ang upuang 'yon. Kailangan mo siyang talunin sa pag-upo. Walang tumatalo sa pastor sa pag-upo."
+  },
+  {
+   "en": "...Pendeta Lase said that once, in a sermon. I thought it was about someone else.",
+   "ref": "talk_outsiders.CHOICES.rina_care.opts.2.2.0.1",
+   "who": "shocked",
+   "mood": null,
+   "max": null,
+   "tr": "...Sinabi rin 'yan ni Pendeta Lase minsan, sa sermon. Akala ko, ibang tao ang tinutukoy."
+  },
+  {
+   "en": "Fine. Lecture me. Short version.",
+   "ref": "talk_outsiders.CHOICES.rina_care.opts.2.2.1.1",
+   "who": "thinking",
+   "mood": null,
+   "max": null,
+   "tr": "Sige. Pagsabihan mo ako. Maikling bersyon."
+  },
+  {
+   "en": "Eighty thousand was final. In real money, two point four billion rupiah. Let's be honest: whose signature do I actually need?",
+   "ref": "talk_outsiders.CHOICES.budi_final.line",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Final na ang walumpung libo. Sa totoong pera, dalawang punto apat na bilyong rupiah. Maging tapat tayo: kaninong pirma ba talaga ang kailangan ko?"
+  },
+  {
+   "en": "It's Nenek's too.",
+   "ref": "talk_outsiders.CHOICES.budi_final.opts.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kay Nenek din po ito."
+  },
+  {
+   "en": "Throw in lifetime kopi.",
+   "ref": "talk_outsiders.CHOICES.budi_final.opts.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Isama n'yo po ang kopi habambuhay."
+  },
+  {
+   "en": "My father would sell. I won't.",
+   "ref": "talk_outsiders.CHOICES.budi_final.opts.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Magbebenta si Papa. Ako, hindi po."
+  },
+  {
+   "en": "It's not mine alone. It's Nenek's farm too.",
+   "ref": "talk_outsiders.CHOICES.budi_final.opts.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hindi po akin lang ito. Bukid din po ito ni Nenek."
+  },
+  {
+   "en": "Throw in lifetime kopi and we'll talk.",
+   "ref": "talk_outsiders.CHOICES.budi_final.opts.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Isama n'yo po ang kopi habambuhay, saka tayo mag-usap."
+  },
+  {
+   "en": "Honestly? My father would sell. I won't.",
+   "ref": "talk_outsiders.CHOICES.budi_final.opts.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Totoo po? Magbebenta ang tatay ko. Ako, hindi."
+  },
+  {
+   "en": "Your grandmother. She gave me tea and the word no, in that order.",
+   "ref": "talk_outsiders.CHOICES.budi_final.opts.0.2.0.1",
+   "who": "nervous",
+   "mood": null,
+   "max": null,
+   "tr": "Ang lola mo. Binigyan niya ako ng tsaa at ng salitang hindi, sa ganoong pagkakasunod."
+  },
+  {
+   "en": "I've been sold a lot of things. Never a no that well made.",
+   "ref": "talk_outsiders.CHOICES.budi_final.opts.0.2.1.1",
+   "who": "thinking",
+   "mood": null,
+   "max": null,
+   "tr": "Marami na akong nabiling bagay. Pero wala pang hindi na ganoon kaganda ang pagkakagawa."
+  },
+  {
+   "en": "Done! ...You were joking. I saw it one second too late.",
+   "ref": "talk_outsiders.CHOICES.budi_final.opts.1.2.0.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": "Deal! ...Nagbibiro ka pala. Isang segundong huli ko nakita."
+  },
+  {
+   "en": "The kopi's free anyway. Monggo.",
+   "ref": "talk_outsiders.CHOICES.budi_final.opts.1.2.1.1",
+   "who": "happy",
+   "mood": null,
+   "max": null,
+   "tr": "Libre naman talaga ang kopi. Monggo."
+  },
+  {
+   "en": "Ah. Then I've been charming the wrong Mendrofa.",
+   "ref": "talk_outsiders.CHOICES.budi_final.opts.2.2.0.1",
+   "who": "thinking",
+   "mood": null,
+   "max": null,
+   "tr": "Ah. Maling Mendrofa pala ang inaakit ko."
+  },
+  {
+   "en": "That should worry you. Let's be honest, it worries me that I said it.",
+   "ref": "talk_outsiders.CHOICES.budi_final.opts.2.2.1.1",
+   "who": "nervous",
+   "mood": null,
+   "max": null,
+   "tr": "Dapat kang mag-alala diyan. Maging tapat tayo, nag-aalala ako na nasabi ko 'yon."
+  },
+  {
+   "en": "This envelope is for your trouble. No, no, take it. It's just how Jakarta says hello.",
+   "ref": "talk_outsiders.CHOICES.budi_amplop.line",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Para sa abala mo ang sobreng ito. Hindi, hindi, tanggapin mo. Ganyan lang mag-hello ang Jakarta."
+  },
+  {
+   "en": "Give it to the school garden.",
+   "ref": "talk_outsiders.CHOICES.budi_amplop.opts.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ibigay n'yo po sa school garden."
+  },
+  {
+   "en": "Is there a mango in it?",
+   "ref": "talk_outsiders.CHOICES.budi_amplop.opts.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "May mangga po ba sa loob?"
+  },
+  {
+   "en": "Here, that's an insult.",
+   "ref": "talk_outsiders.CHOICES.budi_amplop.opts.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dito po, insulto 'yan."
+  },
+  {
+   "en": "Then give it to Bu Guru Ernita's school garden.",
+   "ref": "talk_outsiders.CHOICES.budi_amplop.opts.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kung gayon, ibigay n'yo po sa school garden ni Bu Guru Ernita."
+  },
+  {
+   "en": "Is there a mango in it? No? Then no thanks.",
+   "ref": "talk_outsiders.CHOICES.budi_amplop.opts.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "May mangga po ba sa loob? Wala? Salamat na lang po."
+  },
+  {
+   "en": "Pak Budi, here that's an insult. Put it away.",
+   "ref": "talk_outsiders.CHOICES.budi_amplop.opts.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pak Budi, dito po, insulto 'yan. Itago n'yo na po."
+  },
+  {
+   "en": "To... the school. In front of Bu Guru.",
+   "ref": "talk_outsiders.CHOICES.budi_amplop.opts.0.2.0.1",
+   "who": "shocked",
+   "mood": null,
+   "max": null,
+   "tr": "Sa... school. Sa harap ni Bu Guru."
+  },
+  {
+   "en": "Fine. She'll count it in front of me, won't she? Twice.",
+   "ref": "talk_outsiders.CHOICES.budi_amplop.opts.0.2.1.1",
+   "who": "proud",
+   "mood": null,
+   "max": null,
+   "tr": "Sige. Bibilangin niya 'yan sa harap ko, 'no? Dalawang beses."
+  },
+  {
+   "en": "Your grandfather gave me a mango once. Now I see where you get it.",
+   "ref": "talk_outsiders.CHOICES.budi_amplop.opts.1.2.0.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": "Binigyan din ako ng mangga ng lolo mo minsan. Ngayon alam ko na kung saan mo nakuha."
+  },
+  {
+   "en": "...Is it? In Jakarta it's a handshake.",
+   "ref": "talk_outsiders.CHOICES.budi_amplop.opts.2.2.0.1",
+   "who": "nervous",
+   "mood": null,
+   "max": null,
+   "tr": "...Ganoon ba? Sa Jakarta, pakikipagkamay 'yan."
+  },
+  {
+   "en": "Nobody's ever handed one back. I don't know what to do with my hands.",
+   "ref": "talk_outsiders.CHOICES.budi_amplop.opts.2.2.1.1",
+   "who": "sad",
+   "mood": null,
+   "max": null,
+   "tr": "Wala pang nagbalik nito kahit kailan. Hindi ko alam kung saan ilalagay ang mga kamay ko."
+  },
+  {
+   "en": "My father lost his sawah in the crisis. I was so ashamed of the mud I never once helped him. Let's be honest, why am I telling you?",
+   "ref": "talk_outsiders.CHOICES.budi_father.line",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nawala ang sawah ng tatay ko noong krisis. Hiyang-hiya ako sa putik kaya hindi ko siya natulungan kahit minsan. Maging tapat tayo, bakit ko 'to sinasabi sa 'yo?"
+  },
+  {
+   "en": "Because you miss the mud.",
+   "ref": "talk_outsiders.CHOICES.budi_father.opts.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kasi miss n'yo ang putik."
+  },
+  {
+   "en": "I'm the only one who listens free.",
+   "ref": "talk_outsiders.CHOICES.budi_father.opts.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ako lang po ang nakikinig nang libre."
+  },
+  {
+   "en": "You know what selling land does.",
+   "ref": "talk_outsiders.CHOICES.budi_father.opts.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Alam n'yo ang nagagawa ng pagbebenta ng lupa."
+  },
+  {
+   "en": "Because you miss it. The mud too.",
+   "ref": "talk_outsiders.CHOICES.budi_father.opts.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kasi nami-miss n'yo po. Pati ang putik."
+  },
+  {
+   "en": "Because I'm the only one here who listens for free.",
+   "ref": "talk_outsiders.CHOICES.budi_father.opts.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kasi ako lang po ang nakikinig dito nang libre."
+  },
+  {
+   "en": "Because you know what selling land does to a family.",
+   "ref": "talk_outsiders.CHOICES.budi_father.opts.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kasi alam n'yo po ang nagagawa ng pagbebenta ng lupa sa isang pamilya."
+  },
+  {
+   "en": "...I stopped the car to smell a wet paddy last week. A grown man, in a rental car.",
+   "ref": "talk_outsiders.CHOICES.budi_father.opts.0.2.0.1",
+   "who": "crying",
+   "mood": null,
+   "max": null,
+   "tr": "...Huminto ako para amuyin ang basang palayan noong isang linggo. Isang lalaking malaki na, sa rental car."
+  },
+  {
+   "en": "Don't tell my board. Tell Bu Sari, maybe.",
+   "ref": "talk_outsiders.CHOICES.budi_father.opts.0.2.1.1",
+   "who": "happy",
+   "mood": null,
+   "max": null,
+   "tr": "'Wag mong sabihin sa board ko. Kay Bu Sari, siguro."
+  },
+  {
+   "en": "True. Koh Hendra charges me a packet of biscuits per phone call.",
+   "ref": "talk_outsiders.CHOICES.budi_father.opts.1.2.0.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": "Totoo. Isang pakete ng biskwit kada phone call ang singil sa akin ni Koh Hendra."
+  },
+  {
+   "en": "That's the meanest true thing anyone's said to me since my brother.",
+   "ref": "talk_outsiders.CHOICES.budi_father.opts.2.2.0.1",
+   "who": "shocked",
+   "mood": null,
+   "max": null,
+   "tr": "'Yan ang pinakamasakit na totoong sinabi sa akin mula noong kapatid ko."
+  },
+  {
+   "en": "Good. Somebody here should say it to me every Friday, before I call him.",
+   "ref": "talk_outsiders.CHOICES.budi_father.opts.2.2.1.1",
+   "who": "determined",
+   "mood": null,
+   "max": null,
+   "tr": "Mabuti. Dapat may magsabi sa akin niyan dito tuwing Biyernes, bago ko siya tawagan."
+  },
+  {
+   "en": "Pak Ndruru. Hypothetically. If a family named Waruwu lived in Talewu...",
+   "ref": "talk_outsiders.BANTER.rina_ndruru_house.lines.0.2",
+   "who": "rina",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Pak Ndruru. Hypothetically lang po. Kung may pamilyang Waruwu sa Talewu..."
+  },
+  {
+   "en": "Waruwu, Talewu. Sara, dua, tölu... four households. Strictly confidential: which one?",
+   "ref": "talk_outsiders.BANTER.rina_ndruru_house.lines.1.2",
+   "who": "ndruru",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Waruwu, Talewu. Sara, dua, tölu... apat na bahay. Strictly confidential: alin doon?"
+  },
+  {
+   "en": "Never mind. Hypothetically, I said.",
+   "ref": "talk_outsiders.BANTER.rina_ndruru_house.lines.2.2",
+   "who": "rina",
+   "mood": "sad",
+   "max": null,
+   "tr": "Huwag na po. Hypothetically lang, sabi ko."
+  },
+  {
+   "en": "Hypothetically, I'd carry a letter to any of them. Stamp's on me.",
+   "ref": "talk_outsiders.BANTER.rina_ndruru_house.lines.3.2",
+   "who": "ndruru",
+   "mood": "proud",
+   "max": null,
+   "tr": "Hypothetically, maghahatid ako ng liham sa kahit sino sa kanila. Sagot ko ang selyo."
+  },
+  {
+   "en": "You'd make a terrible spy, Pak.",
+   "ref": "talk_outsiders.BANTER.rina_ndruru_house.lines.4.2",
+   "who": "rina",
+   "mood": "happy",
+   "max": null,
+   "tr": "Ang pangit n'yong maging espiya, Pak."
+  },
+  {
+   "en": "Twenty-two years on the round, dr. Rina. I'm a wonderful spy. I'm a terrible secret.",
+   "ref": "talk_outsiders.BANTER.rina_ndruru_house.lines.5.2",
+   "who": "ndruru",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Dalawampu't dalawang taon na sa ruta, dr. Rina. Magaling akong espiya. Pangit akong sikreto."
+  },
+  {
+   "en": "Koh Hendra! One bar of signal and one packet of biscuits, please.",
+   "ref": "talk_outsiders.BANTER.budi_hendra_signal.lines.0.2",
+   "who": "budi",
+   "mood": "happy",
+   "max": null,
+   "tr": "Koh Hendra! Isang bar ng signal at isang pakete ng biskwit, please."
+  },
+  {
+   "en": "Very interesting. Signal is free. Biscuits are friends' price. Almost.",
+   "ref": "talk_outsiders.BANTER.budi_hendra_signal.lines.1.2",
+   "who": "hendra",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Very interesting. Libre ang signal. Friends' price ang biskwit. Halos."
+  },
+  {
+   "en": "You know, this corner would make a lovely reception desk.",
+   "ref": "talk_outsiders.BANTER.budi_hendra_signal.lines.2.2",
+   "who": "budi",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Alam mo, ang gandang reception desk ng sulok na 'to."
+  },
+  {
+   "en": "Haiya. Molaö has room for one city man, Pak Budi, and it's me.",
+   "ref": "talk_outsiders.BANTER.budi_hendra_signal.lines.3.2",
+   "who": "hendra",
+   "mood": "determined",
+   "max": null,
+   "tr": "Haiya. Isang taga-siyudad lang ang kasya sa Molaö, Pak Budi, at ako 'yon."
+  },
+  {
+   "en": "Then I'll take two packets. Win-win.",
+   "ref": "talk_outsiders.BANTER.budi_hendra_signal.lines.4.2",
+   "who": "budi",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Kung gayon, dalawang pakete. Win-win."
+  },
+  {
+   "en": "Two packets, in the ledger. You win, I win more.",
+   "ref": "talk_outsiders.BANTER.budi_hendra_signal.lines.5.2",
+   "who": "hendra",
+   "mood": "proud",
+   "max": null,
+   "tr": "Dalawang pakete, sa ledger. Panalo ka, mas panalo ako."
+  },
+  {
+   "en": "Pak Jeremi, before you start: no advert. Not even a short one.",
+   "ref": "talk_outsiders.BANTER.budi_jeremy_advert.lines.0.2",
+   "who": "budi",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Pak Jeremi, bago kayo magsimula: walang advert. Kahit maikli."
+  },
+  {
+   "en": "Good mooorning, Pak Budi! Picture it: 'Santoso Coastal, where the sea says hello!' Jingle included.",
+   "ref": "talk_outsiders.BANTER.budi_jeremy_advert.lines.1.2",
+   "who": "jeremy",
+   "mood": "starstruck",
+   "max": null,
+   "tr": "Magandang umagaaa, Pak Budi! Isipin n'yo: 'Santoso Coastal, kung saan nagha-hello ang dagat!' Kasama ang jingle."
+  },
+  {
+   "en": "...How much is the jingle?",
+   "ref": "talk_outsiders.BANTER.budi_jeremy_advert.lines.2.2",
+   "who": "budi",
+   "mood": "thinking",
+   "max": null,
+   "tr": "...Magkano ang jingle?"
+  },
+  {
+   "en": "For you, free. The sea saying hello is me. Forty years of practice.",
+   "ref": "talk_outsiders.BANTER.budi_jeremy_advert.lines.3.2",
+   "who": "jeremy",
+   "mood": "proud",
+   "max": null,
+   "tr": "Para sa inyo, libre. Ako ang dagat na nagha-hello. Apatnapung taong praktis."
+  },
+  {
+   "en": "Let's be honest, Pak, the sea here says hello without any help.",
+   "ref": "talk_outsiders.BANTER.budi_jeremy_advert.lines.4.2",
+   "who": "budi",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Maging tapat tayo, Pak, nagha-hello ang dagat dito kahit walang tulong."
+  },
+  {
+   "en": "And Bang Jeremi... has lost a client to the sea. Jeremi, off air.",
+   "ref": "talk_outsiders.BANTER.budi_jeremy_advert.lines.5.2",
+   "who": "jeremy",
+   "mood": "sad",
+   "max": null,
+   "tr": "At si Bang Jeremi... naagawan ng kliyente ng dagat. Jeremi, off air."
+  },
+  {
+   "en": "Ama Faogöli! Let's be honest: how does an outsider get to speak at your council?",
+   "ref": "talk_outsiders.BANTER.budi_faogoli_cord.lines.0.2",
+   "who": "budi",
+   "mood": "happy",
+   "max": null,
+   "tr": "Ama Faogöli! Maging tapat tayo: paano po makakapagsalita ang isang dayo sa konseho ninyo?"
+  },
+  {
+   "en": "Somebody hands him the cord.",
+   "ref": "talk_outsiders.BANTER.budi_faogoli_cord.lines.1.2",
+   "who": "faogoli",
+   "mood": "thinking",
+   "max": null,
+   "tr": "May mag-aabot sa kanya ng lubid."
+  },
+  {
+   "en": "Perfect. Who do I ask?",
+   "ref": "talk_outsiders.BANTER.budi_faogoli_cord.lines.2.2",
+   "who": "budi",
+   "mood": "proud",
+   "max": null,
+   "tr": "Perpekto. Kanino po ako magtatanong?"
+  },
+  {
+   "en": "Nobody. One of us decides to. Asking has never once made it happen.",
+   "ref": "talk_outsiders.BANTER.budi_faogoli_cord.lines.3.2",
+   "who": "faogoli",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Sa wala. Isa sa amin ang magpapasya. Kailanman, hindi ito nangyari dahil may nagtanong."
+  },
+  {
+   "en": "So I just... wait? I'm a development director. I don't have a waiting department.",
+   "ref": "talk_outsiders.BANTER.budi_faogoli_cord.lines.4.2",
+   "who": "budi",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Kaya... maghihintay lang ako? Development director po ako. Wala akong waiting department."
+  },
+  {
+   "en": "Then sit. Drink the water first. Waiting is cheaper than you think.",
+   "ref": "talk_outsiders.BANTER.budi_faogoli_cord.lines.5.2",
+   "who": "faogoli",
+   "mood": "happy",
+   "max": null,
+   "tr": "Kung gayon, umupo ka. Inumin mo muna ang tubig. Mas mura ang paghihintay kaysa sa akala mo."
+  },
+  {
+   "en": "Ina Mawar. My mother says you two talked for an hour last night.",
+   "ref": "talk_outsiders.BANTER.rina_mawar_mama.lines.0.2",
+   "who": "rina",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Ina Mawar. Sabi ng nanay ko, isang oras daw kayong nag-usap kagabi."
+  },
+  {
+   "en": "Hadia duria, dokter? An hour and ten. She worries you don't eat. I told her about the papaya.",
+   "ref": "talk_outsiders.BANTER.rina_mawar_mama.lines.1.2",
+   "who": "mawar",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Hadia duria, dokter? Isang oras at sampu. Nag-aalala siyang hindi ka kumakain. Ikinuwento ko ang papaya."
+  },
+  {
+   "en": "You've never met her. How does she even have your number?",
+   "ref": "talk_outsiders.BANTER.rina_mawar_mama.lines.2.2",
+   "who": "rina",
+   "mood": "shocked",
+   "max": null,
+   "tr": "Hindi n'yo pa siya nakikilala. Paano niya nakuha ang number n'yo?"
+  },
+  {
+   "en": "Sayang, everybody has my number. I'm a market.",
+   "ref": "talk_outsiders.BANTER.rina_mawar_mama.lines.3.2",
+   "who": "mawar",
+   "mood": "proud",
+   "max": null,
+   "tr": "Sayang, nasa lahat ang number ko. Palengke ako."
+  },
+  {
+   "en": "...What else did you tell her?",
+   "ref": "talk_outsiders.BANTER.rina_mawar_mama.lines.4.2",
+   "who": "rina",
+   "mood": "thinking",
+   "max": null,
+   "tr": "...Ano pa'ng sinabi n'yo sa kanya?"
+  },
+  {
+   "en": "That you're thin and you work too late. She cried. Then she asked my egg price. Lovely woman.",
+   "ref": "talk_outsiders.BANTER.rina_mawar_mama.lines.5.2",
+   "who": "mawar",
+   "mood": "happy",
+   "max": null,
+   "tr": "Na payat ka at masyado kang late magtrabaho. Umiyak siya. Tapos tinanong niya ang presyo ng itlog ko. Mabait na babae."
+  },
+  {
+   "en": "Pak Zebua. When did you last have your eyes checked?",
+   "ref": "talk_outsiders.BANTER.rina_zebua_eyes.lines.0.2",
+   "who": "rina",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Pak Zebua. Kailan po kayo huling nagpatingin ng mata?"
+  },
+  {
+   "en": "Hm. They're fine.",
+   "ref": "talk_outsiders.BANTER.rina_zebua_eyes.lines.1.2",
+   "who": "zebua",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Hm. Ayos lang sila."
+  },
+  {
+   "en": "Then read me the top line of the chart. From there.",
+   "ref": "talk_outsiders.BANTER.rina_zebua_eyes.lines.2.2",
+   "who": "rina",
+   "mood": "determined",
+   "max": null,
+   "tr": "Kung gayon, basahin n'yo po sa akin ang unang linya ng chart. Mula riyan."
+  },
+  {
+   "en": "...Hm. Ita usually reads the chart.",
+   "ref": "talk_outsiders.BANTER.rina_zebua_eyes.lines.3.2",
+   "who": "zebua",
+   "mood": "nervous",
+   "max": null,
+   "tr": "...Hm. Si Ita ang karaniwang nagbabasa ng chart."
+  },
+  {
+   "en": "Pak. Ita isn't the patient.",
+   "ref": "talk_outsiders.BANTER.rina_zebua_eyes.lines.4.2",
+   "who": "rina",
+   "mood": "sad",
+   "max": null,
+   "tr": "Pak. Hindi po si Ita ang pasyente."
+  },
+  {
+   "en": "Hm. Then I'll come on Tuesday. With Ita. For the chart.",
+   "ref": "talk_outsiders.BANTER.rina_zebua_eyes.lines.5.2",
+   "who": "zebua",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Hm. Kung gayon, pupunta ako sa Martes. Kasama si Ita. Para sa chart."
+  }
+ ]
+}

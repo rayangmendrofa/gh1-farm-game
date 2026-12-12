@@ -1,0 +1,2105 @@
+{
+ "_meta": {
+  "chunk": "C1",
+  "lang": "id",
+  "source_rev": "1c03b37"
+ },
+ "entries": [
+  {
+   "en": "Sugar for cups",
+   "ref": "cuts_village.CUTS.pair_hendra_mawar_sugar.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Gula untuk cangkir"
+  },
+  {
+   "en": "Thursday special! Free kopi at Toko Hendra, with any purchase. Or without. Free. Write it down, Molaö.",
+   "ref": "cuts_village.CUTS.pair_hendra_mawar_sugar.script.9.3",
+   "who": "hendra",
+   "mood": "proud",
+   "max": null,
+   "tr": "Promo Kamis! Kopi gratis di Toko Hendra, dengan pembelian apa saja. Atau tanpa pembelian. Gratis. Catat itu, Molaö."
+  },
+  {
+   "en": "Free, he says! Count his sugar grains, sayang. Greens down, eggs down, Ina Yasokhi's ginger tea two cups for five!",
+   "ref": "cuts_village.CUTS.pair_hendra_mawar_sugar.script.10.3",
+   "who": "mawar",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Gratis, katanya! Hitung saja butir gulanya, sayang. Sayur turun, telur turun, teh jahe Ina Yasokhi dua gelas lima!"
+  },
+  {
+   "en": "I only came for one onion.",
+   "ref": "cuts_village.CUTS.pair_hendra_mawar_sugar.script.17.3",
+   "who": "me",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Saya cuma mau beli satu bawang."
+  },
+  {
+   "en": "Onions: ninety-nine a bag. Ninety-nine! I never round.",
+   "ref": "cuts_village.CUTS.pair_hendra_mawar_sugar.script.18.3",
+   "who": "hendra",
+   "mood": "determined",
+   "max": null,
+   "tr": "Bawang: sembilan puluh sembilan sekantong. Sembilan puluh sembilan! Saya tidak pernah membulatkan."
+  },
+  {
+   "en": "Ninety. And mine cried when I picked them, that's how fresh.",
+   "ref": "cuts_village.CUTS.pair_hendra_mawar_sugar.script.19.3",
+   "who": "mawar",
+   "mood": "determined",
+   "max": null,
+   "tr": "Sembilan puluh. Dan bawangku menangis waktu kupetik, saking segarnya."
+  },
+  {
+   "en": "Cindy! The sugar tin! ...Empty? On a Thursday? Akong never once ran dry on a Thursday.",
+   "ref": "cuts_village.CUTS.pair_hendra_mawar_sugar.script.24.3",
+   "who": "hendra",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Cindy! Kaleng gula! ...Kosong? Hari Kamis? Akong tidak pernah sekali pun kehabisan di hari Kamis."
+  },
+  {
+   "en": "Last clean cup gone, and a whole pot of ginger tea going cold. Who buys tea into their own hands?",
+   "ref": "cuts_village.CUTS.pair_hendra_mawar_sugar.script.28.3",
+   "who": "mawar",
+   "mood": "sad",
+   "max": null,
+   "tr": "Cangkir bersih terakhir habis, dan seteko teh jahe jadi dingin. Siapa yang beli teh pakai tangan kosong?"
+  },
+  {
+   "en": "You two just traded. In the middle of a price war. Without one word.",
+   "ref": "cuts_village.CUTS.pair_hendra_mawar_sugar.script.66.3",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Kalian berdua barusan barter. Di tengah perang harga. Tanpa sepatah kata."
+  },
+  {
+   "en": "Traded? I saw nothing. Koh, did you see anything?",
+   "ref": "cuts_village.CUTS.pair_hendra_mawar_sugar.script.67.3",
+   "who": "mawar",
+   "mood": "happy",
+   "max": null,
+   "tr": "Barter? Aku tidak lihat apa-apa. Koh, kamu lihat sesuatu?"
+  },
+  {
+   "en": "Nothing. A very quiet Thursday. It isn't in the ledger, so it didn't happen.",
+   "ref": "cuts_village.CUTS.pair_hendra_mawar_sugar.script.68.3",
+   "who": "hendra",
+   "mood": "proud",
+   "max": null,
+   "tr": "Tidak ada. Kamis yang sangat sepi. Tidak tercatat di buku, jadi tidak pernah terjadi."
+  },
+  {
+   "en": "Twenty years, sayang. You don't let a good war go cold over a little sugar.",
+   "ref": "cuts_village.CUTS.pair_hendra_mawar_sugar.script.69.3",
+   "who": "mawar",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Dua puluh tahun, sayang. Perang yang bagus jangan dibiarkan dingin cuma gara-gara sedikit gula."
+  },
+  {
+   "en": "FREE KOPI! Now with sugar! And onions at ninety-nine, the farmer's buying two!",
+   "ref": "cuts_village.CUTS.pair_hendra_mawar_sugar.script.71.3",
+   "who": "hendra",
+   "mood": "laugh",
+   "max": null,
+   "tr": "KOPI GRATIS! Sekarang pakai gula! Dan bawang sembilan puluh sembilan, petani kita beli dua!"
+  },
+  {
+   "en": "Never even",
+   "ref": "cuts_village.CUTS.pair_darto_dodo_honey.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tak pernah seri"
+  },
+  {
+   "en": "Ama Dodo! I was passing. With a basket. Which I happened to have. Very heavy, lah. I'll just put it down here.",
+   "ref": "cuts_village.CUTS.pair_darto_dodo_honey.script.10.3",
+   "who": "darto",
+   "mood": "happy",
+   "max": null,
+   "tr": "Ama Dodo! Saya lewat saja. Bawa keranjang. Kebetulan bawa. Berat sekali, lah. Saya taruh di sini saja."
+  },
+  {
+   "en": "Put it where you like, the jetty is public. ...This fish is too ugly for market. It would only upset the buyers.",
+   "ref": "cuts_village.CUTS.pair_darto_dodo_honey.script.14.3",
+   "who": "dodo",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Taruh di mana kamu suka, dermaga ini milik umum. ...Ikan ini terlalu jelek untuk pasar. Nanti pembeli kesal."
+  },
+  {
+   "en": "An ugly fish? Alamak. Somebody should take it away. For the market's sake.",
+   "ref": "cuts_village.CUTS.pair_darto_dodo_honey.script.20.3",
+   "who": "darto",
+   "mood": "shocked",
+   "max": null,
+   "tr": "Ikan jelek? Alamak. Harus ada yang membawanya pergi. Demi pasar."
+  },
+  {
+   "en": "Did you two just trade honey for fish?",
+   "ref": "cuts_village.CUTS.pair_darto_dodo_honey.script.24.3",
+   "who": "me",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Kalian berdua barusan tukar madu dengan ikan?"
+  },
+  {
+   "en": "Trade? A trade has a price. This is tidying the jetty.",
+   "ref": "cuts_village.CUTS.pair_darto_dodo_honey.script.27.3",
+   "who": "dodo",
+   "mood": "shocked",
+   "max": null,
+   "tr": "Tukar? Tukar itu ada harganya. Ini merapikan dermaga."
+  },
+  {
+   "en": "And I'm lightening my basket. For my back. Doctor's orders, lah.",
+   "ref": "cuts_village.CUTS.pair_darto_dodo_honey.script.28.3",
+   "who": "darto",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Dan aku meringankan keranjang. Demi punggungku. Perintah dokter, lah."
+  },
+  {
+   "en": "Shh. Don't look. He gave two fish last Friday, so: two jars. I keep count.",
+   "ref": "cuts_village.CUTS.pair_darto_dodo_honey.script.36.3",
+   "who": "darto",
+   "mood": "happy",
+   "max": null,
+   "tr": "Ssst. Jangan lihat. Jumat lalu dia kasih dua ikan, jadi: dua toples. Aku yang hitung."
+  },
+  {
+   "en": "Two jars in Ramadan, he thinks I didn't notice. The sea decides. I keep the book.",
+   "ref": "cuts_village.CUTS.pair_darto_dodo_honey.script.44.3",
+   "who": "dodo",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Dua toples waktu Ramadan, dia kira aku tidak sadar. Laut yang memutuskan. Aku yang pegang bukunya."
+  },
+  {
+   "en": "So who's ahead?",
+   "ref": "cuts_village.CUTS.pair_darto_dodo_honey.script.45.3",
+   "who": "me",
+   "mood": "confused",
+   "max": null,
+   "tr": "Jadi siapa yang unggul?"
+  },
+  {
+   "en": "Me, lah. By one jar.",
+   "ref": "cuts_village.CUTS.pair_darto_dodo_honey.script.46.3",
+   "who": "darto",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Aku, lah. Lebih satu toples."
+  },
+  {
+   "en": "Me. By one fish.",
+   "ref": "cuts_village.CUTS.pair_darto_dodo_honey.script.47.3",
+   "who": "dodo",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Aku. Lebih satu ikan."
+  },
+  {
+   "en": "If it ever comes out even, we'd have nothing to argue about on Friday. So. Never even.",
+   "ref": "cuts_village.CUTS.pair_darto_dodo_honey.script.49.3",
+   "who": "dodo",
+   "mood": "happy",
+   "max": null,
+   "tr": "Kalau sampai seri, Jumat nanti kami tidak punya bahan bertengkar. Jadi. Tak pernah seri."
+  },
+  {
+   "en": "Five watts",
+   "ref": "cuts_village.CUTS.pair_yuni_jeremy_transmitter.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lima watt"
+  },
+  {
+   "en": "Pak Jeremi said history was being made in a bengkel. I brought kopi for history.",
+   "ref": "cuts_village.CUTS.pair_yuni_jeremy_transmitter.script.13.3",
+   "who": "me",
+   "mood": "happy",
+   "max": null,
+   "tr": "Kata Pak Jeremi sejarah sedang dibuat di bengkel. Aku bawa kopi buat sejarah."
+  },
+  {
+   "en": "Mbak Yuni! Is she ready? Radio Molaö! Five watts of pure Bang Jeremi, live from the bengkel!",
+   "ref": "cuts_village.CUTS.pair_yuni_jeremy_transmitter.script.14.3",
+   "who": "jeremy",
+   "mood": "starstruck",
+   "max": null,
+   "tr": "Mbak Yuni! Sudah siap? Radio Molaö! Lima watt Bang Jeremi murni, langsung dari bengkel!"
+  },
+  {
+   "en": "...Kak. Kak Yuni. Forty years in Medan, and the word falls out of me like a loose screw.",
+   "ref": "cuts_village.CUTS.pair_yuni_jeremy_transmitter.script.20.3",
+   "who": "jeremy",
+   "mood": "nervous",
+   "max": null,
+   "tr": "...Kak. Kak Yuni. Empat puluh tahun di Medan, dan kata itu copot dari mulut saya seperti sekrup longgar."
+  },
+  {
+   "en": "Loose screws I fix. One more 'Mbak' and this transmitter reaches exactly as far as my foot.",
+   "ref": "cuts_village.CUTS.pair_yuni_jeremy_transmitter.script.21.3",
+   "who": "yuni",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Sekrup longgar aku yang betulkan. Sekali lagi 'Mbak', pemancar ini jangkauannya cuma sejauh kakiku."
+  },
+  {
+   "en": "Okay, so. Aerial on the roof, five watts, the shop radio's tuned in. You're live. Talk.",
+   "ref": "cuts_village.CUTS.pair_yuni_jeremy_transmitter.script.27.3",
+   "who": "yuni",
+   "mood": "happy",
+   "max": null,
+   "tr": "Oke, jadi. Antena di atap, lima watt, radio bengkel sudah disetel. Bapak sudah mengudara. Bicara."
+  },
+  {
+   "en": "Pak Jeremi? That's dead air. You told me dead air was a sin.",
+   "ref": "cuts_village.CUTS.pair_yuni_jeremy_transmitter.script.32.3",
+   "who": "me",
+   "mood": "confused",
+   "max": null,
+   "tr": "Pak Jeremi? Itu dead air. Kata Bapak, dead air itu dosa."
+  },
+  {
+   "en": "In Medan a hundred thousand people listened and I never saw one face. Five watts, and I know every face it reaches. It's terrifying.",
+   "ref": "cuts_village.CUTS.pair_yuni_jeremy_transmitter.script.34.3",
+   "who": "jeremy",
+   "mood": "sad",
+   "max": null,
+   "tr": "Di Medan seratus ribu orang mendengar dan saya tak pernah melihat satu wajah pun. Lima watt, dan saya kenal setiap wajah yang terjangkau. Menakutkan."
+  },
+  {
+   "en": "Then don't talk to all of them. Talk to one. The one who'd answer.",
+   "ref": "cuts_village.CUTS.pair_yuni_jeremy_transmitter.script.35.3",
+   "who": "yuni",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Kalau begitu jangan bicara ke semuanya. Bicara ke satu orang. Yang bakal menjawab."
+  },
+  {
+   "en": "Good morning, Molaö. It's Jeremi. Remi, if you're Pak Halawa. I live here now. ...That's the news.",
+   "ref": "cuts_village.CUTS.pair_yuni_jeremy_transmitter.script.38.3",
+   "who": "jeremy",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Selamat pagi, Molaö. Ini Jeremi. Remi, kalau Anda Pak Halawa. Saya tinggal di sini sekarang. ...Sekian beritanya."
+  },
+  {
+   "en": "PAK JEREMI! I heard that on my radio AND through the wall! Greens down, and say it again, it was nice!",
+   "ref": "cuts_village.CUTS.pair_yuni_jeremy_transmitter.script.41.3",
+   "who": "mawar",
+   "mood": "laugh",
+   "max": null,
+   "tr": "PAK JEREMI! Aku dengar itu di radioku DAN tembus dinding! Sayur turun, dan ulangi lagi, tadi itu bagus!"
+  },
+  {
+   "en": "A caller! My first caller! Ina Mawar, you're live on Radio Molaö!",
+   "ref": "cuts_village.CUTS.pair_yuni_jeremy_transmitter.script.43.3",
+   "who": "jeremy",
+   "mood": "starstruck",
+   "max": null,
+   "tr": "Penelepon! Penelepon pertama saya! Ina Mawar, Anda mengudara di Radio Molaö!"
+  },
+  {
+   "en": "It'll never reach Medan. It reaches everyone who'd shout back. I'd call that the right size.",
+   "ref": "cuts_village.CUTS.pair_yuni_jeremy_transmitter.script.44.3",
+   "who": "yuni",
+   "mood": "proud",
+   "max": null,
+   "tr": "Tidak bakal sampai Medan. Tapi sampai ke semua orang yang bakal teriak balik. Menurutku itu ukuran yang pas."
+  },
+  {
+   "en": "Then thank you, Mbak... Kak! KAK. ...And Bang Jeremi stays on air.",
+   "ref": "cuts_village.CUTS.pair_yuni_jeremy_transmitter.script.46.3",
+   "who": "jeremy",
+   "mood": "happy",
+   "max": null,
+   "tr": "Kalau begitu terima kasih, Mbak... Kak! KAK. ...Dan Bang Jeremi tetap mengudara."
+  },
+  {
+   "en": "Holding up",
+   "ref": "cuts_village.CUTS.pair_faogoli_yasokhi_stone.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Penopang"
+  },
+  {
+   "en": "It's here somewhere. Nineteen sixty-eight. A stone like a sleeping pig. You couldn't miss it.",
+   "ref": "cuts_village.CUTS.pair_faogoli_yasokhi_stone.script.4.3",
+   "who": "yasokhi",
+   "mood": "determined",
+   "max": null,
+   "tr": "Ada di sekitar sini. Tahun enam puluh delapan. Batu seperti babi tidur. Tidak mungkin terlewat."
+  },
+  {
+   "en": "Fifty-eight years we've both missed it, Ama. The moss has eaten your pig.",
+   "ref": "cuts_village.CUTS.pair_faogoli_yasokhi_stone.script.5.3",
+   "who": "faogoli",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Lima puluh delapan tahun kita berdua melewatkannya, Ama. Babimu sudah dimakan lumut."
+  },
+  {
+   "en": "Couldn't you just ask Ama Faogöli? He keeps the stories.",
+   "ref": "cuts_village.CUTS.pair_faogoli_yasokhi_stone.script.18.3",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Kenapa tidak tanya Ama Faogöli saja? Beliau yang menyimpan cerita-cerita."
+  },
+  {
+   "en": "Ask him? In my day you found your own stone. With your own eyes.",
+   "ref": "cuts_village.CUTS.pair_faogoli_yasokhi_stone.script.20.3",
+   "who": "yasokhi",
+   "mood": "proud",
+   "max": null,
+   "tr": "Tanya dia? Di zamanku orang mencari batunya sendiri. Dengan matanya sendiri."
+  },
+  {
+   "en": "His own eyes are at home in a drawer, next to his good teeth.",
+   "ref": "cuts_village.CUTS.pair_faogoli_yasokhi_stone.script.21.3",
+   "who": "faogoli",
+   "mood": "happy",
+   "max": null,
+   "tr": "Matanya sendiri ada di rumah, di laci, di sebelah gigi bagusnya."
+  },
+  {
+   "en": "This one. Second row from the bottom. And the flat one sitting on it is mine. Yours has been holding mine up since 1968.",
+   "ref": "cuts_village.CUTS.pair_faogoli_yasokhi_stone.script.26.3",
+   "who": "faogoli",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Yang ini. Baris kedua dari bawah. Dan yang pipih di atasnya punyaku. Batumu sudah menopang batuku sejak 1968."
+  },
+  {
+   "en": "...Holding you up. All this time. And you never said.",
+   "ref": "cuts_village.CUTS.pair_faogoli_yasokhi_stone.script.29.3",
+   "who": "yasokhi",
+   "mood": "sad",
+   "max": null,
+   "tr": "...Menopangmu. Selama ini. Dan kau tidak pernah bilang."
+  },
+  {
+   "en": "You'd have been unbearable. You're unbearable now. Look at your face.",
+   "ref": "cuts_village.CUTS.pair_faogoli_yasokhi_stone.script.30.3",
+   "who": "faogoli",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Kau pasti jadi tak tertahankan. Sekarang pun sudah tak tertahankan. Lihat mukamu."
+  },
+  {
+   "en": "It's not under. It's supporting. In my day that was the important job.",
+   "ref": "cuts_village.CUTS.pair_faogoli_yasokhi_stone.script.31.3",
+   "who": "yasokhi",
+   "mood": "proud",
+   "max": null,
+   "tr": "Bukan di bawah. Menopang. Di zamanku itu pekerjaan yang penting."
+  },
+  {
+   "en": "Neither of you climbed the step.",
+   "ref": "cuts_village.CUTS.pair_faogoli_yasokhi_stone.script.38.3",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Ama berdua tidak ada yang naik anak tangga itu."
+  },
+  {
+   "en": "At our age you don't climb toward Sowaya's stone. You stand here and let her count you. Two old men. Still here.",
+   "ref": "cuts_village.CUTS.pair_faogoli_yasokhi_stone.script.39.3",
+   "who": "faogoli",
+   "mood": "happy",
+   "max": null,
+   "tr": "Di umur kami, orang tidak lagi mendaki ke batu Sowaya. Kami berdiri di sini dan membiarkan dia menghitung kami. Dua orang tua. Masih ada."
+  },
+  {
+   "en": "The arm thing",
+   "ref": "cuts_village.CUTS.pair_rina_yasokhi_pulse.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Urusan lengan"
+  },
+  {
+   "en": "Kek mana, Ama? Five minutes. The cuff goes on your arm, it squeezes, I write a number, I go.",
+   "ref": "cuts_village.CUTS.pair_rina_yasokhi_pulse.script.10.3",
+   "who": "rina",
+   "mood": "happy",
+   "max": null,
+   "tr": "Kek mana, Ama? Lima menit. Mansetnya dipasang di lengan, diremas, saya tulis angkanya, saya pergi."
+  },
+  {
+   "en": "In my day men didn't have a pressure. We had a temper. Much healthier.",
+   "ref": "cuts_village.CUTS.pair_rina_yasokhi_pulse.script.11.3",
+   "who": "yasokhi",
+   "mood": "determined",
+   "max": null,
+   "tr": "Di zamanku laki-laki tidak punya tekanan. Kami punya amarah. Jauh lebih sehat."
+  },
+  {
+   "en": "Ama, your ankles are swollen, your face is red, and you salt your salt fish. Arm. Now.",
+   "ref": "cuts_village.CUTS.pair_rina_yasokhi_pulse.script.12.3",
+   "who": "rina",
+   "mood": "determined",
+   "max": null,
+   "tr": "Ama, pergelangan kaki Ama bengkak, muka Ama merah, dan ikan asin pun Ama garami lagi. Lengan. Sekarang."
+  },
+  {
+   "en": "The river's brown. Rain up the hill. A man has to watch the river. Very urgent.",
+   "ref": "cuts_village.CUTS.pair_rina_yasokhi_pulse.script.15.3",
+   "who": "yasokhi",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Sungainya cokelat. Hujan di hulu. Laki-laki harus mengawasi sungai. Sangat mendesak."
+  },
+  {
+   "en": "Six years of medical school, and I lose to a river.",
+   "ref": "cuts_village.CUTS.pair_rina_yasokhi_pulse.script.18.3",
+   "who": "rina",
+   "mood": "sad",
+   "max": null,
+   "tr": "Enam tahun sekolah kedokteran, dan aku kalah sama sungai."
+  },
+  {
+   "en": "Kakek. Say 'aaa'.",
+   "ref": "cuts_village.CUTS.pair_rina_yasokhi_pulse.script.23.3",
+   "who": "lina",
+   "mood": "happy",
+   "max": null,
+   "tr": "Kakek. Bilang 'aaa'."
+  },
+  {
+   "en": "...Aaaaaaa.",
+   "ref": "cuts_village.CUTS.pair_rina_yasokhi_pulse.script.26.3",
+   "who": "yasokhi",
+   "mood": "laugh",
+   "max": null,
+   "tr": "...Aaaaaaa."
+  },
+  {
+   "en": "Your heart says grumpy but healthy. Now the arm thing. Doctor, the arm thing please.",
+   "ref": "cuts_village.CUTS.pair_rina_yasokhi_pulse.script.27.3",
+   "who": "lina",
+   "mood": "determined",
+   "max": null,
+   "tr": "Kata jantungnya: pemarah tapi sehat. Sekarang urusan lengan. Dokter, urusan lengannya, tolong."
+  },
+  {
+   "en": "...A little high. Less salt fish, Ama. And more of this: sitting still for Lina.",
+   "ref": "cuts_village.CUTS.pair_rina_yasokhi_pulse.script.35.3",
+   "who": "rina",
+   "mood": "thinking",
+   "max": null,
+   "tr": "...Agak tinggi. Kurangi ikan asin, Ama. Dan perbanyak yang ini: duduk diam untuk Lina."
+  },
+  {
+   "en": "She asked. You told. In my day, that was the whole difference between a doctor and a granddaughter.",
+   "ref": "cuts_village.CUTS.pair_rina_yasokhi_pulse.script.36.3",
+   "who": "yasokhi",
+   "mood": "proud",
+   "max": null,
+   "tr": "Dia meminta. Kau memerintah. Di zamanku, cuma itu bedanya dokter dan cucu."
+  },
+  {
+   "en": "Maybe that's the trick, doctor. Ask first.",
+   "ref": "cuts_village.CUTS.pair_rina_yasokhi_pulse.script.37.3",
+   "who": "me",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Mungkin itu triknya, dok. Tanya dulu."
+  },
+  {
+   "en": "Out-doctored by a seven-year-old with a plastic stethoscope. Write that in my file, Lina.",
+   "ref": "cuts_village.CUTS.pair_rina_yasokhi_pulse.script.38.3",
+   "who": "rina",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Kalah praktik sama anak tujuh tahun dengan stetoskop plastik. Tulis itu di berkasku, Lina."
+  },
+  {
+   "en": "Fish prices for a cow",
+   "ref": "cuts_village.CUTS.pair_zebua_jeremy_calf.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Harga ikan untuk sapi"
+  },
+  {
+   "en": "Right. The cow and I have an understanding. Thumb and finger. Squeeze, then down. Like coiling a microphone cable.",
+   "ref": "cuts_village.CUTS.pair_zebua_jeremy_calf.script.8.3",
+   "who": "jeremy",
+   "mood": "determined",
+   "max": null,
+   "tr": "Baik. Saya dan sapi ini sudah sepakat. Jempol dan telunjuk. Remas, lalu tarik ke bawah. Seperti menggulung kabel mikrofon."
+  },
+  {
+   "en": "She kicked it! The bucket! Ladies and gentlemen, an ambush in the barn, live!",
+   "ref": "cuts_village.CUTS.pair_zebua_jeremy_calf.script.14.3",
+   "who": "jeremy",
+   "mood": "shocked",
+   "max": null,
+   "tr": "Dia menendangnya! Embernya! Saudara-saudara, penyergapan di kandang, siaran langsung!"
+  },
+  {
+   "en": "Hm. Quieter, Pak.",
+   "ref": "cuts_village.CUTS.pair_zebua_jeremy_calf.script.15.3",
+   "who": "zebua",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Hm. Lebih pelan, Pak."
+  },
+  {
+   "en": "Quieter. Right. Easy, girl. Easy. Eaaasy. ...Easy.",
+   "ref": "cuts_village.CUTS.pair_zebua_jeremy_calf.script.27.3",
+   "who": "jeremy",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Lebih pelan. Baik. Tenang, Nona. Tenang. Teeenang. ...Tenang."
+  },
+  {
+   "en": "Hm. She doesn't like a whisper. Whispers are for foxes.",
+   "ref": "cuts_village.CUTS.pair_zebua_jeremy_calf.script.32.3",
+   "who": "zebua",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Hm. Dia tidak suka bisik-bisik. Bisikan itu untuk rubah."
+  },
+  {
+   "en": "Then what does she like? I've tried my voice and my other voice. I only have the two.",
+   "ref": "cuts_village.CUTS.pair_zebua_jeremy_calf.script.33.3",
+   "who": "jeremy",
+   "mood": "sad",
+   "max": null,
+   "tr": "Lalu dia sukanya apa? Sudah saya coba suara saya dan suara saya yang satu lagi. Saya cuma punya dua."
+  },
+  {
+   "en": "Hm. Radio Hulayo plays in this barn every morning. Dangdut, then the fish prices. Read her the fish prices.",
+   "ref": "cuts_village.CUTS.pair_zebua_jeremy_calf.script.35.3",
+   "who": "zebua",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Hm. Radio Hulayo diputar di kandang ini tiap pagi. Dangdut, lalu harga ikan. Bacakan dia harga ikan."
+  },
+  {
+   "en": "You're serious.",
+   "ref": "cuts_village.CUTS.pair_zebua_jeremy_calf.script.36.3",
+   "who": "me",
+   "mood": "shocked",
+   "max": null,
+   "tr": "Bapak serius."
+  },
+  {
+   "en": "Goood morning, barn! Today's fish. Snapper: steady. Octopus: up, for those of you heading to Gawalo. Tuna... holding.",
+   "ref": "cuts_village.CUTS.pair_zebua_jeremy_calf.script.41.3",
+   "who": "jeremy",
+   "mood": "proud",
+   "max": null,
+   "tr": "Selamaaat pagi, kandang! Ikan hari ini. Kakap: stabil. Gurita: naik, buat yang mau ke Gawalo. Tuna... bertahan."
+  },
+  {
+   "en": "She's giving! She's giving milk to the fish prices! Forty years in broadcasting and finally my audience is a cow!",
+   "ref": "cuts_village.CUTS.pair_zebua_jeremy_calf.script.48.3",
+   "who": "jeremy",
+   "mood": "starstruck",
+   "max": null,
+   "tr": "Dia keluar! Dia kasih susu untuk harga ikan! Empat puluh tahun di dunia siaran dan akhirnya pendengar saya seekor sapi!"
+  },
+  {
+   "en": "Hm. My father milked her mother singing hymns. I can't sing. So: the radio. And now, you.",
+   "ref": "cuts_village.CUTS.pair_zebua_jeremy_calf.script.49.3",
+   "who": "zebua",
+   "mood": "happy",
+   "max": null,
+   "tr": "Hm. Ayahku memerah induknya sambil menyanyikan pujian. Saya tidak bisa menyanyi. Jadi: radio. Dan sekarang, Bapak."
+  },
+  {
+   "en": "She's got her own announcer now.",
+   "ref": "cuts_village.CUTS.pair_zebua_jeremy_calf.script.50.3",
+   "who": "me",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Sekarang dia punya penyiar sendiri."
+  },
+  {
+   "en": "Hm. Tomorrow, the weather. She likes the weather.",
+   "ref": "cuts_village.CUTS.pair_zebua_jeremy_calf.script.51.3",
+   "who": "zebua",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Hm. Besok, prakiraan cuaca. Dia suka cuaca."
+  },
+  {
+   "en": "Under the cabbage",
+   "ref": "cuts_village.CUTS.pair_mawar_ndruru_post.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Di bawah kubis"
+  },
+  {
+   "en": "Ina Mawar, stall, Pasar Molaö! Two parcels, one bill, and... one onion. For me. Please.",
+   "ref": "cuts_village.CUTS.pair_mawar_ndruru_post.script.11.3",
+   "who": "ndruru",
+   "mood": "proud",
+   "max": null,
+   "tr": "Ina Mawar, lapak, Pasar Molaö! Dua paket, satu tagihan, dan... satu bawang. Untuk saya. Tolong."
+  },
+  {
+   "en": "One onion. Ten. ...Eight. For a postman, five.",
+   "ref": "cuts_village.CUTS.pair_mawar_ndruru_post.script.12.3",
+   "who": "mawar",
+   "mood": "happy",
+   "max": null,
+   "tr": "Satu bawang. Sepuluh. ...Delapan. Untuk tukang pos, lima."
+  },
+  {
+   "en": "Five? I paid twelve this morning.",
+   "ref": "cuts_village.CUTS.pair_mawar_ndruru_post.script.13.3",
+   "who": "me",
+   "mood": "confused",
+   "max": null,
+   "tr": "Lima? Saya bayar dua belas tadi pagi."
+  },
+  {
+   "en": "You're not a postman, sayang. Onions down, postmen... steady. Five, Pak, before I change my mind.",
+   "ref": "cuts_village.CUTS.pair_mawar_ndruru_post.script.14.3",
+   "who": "mawar",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Kamu bukan tukang pos, sayang. Bawang turun, tukang pos... stabil. Lima, Pak, sebelum aku berubah pikiran."
+  },
+  {
+   "en": "Clouds over Fanuwö. Could rain. Could not rain. Very uncertain, the sky, this week.",
+   "ref": "cuts_village.CUTS.pair_mawar_ndruru_post.script.19.3",
+   "who": "ndruru",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Awan di atas Fanuwö. Bisa hujan. Bisa tidak hujan. Langit sangat tidak menentu, minggu ini."
+  },
+  {
+   "en": "Very uncertain. The sky. Over Fanuwö.",
+   "ref": "cuts_village.CUTS.pair_mawar_ndruru_post.script.20.3",
+   "who": "mawar",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Sangat tidak menentu. Langitnya. Di atas Fanuwö."
+  },
+  {
+   "en": "Well. Sara, dua, tölu... the round won't deliver itself. Good day, Ina.",
+   "ref": "cuts_village.CUTS.pair_mawar_ndruru_post.script.23.3",
+   "who": "ndruru",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Nah. Sara, dua, tölu... surat tidak akan mengantar dirinya sendiri. Selamat siang, Ina."
+  },
+  {
+   "en": "Ina. There's an envelope under that cabbage.",
+   "ref": "cuts_village.CUTS.pair_mawar_ndruru_post.script.50.3",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Ina. Ada amplop di bawah kubis itu."
+  },
+  {
+   "en": "There's a cabbage. Cabbages are private. That's all you saw.",
+   "ref": "cuts_village.CUTS.pair_mawar_ndruru_post.script.51.3",
+   "who": "mawar",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Ada kubis. Kubis itu urusan pribadi. Cuma itu yang kamu lihat."
+  },
+  {
+   "en": "...But you didn't hear it from me. Onions are five today. For you, also five. Go on, take two.",
+   "ref": "cuts_village.CUTS.pair_mawar_ndruru_post.script.52.3",
+   "who": "mawar",
+   "mood": "happy",
+   "max": null,
+   "tr": "...Tapi jangan bilang dari aku, ya. Bawang lima hari ini. Untukmu, juga lima. Ayo, ambil dua."
+  },
+  {
+   "en": "A very small sea",
+   "ref": "cuts_village.CUTS.pair_ernita_faogoli_leap.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Laut yang sangat kecil"
+  },
+  {
+   "en": "Field lesson! Ama Faogöli will explain the Löwatö. Then I'll explain how it's done properly, in the south.",
+   "ref": "cuts_village.CUTS.pair_ernita_faogoli_leap.script.8.3",
+   "who": "ernita",
+   "mood": "proud",
+   "max": null,
+   "tr": "Pelajaran lapangan! Ama Faogöli akan menjelaskan Löwatö. Lalu saya jelaskan cara yang benar, cara selatan."
+  },
+  {
+   "en": "Properly. Children: in the north you carry a stone up from the river, say a promise out loud, and set it down. Gently.",
+   "ref": "cuts_village.CUTS.pair_ernita_faogoli_leap.script.9.3",
+   "who": "faogoli",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Yang benar. Anak-anak: di utara, kalian memikul batu dari sungai, mengucapkan janji dengan lantang, lalu meletakkannya. Pelan-pelan."
+  },
+  {
+   "en": "In Tanjung Faya we say the promise and leap off the stack into the sea. The promise has to swim to shore.",
+   "ref": "cuts_village.CUTS.pair_ernita_faogoli_leap.script.10.3",
+   "who": "ernita",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Di Tanjung Faya kami ucapkan janjinya lalu melompat dari tumpukan ke laut. Janjinya harus berenang ke pantai."
+  },
+  {
+   "en": "So which one's right?",
+   "ref": "cuts_village.CUTS.pair_ernita_faogoli_leap.script.11.3",
+   "who": "me",
+   "mood": "confused",
+   "max": null,
+   "tr": "Jadi yang benar yang mana?"
+  },
+  {
+   "en": "Both! I carry. Lina leaps. Watch!",
+   "ref": "cuts_village.CUTS.pair_ernita_faogoli_leap.script.12.3",
+   "who": "rozi",
+   "mood": "determined",
+   "max": null,
+   "tr": "Dua-duanya! Aku pikul. Lina lompat. Lihat!"
+  },
+  {
+   "en": "I promise to be a pilot. This week. Beep.",
+   "ref": "cuts_village.CUTS.pair_ernita_faogoli_leap.script.17.3",
+   "who": "rozi",
+   "mood": "proud",
+   "max": null,
+   "tr": "Aku janji jadi pilot. Minggu ini. Biip."
+  },
+  {
+   "en": "I leapt! The promise swam! ...What was my promise?",
+   "ref": "cuts_village.CUTS.pair_ernita_faogoli_leap.script.30.3",
+   "who": "lina",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Aku lompat! Janjinya berenang! ...Tadi janjiku apa?"
+  },
+  {
+   "en": "Both done beautifully. And one of you forgot the promise, which is the southern way.",
+   "ref": "cuts_village.CUTS.pair_ernita_faogoli_leap.script.31.3",
+   "who": "faogoli",
+   "mood": "happy",
+   "max": null,
+   "tr": "Keduanya dilakukan dengan indah. Dan salah satu dari kalian lupa janjinya, dan itu memang cara selatan."
+  },
+  {
+   "en": "Bu Guru, did you leap? When you were big?",
+   "ref": "cuts_village.CUTS.pair_ernita_faogoli_leap.script.33.3",
+   "who": "lina",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Bu Guru, Ibu dulu lompat? Waktu Ibu sudah besar?"
+  },
+  {
+   "en": "Everyone leaps at seventeen, at high tide. My tide was the week I left for teachers' college. I watched it from the bus.",
+   "ref": "cuts_village.CUTS.pair_ernita_faogoli_leap.script.36.3",
+   "who": "ernita",
+   "mood": "sad",
+   "max": null,
+   "tr": "Semua orang melompat umur tujuh belas, waktu air pasang. Pasang saya jatuh di minggu saya berangkat ke sekolah guru. Saya melihatnya dari bus."
+  },
+  {
+   "en": "So you carried it up our road instead. Eleven years, Bu Guru. That's a heavy stone, for a leaper.",
+   "ref": "cuts_village.CUTS.pair_ernita_faogoli_leap.script.38.3",
+   "who": "faogoli",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Jadi Ibu memikulnya naik ke jalan kami sebagai gantinya. Sebelas tahun, Bu Guru. Itu batu yang berat, untuk seorang pelompat."
+  },
+  {
+   "en": "There. A very small sea. Don't tell anyone in Tanjung Faya, they'll say I've gone northern.",
+   "ref": "cuts_village.CUTS.pair_ernita_faogoli_leap.script.49.3",
+   "who": "ernita",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Nah. Laut yang sangat kecil. Jangan bilang siapa-siapa di Tanjung Faya, nanti mereka bilang saya sudah jadi orang utara."
+  },
+  {
+   "en": "Your secret's safe. It swam.",
+   "ref": "cuts_village.CUTS.pair_ernita_faogoli_leap.script.50.3",
+   "who": "me",
+   "mood": "happy",
+   "max": null,
+   "tr": "Rahasia Ibu aman. Sudah berenang."
+  },
+  {
+   "en": "One fare, exact",
+   "ref": "cuts_village.CUTS.pair_halawa_budi_fare.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Satu ongkos, pas"
+  },
+  {
+   "en": "Pak Halawa, my fare. Gawalo to Molaö. And a little extra for the wait at the bridge. I made you wait.",
+   "ref": "cuts_village.CUTS.pair_halawa_budi_fare.script.7.3",
+   "who": "budi",
+   "mood": "happy",
+   "max": null,
+   "tr": "Pak Halawa, ongkos saya. Gawalo ke Molaö. Dan sedikit tambahan untuk menunggu di jembatan. Saya membuat Bapak menunggu."
+  },
+  {
+   "en": "Keep it, Pak. Rained this morning. Wet passengers ride free.",
+   "ref": "cuts_village.CUTS.pair_halawa_budi_fare.script.8.3",
+   "who": "halawa",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Simpan saja, Pak. Tadi pagi hujan. Penumpang basah naik gratis."
+  },
+  {
+   "en": "It didn't rain on me. I was inside the whole way.",
+   "ref": "cuts_village.CUTS.pair_halawa_budi_fare.script.9.3",
+   "who": "budi",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Saya tidak kehujanan. Saya di dalam sepanjang jalan."
+  },
+  {
+   "en": "The roof was wet. Draw your conclusions.",
+   "ref": "cuts_village.CUTS.pair_halawa_budi_fare.script.10.3",
+   "who": "halawa",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Atapnya basah. Silakan tarik kesimpulan."
+  },
+  {
+   "en": "Pak, please. Where I come from, when someone won't take your money, it means you're still outside. I'd like to pay. Like a passenger.",
+   "ref": "cuts_village.CUTS.pair_halawa_budi_fare.script.12.3",
+   "who": "budi",
+   "mood": "determined",
+   "max": null,
+   "tr": "Pak, tolong. Di tempat asal saya, kalau orang tidak mau terima uangmu, artinya kamu masih orang luar. Saya ingin bayar. Seperti penumpang."
+  },
+  {
+   "en": "...Like a passenger. One fare, Gawalo to Molaö. Exact. Nothing extra.",
+   "ref": "cuts_village.CUTS.pair_halawa_budi_fare.script.15.3",
+   "who": "halawa",
+   "mood": "thinking",
+   "max": null,
+   "tr": "...Seperti penumpang. Satu ongkos, Gawalo ke Molaö. Pas. Tanpa tambahan."
+  },
+  {
+   "en": "Your fare. Kopi tubruk. Now you've paid me, and I've paid you, and nobody's outside.",
+   "ref": "cuts_village.CUTS.pair_halawa_budi_fare.script.28.3",
+   "who": "halawa",
+   "mood": "happy",
+   "max": null,
+   "tr": "Ongkos Bapak. Kopi tubruk. Sekarang Bapak sudah bayar saya, saya sudah bayar Bapak, dan tidak ada yang jadi orang luar."
+  },
+  {
+   "en": "...My father did that. Took your money, then spent it on you. I used to hate it. I didn't understand it.",
+   "ref": "cuts_village.CUTS.pair_halawa_budi_fare.script.30.3",
+   "who": "budi",
+   "mood": "sad",
+   "max": null,
+   "tr": "...Ayah saya dulu begitu. Terima uangmu, lalu dibelanjakan untukmu. Dulu saya benci itu. Saya tidak mengerti."
+  },
+  {
+   "en": "He won't take my grandmother's fare either. Not once in his life.",
+   "ref": "cuts_village.CUTS.pair_halawa_budi_fare.script.34.3",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Ongkos nenek saya juga tidak pernah beliau terima. Sekali pun seumur hidupnya."
+  },
+  {
+   "en": "Your grandmother is family, and family never pays. Pak Budi paid. That's different. That's respect.",
+   "ref": "cuts_village.CUTS.pair_halawa_budi_fare.script.35.3",
+   "who": "halawa",
+   "mood": "proud",
+   "max": null,
+   "tr": "Nenekmu itu keluarga, dan keluarga tidak pernah bayar. Pak Budi bayar. Itu beda. Itu tanda hormat."
+  },
+  {
+   "en": "Two horns at the bridge today, Pak. For luck. Listen for them.",
+   "ref": "cuts_village.CUTS.pair_halawa_budi_fare.script.39.3",
+   "who": "halawa",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Dua kali klakson di jembatan hari ini, Pak. Biar beruntung. Dengarkan baik-baik."
+  },
+  {
+   "en": "A storm sung down",
+   "ref": "cuts_village.CUTS.group_storm_terminal.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Badai yang dinyanyikan reda"
+  },
+  {
+   "en": "Another one! Free shelter for anyone wet, that's everyone. Tree down across the road at Pak Gubernur. Nobody goes anywhere tonight.",
+   "ref": "cuts_village.CUTS.group_storm_terminal.script.16.3",
+   "who": "halawa",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Satu lagi! Tempat berteduh gratis untuk yang basah, artinya semua orang. Pohon tumbang melintang jalan di Pak Gubernur. Malam ini tidak ada yang ke mana-mana."
+  },
+  {
+   "en": "No signal, no bus, no road. In Jakarta this would be a crisis meeting.",
+   "ref": "cuts_village.CUTS.group_storm_terminal.script.17.3",
+   "who": "budi",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Tidak ada sinyal, tidak ada bus, tidak ada jalan. Di Jakarta ini sudah jadi rapat krisis."
+  },
+  {
+   "en": "Forty-one letters in this sack, and the sack is a sponge. Strictly confidential: so am I.",
+   "ref": "cuts_village.CUTS.group_storm_terminal.script.18.3",
+   "who": "ndruru",
+   "mood": "sad",
+   "max": null,
+   "tr": "Empat puluh satu surat di karung ini, dan karungnya jadi spons. Sangat rahasia: saya juga."
+  },
+  {
+   "en": "Enough. Ring up. A storm's only long if nobody sings. I lead. Pak Halawa, you're first.",
+   "ref": "cuts_village.CUTS.group_storm_terminal.script.23.3",
+   "who": "mawar",
+   "mood": "determined",
+   "max": null,
+   "tr": "Cukup. Bikin lingkaran. Badai cuma terasa panjang kalau tidak ada yang menyanyi. Aku yang memimpin. Pak Halawa, Bapak duluan."
+  },
+  {
+   "en": "Pak Halawa waits a quarter hour for Ina Yasokhi, rain or sun / tonight a tree made him wait, and he's sulking like one!",
+   "ref": "cuts_village.CUTS.group_storm_terminal.script.24.3",
+   "who": "mawar",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Pak Halawa menunggu Ina Yasokhi seperempat jam, hujan maupun terang / malam ini pohon yang membuatnya menunggu, dan dia cemberut kaku seperti batang!"
+  },
+  {
+   "en": "Pak Budi: you answer 'Olayo!' and take one step round. I learned it at Sowaya. Badly.",
+   "ref": "cuts_village.CUTS.group_storm_terminal.script.28.3",
+   "who": "me",
+   "mood": "happy",
+   "max": null,
+   "tr": "Pak Budi: Bapak jawab 'Olayo!' lalu maju satu langkah memutar. Saya belajar itu waktu Sowaya. Asal-asalan."
+  },
+  {
+   "en": "...Olayo! I've been to company retreats with trust exercises. This is much better than a retreat.",
+   "ref": "cuts_village.CUTS.group_storm_terminal.script.40.3",
+   "who": "budi",
+   "mood": "laugh",
+   "max": null,
+   "tr": "...Olayo! Saya sudah ikut retret kantor dengan latihan saling percaya. Ini jauh lebih bagus dari retret."
+  },
+  {
+   "en": "Now you, Pak. Two lines. True ones. About somebody in this ring. Teasing's fine, shaming isn't. Go.",
+   "ref": "cuts_village.CUTS.group_storm_terminal.script.41.3",
+   "who": "mawar",
+   "mood": "happy",
+   "max": null,
+   "tr": "Sekarang Bapak, Pak. Dua baris. Yang benar-benar terjadi. Tentang seseorang di lingkaran ini. Menggoda boleh, mempermalukan jangan. Mulai."
+  },
+  {
+   "en": "My mother plants rice in Klaten by the old calendar, never the phone / tonight I'd trade every bar of signal to hear her say: come home.",
+   "ref": "cuts_village.CUTS.group_storm_terminal.script.45.3",
+   "who": "budi",
+   "mood": "sad",
+   "max": null,
+   "tr": "Ibuku menanam padi di Klaten pakai kalender lama, bukan ponsel di tangan / malam ini kutukar semua bar sinyal asal dengar dia bilang: pulang."
+  },
+  {
+   "en": "Pak. That's not about anybody in the ring. Rules are rules.",
+   "ref": "cuts_village.CUTS.group_storm_terminal.script.47.3",
+   "who": "ndruru",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Pak. Itu bukan tentang orang di lingkaran ini. Aturan tetap aturan."
+  },
+  {
+   "en": "She's in it now. We all heard her. ...Olayo.",
+   "ref": "cuts_village.CUTS.group_storm_terminal.script.49.3",
+   "who": "mawar",
+   "mood": "happy",
+   "max": null,
+   "tr": "Sekarang dia sudah di dalamnya. Kita semua dengar suaranya. ...Olayo."
+  },
+  {
+   "en": "Listen. The rain's turned polite. Somebody sang it down. Pak Budi, you'll ride free next storm. You paid tonight.",
+   "ref": "cuts_village.CUTS.group_storm_terminal.script.57.3",
+   "who": "halawa",
+   "mood": "proud",
+   "max": null,
+   "tr": "Dengar. Hujannya sudah jadi sopan. Ada yang menyanyikannya sampai reda. Pak Budi, badai berikutnya Bapak naik gratis. Malam ini Bapak sudah bayar."
+  },
+  {
+   "en": "Two coconuts, one gate",
+   "ref": "cuts_village.CUTS.group_sowuli_seedlings.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dua kelapa, satu pagar"
+  },
+  {
+   "en": "Pendeta. That is a coconut.",
+   "ref": "cuts_village.CUTS.group_sowuli_seedlings.script.14.3",
+   "who": "zalukhu",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Pendeta. Itu kelapa."
+  },
+  {
+   "en": "Pak Imam. So is that. Three things. One: I had this idea at dawn. Two: alone. Three...",
+   "ref": "cuts_village.CUTS.group_sowuli_seedlings.script.15.3",
+   "who": "lase",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Pak Imam. Itu juga. Tiga hal. Satu: ide ini datang waktu subuh. Dua: sendirian. Tiga..."
+  },
+  {
+   "en": "Three: Bu Rahmah told Ina Debora at the market on Monday, and the idea walked to your house by itself.",
+   "ref": "cuts_village.CUTS.group_sowuli_seedlings.script.16.3",
+   "who": "zalukhu",
+   "mood": "happy",
+   "max": null,
+   "tr": "Tiga: Bu Rahmah cerita ke Ina Debora di pasar hari Senin, dan idenya berjalan sendiri ke rumah saya."
+  },
+  {
+   "en": "...It did come very easily. Like every Sowuli. We have one idea between us, Pak Imam, and we keep passing it back and forth.",
+   "ref": "cuts_village.CUTS.group_sowuli_seedlings.script.17.3",
+   "who": "lase",
+   "mood": "laugh",
+   "max": null,
+   "tr": "...Memang datangnya mudah sekali. Seperti setiap Sowuli. Kita cuma punya satu ide berdua, Pak Imam, dan kita oper bolak-balik."
+  },
+  {
+   "en": "Two coconuts for my gate? You didn't have to. Either of you.",
+   "ref": "cuts_village.CUTS.group_sowuli_seedlings.script.22.3",
+   "who": "me",
+   "mood": "happy",
+   "max": null,
+   "tr": "Dua kelapa untuk gerbang saya? Tidak perlu repot. Bapak berdua."
+  },
+  {
+   "en": "Your first wet season on his land. He planted for half this coast. Somebody should plant for his grandchild.",
+   "ref": "cuts_village.CUTS.group_sowuli_seedlings.script.23.3",
+   "who": "zalukhu",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Musim hujan pertamamu di tanahnya. Dia menanam untuk separuh pesisir ini. Sudah sepatutnya ada yang menanam untuk cucunya."
+  },
+  {
+   "en": "Of course, if Pak Imam's is enough, mine can go to the church. The choir eats a great deal of coconut.",
+   "ref": "cuts_village.CUTS.group_sowuli_seedlings.script.25.3",
+   "who": "lase",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Tentu saja, kalau punya Pak Imam sudah cukup, punya saya bisa ke gereja. Paduan suara makan kelapa banyak sekali."
+  },
+  {
+   "en": "No, no. Yours is taller. Mine can go back to Talewu. The harbour has wind enough for one more.",
+   "ref": "cuts_village.CUTS.group_sowuli_seedlings.script.27.3",
+   "who": "zalukhu",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Tidak, tidak. Punya Bapak lebih tinggi. Punya saya bisa kembali ke Talewu. Pelabuhan masih punya cukup angin untuk satu lagi."
+  },
+  {
+   "en": "Stop. Both of you. One left of the gate, one right. Then nobody's coconut is first, and this one walks between two neighbours every morning.",
+   "ref": "cuts_village.CUTS.group_sowuli_seedlings.script.33.3",
+   "who": "sari",
+   "mood": "determined",
+   "max": null,
+   "tr": "Stop. Kalian berdua. Satu di kiri pagar, satu di kanan. Jadi tidak ada kelapa siapa yang duluan, dan yang ini lewat di antara dua tetangga tiap pagi."
+  },
+  {
+   "en": "In thirty years people will walk between them and never know there was an argument.",
+   "ref": "cuts_village.CUTS.group_sowuli_seedlings.script.53.3",
+   "who": "sari",
+   "mood": "happy",
+   "max": null,
+   "tr": "Tiga puluh tahun lagi orang akan lewat di antara keduanya tanpa tahu pernah ada pertengkaran."
+  },
+  {
+   "en": "There was no argument. Pak Imam simply hasn't learned to lose gracefully.",
+   "ref": "cuts_village.CUTS.group_sowuli_seedlings.script.56.3",
+   "who": "lase",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Tidak ada pertengkaran. Pak Imam saja yang belum belajar kalah dengan anggun."
+  },
+  {
+   "en": "Mine will fruit first. That isn't a prayer, Pendeta. It's a fact about soil.",
+   "ref": "cuts_village.CUTS.group_sowuli_seedlings.script.57.3",
+   "who": "zalukhu",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Punya saya berbuah duluan. Itu bukan doa, Pendeta. Itu fakta tentang tanah."
+  },
+  {
+   "en": "Look! Mine's higher than the church! This week my career is kite.",
+   "ref": "cuts_village.CUTS.fest_kites.script.12.3",
+   "who": "rozi",
+   "mood": "starstruck",
+   "max": null,
+   "tr": "Lihat! Punyaku lebih tinggi dari gereja! Minggu ini cita-citaku jadi layangan."
+  },
+  {
+   "en": "In Tanjung Faya the kites would be over the sea by now. Up here they wait politely for the stones.",
+   "ref": "cuts_village.CUTS.fest_kites.script.13.3",
+   "who": "ernita",
+   "mood": "happy",
+   "max": null,
+   "tr": "Di Tanjung Faya layangannya pasti sudah di atas laut. Di sini mereka menunggu batu-batu dengan sopan."
+  },
+  {
+   "en": "Quiet now. Three carried this morning. One more. Nando, son of my son.",
+   "ref": "cuts_village.CUTS.fest_kites.script.14.3",
+   "who": "faogoli",
+   "mood": "determined",
+   "max": null,
+   "tr": "Tenang sekarang. Tiga sudah memikul pagi ini. Satu lagi. Nando, anak dari anakku."
+  },
+  {
+   "en": "He says: 'I'll learn every knot in the cord, so the stories are never only in one old head.'",
+   "ref": "cuts_village.CUTS.fest_kites.script.18.3",
+   "who": "faogoli",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Dia berkata: 'Aku akan mempelajari setiap simpul di tali itu, supaya cerita-cerita tidak hanya ada di satu kepala tua.'"
+  },
+  {
+   "en": "Somebody has to say it. Somebody has to!",
+   "ref": "cuts_village.CUTS.fest_kites.script.27.3",
+   "who": "lina",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Harus ada yang mengucapkannya. Harus ada!"
+  },
+  {
+   "en": "...I will.",
+   "ref": "cuts_village.CUTS.fest_kites.script.29.3",
+   "who": "me",
+   "mood": "determined",
+   "max": null,
+   "tr": "...Biar saya."
+  },
+  {
+   "en": "His friend went to Batam at Lebaran. I was afraid the question would hang there all afternoon, like a kite with no wind.",
+   "ref": "cuts_village.CUTS.fest_kites.script.33.3",
+   "who": "faogoli",
+   "mood": "sad",
+   "max": null,
+   "tr": "Temannya pergi ke Batam waktu Lebaran. Aku takut pertanyaan itu menggantung sepanjang sore, seperti layangan tanpa angin."
+  },
+  {
+   "en": "Now there are two of you to remember it. That is how a promise lasts here. Never in one head.",
+   "ref": "cuts_village.CUTS.fest_kites.script.34.3",
+   "who": "faogoli",
+   "mood": "happy",
+   "max": null,
+   "tr": "Sekarang ada dua orang yang mengingatnya. Begitulah janji bertahan di sini. Tidak pernah di satu kepala."
+  },
+  {
+   "en": "In the south he'd be in the sea by now. Up here you all just stand around being moved. ...I'm moved. Tell nobody.",
+   "ref": "cuts_village.CUTS.fest_kites.script.36.3",
+   "who": "ernita",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Di selatan dia pasti sudah di laut sekarang. Di sini kalian cuma berdiri-diri sambil terharu. ...Saya terharu. Jangan bilang siapa-siapa."
+  },
+  {
+   "en": "Kites up! Feast! Last one to the cooks carries the plates!",
+   "ref": "cuts_village.CUTS.fest_kites.script.38.3",
+   "who": "rozi",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Layangan naik! Pesta! Yang terakhir sampai ke juru masak bawa piring!"
+  },
+  {
+   "en": "Kite Day",
+   "ref": "cuts_village.CUTS.fest_kites.script.1.2",
+   "who": "title",
+   "mood": null,
+   "max": null,
+   "tr": "Hari Layangan"
+  },
+  {
+   "en": "Morning quiet, afternoon mud",
+   "ref": "cuts_village.CUTS.fest_planting.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pagi hening, sore berlumpur"
+  },
+  {
+   "en": "One tree, one story, no speeches. My uncle. He sold you the west field. Counted your fifteen hundred twice, then gave you a fish for the walk home.",
+   "ref": "cuts_village.CUTS.fest_planting.script.13.3",
+   "who": "dodo",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Satu pohon, satu cerita, tanpa pidato. Pamanku. Dia yang menjual ladang barat padamu. Menghitung seribu lima ratusmu dua kali, lalu memberimu ikan untuk dibawa pulang."
+  },
+  {
+   "en": "He taught me to gut a fish with my eyes shut. Mama said never with your eyes shut. He said that's how you learn where your fingers are.",
+   "ref": "cuts_village.CUTS.fest_planting.script.14.3",
+   "who": "dodo_kid",
+   "mood": "sad",
+   "max": null,
+   "tr": "Dia mengajariku membersihkan ikan dengan mata tertutup. Kata Mama jangan pernah dengan mata tertutup. Kata dia, begitulah caranya tahu di mana jari-jarimu."
+  },
+  {
+   "en": "He sat on the jetty every evening and told the boats they were late. They were. Every one.",
+   "ref": "cuts_village.CUTS.fest_planting.script.15.3",
+   "who": "darto",
+   "mood": "happy",
+   "max": null,
+   "tr": "Tiap sore dia duduk di dermaga dan bilang ke perahu-perahu kalau mereka terlambat. Memang terlambat. Semuanya."
+  },
+  {
+   "en": "He bought my red rice every harvest. Never on time. Paid double, late, every year, so it would look like a mistake.",
+   "ref": "cuts_village.CUTS.fest_planting.script.16.3",
+   "who": "sari",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Tiap panen dia beli beras merahku. Tidak pernah tepat waktu. Bayar dua kali lipat, terlambat, tiap tahun, supaya kelihatan seperti salah hitung."
+  },
+  {
+   "en": "I met him once, the day I bought the field. Now my hens live on it, and I eat their eggs every morning. That's my story.",
+   "ref": "cuts_village.CUTS.fest_planting.script.18.3",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Saya bertemu beliau sekali, hari saya membeli ladang itu. Sekarang ayam saya tinggal di sana, dan saya makan telurnya tiap pagi. Itu cerita saya."
+  },
+  {
+   "en": "That's a good one. Short. He liked short.",
+   "ref": "cuts_village.CUTS.fest_planting.script.19.3",
+   "who": "dodo",
+   "mood": "happy",
+   "max": null,
+   "tr": "Itu cerita yang bagus. Pendek. Dia suka yang pendek."
+  },
+  {
+   "en": "Alioke! Fanuwö plants Molaö, Molaö plants Talewu, and the Mendrofa farm plants wherever Ina Mawar points! Point, point!",
+   "ref": "cuts_village.CUTS.fest_planting.script.44.3",
+   "who": "mawar",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Alioke! Fanuwö menanam di Molaö, Molaö menanam di Talewu, dan kebun Mendrofa menanam di mana saja Ina Mawar menunjuk! Tunjuk, tunjuk!"
+  },
+  {
+   "en": "Four hundred and twelve seedlings. Four hundred and thirteen? Who brought one extra? Somebody's rounding!",
+   "ref": "cuts_village.CUTS.fest_planting.script.45.3",
+   "who": "hendra",
+   "mood": "determined",
+   "max": null,
+   "tr": "Empat ratus dua belas bibit. Empat ratus tiga belas? Siapa yang bawa satu lebih? Ada yang membulatkan!"
+  },
+  {
+   "en": "Steady, steady, Koh. It's the same seedling. Ama Dodo's boy keeps replanting it.",
+   "ref": "cuts_village.CUTS.fest_planting.script.46.3",
+   "who": "darto",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Pelan, pelan, Koh. Itu bibit yang sama. Anaknya Ama Dodo menanamnya ulang terus."
+  },
+  {
+   "en": "Crooked! Every row crooked! It's Hari Sowuli, nobody plants straight in the afternoon.",
+   "ref": "cuts_village.CUTS.fest_planting.script.50.3",
+   "who": "sari",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Bengkok! Semua baris bengkok! Ini Hari Sowuli, tidak ada yang menanam lurus di sore hari."
+  },
+  {
+   "en": "The morning for the ones gone. The afternoon for the ones still here. Both of them need feeding.",
+   "ref": "cuts_village.CUTS.fest_planting.script.52.3",
+   "who": "dodo",
+   "mood": "proud",
+   "max": null,
+   "tr": "Pagi untuk yang sudah pergi. Sore untuk yang masih di sini. Dua-duanya perlu diberi makan."
+  },
+  {
+   "en": "Planting Day",
+   "ref": "cuts_village.CUTS.fest_planting.script.1.2",
+   "who": "title",
+   "mood": null,
+   "max": null,
+   "tr": "Hari Menanam"
+  },
+  {
+   "en": "A name painted small",
+   "ref": "cuts_village.CUTS.fest_fair.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nama yang dilukis kecil"
+  },
+  {
+   "en": "Pekan Talewu! Every boat washed, every boat painted, and every captain pretending he did it alone.",
+   "ref": "cuts_village.CUTS.fest_fair.script.11.3",
+   "who": "zalukhu",
+   "mood": "happy",
+   "max": null,
+   "tr": "Pekan Talewu! Semua perahu dicuci, semua perahu dicat, dan semua kapten pura-pura mengerjakannya sendirian."
+  },
+  {
+   "en": "What's Ama Dodo painting on the bow? It's so small.",
+   "ref": "cuts_village.CUTS.fest_fair.script.12.3",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Ama Dodo melukis apa di haluan? Kecil sekali."
+  },
+  {
+   "en": "His father's name. Whoever taught you the sea goes on your bow, small, low down, where only the water reads it.",
+   "ref": "cuts_village.CUTS.fest_fair.script.13.3",
+   "who": "zalukhu",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Nama ayahnya. Siapa pun yang mengajarimu laut, namanya ditulis di haluanmu, kecil, di bawah, di tempat hanya air yang membacanya."
+  },
+  {
+   "en": "Dodo. You're walking a hole in my jetty.",
+   "ref": "cuts_village.CUTS.fest_fair.script.22.3",
+   "who": "dodo",
+   "mood": "determined",
+   "max": null,
+   "tr": "Dodo. Dermagaku bisa bolong kamu mondar-mandiri terus."
+  },
+  {
+   "en": "Let me paint one letter, Papa. One. I won't even breathe.",
+   "ref": "cuts_village.CUTS.fest_fair.script.23.3",
+   "who": "dodo_kid",
+   "mood": "sad",
+   "max": null,
+   "tr": "Biar aku cat satu huruf, Papa. Satu. Aku tidak akan bernapas."
+  },
+  {
+   "en": "A name is painted by the one who learned from him. You learned from me. Not from my father.",
+   "ref": "cuts_village.CUTS.fest_fair.script.24.3",
+   "who": "dodo",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Nama dilukis oleh orang yang belajar darinya. Kamu belajar dariku. Bukan dari ayahku."
+  },
+  {
+   "en": "You can hold the paint. Steady hands. That's the first lesson anyway.",
+   "ref": "cuts_village.CUTS.fest_fair.script.28.3",
+   "who": "dodo",
+   "mood": "happy",
+   "max": null,
+   "tr": "Kamu boleh pegang catnya. Tangan yang mantap. Itu memang pelajaran pertama."
+  },
+  {
+   "en": "Noon! This year's Odulö givers: first catches, carried uncleaned up the hill to the oldest doors. Advice was given. Advice was ignored, I'm told.",
+   "ref": "cuts_village.CUTS.fest_fair.script.31.3",
+   "who": "zalukhu",
+   "mood": "proud",
+   "max": null,
+   "tr": "Tengah hari! Pemberi Odulö tahun ini: tangkapan pertama, dibawa tanpa dibersihkan naik bukit ke pintu-pintu tertua. Nasihat diberikan. Nasihat diabaikan, katanya."
+  },
+  {
+   "en": "Papa. When I have my own boat. Whose name goes on it?",
+   "ref": "cuts_village.CUTS.fest_fair.script.34.3",
+   "who": "dodo_kid",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Papa. Kalau aku sudah punya perahu sendiri. Nama siapa yang ditulis?"
+  },
+  {
+   "en": "Whoever teaches you. Pak Imam, maybe. He ties better knots than me.",
+   "ref": "cuts_village.CUTS.fest_fair.script.36.3",
+   "who": "dodo",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Siapa pun yang mengajarimu. Pak Imam, mungkin. Simpulnya lebih bagus dari simpulku."
+  },
+  {
+   "en": "Yours, Papa. Small. Right there, where only the water reads it.",
+   "ref": "cuts_village.CUTS.fest_fair.script.37.3",
+   "who": "dodo_kid",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Nama Papa. Kecil. Di situ, di tempat hanya air yang membacanya."
+  },
+  {
+   "en": "Small. Good. Big names sink boats.",
+   "ref": "cuts_village.CUTS.fest_fair.script.40.3",
+   "who": "dodo",
+   "mood": "happy",
+   "max": null,
+   "tr": "Kecil. Bagus. Nama besar menenggelamkan perahu."
+  },
+  {
+   "en": "And small ones float.",
+   "ref": "cuts_village.CUTS.fest_fair.script.43.3",
+   "who": "me",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Dan yang kecil mengapung."
+  },
+  {
+   "en": "The Harbour Fair",
+   "ref": "cuts_village.CUTS.fest_fair.script.1.2",
+   "who": "title",
+   "mood": null,
+   "max": null,
+   "tr": "Pesta Pelabuhan"
+  },
+  {
+   "en": "The fourth lamp",
+   "ref": "cuts_village.CUTS.fest_lantern.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lampu keempat"
+  },
+  {
+   "en": "You count, farmer! One lamp for each one away. Go on. Count.",
+   "ref": "cuts_village.CUTS.fest_lantern.script.14.3",
+   "who": "lina",
+   "mood": "happy",
+   "max": null,
+   "tr": "Kamu yang hitung, petani! Satu lampu untuk setiap orang yang jauh. Ayo. Hitung."
+  },
+  {
+   "en": "One, two, three. And Ina's holding a fourth.",
+   "ref": "cuts_village.CUTS.fest_lantern.script.15.3",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Satu, dua, tiga. Dan Ina memegang yang keempat."
+  },
+  {
+   "en": "Papa's. Mama's. And the night-shift one. Every year the same three. This week I'm going to be a lamp.",
+   "ref": "cuts_village.CUTS.fest_lantern.script.16.3",
+   "who": "rozi",
+   "mood": "proud",
+   "max": null,
+   "tr": "Punya Papa. Punya Mama. Dan yang kerja shift malam. Tiap tahun tiga yang sama. Minggu ini aku mau jadi lampu."
+  },
+  {
+   "en": "Nenek, who's the fourth one for? We only ever have three.",
+   "ref": "cuts_village.CUTS.fest_lantern.script.26.3",
+   "who": "lina",
+   "mood": "confused",
+   "max": null,
+   "tr": "Nenek, yang keempat untuk siapa? Kita selalu cuma tiga."
+  },
+  {
+   "en": "Ina's little brother. Sabah, nineteen seventy-nine. He took the pouch she made him, and a promise to write.",
+   "ref": "cuts_village.CUTS.fest_lantern.script.29.3",
+   "who": "yasokhi",
+   "mood": "sad",
+   "max": null,
+   "tr": "Adik laki-laki Ina. Sabah, tahun tujuh puluh sembilan. Dia membawa kantong buatan Ina, dan janji untuk menulis surat."
+  },
+  {
+   "en": "The company sent his bag home four years later. The Kawöla was in it. Still tied. He never planted it anywhere.",
+   "ref": "cuts_village.CUTS.fest_lantern.script.30.3",
+   "who": "ina_yasokhi",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Perusahaannya mengirim tasnya pulang empat tahun kemudian. Kawöla-nya ada di dalam. Masih terikat. Dia tidak pernah menanamnya di mana pun."
+  },
+  {
+   "en": "Then... he isn't coming. So why light it?",
+   "ref": "cuts_village.CUTS.fest_lantern.script.32.3",
+   "who": "rozi",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Jadi... dia tidak akan datang. Lalu kenapa dinyalakan?"
+  },
+  {
+   "en": "We don't light it so he'll come, Rozi. We light it so that if he calls, somebody answers.",
+   "ref": "cuts_village.CUTS.fest_lantern.script.33.3",
+   "who": "ina_yasokhi",
+   "mood": "happy",
+   "max": null,
+   "tr": "Kita tidak menyalakannya supaya dia datang, Rozi. Kita menyalakannya supaya kalau dia memanggil, ada yang menjawab."
+  },
+  {
+   "en": "Olayo. ...Here.",
+   "ref": "cuts_village.CUTS.fest_lantern.script.36.3",
+   "who": "ina_yasokhi",
+   "mood": "happy",
+   "max": null,
+   "tr": "Olayo. ...Di sini."
+  },
+  {
+   "en": "OLAYO! HERE! ...Did he hear?",
+   "ref": "cuts_village.CUTS.fest_lantern.script.42.3",
+   "who": "lina",
+   "mood": "happy",
+   "max": null,
+   "tr": "OLAYO! DI SINI! ...Dia dengar?"
+  },
+  {
+   "en": "In my day your Nenek's voice carried to Fanuwö. Sabah is only a little further.",
+   "ref": "cuts_village.CUTS.fest_lantern.script.43.3",
+   "who": "yasokhi",
+   "mood": "proud",
+   "max": null,
+   "tr": "Di zamanku suara Nenek kalian terdengar sampai Fanuwö. Sabah cuma sedikit lebih jauh."
+  },
+  {
+   "en": "Lamp Night",
+   "ref": "cuts_village.CUTS.fest_lantern.script.1.2",
+   "who": "title",
+   "mood": null,
+   "max": null,
+   "tr": "Malam Lampu"
+  },
+  {
+   "en": "After lunch",
+   "ref": "cuts_village.CUTS.after_faogoli_stone.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sesudah makan siang"
+  },
+  {
+   "en": "Sungai Maö. Every stone in the Löwatö came out of this water. Yours is here somewhere. Pick one up.",
+   "ref": "cuts_village.CUTS.after_faogoli_stone.script.8.3",
+   "who": "faogoli",
+   "mood": "happy",
+   "max": null,
+   "tr": "Sungai Maö. Setiap batu di Löwatö berasal dari air ini. Batumu ada di sini, entah di mana. Ambil satu."
+  },
+  {
+   "en": "Big promise, big stone, big back pain. That was your grandfather's mistake. Put it down.",
+   "ref": "cuts_village.CUTS.after_faogoli_stone.script.16.3",
+   "who": "faogoli",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Janji besar, batu besar, sakit punggung besar. Itu kesalahan kakekmu. Letakkan."
+  },
+  {
+   "en": "Too light. A stone you could throw. Then it's a promise you could throw, too.",
+   "ref": "cuts_village.CUTS.after_faogoli_stone.script.25.3",
+   "who": "faogoli",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Terlalu ringan. Batu yang bisa kau lempar. Berarti janji yang bisa kau lempar juga."
+  },
+  {
+   "en": "This one fits my hands. Like it was waiting.",
+   "ref": "cuts_village.CUTS.after_faogoli_stone.script.34.3",
+   "who": "me",
+   "mood": "happy",
+   "max": null,
+   "tr": "Yang ini pas di tangan saya. Seperti sudah menunggu."
+  },
+  {
+   "en": "Mm. Maybe. And what will you say at the foot of the stack?",
+   "ref": "cuts_village.CUTS.after_faogoli_stone.script.36.3",
+   "who": "faogoli",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Mm. Mungkin. Dan apa yang akan kau ucapkan di kaki tumpukan?"
+  },
+  {
+   "en": "...I don't know yet.",
+   "ref": "cuts_village.CUTS.after_faogoli_stone.script.38.3",
+   "who": "me",
+   "mood": "nervous",
+   "max": null,
+   "tr": "...Saya belum tahu."
+  },
+  {
+   "en": "Then put it back. Don't choose the stone before the promise. The stone will wait. Stones are very good at it.",
+   "ref": "cuts_village.CUTS.after_faogoli_stone.script.39.3",
+   "who": "faogoli",
+   "mood": "happy",
+   "max": null,
+   "tr": "Kalau begitu kembalikan. Jangan pilih batunya sebelum janjinya. Batu akan menunggu. Batu sangat pandai menunggu."
+  },
+  {
+   "en": "After lunch, then?",
+   "ref": "cuts_village.CUTS.after_faogoli_stone.script.45.3",
+   "who": "me",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Sesudah makan siang, mungkin?"
+  },
+  {
+   "en": "Ha! Now you sound like Aminah. ...Yes. After lunch. She was right about most things.",
+   "ref": "cuts_village.CUTS.after_faogoli_stone.script.46.3",
+   "who": "faogoli",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Ha! Sekarang kau terdengar seperti Aminah. ...Ya. Sesudah makan siang. Dia benar tentang hampir segala hal."
+  },
+  {
+   "en": "One lamp is enough",
+   "ref": "cuts_village.CUTS.after_yuni_free.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Satu lampu sudah cukup"
+  },
+  {
+   "en": "Don't say anything. I'm testing.",
+   "ref": "cuts_village.CUTS.after_yuni_free.script.9.3",
+   "who": "yuni",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Jangan bilang apa-apa. Aku lagi menguji."
+  },
+  {
+   "en": "Testing what? It's late.",
+   "ref": "cuts_village.CUTS.after_yuni_free.script.10.3",
+   "who": "me",
+   "mood": "confused",
+   "max": null,
+   "tr": "Menguji apa? Sudah malam."
+  },
+  {
+   "en": "Weight. Ferry says pack light for Batam. Two shirts, the good pliers, Mama's sambal. Very light.",
+   "ref": "cuts_village.CUTS.after_yuni_free.script.11.3",
+   "who": "yuni",
+   "mood": "happy",
+   "max": null,
+   "tr": "Berat. Kata orang ferry, bawa barang ringan ke Batam. Dua kaus, tang yang bagus, sambal Mama. Ringan sekali."
+  },
+  {
+   "en": "Bapak packed at night too. 2008. Mama heard the zip from her bed. She still puts his lamp out. I put it on a timer so she sleeps.",
+   "ref": "cuts_village.CUTS.after_yuni_free.script.20.3",
+   "who": "yuni",
+   "mood": "sad",
+   "max": null,
+   "tr": "Bapak juga berkemas malam-malam. 2008. Mama dengar bunyi ritsleting dari tempat tidurnya. Sampai sekarang Mama masih memasang lampunya. Kupasang timer supaya Mama bisa tidur."
+  },
+  {
+   "en": "If I go, she'll put out two. Two timers. Two bulbs to change, and nobody here who knows how.",
+   "ref": "cuts_village.CUTS.after_yuni_free.script.29.3",
+   "who": "yuni",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Kalau aku pergi, Mama pasang dua. Dua timer. Dua bohlam yang harus diganti, dan tidak ada orang di sini yang tahu caranya."
+  },
+  {
+   "en": "Okay, so. It isn't the bag that's too heavy.",
+   "ref": "cuts_village.CUTS.after_yuni_free.script.34.3",
+   "who": "yuni",
+   "mood": "happy",
+   "max": null,
+   "tr": "Oke, jadi. Bukan tasnya yang terlalu berat."
+  },
+  {
+   "en": "I told you to go where you feel useful.",
+   "ref": "cuts_village.CUTS.after_yuni_free.script.36.3",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Kan aku sudah bilang, pergilah ke tempat kamu merasa berguna."
+  },
+  {
+   "en": "You did. I checked. Batam has bigger switchboards. Molaö has one lamp on a timer, and I'm the only one who knows its schedule.",
+   "ref": "cuts_village.CUTS.after_yuni_free.script.37.3",
+   "who": "yuni",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Iya. Sudah kucek. Batam punya panel listrik yang lebih besar. Molaö punya satu lampu pakai timer, dan cuma aku yang tahu jadwalnya."
+  },
+  {
+   "en": "There. Right on schedule. She's asleep.",
+   "ref": "cuts_village.CUTS.after_yuni_free.script.42.3",
+   "who": "yuni",
+   "mood": "proud",
+   "max": null,
+   "tr": "Nah. Tepat sesuai jadwal. Mama sudah tidur."
+  },
+  {
+   "en": "Two scoops",
+   "ref": "cuts_village.CUTS.after_zebua_learn.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dua sendok"
+  },
+  {
+   "en": "Our late student! Sit at the back. Pak Zebua brought his own book from home tonight.",
+   "ref": "cuts_village.CUTS.after_zebua_learn.script.9.3",
+   "who": "ernita",
+   "mood": "happy",
+   "max": null,
+   "tr": "Murid kita yang terlambat! Duduk di belakang. Malam ini Pak Zebua membawa bukunya sendiri dari rumah."
+  },
+  {
+   "en": "That's a feed sack.",
+   "ref": "cuts_village.CUTS.after_zebua_learn.script.10.3",
+   "who": "me",
+   "mood": "confused",
+   "max": null,
+   "tr": "Itu karung pakan."
+  },
+  {
+   "en": "Best book in the building. Real words, real stakes. Misread it and a pig gets the wrong dinner.",
+   "ref": "cuts_village.CUTS.after_zebua_learn.script.11.3",
+   "who": "ernita",
+   "mood": "proud",
+   "max": null,
+   "tr": "Buku terbaik di gedung ini! Kata-kata nyata, taruhannya nyata. Salah baca, babi dapat makan malam yang salah."
+  },
+  {
+   "en": "Hm. Pa... pakan. Ternak. Dua... dua sen... sendok. Per... ekor.",
+   "ref": "cuts_village.CUTS.after_zebua_learn.script.12.3",
+   "who": "zebua",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Hm. Pa... pakan. Ternak. Dua... dua sen... sendok. Per... ekor."
+  },
+  {
+   "en": "Two scoops per head. Every word. Who can tell me who just read a whole sentence? Nobody? Pak Zebua did.",
+   "ref": "cuts_village.CUTS.after_zebua_learn.script.14.3",
+   "who": "ernita",
+   "mood": "happy",
+   "max": null,
+   "tr": "Dua sendok per ekor. Semua katanya! Siapa yang bisa bilang siapa yang barusan membaca satu kalimat utuh? Tidak ada? Pak Zebua!"
+  },
+  {
+   "en": "Hm. Writing on the back. Marker. Big letters, crooked. Ita told me to keep this sack. Years ago. I never knew why.",
+   "ref": "cuts_village.CUTS.after_zebua_learn.script.19.3",
+   "who": "zebua",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Hm. Ada tulisan di baliknya. Spidol. Huruf besar, bengkok. Ita menyuruh saya menyimpan karung ini. Bertahun-tahun lalu. Saya tidak pernah tahu kenapa."
+  },
+  {
+   "en": "Then read it, Pak. Slowly. It's yours.",
+   "ref": "cuts_village.CUTS.after_zebua_learn.script.20.3",
+   "who": "ernita",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Kalau begitu baca, Pak. Pelan-pelan. Itu milik Bapak."
+  },
+  {
+   "en": "U... untuk Bapak. Dua sendok. Jangan lupa. Ita.",
+   "ref": "cuts_village.CUTS.after_zebua_learn.script.23.3",
+   "who": "zebua",
+   "mood": "sad",
+   "max": null,
+   "tr": "U... untuk Bapak. Dua sendok. Jangan lupa. Ita."
+  },
+  {
+   "en": "Hm. 'For Bapak.' She was eight. She wrote it big, for me. She knew. All these years, and she never once said she knew.",
+   "ref": "cuts_village.CUTS.after_zebua_learn.script.25.3",
+   "who": "zebua",
+   "mood": "crying",
+   "max": null,
+   "tr": "Hm. 'Untuk Bapak.' Umurnya delapan. Dia tulis besar-besar, untuk saya. Dia tahu. Selama ini, dan dia tidak sekali pun bilang dia tahu."
+  },
+  {
+   "en": "She was in my very first class. 'Bapak' was the first word she asked me to spell. Now you know why.",
+   "ref": "cuts_village.CUTS.after_zebua_learn.script.26.3",
+   "who": "ernita",
+   "mood": "happy",
+   "max": null,
+   "tr": "Dia murid di kelas pertama saya. 'Bapak' kata pertama yang dia minta saya ejakan. Sekarang Bapak tahu kenapa."
+  },
+  {
+   "en": "You should tell her you read it.",
+   "ref": "cuts_village.CUTS.after_zebua_learn.script.27.3",
+   "who": "me",
+   "mood": "happy",
+   "max": null,
+   "tr": "Bapak harus bilang ke dia kalau Bapak sudah membacanya."
+  },
+  {
+   "en": "Hm. No. I'll read it to her. Tonight, out loud, slowly. She'll pretend she's asleep. Ita always pretends.",
+   "ref": "cuts_village.CUTS.after_zebua_learn.script.28.3",
+   "who": "zebua",
+   "mood": "happy",
+   "max": null,
+   "tr": "Hm. Tidak. Saya akan membacakannya untuk dia. Malam ini, keras-keras, pelan-pelan. Dia akan pura-pura tidur. Ita selalu pura-pura."
+  },
+  {
+   "en": "Good paper",
+   "ref": "cuts_village.CUTS.after_hendra_refuses.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kertas bagus"
+  },
+  {
+   "en": "Two blocks of tofu, Koh. Wrapped properly. Last week's newspaper dissolved before the bridge.",
+   "ref": "cuts_village.CUTS.after_hendra_refuses.script.5.3",
+   "who": "sari",
+   "mood": "happy",
+   "max": null,
+   "tr": "Dua potong tahu, Koh. Dibungkus yang benar. Koran minggu lalu sudah hancur sebelum jembatan."
+  },
+  {
+   "en": "Properly! Today, premium paper. Thick. Glossy. Letterhead. Very strong in tofu water.",
+   "ref": "cuts_village.CUTS.after_hendra_refuses.script.6.3",
+   "who": "hendra",
+   "mood": "proud",
+   "max": null,
+   "tr": "Yang benar! Hari ini, kertas premium. Tebal. Mengilap. Berkop surat. Kuat sekali di air tahu."
+  },
+  {
+   "en": "'Santoso Coastal. Exclusive Supply Agreement.' Koh, isn't this the paper Pak Budi was so pleased about?",
+   "ref": "cuts_village.CUTS.after_hendra_refuses.script.14.3",
+   "who": "sari",
+   "mood": "thinking",
+   "max": null,
+   "tr": "'Santoso Coastal. Perjanjian Pasokan Eksklusif.' Koh, bukannya ini kertas yang dibanggakan Pak Budi?"
+  },
+  {
+   "en": "Was. Now it holds tofu. At last, a contract that does something useful for Molaö.",
+   "ref": "cuts_village.CUTS.after_hendra_refuses.script.15.3",
+   "who": "hendra",
+   "mood": "determined",
+   "max": null,
+   "tr": "Dulu. Sekarang buat bungkus tahu. Akhirnya, ada kontrak yang berguna untuk Molaö."
+  },
+  {
+   "en": "Koh! One bar of signal and a packet of biscuits, please. ...Is that my letterhead?",
+   "ref": "cuts_village.CUTS.after_hendra_refuses.script.20.3",
+   "who": "budi",
+   "mood": "happy",
+   "max": null,
+   "tr": "Koh! Satu bar sinyal dan sebungkus biskuit, tolong. ...Itu kop surat saya?"
+  },
+  {
+   "en": "...Recycled. Very modern. Your company cares about the environment, Pak. It says so in the margin.",
+   "ref": "cuts_village.CUTS.after_hendra_refuses.script.23.3",
+   "who": "hendra",
+   "mood": "nervous",
+   "max": null,
+   "tr": "...Daur ulang. Sangat modern. Perusahaan Bapak peduli lingkungan, Pak. Tertulis di pinggirnya."
+  },
+  {
+   "en": "That contract sat on my desk in Jakarta for two months. It's the first time it's ever held anything worth eating.",
+   "ref": "cuts_village.CUTS.after_hendra_refuses.script.25.3",
+   "who": "budi",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Kontrak itu dua bulan tergeletak di meja saya di Jakarta. Baru kali ini dia membungkus sesuatu yang layak dimakan."
+  },
+  {
+   "en": "Sensible man. Sometimes.",
+   "ref": "cuts_village.CUTS.after_hendra_refuses.script.26.3",
+   "who": "sari",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Orang yang masuk akal. Kadang-kadang."
+  },
+  {
+   "en": "Koh, I think you've finally found the right price for that contract.",
+   "ref": "cuts_village.CUTS.after_hendra_refuses.script.27.3",
+   "who": "me",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Koh, kayaknya akhirnya kamu menemukan harga yang pas untuk kontrak itu."
+  },
+  {
+   "en": "Two blocks of tofu. Exact. I never round. ...Pak Budi, your biscuits. In plain paper, out of respect.",
+   "ref": "cuts_village.CUTS.after_hendra_refuses.script.28.3",
+   "who": "hendra",
+   "mood": "proud",
+   "max": null,
+   "tr": "Dua potong tahu. Pas. Saya tidak pernah membulatkan. ...Pak Budi, biskuitnya. Pakai kertas polos, demi rasa hormat."
+  },
+  {
+   "en": "Return to sender",
+   "ref": "cuts_village.CUTS.after_ndruru_faozi.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kembalikan ke pengirim"
+  },
+  {
+   "en": "Ina Yasokhi. The, er, the item. For a customer. On the round. A customer going to Batam. Hypothetically.",
+   "ref": "cuts_village.CUTS.after_ndruru_faozi.script.8.3",
+   "who": "ndruru",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Ina Yasokhi. Anu, barangnya. Untuk pelanggan. Di rute antar. Pelanggan yang mau ke Batam. Misalnya saja."
+  },
+  {
+   "en": "A customer with your ears, Pak. A Kawöla needs soil from the family yard. Did your customer bring any?",
+   "ref": "cuts_village.CUTS.after_ndruru_faozi.script.9.3",
+   "who": "ina_yasokhi",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Pelanggan yang telinganya mirip telinga Bapak, Pak. Kawöla perlu tanah dari halaman keluarga. Pelanggan Bapak bawa?"
+  },
+  {
+   "en": "Here. Ga'a Rosmini's yard, Talewu. In an envelope. Addressed. Stamped. Strictly confidential.",
+   "ref": "cuts_village.CUTS.after_ndruru_faozi.script.12.3",
+   "who": "ndruru",
+   "mood": "proud",
+   "max": null,
+   "tr": "Ini. Halaman Ga'a Rosmini, Talewu. Dalam amplop. Beralamat. Berperangko. Sangat rahasia."
+  },
+  {
+   "en": "Stamped soil. Forty years I've made these, and that's a first. Give it here.",
+   "ref": "cuts_village.CUTS.after_ndruru_faozi.script.13.3",
+   "who": "ina_yasokhi",
+   "mood": "happy",
+   "max": null,
+   "tr": "Tanah berperangko. Empat puluh tahun aku membuat ini, baru kali ini. Sini."
+  },
+  {
+   "en": "The seed's from my jambu. Tell him: plant it when he's home. Not before. Not in Batam.",
+   "ref": "cuts_village.CUTS.after_ndruru_faozi.script.20.3",
+   "who": "ina_yasokhi",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Bijinya dari jambuku. Bilang padanya: tanam kalau dia sudah pulang. Jangan sebelumnya. Jangan di Batam."
+  },
+  {
+   "en": "You gave it to him through the bus window.",
+   "ref": "cuts_village.CUTS.after_ndruru_faozi.script.44.3",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Bapak memberikannya lewat jendela bus."
+  },
+  {
+   "en": "I delivered a small package. Routine post. It was nothing.",
+   "ref": "cuts_village.CUTS.after_ndruru_faozi.script.45.3",
+   "who": "ndruru",
+   "mood": "determined",
+   "max": null,
+   "tr": "Saya mengantar paket kecil. Pos rutin. Bukan apa-apa."
+  },
+  {
+   "en": "I wrote on the tag: 'Faozi, Batam. If undelivered, return to Talewu.' So it knows the way back.",
+   "ref": "cuts_village.CUTS.after_ndruru_faozi.script.47.3",
+   "who": "ndruru",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Saya tulis di labelnya: 'Faozi, Batam. Kalau tidak terantar, kembalikan ke Talewu.' Supaya dia tahu jalan pulang."
+  },
+  {
+   "en": "That's not nothing, Pak.",
+   "ref": "cuts_village.CUTS.after_ndruru_faozi.script.48.3",
+   "who": "me",
+   "mood": "happy",
+   "max": null,
+   "tr": "Itu bukan hal kecil, Pak."
+  },
+  {
+   "en": "No. ...Sara, dua, tölu. Strictly confidential: it weighed about a ton.",
+   "ref": "cuts_village.CUTS.after_ndruru_faozi.script.49.3",
+   "who": "ndruru",
+   "mood": "sad",
+   "max": null,
+   "tr": "Memang bukan. ...Sara, dua, tölu. Sangat rahasia: beratnya kira-kira satu ton."
+  },
+  {
+   "en": "Water first",
+   "ref": "cuts_village.CUTS.after_rina_belong.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Air dulu"
+  },
+  {
+   "en": "Third house past the well. Small shirts on the line again. ...Stay here? Where I can see you.",
+   "ref": "cuts_village.CUTS.after_rina_belong.script.4.3",
+   "who": "rina",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Rumah ketiga lewat sumur. Baju-baju kecil di jemuran lagi. ...Tetap di sini, ya? Di tempat aku bisa melihatmu."
+  },
+  {
+   "en": "I'm right here.",
+   "ref": "cuts_village.CUTS.after_rina_belong.script.11.3",
+   "who": "me",
+   "mood": "happy",
+   "max": null,
+   "tr": "Aku di sini."
+  },
+  {
+   "en": "dr. Rina? At my door? Is it my son? What did he eat?",
+   "ref": "cuts_village.CUTS.after_rina_belong.script.24.3",
+   "who": "dodo",
+   "mood": "shocked",
+   "max": null,
+   "tr": "dr. Rina? Di depan pintuku? Anakku kenapa? Dia makan apa?"
+  },
+  {
+   "en": "No! Nobody's sick. I... my father grew up in this house. I think. Nikolas.",
+   "ref": "cuts_village.CUTS.after_rina_belong.script.25.3",
+   "who": "rina",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Bukan! Tidak ada yang sakit. Saya... ayah saya besar di rumah ini. Sepertinya. Nikolas."
+  },
+  {
+   "en": "Ama Nikolas's boy. The one who went to Medan and whistled all the way to the bus. ...Wait there.",
+   "ref": "cuts_village.CUTS.after_rina_belong.script.27.3",
+   "who": "dodo",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Anaknya Ama Nikolas. Yang pergi ke Medan dan bersiul sepanjang jalan ke bus. ...Tunggu di situ."
+  },
+  {
+   "en": "We lived next door. When your grandparents passed, my father bought the house so the roof wouldn't fall in. My mother kept this on the good-plates shelf.",
+   "ref": "cuts_village.CUTS.after_rina_belong.script.45.3",
+   "who": "dodo",
+   "mood": "happy",
+   "max": null,
+   "tr": "Kami tinggal di sebelah. Waktu kakek-nenekmu meninggal, ayahku membeli rumah ini supaya atapnya tidak runtuh. Ibuku menyimpan ini di rak piring bagus."
+  },
+  {
+   "en": "'Nikolas and Mariani. Medan, 1995. Please come.' ...He invited the whole street.",
+   "ref": "cuts_village.CUTS.after_rina_belong.script.46.3",
+   "who": "rina",
+   "mood": "crying",
+   "max": null,
+   "tr": "'Nikolas dan Mariani. Medan, 1995. Mohon datang.' ...Dia mengundang satu jalan."
+  },
+  {
+   "en": "Nobody here could afford Medan. Everybody kept theirs anyway. Talewu keeps things.",
+   "ref": "cuts_village.CUTS.after_rina_belong.script.47.3",
+   "who": "dodo",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Tidak ada orang sini yang sanggup ke Medan. Semua tetap menyimpan undangannya. Talewu menyimpan banyak hal."
+  },
+  {
+   "en": "I'm the doctor. I'm supposed to be the one who knows everybody's family.",
+   "ref": "cuts_village.CUTS.after_rina_belong.script.48.3",
+   "who": "rina",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Saya dokternya. Harusnya saya yang tahu keluarga semua orang."
+  },
+  {
+   "en": "Now you do. Come in. Drink the water first. You've come a long road.",
+   "ref": "cuts_village.CUTS.after_rina_belong.script.49.3",
+   "who": "dodo",
+   "mood": "happy",
+   "max": null,
+   "tr": "Sekarang kamu tahu. Masuk. Minum airnya dulu. Jalanmu sudah jauh."
+  },
+  {
+   "en": "Saohagölö, Ama. ...ö. Ö. I'm practising.",
+   "ref": "cuts_village.CUTS.after_rina_belong.script.52.3",
+   "who": "rina",
+   "mood": "happy",
+   "max": null,
+   "tr": "Saohagölö, Ama. ...ö. Ö. Saya sedang latihan."
+  },
+  {
+   "en": "She left the door open behind her. I think that's how they do it here.",
+   "ref": "cuts_village.CUTS.after_rina_belong.script.59.3",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Dia membiarkan pintu terbuka di belakangnya. Kurasa begitulah cara orang sini."
+  }
+ ]
+}

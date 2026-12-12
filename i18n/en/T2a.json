@@ -1,0 +1,1905 @@
+{
+ "_meta": {
+  "chunk": "T2a",
+  "lang": "en",
+  "source_rev": "1c03b37"
+ },
+ "entries": [
+  {
+   "en": "Ya'ahowu. I am Faogöli, the Sotali of Molaö: I keep the cord, the stories and the Löwatö. Sit. Drink the water first.",
+   "ref": "talk_elders.POOLS.faogoli.greet.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "You are Alidar's grandchild. Same forehead. He also stood there like that, deciding whether to listen.",
+   "ref": "talk_elders.POOLS.faogoli.greet.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ah. The one who listens. Sit, the step is warm and the story is short. Medium.",
+   "ref": "talk_elders.POOLS.faogoli.greet.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Good morning, cucu. Did you greet the Löwatö on your way? It noticed if you didn't.",
+   "ref": "talk_elders.POOLS.faogoli.greet.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ah, cucu. Ina Faogöli asked if you'd eaten. I said yes, so now you must eat again to make me honest.",
+   "ref": "talk_elders.POOLS.faogoli.greet.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Sit by me. Not that side, that's the deaf ear. Good. Now I can pretend not to hear the important parts.",
+   "ref": "talk_elders.POOLS.faogoli.greet.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Cucu. I was hoping it would be you on the road, and not a man with a clipboard.",
+   "ref": "talk_elders.POOLS.faogoli.greet.3.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Sit. No story today. Old men need someone to sit with more than they need to talk. That one is mine.",
+   "ref": "talk_elders.POOLS.faogoli.greet.3.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Every one of us carried a stone up the Löwatö and said a promise out loud. Your stone is that greenhouse. Mind you keep it.",
+   "ref": "talk_elders.POOLS.faogoli.chat.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The old houses stand on posts and braces, so when the earth shakes the house dances. Build like that. That one is the ancestors', not mine.",
+   "ref": "talk_elders.POOLS.faogoli.chat.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ina Faogöli and I have argued since 1972 about which of us is deafer. Neither of us has heard the other's case.",
+   "ref": "talk_elders.POOLS.faogoli.chat.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Fridays I walk to Talewu for tea with Pak Imam. Since before you were born. We have agreed on nothing and finished every pot.",
+   "ref": "talk_elders.POOLS.faogoli.chat.3",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Bu Guru Ernita says in the south they leap from their stones into the sea. In the north we greet ours. Both get wet in the rain.",
+   "ref": "talk_elders.POOLS.faogoli.chat.4",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pak Jeremi wants us to call him 'Bang Jeremi'. A man is called after his children. That is how we know he had some. Ama Daniel.",
+   "ref": "talk_elders.POOLS.faogoli.chat.5",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "My grandson Nando plays guitar at every Olayo and looks at Ita Zebua between verses. The guitar is out of tune. So is he.",
+   "ref": "talk_elders.POOLS.faogoli.chat.6",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A farm is like a village: look after it a little every day, not a lot once. That one is mine. The ancestors were busy.",
+   "ref": "talk_elders.POOLS.faogoli.chat.7",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "One knot holds a boat; a hundred knots hold a village, as we say here. Tie small ones often. The big ones fray.",
+   "ref": "talk_elders.POOLS.faogoli.chat.8",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "My son weighs octopus at the Gawalo port and comes home once a month smelling of ice. Ina Faogöli makes him wash in the yard.",
+   "ref": "talk_elders.POOLS.faogoli.chat.9",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A phone call is not a greeting. If you want to greet me, come and stand where I can see your shoes.",
+   "ref": "talk_elders.POOLS.faogoli.chat.10",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pak Zebua answers everything with 'Hm'. In my grandfather's day that made a man a wise elder. Today it makes him a man with pigs.",
+   "ref": "talk_elders.POOLS.faogoli.chat.11",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "I told the rain it was late. It doesn't listen either. Like my grandson.",
+   "ref": "talk_elders.POOLS.faogoli.lines.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Storm. Stay in, cucu. The Löwatö has stood through worse wind than this, and so has your grandfather's roof.",
+   "ref": "talk_elders.POOLS.faogoli.lines.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Clear sky. A good day to air the festival cloths. Ina Faogöli will make me hold one end for an hour.",
+   "ref": "talk_elders.POOLS.faogoli.lines.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "This heat. When I was young... no, it was hot then too. We just complained in the shade. Like this. Sit.",
+   "ref": "talk_elders.POOLS.faogoli.lines.3.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Rain, and you came anyway. Your grandfather did that. Sit, Ina Faogöli is frying bakwan; rain makes her generous.",
+   "ref": "talk_elders.POOLS.faogoli.lines.4.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Kemarau. The river shows its stones. The children hunt for the one Sowaya carried. It's on top of the Löwatö, I tell them.",
+   "ref": "talk_elders.POOLS.faogoli.lines.5.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The dry season is for mending: roofs, nets, quarrels. Bring me your quarrels before the rain comes.",
+   "ref": "talk_elders.POOLS.faogoli.lines.6.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pancaroba. The sea is louder in the mornings. If it roars, rain in two days. Write that in your notebook.",
+   "ref": "talk_elders.POOLS.faogoli.lines.7.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The first winds are coming. Soon the kites, soon the stones. The young ones are already choosing promises they can't keep.",
+   "ref": "talk_elders.POOLS.faogoli.lines.8.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hujan. The river wants its road back. We never built in it. That is all of Sowaya's story, if you're in a hurry.",
+   "ref": "talk_elders.POOLS.faogoli.lines.9.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "In the wet season the old knots in the cord swell. Feel. They hold tighter in the rain. So do people.",
+   "ref": "talk_elders.POOLS.faogoli.lines.10.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The rains are leaving. Pekan Talewu soon. Pak Imam will sell me fish I don't need, and I'll buy it.",
+   "ref": "talk_elders.POOLS.faogoli.lines.11.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "End of the rains. The paddies are full, the people are tired, and the cord has three new knots this year.",
+   "ref": "talk_elders.POOLS.faogoli.lines.12.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hari Sowaya. Full baskets at the market and an Olayo for the biggest pumpkin. I make the verse. The pumpkin never laughs.",
+   "ref": "talk_elders.POOLS.faogoli.lines.13.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hari Ulayang. Kites over the Löwatö, three young ones with stones. I ask 'who will remind you?' and pray someone answers.",
+   "ref": "talk_elders.POOLS.faogoli.lines.14.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Stand near me when they carry. If a stone slips, you catch it. Your grandfather caught two. He told everyone four.",
+   "ref": "talk_elders.POOLS.faogoli.lines.15.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hari Sowuli. Quiet this morning: we plant for the ones we lost. Loud this afternoon: we plant everybody's fields.",
+   "ref": "talk_elders.POOLS.faogoli.lines.16.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Your grandfather's place in the Sowuli rows is still empty. We don't plant for someone until the family comes home. Well. Look who's home.",
+   "ref": "talk_elders.POOLS.faogoli.lines.17.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pekan Talewu. I sit on the jetty and pretend to judge the painted boats. Ama Dodo's always wins. He pretends not to care.",
+   "ref": "talk_elders.POOLS.faogoli.lines.18.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Malam Sinaru. One lamp for every one of ours who is away. Mine faces Gawalo, for my son. The island still answers.",
+   "ref": "talk_elders.POOLS.faogoli.lines.19.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Tonight we tie the year's knot. Sit on the mat with us. You won't hold the cord yet, but you'll see where your hand would go.",
+   "ref": "talk_elders.POOLS.faogoli.lines.20.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Still walking at this hour? Go home, cucu. The stories are better in the morning, and so is my temper.",
+   "ref": "talk_elders.POOLS.faogoli.lines.21.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "At night I count the lamps along the coast. Fewer every year. Then one comes back. That's a good night.",
+   "ref": "talk_elders.POOLS.faogoli.lines.22.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Morning. I've greeted every house already. You're the last. Don't be proud of it.",
+   "ref": "talk_elders.POOLS.faogoli.lines.23.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "You have his photograph now. Did you see the lever? A coconut trunk, two ropes and a lot of shouting. That was his engineering.",
+   "ref": "talk_elders.POOLS.faogoli.lines.24.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Since I told you about 1971, Ina Faogöli says I tell it to everyone again. As if I had ever stopped.",
+   "ref": "talk_elders.POOLS.faogoli.lines.25.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The cooks still talk about your truffles at the Ulayang feast. They say the Mendrofa farm brought luck. I say it brought truffles. Luck is harder to grate.",
+   "ref": "talk_elders.POOLS.faogoli.lines.26.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "You asked if you should carry a stone. You're still asking with your face. Wait for the right promise.",
+   "ref": "talk_elders.POOLS.faogoli.lines.27.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The Mendrofa farm has its knot in the cord now. When I hold it, my thumb finds yours. Seventh from the end.",
+   "ref": "talk_elders.POOLS.faogoli.lines.28.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Since the knot, you don't ask to sit on the Balai Desa mat. You just sit. Funny, what one knot does.",
+   "ref": "talk_elders.POOLS.faogoli.lines.29.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Yuni tells me the sun waters your plants now. When I was a boy the sun only dried them. Progress.",
+   "ref": "talk_elders.POOLS.faogoli.lines.30.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The resort man came to your gate and left with his money. Good. Don't sell the hill to buy the view. That one is the ancestors'.",
+   "ref": "talk_elders.POOLS.faogoli.lines.31.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Aminah came back to Molaö, even for a day. She stood at the Löwatö and touched his stone. I didn't watch. I watched.",
+   "ref": "talk_elders.POOLS.faogoli.lines.32.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "They say your farm ran through the storm with nobody touching it. Your grandfather drew that on a cigarette packet, years ago.",
+   "ref": "talk_elders.POOLS.faogoli.lines.33.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Three keepers, and each said the promise out loud. That is how it is done here. You learned it without being told.",
+   "ref": "talk_elders.POOLS.faogoli.lines.34.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "When I go, the old words go into Nando's phone. A phone doesn't pause in the right places. You do. I noticed.",
+   "ref": "talk_elders.POOLS.faogoli.lines.35.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Alidar and I were born the same dry season. I carried my stone first, I married first. He let me. Then he went first in this. Show-off.",
+   "ref": "talk_elders.POOLS.faogoli.lines.36.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "You flew to Jakarta and the farm kept going. Good. A village is not where you stay. It's where somebody answers when you call.",
+   "ref": "talk_elders.POOLS.faogoli.lines.37.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Nando recorded the Sowaya story last night. Forty minutes. He says the phone is full now. Full of me.",
+   "ref": "talk_elders.POOLS.faogoli.lines.38.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Nando sat and listened last night, no phone. Then he asked me to tell it again so he could record it. Both. Good boy.",
+   "ref": "talk_elders.POOLS.faogoli.lines.39.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "I told Nando the stories travel with him. He laughed and said he'll pack them carefully. Between his socks.",
+   "ref": "talk_elders.POOLS.faogoli.lines.40.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "I used your line on Nando: 'I left home too.' He knew it wasn't mine. He knew whose it was. He listened anyway.",
+   "ref": "talk_elders.POOLS.faogoli.lines.41.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hari Ulayang. You said yes to a stone. I have not forgotten. Neither has my knee.",
+   "ref": "talk_elders.POOLS.faogoli.lines.42.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Still deciding what to promise? Good. Sowaya took a whole wet season to decide hers.",
+   "ref": "talk_elders.POOLS.faogoli.lines.43.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "You remembered what I like. Ina Faogöli will say you spoil me. Let her say it. She'll eat half.",
+   "ref": "talk_elders.POOLS.faogoli.love",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A gift for an old man. Saohagölö. I'll set it beside the cord so it feels important.",
+   "ref": "talk_elders.POOLS.faogoli.like",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Lion's mane? It looks like my hair did in 1966. I'm not eating my own youth, cucu. Give it to someone younger.",
+   "ref": "talk_elders.POOLS.faogoli.dislike",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The cord",
+   "ref": "talk_elders.POOLS.faogoli.topics.cord.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "As Sotali, I hold the cord more than I speak. That's the trick of looking wise. Also, I'm deaf in this ear.",
+   "ref": "talk_elders.POOLS.faogoli.topics.you.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "I carried my stone up the Löwatö in 1966 and promised to keep the stories. My knees remember the stone. I remember the promise.",
+   "ref": "talk_elders.POOLS.faogoli.topics.you.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ina Faogöli and I married in 1972. She finishes my stories. Sometimes she starts them too, and I just nod.",
+   "ref": "talk_elders.POOLS.faogoli.topics.you.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Three young ones will carry their stones at Hari Ulayang. One has changed his promise twice already. Kids.",
+   "ref": "talk_elders.POOLS.faogoli.topics.news.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ama Daniel brought a megaphone to the Balai Desa. I told him to hold the cord like everyone else. He held it like a microphone.",
+   "ref": "talk_elders.POOLS.faogoli.topics.news.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "My grandson's porch lamp broke again. Third time this month. Kak Yuni came with her ladder. I am deaf, cucu, not blind.",
+   "ref": "talk_elders.POOLS.faogoli.topics.news.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The village cord has a knot for every agreement we ever made. The oldest are black with hands. You speak only while you hold it.",
+   "ref": "talk_elders.POOLS.faogoli.topics.cord.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "We don't untie a knot. If we were wrong, we tie a better one after it. That is the hardest rule, and the best.",
+   "ref": "talk_elders.POOLS.faogoli.topics.cord.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "An outsider speaks only if one of us hands them the cord. Remember that. One day someone may decide whether to hand it to you.",
+   "ref": "talk_elders.POOLS.faogoli.topics.cord.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The cooks for the next feast need {what} by day {day}. Can the Mendrofa farm carry its share, like before?",
+   "ref": "talk_elders.POOLS.faogoli.ask",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The village will remember this, and I will remind it. That's my job. Saohagölö, cucu.",
+   "ref": "talk_elders.POOLS.faogoli.thanks",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ama Faogöli tells the story of Sowaya and the first stone of the Löwatö, and why nobody stands on the top one. It takes all afternoon. It is worth it.",
+   "ref": "talk_elders.POOLS.faogoli.act",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hadia duria? I'm Ama Yasokhi, the old carpenter by the river. You're Aminah's grandchild. Too thin. Ina! Too thin!",
+   "ref": "talk_elders.POOLS.yasokhi.greet.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Come up, sit on the porch. I built it in 1977, it'll hold you. The grandchildren are at school, thank Lowalangi. I can hear myself think.",
+   "ref": "talk_elders.POOLS.yasokhi.greet.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hadia duria, farmer? Sit, Ina's tea is coming whether you want it or not.",
+   "ref": "talk_elders.POOLS.yasokhi.greet.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ah, you again. Good. Rozi's been beeping at the door since breakfast, waiting for you.",
+   "ref": "talk_elders.POOLS.yasokhi.greet.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "There's our farmer! Ina sets a plate now when she hears your boots. Don't be late, she'll make me eat it.",
+   "ref": "talk_elders.POOLS.yasokhi.greet.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Come up, come up. In my day a visitor brought news. You bring eggs. Better.",
+   "ref": "talk_elders.POOLS.yasokhi.greet.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Sit there, the good chair. I made it for Ferry when he was ten. He'd forgive you. He forgives everyone but me.",
+   "ref": "talk_elders.POOLS.yasokhi.greet.3.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "How are you? No, really. Old men ask for the news so they don't have to ask that. I'm asking.",
+   "ref": "talk_elders.POOLS.yasokhi.greet.3.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "In my day kites reached the clouds. Ina says the coconut tree, same as now. She wasn't looking properly.",
+   "ref": "talk_elders.POOLS.yasokhi.chat.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Over fifty years married, and Ina has never once been wrong. I check. Every year.",
+   "ref": "talk_elders.POOLS.yasokhi.chat.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Rozi's career this week is pilot. Last week, tractor. Not driving one: being one. Ina writes them on the fridge in pencil.",
+   "ref": "talk_elders.POOLS.yasokhi.chat.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Lina has wanted to be dr. Rina since she was four. She took my pulse at breakfast and said 'very old but still going'.",
+   "ref": "talk_elders.POOLS.yasokhi.chat.3",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Our eldest, Yasokhi, is a midwife in Gawalo. Half the babies on this coast arrived in her hands. She still asks me to fix her sandals.",
+   "ref": "talk_elders.POOLS.yasokhi.chat.4",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Plastic! On a roof! In my day we used ironwood and shame. Pak Zebua put plastic on his pig shed. I don't greet the shed.",
+   "ref": "talk_elders.POOLS.yasokhi.chat.5",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "After the big quake your grandfather and I roofed each other's houses by torchlight. His was straighter. Don't tell Ina I said so.",
+   "ref": "talk_elders.POOLS.yasokhi.chat.6",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "In my day we read the river: brown water means rain up the hill. Still true. Some things don't need a PLC.",
+   "ref": "talk_elders.POOLS.yasokhi.chat.7",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pak Halawa waits for Ina at the stop, ten minutes, fifteen. The bus is his, but the front seat is hers. Everyone knows.",
+   "ref": "talk_elders.POOLS.yasokhi.chat.8",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Rozi and Lina's papa welds ships in Batam, their mama sews there. They call the children on Sundays. I sit near the phone and pretend to read.",
+   "ref": "talk_elders.POOLS.yasokhi.chat.9",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A carpenter learns one thing: measure twice. A grandfather learns another: the child will cut once anyway.",
+   "ref": "talk_elders.POOLS.yasokhi.chat.10",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ina makes ginger tea for the whole street when it rains. Ina Mawar sells the leftovers as medicine. Nobody has died. Proof!",
+   "ref": "talk_elders.POOLS.yasokhi.chat.11",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Bucket under the leak, bucket under the other leak. Ferry would have fixed it in the rain. That boy loved a wet roof.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Storm. Ina has the children under the table with a lamp and a story. My story. She's telling it wrong.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Clear and windy. Kite weather. A red dot over the river is ours. A red dot in the tree is Rozi's.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hot! In my day it was hotter. We roofed in it. Now I sit in it, which is harder: I can't blame the work.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.3.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Rain, and no bucket. Ferry fixed the roof. I miss the bucket a little. I used to talk to it.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.4.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Kemarau. The river's low, you can see the stones. Rozi wants to build a dam. I said carpenters don't build dams. He said: beep.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.5.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Dry season, good for timber. Wood cut in the wet sulks for years. Like a son.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.6.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pancaroba. The wind turns to the sea. Lina checks her kite string every hour, like a doctor with a pulse.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.7.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Rains coming. I was up the ladder fixing the gutter. Ina was at the bottom saying 'Elias' in that voice.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.8.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hujan, hujan. The river's brown: rain up the hill, like I said. Write it down, nobody believes me.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.9.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Wet season. The children do homework under Yuni's lamp at the end of the porch. Best light in Molaö.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.10.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The rains are going. Time to air the mattresses and the grudges. Ina does the mattresses. I keep the grudges. Bad deal.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.11.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Rains ending. Soon the river path dries and the children walk to school with clean feet. For one day.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.12.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hari Sowaya! Ina's taking her best eggs to the market. Last year she lost to a pumpkin. She's not over it.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.13.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hari Ulayang! My kite string from 1978 on a brand-new kite. The kite is always new. The string holds.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.14.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Watch the Löwatö today. In 1968 I carried a stone twice the size of anyone's. Ina says it was a normal stone. Ina wasn't there.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.15.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hari Sowuli. Every year I plant a mango for my brother. He'd hate it. He liked durian. That's why I do it.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.16.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pekan Talewu. Ina tells me which fish, which seller and which price. I carry the bag. Fifty years, same job.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.17.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Malam Sinaru. Lamps on the porch: one for Ferry, one for the children's mama, one for Yasokhi on night shift. Bright porch.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.18.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Malam Sinaru, and Ferry's here. Ina put his lamp out anyway. 'For practice,' she said.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.19.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Can't sleep? Me neither. Old carpenters lie awake measuring the ceiling. It's still the same. I check.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.20.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Shh. Children asleep, Ina asleep. This is the only hour I can tell a story without being corrected.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.21.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Morning! I walked the children to school. Rozi was a pilot the whole way. Lina listened to my heart at the gate.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.22.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "You posted the letter. Ina counts the days on the calendar. I don't. Eleven days. I don't count.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.23.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Did I really say 'write that the roof leaks'? I meant 'come home'. A roof is easier to say.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.24.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The school play! Rozi beeped for an hour. The child playing you had very crooked rows. 'Accurate,' Ina says.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.25.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Lina sleeps in the sheep costume now. Your wool. So you're half the reason she's warm. Saohagölö.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.26.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ferry came home and fixed my roof without a word. That is a word, I suppose. A long one.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.27.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ferry and I talk now. About wood, mostly. Yesterday about rain. Next year, who knows, maybe about the field.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.28.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "They say the sun drives your pump now. In my day the sun drove me. Up the ladder, down the ladder.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.29.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ferry wanted to sell. You came to sell. Then a city man stood at your gate with money, and you stayed. I'm still thinking about that.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.30.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ina and Aminah sat on my porch and laughed like it was 1974. I sat inside. Not invited. Fifty years, still not invited.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.31.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A storm like that, and nobody up a ladder at your place. Your grandfather would have stayed up anyway, watching it not need him.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.32.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Three keepers! Wires, animals, the rest. In my day we'd have needed thirty men and a buffalo.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.33.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "I made your grandfather a stool once, for his step. Did you find it? Sit on it. A stool is for sitting, not for missing someone.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.34.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "I said 'too thin' the first day. You're still thin. But you're ours now. That's not about weight.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.35.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Jakarta has you back. Ina still sets your plate on Sundays. I eat it. Someone has to, or she worries.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.36.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "'Louder than him.' I hear it every time I hammer. Every nail. Ferry, louder. Ferry, louder.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.37.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Nobody shouted you into staying. I've been trying it. Not shouting. My throat hurts from the effort.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.38.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ina has told the whole street you took her side. She saved you the big piece twice. Traitor. Eat it.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.39.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ferry reads the letters, one a night, with his finger, like me. He's at March. I wrote a lot about rain.",
+   "ref": "talk_elders.POOLS.yasokhi.lines.40.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "I read Ferry the first letter. Out loud. Ina cried, Lina took my pulse, Rozi beeped. Ferry said: 'Again, Bapak.'",
+   "ref": "talk_elders.POOLS.yasokhi.lines.41.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ina will turn this into something and make you eat half of it. That's how a gift works in this house. Saohagölö.",
+   "ref": "talk_elders.POOLS.yasokhi.love",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "For us? Ina! The farmer brought something! ...She'll say it's too much. It isn't. Thank you.",
+   "ref": "talk_elders.POOLS.yasokhi.like",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Mushrooms like this? Ina says too chewy, she's only got the teeth she's got. I agree with her. Out loud. For peace.",
+   "ref": "talk_elders.POOLS.yasokhi.dislike",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ferry",
+   "ref": "talk_elders.POOLS.yasokhi.topics.ferry.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Fifty years in this cottage. The river has moved more than we have. Ina says that's her line and she said it first.",
+   "ref": "talk_elders.POOLS.yasokhi.topics.you.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Forty years a carpenter. Every house on this road has a beam I swore at. They're all still standing.",
+   "ref": "talk_elders.POOLS.yasokhi.topics.you.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ina cooks, I taste. A fair division of labour. She says it isn't. That's also part of the division.",
+   "ref": "talk_elders.POOLS.yasokhi.topics.you.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Lina gave Pak Halawa a check-up at the bus stop. She says his heart is 'loud, like the bus'. He was very proud.",
+   "ref": "talk_elders.POOLS.yasokhi.topics.news.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Rozi wants to drive Pak Jeremi's tractor. Pak Jeremi said yes. I said no. Ina said 'over my body'. Rozi said beep.",
+   "ref": "talk_elders.POOLS.yasokhi.topics.news.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pak Ndruru delivered a letter to the wrong house and stayed for tea. Then lunch. The letter was for him.",
+   "ref": "talk_elders.POOLS.yasokhi.topics.news.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ferry is our second. He wanted to sell the river field. I said a field is not sold. He said I loved it more than him.",
+   "ref": "talk_elders.POOLS.yasokhi.topics.ferry.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "He welds ships in Batam. Three years now. He calls the children, not me. I sit by the phone with the paper upside down.",
+   "ref": "talk_elders.POOLS.yasokhi.topics.ferry.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "He used to fix the roof every rain without being asked. Now it leaks and I let it. I don't know why. Yes, I do.",
+   "ref": "talk_elders.POOLS.yasokhi.topics.ferry.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ina wants to cook for the grandchildren: could you bring {what} by day {day}? In my day I'd fetch it myself. Knees.",
+   "ref": "talk_elders.POOLS.yasokhi.ask",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Bless you! Rozi, Lina, say thank you to the farmer! ...Louder. Rozi, in words, not beeps.",
+   "ref": "talk_elders.POOLS.yasokhi.thanks",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Rozi holds the string, Lina runs, and the kite climbs on the sea breeze until it's a red dot over the river. Ina claps from the porch.",
+   "ref": "talk_elders.POOLS.yasokhi.act",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ama Dodo, from the harbour. Dodo's father, so: Ama Dodo. The tax office has my other name. You'll want fish cheap.",
+   "ref": "talk_elders.POOLS.dodo.greet.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Farmer. Sit on the jetty. The fish are thinking about it.",
+   "ref": "talk_elders.POOLS.dodo.greet.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ah, the farmer. The fish were biting today. Then Dodo sang.",
+   "ref": "talk_elders.POOLS.dodo.greet.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Assalamualaikum, farmer. Mud on your hands. Good. Mud is honest. Like fish.",
+   "ref": "talk_elders.POOLS.dodo.greet.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "My friend. Sit, the evening is the best part. Halimah sent smoked fish. Six. I ate one. Five.",
+   "ref": "talk_elders.POOLS.dodo.greet.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Farmer. Good. I need someone to agree with me about the weather. Dodo disagrees with everything now. He's twelve.",
+   "ref": "talk_elders.POOLS.dodo.greet.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "You. Sit. The sea is flat, nothing to say. That's the best kind of day, with the right person.",
+   "ref": "talk_elders.POOLS.dodo.greet.3.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "There's always a seat for you on the Harapan Baru. Not the front. That's Dodo's. But a seat.",
+   "ref": "talk_elders.POOLS.dodo.greet.3.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The sea decides. I just show up early so it can't say I wasn't there.",
+   "ref": "talk_elders.POOLS.dodo.chat.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Don't say 'seafood'. It's fish. Octopus. Crab. Nobody calls your kangkung 'landfood'.",
+   "ref": "talk_elders.POOLS.dodo.chat.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "My boat is older than me in spirit. We don't discuss it.",
+   "ref": "talk_elders.POOLS.dodo.chat.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Halimah smokes fish behind the house and sells it next to Ina Mawar. Two loud women. One quiet fish.",
+   "ref": "talk_elders.POOLS.dodo.chat.3",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pak Imam prays before a trip, then blames the weather anyway. I blame the weather first. Saves time.",
+   "ref": "talk_elders.POOLS.dodo.chat.4",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pak Darto says bees are smarter than fish. I say bees never fed a harbour. He brings honey to prove it. I eat it. Still wrong.",
+   "ref": "talk_elders.POOLS.dodo.chat.5",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Talewu bay is calm, but past the point it's open ocean. Respect it. It won't respect you back.",
+   "ref": "talk_elders.POOLS.dodo.chat.6",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pak Halawa's father skippered the boat my father crewed. Now Halawa drives a bus. The sea let him go. Lucky man. Or not.",
+   "ref": "talk_elders.POOLS.dodo.chat.7",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Dodo worships Yuni's brother Dani. Dani crews the Sibolga run with an anchor drawn on his arm. In pen. I worship pens that wash off.",
+   "ref": "talk_elders.POOLS.dodo.chat.8",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The old story says the island called 'Olayo! Here!' to two lost fishermen. My version: a very loud goat. Faogöli won't let me tell it.",
+   "ref": "talk_elders.POOLS.dodo.chat.9",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Octopus goes on ice to Gawalo, then the ferry to Sibolga. The octopus travels more than I do. It's earned it.",
+   "ref": "talk_elders.POOLS.dodo.chat.10",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Dodo's real name is Muhammad Ridho. As a baby he couldn't say Ridho. He said Dodo. Now the whole coast can't say it either.",
+   "ref": "talk_elders.POOLS.dodo.chat.11",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Rain. The fish don't mind. Halimah minds, for the smoking racks. So I mind.",
+   "ref": "talk_elders.POOLS.dodo.lines.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Storm. The sea decided no. Boats tied, nets in, Dodo sulking. Everything in its place.",
+   "ref": "talk_elders.POOLS.dodo.lines.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Flat sea, clear sky. Alhamdulillah. No fish today, it's you, not the weather. I'll still blame the weather.",
+   "ref": "talk_elders.POOLS.dodo.lines.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hot. The fish go deep. I'd go deep too, if I could swim more than... if I wanted to.",
+   "ref": "talk_elders.POOLS.dodo.lines.3.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Can't sleep before a trip either? Lie still and listen. If the palms are quiet, we go. Tonight they're quiet. Come.",
+   "ref": "talk_elders.POOLS.dodo.lines.4.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Dry season. Calm mornings, long days, octopus. My hands smell of it until the rains. Halimah sleeps facing the wall.",
+   "ref": "talk_elders.POOLS.dodo.lines.5.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Kemarau. The river mouth goes shallow and the catfish crowd in. Don't tell anyone. Except you.",
+   "ref": "talk_elders.POOLS.dodo.lines.6.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pancaroba. The wind can't decide. Neither can the fish. Neither can I. We wait together.",
+   "ref": "talk_elders.POOLS.dodo.lines.7.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "South-west swell coming. Soon it's home, nets, and arguing with the radio. The radio wins. It has a louder voice.",
+   "ref": "talk_elders.POOLS.dodo.lines.8.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Wet season. Half the days on the water, half on the harbour wall mending nets with Pak Imam. He talks, I knot.",
+   "ref": "talk_elders.POOLS.dodo.lines.9.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Swell from the south-west. The sea said no. Halimah said good, fix the roof. The sea is easier to argue with.",
+   "ref": "talk_elders.POOLS.dodo.lines.10.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Rains ending. Boats getting washed for Pekan Talewu. Dodo has painted our name three times. It's getting thicker.",
+   "ref": "talk_elders.POOLS.dodo.lines.11.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "End of the rains. The turtles come back to the beach soon. They don't need a ticket. Remember that.",
+   "ref": "talk_elders.POOLS.dodo.lines.12.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hari Sowaya. Your market day, not mine. But Halimah sells smoked fish to the full baskets. Everybody eats fish on a farmer's day.",
+   "ref": "talk_elders.POOLS.dodo.lines.13.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hari Ulayang. Dodo flew a kite off the boat once. Caught a gull. Let it go. The gull wasn't grateful.",
+   "ref": "talk_elders.POOLS.dodo.lines.14.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hari Sowuli. I bring a coconut seedling every year. Fishermen plant coconuts. They float home if they have to.",
+   "ref": "talk_elders.POOLS.dodo.lines.15.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pekan Talewu. Our day. Boats shining, jetty full, and Ina Mawar selling my fish for more than I do. Next to my wife.",
+   "ref": "talk_elders.POOLS.dodo.lines.16.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "This year they read the Odulö names on the jetty. One of them is Muhammad Ridho. My son. I'm fine. It's the diesel.",
+   "ref": "talk_elders.POOLS.dodo.lines.17.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Malam Sinaru. Dodo wants to float his lamp from the boat. I said from the jetty. He heard 'boat'.",
+   "ref": "talk_elders.POOLS.dodo.lines.18.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Night. I sleep early. The sea gets up at four, and it doesn't wait for anybody.",
+   "ref": "talk_elders.POOLS.dodo.lines.19.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The lighthouse blinks, the boats knock together, Halimah snores. Talewu's lullaby. Don't tell her I said snores.",
+   "ref": "talk_elders.POOLS.dodo.lines.20.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Morning. Already back. Three octopus, one argument with Pak Imam. Alhamdulillah for both.",
+   "ref": "talk_elders.POOLS.dodo.lines.21.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The engine purrs now. Your grandfather rebuilt it once on his kitchen floor. Your grandmother stepped over pistons for a month.",
+   "ref": "talk_elders.POOLS.dodo.lines.22.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Halimah asked how the farmer fixed in an hour what coughed for a year. I said: the sea decides. She didn't accept that.",
+   "ref": "talk_elders.POOLS.dodo.lines.23.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Past the reef, and he didn't need me. Not once. A father should be happy. I am. Leave me alone a minute.",
+   "ref": "talk_elders.POOLS.dodo.lines.24.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "You needed a bucket out there. Twice. Dodo told the whole harbour. They call you 'the bucket' now. With respect.",
+   "ref": "talk_elders.POOLS.dodo.lines.25.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Dodo's first catch as captain. The first fish went up the street uncleaned, to the oldest man who can't fish. Odulö. Proper.",
+   "ref": "talk_elders.POOLS.dodo.lines.26.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Six of his fish are in your pond. He visits them. He says hello to them. Twelve years old. Hello, to fish.",
+   "ref": "talk_elders.POOLS.dodo.lines.27.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The sun runs your pump now, I hear. On the water the sun just runs me into the ground. Good for you.",
+   "ref": "talk_elders.POOLS.dodo.lines.28.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Fifty thousand at your gate, and you said no. The harbour heard by dark. The harbour approves. Quietly.",
+   "ref": "talk_elders.POOLS.dodo.lines.29.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Your grandmother asked Halimah after the engine. She remembers the pistons. Forty-eight, she says. There are four.",
+   "ref": "talk_elders.POOLS.dodo.lines.30.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Storm night, and your farm didn't need you. Like Dodo past the reef. Hard thing to watch. Good thing to have.",
+   "ref": "talk_elders.POOLS.dodo.lines.31.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Three keepers, promised out loud. On the water we'd say: crew. Pick crew like that and you can sleep.",
+   "ref": "talk_elders.POOLS.dodo.lines.32.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Twenty-five years on the water. I can swim four strokes. Five if a shark is watching. Halimah knows. Now you. And the shark.",
+   "ref": "talk_elders.POOLS.dodo.lines.33.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Your grandfather prayed beside me at Jumat, third row. I keep his place empty. Pak Imam lets me. Some Fridays, you could sit there.",
+   "ref": "talk_elders.POOLS.dodo.lines.34.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Jakarta has you, the farm runs itself, and I have your fish. Every Friday, the first one, like with him. It waits in the ice.",
+   "ref": "talk_elders.POOLS.dodo.lines.35.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Wore the vest today. Dodo wore two. Halimah laughed so hard she dropped the smoked fish. Orange is still terrible.",
+   "ref": "talk_elders.POOLS.dodo.lines.36.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Calm water today. Perfect for... fishing. Stop looking at me like that, you and your questions.",
+   "ref": "talk_elders.POOLS.dodo.lines.37.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "I asked Dodo what he'd rather carry. He said the net. Then Aisyah. Then the net again. A good order.",
+   "ref": "talk_elders.POOLS.dodo.lines.38.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "I asked the harbour, like you said. Forty men, one argument, Pak Imam's tea. Nobody agrees yet. Everybody came.",
+   "ref": "talk_elders.POOLS.dodo.lines.39.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Told Dodo: one season, and he calls every Friday. He's practising the call already. Into a coconut. 'Papa, I'm fine.'",
+   "ref": "talk_elders.POOLS.dodo.lines.40.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "My son is teaching the Pendeta to float. I watch from the boat and take notes. For a friend.",
+   "ref": "talk_elders.POOLS.dodo.lines.41.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "I told him I was scared. He hugged me on the jetty, smelling of bait. Everyone saw. I didn't mind. Don't tell them.",
+   "ref": "talk_elders.POOLS.dodo.lines.42.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "For me? Halimah will say I'm spoiled. I am. Alhamdulillah. Don't stop.",
+   "ref": "talk_elders.POOLS.dodo.love",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Thank you. In return, one fish story, true and small. Every fish story is small when it's true.",
+   "ref": "talk_elders.POOLS.dodo.like",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Fish. You brought a fisherman fish. That's sand to the beach. ...Halimah will smoke it. Thank you. I think.",
+   "ref": "talk_elders.POOLS.dodo.dislike",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The sea",
+   "ref": "talk_elders.POOLS.dodo.topics.sea.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The sea pays, but only on its own days. A fisherman learns patience or goes hungry. I learned both.",
+   "ref": "talk_elders.POOLS.dodo.topics.you.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Halimah, Dodo, Aisyah, the Harapan Baru. In that order. Don't tell the boat.",
+   "ref": "talk_elders.POOLS.dodo.topics.you.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "I want Dodo to finish SMP and be a captain, not crew on another man's boat. His own name on the bow.",
+   "ref": "talk_elders.POOLS.dodo.topics.you.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "I threw a fish back yesterday. It looked sad. Pak Imam has told the whole harbour. A fisherman may have feelings, once a year.",
+   "ref": "talk_elders.POOLS.dodo.topics.news.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "There's a new yellow sail on the water. Very fancy, very slow. The fish laugh at it. I heard them.",
+   "ref": "talk_elders.POOLS.dodo.topics.news.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pak Darto says honey beats fish. I asked him to fry some honey. He's still thinking about it.",
+   "ref": "talk_elders.POOLS.dodo.topics.news.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "My father taught me the swell on the turtle beach. You stand in the water and feel which way it pulls. No book does that.",
+   "ref": "talk_elders.POOLS.dodo.topics.sea.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Every year the turtles come up that beach in the dark. Nobody invites them, nobody sells them tickets. That's how a beach should be.",
+   "ref": "talk_elders.POOLS.dodo.topics.sea.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The big quake took my father's boat and half the jetty. We built both again. The sea owes us nothing. We owe it attention.",
+   "ref": "talk_elders.POOLS.dodo.topics.sea.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A boat from Sibolga wants {what} by day {day}. Can you help a fisherman? I'll pay. In money, not fish. Probably.",
+   "ref": "talk_elders.POOLS.dodo.ask",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Good. That's one I owe you. On the water we count, so I'll remember. Alhamdulillah.",
+   "ref": "talk_elders.POOLS.dodo.thanks",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "You sit on the jetty with Ama Dodo and little Dodo. Two catfish later, Dodo declares himself captain of the jetty, and his father lets him.",
+   "ref": "talk_elders.POOLS.dodo.act",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  }
+ ]
+}

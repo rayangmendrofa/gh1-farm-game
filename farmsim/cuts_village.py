@@ -3,6 +3,7 @@ happens after the big choices (see cutscenes.py for the format).
 
 Staging first: a cup set down, a stone not chosen, a lamp on a timer, a door left open say as much as a line.
 """
+from .i18n import localize
 
 CUTS = {
     # ================================================================ pairs and groups
@@ -814,3 +815,4 @@ CUTS = {
         ),
     },
 }
+CUTS = localize("cuts_village.CUTS", CUTS)

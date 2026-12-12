@@ -1,0 +1,2476 @@
+{
+ "_meta": {
+  "chunk": "S1",
+  "lang": "en",
+  "source_rev": "1c03b37"
+ },
+ "entries": [
+  {
+   "en": "Ama Ahmad's Farm",
+   "ref": "story.CHAPTERS.0.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Start small. One bed, one crop, one friend.",
+   "ref": "story.CHAPTERS.0.page",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Harvest three times and make a friend of Ama Faogöli. He'll know where to find you in the evening.",
+   "ref": "story.CHAPTERS.0.goal",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hadia duria, child? Sit here on his step, where you can see him. I brought the tray: water first, for the road behind you.",
+   "ref": "story.CHAPTERS.0.scene.0.2",
+   "who": "faogoli",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Papa and I landed the morning after. We stayed three days in Gawalo. Papa never came inside the house.",
+   "ref": "story.CHAPTERS.0.scene.1.2",
+   "who": "me",
+   "mood": "sad",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "He came back from Friday prayers, sat on this step, and didn't get up. We buried him the same day, as his faith asks. Beside his father.",
+   "ref": "story.CHAPTERS.0.scene.2.2",
+   "who": "faogoli",
+   "mood": "sad",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Half of Molaö stood at the road. Church people, harbour people. Here he was Ama Ahmad, after your father. Nobody told you?",
+   "ref": "story.CHAPTERS.0.scene.3.2",
+   "who": "faogoli",
+   "mood": "proud",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Nobody told me much. I didn't ask much either.",
+   "ref": "story.CHAPTERS.0.scene.4.2",
+   "who": "me",
+   "mood": "nervous",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Now the coffee, for the talk ahead. Your kangkung is crooked, by the way. So was his. He called it engineering.",
+   "ref": "story.CHAPTERS.0.scene.5.2",
+   "who": "faogoli",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "He'd be right. He usually was, about crooked things.",
+   "ref": "story.CHAPTERS.0.scene.6.2",
+   "who": "me",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Molaö has seen your face. Now it would like to see your hands. Whatever you need, ask. That is how it was with him.",
+   "ref": "story.CHAPTERS.0.scene.7.2",
+   "who": "faogoli",
+   "mood": "proud",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "After he left I sat on until dark. First evening in years I haven't checked my phone.",
+   "ref": "story.CHAPTERS.0.scene.8.2",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Borrowed Water",
+   "ref": "story.CHAPTERS.1.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Let the sun decide. Water by the light, not the clock.",
+   "ref": "story.CHAPTERS.1.page",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Install light-sum watering, open all four beds in GH-1, make a friend of Kak Yuni (2 hearts) and reach level 4.",
+   "ref": "story.CHAPTERS.1.goal",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Four beds and a sun sensor. Okay, so: that's the GH-1 your grandpa drew for me in 2019.",
+   "ref": "story.CHAPTERS.1.scene.0.2",
+   "who": "yuni",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "You wired it? The PLC was you?",
+   "ref": "story.CHAPTERS.1.scene.1.2",
+   "who": "me",
+   "mood": "shocked",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "He bought it second-hand in Gawalo and couldn't make it say hello. I was fresh home from Medan. He paid me in mangoes.",
+   "ref": "story.CHAPTERS.1.scene.2.2",
+   "who": "yuni",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "He wrote the program in pencil and read it to me rung by rung. You're running his program right now.",
+   "ref": "story.CHAPTERS.1.scene.3.2",
+   "who": "yuni",
+   "mood": "proud",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "In Jakarta I watch four thousand riders on a screen and never meet one. This PLC has a dozen inputs. I'm learning their names.",
+   "ref": "story.CHAPTERS.1.scene.4.2",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Later he pointed instead of holding the screwdriver. He said his hand shook from the coffee. He drank tea.",
+   "ref": "story.CHAPTERS.1.scene.5.2",
+   "who": "yuni",
+   "mood": "sad",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "His hands. Was he ill?",
+   "ref": "story.CHAPTERS.1.scene.6.2",
+   "who": "me",
+   "mood": "nervous",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ask your Nenek. That one isn't mine to tell.",
+   "ref": "story.CHAPTERS.1.scene.7.2",
+   "who": "yuni",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "And this is the other half: the spring line, 1990. One pipe: your beds, Bu Sari's ditch, the boat tap at Talewu jetty.",
+   "ref": "story.CHAPTERS.1.scene.8.2",
+   "who": "yuni",
+   "mood": "determined",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "So the farm that runs itself runs on everyone's water.",
+   "ref": "story.CHAPTERS.1.scene.9.2",
+   "who": "me",
+   "mood": "determined",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The Grey in the Middle",
+   "ref": "story.CHAPTERS.2.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Grow in every direction. Know where your water comes from.",
+   "ref": "story.CHAPTERS.2.page",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Buy the west field for a coop and the low field for a fish pond, get to know the Zebuas (3 hearts) and reach level 5.",
+   "ref": "story.CHAPTERS.2.goal",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Buying land on a farm you're selling? My board is going to love you.",
+   "ref": "story.CHAPTERS.2.scene.0.2",
+   "who": "budi",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Our map: the hill, the turtle beach below you, bought from a family in Medan. And your farm, in grey, in the middle.",
+   "ref": "story.CHAPTERS.2.scene.1.2",
+   "who": "budi",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Your father signed a letter of intent in June and took our tanda jadi. I'm only here for the last signature.",
+   "ref": "story.CHAPTERS.2.scene.2.2",
+   "who": "budi",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Papa took money? He never said.",
+   "ref": "story.CHAPTERS.2.scene.3.2",
+   "who": "me",
+   "mood": "shocked",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "He didn't want to come back to this house. I understand that better than you'd think.",
+   "ref": "story.CHAPTERS.2.scene.4.2",
+   "who": "budi",
+   "mood": "sad",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "I ran your farm's numbers. Without him it loses money every dry season. I'm not the villain here. The arithmetic is.",
+   "ref": "story.CHAPTERS.2.scene.5.2",
+   "who": "budi",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "One more thing. An old pipe crosses our beach. Nobody ever registered it. My board has drawn a pool on top of it.",
+   "ref": "story.CHAPTERS.2.scene.6.2",
+   "who": "budi",
+   "mood": "nervous",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "That pipe waters half the coast. Not yet, Pak Budi. I'm not signing yet.",
+   "ref": "story.CHAPTERS.2.scene.7.2",
+   "who": "me",
+   "mood": "determined",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "'Not yet' is the most expensive phrase in business. I'm at the warung most days. Kopi's on me.",
+   "ref": "story.CHAPTERS.2.scene.8.2",
+   "who": "budi",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "I need friends who know about pipes. Lucky me: this whole coast seems to be made of them.",
+   "ref": "story.CHAPTERS.2.scene.9.2",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Planting for Ama Ahmad",
+   "ref": "story.CHAPTERS.3.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Friends are the best fertiliser.",
+   "ref": "story.CHAPTERS.3.page",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Reach 5 hearts with three people and level 6, fund two stages of village projects, then bring fish and eggs for Grandpa's Sowuli meal.",
+   "ref": "story.CHAPTERS.3.goal",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Nenek prayed at his grave first, quietly, in her own words. Then we all walked to the Sowuli rows by the river.",
+   "ref": "story.CHAPTERS.3.scene.0.2",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "One tree, one story. Keep it short. Ama Ahmad walked out of every speech he ever heard.",
+   "ref": "story.CHAPTERS.3.scene.1.2",
+   "who": "faogoli",
+   "mood": "proud",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Mango. In '98 he took the chain off his own bicycle for my pump and walked home. I still have the bicycle. No chain.",
+   "ref": "story.CHAPTERS.3.scene.2.2",
+   "who": "sari",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Durian. When I came home from Sabah with nothing, he brought three bee boxes and never asked why. The only one who didn't.",
+   "ref": "story.CHAPTERS.3.scene.3.2",
+   "who": "darto",
+   "mood": "sad",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Jambu. Six years on my bus he criticised my clutch and sang along to Radio Hulayo, badly. He was right about the clutch.",
+   "ref": "story.CHAPTERS.3.scene.4.2",
+   "who": "halawa",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pak Imam and Pendeta Lase came up the path together, each carrying a coconut seedling, arguing about the best spot. Like neighbours.",
+   "ref": "story.CHAPTERS.3.scene.5.2",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "My turn. One story: Lebaran when I was twelve, he let me press the pump button. I'd forgotten I remembered.",
+   "ref": "story.CHAPTERS.3.scene.6.2",
+   "who": "me",
+   "mood": "sad",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "He'd sit on that step and say: one day it will run itself, Aminah, and I'll come to Gawalo for good. I said Insya Allah.",
+   "ref": "story.CHAPTERS.3.scene.7.2",
+   "who": "aminah",
+   "mood": "crying",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "I moved to Fitri's in 2019 for my sugar and my knees. He stayed for the water. Six years of Mondays. It nearly ran itself.",
+   "ref": "story.CHAPTERS.3.scene.8.2",
+   "who": "aminah",
+   "mood": "sad",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "And his hands... No. Not today. Today is trees. Come to Gawalo on Pak Halawa's bus and ask me properly.",
+   "ref": "story.CHAPTERS.3.scene.9.2",
+   "who": "aminah",
+   "mood": "sad",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Then I'll finish it for him, Nenek.",
+   "ref": "story.CHAPTERS.3.scene.10.2",
+   "who": "me",
+   "mood": "determined",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Finish it for you. He'd like that more. Now, manga ita. Everyone eats.",
+   "ref": "story.CHAPTERS.3.scene.11.2",
+   "who": "aminah",
+   "mood": "proud",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Beside the new mango seedling I opened his voice note. My thumb wouldn't press. Not yet.",
+   "ref": "story.CHAPTERS.3.scene.12.2",
+   "who": "me",
+   "mood": "sad",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hand over for the Sowuli",
+   "ref": "story.CHAPTERS.3.handover",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The Storm",
+   "ref": "story.CHAPTERS.4.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hands for the heavy work. Mine are tired now.",
+   "ref": "story.CHAPTERS.4.page",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Install the harvest robot and pad-and-fan cooling, run three greenhouses, reach level 8 and fund 8 stages of village projects. The wet season is coming.",
+   "ref": "story.CHAPTERS.4.goal",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Dawn. Mud to my knees. The vents opened on their own, the pumps are running, and the robot is going down the rows.",
+   "ref": "story.CHAPTERS.4.scene.0.2",
+   "who": "me",
+   "mood": "sleepy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Not one bed lost. He built the program to ride out a storm. We only had to hold the torch.",
+   "ref": "story.CHAPTERS.4.scene.1.2",
+   "who": "yuni",
+   "mood": "proud",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pak Budi's car is in your ditch, by the way. Headfirst. The ducks are inspecting it.",
+   "ref": "story.CHAPTERS.4.scene.2.2",
+   "who": "darto",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "I'd like it noted that the ditch moved.",
+   "ref": "story.CHAPTERS.4.scene.3.2",
+   "who": "budi",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "I put Grandpa's tray out for Pak Budi. He looked at the two cups and knew which to drink first.",
+   "ref": "story.CHAPTERS.4.scene.4.2",
+   "who": "me",
+   "mood": "proud",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Water first. Nobody's poured me water first in a long time. Only kopi, and contracts.",
+   "ref": "story.CHAPTERS.4.scene.5.2",
+   "who": "budi",
+   "mood": "sad",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Half of Molaö in your mud, and not one of them asked to be thanked. That's the kentongan's only rule.",
+   "ref": "story.CHAPTERS.4.scene.6.2",
+   "who": "faogoli",
+   "mood": "proud",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "'Hands for the heavy work. Mine are tired now.' I'd read that page a dozen times. This morning I understood it.",
+   "ref": "story.CHAPTERS.4.scene.7.2",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The Ladunö",
+   "ref": "story.CHAPTERS.5.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Good people to keep it.",
+   "ref": "story.CHAPTERS.5.page",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Win the promises of Kak Yuni, Ita and Pak Halawa, reach level 9, fund 14 stages of village projects, settle Papa's tanda jadi and see Nenek in Gawalo.",
+   "ref": "story.CHAPTERS.5.goal",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The cord. Every knot in it is something Molaö agreed. Pak Budi, you speak only if one of us hands it to you.",
+   "ref": "story.CHAPTERS.5.scene.0.2",
+   "who": "faogoli",
+   "mood": "thinking",
+   "max": null,
+   "tr": "",
+   "also": [
+    "story.CHOICES.sit.options.0.after.0.2"
+   ]
+  },
+  {
+   "en": "One question tonight. The company's paper has Molaö's name on it. Do we leave it there, or take it back?",
+   "ref": "story.CHAPTERS.5.scene.1.2",
+   "who": "faogoli",
+   "mood": "thinking",
+   "max": null,
+   "tr": "",
+   "also": [
+    "story.CHOICES.sit.options.0.after.1.2"
+   ]
+  },
+  {
+   "en": "First, mine. Their meeting had a sign-in sheet and a promise: a new roof for the SD. I signed first, so others did.",
+   "ref": "story.CHAPTERS.5.scene.2.2",
+   "who": "faogoli",
+   "mood": "sad",
+   "max": null,
+   "tr": "",
+   "also": [
+    "story.CHOICES.sit.options.0.after.2.2"
+   ]
+  },
+  {
+   "en": "Now that page is called consent. I wanted that roof, and I signed for all of you, alone. Even the tide asks the moon first.",
+   "ref": "story.CHAPTERS.5.scene.3.2",
+   "who": "faogoli",
+   "mood": "sad",
+   "max": null,
+   "tr": "",
+   "also": [
+    "story.CHOICES.sit.options.0.after.3.2"
+   ]
+  },
+  {
+   "en": "We don't untie a knot. If we were wrong, we tie a better one after it. Ama Dodo, your hand is open.",
+   "ref": "story.CHAPTERS.5.scene.4.2",
+   "who": "faogoli",
+   "mood": "determined",
+   "max": null,
+   "tr": "",
+   "also": [
+    "story.CHOICES.sit.options.0.after.4.2"
+   ]
+  },
+  {
+   "en": "My father taught me the swell on that beach. The turtles came before any of us. A pool on it? Over my boat.",
+   "ref": "story.CHAPTERS.5.scene.5.2",
+   "who": "dodo",
+   "mood": "determined",
+   "max": null,
+   "tr": "",
+   "also": [
+    "story.CHOICES.sit.options.0.after.5.2"
+   ]
+  },
+  {
+   "en": "Sowaya promised the river we'd never build in its road. The turtles have a road too. It's that beach.",
+   "ref": "story.CHAPTERS.5.scene.6.2",
+   "who": "sari",
+   "mood": "thinking",
+   "max": null,
+   "tr": "",
+   "also": [
+    "story.CHOICES.sit.options.0.after.6.2"
+   ]
+  },
+  {
+   "en": "And work? My Mawar is a midwife in Pekanbaru. Her husband would come home if there were jobs. Tell me why jobs are wrong.",
+   "ref": "story.CHAPTERS.5.scene.7.2",
+   "who": "mawar",
+   "mood": "nervous",
+   "max": null,
+   "tr": "",
+   "also": [
+    "story.CHOICES.sit.options.0.after.7.2"
+   ]
+  },
+  {
+   "en": "Pak Wiryo buys heirs. This farm has keepers now: Yuni, Ita and me. Let him try buying those.",
+   "ref": "story.CHAPTERS.5.scene.8.2",
+   "who": "halawa",
+   "mood": "laugh",
+   "max": null,
+   "tr": "",
+   "also": [
+    "story.CHOICES.sit.options.0.after.8.2"
+   ]
+  },
+  {
+   "en": "Ina Ahmad asks for the cord. I lived in Molaö forty-five years. I give it to my grandchild. That makes them Molaö enough.",
+   "ref": "story.CHAPTERS.5.scene.9.2",
+   "who": "aminah",
+   "mood": "proud",
+   "max": null,
+   "tr": "",
+   "also": [
+    "story.CHOICES.sit.options.0.after.9.2"
+   ]
+  },
+  {
+   "en": "Everyone's looking at me. Pak Budi is at the back, with no cord and very clean shoes.",
+   "ref": "story.CHAPTERS.5.scene.10.2",
+   "who": "me",
+   "mood": "nervous",
+   "max": null,
+   "tr": "",
+   "also": [
+    "story.CHOICES.sit.options.0.after.10.2"
+   ]
+  },
+  {
+   "en": "Whoever holds the cord may speak, or pass it. Ama Ahmad's grandchild, speak kindly.",
+   "ref": "story.CHAPTERS.5.scene.11.2",
+   "who": "faogoli",
+   "mood": "thinking",
+   "max": null,
+   "tr": "",
+   "also": [
+    "story.CHOICES.ladunoe.prompt.2"
+   ]
+  },
+  {
+   "en": "Nobody passed me the cord. That's an answer too, and a fair one.",
+   "ref": "story.CHAPTERS.5.scene.12.2",
+   "who": "budi",
+   "mood": "sad",
+   "max": null,
+   "tr": "",
+   "also": [
+    "story.CHOICES.ladunoe.options.0.after.0.2"
+   ]
+  },
+  {
+   "en": "No village consent, no permit. No permit, my board sells. I'll offer the desa the beach for what we paid.",
+   "ref": "story.CHAPTERS.5.scene.13.2",
+   "who": "budi",
+   "mood": "thinking",
+   "max": null,
+   "tr": "",
+   "also": [
+    "story.CHOICES.ladunoe.options.0.after.1.2"
+   ]
+  },
+  {
+   "en": "And then I'm going home to Klaten, to my mother's sawah. It's been twenty years.",
+   "ref": "story.CHAPTERS.5.scene.14.2",
+   "who": "budi",
+   "mood": "sad",
+   "max": null,
+   "tr": "",
+   "also": [
+    "story.CHOICES.ladunoe.options.0.after.2.2"
+   ]
+  },
+  {
+   "en": "Then my Mawar stays in Pekanbaru another year. I'll sing at your feast, cucu. Not this month.",
+   "ref": "story.CHAPTERS.5.scene.15.2",
+   "who": "mawar",
+   "mood": "sad",
+   "max": null,
+   "tr": "",
+   "also": [
+    "story.CHOICES.ladunoe.options.0.after.3.2"
+   ]
+  },
+  {
+   "en": "The cord goes round and no hand is open. I tie the knot: Molaö takes back its name, and the beach stays empty.",
+   "ref": "story.CHAPTERS.5.scene.16.2",
+   "who": "faogoli",
+   "mood": "proud",
+   "max": null,
+   "tr": "",
+   "also": [
+    "story.CHOICES.ladunoe.options.0.after.4.2"
+   ]
+  },
+  {
+   "en": "Let's be honest, then. Take your name back. No resort. Give me six rooms behind the terminal, owned and cooked by Molaö.",
+   "ref": "story.CHAPTERS.5.scene.17.2",
+   "who": "budi",
+   "mood": "determined",
+   "max": null,
+   "tr": "",
+   "also": [
+    "story.CHOICES.ladunoe.options.1.after.0.2"
+   ]
+  },
+  {
+   "en": "My last signature for the company: the strip goes to the desa at cost, paid off by the rooms. Teguh will scream. Then I resign.",
+   "ref": "story.CHAPTERS.5.scene.18.2",
+   "who": "budi",
+   "mood": "determined",
+   "max": null,
+   "tr": "",
+   "also": [
+    "story.CHOICES.ladunoe.options.1.after.1.2"
+   ]
+  },
+  {
+   "en": "I'll stay a season, if you'll have me. My mother asked when I'm coming home. I said after the season. Twenty years I've said that.",
+   "ref": "story.CHAPTERS.5.scene.19.2",
+   "who": "budi",
+   "mood": "sad",
+   "max": null,
+   "tr": "",
+   "also": [
+    "story.CHOICES.ladunoe.options.1.after.2.2"
+   ]
+  },
+  {
+   "en": "Six rooms need someone to run them. I know a midwife's husband in Pekanbaru.",
+   "ref": "story.CHAPTERS.5.scene.20.2",
+   "who": "mawar",
+   "mood": "happy",
+   "max": null,
+   "tr": "",
+   "also": [
+    "story.CHOICES.ladunoe.options.1.after.3.2"
+   ]
+  },
+  {
+   "en": "Six rooms means twelve torches on my beach every night. You explain that to the turtles, Pak Budi.",
+   "ref": "story.CHAPTERS.5.scene.21.2",
+   "who": "dodo",
+   "mood": "determined",
+   "max": null,
+   "tr": "",
+   "also": [
+    "story.CHOICES.ladunoe.options.1.after.4.2"
+   ]
+  },
+  {
+   "en": "The cord goes round and no hand is open. I tie the knot: six rooms on village land, and the beach stays dark at night.",
+   "ref": "story.CHAPTERS.5.scene.22.2",
+   "who": "faogoli",
+   "mood": "proud",
+   "max": null,
+   "tr": "",
+   "also": [
+    "story.CHOICES.ladunoe.options.1.after.5.2"
+   ]
+  },
+  {
+   "en": "The kepala desa does the forms tomorrow. He'll grumble. Forms are only a knot with more paper.",
+   "ref": "story.CHAPTERS.5.scene.23.2",
+   "who": "faogoli",
+   "mood": "laugh",
+   "max": null,
+   "tr": "",
+   "also": [
+    "story.CHOICES.ladunoe.close.0.2"
+   ]
+  },
+  {
+   "en": "One page left in his notebook: 'Go home, come back often.'",
+   "ref": "story.CHAPTERS.5.scene.24.2",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": "",
+   "also": [
+    "story.CHOICES.ladunoe.close.1.2"
+   ]
+  },
+  {
+   "en": "The Road",
+   "ref": "story.CHAPTERS.6.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Go home, come back often.",
+   "ref": "story.CHAPTERS.6.page",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Make every area run itself, buy the car, tar the south road to Gawalo (18 stages of village projects), get Papa's pouch home, then drive to Toyawa.",
+   "ref": "story.CHAPTERS.6.goal",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Dawn. The vents opened by themselves. I put my hand on the PLC cabinet. It was warm, like a shoulder.",
+   "ref": "story.CHAPTERS.6.scene.0.2",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "On the GH-1 door, in a dozen hands of paint: everyone who carried Papa's debt with me.",
+   "ref": "story.CHAPTERS.6.scene.1.2",
+   "who": "me",
+   "mood": "proud",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Paid straight-backed, like him. Go on, child. The road won't drive itself. Yet.",
+   "ref": "story.CHAPTERS.6.scene.2.2",
+   "who": "faogoli",
+   "mood": "proud",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "At his grave I swept the leaves and poured water on the earth, like Nenek showed me. 'Assalamualaikum, Grandpa. This time I know the words.'",
+   "ref": "story.CHAPTERS.6.scene.3.2",
+   "who": "me",
+   "mood": "sad",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Anything so much as blinks, I'll send you a photo. With a diagnosis.",
+   "ref": "story.CHAPTERS.6.scene.4.2",
+   "who": "yuni",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "You said it at the Löwatö. Who reminds you? Me. Every Monday, with photos.",
+   "ref": "story.CHAPTERS.6.scene.5.2",
+   "who": "yuni",
+   "mood": "proud",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The animals are fine. The calf says come back with snacks.",
+   "ref": "story.CHAPTERS.6.scene.6.2",
+   "who": "ita",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Go on. Thirty years I kept Si Biru on time. This farm will be on time too.",
+   "ref": "story.CHAPTERS.6.scene.7.2",
+   "who": "halawa",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Borrowed boots, Ama Dodo's goat, and no board to tell. Oh wait. I don't have one.",
+   "ref": "story.CHAPTERS.6.scene.8.2",
+   "who": "budi",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "At Simpang Mangga, a postcard from Klaten: Pak Budi knee-deep in his mother's sawah. 'Mud. Finally.'",
+   "ref": "story.CHAPTERS.6.scene.9.2",
+   "who": "me",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The road south, round Pak Gubernur, past Oyalu, to Gawalo. Nenek was at her gate with a cake tin and a little pandan pouch.",
+   "ref": "story.CHAPTERS.6.scene.10.2",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Your Kawöla. Soil from his first greenhouse bed, a seed from his mango. Keep it until you come home. Then plant it.",
+   "ref": "story.CHAPTERS.6.scene.11.2",
+   "who": "aminah",
+   "mood": "proud",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "In my bag, Papa's pouch from the desk. I'd meant to put it in his hand in Jakarta.",
+   "ref": "story.CHAPTERS.6.scene.12.2",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "At Toyawa, Papa came down the steps of the plane I was about to board. First time home since 1993.",
+   "ref": "story.CHAPTERS.6.scene.13.2",
+   "who": "me",
+   "mood": "shocked",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Half of Molaö paid my debt. I came to thank them. I don't know the road from the airport any more.",
+   "ref": "story.CHAPTERS.6.scene.14.2",
+   "who": "ahmad",
+   "mood": "crying",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "I put his pouch in his hand and let my flight go. I missed this family by one night once. Not again.",
+   "ref": "story.CHAPTERS.6.scene.15.2",
+   "who": "me",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "In the car, Papa and I finally played his voice note. 'Assalamualaikum, cucu. Tomatoes are four thousand a kilo, can you believe it.'",
+   "ref": "story.CHAPTERS.6.scene.16.2",
+   "who": "me",
+   "mood": "crying",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Papa, on video at the gate, squinting at the screen like it owed him money.",
+   "ref": "story.CHAPTERS.6.scene.17.2",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "You paid it alone, nak. I'm coming home at Lebaran, on my own feet. Keep my pouch till I come for it.",
+   "ref": "story.CHAPTERS.6.scene.18.2",
+   "who": "ahmad",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "At the gate I finally played his voice note. 'Assalamualaikum, cucu. Tomatoes are four thousand a kilo, can you believe it.'",
+   "ref": "story.CHAPTERS.6.scene.19.2",
+   "who": "me",
+   "mood": "crying",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "'The farm's nearly finished. When you come, you won't have to lift anything. Just come and rest. That's all.'",
+   "ref": "story.CHAPTERS.6.scene.20.2",
+   "who": "me",
+   "mood": "sad",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "On the plane, over the coast, I opened the notebook to the blank page after his last one, and wrote the first line: 'Come back often.'",
+   "ref": "story.CHAPTERS.6.scene.21.2",
+   "who": "me",
+   "mood": "determined",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "GH-1 runs on. Halawa writes every Monday, Nenek naps on the step, and every holiday I come home.",
+   "ref": "story.CHAPTERS.6.scene.22.2",
+   "who": "me",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "And pay the farm's share of the turtle beach, which the desa is buying back.",
+   "ref": "story.CHAPTERS.6.goal_if.ladu_beach",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "And pay the farm's share of the guesthouse kitchen and the red turtle torches.",
+   "ref": "story.CHAPTERS.6.goal_if.ladu_budi",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "And answer the three favours the door is asking.",
+   "ref": "story.CHAPTERS.6.goal_if.deposit_village",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Fourteen months since Grandpa died. Papa and I landed the morning after they buried him. Now I'm back alone, to sell his farm.",
+   "ref": "story.INTRO.0.2",
+   "who": "me",
+   "mood": "sad",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Papa's surat kuasa is in my bag. Pak Budi's notary is in Gawalo on Thursday. Sign, fly home, done.",
+   "ref": "story.INTRO.1.2",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The house is swept. Someone's been watering. A note from Bu Sari on the door: 'Kangkung picked. Eggs in the tin.'",
+   "ref": "story.INTRO.2.2",
+   "who": "me",
+   "mood": "shocked",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Behind the rice tin, a notebook: 'GH-1.' Wiring drawings, seed prices since 1998, mango stains. The pencil gets smaller every year.",
+   "ref": "story.INTRO.3.2",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Underlined inside the cover: 'A farm that runs itself, kept by good people, so the family can come home to rest, not to work.'",
+   "ref": "story.INTRO.4.2",
+   "who": "me",
+   "mood": "sad",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "And on my phone, his last voice note. Fifty-two seconds. I've never played it.",
+   "ref": "story.INTRO.5.2",
+   "who": "me",
+   "mood": "nervous",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Thursday can wait a week. The first page just says: start small.",
+   "ref": "story.INTRO.6.2",
+   "who": "me",
+   "mood": "determined",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Tidying the farmhouse today, I found Grandpa's notebook behind the rice tin. 'GH-1': every drawing, every crop note.",
+   "ref": "story.INTRO_OLD.0.2",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The last page: 'A farm that runs itself, kept by good people, so the family can come home to rest, not to work.'",
+   "ref": "story.INTRO_OLD.1.2",
+   "who": "me",
+   "mood": "shocked",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "I came to sell this place, and I stayed. Now I know what for: finish his farm, find good people to keep it, then head home to Jakarta.",
+   "ref": "story.INTRO_OLD.2.2",
+   "who": "me",
+   "mood": "determined",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Every page is a step. I'll keep my place in the Story book, in the menu.",
+   "ref": "story.INTRO_OLD.3.2",
+   "who": "me",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Your place in the notebook is kept in the Story book (menu).",
+   "ref": "story.INTRO_TOAST",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "GH-1 runs on.",
+   "ref": "story.CARD.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Names on the door: {door_names}",
+   "ref": "story.CARD.1.1",
+   "who": "deposit_village",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Paid in full, straight-backed.",
+   "ref": "story.CARD.2.1",
+   "who": "deposit_self",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The turtle beach stays dark.",
+   "ref": "story.CARD.3.1",
+   "who": "ladu_beach",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Six rooms, run by Molaö.",
+   "ref": "story.CARD.4.1",
+   "who": "ladu_budi",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A stone carried.",
+   "ref": "story.CARD.5.1",
+   "who": "stone_carried",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Grandpa's notebook",
+   "ref": "story.KEEPSAKES.notebook.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "progress.ACHIEVEMENTS.46.1"
+   ]
+  },
+  {
+   "en": "GH-1, in pencil: every drawing, every crop note, and the last page.",
+   "ref": "story.KEEPSAKES.notebook.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Bu Sari's seed tin",
+   "ref": "story.KEEPSAKES.sari_tin.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The mouse-proof tin you bought for her husband's red rice.",
+   "ref": "story.KEEPSAKES.sari_tin.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Heirloom red rice",
+   "ref": "story.KEEPSAKES.red_rice.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Half of Bu Sari's red rice seed, kept safe until there's a bed for it.",
+   "ref": "story.KEEPSAKES.red_rice.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The first honey",
+   "ref": "story.KEEPSAKES.honey_jar.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "story.CHAINS.darto.2.title"
+   ]
+  },
+  {
+   "en": "The first jar from Pak Darto's hives, as Grandpa had every year.",
+   "ref": "story.KEEPSAKES.honey_jar.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Grandpa's spare PLC",
+   "ref": "story.KEEPSAKES.spare_plc.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "story.CHAINS.yuni.1.title"
+   ]
+  },
+  {
+   "en": "Found in a rice sack under the bed. It runs GH-2 now.",
+   "ref": "story.KEEPSAKES.spare_plc.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Kak Yuni's promise",
+   "ref": "story.KEEPSAKES.promise_yuni.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "She will keep the farm's machines running when you go home.",
+   "ref": "story.KEEPSAKES.promise_yuni.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Grandpa at the Löwatö",
+   "ref": "story.KEEPSAKES.photo.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Alidar at the Löwatö, stone on his shoulder, 1971.",
+   "ref": "story.KEEPSAKES.photo.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The farm's knot",
+   "ref": "story.KEEPSAKES.blessing.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "story.CHAINS.faogoli.2.title"
+   ]
+  },
+  {
+   "en": "Molaö has tied a knot in the village cord for the Mendrofa farm.",
+   "ref": "story.KEEPSAKES.blessing.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The Yasokhi family photo",
+   "ref": "story.KEEPSAKES.yasokhi_photo.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ferry, Rozi, Lina, Ama and Ina Yasokhi, and you.",
+   "ref": "story.KEEPSAKES.yasokhi_photo.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ama Dodo's empang plan",
+   "ref": "story.KEEPSAKES.empang_plan.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Make the pond bigger, add a jetty, and let people pay to fish.",
+   "ref": "story.KEEPSAKES.empang_plan.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ita's promise",
+   "ref": "story.KEEPSAKES.promise_ita.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "She will look after your animals, holidays now and every day once she qualifies.",
+   "ref": "story.KEEPSAKES.promise_ita.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Partner at Toko Hendra",
+   "ref": "story.KEEPSAKES.seed_counter.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Koh Hendra's seed counter, rare seeds from the city, at cost price.",
+   "ref": "story.KEEPSAKES.seed_counter.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ina Mawar's tip",
+   "ref": "story.KEEPSAKES.seed_tip.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "An old seed store in Gawalo keeps island seeds from the 1980s.",
+   "ref": "story.KEEPSAKES.seed_tip.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pak Jeremi's last record",
+   "ref": "story.KEEPSAKES.jeremi_record.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The last record his radio station played.",
+   "ref": "story.KEEPSAKES.jeremi_record.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pak Halawa's promise",
+   "ref": "story.KEEPSAKES.promise_halawa.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "He will manage the farm when you go home.",
+   "ref": "story.KEEPSAKES.promise_halawa.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Riding lessons",
+   "ref": "story.KEEPSAKES.ride.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pak Halawa taught you to ride a motorbike.",
+   "ref": "story.KEEPSAKES.ride.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Grandma's cake tin",
+   "ref": "story.KEEPSAKES.cake_tin.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "It goes back to Gawalo full of mangoes.",
+   "ref": "story.KEEPSAKES.cake_tin.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The nikah book",
+   "ref": "story.KEEPSAKES.nikah_page.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "story.CHAINS.zalukhu.0.title"
+   ]
+  },
+  {
+   "en": "Alidar and Aminah, their nikah at Masjid Talewu, June 1974.",
+   "ref": "story.KEEPSAKES.nikah_page.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The children's drawings",
+   "ref": "story.KEEPSAKES.drawings.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Twenty drawings of your farm, every PLC cabinet smiling.",
+   "ref": "story.KEEPSAKES.drawings.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pak Budi's six rooms",
+   "ref": "story.KEEPSAKES.budi_partner.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A key to the guesthouse behind Terminal Molaö. The tag says: 'Partners don't need boards.'",
+   "ref": "story.KEEPSAKES.budi_partner.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A jambu from his tree",
+   "ref": "story.KEEPSAKES.grave_jambu.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A jambu from the tree over his grave. He'd have said it was an answer. Or a jambu.",
+   "ref": "story.KEEPSAKES.grave_jambu.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pak Budi's site map",
+   "ref": "story.KEEPSAKES.santoso_map.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The hill, the turtle beach, and your farm in grey in the middle.",
+   "ref": "story.KEEPSAKES.santoso_map.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Alidar's Sowuli row",
+   "ref": "story.KEEPSAKES.sowuli_row.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "His row by the river path: mango, durian, coconut, jambu. Anyone passing may eat the fruit. He's still feeding people.",
+   "ref": "story.KEEPSAKES.sowuli_row.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Grandpa's guest tray",
+   "ref": "story.KEEPSAKES.folowi_tray.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Two cups, and two worn places on the rim where his thumbs always held it.",
+   "ref": "story.KEEPSAKES.folowi_tray.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A hand of Molaö's cord",
+   "ref": "story.KEEPSAKES.cord_knot.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "With this year's knot in it. Where the spring line crosses the beach, it runs on village land now.",
+   "ref": "story.KEEPSAKES.cord_knot.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Turtle nights",
+   "ref": "story.KEEPSAKES.turtle_watch.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ama Dodo's rules for Pantai Penyu, chalked on a board: no torches, no shouting, no pools.",
+   "ref": "story.KEEPSAKES.turtle_watch.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Papa's Kawöla",
+   "ref": "story.KEEPSAKES.ahmad_kawola.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "His going-away pouch, 1993. Soil from the kitchen garden, one seed from the big mango. Never taken, never planted.",
+   "ref": "story.KEEPSAKES.ahmad_kawola.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Your Kawöla",
+   "ref": "story.KEEPSAKES.kawola.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "From Nenek. Soil from GH-1's first bed, a seed from his mango. Keep it until you come home.",
+   "ref": "story.KEEPSAKES.kawola.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pak Sarumaha's hoe",
+   "ref": "story.KEEPSAKES.sari_hoe.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The handle is worn to his hand. It nearly fits yours.",
+   "ref": "story.KEEPSAKES.sari_hoe.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Darto's bee smoker",
+   "ref": "story.KEEPSAKES.bee_smoker.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Made in Sabah from a milk-powder tin. He doesn't need to hold on to Sabah any more.",
+   "ref": "story.KEEPSAKES.bee_smoker.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A 2019 invoice",
+   "ref": "story.KEEPSAKES.mango_invoice.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "An exercise-book page: 'GH-1 program, typed. Paid: 1 sack mango + 1 for Ina Yuni.' Grandpa wrote PAID IN FULL across it.",
+   "ref": "story.KEEPSAKES.mango_invoice.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The kentongan beater",
+   "ref": "story.KEEPSAKES.kentongan_beater.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The beater for Molaö's kentongan at the Balai Desa. Whoever holds it may call the village. He means it.",
+   "ref": "story.KEEPSAKES.kentongan_beater.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ama Yasokhi's kite string",
+   "ref": "story.KEEPSAKES.kite_string.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "From 1978. The kite is always new; the string holds.",
+   "ref": "story.KEEPSAKES.kite_string.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Little Dodo's knot",
+   "ref": "story.KEEPSAKES.dodo_knot.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A never-slip knot on a cord, the one Pak Usman gave him for his first catch. For a jetty, or for anyone who needs holding.",
+   "ref": "story.KEEPSAKES.dodo_knot.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ear tag no. 001",
+   "ref": "story.KEEPSAKES.ear_tag.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The first tag Ita clipped as a vet student. The calf's name on it is yours.",
+   "ref": "story.KEEPSAKES.ear_tag.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Akong's sempoa",
+   "ref": "story.KEEPSAKES.abacus.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Off the 1958 cart. One bead is a replacement; nobody knows which.",
+   "ref": "story.KEEPSAKES.abacus.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ina Mawar's answer",
+   "ref": "story.KEEPSAKES.mawar_reply.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Sealed, addressed in your hand: 'Filemon. Ask me out loud.'",
+   "ref": "story.KEEPSAKES.mawar_reply.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ina Mawar's red scarf",
+   "ref": "story.KEEPSAKES.red_scarf.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "So she can always find you in a crowd.",
+   "ref": "story.KEEPSAKES.red_scarf.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "ON AIR",
+   "ref": "story.KEEPSAKES.on_air_sign.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hand-painted sign from Radio Molaö's booth at Simpang Mangga.",
+   "ref": "story.KEEPSAKES.on_air_sign.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Si Biru's old horn",
+   "ref": "story.KEEPSAKES.biru_horn.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Yuni wired it to your gate. Three honks when the farm truck leaves.",
+   "ref": "story.KEEPSAKES.biru_horn.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The seventh letter",
+   "ref": "story.KEEPSAKES.seventh_letter.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Addressed 'Mendrofa, farm, Molaö. Delivered by hand.'",
+   "ref": "story.KEEPSAKES.seventh_letter.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pendeta Lase's float",
+   "ref": "story.KEEPSAKES.lase_float.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A cork net float. 'PENDETA' painted on it, and under that, smaller: 'floats'.",
+   "ref": "story.KEEPSAKES.lase_float.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Grandpa's spare kopiah",
+   "ref": "story.KEEPSAKES.kopiah.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "From the nail in the Masjid Talewu porch, a shopping list still folded in the band.",
+   "ref": "story.KEEPSAKES.kopiah.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ita's pump drawing",
+   "ref": "story.KEEPSAKES.pump_drawing.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "2015, crayon. Grandpa's pump, with a smiling PLC. Better than his.",
+   "ref": "story.KEEPSAKES.pump_drawing.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "dr. Rina's sun hat",
+   "ref": "story.KEEPSAKES.rina_hat.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "'Puskesmas Molaö' on the band. Wear it.",
+   "ref": "story.KEEPSAKES.rina_hat.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pak Budi's city shoes",
+   "ref": "story.KEEPSAKES.budi_shoes.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Polished once. Now a planter on your porch, chilies in both.",
+   "ref": "story.KEEPSAKES.budi_shoes.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Nenek's second tin",
+   "ref": "story.KEEPSAKES.mangga_tin.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Her cake tin, sent back once more with his mangoes, and returned with a note: 'Again.'",
+   "ref": "story.KEEPSAKES.mangga_tin.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Still there",
+   "ref": "story.LETTERS.l1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Assalamualaikum, cucu. Pak Halawa says you didn't go to the notary. I'm not cross. Sari says you're eating her eggs. Good. When you sit by him, you don't have to know the words. He knows who's there. Eat something green. Love, Nenek.",
+   "ref": "story.LETTERS.l1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The bored hour",
+   "ref": "story.LETTERS.l2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "So Yuni told you about the machine. The day it first watered by itself he made me stand in the greenhouse a whole hour to watch. I've never been so bored or so happy. If she wouldn't tell you the rest, she's right. That part is mine. Love, Nenek.",
+   "ref": "story.LETTERS.l2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A man in a good shirt",
+   "ref": "story.LETTERS.l3.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pak Budi came to Fitri's with a cake from Medan. I gave him tea and no signature. Don't be angry with your father. He left that house at eighteen and has carried it ever since. Plant the new land quickly. A growing field is hard to sell. Love, Nenek.",
+   "ref": "story.LETTERS.l3.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "After the planting",
+   "ref": "story.LETTERS.l4.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Thank you for having me. Fourteen months I couldn't sit on that step, and you made me. Sari made me take rice, Darto honey, and Halawa still won't take my fare. He didn't build a farm, cucu. He built a village around it. Phone your father. Love, Nenek.",
+   "ref": "story.LETTERS.l4.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The storm",
+   "ref": "story.LETTERS.l5.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "I heard the storm on Radio Hulayo and didn't sleep. Then Yuni phoned: you rang the kentongan yourself, and half of Molaö came, even Pak Budi. So now you know about his hands. Come to Gawalo with Pak Halawa. Not on the phone. Love, Nenek.",
+   "ref": "story.LETTERS.l5.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Good people",
+   "ref": "story.LETTERS.l6.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "progress.ACHIEVEMENTS.49.1"
+   ]
+  },
+  {
+   "en": "Yuni, Ita and Pak Halawa: he'd have picked the same three. You held that cord the way he held a screwdriver at the end, carefully. Molaö has tied its knot. I'm making cake. Don't you dare leave the island without passing my gate. Love, Nenek.",
+   "ref": "story.LETTERS.l6.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Home",
+   "ref": "story.LETTERS.l7.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "I'm writing this on his step. I've slept every afternoon this week. The robot picked forty kilos on Tuesday and nobody asked me to lift one. He kept his promise after all, through you. The last page is done. The next is yours. Love, Nenek.",
+   "ref": "story.LETTERS.l7.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Nak",
+   "ref": "story.LETTERS.p1_village.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "story.LETTERS.p1_self.0"
+   ]
+  },
+  {
+   "en": "Nak. Ama Faogöli phoned me. Me! Half of Molaö put coins into my debt, and their names are on Bapak's door. I sat in the car park an hour. I've booked a flight. Don't tell Nenek. Papa.",
+   "ref": "story.LETTERS.p1_village.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Nak. You paid my debt from his tomatoes. I was angry, then proud, then angry that I was proud. I'm coming home at Lebaran, on my own feet. Keep my pouch till then, if you find it. Papa.",
+   "ref": "story.LETTERS.p1_self.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "From the other side",
+   "ref": "story.LETTERS.b1_beach.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Bos. My mother laughed at my feet for three days, then put me to work. Rice is like your PLC: plant right, then wait. Nobody passed me the cord, and it was the kindest thing anyone did for me all year. Salam to the turtles. Budi.",
+   "ref": "story.LETTERS.b1_beach.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "From the front desk",
+   "ref": "story.LETTERS.b1_budi.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Bos. Six rooms, full for Pekan Talewu. Ina Mawar's son-in-law runs the desk, Rozi does the PLC tour, I wash dishes. Teguh calls it a pilot. My boots call it home. Klaten after this season. Really. Budi.",
+   "ref": "story.LETTERS.b1_budi.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Status report",
+   "ref": "story.LETTERS.y1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Photo attached: GH-2's vent motor, which blinked at 03:12. Diagnosis: a gecko. Prognosis: evicted. Mama's foot is healing. dr. Rina says 'slowly', and this time I don't mind. Copy? Yuni.",
+   "ref": "story.LETTERS.y1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Passed!",
+   "ref": "story.LETTERS.i1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Anatomy exam passed! The calf has a fan club at the faculty, because I show everyone her photo. Holidays I'm yours, and once I qualify, every day. Bapak sings to the pigs again, so they're fine. Ita.",
+   "ref": "story.LETTERS.i1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ita, from Medan",
+   "ref": "story.LETTERS.i1.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Planted",
+   "ref": "story.LETTERS.b2_beach.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Bos. My city shoes, posted with chili seedlings in both. Mother says they're the most useful thing I ever bought. Bu Sari taught me to hold a seedling. Mother says Bu Sari is too kind. Budi.",
+   "ref": "story.LETTERS.b2_beach.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Received",
+   "ref": "story.LETTERS.ndruru_penpal.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Mendrofa. Your letter arrived. I delivered it to myself, by hand. First letter addressed to me in nine years that wasn't a bill. Strictly confidential: I kept the envelope. Ndruru.",
+   "ref": "story.LETTERS.ndruru_penpal.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Medan",
+   "ref": "story.LETTERS.y_lase.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pendeta Mendrofa, ha. Trial passed, second team. Papa came. Front row. He sang. Everyone moved seats. Yonatan.",
+   "ref": "story.LETTERS.y_lase.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Sit with Grandpa at his grave",
+   "ref": "story.FLAG_LABEL.grave",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "See Nenek in Gawalo",
+   "ref": "story.FLAG_LABEL.nenek_town",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Tell Papa about his pouch",
+   "ref": "story.FLAG_LABEL.papa_called",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ring the kentongan",
+   "ref": "story.FLAG_LABEL.kentongan",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The paper in the pump lid",
+   "ref": "story.FLAG_LABEL.receipt",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Carry a stone to the Löwatö",
+   "ref": "story.FLAG_LABEL.stone_carried",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Decide how to settle Papa's tanda jadi",
+   "ref": "story.CHOICE_LABEL.deposit",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Speak at the Ladunö",
+   "ref": "story.CHOICE_LABEL.ladunoe",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Return Papa's tanda jadi",
+   "ref": "story.FUNDS.tanda_jadi.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pak Budi's table at the warung",
+   "ref": "story.FUNDS.tanda_jadi.where",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The farm's share of the turtle beach",
+   "ref": "story.FUNDS.pantai_penyu.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "the Balai Desa",
+   "ref": "story.FUNDS.pantai_penyu.where",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "story.FUNDS.sowahau.where"
+   ]
+  },
+  {
+   "en": "The guesthouse kitchen, and red torches for turtle nights",
+   "ref": "story.FUNDS.rumah_singgah.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "the guesthouse",
+   "ref": "story.FUNDS.rumah_singgah.where",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Host a Sowahau",
+   "ref": "story.FUNDS.sowahau.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "2019. First kangkung of GH-1, 2.4 kg. Crooked rows. Kangkung forgives everything. Start with what forgives you.",
+   "ref": "story.NOTES.mn_kangkung.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Aminah's lamp is on in Gawalo. I can't see it from here, but I know which window.",
+   "ref": "story.NOTES.mn_lamp.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "When it breaks, don't kick it. Ask what it wanted. Machines only ever want one thing at a time. People want three.",
+   "ref": "story.NOTES.mn_fault.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The sun knows more than the clock. The clock only knows Monday.",
+   "ref": "story.NOTES.mn_light.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "West field from Ama Dodo's uncle, paid over two seasons in instalments and fish. Don't tell Aminah about the fish.",
+   "ref": "story.NOTES.mn_fish.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Spring line, 1990. Zalukhu and I, three weeks. Molaö men dug the top, Talewu men the bottom. Whoever brings your water, you owe for life.",
+   "ref": "story.NOTES.mn_spring.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Monday bus to Gawalo. Halawa won't take my fare, so I pay in mangoes and he pretends not to want them. One day I'll ride it one way.",
+   "ref": "story.NOTES.mn_monday.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "1971, home from Medan. My stone wouldn't go on, so I built a lever. I promised nobody in Molaö would carry water uphill. Aminah said I showed off.",
+   "ref": "story.NOTES.mn_stone.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "2024. A Java man with clean shoes asked my price. I gave him a mango and no answer. His hands have farmed, I think. His shoes haven't.",
+   "ref": "story.NOTES.mn_shoes.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "If you're reading this in a storm: it holds. If the spring pump stops, ring the kentongan. Nothing on this coast holds alone.",
+   "ref": "story.NOTES.mn_storm.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ordered the robot. Yuni says I'm mad. Yuni doesn't know how long a tomato row is when your hands won't close.",
+   "ref": "story.NOTES.mn_robot.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "1993. I told Ahmad he'd only ever build other people's water. He left his Kawöla on the step. Seed's dead, surely. Keeping it.",
+   "ref": "story.NOTES.mn_pouch.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "RSUD Gawalo, 2021. The doctor said the word in English. I'll tell Aminah when the farm is finished, so she knows I stopped because I was done, not sick.",
+   "ref": "story.NOTES.mn_receipt.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "If you're reading this, it runs. Now go and sit with your Nenek. Not here. Her chairs are better.",
+   "ref": "story.NOTES.mn_last.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  }
+ ]
+}

@@ -1,0 +1,3180 @@
+{
+ "_meta": {
+  "chunk": "T3",
+  "lang": "id",
+  "source_rev": "1c03b37"
+ },
+ "entries": [
+  {
+   "en": "Hm. Mendrofa. City shoes. The pigs heard you first.",
+   "ref": "talk_market.POOLS.zebua.greet.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hm. Mendrofa. Sepatu kota. Babi-babi dengar kamu duluan."
+  },
+  {
+   "en": "Pak Zebua. Cows, pigs, hens, and Ita, who runs all of them. Anything hard, ask Ita.",
+   "ref": "talk_market.POOLS.zebua.greet.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pak Zebua. Sapi, babi, ayam, dan Ita, yang mengurus semuanya. Yang susah, tanya Ita."
+  },
+  {
+   "en": "Hm. You again. The cows looked up. They don't do that for everyone.",
+   "ref": "talk_market.POOLS.zebua.greet.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hm. Kamu lagi. Sapi-sapi menoleh. Mereka tidak begitu ke sembarang orang."
+  },
+  {
+   "en": "Ita says your hens look healthier than ours. She's competitive. I'm not. Hm. Ours are fine.",
+   "ref": "talk_market.POOLS.zebua.greet.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kata Ita ayammu lebih sehat dari ayam kami. Dia suka bersaing. Saya tidak. Hm. Ayam kami baik-baik saja."
+  },
+  {
+   "en": "Our neighbour up the road. The pigs know your footsteps now. So does the rooster. Sorry.",
+   "ref": "talk_market.POOLS.zebua.greet.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tetangga kami di atas jalan. Babi-babi sudah hafal langkahmu. Ayam jago juga. Maaf."
+  },
+  {
+   "en": "Sit. Marta's bringing the two cups. Water first. She'll check.",
+   "ref": "talk_market.POOLS.zebua.greet.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Duduk. Marta bawa dua gelas. Air dulu. Dia akan periksa."
+  },
+  {
+   "en": "Ya'ahowu, family. Ita told me to say that. Hm. I'd have said it anyway.",
+   "ref": "talk_market.POOLS.zebua.greet.3.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ya'ahowu, keluarga. Ita yang suruh saya bilang begitu. Hm. Saya juga akan bilang."
+  },
+  {
+   "en": "There you are. I kept you the shade. Don't tell Yoel. It's his shade.",
+   "ref": "talk_market.POOLS.zebua.greet.3.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nah, itu kamu. Saya simpankan tempat teduh. Jangan bilang Yoel. Itu tempat teduhnya."
+  },
+  {
+   "en": "A pig is a savings account with ears. The bank in Gawalo has no ears.",
+   "ref": "talk_market.POOLS.zebua.chat.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Babi itu tabungan bertelinga. Bank di Gawalo tidak punya telinga."
+  },
+  {
+   "en": "The cows think they own the ranch. I've stopped arguing. They have better lawyers.",
+   "ref": "talk_market.POOLS.zebua.chat.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sapi-sapi merasa peternakan ini milik mereka. Saya sudah berhenti berdebat. Pengacara mereka lebih bagus."
+  },
+  {
+   "en": "My cousin Darto keeps bees on the hill. Every time I mend the fence, his bees come and supervise.",
+   "ref": "talk_market.POOLS.zebua.chat.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sepupu saya Darto pelihara lebah di bukit. Tiap saya perbaiki pagar, lebahnya datang mengawasi."
+  },
+  {
+   "en": "Marta runs the money. I run after the pigs. She has the harder job. Don't tell her I said so.",
+   "ref": "talk_market.POOLS.zebua.chat.3",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Marta yang pegang uang. Saya yang kejar babi. Kerjanya lebih berat. Jangan bilang saya bilang begitu."
+  },
+  {
+   "en": "Yoel is fifteen and lazy as a cat in the sun. But the hens lay for him. I don't know what he says to them.",
+   "ref": "talk_market.POOLS.zebua.chat.4",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Yoel lima belas tahun, malasnya seperti kucing berjemur. Tapi ayam bertelur untuk dia. Entah apa yang dia bisikkan."
+  },
+  {
+   "en": "Pak Jeremi's big sheep got into my cow field again. Big sheep, loud man. Both looked surprised to see me.",
+   "ref": "talk_market.POOLS.zebua.chat.5",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Domba besar Pak Jeremi masuk ladang sapi saya lagi. Domba besar, orang berisik. Dua-duanya kaget lihat saya."
+  },
+  {
+   "en": "Ina Mawar sells my piglets on Fridays. She talks the buyer up so high I feel sorry for him. Not sorry enough.",
+   "ref": "talk_market.POOLS.zebua.chat.6",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ina Mawar jual anak babi saya tiap Jumat. Harganya dia naikkan sampai saya kasihan pada pembelinya. Tapi tidak terlalu."
+  },
+  {
+   "en": "Your grandfather fixed my water pump once with a hair clip. Still works. Hm. The clip was Marta's.",
+   "ref": "talk_market.POOLS.zebua.chat.7",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kakekmu pernah perbaiki pompa air saya pakai jepit rambut. Masih jalan. Hm. Jepitnya punya Marta."
+  },
+  {
+   "en": "Somebody feeds my cows biscuits. Ita is investigating. If I were them, I'd be scared.",
+   "ref": "talk_market.POOLS.zebua.chat.8",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ada yang kasih sapi saya biskuit. Ita sedang menyelidiki. Kalau saya pelakunya, saya takut."
+  },
+  {
+   "en": "dr. Rina taught Ita to stitch on a banana skin. Now every banana in our house has stitches. Hm.",
+   "ref": "talk_market.POOLS.zebua.chat.9",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "dr. Rina ajari Ita menjahit di kulit pisang. Sekarang semua pisang di rumah kami ada jahitannya. Hm."
+  },
+  {
+   "en": "Clean water every morning. A sick cow costs more than a clean bucket. My father said that. He said little else.",
+   "ref": "talk_market.POOLS.zebua.chat.10",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Air bersih tiap pagi. Sapi sakit lebih mahal dari ember bersih. Kata ayah saya. Cuma itu yang dia bilang."
+  },
+  {
+   "en": "Rain. Pens get muddy, pigs get happy. One of us is happy.",
+   "ref": "talk_market.POOLS.zebua.lines.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hujan. Kandang becek, babi senang. Salah satu dari kami senang."
+  },
+  {
+   "en": "Storm. I'll be up all night checking the pens. Marta says I worry like a hen. Hens are right to worry.",
+   "ref": "talk_market.POOLS.zebua.lines.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Badai. Semalaman saya akan cek kandang. Kata Marta saya cemas seperti induk ayam. Induk ayam memang pantas cemas."
+  },
+  {
+   "en": "Clear sky. Cows out, hay drying, Yoel nowhere to be found. A normal good day.",
+   "ref": "talk_market.POOLS.zebua.lines.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Langit cerah. Sapi keluar, jerami kering, Yoel entah di mana. Hari baik yang biasa."
+  },
+  {
+   "en": "Hot. The pigs found the only mud on the island. I'm thinking of joining them.",
+   "ref": "talk_market.POOLS.zebua.lines.3.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Panas. Babi-babi menemukan satu-satunya lumpur di pulau ini. Saya mau ikut."
+  },
+  {
+   "en": "Storm again. I didn't walk over to check your pens this time. Your machine does it. Hm. I miss the walk.",
+   "ref": "talk_market.POOLS.zebua.lines.4.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Badai lagi. Kali ini saya tidak jalan ke kandangmu. Mesinmu yang cek. Hm. Saya rindu jalannya."
+  },
+  {
+   "en": "Dry season. Grass goes brown, hay goes up, and Marta goes quiet over the money book.",
+   "ref": "talk_market.POOLS.zebua.lines.5.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kemarau. Rumput cokelat, harga jerami naik, dan Marta diam di depan buku uang."
+  },
+  {
+   "en": "Kemarau. I carry water to the far pen twice a day. Your grandfather said that's what pipes are for.",
+   "ref": "talk_market.POOLS.zebua.lines.6.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kemarau. Saya angkut air ke kandang jauh dua kali sehari. Kata kakekmu, untuk itulah ada pipa."
+  },
+  {
+   "en": "Pancaroba. Clouds in the afternoon, mosquitoes at night, and Ita reading dosage leaflets out loud.",
+   "ref": "talk_market.POOLS.zebua.lines.7.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pancaroba. Awan sore, nyamuk malam, dan Ita membacakan brosur dosis keras-keras."
+  },
+  {
+   "en": "The wind's turning. Calves come early when the weather changes. Ask Ita why. She'll tell you. At length.",
+   "ref": "talk_market.POOLS.zebua.lines.8.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Angin berbalik. Anak sapi lahir cepat kalau cuaca berubah. Tanya Ita kenapa. Dia akan jelaskan. Panjang."
+  },
+  {
+   "en": "Wet season. Fresh grass everywhere, and the cows act like they invented it.",
+   "ref": "talk_market.POOLS.zebua.lines.9.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Musim hujan. Rumput segar di mana-mana, dan sapi-sapi berlagak mereka yang menemukannya."
+  },
+  {
+   "en": "Everything's mud. I lost a boot this week. I think the sow is wearing it.",
+   "ref": "talk_market.POOLS.zebua.lines.10.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Semua lumpur. Sepatu bot saya hilang satu minggu ini. Saya rasa induk babi yang pakai."
+  },
+  {
+   "en": "Rains ending. Ground's still soft. Good time to fix fences, before the pigs notice.",
+   "ref": "talk_market.POOLS.zebua.lines.11.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hujan reda. Tanah masih lunak. Waktu yang pas perbaiki pagar, sebelum babi sadar."
+  },
+  {
+   "en": "Pancaroba again. Marta says we buy hay early this year. We'll see.",
+   "ref": "talk_market.POOLS.zebua.lines.12.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pancaroba lagi. Kata Marta tahun ini kita beli jerami lebih awal. Kita lihat saja."
+  },
+  {
+   "en": "Hari Sowaya. Last year Ina Mawar sang a verse about my belly. The whole ring shouted Olayo. Hm. It was true.",
+   "ref": "talk_market.POOLS.zebua.lines.13.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hari Sowaya. Tahun lalu Ina Mawar menyanyikan satu bait tentang perut saya. Seluruh lingkaran berteriak Olayo. Hm. Memang benar."
+  },
+  {
+   "en": "Hari Ulayang. Ita carried her stone up the Löwatö at sixteen. Promised the village a vet. Wouldn't let me help.",
+   "ref": "talk_market.POOLS.zebua.lines.14.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hari Ulayang. Ita mengangkat batunya ke Löwatö umur enam belas. Berjanji pada desa: seorang dokter hewan. Tidak mau saya bantu."
+  },
+  {
+   "en": "Hari Sowuli. I always bring a mango seedling. Who plants a mango plants for a stranger. Usually the stranger is Yoel.",
+   "ref": "talk_market.POOLS.zebua.lines.15.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hari Sowuli. Saya selalu bawa bibit mangga. Yang menanam mangga, menanam untuk orang asing. Biasanya orang asingnya Yoel."
+  },
+  {
+   "en": "Pekan Talewu. Ita carries the milk, I carry her prize, Yoel carries nothing and eats everything.",
+   "ref": "talk_market.POOLS.zebua.lines.16.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pekan Talewu. Ita bawa susu, saya bawa hadiahnya, Yoel tidak bawa apa-apa dan makan semuanya."
+  },
+  {
+   "en": "Malam Sinaru. A lamp for my brother in Batam. He sends money, and photos of his new shoes.",
+   "ref": "talk_market.POOLS.zebua.lines.17.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Malam Sinaru. Satu lampu untuk adik saya di Batam. Dia kirim uang, dan foto sepatu barunya."
+  },
+  {
+   "en": "Malam Sinaru. One lamp facing the sea for Ita in Medan. Marta lit it. I moved it a hand closer to the water.",
+   "ref": "talk_market.POOLS.zebua.lines.18.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Malam Sinaru. Satu lampu menghadap laut untuk Ita di Medan. Marta yang menyalakan. Saya geser sejengkal lebih dekat ke air."
+  },
+  {
+   "en": "Still up? I sing to the pigs about now. Off key. They sing back. Also off key.",
+   "ref": "talk_market.POOLS.zebua.lines.19.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Belum tidur? Jam segini saya bernyanyi untuk babi. Sumbang. Mereka balas bernyanyi. Sumbang juga."
+  },
+  {
+   "en": "Ita reads under her blanket with a torch. Anatomy. She thinks I can't see the light. Hm.",
+   "ref": "talk_market.POOLS.zebua.lines.20.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ita membaca di balik selimut pakai senter. Anatomi. Dia kira saya tidak lihat cahayanya. Hm."
+  },
+  {
+   "en": "Five o'clock milking. Ita milks, I hold the bucket, the rooster supervises. I hate that rooster.",
+   "ref": "talk_market.POOLS.zebua.lines.21.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Perah susu jam lima. Ita memerah, saya pegang ember, ayam jago mengawasi. Saya benci ayam jago itu."
+  },
+  {
+   "en": "The calf stands every morning now. Ita named her. Won't tell me the name. Says I'd laugh. Hm. I would.",
+   "ref": "talk_market.POOLS.zebua.lines.22.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Anak sapi itu sekarang berdiri tiap pagi. Ita yang kasih nama. Tidak mau bilang namanya. Katanya saya akan tertawa. Hm. Memang."
+  },
+  {
+   "en": "Marta said wait. Marta is usually right. Ita is usually righter. And you had the vet kit. Hm. Thank you.",
+   "ref": "talk_market.POOLS.zebua.lines.23.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Marta bilang tunggu. Marta biasanya benar. Ita biasanya lebih benar. Dan kamu bawa kotak obat hewan. Hm. Terima kasih."
+  },
+  {
+   "en": "The exam's in Medan next month. She studies at dinner. I know what a rumen is now. I didn't want to.",
+   "ref": "talk_market.POOLS.zebua.lines.24.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ujiannya di Medan bulan depan. Dia belajar sambil makan malam. Saya jadi tahu apa itu rumen. Saya tidak mau tahu."
+  },
+  {
+   "en": "She practised on your hens. Your hens have complained. To me. Hm. I told them to take it up with Ita.",
+   "ref": "talk_market.POOLS.zebua.lines.25.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dia latihan di ayammu. Ayammu sudah mengeluh. Ke saya. Hm. Saya suruh mereka bicara dengan Ita."
+  },
+  {
+   "en": "The whole village paid. Koh Hendra says he didn't. The envelope had his handwriting. Hm.",
+   "ref": "talk_market.POOLS.zebua.lines.26.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Seluruh desa ikut bayar. Koh Hendra bilang dia tidak. Amplopnya tulisan tangan dia. Hm."
+  },
+  {
+   "en": "Ita's in Medan for term. Yoel milks now. Ita checks him by video. He's never been so afraid of a phone.",
+   "ref": "talk_market.POOLS.zebua.lines.27.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ita di Medan selama semester. Sekarang Yoel yang memerah. Ita cek dia lewat video. Belum pernah dia setakut itu pada ponsel."
+  },
+  {
+   "en": "Hm. Your water runs on the sun now. Mine runs on Yoel. Yoel runs on rice.",
+   "ref": "talk_market.POOLS.zebua.lines.28.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hm. Airmu sekarang jalan pakai matahari. Air saya jalan pakai Yoel. Yoel jalan pakai nasi."
+  },
+  {
+   "en": "A man in a shiny car asked me the way to your farm. I sent him the long way. Past the pigs. Downwind.",
+   "ref": "talk_market.POOLS.zebua.lines.29.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Orang bermobil mengilap tanya jalan ke kebunmu. Saya kirim lewat jalan jauh. Lewat babi. Searah angin."
+  },
+  {
+   "en": "Your Nenek came to see the calf named Jeremi. Then she asked if the next one could be Alidar. Hm. Yes.",
+   "ref": "talk_market.POOLS.zebua.lines.30.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nenek kamu datang lihat anak sapi bernama Jeremi. Lalu dia tanya apa yang berikutnya boleh dinamai Alidar. Hm. Boleh."
+  },
+  {
+   "en": "They say your farm picked its own tomatoes in the storm. Hm. I'd like a cow that milks itself. Don't tell Ita.",
+   "ref": "talk_market.POOLS.zebua.lines.31.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Katanya kebunmu memetik tomatnya sendiri waktu badai. Hm. Saya mau sapi yang memerah dirinya sendiri. Jangan bilang Ita."
+  },
+  {
+   "en": "Ita told the whole market she keeps your animals now. She wrote it on a card. In pen.",
+   "ref": "talk_market.POOLS.zebua.lines.32.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ita bilang ke seluruh pasar dia sekarang yang urus hewanmu. Dia tulis di kartu. Pakai pulpen."
+  },
+  {
+   "en": "The dent in your grandfather's tailgate. I asked him once why he kept it. 'So I remember I was useful.' Hm. Same as you.",
+   "ref": "talk_market.POOLS.zebua.lines.33.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Penyok di bak belakang mobil kakekmu. Pernah saya tanya kenapa tidak diperbaiki. 'Supaya ingat saya pernah berguna.' Hm. Sama sepertimu."
+  },
+  {
+   "en": "Ita says you're family. Ita's always right. Hm. I just wanted to say it out loud once.",
+   "ref": "talk_market.POOLS.zebua.lines.34.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kata Ita kamu keluarga. Ita selalu benar. Hm. Saya cuma mau mengucapkannya keras-keras sekali."
+  },
+  {
+   "en": "Ita checks your cows by video from Medan, and Yoel checks them in person. The cows prefer the video. Come back.",
+   "ref": "talk_market.POOLS.zebua.lines.35.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ita cek sapimu lewat video dari Medan, dan Yoel cek langsung. Sapi-sapi lebih suka videonya. Pulanglah."
+  },
+  {
+   "en": "Ita stood by your grandfather's pickup today. Touched the dent. 'My door,' she said. Hm. Good that someone asked.",
+   "ref": "talk_market.POOLS.zebua.lines.36.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hari ini Ita berdiri di samping mobil bak kakekmu. Menyentuh penyoknya. 'Pintuku,' katanya. Hm. Bagus ada yang bertanya."
+  },
+  {
+   "en": "Ita has a card over her bed: 'Twice. Anatomy.' She reads it before she studies. Your doing. Hm.",
+   "ref": "talk_market.POOLS.zebua.lines.37.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Di atas tempat tidur Ita ada kartu: 'Dua kali. Anatomi.' Dia baca sebelum belajar. Gara-gara kamu. Hm."
+  },
+  {
+   "en": "I told Ita: villages are patient. She looked at me like I'd grown a second head. Then she hugged me.",
+   "ref": "talk_market.POOLS.zebua.lines.38.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Saya bilang ke Ita: desa itu sabar. Dia lihat saya seperti kepala saya tumbuh dua. Lalu dia peluk saya."
+  },
+  {
+   "en": "Yoel read me a sack today. Got the dose wrong. I knew it was wrong. I knew! Hm. Maybe I read more than I thought.",
+   "ref": "talk_market.POOLS.zebua.lines.39.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Yoel bacakan karung untuk saya hari ini. Dosisnya salah. Saya tahu itu salah. Saya tahu! Hm. Mungkin saya bisa baca lebih dari yang saya kira."
+  },
+  {
+   "en": "Bu Ernita's class, Wednesday. I sat at the back. I read a whole word. SAPI. Cow. Hm. You can laugh.",
+   "ref": "talk_market.POOLS.zebua.lines.40.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kelas Bu Ernita, Rabu. Saya duduk di belakang. Saya baca satu kata utuh. SAPI. Hm. Silakan tertawa."
+  },
+  {
+   "en": "Hm. Dinner and pudding in one go. Marta will think I bought it. Let her.",
+   "ref": "talk_market.POOLS.zebua.love",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hm. Makan malam dan puding sekaligus. Marta akan kira saya yang beli. Biar saja."
+  },
+  {
+   "en": "Hm. Useful. Thank you. The pigs will want to sniff it first.",
+   "ref": "talk_market.POOLS.zebua.like",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hm. Berguna. Terima kasih. Babi-babi pasti mau mengendusnya dulu."
+  },
+  {
+   "en": "Milk. Forty litres every morning, and you bring me milk. Hm. I dream in milk.",
+   "ref": "talk_market.POOLS.zebua.dislike",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Susu. Empat puluh liter tiap pagi, dan kamu bawakan saya susu. Hm. Saya bermimpi susu."
+  },
+  {
+   "en": "Ita",
+   "ref": "talk_market.POOLS.zebua.topics.ita.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ita"
+  },
+  {
+   "en": "My father ranched here, and his father. The cows think they own it. They're nearly right.",
+   "ref": "talk_market.POOLS.zebua.topics.you.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ayah saya beternak di sini, dan kakek saya. Sapi-sapi merasa ini milik mereka. Hampir benar."
+  },
+  {
+   "en": "I'm not a talker. Marta talks, Ita explains, Yoel eats. I'm the one who nods.",
+   "ref": "talk_market.POOLS.zebua.topics.you.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Saya bukan tukang bicara. Marta bicara, Ita menjelaskan, Yoel makan. Saya yang mengangguk."
+  },
+  {
+   "en": "Sunday is church. Only day I wear shoes. The pigs don't recognise me.",
+   "ref": "talk_market.POOLS.zebua.topics.you.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Minggu ke gereja. Satu-satunya hari saya pakai sepatu. Babi-babi tidak mengenali saya."
+  },
+  {
+   "en": "A monitor lizard keeps sniffing round the coops. Ita gave him a name. She names everything. Even the enemy.",
+   "ref": "talk_market.POOLS.zebua.topics.news.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ada biawak yang terus mengendus di sekitar kandang ayam. Ita kasih dia nama. Dia menamai semuanya. Musuh juga."
+  },
+  {
+   "en": "Ita won the milk-carrying race again. Didn't spill a drop. Yoel spilled the cup he was drinking from.",
+   "ref": "talk_market.POOLS.zebua.topics.news.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ita menang lomba angkut susu lagi. Tidak tumpah setetes pun. Yoel menumpahkan gelas yang sedang dia minum."
+  },
+  {
+   "en": "The new calf is called Jeremi. Pak Jeremi cried. Then he did his radio voice at her. The calf ran.",
+   "ref": "talk_market.POOLS.zebua.topics.news.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Anak sapi baru namanya Jeremi. Pak Jeremi menangis. Lalu dia pakai suara radionya ke dia. Anak sapinya lari."
+  },
+  {
+   "en": "She was born in the back of your grandfather's pickup. Rain, night. He held the umbrella. I was chasing a pig.",
+   "ref": "talk_market.POOLS.zebua.topics.ita.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dia lahir di bak belakang mobil kakekmu. Hujan, malam. Kakekmu yang pegang payung. Saya sedang kejar babi."
+  },
+  {
+   "en": "She reads the dosage leaflets out loud for me. My eyes, you know. Hm. My eyes are fine.",
+   "ref": "talk_market.POOLS.zebua.topics.ita.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dia bacakan brosur dosis keras-keras untuk saya. Mata saya, kamu tahu. Hm. Mata saya baik-baik saja."
+  },
+  {
+   "en": "She wants to be the first vet on the north coast. We'll see. ...Hm. I already see.",
+   "ref": "talk_market.POOLS.zebua.topics.ita.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dia mau jadi dokter hewan pertama di pantai utara. Kita lihat. ...Hm. Saya sudah lihat."
+  },
+  {
+   "en": "Hm. Ina Mawar wants more for Friday. Bring {what} by day {day}? If I forget to say thanks, ask Ita.",
+   "ref": "talk_market.POOLS.zebua.ask",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hm. Ina Mawar mau lebih banyak untuk Jumat. Bawa {what} paling lambat hari {day}? Kalau saya lupa bilang terima kasih, tanya Ita."
+  },
+  {
+   "en": "Hm. Good. Ita says you're part of the ranch now. I don't argue with Ita.",
+   "ref": "talk_market.POOLS.zebua.thanks",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hm. Bagus. Kata Ita kamu sekarang bagian dari peternakan. Saya tidak membantah Ita."
+  },
+  {
+   "en": "Ita shows you how to milk without getting kicked. You only get kicked once. Pak Zebua holds the bucket and says 'Hm.' Two litres of milk go in your basket.",
+   "ref": "talk_market.POOLS.zebua.act",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ita mengajarimu memerah tanpa ditendang. Kamu cuma ditendang sekali. Pak Zebua memegang ember dan bilang 'Hm.' Dua liter susu masuk keranjangmu."
+  },
+  {
+   "en": "Welcome, welcome! Koh Hendra, Toko Lim Jaya. Born behind this counter. Today's special: me. Free. Limited time.",
+   "ref": "talk_market.POOLS.hendra.greet.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Selamat datang, selamat datang! Koh Hendra, Toko Lim Jaya. Lahir di balik meja ini. Menu spesial hari ini: saya. Gratis. Waktu terbatas."
+  },
+  {
+   "en": "A new face! A customer. Possibly a land seller. Very interesting.",
+   "ref": "talk_market.POOLS.hendra.greet.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Wajah baru! Pelanggan. Mungkin penjual tanah. Menarik sekali."
+  },
+  {
+   "en": "My regular! For you, the friends' price. Almost.",
+   "ref": "talk_market.POOLS.hendra.greet.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Langganan saya! Untukmu, harga teman. Hampir."
+  },
+  {
+   "en": "Ah, the Mendrofa farm. Your eggs sold before Ina Mawar's. Don't tell her. Actually, tell her.",
+   "ref": "talk_market.POOLS.hendra.greet.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ah, kebun Mendrofa. Telurmu laku duluan sebelum telur Ina Mawar. Jangan bilang dia. Eh, bilang saja."
+  },
+  {
+   "en": "Partner-in-waiting! Sit, sit. Ci Ling made tea. She wrote it down, but sit.",
+   "ref": "talk_market.POOLS.hendra.greet.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Calon mitra! Duduk, duduk. Ci Ling bikin teh. Sudah dia catat, tapi duduk saja."
+  },
+  {
+   "en": "Come in, come in. I closed the ledger for you. Five minutes. Don't make it six.",
+   "ref": "talk_market.POOLS.hendra.greet.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Masuk, masuk. Buku kas saya tutup untukmu. Lima menit. Jangan sampai enam."
+  },
+  {
+   "en": "My friend. I don't say that to customers. Write it down: today Hendra said friend.",
+   "ref": "talk_market.POOLS.hendra.greet.3.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Teman saya. Saya tidak bilang begitu ke pelanggan. Catat: hari ini Hendra bilang teman."
+  },
+  {
+   "en": "Ah, you. Akong would have liked you. He liked anyone who counted twice.",
+   "ref": "talk_market.POOLS.hendra.greet.3.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ah, kamu. Akong pasti suka kamu. Dia suka siapa saja yang menghitung dua kali."
+  },
+  {
+   "en": "Akong came from Gawalo in 1958 with one cart: salt fish, kerosene, needles. I came from the back room with a calculator. Expansion!",
+   "ref": "talk_market.POOLS.hendra.chat.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Akong datang dari Gawalo tahun 1958 dengan satu gerobak: ikan asin, minyak tanah, jarum. Saya datang dari ruang belakang dengan kalkulator. Ekspansi!"
+  },
+  {
+   "en": "Ina Mawar and I have argued over one sack of sugar for twenty years. Neither of us will win. That's the fun.",
+   "ref": "talk_market.POOLS.hendra.chat.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ina Mawar dan saya sudah dua puluh tahun berdebat soal satu karung gula. Tidak ada yang bakal menang. Justru itu serunya."
+  },
+  {
+   "en": "Kevin studies computers in Medan. He calls Akong's counter 'legacy infrastructure'. Legacy. Haiya.",
+   "ref": "talk_market.POOLS.hendra.chat.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kevin kuliah komputer di Medan. Dia sebut meja Akong 'infrastruktur warisan'. Warisan. Haiya."
+  },
+  {
+   "en": "My Cindy haggled the Gawalo supplier down twelve percent. Sixteen years old. I wept. With pride. Also loss.",
+   "ref": "talk_market.POOLS.hendra.chat.3",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Cindy saya menawar pemasok Gawalo turun dua belas persen. Umur enam belas. Saya menangis. Bangga. Juga rugi."
+  },
+  {
+   "en": "Rounding is theft with good manners. Ninety-nine is ninety-nine. Write it down.",
+   "ref": "talk_market.POOLS.hendra.chat.4",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pembulatan itu pencurian yang sopan. Sembilan puluh sembilan ya sembilan puluh sembilan. Catat."
+  },
+  {
+   "en": "Ci Ling keeps the till. People call me stingy. They've never met Ci Ling. I'm the soft one.",
+   "ref": "talk_market.POOLS.hendra.chat.5",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ci Ling yang pegang laci kas. Orang bilang saya pelit. Mereka belum kenal Ci Ling. Saya yang lembut."
+  },
+  {
+   "en": "Kak Yuni wants exact cash, always. Your grandfather paid her exact. Now I do too. Exact is respect.",
+   "ref": "talk_market.POOLS.hendra.chat.6",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kak Yuni selalu minta uang pas. Kakekmu bayar dia pas. Sekarang saya juga. Uang pas itu tanda hormat."
+  },
+  {
+   "en": "Pak Darto refuses ribbons on his honey. Family jars only. They sell out anyway. I'm refusing to learn from it.",
+   "ref": "talk_market.POOLS.hendra.chat.7",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pak Darto menolak pita di toples madunya. Toples keluarga saja. Tetap laris. Saya menolak belajar dari situ."
+  },
+  {
+   "en": "Pak Halawa's first horn, my shutter goes up. If the bus is late, Molaö is late. If I'm late, nobody notices.",
+   "ref": "talk_market.POOLS.hendra.chat.8",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Klakson pertama Pak Halawa, rolling door saya naik. Kalau bus telat, Molaö telat. Kalau saya telat, tidak ada yang sadar."
+  },
+  {
+   "en": "Your grandfather bought one seed packet every week. Not for the seeds. He liked the talking. So did I.",
+   "ref": "talk_market.POOLS.hendra.chat.9",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kakekmu beli satu bungkus bibit tiap minggu. Bukan demi bibitnya. Dia suka ngobrol. Saya juga."
+  },
+  {
+   "en": "Pak Jeremi asked for tractor tyres in 'regal size'. I don't stock regal. I stock size.",
+   "ref": "talk_market.POOLS.hendra.chat.10",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pak Jeremi minta ban traktor 'ukuran agung'. Saya tidak jual agung. Saya jual ukuran."
+  },
+  {
+   "en": "Rain. Bus late, stock late, customers early. Very interesting. I'm re-sorting the shelves to calm down.",
+   "ref": "talk_market.POOLS.hendra.lines.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hujan. Bus telat, barang telat, pelanggan kepagian. Menarik sekali. Saya menata ulang rak supaya tenang."
+  },
+  {
+   "en": "Storm. Shutter half down, kerosene at the front. Everyone remembers what they forgot when the lights go out.",
+   "ref": "talk_market.POOLS.hendra.lines.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Badai. Rolling door setengah turun, minyak tanah di depan. Semua orang ingat yang mereka lupa begitu lampu padam."
+  },
+  {
+   "en": "Blue sky, bus on time, Ina Mawar in a good mood. Three miracles. I'm checking the till for a fourth.",
+   "ref": "talk_market.POOLS.hendra.lines.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Langit biru, bus tepat waktu, Ina Mawar lagi senang. Tiga mukjizat. Saya cek laci kas, siapa tahu ada yang keempat."
+  },
+  {
+   "en": "Hot! Ice up, umbrellas up, patience down. Buy a cold drink. Friends' price.",
+   "ref": "talk_market.POOLS.hendra.lines.3.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Panas! Es naik, payung naik, kesabaran turun. Beli minuman dingin. Harga teman."
+  },
+  {
+   "en": "Kemarau. Everyone wants water drums. I ordered forty. Ci Ling says I panic-buy. I say I forecast.",
+   "ref": "talk_market.POOLS.hendra.lines.4.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kemarau. Semua orang mau drum air. Saya pesan empat puluh. Kata Ci Ling saya panik belanja. Kata saya, itu prakiraan."
+  },
+  {
+   "en": "Dry season board: rice steady, chilli climbing, my nerves a little brittle.",
+   "ref": "talk_market.POOLS.hendra.lines.5.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Papan kemarau: beras stabil, cabai naik, saraf saya agak rapuh."
+  },
+  {
+   "en": "Pancaroba. Raincoats in, fans out. I move the whole shop around for the weather, like a museum.",
+   "ref": "talk_market.POOLS.hendra.lines.6.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pancaroba. Jas hujan masuk, kipas keluar. Seluruh toko saya pindah-pindah ikut cuaca, seperti museum."
+  },
+  {
+   "en": "Rains coming. Tarps, buckets, rubber boots. The season pays for itself if you stock early.",
+   "ref": "talk_market.POOLS.hendra.lines.7.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hujan datang. Terpal, ember, sepatu bot karet. Musim ini balik modal sendiri kalau stok duluan."
+  },
+  {
+   "en": "Wet season. My shop is the driest room in Molaö. People come in just to stand. Standing is free. For now.",
+   "ref": "talk_market.POOLS.hendra.lines.8.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Musim hujan. Toko saya ruangan paling kering di Molaö. Orang masuk cuma untuk berdiri. Berdiri gratis. Untuk sekarang."
+  },
+  {
+   "en": "Mould on the flour sacks. Haiya. The wet is the only thing on this island that never pays.",
+   "ref": "talk_market.POOLS.hendra.lines.9.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Jamur di karung tepung. Haiya. Musim basah satu-satunya hal di pulau ini yang tidak pernah untung."
+  },
+  {
+   "en": "Rains ending. Seed packets sell again. People plant hope and I sell it by the gram.",
+   "ref": "talk_market.POOLS.hendra.lines.10.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hujan reda. Bungkus bibit laku lagi. Orang menanam harapan, saya jual per gram."
+  },
+  {
+   "en": "Every pancaroba I order fans early. Ina Mawar orders late and sells them higher. Every year.",
+   "ref": "talk_market.POOLS.hendra.lines.11.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tiap pancaroba saya pesan kipas lebih awal. Ina Mawar pesan belakangan dan jual lebih mahal. Tiap tahun."
+  },
+  {
+   "en": "Hari Sowaya! Prices up, smiles up, my blood pressure, also up. Bring your best basket.",
+   "ref": "talk_market.POOLS.hendra.lines.12.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hari Sowaya! Harga naik, senyum naik, tekanan darah saya, ikut naik. Bawa keranjang terbaikmu."
+  },
+  {
+   "en": "Ina Mawar leads the Olayo every Sowaya. Every year one verse about me. Every year it's about sugar.",
+   "ref": "talk_market.POOLS.hendra.lines.13.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ina Mawar memimpin Olayo tiap Sowaya. Tiap tahun satu bait tentang saya. Tiap tahun soal gula."
+  },
+  {
+   "en": "Hari Ulayang. I sell kite string by the metre. The children buy it by the kilometre. Best day of the year.",
+   "ref": "talk_market.POOLS.hendra.lines.14.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hari Ulayang. Saya jual benang layangan per meter. Anak-anak belinya per kilometer. Hari terbaik setahun."
+  },
+  {
+   "en": "Hari Sowuli. I don't sell seedlings today. I give them. Don't look so shocked. It's one day.",
+   "ref": "talk_market.POOLS.hendra.lines.15.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hari Sowuli. Hari ini saya tidak jual bibit. Saya kasih. Jangan kaget begitu. Cuma sehari."
+  },
+  {
+   "en": "Pekan Talewu! Boat families from all round the coast, buying everything that moves. And milk, which doesn't.",
+   "ref": "talk_market.POOLS.hendra.lines.16.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pekan Talewu! Keluarga perahu dari seluruh pesisir, beli semua yang bergerak. Dan susu, yang tidak bergerak."
+  },
+  {
+   "en": "Pekan Talewu, and my shelf says 'Mendrofa eggs' in Ci Ling's best writing. Sold out by nine. Very, very interesting.",
+   "ref": "talk_market.POOLS.hendra.lines.17.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pekan Talewu, dan rak saya bertuliskan 'Telur Mendrofa' dengan tulisan terbaik Ci Ling. Habis jam sembilan. Menarik sekali, sekali."
+  },
+  {
+   "en": "Malam Sinaru. A lamp facing the sea for Kevin. He says, 'Papa, Medan has lights.' Not my lights.",
+   "ref": "talk_market.POOLS.hendra.lines.18.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Malam Sinaru. Satu lampu menghadap laut untuk Kevin. Katanya, 'Papa, di Medan ada lampu.' Bukan lampu saya."
+  },
+  {
+   "en": "Counting the till twice. Then once more, for luck. Ci Ling says that's three times. I say that's accounting.",
+   "ref": "talk_market.POOLS.hendra.lines.19.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hitung laci kas dua kali. Lalu sekali lagi, biar hoki. Kata Ci Ling itu tiga kali. Kata saya itu akuntansi."
+  },
+  {
+   "en": "Closed! ...For you, half open. Kerosene? Advice? Advice is free after seven.",
+   "ref": "talk_market.POOLS.hendra.lines.20.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tutup! ...Untukmu, setengah buka. Minyak tanah? Nasihat? Nasihat gratis setelah jam tujuh."
+  },
+  {
+   "en": "Pak Halawa's first horn, up goes the shutter. Stock off the bus, ledger open, first customer: you. Good omen.",
+   "ref": "talk_market.POOLS.hendra.lines.21.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Klakson pertama Pak Halawa, naik rolling door-nya. Barang turun dari bus, buku kas dibuka, pelanggan pertama: kamu. Pertanda baik."
+  },
+  {
+   "en": "Three generations of trading and my best warehouse is Pak Halawa's bus seat. I offered him rent. He laughed for a week.",
+   "ref": "talk_market.POOLS.hendra.lines.22.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tiga generasi berdagang, dan gudang terbaik saya kursi bus Pak Halawa. Saya tawari sewa. Dia tertawa seminggu."
+  },
+  {
+   "en": "Akong came with a cart. I lost a crate. The ledger says: progress. The ledger is generous today.",
+   "ref": "talk_market.POOLS.hendra.lines.23.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Akong datang dengan gerobak. Saya kehilangan satu peti. Kata buku kas: kemajuan. Buku kas lagi murah hati hari ini."
+  },
+  {
+   "en": "Your eggs sold out by noon. The Gawalo supplier sent me a letter. Very polite. Very upset. Very interesting.",
+   "ref": "talk_market.POOLS.hendra.lines.24.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Telurmu habis sebelum tengah hari. Pemasok Gawalo kirim surat ke saya. Sopan sekali. Kesal sekali. Menarik sekali."
+  },
+  {
+   "en": "The supplier's big new contract is Pak Budi's resort. Cheap eggs in, Molaö out. Not on my shelf.",
+   "ref": "talk_market.POOLS.hendra.lines.25.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kontrak besar baru si pemasok itu resor Pak Budi. Telur murah masuk, Molaö keluar. Tidak di rak saya."
+  },
+  {
+   "en": "Partners. The seed counter's open, cost price. If anyone asks, it's a clerical error. Every day.",
+   "ref": "talk_market.POOLS.hendra.lines.26.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mitra. Meja bibit buka, harga modal. Kalau ada yang tanya, itu salah ketik. Tiap hari."
+  },
+  {
+   "en": "Pak Budi offered me 'exclusive'. My exclusives are the people who owe me money. Which is everybody.",
+   "ref": "talk_market.POOLS.hendra.lines.27.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pak Budi menawari saya 'eksklusif'. Eksklusif saya itu orang-orang yang berutang ke saya. Yaitu semua orang."
+  },
+  {
+   "en": "Solar pumps on the Mendrofa farm! Kak Yuni bought the wire here. I gave her the friends' price. Almost.",
+   "ref": "talk_market.POOLS.hendra.lines.28.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pompa tenaga surya di kebun Mendrofa! Kak Yuni beli kabelnya di sini. Saya kasih harga teman. Hampir."
+  },
+  {
+   "en": "Fifty thousand, he offered you? Haiya. For land with a PLC? That's not a price, that's a joke with zeros.",
+   "ref": "talk_market.POOLS.hendra.lines.29.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lima puluh ribu, dia tawarkan? Haiya. Untuk tanah ber-PLC? Itu bukan harga, itu lelucon pakai nol."
+  },
+  {
+   "en": "Your Nenek bought sugar here. Paid exact, like him. Asked after my children by name. A very dangerous woman. Lovely.",
+   "ref": "talk_market.POOLS.hendra.lines.30.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nenek kamu beli gula di sini. Bayar pas, seperti dia. Tanya kabar anak-anak saya pakai nama. Perempuan yang sangat berbahaya. Menyenangkan."
+  },
+  {
+   "en": "A robot that picks on its own. Kevin wants a video. First time he's asked about Molaö in a year. Thank you.",
+   "ref": "talk_market.POOLS.hendra.lines.31.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Robot yang memetik sendiri. Kevin minta videonya. Pertama kali dalam setahun dia tanya soal Molaö. Terima kasih."
+  },
+  {
+   "en": "Ita, Kak Yuni and Pak Halawa keep your farm now. Good choices. None of them ever bought a thing they didn't need.",
+   "ref": "talk_market.POOLS.hendra.lines.32.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ita, Kak Yuni dan Pak Halawa sekarang yang jaga kebunmu. Pilihan bagus. Tidak satu pun dari mereka pernah beli barang yang tidak perlu."
+  },
+  {
+   "en": "Your grandfather knew about my little book. Nobody else did. Now maybe two people. Don't say anything. Just nod.",
+   "ref": "talk_market.POOLS.hendra.lines.33.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kakekmu tahu soal buku kecil saya. Tidak ada orang lain yang tahu. Sekarang mungkin dua orang. Jangan bilang apa-apa. Angguk saja."
+  },
+  {
+   "en": "Kevin won't take the counter. I've made my peace. A counter is a chair for people. Someone will sit in it.",
+   "ref": "talk_market.POOLS.hendra.lines.34.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kevin tidak mau meneruskan meja ini. Saya sudah ikhlas. Meja toko itu kursi untuk orang. Nanti ada yang duduk."
+  },
+  {
+   "en": "You're in the city and your farm still sends me eggs at six. Best supplier I ever had. Never late. Visit, and haggle.",
+   "ref": "talk_market.POOLS.hendra.lines.35.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kamu di kota dan kebunmu tetap kirim telur ke saya jam enam. Pemasok terbaik yang pernah saya punya. Tidak pernah telat. Mampirlah, dan menawar."
+  },
+  {
+   "en": "Kevin put the shop on the app. Three orders! Two were Kevin, testing. One was Ci Ling, testing Kevin.",
+   "ref": "talk_market.POOLS.hendra.lines.36.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kevin masukkan toko ke aplikasi. Tiga pesanan! Dua dari Kevin, uji coba. Satu dari Ci Ling, menguji Kevin."
+  },
+  {
+   "en": "Kevin builds his app, I keep the counter. People still come to talk. The app doesn't offer tea.",
+   "ref": "talk_market.POOLS.hendra.lines.37.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kevin bikin aplikasinya, saya jaga meja. Orang masih datang untuk ngobrol. Aplikasi tidak menawarkan teh."
+  },
+  {
+   "en": "I told Pak Budi no. He said everyone has a price. I said yes, and you can't count that high.",
+   "ref": "talk_market.POOLS.hendra.lines.38.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Saya bilang tidak ke Pak Budi. Katanya semua orang punya harga. Saya bilang betul, dan kamu tidak bisa menghitung setinggi itu."
+  },
+  {
+   "en": "I asked myself what Ina Mawar would think. She'd think I'm an idiot. So: no deal with the resort. Good advice.",
+   "ref": "talk_market.POOLS.hendra.lines.39.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Saya tanya diri sendiri, apa kata Ina Mawar. Dia pasti bilang saya bodoh. Jadi: tidak ada kesepakatan dengan resor. Nasihat bagus."
+  },
+  {
+   "en": "You've said nothing to anyone. About the thing you guessed. Good. My reputation is a fragile asset.",
+   "ref": "talk_market.POOLS.hendra.lines.40.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kamu tidak bilang apa-apa ke siapa pun. Soal yang kamu tebak itu. Bagus. Reputasi saya aset yang rapuh."
+  },
+  {
+   "en": "Now THIS is stock. Very interesting. Very, very... no. Not for sale. I'm keeping it. Look, that's my happy face.",
+   "ref": "talk_market.POOLS.hendra.love",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nah, INI baru barang. Menarik sekali. Sekali, sekali... tidak. Tidak dijual. Saya simpan. Lihat, ini muka senang saya."
+  },
+  {
+   "en": "A gift! I'll log it under 'goodwill'. Goodwill is an asset. Ask any accountant.",
+   "ref": "talk_market.POOLS.hendra.like",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hadiah! Saya catat sebagai 'niat baik'. Niat baik itu aset. Tanya akuntan mana saja."
+  },
+  {
+   "en": "Oysters. I sell these at eight coins. You're giving me eight coins. Thank you. I'm insulted. Thank you.",
+   "ref": "talk_market.POOLS.hendra.dislike",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tiram. Ini saya jual delapan koin. Kamu kasih saya delapan koin. Terima kasih. Saya tersinggung. Terima kasih."
+  },
+  {
+   "en": "Akong",
+   "ref": "talk_market.POOLS.hendra.topics.akong.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Akong"
+  },
+  {
+   "en": "Born behind the counter. First word: 'price'. Second word: 'no'. Ci Ling says it's still my whole vocabulary.",
+   "ref": "talk_market.POOLS.hendra.topics.you.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lahir di balik meja. Kata pertama: 'harga'. Kata kedua: 'tidak'. Kata Ci Ling itu masih seluruh kosakata saya."
+  },
+  {
+   "en": "Christmas Mass with Ci Ling, incense for Akong at Imlek. I'm a very diversified man.",
+   "ref": "talk_market.POOLS.hendra.topics.you.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Misa Natal dengan Ci Ling, dupa untuk Akong waktu Imlek. Saya pria yang sangat terdiversifikasi."
+  },
+  {
+   "en": "I keep a ledger of everything. Even this conversation. Zero cost, good value. I'll write it in.",
+   "ref": "talk_market.POOLS.hendra.topics.you.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Saya catat semuanya di buku kas. Obrolan ini juga. Biaya nol, nilai bagus. Saya tulis."
+  },
+  {
+   "en": "Chilli's up in Gawalo. Very interesting. Very, very interesting. Ina Mawar already knew. Haiya.",
+   "ref": "talk_market.POOLS.hendra.topics.news.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Cabai naik di Gawalo. Menarik sekali. Sekali, sekali menarik. Ina Mawar sudah tahu duluan. Haiya."
+  },
+  {
+   "en": "A travelling seller came through with plastic buckets. Overpriced. I bought ten. To study them.",
+   "ref": "talk_market.POOLS.hendra.topics.news.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ada pedagang keliling lewat bawa ember plastik. Kemahalan. Saya beli sepuluh. Untuk dipelajari."
+  },
+  {
+   "en": "Pak Halawa's horn has a new note. He says it's a song. The goats on the south road disagree.",
+   "ref": "talk_market.POOLS.hendra.topics.news.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Klakson Pak Halawa punya nada baru. Katanya itu lagu. Kambing di jalan selatan tidak setuju."
+  },
+  {
+   "en": "Akong's abacus still sits by the till. Beads worn smooth. One is a replacement. Nobody knows which. Not even me.",
+   "ref": "talk_market.POOLS.hendra.topics.akong.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sempoa Akong masih di samping laci kas. Manik-maniknya sudah licin. Satu manik pengganti. Tidak ada yang tahu yang mana. Saya juga tidak."
+  },
+  {
+   "en": "He sold needles to the whole coast on credit, and never once wrote a name down wrong. I try.",
+   "ref": "talk_market.POOLS.hendra.topics.akong.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dia jual jarum ke seluruh pesisir secara utang, dan tidak sekali pun salah tulis nama. Saya berusaha."
+  },
+  {
+   "en": "He said a shop is a chair for people who need to sit. Then he charged them for the tea. Great man.",
+   "ref": "talk_market.POOLS.hendra.topics.akong.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Katanya toko itu kursi untuk orang yang perlu duduk. Lalu tehnya dia tagih. Orang hebat."
+  },
+  {
+   "en": "A buyer in Gawalo wants {what} by day {day}. I take a small cut, you take the rest. Small. Very small. Deal?",
+   "ref": "talk_market.POOLS.hendra.ask",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pembeli di Gawalo mau {what} paling lambat hari {day}. Saya ambil potongan kecil, sisanya untukmu. Kecil. Kecil sekali. Sepakat?"
+  },
+  {
+   "en": "Pleasure doing business! I wrote 'friend' in the ledger. In pencil. For now.",
+   "ref": "talk_market.POOLS.hendra.thanks",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Senang berbisnis denganmu! Saya tulis 'teman' di buku kas. Pakai pensil. Untuk sekarang."
+  },
+  {
+   "en": "You sort the new stock with Koh Hendra: Gawalo crates left, local right. He counts the till twice and pays you anyway, exact to the coin.",
+   "ref": "talk_market.POOLS.hendra.act",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kamu memilah barang baru bersama Koh Hendra: peti Gawalo di kiri, barang lokal di kanan. Dia hitung laci kas dua kali dan tetap membayarmu, pas sampai koin terakhir."
+  },
+  {
+   "en": "Hadia duria? Don't answer, I know: new, sharp shoes, no idea what anything costs. Ina Mawar. Best stall at Pasar Molaö.",
+   "ref": "talk_market.POOLS.mawar.greet.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hadia duria? Jangan dijawab, aku tahu: sepatu baru, necis, tidak tahu harga apa pun. Ina Mawar. Lapak terbaik di Pasar Molaö."
+  },
+  {
+   "en": "So you're the Mendrofa grandchild. The market knew before your bus parked. I knew before the market.",
+   "ref": "talk_market.POOLS.mawar.greet.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Jadi kamu cucu Mendrofa. Pasar sudah tahu sebelum busmu parkir. Aku tahu sebelum pasar."
+  },
+  {
+   "en": "There's my farmer! Your chilies sold out before ten. Eggs up, greens steady, you: rising.",
+   "ref": "talk_market.POOLS.mawar.greet.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Itu dia petaniku! Cabaimu habis sebelum jam sepuluh. Telur naik, sayur stabil, kamu: naik daun."
+  },
+  {
+   "en": "Hadia duria? Fine, fine, I can see. Tired and muddy. That's a farmer's fine.",
+   "ref": "talk_market.POOLS.mawar.greet.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hadia duria? Baik, baik, kelihatan kok. Capek dan berlumpur. Itu baiknya petani."
+  },
+  {
+   "en": "Sit under my tarp, sayang. Coffee's hot, gossip's hotter. Some of it's even true.",
+   "ref": "talk_market.POOLS.mawar.greet.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Duduk di bawah terpalku, sayang. Kopinya panas, gosipnya lebih panas. Sebagian malah benar."
+  },
+  {
+   "en": "My favourite customer, who never squeezes tomatoes. Sit. I saved you a bench.",
+   "ref": "talk_market.POOLS.mawar.greet.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pelanggan favoritku, yang tidak pernah memencet tomat. Duduk. Bangkunya sudah kusisakan."
+  },
+  {
+   "en": "Ya'ahowu, sayang. Here, hold the cash tin while I count. Nobody holds the cash tin.",
+   "ref": "talk_market.POOLS.mawar.greet.3.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ya'ahowu, sayang. Nih, pegang kaleng uang selagi aku hitung. Tidak ada yang boleh pegang kaleng uang."
+  },
+  {
+   "en": "You came! Good. I had a thing to tell you and nobody to tell it to. Sit close.",
+   "ref": "talk_market.POOLS.mawar.greet.3.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kamu datang! Bagus. Ada yang mau kuceritakan dan tidak ada yang bisa diceritakan. Duduk dekat sini."
+  },
+  {
+   "en": "Koh Hendra dropped his prices. I dropped mine more. Now we're both poor and very happy.",
+   "ref": "talk_market.POOLS.mawar.chat.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Koh Hendra menurunkan harga. Aku turunkan lebih jauh. Sekarang kami berdua miskin dan senang sekali."
+  },
+  {
+   "en": "Bu Sari's rice is the best this year. Don't tell the others I said so. ...But you didn't hear it from me.",
+   "ref": "talk_market.POOLS.mawar.chat.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Beras Bu Sari paling bagus tahun ini. Jangan bilang yang lain aku bilang begitu. ...Pokoknya bukan dari aku."
+  },
+  {
+   "en": "Ama Faogöli's grandson breaks his porch lamp every week. And every week, who comes with a ladder? Kak Yuni. I say nothing.",
+   "ref": "talk_market.POOLS.mawar.chat.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Cucu Ama Faogöli memecahkan lampu terasnya tiap minggu. Dan tiap minggu, siapa yang datang bawa tangga? Kak Yuni. Aku diam saja."
+  },
+  {
+   "en": "Pak Jeremi drove his tractor into the river. Again. Then he did a radio commentary of it. The frogs applauded.",
+   "ref": "talk_market.POOLS.mawar.chat.3",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pak Jeremi menyetir traktornya masuk sungai. Lagi. Lalu dia siarkan sendiri komentarnya. Kodok-kodok bertepuk tangan."
+  },
+  {
+   "en": "Pak Ndruru the postman talks too much. Nice man. Too much. ...What did he say about me? Nothing? Hm.",
+   "ref": "talk_market.POOLS.mawar.chat.4",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pak Ndruru tukang pos itu terlalu banyak bicara. Orangnya baik. Terlalu banyak. ...Dia bilang apa soal aku? Tidak ada? Hm."
+  },
+  {
+   "en": "Ina Yasokhi's ginger tea, I sell it as medicine. It works, too. Mostly for selling.",
+   "ref": "talk_market.POOLS.mawar.chat.5",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Teh jahe Ina Yasokhi, kujual sebagai obat. Manjur juga. Terutama untuk jualan."
+  },
+  {
+   "en": "Four tomatoes squeezed, sayang, and none bought. Where I come from, that's a purchase.",
+   "ref": "talk_market.POOLS.mawar.chat.6",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Empat tomat dipencet, sayang, tidak ada yang dibeli. Di kampungku, itu namanya membeli."
+  },
+  {
+   "en": "My daughter Mawar does hair in Jakarta. My grandson is two. He calls me on video and licks the phone.",
+   "ref": "talk_market.POOLS.mawar.chat.7",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Anakku Mawar jadi penata rambut di Jakarta. Cucuku umur dua tahun. Dia telepon video dan menjilat ponselnya."
+  },
+  {
+   "en": "Fish up, rice steady, chilies down. That's this week. Ask me tomorrow, the world will have changed.",
+   "ref": "talk_market.POOLS.mawar.chat.8",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ikan naik, beras stabil, cabai turun. Itu minggu ini. Tanya aku besok, dunia sudah berubah."
+  },
+  {
+   "en": "dr. Rina buys one papaya a day and never haggles. City people. I'm teaching her. Slowly.",
+   "ref": "talk_market.POOLS.mawar.chat.9",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "dr. Rina beli satu pepaya sehari dan tidak pernah menawar. Orang kota. Sedang kuajari. Pelan-pelan."
+  },
+  {
+   "en": "Your grandfather bought one boiled egg every Monday, 'for the bus'. Exact coins, wrapped in notebook paper.",
+   "ref": "talk_market.POOLS.mawar.chat.10",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kakekmu beli satu telur rebus tiap Senin, 'buat di bus'. Uang pas, dibungkus kertas buku catatan."
+  },
+  {
+   "en": "Rain: umbrellas up, prices down, gossip steady. Get under my tarp.",
+   "ref": "talk_market.POOLS.mawar.lines.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hujan: payung naik, harga turun, gosip stabil. Masuk ke bawah terpalku."
+  },
+  {
+   "en": "Rain again. Squeeze in under the tarp, sayang. Not you, Koh Hendra. You, my farmer.",
+   "ref": "talk_market.POOLS.mawar.lines.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hujan lagi. Masuk ke bawah terpal, sayang. Bukan kamu, Koh Hendra. Kamu, petaniku."
+  },
+  {
+   "en": "Storm! Tarp's tied, stall's shut, and I'm at Ina Yasokhi's with tea. All the gossip comes indoors.",
+   "ref": "talk_market.POOLS.mawar.lines.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Badai! Terpal diikat, lapak tutup, dan aku di rumah Ina Yasokhi minum teh. Semua gosip pindah ke dalam."
+  },
+  {
+   "en": "Clear sky. Every tarp out, every voice up, every price a little higher. Sunshine is a luxury, sayang.",
+   "ref": "talk_market.POOLS.mawar.lines.3.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Langit cerah. Semua terpal keluar, semua suara naik, semua harga sedikit lebih mahal. Matahari itu barang mewah, sayang."
+  },
+  {
+   "en": "Hot! Greens wilt by ten, tempers by eleven. Buy early or buy pity.",
+   "ref": "talk_market.POOLS.mawar.lines.4.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Panas! Sayur layu jam sepuluh, emosi jam sebelas. Beli pagi atau beli kasihan."
+  },
+  {
+   "en": "Kemarau: chilies up, greens down, water steady if you know who to ask. I know who to ask.",
+   "ref": "talk_market.POOLS.mawar.lines.5.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kemarau: cabai naik, sayur turun, air stabil kalau tahu tanya siapa. Aku tahu tanya siapa."
+  },
+  {
+   "en": "Dry season. The harbour women bring more fish and less patience. I bring both.",
+   "ref": "talk_market.POOLS.mawar.lines.6.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kemarau. Ibu-ibu pelabuhan bawa ikan lebih banyak dan sabar lebih sedikit. Aku bawa dua-duanya."
+  },
+  {
+   "en": "Pancaroba. Everyone's sniffly, dr. Rina's busy, ginger tea's up. Ina Yasokhi is very rich this week.",
+   "ref": "talk_market.POOLS.mawar.lines.7.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pancaroba. Semua orang pilek, dr. Rina sibuk, teh jahe naik. Ina Yasokhi kaya raya minggu ini."
+  },
+  {
+   "en": "Wind's turning. Umbrellas on the front table, sayang. I've sold eleven to people who live under roofs.",
+   "ref": "talk_market.POOLS.mawar.lines.8.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Angin berbalik. Payung di meja depan, sayang. Sudah laku sebelas ke orang yang tinggal di bawah atap."
+  },
+  {
+   "en": "Wet season. Mangoes drop after rain. Buy on Tuesday, sell on Wednesday, thank me on Thursday.",
+   "ref": "talk_market.POOLS.mawar.lines.9.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Musim hujan. Mangga jatuh habis hujan. Beli Selasa, jual Rabu, terima kasih ke aku Kamis."
+  },
+  {
+   "en": "Rain on the tarp all day. The market's half empty, so the gossip goes twice as far.",
+   "ref": "talk_market.POOLS.mawar.lines.10.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hujan di terpal seharian. Pasar setengah kosong, jadi gosip jalan dua kali lebih jauh."
+  },
+  {
+   "en": "Rains ending. Everyone's planting, nobody's buying. I sell seeds and advice. Advice is cheaper.",
+   "ref": "talk_market.POOLS.mawar.lines.11.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hujan reda. Semua orang menanam, tidak ada yang beli. Aku jual bibit dan nasihat. Nasihat lebih murah."
+  },
+  {
+   "en": "Pancaroba to dry. Fish steady, greens rising, Koh Hendra already worrying about fans.",
+   "ref": "talk_market.POOLS.mawar.lines.12.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pancaroba menuju kemarau. Ikan stabil, sayur naik, Koh Hendra sudah cemas soal kipas."
+  },
+  {
+   "en": "Hari Sowaya! Best baskets, biggest pumpkin, and I lead the Olayo. This year's verse is about you. Prepare.",
+   "ref": "talk_market.POOLS.mawar.lines.13.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hari Sowaya! Keranjang terbaik, labu terbesar, dan aku yang memimpin Olayo. Bait tahun ini tentang kamu. Bersiaplah."
+  },
+  {
+   "en": "Your verse is ready: 'Alidar's grandchild came here to sell / now their eggs ring louder than the church bell.' Olayo!",
+   "ref": "talk_market.POOLS.mawar.lines.14.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Baitmu sudah siap: 'Cucu Alidar datang berjualan / kini telurnya lebih nyaring dari lonceng gereja di tepian.' Olayo!"
+  },
+  {
+   "en": "Hari Ulayang. I carried my stone up the Löwatö in '88. Promised never to sell short. I've kept it. Mostly.",
+   "ref": "talk_market.POOLS.mawar.lines.15.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hari Ulayang. Aku angkat batuku ke Löwatö tahun '88. Berjanji tidak pernah curang timbangan. Sudah kutepati. Hampir selalu."
+  },
+  {
+   "en": "Hari Sowuli. One story each, no speeches. When it's his day, I'll tell the egg story. He'd want the egg story.",
+   "ref": "talk_market.POOLS.mawar.lines.16.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hari Sowuli. Satu cerita per orang, tanpa pidato. Kalau gilirannya tiba, aku ceritakan kisah telur. Dia pasti mau kisah telur."
+  },
+  {
+   "en": "Pekan Talewu! Eggs double, milk double, my voice double. Bring everything with feathers or udders.",
+   "ref": "talk_market.POOLS.mawar.lines.17.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pekan Talewu! Telur dobel, susu dobel, suaraku dobel. Bawa semua yang berbulu atau berambing."
+  },
+  {
+   "en": "Malam Sinaru. Two lamps on my step: Mawar in Jakarta, and the little one. He's two. He's away. It counts.",
+   "ref": "talk_market.POOLS.mawar.lines.18.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Malam Sinaru. Dua lampu di anak tanggaku: Mawar di Jakarta, dan si kecil. Umurnya dua. Dia jauh. Tetap dihitung."
+  },
+  {
+   "en": "Stall's shut. I count the till twice, then sit and listen to the market being quiet. Strangest sound on the island.",
+   "ref": "talk_market.POOLS.mawar.lines.19.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lapak tutup. Kuhitung kas dua kali, lalu duduk mendengarkan pasar yang sepi. Suara paling aneh di pulau ini."
+  },
+  {
+   "en": "Still out? Go home, sayang. Pak Ndruru's motorbike went past twice tonight. Twice! Why twice? Don't answer.",
+   "ref": "talk_market.POOLS.mawar.lines.20.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Masih di luar? Pulang, sayang. Motor Pak Ndruru lewat dua kali malam ini. Dua kali! Kenapa dua kali? Jangan dijawab."
+  },
+  {
+   "en": "Five o'clock bus to Talewu, fish bought, stall up by half six. You're late. Everyone's late but me.",
+   "ref": "talk_market.POOLS.mawar.lines.21.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bus jam lima ke Talewu, ikan dibeli, lapak berdiri setengah tujuh. Kamu telat. Semua orang telat kecuali aku."
+  },
+  {
+   "en": "Chili up Thursdays, the Talewu women pickle, mangoes drop after rain. That one was free. The next costs an egg.",
+   "ref": "talk_market.POOLS.mawar.lines.22.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Cabai naik tiap Kamis, ibu-ibu Talewu bikin acar, mangga jatuh habis hujan. Yang itu gratis. Berikutnya bayar satu telur."
+  },
+  {
+   "en": "He paid in coins wrapped in his drawings. I've still got one. Half a wiring diagram. I don't know what it does.",
+   "ref": "talk_market.POOLS.mawar.lines.23.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dia bayar pakai koin yang dibungkus gambar-gambarnya. Masih kusimpan satu. Setengah diagram kabel. Aku tidak tahu itu untuk apa."
+  },
+  {
+   "en": "A resort where the turtles lay. I asked the Talewu women. Nobody there was asked anything. That's how you know.",
+   "ref": "talk_market.POOLS.mawar.lines.24.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Resor di tempat penyu bertelur. Aku tanya ibu-ibu Talewu. Tidak ada satu pun yang ditanya apa-apa. Dari situ ketahuan."
+  },
+  {
+   "en": "The turtle beach. I keep thinking about it. The market hears everything, sayang. Now it's listening on purpose.",
+   "ref": "talk_market.POOLS.mawar.lines.25.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pantai penyu. Terus kepikiran. Pasar mendengar semuanya, sayang. Sekarang dia mendengar dengan sengaja."
+  },
+  {
+   "en": "The old seed store in Gawalo. Start with the vanilla, it pays for the rest. Then the rice. Then bring me a story.",
+   "ref": "talk_market.POOLS.mawar.lines.26.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Gudang bibit lama di Gawalo. Mulai dari vanili, itu yang membiayai sisanya. Lalu padi. Lalu bawakan aku cerita."
+  },
+  {
+   "en": "Seeds waiting forty years in a cold room for somebody stubborn. Your grandfather would have gone. Go.",
+   "ref": "talk_market.POOLS.mawar.lines.27.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bibit yang menunggu empat puluh tahun di ruang dingin untuk orang yang keras kepala. Kakekmu pasti pergi. Pergilah."
+  },
+  {
+   "en": "Kak Yuni typed his program and he paid her in mangoes? I SOLD those mangoes. At a discount! The shame.",
+   "ref": "talk_market.POOLS.mawar.lines.28.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kak Yuni mengetik programnya dan dia bayar pakai mangga? Mangga itu AKU yang jual. Pakai diskon! Malunya."
+  },
+  {
+   "en": "Fifty thousand, the resort man offered? Sayang, a good rumour goes for more than that round here.",
+   "ref": "talk_market.POOLS.mawar.lines.29.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lima puluh ribu, tawaran orang resor itu? Sayang, gosip yang bagus di sini harganya lebih dari itu."
+  },
+  {
+   "en": "Your Nenek came to my stall. Bought eggs. Paid exact. Didn't haggle. I nearly cried. Tell nobody.",
+   "ref": "talk_market.POOLS.mawar.lines.30.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nenek kamu datang ke lapakku. Beli telur. Bayar pas. Tidak menawar. Aku hampir menangis. Jangan bilang siapa-siapa."
+  },
+  {
+   "en": "They say your farm picked its own tomatoes in the storm. The whole market's talking. I started it. It's true, yes?",
+   "ref": "talk_market.POOLS.mawar.lines.31.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Katanya kebunmu memetik tomatnya sendiri waktu badai. Seluruh pasar membicarakannya. Aku yang mulai. Benar, kan?"
+  },
+  {
+   "en": "Kak Yuni, Ita and Pak Halawa. The three most stubborn people on the coast. Your farm's in good, stubborn hands.",
+   "ref": "talk_market.POOLS.mawar.lines.32.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kak Yuni, Ita dan Pak Halawa. Tiga orang paling keras kepala di pesisir. Kebunmu di tangan yang baik dan keras kepala."
+  },
+  {
+   "en": "Eleven years, and nobody sat on Yanus's side of the bench. You just did. ...No, stay. It's time someone did.",
+   "ref": "talk_market.POOLS.mawar.lines.33.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sebelas tahun, dan tidak ada yang duduk di sisi bangku milik Yanus. Kamu barusan. ...Jangan, tetap di situ. Sudah waktunya ada yang duduk."
+  },
+  {
+   "en": "I tell everyone everything, sayang. But this one's only for you. Some evenings I'm lonely. There. Price of an egg.",
+   "ref": "talk_market.POOLS.mawar.lines.34.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Aku cerita semuanya ke semua orang, sayang. Tapi yang ini cuma untukmu. Kadang-kadang malam aku kesepian. Nah. Seharga satu telur."
+  },
+  {
+   "en": "You're back in the city and your eggs still come at six, on time. More punctual than you ever were. Visit.",
+   "ref": "talk_market.POOLS.mawar.lines.35.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kamu sudah kembali ke kota dan telurmu tetap datang jam enam, tepat waktu. Lebih tepat waktu daripada kamu dulu. Mampirlah."
+  },
+  {
+   "en": "You knew, about the price list. And you kept quiet. That's rarer than eggs, sayang.",
+   "ref": "talk_market.POOLS.mawar.lines.36.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kamu tahu, soal daftar harga itu. Dan kamu diam. Itu lebih langka dari telur, sayang."
+  },
+  {
+   "en": "Read me Koh Hendra's new list? He writes small on purpose. You read better than my glasses.",
+   "ref": "talk_market.POOLS.mawar.lines.37.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bacakan daftar baru Koh Hendra? Dia sengaja menulis kecil. Bacaanmu lebih bagus dari kacamataku."
+  },
+  {
+   "en": "Six letters in my cash tin. I take them out at night and count them. Counting, I can do.",
+   "ref": "talk_market.POOLS.mawar.lines.38.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Enam surat di kaleng uangku. Malam-malam kukeluarkan dan kuhitung. Kalau menghitung, aku bisa."
+  },
+  {
+   "en": "If the postman asks, my prices are... friendly this week. But you didn't hear it from me.",
+   "ref": "talk_market.POOLS.mawar.lines.39.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kalau tukang pos tanya, harga-hargaku... ramah minggu ini. Tapi bukan dari aku, ya."
+  },
+  {
+   "en": "I paid Koh Hendra the five thousand. Lost the bet. Best money I ever lost. He framed the note, the snake.",
+   "ref": "talk_market.POOLS.mawar.lines.40.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sudah kubayar Koh Hendra lima ribu. Kalah taruhan. Uang terbaik yang pernah kukalahkan. Uangnya dia bingkai, dasar ular."
+  },
+  {
+   "en": "Your farm against my stall, you said. Eggs, you win. Talking, I win. We'll call it a draw. For now.",
+   "ref": "talk_market.POOLS.mawar.lines.41.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kebunmu lawan lapakku, katamu. Telur, kamu menang. Bicara, aku menang. Anggap seri. Untuk sekarang."
+  },
+  {
+   "en": "Eggs sell before they're cold, milk before it's warm. Oh, you clever thing. Not for sale. Well. Maybe one.",
+   "ref": "talk_market.POOLS.mawar.love",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Telur laku sebelum dingin, susu sebelum hangat. Aduh, pintarnya kamu. Tidak dijual. Ya sudah. Mungkin satu."
+  },
+  {
+   "en": "For me? I'll put it on display. 'A gift from the Mendrofa farm.' Brings customers.",
+   "ref": "talk_market.POOLS.mawar.like",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Untukku? Kupajang. 'Hadiah dari kebun Mendrofa.' Mendatangkan pembeli."
+  },
+  {
+   "en": "Straw mushrooms. Sayang, I've lost three price wars to straw mushrooms. I can't eat the enemy.",
+   "ref": "talk_market.POOLS.mawar.dislike",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Jamur merang. Sayang, aku sudah kalah tiga perang harga lawan jamur merang. Aku tidak bisa makan musuh."
+  },
+  {
+   "en": "The market",
+   "ref": "talk_market.POOLS.mawar.topics.market.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pasar"
+  },
+  {
+   "en": "I've sold at Pasar Molaö since I was this tall. I knew every price before I knew my letters.",
+   "ref": "talk_market.POOLS.mawar.topics.you.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Aku berjualan di Pasar Molaö sejak setinggi ini. Aku hafal semua harga sebelum hafal huruf."
+  },
+  {
+   "en": "My scarf is red so customers can find me. And so I can find them.",
+   "ref": "talk_market.POOLS.mawar.topics.you.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Selendangku merah supaya pembeli bisa menemukanku. Dan supaya aku bisa menemukan mereka."
+  },
+  {
+   "en": "Eleven years since my Yanus. I still leave room on the bench for him. He always sat too wide.",
+   "ref": "talk_market.POOLS.mawar.topics.you.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sebelas tahun sejak Yanus-ku pergi. Aku masih menyisakan tempat di bangku untuknya. Duduknya selalu terlalu lebar."
+  },
+  {
+   "en": "Koh Hendra raised sugar one coin. I've told six people. By tonight he'll drop it two.",
+   "ref": "talk_market.POOLS.mawar.topics.news.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Koh Hendra menaikkan gula satu koin. Sudah kuceritakan ke enam orang. Nanti malam dia turunkan dua."
+  },
+  {
+   "en": "Ita Zebua reads anatomy on the bus. Pak Halawa takes the bends slow for her. Nobody asked him to.",
+   "ref": "talk_market.POOLS.mawar.topics.news.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ita Zebua baca anatomi di bus. Pak Halawa pelan-pelan di tikungan demi dia. Tidak ada yang menyuruh."
+  },
+  {
+   "en": "Pak Jeremi wants to lead the Olayo this year. He's been practising on his sheep. The sheep left.",
+   "ref": "talk_market.POOLS.mawar.topics.news.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pak Jeremi mau memimpin Olayo tahun ini. Dia latihan di depan dombanya. Dombanya pergi."
+  },
+  {
+   "en": "Monday's Pasar Senin: tarps of every colour, and me above all of them. You can hear me from the terminal.",
+   "ref": "talk_market.POOLS.mawar.topics.market.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pasar Senin hari Senin: terpal segala warna, dan aku di atas semuanya. Suaraku terdengar sampai terminal."
+  },
+  {
+   "en": "Thursday is price-war day with Koh Hendra. Neither of us wins. Both of us enjoy it. Don't tell him.",
+   "ref": "talk_market.POOLS.mawar.topics.market.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kamis hari perang harga dengan Koh Hendra. Tidak ada yang menang. Kami berdua menikmatinya. Jangan bilang dia."
+  },
+  {
+   "en": "A market isn't stalls, sayang. It's people who know your name and what your knees are doing.",
+   "ref": "talk_market.POOLS.mawar.topics.market.2.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pasar itu bukan lapak, sayang. Pasar itu orang yang tahu namamu dan kabar lututmu."
+  },
+  {
+   "en": "My regulars want {what} by day {day}. Bring it to my stall and I'll tell you a secret. A small one.",
+   "ref": "talk_market.POOLS.mawar.ask",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Langgananku mau {what} paling lambat hari {day}. Bawa ke lapakku dan kuceritakan satu rahasia. Yang kecil."
+  },
+  {
+   "en": "Saohagölö, sayang! Your bench at my stall is always free. Free! Write it down, it won't happen again.",
+   "ref": "talk_market.POOLS.mawar.thanks",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Saohagölö, sayang! Bangkumu di lapakku selalu gratis. Gratis! Catat, tidak akan terulang."
+  },
+  {
+   "en": "You serve the lunchtime rush at Ina Mawar's stall while she haggles in three directions at once. 'Not bad! Tomorrow I teach you the face.'",
+   "ref": "talk_market.POOLS.mawar.act",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kamu melayani serbuan makan siang di lapak Ina Mawar sementara dia menawar ke tiga arah sekaligus. 'Lumayan! Besok kuajari mukanya.'"
+  },
+  {
+   "en": "Hold still. I'm counting. ...Seventy-two. You're healthy. Go away now, I have cows.",
+   "ref": "talk_market.KIDS.ita.chat.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Diam. Aku sedang menghitung. ...Tujuh puluh dua. Kamu sehat. Sana, aku ada sapi."
+  },
+  {
+   "en": "Milking at five, feeding at six, then my books. Cows don't know about weekends, and neither do exams.",
+   "ref": "talk_market.KIDS.ita.chat.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Perah jam lima, kasih makan jam enam, lalu bukuku. Sapi tidak kenal akhir pekan, ujian juga tidak."
+  },
+  {
+   "en": "Talk to the cows while you work. Not about Jakarta. They don't care about Jakarta.",
+   "ref": "talk_market.KIDS.ita.chat.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ajak sapi bicara sambil kerja. Jangan soal Jakarta. Mereka tidak peduli Jakarta."
+  },
+  {
+   "en": "Bapak sings to the pigs. Off key. They sing back. I talk to the cows. It's quieter.",
+   "ref": "talk_market.KIDS.ita.chat.3",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bapak bernyanyi untuk babi. Sumbang. Mereka balas bernyanyi. Aku bicara dengan sapi. Lebih tenang."
+  },
+  {
+   "en": "Someone keeps feeding our cows biscuits. When I find them, I'll explain digestion. Slowly. With diagrams.",
+   "ref": "talk_market.KIDS.ita.chat.4",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ada yang terus kasih biskuit ke sapi kami. Kalau ketemu orangnya, akan kujelaskan soal pencernaan. Pelan-pelan. Pakai diagram."
+  },
+  {
+   "en": "I'm going to be the first vet on the north coast. dr. Rina says so. I say so. The calf agrees.",
+   "ref": "talk_market.KIDS.ita.chat.5",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Aku akan jadi dokter hewan pertama di pantai utara. Kata dr. Rina begitu. Kataku begitu. Anak sapinya setuju."
+  },
+  {
+   "en": "Rain! Check your hens' feet tonight. Wet floor, sore feet. That's not a guess, that's page 214.",
+   "ref": "talk_market.KIDS.ita.lines.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hujan! Periksa kaki ayammu malam ini. Lantai basah, kaki luka. Itu bukan tebakan, itu halaman 214."
+  },
+  {
+   "en": "Storm. I'm sleeping in the barn. Bapak says it's not necessary. Bapak is also sleeping in the barn.",
+   "ref": "talk_market.KIDS.ita.lines.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Badai. Aku tidur di kandang. Kata Bapak tidak perlu. Bapak juga tidur di kandang."
+  },
+  {
+   "en": "Shade and water, or they give half the milk. Same as people, actually. Drink something.",
+   "ref": "talk_market.KIDS.ita.lines.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Teduh dan air, atau susunya cuma setengah. Sama seperti manusia, sebenarnya. Minum sana."
+  },
+  {
+   "en": "I carried my stone up the Löwatö at sixteen and promised to be a vet. Now I have to. Stones are heavy like that.",
+   "ref": "talk_market.KIDS.ita.lines.3.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Aku angkat batuku ke Löwatö umur enam belas dan berjanji jadi dokter hewan. Sekarang harus. Batu memang seberat itu."
+  },
+  {
+   "en": "Pekan Talewu! I carry the milk, Bapak carries my prize, Yoel eats everything in between.",
+   "ref": "talk_market.KIDS.ita.lines.4.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pekan Talewu! Aku bawa susu, Bapak bawa hadiahku, Yoel makan semua yang ada di antaranya."
+  },
+  {
+   "en": "Still up? Me too. Anatomy. A cow's stomach has four rooms. Mine has one, and it's empty.",
+   "ref": "talk_market.KIDS.ita.lines.5.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Belum tidur? Aku juga. Anatomi. Perut sapi punya empat ruang. Perutku satu, dan kosong."
+  },
+  {
+   "en": "Five o'clock. The calf's already at the gate. She thinks I'm her mother. Medically, I'm not.",
+   "ref": "talk_market.KIDS.ita.lines.6.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Jam lima. Anak sapinya sudah di gerbang. Dia kira aku ibunya. Secara medis, bukan."
+  },
+  {
+   "en": "Home for the break! Medan has a million motorbikes and not one cow. I checked.",
+   "ref": "talk_market.KIDS.ita.lines.7.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pulang libur! Medan punya sejuta motor dan tidak satu pun sapi. Sudah kucek."
+  },
+  {
+   "en": "dr. Rina failed anatomy twice. Twice! I wrote it on a card over my bed. Thank you for asking her.",
+   "ref": "talk_market.KIDS.ita.lines.8.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "dr. Rina gagal anatomi dua kali. Dua kali! Kutulis di kartu di atas tempat tidurku. Terima kasih sudah tanya ke dia."
+  },
+  {
+   "en": "Hm. Your grandfather's pickup. Dent in the tailgate. He never fixed it. You know why?",
+   "ref": "talk_market.CHOICES.zebua_door.line",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hm. Mobil bak kakekmu. Penyok di bak belakang. Tidak pernah dia perbaiki. Tahu kenapa?"
+  },
+  {
+   "en": "Tell me. I want to know.",
+   "ref": "talk_market.CHOICES.zebua_door.opts.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ceritakan. Saya ingin tahu."
+  },
+  {
+   "en": "He reversed into one of your pigs?",
+   "ref": "talk_market.CHOICES.zebua_door.opts.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dia mundur menabrak babi Bapak?"
+  },
+  {
+   "en": "I don't know. I never came to visit.",
+   "ref": "talk_market.CHOICES.zebua_door.opts.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tidak tahu. Saya tidak pernah datang."
+  },
+  {
+   "en": "No, Pak. Tell me. I want to know everything about him.",
+   "ref": "talk_market.CHOICES.zebua_door.opts.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tidak, Pak. Ceritakan. Saya ingin tahu semua tentang dia."
+  },
+  {
+   "en": "Let me guess. He reversed into one of your pigs?",
+   "ref": "talk_market.CHOICES.zebua_door.opts.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Coba saya tebak. Dia mundur menabrak salah satu babi Bapak?"
+  },
+  {
+   "en": "I don't know, Pak. I never came. Not in years. Not even at the end.",
+   "ref": "talk_market.CHOICES.zebua_door.opts.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Saya tidak tahu, Pak. Saya tidak pernah datang. Bertahun-tahun. Bahkan di akhir pun tidak."
+  },
+  {
+   "en": "Ita was born back there. Rain, night, halfway to the Puskesmas. He pulled over and held the umbrella.",
+   "ref": "talk_market.CHOICES.zebua_door.opts.0.2.0.1",
+   "who": "happy",
+   "mood": null,
+   "max": null,
+   "tr": "Ita lahir di belakang situ. Hujan, malam, separuh jalan ke Puskesmas. Dia menepi dan memegang payung."
+  },
+  {
+   "en": "Called the dent 'Ita's door'. I wasn't there. Chasing a pig. Hm.",
+   "ref": "talk_market.CHOICES.zebua_door.opts.0.2.1.1",
+   "who": "thinking",
+   "mood": null,
+   "max": null,
+   "tr": "Penyok itu dia sebut 'pintu Ita'. Saya tidak ada di sana. Sedang kejar babi. Hm."
+  },
+  {
+   "en": "Hm! No. The pigs are faster than he was. Hm.",
+   "ref": "talk_market.CHOICES.zebua_door.opts.1.2.0.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": "Hm! Bukan. Babi lebih cepat dari dia. Hm."
+  },
+  {
+   "en": "Ask Ita about the dent. It's more her story than mine.",
+   "ref": "talk_market.CHOICES.zebua_door.opts.1.2.1.1",
+   "who": "thinking",
+   "mood": null,
+   "max": null,
+   "tr": "Tanya Ita soal penyok itu. Itu lebih ceritanya daripada cerita saya."
+  },
+  {
+   "en": "Hm. I missed the night Ita was born. Chasing a pig. He held the umbrella for my wife instead.",
+   "ref": "talk_market.CHOICES.zebua_door.opts.2.2.0.1",
+   "who": "sad",
+   "mood": null,
+   "max": null,
+   "tr": "Hm. Saya melewatkan malam Ita lahir. Sedang kejar babi. Dia yang memayungi istri saya."
+  },
+  {
+   "en": "He called the dent 'Ita's door'. We both missed things. He forgave me. He'd forgive you faster.",
+   "ref": "talk_market.CHOICES.zebua_door.opts.2.2.1.1",
+   "who": "thinking",
+   "mood": null,
+   "max": null,
+   "tr": "Dia sebut penyok itu 'pintu Ita'. Kami sama-sama melewatkan banyak hal. Dia memaafkan saya. Kamu pasti lebih cepat dia maafkan."
+  },
+  {
+   "en": "Ita asked me last night: what if she fails, and everybody hoped for nothing? I said 'Hm.' What should I have said?",
+   "ref": "talk_market.CHOICES.zebua_fail.line",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ita tanya saya semalam: bagaimana kalau dia gagal, dan semua orang berharap sia-sia? Saya bilang 'Hm.' Seharusnya saya bilang apa?"
+  },
+  {
+   "en": "Villages are patient.",
+   "ref": "talk_market.CHOICES.zebua_fail.opts.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Desa itu sabar."
+  },
+  {
+   "en": "Then she's the hens' doctor.",
+   "ref": "talk_market.CHOICES.zebua_fail.opts.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Berarti dia dokter ayam."
+  },
+  {
+   "en": "She might fail once. Rina did.",
+   "ref": "talk_market.CHOICES.zebua_fail.opts.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bisa saja gagal sekali. Rina juga."
+  },
+  {
+   "en": "Tell her she sits it again. Villages are patient. So are cows.",
+   "ref": "talk_market.CHOICES.zebua_fail.opts.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bilang dia ujian lagi. Desa itu sabar. Sapi juga."
+  },
+  {
+   "en": "Then she becomes the hens' doctor. They clearly need one.",
+   "ref": "talk_market.CHOICES.zebua_fail.opts.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Berarti dia jadi dokter ayam. Jelas mereka butuh."
+  },
+  {
+   "en": "She might fail once. I bet even dr. Rina failed something.",
+   "ref": "talk_market.CHOICES.zebua_fail.opts.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bisa saja dia gagal sekali. Saya yakin dr. Rina juga pernah gagal sesuatu."
+  },
+  {
+   "en": "Hm. Villages are patient. I'll say it like that. Slower, maybe.",
+   "ref": "talk_market.CHOICES.zebua_fail.opts.0.2.0.1",
+   "who": "happy",
+   "mood": null,
+   "max": null,
+   "tr": "Hm. Desa itu sabar. Akan saya bilang begitu. Lebih pelan, mungkin."
+  },
+  {
+   "en": "Hm! I told her. She said the hens are NOT patient. Then she laughed. First time this week.",
+   "ref": "talk_market.CHOICES.zebua_fail.opts.1.2.0.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": "Hm! Sudah saya bilang. Katanya ayam itu TIDAK sabar. Lalu dia tertawa. Pertama kali minggu ini."
+  },
+  {
+   "en": "Ita texted dr. Rina to ask. Rina wrote back one word. 'Twice.' Then another. 'Anatomy.'",
+   "ref": "talk_market.CHOICES.zebua_fail.opts.2.2.0.1",
+   "who": "thinking",
+   "mood": null,
+   "max": null,
+   "tr": "Ita kirim pesan ke dr. Rina untuk bertanya. Rina balas satu kata. 'Dua kali.' Lalu satu lagi. 'Anatomi.'"
+  },
+  {
+   "en": "She's calmer since. Studying, not crying. Hm. Honest is good medicine.",
+   "ref": "talk_market.CHOICES.zebua_fail.opts.2.2.1.1",
+   "who": "happy",
+   "mood": null,
+   "max": null,
+   "tr": "Dia lebih tenang sejak itu. Belajar, bukan menangis. Hm. Jujur itu obat yang baik."
+  },
+  {
+   "en": "Ita read me the feed sacks. Every dose, since she was eight. My eyes. Hm. Not my eyes. Who reads them now?",
+   "ref": "talk_market.CHOICES.zebua_sacks.line",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ita yang bacakan karung pakan untuk saya. Tiap dosis, sejak umur delapan. Mata saya. Hm. Bukan mata saya. Sekarang siapa yang baca?"
+  },
+  {
+   "en": "Yoel reads. I'll check his work.",
+   "ref": "talk_market.CHOICES.zebua_sacks.opts.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Yoel yang baca. Saya periksa hasilnya."
+  },
+  {
+   "en": "The pigs. They've eaten enough sacks.",
+   "ref": "talk_market.CHOICES.zebua_sacks.opts.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Babi-babi. Karung yang mereka makan sudah cukup banyak."
+  },
+  {
+   "en": "You could learn, Pak. Evening class.",
+   "ref": "talk_market.CHOICES.zebua_sacks.opts.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bapak bisa belajar, Pak. Kelas malam."
+  },
+  {
+   "en": "Yoel can read them, and I'll come by and check his work.",
+   "ref": "talk_market.CHOICES.zebua_sacks.opts.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Yoel bisa membacanya, dan saya akan mampir untuk memeriksa hasilnya."
+  },
+  {
+   "en": "The pigs should. They've eaten enough of the sacks.",
+   "ref": "talk_market.CHOICES.zebua_sacks.opts.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Babi saja. Karung yang mereka makan sudah cukup banyak."
+  },
+  {
+   "en": "You could learn, Pak. Bu Guru Ernita runs evening classes at the school.",
+   "ref": "talk_market.CHOICES.zebua_sacks.opts.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bapak bisa belajar, Pak. Bu Guru Ernita buka kelas malam di sekolah."
+  },
+  {
+   "en": "Hm. Yoel and you. The pigs will be very well informed.",
+   "ref": "talk_market.CHOICES.zebua_sacks.opts.0.2.0.1",
+   "who": "happy",
+   "mood": null,
+   "max": null,
+   "tr": "Hm. Yoel dan kamu. Babi-babi bakal sangat terpelajar."
+  },
+  {
+   "en": "Hm! The big sow could. She eats the leaflets first. Very educated sow.",
+   "ref": "talk_market.CHOICES.zebua_sacks.opts.1.2.0.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": "Hm! Induk babi yang besar bisa. Brosurnya dia makan duluan. Induk babi yang sangat berpendidikan."
+  },
+  {
+   "en": "At fifty? On the children's chairs?",
+   "ref": "talk_market.CHOICES.zebua_sacks.opts.2.2.0.1",
+   "who": "shocked",
+   "mood": null,
+   "max": null,
+   "tr": "Umur lima puluh? Di kursi anak-anak?"
+  },
+  {
+   "en": "...Hm. We'll see. Don't tell Marta. She'll buy me a pencil.",
+   "ref": "talk_market.CHOICES.zebua_sacks.opts.2.2.1.1",
+   "who": "thinking",
+   "mood": null,
+   "max": null,
+   "tr": "...Hm. Kita lihat. Jangan bilang Marta. Nanti dia belikan saya pensil."
+  },
+  {
+   "en": "Kevin says put Akong's counter on an app. Sixty-eight years of counter, on a phone. Should it become an app?",
+   "ref": "talk_market.CHOICES.hendra_app.line",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kata Kevin, meja Akong masukkan ke aplikasi. Enam puluh delapan tahun meja toko, di dalam ponsel. Haruskah jadi aplikasi?"
+  },
+  {
+   "en": "Both. App for orders, counter for talk.",
+   "ref": "talk_market.CHOICES.hendra_app.opts.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dua-duanya. Aplikasi untuk pesanan, meja untuk ngobrol."
+  },
+  {
+   "en": "Only if it haggles with Ina Mawar.",
+   "ref": "talk_market.CHOICES.hendra_app.opts.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Asal bisa menawar lawan Ina Mawar."
+  },
+  {
+   "en": "If it keeps the shop alive, do it.",
+   "ref": "talk_market.CHOICES.hendra_app.opts.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kalau tokonya jadi hidup, lakukan."
+  },
+  {
+   "en": "Let Kevin build the app, and keep the counter for the people who come to talk.",
+   "ref": "talk_market.CHOICES.hendra_app.opts.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Biar Kevin bikin aplikasinya, dan meja tetap untuk orang yang datang ngobrol."
+  },
+  {
+   "en": "Only if the app can haggle with Ina Mawar. Otherwise, what's the point?",
+   "ref": "talk_market.CHOICES.hendra_app.opts.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Asal aplikasinya bisa menawar lawan Ina Mawar. Kalau tidak, buat apa?"
+  },
+  {
+   "en": "If the app keeps the shop alive, Akong would want it. He'd sell anywhere.",
+   "ref": "talk_market.CHOICES.hendra_app.opts.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kalau aplikasi itu membuat toko tetap hidup, Akong pasti mau. Dia jualan di mana saja."
+  },
+  {
+   "en": "Both! Expansion AND tradition. Ci Ling will say it costs double. Ci Ling is right. Very interesting.",
+   "ref": "talk_market.CHOICES.hendra_app.opts.0.2.0.1",
+   "who": "happy",
+   "mood": null,
+   "max": null,
+   "tr": "Dua-duanya! Ekspansi DAN tradisi. Ci Ling pasti bilang biayanya dobel. Ci Ling benar. Menarik sekali."
+  },
+  {
+   "en": "Haiya! No app on earth survives Ina Mawar. She'd haggle the battery down.",
+   "ref": "talk_market.CHOICES.hendra_app.opts.1.2.0.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": "Haiya! Tidak ada aplikasi di dunia yang selamat dari Ina Mawar. Baterainya pun dia tawar."
+  },
+  {
+   "en": "...Akong would sell needles on the moon, if there was a bus.",
+   "ref": "talk_market.CHOICES.hendra_app.opts.2.2.0.1",
+   "who": "thinking",
+   "mood": null,
+   "max": null,
+   "tr": "...Akong pasti jual jarum di bulan, kalau ada busnya."
+  },
+  {
+   "en": "Fine. Kevin gets his app. I get to complain about it. Fair deal.",
+   "ref": "talk_market.CHOICES.hendra_app.opts.2.2.1.1",
+   "who": "proud",
+   "mood": null,
+   "max": null,
+   "tr": "Baiklah. Kevin dapat aplikasinya. Saya dapat hak mengeluh. Adil."
+  },
+  {
+   "en": "Pak Budi offered me 'exclusive supplier' to the resort. Very big money. Tell me, Mendrofa: what's a man's price?",
+   "ref": "talk_market.CHOICES.hendra_price.line",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pak Budi menawari saya jadi 'pemasok eksklusif' resor. Uangnya besar sekali. Coba bilang, Mendrofa: berapa harga seorang pria?"
+  },
+  {
+   "en": "Whatever Ina Mawar would think of you.",
+   "ref": "talk_market.CHOICES.hendra_price.opts.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Apa pun pendapat Ina Mawar tentangmu."
+  },
+  {
+   "en": "99,900. You never round.",
+   "ref": "talk_market.CHOICES.hendra_price.opts.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "99.900. Koh tidak pernah membulatkan."
+  },
+  {
+   "en": "If you take it, the farmers lose.",
+   "ref": "talk_market.CHOICES.hendra_price.opts.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kalau Koh terima, petani yang rugi."
+  },
+  {
+   "en": "Your price is whatever Ina Mawar would think of you afterwards.",
+   "ref": "talk_market.CHOICES.hendra_price.opts.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hargamu itu apa pun pendapat Ina Mawar tentangmu sesudahnya."
+  },
+  {
+   "en": "Ninety-nine thousand nine hundred. You never round.",
+   "ref": "talk_market.CHOICES.hendra_price.opts.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sembilan puluh sembilan ribu sembilan ratus. Koh tidak pernah membulatkan."
+  },
+  {
+   "en": "If you take it, everyone sells to you, you sell to him, and nobody else on the coast eats.",
+   "ref": "talk_market.CHOICES.hendra_price.opts.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kalau Koh terima, semua orang jual ke Koh, Koh jual ke dia, dan tidak ada orang lain di pesisir yang makan."
+  },
+  {
+   "en": "Ina Mawar would think I'm a fool. Then she'd raise sugar to punish me. Hm. Expensive.",
+   "ref": "talk_market.CHOICES.hendra_price.opts.0.2.0.1",
+   "who": "thinking",
+   "mood": null,
+   "max": null,
+   "tr": "Ina Mawar pasti anggap saya bodoh. Lalu dia naikkan harga gula untuk menghukum saya. Hm. Mahal."
+  },
+  {
+   "en": "Ha! Correct. Rounding is theft with good manners. You've been listening.",
+   "ref": "talk_market.CHOICES.hendra_price.opts.1.2.0.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": "Ha! Betul. Pembulatan itu pencurian yang sopan. Kamu mendengarkan rupanya."
+  },
+  {
+   "en": "I know. I've known since he said 'exclusive'.",
+   "ref": "talk_market.CHOICES.hendra_price.opts.2.2.0.1",
+   "who": "sad",
+   "mood": null,
+   "max": null,
+   "tr": "Saya tahu. Sudah tahu sejak dia bilang 'eksklusif'."
+  },
+  {
+   "en": "I wanted somebody else to say it. Now it's said. No deal. Write that down.",
+   "ref": "talk_market.CHOICES.hendra_price.opts.2.2.1.1",
+   "who": "determined",
+   "mood": null,
+   "max": null,
+   "tr": "Saya mau orang lain yang mengatakannya. Sekarang sudah dikatakan. Tidak ada kesepakatan. Catat itu."
+  },
+  {
+   "en": "After the big quake your grandfather told me, 'Put it in your little book, Hendra.' Did he ever tell you what he meant?",
+   "ref": "talk_market.CHOICES.hendra_book.line",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Habis gempa besar, kakekmu bilang ke saya, 'Tulis di buku kecilmu, Hendra.' Pernah dia bilang maksudnya apa?"
+  },
+  {
+   "en": "No. But keep the book, whatever it is.",
+   "ref": "talk_market.CHOICES.hendra_book.opts.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tidak. Tapi simpan bukunya, apa pun itu."
+  },
+  {
+   "en": "Your list of grudges against Ina Mawar?",
+   "ref": "talk_market.CHOICES.hendra_book.opts.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Daftar dendam Koh ke Ina Mawar?"
+  },
+  {
+   "en": "I think you give more than you let on.",
+   "ref": "talk_market.CHOICES.hendra_book.opts.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kurasa Koh memberi lebih dari yang kelihatan."
+  },
+  {
+   "en": "He never did. But whatever the book is, keep it.",
+   "ref": "talk_market.CHOICES.hendra_book.opts.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tidak pernah. Tapi apa pun buku itu, simpan."
+  },
+  {
+   "en": "Your list of grudges against Ina Mawar? That must be a thick book.",
+   "ref": "talk_market.CHOICES.hendra_book.opts.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Daftar dendam Koh ke Ina Mawar? Pasti bukunya tebal."
+  },
+  {
+   "en": "I think you give away much more than you let anyone see, Koh.",
+   "ref": "talk_market.CHOICES.hendra_book.opts.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kurasa Koh memberi jauh lebih banyak dari yang Koh biarkan orang lihat."
+  },
+  {
+   "en": "I will. It's the only ledger I never balance. On purpose.",
+   "ref": "talk_market.CHOICES.hendra_book.opts.0.2.0.1",
+   "who": "happy",
+   "mood": null,
+   "max": null,
+   "tr": "Pasti. Itu satu-satunya buku kas yang tidak pernah saya seimbangkan. Sengaja."
+  },
+  {
+   "en": "Volume three. She's very productive.",
+   "ref": "talk_market.CHOICES.hendra_book.opts.1.2.0.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": "Jilid tiga. Dia sangat produktif."
+  },
+  {
+   "en": "Shh! Lower your voice. There are customers. Possibly.",
+   "ref": "talk_market.CHOICES.hendra_book.opts.2.2.0.1",
+   "who": "shocked",
+   "mood": null,
+   "max": null,
+   "tr": "Ssst! Pelankan suaramu. Ada pelanggan. Mungkin.",
+   "also": [
+    "cuts_market_road.CUTS.hendra_h4.script.48.3"
+   ]
+  },
+  {
+   "en": "...He knew. Now you guess. Two people. That's a crowd, for a secret.",
+   "ref": "talk_market.CHOICES.hendra_book.opts.2.2.1.1",
+   "who": "nervous",
+   "mood": null,
+   "max": null,
+   "tr": "...Dia tahu. Sekarang kamu menebak. Dua orang. Untuk rahasia, itu sudah ramai."
+  },
+  {
+   "en": "Confession, sayang. When you arrived I bet Koh Hendra five thousand you'd sell up by Christmas. Do I pay him yet?",
+   "ref": "talk_market.CHOICES.mawar_bet.line",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pengakuan, sayang. Waktu kamu datang, aku taruhan lima ribu dengan Koh Hendra kamu bakal jual semuanya sebelum Natal. Perlu kubayar sekarang?"
+  },
+  {
+   "en": "Pay him. I'm staying.",
+   "ref": "talk_market.CHOICES.mawar_bet.opts.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bayar saja. Saya tinggal."
+  },
+  {
+   "en": "Double it. I'll outsell your stall.",
+   "ref": "talk_market.CHOICES.mawar_bet.opts.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dobelkan. Saya kalahkan lapak Ina."
+  },
+  {
+   "en": "Wait. I haven't decided yet.",
+   "ref": "talk_market.CHOICES.mawar_bet.opts.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tunggu. Saya belum memutuskan."
+  },
+  {
+   "en": "Pay him now, Ina. I'm not selling. I'm staying.",
+   "ref": "talk_market.CHOICES.mawar_bet.opts.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bayar sekarang, Ina. Saya tidak menjual. Saya tinggal."
+  },
+  {
+   "en": "Double the bet. By Christmas my farm outsells your stall.",
+   "ref": "talk_market.CHOICES.mawar_bet.opts.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dobelkan taruhannya. Sebelum Natal, kebun saya laku lebih banyak dari lapak Ina."
+  },
+  {
+   "en": "Don't pay him yet. Honestly, I haven't decided anything.",
+   "ref": "talk_market.CHOICES.mawar_bet.opts.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Jangan dibayar dulu. Jujur, saya belum memutuskan apa-apa."
+  },
+  {
+   "en": "Staying! A Jakarta face, staying!",
+   "ref": "talk_market.CHOICES.mawar_bet.opts.0.2.0.1",
+   "who": "shocked",
+   "mood": null,
+   "max": null,
+   "tr": "Tinggal! Muka Jakarta, tinggal!"
+  },
+  {
+   "en": "Fine. I'll pay him. Five thousand well lost. Don't tell him I said 'well'.",
+   "ref": "talk_market.CHOICES.mawar_bet.opts.0.2.1.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": "Baiklah. Kubayar dia. Lima ribu yang kalah dengan baik. Jangan bilang dia aku bilang 'baik'."
+  },
+  {
+   "en": "Ha! Outsell ME? Sayang, I once sold an umbrella to a fisherman. In the sea.",
+   "ref": "talk_market.CHOICES.mawar_bet.opts.1.2.0.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": "Ha! Mengalahkan AKU? Sayang, aku pernah jual payung ke nelayan. Di tengah laut."
+  },
+  {
+   "en": "Done. Ten thousand. Koh Hendra holds the money. So we'll never see it again.",
+   "ref": "talk_market.CHOICES.mawar_bet.opts.1.2.1.1",
+   "who": "determined",
+   "mood": null,
+   "max": null,
+   "tr": "Jadi. Sepuluh ribu. Koh Hendra yang pegang uangnya. Jadi kita tidak akan pernah melihatnya lagi."
+  },
+  {
+   "en": "An honest one. Nobody's honest at a market. It's very confusing.",
+   "ref": "talk_market.CHOICES.mawar_bet.opts.2.2.0.1",
+   "who": "thinking",
+   "mood": null,
+   "max": null,
+   "tr": "Yang jujur. Tidak ada yang jujur di pasar. Bingung aku."
+  },
+  {
+   "en": "Then I'll wait too. And I'll make sure you see the best of us first. Market rules.",
+   "ref": "talk_market.CHOICES.mawar_bet.opts.2.2.1.1",
+   "who": "happy",
+   "mood": null,
+   "max": null,
+   "tr": "Kalau begitu aku juga tunggu. Dan aku pastikan kamu lihat yang terbaik dari kami duluan. Aturan pasar."
+  },
+  {
+   "en": "Read me this price list from Gawalo, sayang. My glasses are at home. Out loud. Quickly.",
+   "ref": "talk_market.CHOICES.mawar_glasses.line",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bacakan daftar harga dari Gawalo ini, sayang. Kacamataku di rumah. Keras-keras. Cepat."
+  },
+  {
+   "en": "Read it aloud, line by line.",
+   "ref": "talk_market.CHOICES.mawar_glasses.opts.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bacakan keras-keras, baris demi baris."
+  },
+  {
+   "en": "Your glasses are on your head.",
+   "ref": "talk_market.CHOICES.mawar_glasses.opts.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kacamata Ina ada di kepala."
+  },
+  {
+   "en": "Ina, do you need help reading?",
+   "ref": "talk_market.CHOICES.mawar_glasses.opts.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ina, perlu bantuan membaca?"
+  },
+  {
+   "en": "Sure. Rice, twelve. Sugar, fourteen. Kerosene, nine. Chilli, up again...",
+   "ref": "talk_market.CHOICES.mawar_glasses.opts.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Baik. Beras, dua belas. Gula, empat belas. Minyak tanah, sembilan. Cabai, naik lagi..."
+  },
+  {
+   "en": "Ina. Your glasses are on your head.",
+   "ref": "talk_market.CHOICES.mawar_glasses.opts.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ina. Kacamata Ina ada di kepala."
+  },
+  {
+   "en": "Ina... do you need help with reading? You can tell me.",
+   "ref": "talk_market.CHOICES.mawar_glasses.opts.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ina... perlu bantuan membaca? Ina bisa bilang ke saya."
+  },
+  {
+   "en": "Mm. Good. You read nicely. Slowly, like a person, not like a radio.",
+   "ref": "talk_market.CHOICES.mawar_glasses.opts.0.2.0.1",
+   "who": "happy",
+   "mood": null,
+   "max": null,
+   "tr": "Mm. Bagus. Bacaanmu enak. Pelan, seperti orang, bukan seperti radio."
+  },
+  {
+   "en": "Those are for the sun! The reading ones are... resting. Read!",
+   "ref": "talk_market.CHOICES.mawar_glasses.opts.1.2.0.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": "Itu untuk matahari! Yang untuk membaca sedang... istirahat. Baca!"
+  },
+  {
+   "en": "I need help with nothing. Give it here.",
+   "ref": "talk_market.CHOICES.mawar_glasses.opts.2.2.0.1",
+   "who": "determined",
+   "mood": null,
+   "max": null,
+   "tr": "Aku tidak perlu bantuan apa-apa. Sini."
+  },
+  {
+   "en": "...Nothing. Go and sell something.",
+   "ref": "talk_market.CHOICES.mawar_glasses.opts.2.2.1.1",
+   "who": "thinking",
+   "mood": null,
+   "max": null,
+   "tr": "...Tidak ada apa-apa. Sana, jual sesuatu."
+  },
+  {
+   "en": "That postman, Pak Ndruru. He talks to you. Did he say anything about me? Not that I care. Prices, you know.",
+   "ref": "talk_market.CHOICES.mawar_postman.line",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tukang pos itu, Pak Ndruru. Dia suka ngobrol denganmu. Dia bilang apa soal aku? Bukan aku peduli. Soal harga, kamu tahu."
+  },
+  {
+   "en": "He thinks you're the best at the market.",
+   "ref": "talk_market.CHOICES.mawar_postman.opts.0.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Menurut dia, Ina yang terbaik di pasar."
+  },
+  {
+   "en": "He says your chilies are overpriced.",
+   "ref": "talk_market.CHOICES.mawar_postman.opts.1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Katanya cabai Ina kemahalan."
+  },
+  {
+   "en": "He wrote you letters. He's waiting.",
+   "ref": "talk_market.CHOICES.mawar_postman.opts.2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dia menulis surat untuk Ina. Dia menunggu."
+  },
+  {
+   "en": "He thinks you're the best thing at the whole market.",
+   "ref": "talk_market.CHOICES.mawar_postman.opts.0.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Menurut dia, Ina hal terbaik di seluruh pasar."
+  },
+  {
+   "en": "He says your chilies are overpriced. He was very firm about it.",
+   "ref": "talk_market.CHOICES.mawar_postman.opts.1.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Katanya cabai Ina kemahalan. Dia tegas sekali soal itu."
+  },
+  {
+   "en": "He wrote to you, Ina. More than once. He thinks you never answered.",
+   "ref": "talk_market.CHOICES.mawar_postman.opts.2.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dia menulis surat untuk Ina. Lebih dari sekali. Dia kira Ina tidak pernah membalas."
+  },
+  {
+   "en": "Best PRICE, you mean. Best price!",
+   "ref": "talk_market.CHOICES.mawar_postman.opts.0.2.0.1",
+   "who": "starstruck",
+   "mood": null,
+   "max": null,
+   "tr": "HARGA terbaik, maksudmu. Harga terbaik!"
+  },
+  {
+   "en": "...He said 'thing'? Thing. Hm. Go away, I'm busy.",
+   "ref": "talk_market.CHOICES.mawar_postman.opts.0.2.1.1",
+   "who": "happy",
+   "mood": null,
+   "max": null,
+   "tr": "...Dia bilang 'hal'? Hal. Hm. Sana, aku sibuk."
+  },
+  {
+   "en": "Overpriced! That man buys one chili a week and now he's a critic?",
+   "ref": "talk_market.CHOICES.mawar_postman.opts.1.2.0.1",
+   "who": "shocked",
+   "mood": null,
+   "max": null,
+   "tr": "Kemahalan! Orang itu beli satu cabai seminggu dan sekarang jadi kritikus?"
+  },
+  {
+   "en": "Tell him chilies are up. For him, very up.",
+   "ref": "talk_market.CHOICES.mawar_postman.opts.1.2.1.1",
+   "who": "laugh",
+   "mood": null,
+   "max": null,
+   "tr": "Bilang ke dia cabai naik. Untuk dia, naik sekali."
+  },
+  {
+   "en": "Letters? The envelopes in my cash tin? I thought they were bills. Postmen bring bills.",
+   "ref": "talk_market.CHOICES.mawar_postman.opts.2.2.0.1",
+   "who": "shocked",
+   "mood": null,
+   "max": null,
+   "tr": "Surat? Amplop-amplop di kaleng uangku? Kukira tagihan. Tukang pos bawa tagihan."
+  },
+  {
+   "en": "Six. He's written six. I know the first word. Elisabet. Nobody calls me that.",
+   "ref": "talk_market.CHOICES.mawar_postman.opts.2.2.1.1",
+   "who": "sad",
+   "mood": null,
+   "max": null,
+   "tr": "Enam. Dia sudah menulis enam. Aku tahu kata pertamanya. Elisabet. Tidak ada yang memanggilku begitu."
+  },
+  {
+   "en": "Pak Jeremi. Your sheep is in my cow field again.",
+   "ref": "talk_market.BANTER.zebua_jeremy_calf.lines.0.2",
+   "who": "zebua",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Pak Jeremi. Domba Bapak masuk ladang sapi saya lagi."
+  },
+  {
+   "en": "Ah! She's found the finest grass on the coast. A broadcaster's nose, that sheep.",
+   "ref": "talk_market.BANTER.zebua_jeremy_calf.lines.1.2",
+   "who": "jeremy",
+   "mood": "starstruck",
+   "max": null,
+   "tr": "Ah! Dia menemukan rumput terbaik di pesisir. Hidung penyiar, domba itu."
+  },
+  {
+   "en": "She's eating the calf's grass. The calf named after you.",
+   "ref": "talk_market.BANTER.zebua_jeremy_calf.lines.2.2",
+   "who": "zebua",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Dia makan rumput anak sapi. Anak sapi yang dinamai Bapak."
+  },
+  {
+   "en": "Eating from the mouth of my namesake! Ladies and gentlemen, a betrayal, live!",
+   "ref": "talk_market.BANTER.zebua_jeremy_calf.lines.3.2",
+   "who": "jeremy",
+   "mood": "shocked",
+   "max": null,
+   "tr": "Makan dari mulut sang senama! Saudara-saudara, pengkhianatan, siaran langsung!"
+  },
+  {
+   "en": "Hm. The calf butted her out. Your calf has more sense than your sheep.",
+   "ref": "talk_market.BANTER.zebua_jeremy_calf.lines.4.2",
+   "who": "zebua",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Hm. Anak sapinya menyeruduk dia keluar. Anak sapi Bapak lebih pintar dari domba Bapak."
+  },
+  {
+   "en": "Koh. An envelope came for Ita's fees. No name. Your handwriting.",
+   "ref": "talk_market.BANTER.zebua_hendra_envelope.lines.0.2",
+   "who": "zebua",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Koh. Ada amplop datang untuk biaya kuliah Ita. Tanpa nama. Tulisan tangan Koh."
+  },
+  {
+   "en": "Many people have handwriting. It's very common. Practically a commodity.",
+   "ref": "talk_market.BANTER.zebua_hendra_envelope.lines.1.2",
+   "who": "hendra",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Banyak orang punya tulisan tangan. Sangat umum. Praktis komoditas."
+  },
+  {
+   "en": "The total was written twice. Underlined. No rounding.",
+   "ref": "talk_market.BANTER.zebua_hendra_envelope.lines.2.2",
+   "who": "zebua",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Totalnya ditulis dua kali. Digarisbawahi. Tanpa pembulatan."
+  },
+  {
+   "en": "...Haiya. Rounding is theft with good manners, Pak.",
+   "ref": "talk_market.BANTER.zebua_hendra_envelope.lines.3.2",
+   "who": "hendra",
+   "mood": "shocked",
+   "max": null,
+   "tr": "...Haiya. Pembulatan itu pencurian yang sopan, Pak."
+  },
+  {
+   "en": "Hm. I'll tell nobody. Ita will tell everybody. Thank you, Koh.",
+   "ref": "talk_market.BANTER.zebua_hendra_envelope.lines.4.2",
+   "who": "zebua",
+   "mood": "happy",
+   "max": null,
+   "tr": "Hm. Saya tidak akan bilang siapa-siapa. Ita yang akan bilang semua orang. Terima kasih, Koh."
+  },
+  {
+   "en": "Darto. Your bees are on my fence again.",
+   "ref": "talk_market.BANTER.zebua_darto_fence.lines.0.2",
+   "who": "zebua",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Darto. Lebahmu di pagar saya lagi."
+  },
+  {
+   "en": "They're supervising, cousin. You mended it crooked.",
+   "ref": "talk_market.BANTER.zebua_darto_fence.lines.1.2",
+   "who": "darto",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Mereka sedang mengawasi, sepupu. Kamu perbaikinya miring."
+  },
+  {
+   "en": "My pigs think it's straight.",
+   "ref": "talk_market.BANTER.zebua_darto_fence.lines.2.2",
+   "who": "zebua",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Kata babi saya lurus."
+  },
+  {
+   "en": "Your pigs think the feed bucket hangs the moon. Come for coffee after Friday prayers.",
+   "ref": "talk_market.BANTER.zebua_darto_fence.lines.3.2",
+   "who": "darto",
+   "mood": "happy",
+   "max": null,
+   "tr": "Babimu kira ember pakan yang menggantung bulan. Mampir ngopi habis Jumatan."
+  },
+  {
+   "en": "Hm. I'll bring Marta's sambal. You bring the bees' apology.",
+   "ref": "talk_market.BANTER.zebua_darto_fence.lines.4.2",
+   "who": "zebua",
+   "mood": "happy",
+   "max": null,
+   "tr": "Hm. Saya bawa sambal Marta. Kamu bawa permintaan maaf lebahnya."
+  },
+  {
+   "en": "Ina Mawar. About the sugar sack. Year twenty. I have a new offer.",
+   "ref": "talk_market.BANTER.hendra_mawar_sugar.lines.0.2",
+   "who": "hendra",
+   "mood": "determined",
+   "max": null,
+   "tr": "Ina Mawar. Soal karung gula. Tahun kedua puluh. Saya punya tawaran baru."
+  },
+  {
+   "en": "Koh, you've had a new offer every Thursday since your hair was black.",
+   "ref": "talk_market.BANTER.hendra_mawar_sugar.lines.1.2",
+   "who": "mawar",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Koh, tawaran barumu datang tiap Kamis sejak rambutmu masih hitam."
+  },
+  {
+   "en": "This one is ninety-nine coins. Not a hundred. I never round.",
+   "ref": "talk_market.BANTER.hendra_mawar_sugar.lines.2.2",
+   "who": "hendra",
+   "mood": "proud",
+   "max": null,
+   "tr": "Yang ini sembilan puluh sembilan koin. Bukan seratus. Saya tidak pernah membulatkan."
+  },
+  {
+   "en": "And I never pay what's written. So: eighty.",
+   "ref": "talk_market.BANTER.hendra_mawar_sugar.lines.3.2",
+   "who": "mawar",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Dan aku tidak pernah bayar sesuai yang tertulis. Jadi: delapan puluh."
+  },
+  {
+   "en": "Eighty! Akong is turning in his... ledger.",
+   "ref": "talk_market.BANTER.hendra_mawar_sugar.lines.4.2",
+   "who": "hendra",
+   "mood": "shocked",
+   "max": null,
+   "tr": "Delapan puluh! Akong pasti berbalik di dalam... buku kasnya."
+  },
+  {
+   "en": "See you next Thursday, Koh. Same sack.",
+   "ref": "talk_market.BANTER.hendra_mawar_sugar.lines.5.2",
+   "who": "mawar",
+   "mood": "happy",
+   "max": null,
+   "tr": "Sampai Kamis depan, Koh. Karung yang sama."
+  },
+  {
+   "en": "Pak Halawa. I've calculated rent for the seat. The crate seat. My warehouse.",
+   "ref": "talk_market.BANTER.hendra_halawa_rent.lines.0.2",
+   "who": "hendra",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Pak Halawa. Saya sudah hitung sewa kursinya. Kursi peti. Gudang saya."
+  },
+  {
+   "en": "Rent! Koh, nobody rents a bus seat. They just sit on it and complain.",
+   "ref": "talk_market.BANTER.hendra_halawa_rent.lines.1.2",
+   "who": "halawa",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Sewa! Koh, tidak ada yang menyewa kursi bus. Orang cuma duduk dan mengeluh."
+  },
+  {
+   "en": "Two coins a month. Dry storage, driver included. Very competitive.",
+   "ref": "talk_market.BANTER.hendra_halawa_rent.lines.2.2",
+   "who": "hendra",
+   "mood": "proud",
+   "max": null,
+   "tr": "Dua koin sebulan. Penyimpanan kering, termasuk sopir. Sangat kompetitif."
+  },
+  {
+   "en": "Keep your coins. Ride to Gawalo with me once, up front, and pay me in stories.",
+   "ref": "talk_market.BANTER.hendra_halawa_rent.lines.3.2",
+   "who": "halawa",
+   "mood": "happy",
+   "max": null,
+   "tr": "Simpan koinmu. Ikut saya ke Gawalo sekali, duduk di depan, dan bayar pakai cerita."
+  },
+  {
+   "en": "Stories? I only know prices.",
+   "ref": "talk_market.BANTER.hendra_halawa_rent.lines.4.2",
+   "who": "hendra",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Cerita? Saya cuma tahu harga."
+  },
+  {
+   "en": "Then tell me the price of everything. It's a long road.",
+   "ref": "talk_market.BANTER.hendra_halawa_rent.lines.5.2",
+   "who": "halawa",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Kalau begitu ceritakan harga semuanya. Jalannya panjang."
+  },
+  {
+   "en": "Bu Guru! About Wednesday's... sewing group. I finished the... pattern.",
+   "ref": "talk_market.BANTER.mawar_ernita_sewing.lines.0.2",
+   "who": "mawar",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Bu Guru! Soal... kelompok menjahit hari Rabu. Polanya sudah... selesai."
+  },
+  {
+   "en": "All of it? The long pattern? By yourself?",
+   "ref": "talk_market.BANTER.mawar_ernita_sewing.lines.1.2",
+   "who": "ernita",
+   "mood": "happy",
+   "max": null,
+   "tr": "Semuanya? Pola yang panjang itu? Sendirian?"
+  },
+  {
+   "en": "Every stitch. Slowly. Out loud. My stitching is very loud.",
+   "ref": "talk_market.BANTER.mawar_ernita_sewing.lines.2.2",
+   "who": "mawar",
+   "mood": "proud",
+   "max": null,
+   "tr": "Setiap jahitan. Pelan-pelan. Keras-keras. Jahitanku berisik sekali."
+  },
+  {
+   "en": "In Tanjung Faya we'd say you leapt it. Up here you'd say you carried it.",
+   "ref": "talk_market.BANTER.mawar_ernita_sewing.lines.3.2",
+   "who": "ernita",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Di Tanjung Faya kami bilang kamu melompatinya. Di sini kalian bilang kamu memikulnya."
+  },
+  {
+   "en": "Up here we say: tell nobody, and bring the next pattern on Wednesday.",
+   "ref": "talk_market.BANTER.mawar_ernita_sewing.lines.4.2",
+   "who": "mawar",
+   "mood": "happy",
+   "max": null,
+   "tr": "Di sini kami bilang: jangan cerita siapa-siapa, dan bawa pola berikutnya hari Rabu."
+  },
+  {
+   "en": "Pak Budi! Hadia duria? Don't answer. You want the price of something.",
+   "ref": "talk_market.BANTER.mawar_budi_feet.lines.0.2",
+   "who": "mawar",
+   "mood": "happy",
+   "max": null,
+   "tr": "Pak Budi! Hadia duria? Jangan dijawab. Bapak mau tahu harga sesuatu."
+  },
+  {
+   "en": "Ina Mawar, you read me like a menu. How much for, say, this whole row of stalls?",
+   "ref": "talk_market.BANTER.mawar_budi_feet.lines.1.2",
+   "who": "budi",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Ina Mawar, Anda membaca saya seperti menu. Berapa untuk, katakanlah, seluruh deretan lapak ini?"
+  },
+  {
+   "en": "This row? Tomatoes up, greens steady, the women who sell them: not for sale.",
+   "ref": "talk_market.BANTER.mawar_budi_feet.lines.2.2",
+   "who": "mawar",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Deretan ini? Tomat naik, sayur stabil, ibu-ibu yang menjualnya: tidak dijual."
+  },
+  {
+   "en": "I meant the land, of course. Only the land.",
+   "ref": "talk_market.BANTER.mawar_budi_feet.lines.3.2",
+   "who": "budi",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Maksud saya tanahnya, tentu. Hanya tanahnya."
+  },
+  {
+   "en": "The land's where we stand, Pak. You'd have to buy our feet. Eggs, though: three for ten.",
+   "ref": "talk_market.BANTER.mawar_budi_feet.lines.4.2",
+   "who": "mawar",
+   "mood": "determined",
+   "max": null,
+   "tr": "Tanah itu tempat kami berdiri, Pak. Bapak harus beli kaki kami. Kalau telur: tiga sepuluh."
+  },
+  {
+   "en": "Kak Yuni! Two metres of cable. Eleven coins ninety. I never round.",
+   "ref": "talk_market.BANTER.hendra_yuni_exact.lines.0.2",
+   "who": "hendra",
+   "mood": "proud",
+   "max": null,
+   "tr": "Kak Yuni! Dua meter kabel. Sebelas koin sembilan puluh. Saya tidak pernah membulatkan."
+  },
+  {
+   "en": "Exact cash. Okay, so— eleven ninety. Plus the crimp lugs you forgot to ring up.",
+   "ref": "talk_market.BANTER.hendra_yuni_exact.lines.1.2",
+   "who": "yuni",
+   "mood": "determined",
+   "max": null,
+   "tr": "Uang pas. Oke, jadi— sebelas sembilan puluh. Plus skun kabel yang lupa Koh hitung."
+  },
+  {
+   "en": "You counted the lugs? Nobody counts the lugs.",
+   "ref": "talk_market.BANTER.hendra_yuni_exact.lines.2.2",
+   "who": "hendra",
+   "mood": "shocked",
+   "max": null,
+   "tr": "Kamu hitung skunnya? Tidak ada yang hitung skun."
+  },
+  {
+   "en": "Pak Alidar counted the lugs. Exact is respect, he said.",
+   "ref": "talk_market.BANTER.hendra_yuni_exact.lines.3.2",
+   "who": "yuni",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Pak Alidar hitung skunnya. Uang pas itu tanda hormat, katanya."
+  },
+  {
+   "en": "He said it to me first, at this counter. Fine. The lugs are a gift. Once. Write it down.",
+   "ref": "talk_market.BANTER.hendra_yuni_exact.lines.4.2",
+   "who": "hendra",
+   "mood": "happy",
+   "max": null,
+   "tr": "Dia bilang itu ke saya duluan, di meja ini. Baiklah. Skunnya hadiah. Sekali. Catat."
+  },
+  {
+   "en": "Pendeta! Ginger tea, for the voice. Ina Yasokhi's own recipe. Medicine, sayang.",
+   "ref": "talk_market.BANTER.mawar_lase_tea.lines.0.2",
+   "who": "mawar",
+   "mood": "happy",
+   "max": null,
+   "tr": "Pendeta! Teh jahe, untuk suara. Resep Ina Yasokhi sendiri. Obat, sayang."
+  },
+  {
+   "en": "Ina Mawar, three things. One: I don't sing. Two: Ina Yasokhi gives it away free. Three...",
+   "ref": "talk_market.BANTER.mawar_lase_tea.lines.1.2",
+   "who": "lase",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Ina Mawar, tiga hal. Satu: saya tidak bernyanyi. Dua: Ina Yasokhi memberikannya gratis. Tiga..."
+  },
+  {
+   "en": "Three: you'll buy two anyway. You did last week.",
+   "ref": "talk_market.BANTER.mawar_lase_tea.lines.2.2",
+   "who": "mawar",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Tiga: Pendeta tetap akan beli dua. Minggu lalu juga."
+  },
+  {
+   "en": "...I did. And I felt better. I can't explain it, theologically.",
+   "ref": "talk_market.BANTER.mawar_lase_tea.lines.3.2",
+   "who": "lase",
+   "mood": "happy",
+   "max": null,
+   "tr": "...Memang. Dan saya merasa lebih baik. Saya tidak bisa menjelaskannya, secara teologis."
+  },
+  {
+   "en": "Don't explain it, Pendeta. Pay for it. Five coins, and I'll pray for your tenors.",
+   "ref": "talk_market.BANTER.mawar_lase_tea.lines.4.2",
+   "who": "mawar",
+   "mood": "proud",
+   "max": null,
+   "tr": "Jangan dijelaskan, Pendeta. Dibayar. Lima koin, dan kudoakan para tenormu."
+  }
+ ]
+}

@@ -1,0 +1,4182 @@
+{
+ "_meta": {
+  "chunk": "U4",
+  "lang": "en",
+  "source_rev": "1c03b37"
+ },
+ "entries": [
+  {
+   "en": "A FARM THAT RUNS ITSELF,\nKEPT BY GOOD PEOPLE,\nSO THE FAMILY CAN\nCOME HOME TO REST,\nNOT TO WORK.",
+   "ref": "site/cinema.js:45",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Skip ▸▸",
+   "ref": "site/cinema.js:90",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "site/stage.js:38"
+   ]
+  },
+  {
+   "en": "A farm that runs itself",
+   "ref": "site/cinema.js:119",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "YOU",
+   "ref": "site/cinema.js:150",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Bed {n}",
+   "ref": "site/diagnose.js:43",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Vent",
+   "ref": "site/diagnose.js:44",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Net",
+   "ref": "site/diagnose.js:44",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Fog",
+   "ref": "site/diagnose.js:44",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Mast",
+   "ref": "site/diagnose.js:44",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pad",
+   "ref": "site/diagnose.js:44",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Strainer",
+   "ref": "site/diagnose.js:45",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Main line",
+   "ref": "site/diagnose.js:46",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Acid",
+   "ref": "site/diagnose.js:47",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Dosing",
+   "ref": "site/diagnose.js:47",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "CLIMATE",
+   "ref": "site/diagnose.js:49",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "WATER · FEED",
+   "ref": "site/diagnose.js:49",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "MAIN LINE",
+   "ref": "site/diagnose.js:49",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "MAST",
+   "ref": "site/diagnose.js:49",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "VENT",
+   "ref": "site/diagnose.js:49",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "NET",
+   "ref": "site/diagnose.js:49",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "FANS",
+   "ref": "site/diagnose.js:49",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "PAD",
+   "ref": "site/diagnose.js:49",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pad-and-fan cooling",
+   "ref": "site/diagnose.js:57",
+   "who": null,
+   "mood": null,
+   "max": 20,
+   "soft": true,
+   "tr": ""
+  },
+  {
+   "en": "Close",
+   "ref": "site/diagnose.js:103",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "site/diagnose.js:452",
+    "site/index.html:733"
+   ]
+  },
+  {
+   "en": "The greenhouse: tap a part to inspect it",
+   "ref": "site/diagnose.js:104",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Parts",
+   "ref": "site/diagnose.js:105",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ask Kak Yuni",
+   "ref": "site/diagnose.js:107",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Diagnose ▸",
+   "ref": "site/diagnose.js:107",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "no active alarm",
+   "ref": "site/diagnose.js:320",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Checks {n}",
+   "ref": "site/diagnose.js:322",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Check a part first: Diagnose names a part a check or an alarm points at.",
+   "ref": "site/diagnose.js:368",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Notebook ({n})",
+   "ref": "site/diagnose.js:369",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "TO REPAIR · {h}",
+   "ref": "site/diagnose.js:370",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "ALL QUIET IN {h}",
+   "ref": "site/diagnose.js:370",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Found: still to repair",
+   "ref": "site/diagnose.js:385",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Get {x} at the market",
+   "ref": "site/diagnose.js:386",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "site/diagnose.js:451"
+   ]
+  },
+  {
+   "en": "Repair now",
+   "ref": "site/diagnose.js:387",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "site/diagnose.js:452"
+   ]
+  },
+  {
+   "en": "Nothing to find here",
+   "ref": "site/diagnose.js:388",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "No problem is running in this greenhouse. The scene still shows it live: watch the water move.",
+   "ref": "site/diagnose.js:388",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "NOTEBOOK",
+   "ref": "site/diagnose.js:393",
+   "who": null,
+   "mood": null,
+   "max": 22,
+   "soft": true,
+   "tr": "",
+   "also": [
+    "site/notify.js:13"
+   ]
+  },
+  {
+   "en": "{n} checks",
+   "ref": "site/diagnose.js:393",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Tap a part in the picture (or a button above) and check it. Red outlines are where the PLC's alarms point. What you find is written here. Once a check or an alarm points at a part, Diagnose ▸ lets you name it.",
+   "ref": "site/diagnose.js:394",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "on",
+   "ref": "site/diagnose.js:399",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "off",
+   "ref": "site/diagnose.js:399",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "level {v} %",
+   "ref": "site/diagnose.js:400",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "ref {v} L/h",
+   "ref": "site/diagnose.js:404",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "site/diagnose.js:405"
+   ]
+  },
+  {
+   "en": "drain today {v} L",
+   "ref": "site/diagnose.js:406",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "acid {v} %",
+   "ref": "site/diagnose.js:407",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "set {v}",
+   "ref": "site/diagnose.js:407",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "site/diagnose.js:408"
+   ]
+  },
+  {
+   "en": "Not installed: {u} in the Farm book.",
+   "ref": "site/diagnose.js:415",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "20 s in MAN",
+   "ref": "site/diagnose.js:423",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "at the market",
+   "ref": "site/diagnose.js:423",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Kak Yuni's",
+   "ref": "site/diagnose.js:423",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "from the ground",
+   "ref": "site/diagnose.js:423",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Back to the notebook",
+   "ref": "site/diagnose.js:428",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Which part failed?",
+   "ref": "site/diagnose.js:434",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Only parts your checks or an alarm point at.",
+   "ref": "site/diagnose.js:435",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "{part}: what failed?",
+   "ref": "site/diagnose.js:439",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Which clues prove it?",
+   "ref": "site/diagnose.js:442",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Tick up to three (optional): the right evidence earns a little more.",
+   "ref": "site/diagnose.js:443",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "No checks yet.",
+   "ref": "site/diagnose.js:444",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "That's it: diagnose",
+   "ref": "site/diagnose.js:445",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Called off.",
+   "ref": "site/diagnose.js:454",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Not it.",
+   "ref": "site/diagnose.js:454",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "It was {part}: {mode}",
+   "ref": "site/diagnose.js:454",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "{n} stars",
+   "ref": "site/diagnose.js:455",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "+{n} coins sleuth bonus",
+   "ref": "site/diagnose.js:456",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The technician came and fixed it (−{n}).",
+   "ref": "site/diagnose.js:457",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Mechanism",
+   "ref": "site/diagnose.js:459",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Symptom",
+   "ref": "site/diagnose.js:459",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Your clues that proved it",
+   "ref": "site/diagnose.js:460",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Other checks that would have shown it:",
+   "ref": "site/diagnose.js:461",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Checks {n} · a pro needs {p}",
+   "ref": "site/diagnose.js:462",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "hints {n}",
+   "ref": "site/diagnose.js:462",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "{n}: not installed yet",
+   "ref": "site/diagnose.js:469",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Call the technician? It costs {n} coins and you learn what it was.",
+   "ref": "site/diagnose.js:500",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "That's all I can tell you. If you're stuck, I can come and fix it, but it costs the call-out.",
+   "ref": "site/diagnose.js:509",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Right part. Look again at how it failed: the second try counts a bit less.",
+   "ref": "site/diagnose.js:543",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "{name}'s story · part {k} of {n}",
+   "ref": "site/fanfare.js:163",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "page {n} · {title}",
+   "ref": "site/fanfare.js:205",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "DONE",
+   "ref": "site/fanfare.js:251",
+   "who": null,
+   "mood": null,
+   "max": 6,
+   "ctx": "px",
+   "tr": ""
+  },
+  {
+   "en": "page {n}",
+   "ref": "site/fanfare.js:252",
+   "who": null,
+   "mood": null,
+   "max": 22,
+   "ctx": "px",
+   "tr": ""
+  },
+  {
+   "en": "a goal",
+   "ref": "site/fanfare.js:318",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Notebook · {goal}",
+   "ref": "site/fanfare.js:325",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "wind sensor",
+   "ref": "site/games.js:11",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "rain sensor",
+   "ref": "site/games.js:11",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "temperature sensor",
+   "ref": "site/games.js:12",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Flow meter FT-201",
+   "ref": "site/games.js:13",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "EC sensor",
+   "ref": "site/games.js:14",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Thermometer TT-501",
+   "ref": "site/games.js:15",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "pH sensor",
+   "ref": "site/games.js:16",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Patch the leak",
+   "ref": "site/games.js:23",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Water is spraying from the split. Tighten the clamp (tap, Space or E) only when the pressure needle is in the green, before the puddle spreads.",
+   "ref": "site/games.js:23",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Unclog the drippers",
+   "ref": "site/games.js:24",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Poke every blocked dripper clear (tap it, or arrows and Space) before its plant wilts. More may block while you work. Don't poke the ones that drip.",
+   "ref": "site/games.js:24",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Reset the overload",
+   "ref": "site/games.js:25",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "site/games.js:32"
+   ]
+  },
+  {
+   "en": "Probe the three phases (tap a terminal). One draws too much current: that's the loose one. Then Isolate, tighten that terminal, reset the overload, restore power and start.",
+   "ref": "site/games.js:25",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Splice the cable",
+   "ref": "site/games.js:26",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Join each core to the same colour on the other side: tap a left end, then its match (or arrows and Space).",
+   "ref": "site/games.js:26",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Calibrate the sensor",
+   "ref": "site/games.js:27",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Turn the trim knob (drag up and down, or the arrow keys) until the PLC's needle sits on the reference meter's, and hold it there.",
+   "ref": "site/games.js:27",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Mix the stock",
+   "ref": "site/games.js:28",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hold to pour (hold the mouse, a finger or Space) and let go to stop. Land the strength in the marked band: it keeps rising a little after you stop.",
+   "ref": "site/games.js:28",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Free it up",
+   "ref": "site/games.js:29",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Work it back and forth: tap the left and right halves in turn (or ← and →). Keep the rhythm or it springs back.",
+   "ref": "site/games.js:29",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "brown",
+   "ref": "site/games.js:31",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "blue",
+   "ref": "site/games.js:31",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "black",
+   "ref": "site/games.js:31",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "grey",
+   "ref": "site/games.js:31",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Probe, then Isolate",
+   "ref": "site/games.js:32",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Tap the loose terminal to tighten it",
+   "ref": "site/games.js:32",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Restore power",
+   "ref": "site/games.js:32",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "site/games.js:308"
+   ]
+  },
+  {
+   "en": "Start the motor",
+   "ref": "site/games.js:32",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Isolate it first: never work on it live.",
+   "ref": "site/games.js:33",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Tighten the loose terminal first (tap it).",
+   "ref": "site/games.js:33",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Reset the overload first.",
+   "ref": "site/games.js:34",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Restore power first.",
+   "ref": "site/games.js:34",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Vent opening: <b>{n} %</b>",
+   "ref": "site/games.js:35",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Valve seated: <b>{n} %</b>",
+   "ref": "site/games.js:35",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Float valve freed: <b>{n} %</b>",
+   "ref": "site/games.js:35",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The puddle spread too far. The water got the better of you this time.",
+   "ref": "site/games.js:174",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Clamp turns <b>{n} / {of}</b> · puddle {p} %",
+   "ref": "site/games.js:177",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Too much pressure: it sprayed you!",
+   "ref": "site/games.js:181",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A plant wilted. Clear the blocked drippers sooner next time.",
+   "ref": "site/games.js:241",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Blocked: <b>{n}</b>",
+   "ref": "site/games.js:244",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "more may block",
+   "ref": "site/games.js:244",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "That bit was already clean.",
+   "ref": "site/games.js:248",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "That one was dripping fine: now it's squirting!",
+   "ref": "site/games.js:248",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Isolate",
+   "ref": "site/games.js:308",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Reset overload",
+   "ref": "site/games.js:308",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Probe the phases first: which one is drawing too much?",
+   "ref": "site/games.js:311",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "That terminal is tight already.",
+   "ref": "site/games.js:323",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "That's done. Carry on with the buttons.",
+   "ref": "site/games.js:324",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Phase {phase}: {amps}",
+   "ref": "site/games.js:330",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "{v} A",
+   "ref": "site/games.js:330",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Next: {step}",
+   "ref": "site/games.js:330",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "That's {colour}: it goes with the {colour} core.",
+   "ref": "site/games.js:390",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Joined <b>{n} / {of}</b> cores of the {what} cable",
+   "ref": "site/games.js:406",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "holding the <b>{colour}</b> core",
+   "ref": "site/games.js:406",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "{what}: reference <b>{ref}</b> · PLC reads {plc}",
+   "ref": "site/games.js:439",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "hold it…",
+   "ref": "site/games.js:439",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Too strong again. Mix it fresh and try once more.",
+   "ref": "site/games.js:487",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Too strong! You topped it up with water: try again, gently.",
+   "ref": "site/games.js:488",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "{n} %",
+   "ref": "site/games.js:493",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "site/helpgames.js:800"
+   ]
+  },
+  {
+   "en": "Acid strength {v} · aim for {lo}–{hi} %",
+   "ref": "site/games.js:494",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Stock A strength {v} · aim for {lo}–{hi} %",
+   "ref": "site/games.js:494",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Same way twice: it jammed. Back and forth!",
+   "ref": "site/games.js:535",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "stiff bit, keep going!",
+   "ref": "site/games.js:544",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "slips {n}",
+   "ref": "site/games.js:602",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Done in {s} s!",
+   "ref": "site/games.js:615",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "site/games.js:621"
+   ]
+  },
+  {
+   "en": "{name} is delighted.",
+   "ref": "site/games.js:621",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Fixed in {s} s!",
+   "ref": "site/games.js:626",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Clean work.",
+   "ref": "site/games.js:626",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Clean work: +{xp} xp.",
+   "ref": "site/games.js:626",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "{n} slips: no bonus this time.",
+   "ref": "site/games.js:627",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "one": "{n} slip: no bonus this time.",
+   "tr": ""
+  },
+  {
+   "en": "A bit slow: no bonus this time.",
+   "ref": "site/games.js:627",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Have another go.",
+   "ref": "site/games.js:634",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Nothing was used up.",
+   "ref": "site/games.js:634",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Try again",
+   "ref": "site/games.js:636",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Leave it",
+   "ref": "site/games.js:636",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "practice",
+   "ref": "site/games.js:642",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "with {name}",
+   "ref": "site/games.js:642",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Out of time.",
+   "ref": "site/games.js:665",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "{n} s",
+   "ref": "site/games.js:667",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "NEXT ROW",
+   "ref": "site/helpgames.js:103",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "GET READY",
+   "ref": "site/helpgames.js:103",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "BEES",
+   "ref": "site/helpgames.js:103",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "TAP: PUFF",
+   "ref": "site/helpgames.js:103",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "HOLD: LIFT",
+   "ref": "site/helpgames.js:103",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "WIRING",
+   "ref": "site/helpgames.js:103",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "< HOLD LEFT",
+   "ref": "site/helpgames.js:104",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "HOLD RIGHT >",
+   "ref": "site/helpgames.js:104",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "WIND",
+   "ref": "site/helpgames.js:104",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "HOLD: REEL IN",
+   "ref": "site/helpgames.js:104",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "CATCH",
+   "ref": "site/helpgames.js:104",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "WAIT FOR THE BITE...",
+   "ref": "site/helpgames.js:104",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "TAP NOW!",
+   "ref": "site/helpgames.js:105",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "MOO",
+   "ref": "site/helpgames.js:105",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "PUMP",
+   "ref": "site/helpgames.js:105",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "KEY",
+   "ref": "site/helpgames.js:105",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "TAP LEFT: PUMP",
+   "ref": "site/helpgames.js:105",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "TAP RIGHT: KEY",
+   "ref": "site/helpgames.js:105",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "CITY",
+   "ref": "site/helpgames.js:105",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "LOCAL",
+   "ref": "site/helpgames.js:105",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "HOLD TO BRAKE AT THE SIGN",
+   "ref": "site/helpgames.js:106",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "TAP WHEN A RED FLAG IS IN THE RING",
+   "ref": "site/helpgames.js:106",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "TAP A LINE, OR UP / DOWN",
+   "ref": "site/helpgames.js:106",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "TAP A HOLE TO MEND IT",
+   "ref": "site/helpgames.js:106",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "OFF",
+   "ref": "site/helpgames.js:107",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "ON",
+   "ref": "site/helpgames.js:107",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "WAA",
+   "ref": "site/helpgames.js:107",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "HOLD LEFT / RIGHT TO SLIDE",
+   "ref": "site/helpgames.js:107",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "HOLD TO POUR, STOP BEFORE THE LINE",
+   "ref": "site/helpgames.js:107",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Too many gaps in the rows. Bu Sari will have to fill them in.",
+   "ref": "site/helpgames.js:286",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Missed a peg: that leaves a gap in the row.",
+   "ref": "site/helpgames.js:287",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Row <b>{row} / 3</b> · planted <b>{n} / 18</b> · dead straight {k}",
+   "ref": "site/helpgames.js:292",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The rows came out a mess. Bu Sari laughs and replants them.",
+   "ref": "site/helpgames.js:304",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Off the mark: plant right on the pegs.",
+   "ref": "site/helpgames.js:305",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Three stings! The bees chased you off. Smoke them before you lift.",
+   "ref": "site/helpgames.js:385",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ouch, a sting! Puff some smoke before you lift.",
+   "ref": "site/helpgames.js:386",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "calm",
+   "ref": "site/helpgames.js:389",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "buzzing",
+   "ref": "site/helpgames.js:389",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "angry!",
+   "ref": "site/helpgames.js:389",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Frames <b>{n} / {of}</b> · bees {mood}",
+   "ref": "site/helpgames.js:390",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "smoked",
+   "ref": "site/helpgames.js:390",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Yuni climbed down: the ladder was too wobbly today.",
+   "ref": "site/helpgames.js:472",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Whoa! The ladder tipped and Yuni grabbed the pole.",
+   "ref": "site/helpgames.js:473",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Wiring <b>{n} %</b> · {state}",
+   "ref": "site/helpgames.js:481",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "steady",
+   "ref": "site/helpgames.js:481",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "wobbling: lean it left ←",
+   "ref": "site/helpgames.js:481",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "wobbling: lean it right →",
+   "ref": "site/helpgames.js:481",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "your turn: <b>{n} / {of}</b>",
+   "ref": "site/helpgames.js:563",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "listen…",
+   "ref": "site/helpgames.js:563",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "he takes a breath…",
+   "ref": "site/helpgames.js:563",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Story <b>{n} / 3</b> · {word}",
+   "ref": "site/helpgames.js:564",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The story got muddled. Ama Faogöli will tell it again another day.",
+   "ref": "site/helpgames.js:578",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "That's not how it went. Listen again…",
+   "ref": "site/helpgames.js:579",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The kite took one tumble too many. Try again with a lighter touch.",
+   "ref": "site/helpgames.js:638",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The kite dipped into the grass! Rozi ran to relaunch it.",
+   "ref": "site/helpgames.js:639",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Too high: the line nearly snapped!",
+   "ref": "site/helpgames.js:639",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Kite in the wind <b>{n} %</b> · {state}",
+   "ref": "site/helpgames.js:642",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "flying high!",
+   "ref": "site/helpgames.js:642",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "too low: reel in",
+   "ref": "site/helpgames.js:642",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "too high: let out line",
+   "ref": "site/helpgames.js:642",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Too soon: wait for the float to bob.",
+   "ref": "site/helpgames.js:693",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Three catfish got away. Ama Dodo laughs: they're clever ones!",
+   "ref": "site/helpgames.js:710",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "It wriggled off the hook!",
+   "ref": "site/helpgames.js:711",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "It nibbled and swam off. Watch the float…",
+   "ref": "site/helpgames.js:714",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Watching the float…",
+   "ref": "site/helpgames.js:714",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A bite! Strike now!",
+   "ref": "site/helpgames.js:714",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Reel it in: <b>{n} %</b>",
+   "ref": "site/helpgames.js:715",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "keep the net on it!",
+   "ref": "site/helpgames.js:715",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Got one!",
+   "ref": "site/helpgames.js:715",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Catfish <b>{n} / 2</b> · {say}",
+   "ref": "site/helpgames.js:716",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "right",
+   "ref": "site/helpgames.js:799",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "left",
+   "ref": "site/helpgames.js:799",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Bucket {v} · that's enough: stop now!",
+   "ref": "site/helpgames.js:800",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Bucket <b>{n} %</b> · next: <b>{side}</b>",
+   "ref": "site/helpgames.js:801",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Bunga is restless ({n}/4)",
+   "ref": "site/helpgames.js:801",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Too much! It slopped over the top.",
+   "ref": "site/helpgames.js:811",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Bunga kicked the bucket over! Keep to the beat next time.",
+   "ref": "site/helpgames.js:814",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Wrong side: Bunga shifted her feet.",
+   "ref": "site/helpgames.js:815",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Off the beat: Bunga shifted her feet.",
+   "ref": "site/helpgames.js:815",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "PUMP IT!",
+   "ref": "site/helpgames.js:913",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "FLOODED!",
+   "ref": "site/helpgames.js:913",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "OOH!",
+   "ref": "site/helpgames.js:913",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "NEARLY!",
+   "ref": "site/helpgames.js:913",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "BRILLIANT!",
+   "ref": "site/helpgames.js:913",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "BLIMEY!",
+   "ref": "site/helpgames.js:913",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The battery's flat. Pak Jeremi says he'll push-start her tomorrow.",
+   "ref": "site/helpgames.js:925",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "site/helpgames.js:939"
+   ]
+  },
+  {
+   "en": "Flooded it! Too much choke.",
+   "ref": "site/helpgames.js:926",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Not enough choke yet: it just coughed.",
+   "ref": "site/helpgames.js:940",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Too rich: BANG! Turn the key a little sooner.",
+   "ref": "site/helpgames.js:940",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Cranks <b>{n} / 3</b> · {state}",
+   "ref": "site/helpgames.js:950",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "she coughs and splutters… wait",
+   "ref": "site/helpgames.js:950",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "in the green: turn the key!",
+   "ref": "site/helpgames.js:950",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "pump the choke",
+   "ref": "site/helpgames.js:950",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "too much: let it settle",
+   "ref": "site/helpgames.js:950",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Paint",
+   "ref": "site/helpgames.js:1000",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "site/helpgames.js:1001"
+   ]
+  },
+  {
+   "en": "A radio",
+   "ref": "site/helpgames.js:1000",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Tea",
+   "ref": "site/helpgames.js:1000",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "site/helpgames.js:1001"
+   ]
+  },
+  {
+   "en": "Fish",
+   "ref": "site/helpgames.js:1000",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "site/helpgames.js:1001"
+   ]
+  },
+  {
+   "en": "Chillies",
+   "ref": "site/helpgames.js:1000",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "site/helpgames.js:1001"
+   ]
+  },
+  {
+   "en": "bananas",
+   "ref": "site/helpgames.js:1000",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "site/helpgames.js:1001",
+    "site/helpgames.js:1093"
+   ]
+  },
+  {
+   "en": "a coconut",
+   "ref": "site/helpgames.js:1000",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "site/helpgames.js:1001",
+    "site/helpgames.js:1093"
+   ]
+  },
+  {
+   "en": "radio",
+   "ref": "site/helpgames.js:1001",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Too many mix-ups: Koh Hendra will have to count it all again.",
+   "ref": "site/helpgames.js:1027",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "{item}: that's city stock, it goes left.",
+   "ref": "site/helpgames.js:1036",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "{item}: that's local stock, it goes right.",
+   "ref": "site/helpgames.js:1036",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Dropped one off the end of the belt!",
+   "ref": "site/helpgames.js:1042",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Sorted <b>{n} / {of}</b>",
+   "ref": "site/helpgames.js:1048",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "front: <b>{item}</b>",
+   "ref": "site/helpgames.js:1048",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "chillies",
+   "ref": "site/helpgames.js:1093",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "little Dodo",
+   "ref": "site/helpgames.js:1095",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Three customers gave up waiting. Ina Mawar will mind the stall herself.",
+   "ref": "site/helpgames.js:1124",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "{name} got tired of waiting.",
+   "ref": "site/helpgames.js:1124",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Served <b>{n} / {of}</b>",
+   "ref": "site/helpgames.js:1127",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "{name} wants <b>{item}</b>",
+   "ref": "site/helpgames.js:1127",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Not {item}: they asked for {want}.",
+   "ref": "site/helpgames.js:1133",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A bit early: they had to walk up to the door.",
+   "ref": "site/helpgames.js:1234",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A bit late: they had to walk back to the door.",
+   "ref": "site/helpgames.js:1234",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "You drove past two stops. Pak Halawa takes the wheel back, laughing.",
+   "ref": "site/helpgames.js:1237",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "You drove past the {stop} stop!",
+   "ref": "site/helpgames.js:1238",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Next stop: <b>{stop}</b> · {m} m",
+   "ref": "site/helpgames.js:1246",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "passengers boarding",
+   "ref": "site/helpgames.js:1246",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "let go to drive on",
+   "ref": "site/helpgames.js:1246",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Last stop!",
+   "ref": "site/helpgames.js:1246",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Three houses went without their post. Pak Ndruru sighs and turns the bike round.",
+   "ref": "site/helpgames.js:1325",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "You rode past a red flag: someone's letter is still in the bag!",
+   "ref": "site/helpgames.js:1326",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The round's over and the bag's still heavy. Try again tomorrow.",
+   "ref": "site/helpgames.js:1330",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Letters delivered <b>{n} / {of}</b> · toss when a box with its {flag} is in the ring",
+   "ref": "site/helpgames.js:1331",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "red flag up",
+   "ref": "site/helpgames.js:1331",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Into the ditch! Wait until a box is in the ring.",
+   "ref": "site/helpgames.js:1337",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Too many letters in the wrong boxes. Pak Ndruru will sort it out himself.",
+   "ref": "site/helpgames.js:1338",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "They've had their post.",
+   "ref": "site/helpgames.js:1338",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "No flag up: there's nothing for that house.",
+   "ref": "site/helpgames.js:1338",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The choir lost the tune. Pendeta Lase laughs: 'Again, from the top.'",
+   "ref": "site/helpgames.js:1388",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Higher! The note was above you.",
+   "ref": "site/helpgames.js:1388",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Lower! The note was below you.",
+   "ref": "site/helpgames.js:1388",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Notes sung <b>{n} / {of}</b> · missed {m} of 4 allowed",
+   "ref": "site/helpgames.js:1391",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The net tore three times. Pak Imam smiles: 'Patience is half the knot.' Try again.",
+   "ref": "site/helpgames.js:1429",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A hole tore wide open: the fish swam through!",
+   "ref": "site/helpgames.js:1430",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Holes mended <b>{n} / {of}</b> · {state}",
+   "ref": "site/helpgames.js:1434",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "{n} torn",
+   "ref": "site/helpgames.js:1434",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "mend them while they're small",
+   "ref": "site/helpgames.js:1434",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Right answers <b>{n} / {of}</b> · <b>NOT</b>: the lamp is the opposite of the switch",
+   "ref": "site/helpgames.js:1485",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Right answers <b>{n} / {of}</b> · <b>AND</b>: lamp on only if both switches are on",
+   "ref": "site/helpgames.js:1486",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Right answers <b>{n} / {of}</b> · <b>OR</b>: lamp on if either switch is on",
+   "ref": "site/helpgames.js:1486",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Three wrong in front of the whole class! Bu Ernita gives you homework.",
+   "ref": "site/helpgames.js:1492",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Too slow: the bell rang!",
+   "ref": "site/helpgames.js:1493",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Not quite: with {gate} the lamp lights.",
+   "ref": "site/helpgames.js:1493",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Not quite: with {gate} the lamp stays dark.",
+   "ref": "site/helpgames.js:1493",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Two babies cried themselves out of the sling. dr. Rina takes over, gently.",
+   "ref": "site/helpgames.js:1536",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The baby started crying: Ibu took her home unweighed.",
+   "ref": "site/helpgames.js:1536",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Babies weighed <b>{n} / {of}</b> · {state}",
+   "ref": "site/helpgames.js:1537",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "level: hold it steady",
+   "ref": "site/helpgames.js:1537",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "the weight end is down: slide it in (left)",
+   "ref": "site/helpgames.js:1537",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "the baby end is down: slide it out (right)",
+   "ref": "site/helpgames.js:1537",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Kopi all over Pak Budi's good trousers. Twice. He'll pour his own.",
+   "ref": "site/helpgames.js:1581",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "It spilled over the saucer!",
+   "ref": "site/helpgames.js:1582",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Over the line: Pak Budi likes room for the sugar.",
+   "ref": "site/helpgames.js:1582",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Glasses poured <b>{n} / {of}</b> · {state}",
+   "ref": "site/helpgames.js:1584",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "pouring…",
+   "ref": "site/helpgames.js:1584",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "the froth is still rising",
+   "ref": "site/helpgames.js:1584",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "a bit more",
+   "ref": "site/helpgames.js:1584",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "just right",
+   "ref": "site/helpgames.js:1584",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Plant the rice",
+   "ref": "site/helpgames.js:1615",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A marker runs along the row. Plant (tap, Space or E) just as it passes each peg, so the rows come out straight. Bu Sari plants the row beside you.",
+   "ref": "site/helpgames.js:1615",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Take the honey",
+   "ref": "site/helpgames.js:1616",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hold to lift a honeycomb frame (hold the hive side, or Space). Lifting stirs the bees: puff the smoker first (tap it, or S / ←) to calm them. Take 5 frames.",
+   "ref": "site/helpgames.js:1616",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Steady the ladder",
+   "ref": "site/helpgames.js:1617",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hold the ladder for Yuni. When it leans, push the other way (hold the left or right side, or ← / →). Keep the bubble in the middle while she wires the lamp.",
+   "ref": "site/helpgames.js:1617",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hear the old story",
+   "ref": "site/helpgames.js:1618",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ama Faogöli tells a story, one picture at a time. Then tell it back in the same order (tap the stones, or keys 1–6). Each time it grows longer.",
+   "ref": "site/helpgames.js:1618",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Fly the kite",
+   "ref": "site/helpgames.js:1619",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hold to reel in and lift the kite (hold, Space or ↑); let go to let out line and lower it. Keep it in the wind band as the gusts move it.",
+   "ref": "site/helpgames.js:1619",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Catch catfish",
+   "ref": "site/helpgames.js:1620",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Wait for the float to bob, then strike (tap, Space or E). Then hold to pull the net right, let go to let it drift left: keep the catfish in it. Catch 2.",
+   "ref": "site/helpgames.js:1620",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Milk the cow",
+   "ref": "site/helpgames.js:1621",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Squeeze in rhythm: left, right, left, right, on the beat (tap the left or right half, or ← / →). Fill the bucket to the line, then stop.",
+   "ref": "site/helpgames.js:1621",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Start the tractor",
+   "ref": "site/helpgames.js:1622",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pump the choke (tap the left half, or ↑) to raise the needle, then turn the key (tap the right half, or Space) while it's in the green. Three good cranks start her. Don't flood it!",
+   "ref": "site/helpgames.js:1622",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Sort the stock",
+   "ref": "site/helpgames.js:1623",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Sort the item at the front of the belt: city goods (paint, radios, tea) to the left crate, local goods (fish, eggs, mangoes, chillies) to the right. Tap a side, or ← / →.",
+   "ref": "site/helpgames.js:1623",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Mind the stall",
+   "ref": "site/helpgames.js:1624",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Each customer asks for something. Pick it from the stall (tap the tray, or keys 1–6) before they lose patience. Serve 6 customers.",
+   "ref": "site/helpgames.js:1624",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Drive the bus route",
+   "ref": "site/helpgames.js:1625",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ride with Pak Halawa. Hold to brake (hold, Space or ↓) and stop with the bus door right at each bus-stop sign. Don't drive past anyone!",
+   "ref": "site/helpgames.js:1625",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ride the post round",
+   "ref": "site/helpgames.js:1626",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ride with Pak Ndruru. Toss a letter (tap, Space or →) when a letterbox with its red flag up is inside the ring. No flag, no post!",
+   "ref": "site/helpgames.js:1626",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Sing with the choir",
+   "ref": "site/helpgames.js:1627",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Notes scroll towards the red line. Move your voice to each note's line before it arrives (tap a line, ↑ / ↓, or keys 1–3).",
+   "ref": "site/helpgames.js:1627",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Mend the nets",
+   "ref": "site/helpgames.js:1628",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Holes open in Pak Imam's net and grow. Mend each one (tap it, or arrows and Space) before it tears wide open. Mend 10.",
+   "ref": "site/helpgames.js:1628",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Help in the classroom",
+   "ref": "site/helpgames.js:1629",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Bu Guru Ernita draws a logic gate with its switches. Will the lamp light? Answer before the bell (tap OFF or ON, or ← / →). Get 8 right.",
+   "ref": "site/helpgames.js:1629",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Weigh the babies",
+   "ref": "site/helpgames.js:1630",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The posyandu's hanging scale: slide the weight along the beam (hold the left or right side, or ← / →) until the beam hangs level, then hold it still. Weigh 5 babies.",
+   "ref": "site/helpgames.js:1630",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pour the kopi",
+   "ref": "site/helpgames.js:1631",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hold to pour (hold, Space or ↓). The froth keeps rising after you stop, so stop early: land between the yellow and white lines. Pour 4 glasses.",
+   "ref": "site/helpgames.js:1631",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "{n} bags",
+   "ref": "site/i18n.js:5",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "one": "{n} bag",
+   "tr": ""
+  },
+  {
+   "en": "Switch to {lang}? The game restarts; your farm is kept.",
+   "ref": "site/i18n.js:152",
+   "who": null,
+   "mood": null,
+   "max": 110,
+   "soft": true,
+   "tr": ""
+  },
+  {
+   "en": "Switch",
+   "ref": "site/i18n.js:152",
+   "who": null,
+   "mood": null,
+   "max": 12,
+   "tr": ""
+  },
+  {
+   "en": "NEW STORY",
+   "ref": "site/notify.js:13",
+   "who": null,
+   "mood": null,
+   "max": 22,
+   "soft": true,
+   "tr": ""
+  },
+  {
+   "en": "BY POST",
+   "ref": "site/notify.js:13",
+   "who": null,
+   "mood": null,
+   "max": 22,
+   "soft": true,
+   "tr": ""
+  },
+  {
+   "en": "STORY FUND",
+   "ref": "site/notify.js:13",
+   "who": null,
+   "mood": null,
+   "max": 22,
+   "soft": true,
+   "tr": ""
+  },
+  {
+   "en": "LETTER",
+   "ref": "site/notify.js:13",
+   "who": null,
+   "mood": null,
+   "max": 22,
+   "soft": true,
+   "tr": ""
+  },
+  {
+   "en": "GRANDPA'S MARGIN",
+   "ref": "site/notify.js:13",
+   "who": null,
+   "mood": null,
+   "max": 22,
+   "soft": true,
+   "tr": ""
+  },
+  {
+   "en": "GOAL MET",
+   "ref": "site/notify.js:13",
+   "who": null,
+   "mood": null,
+   "max": 22,
+   "soft": true,
+   "tr": ""
+  },
+  {
+   "en": "Dismiss",
+   "ref": "site/notify.js:24",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "{n} goals met · {what}",
+   "ref": "site/notify.js:42",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "one": "{n} goal met · {what}",
+   "tr": ""
+  },
+  {
+   "en": "{kicker}: {line}",
+   "ref": "site/notify.js:52",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "{n} new in the story",
+   "ref": "site/notify.js:232",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Home: the greenhouse, the PLC and the fields",
+   "ref": "site/scenes.js:258",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "site/scenes.js:454"
+   ]
+  },
+  {
+   "en": "MOLAÖ VILLAGE",
+   "ref": "site/scenes.js:388",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "site/scenes.js:454"
+   ]
+  },
+  {
+   "en": "The market, the harbour and the Löwatö",
+   "ref": "site/scenes.js:388",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "site/scenes.js:454"
+   ]
+  },
+  {
+   "en": "Every greenhouse runs the same PLC program, line for line.",
+   "ref": "site/screens.js:5",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Kangkung grows fast and forgives a lot: a good first crop.",
+   "ref": "site/screens.js:6",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Crops in their season grow faster. The calendar shows which.",
+   "ref": "site/screens.js:7",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "An alarm is the PLC shouting early. Read it before you silence it.",
+   "ref": "site/screens.js:8",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Neem oil sends the bugs packing. A scarecrow keeps the birds off.",
+   "ref": "site/screens.js:9",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Walk west along the main road in front of your house to reach Molaö village.",
+   "ref": "site/screens.js:10",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Bring the neighbours presents: at 3, 5 and 8 hearts they build for the farm.",
+   "ref": "site/screens.js:11",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Mist the mushroom house and keep it clean, or green mould moves in.",
+   "ref": "site/screens.js:12",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The moon button skips to morning when you're done for the day.",
+   "ref": "site/screens.js:13",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ride Pak Halawa's bus between Molaö, Talewu and Fanuwö.",
+   "ref": "site/screens.js:14",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "a farm run by a real PLC program",
+   "ref": "site/screens.js:40",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The first visit downloads about 10 MB, then it is cached and works offline.",
+   "ref": "site/screens.js:45",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "site/index.html:758"
+   ]
+  },
+  {
+   "en": "Tip: {tip}",
+   "ref": "site/screens.js:55",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Oh. Thank you. I'll... find a use for it.",
+   "ref": "site/talk.js:56",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Oh! My favourite! Saohagölö!",
+   "ref": "site/talk.js:57",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "For me? That's kind of you. Saohagölö.",
+   "ref": "site/talk.js:57",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Molaö terminal",
+   "ref": "site/village.js:77",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Talewu harbour",
+   "ref": "site/village.js:78",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "site/village.js:119",
+    "site/village.js:1117"
+   ]
+  },
+  {
+   "en": "Farm road",
+   "ref": "site/village.js:80",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "YOUR FARM >",
+   "ref": "site/village.js:83",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Read the sign: Oyalu",
+   "ref": "site/village.js:84",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The road south runs through Oyalu to Gawalo. Pak Halawa's bus makes the trip on Mondays.",
+   "ref": "site/village.js:84",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Molaö, the Löwatö square",
+   "ref": "site/village.js:119",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "the cottage by the river",
+   "ref": "site/village.js:119",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "the ranch south of Molaö",
+   "ref": "site/village.js:120",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "his trading post in Molaö",
+   "ref": "site/village.js:120",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pasar Molaö, the market",
+   "ref": "site/village.js:120",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "the hill farm south-west",
+   "ref": "site/village.js:121",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "the Molaö bus terminal",
+   "ref": "site/village.js:121",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "the paddies at Fanuwö",
+   "ref": "site/village.js:121",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "the grove up the hill",
+   "ref": "site/village.js:122",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "her workshop in Molaö",
+   "ref": "site/village.js:122",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "the Molaö bus terminal, waiting for the post",
+   "ref": "site/village.js:122",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Gereja Molaö, the church",
+   "ref": "site/village.js:123",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Masjid Talewu, above the harbour",
+   "ref": "site/village.js:123",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "SD Molaö, the school",
+   "ref": "site/village.js:123",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "the warung kopi in Molaö",
+   "ref": "site/village.js:124",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "FARM SHOP",
+   "ref": "site/village.js:485",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Say hi to Rozi",
+   "ref": "site/village.js:989",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Say hi to Lina",
+   "ref": "site/village.js:989",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Talk to Ina Yasokhi",
+   "ref": "site/village.js:993",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Talk to Ita",
+   "ref": "site/village.js:993",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Go into the elder's house",
+   "ref": "site/village.js:995",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hop off the Löwatö step",
+   "ref": "site/village.js:996",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The Löwatö: every stone is somebody's promise. The kids hop off the bottom step. So did I. Twice.",
+   "ref": "site/village.js:996",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Look at the old stones",
+   "ref": "site/village.js:998",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Old name-stones and a stone seat, where Sowahau hosts once sat to watch their village eat. Ama Faogöli knows whose each one is.",
+   "ref": "site/village.js:998",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Go into Pasar Molaö",
+   "ref": "site/village.js:999",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Go into Toko Hendra",
+   "ref": "site/village.js:1000",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Go into Bengkel Yuni",
+   "ref": "site/village.js:1001",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Go into the Zebua barn",
+   "ref": "site/village.js:1002",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Knock at the Zebua house",
+   "ref": "site/village.js:1003",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Look at the pigs",
+   "ref": "site/village.js:1004",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The Zebuas' pigs. Pak Zebua calls them his savings account. They don't pay interest, but they come when called.",
+   "ref": "site/village.js:1004",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ama Dodo's fish stall",
+   "ref": "site/village.js:1005",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Knock at Ama Dodo's house",
+   "ref": "site/village.js:1006",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Look out over the bay",
+   "ref": "site/village.js:1007",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Talewu bay. Past the point it's the open Indian Ocean, all the way to Africa.",
+   "ref": "site/village.js:1007",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Knock at the Yasokhi cottage",
+   "ref": "site/village.js:1008",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Knock at Pak Darto's hut",
+   "ref": "site/village.js:1009",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Watch the bees",
+   "ref": "site/village.js:1010",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pak Darto's bees. They work the wildflowers, the mango blossom and, he says, your farm.",
+   "ref": "site/village.js:1010",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Knock at Pak Jeremi's house",
+   "ref": "site/village.js:1011",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Go into Pak Jeremi's farm shop",
+   "ref": "site/village.js:1012",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Admire the giant tractor",
+   "ref": "site/village.js:1013",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pak Jeremi's tractor. It doesn't fit down the lane, the bridge or the barn. \"Magnificent,\" he says.",
+   "ref": "site/village.js:1013",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Knock at Bu Sari's house",
+   "ref": "site/village.js:1014",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Look over the paddies",
+   "ref": "site/village.js:1015",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Bu Sari's rice. Two harvests a year if the rains are kind. The ducks do the weeding.",
+   "ref": "site/village.js:1015",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Check the transformer",
+   "ref": "site/village.js:1016",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "230 V on every phase. Yuni keeps the village supply in good shape.",
+   "ref": "site/village.js:1016",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Climb the lighthouse",
+   "ref": "site/village.js:1017",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "From the top you can see the whole north coast: Talewu, Molaö and the paddies at Fanuwö.",
+   "ref": "site/village.js:1017",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Knock on the door",
+   "ref": "site/village.js:1018",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Go into the church",
+   "ref": "site/village.js:1019",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Go into the mosque",
+   "ref": "site/village.js:1020",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Go into the school",
+   "ref": "site/village.js:1021",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Go into Warung Kopi",
+   "ref": "site/village.js:1022",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Go into the clinic",
+   "ref": "site/village.js:1023",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Go into Pak Jeremi's greenhouse",
+   "ref": "site/village.js:1024",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Go into Bu Sari's rice barn",
+   "ref": "site/village.js:1025",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Sit in the gazebo",
+   "ref": "site/village.js:1026",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A breeze off the Indian Ocean, the lighthouse, and nothing on my to-do list for one whole minute.",
+   "ref": "site/village.js:1026",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Read the monument",
+   "ref": "site/village.js:1027",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Tugu Anak Molaö: a bronze kid hopping off a little stone stack, like the Löwatö step. The plaque thanks everyone who built Taman Molaö, the village park.",
+   "ref": "site/village.js:1027",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Make a wish at the fountain",
+   "ref": "site/village.js:1028",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "I wish for rain on Tuesdays and sun on market days.",
+   "ref": "site/village.js:1028",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "I wish the PLC never needs a reset. Ever.",
+   "ref": "site/village.js:1028",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Have a go on the swings",
+   "ref": "site/village.js:1029",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Wheee! Nobody saw that. Probably.",
+   "ref": "site/village.js:1029",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Go down the slide",
+   "ref": "site/village.js:1030",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Rest under the banyan",
+   "ref": "site/village.js:1031",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The old banyan. Its roots hang like curtains; kids say it's older than the village. They might be right.",
+   "ref": "site/village.js:1031",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Buy a bowl of bakso",
+   "ref": "site/village.js:1032",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The bakso man has gone home. Tomorrow!",
+   "ref": "site/village.js:1032",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Meatball soup with noodles and a spoon of sambal. Ahh.",
+   "ref": "site/village.js:1032",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Join the football game",
+   "ref": "site/village.js:1033",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "No game now. Just the goalposts and a lost flip-flop.",
+   "ref": "site/village.js:1034",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "I score! Into my own goal. The kids cheer anyway.",
+   "ref": "site/village.js:1034",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The ball hits me in the face. Rozi says that counts as a header.",
+   "ref": "site/village.js:1034",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Take the bus",
+   "ref": "site/village.js:1035",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Bus stop: {stop}",
+   "ref": "site/village.js:1036",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pet a cow",
+   "ref": "site/village.js:1038",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The cow leans into the scratch. Ita laughs.",
+   "ref": "site/village.js:1038",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Rice paddies",
+   "ref": "site/village.js:1117",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pak Darto's grove",
+   "ref": "site/village.js:1118",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Yasokhi cottage",
+   "ref": "site/village.js:1118",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pak Jeremi's farm",
+   "ref": "site/village.js:1118",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Zebua ranch",
+   "ref": "site/village.js:1119",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Bus terminal",
+   "ref": "site/village.js:1119",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Lighthouse",
+   "ref": "site/village.js:1119",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Protected forest",
+   "ref": "site/village.js:1122",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Talewu bay",
+   "ref": "site/village.js:1122",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "GH-1 Farm — a farm run by a real PLC program",
+   "ref": "site/index.html:6",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The farm seen from above. Drag or use the arrow keys to move around. Tap a bed, the tank, the pump, the roof, the PLC cabinet, a pen or a plot for sale to open its panel.",
+   "ref": "site/index.html:703",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Coins",
+   "ref": "site/index.html:711",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Level: xp comes from what you sell (worth in coins), plus village projects, friends and the notebook",
+   "ref": "site/index.html:712",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Weather",
+   "ref": "site/index.html:715",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Speed",
+   "ref": "site/index.html:716",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "site/index.html:717"
+   ]
+  },
+  {
+   "en": "Sound",
+   "ref": "site/index.html:718",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Play in landscape",
+   "ref": "site/index.html:719",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "site/index.html:755"
+   ]
+  },
+  {
+   "en": "Go to a place on the farm",
+   "ref": "site/index.html:721",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "harvests",
+   "ref": "site/index.html:723",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "lost",
+   "ref": "site/index.html:723",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Goals",
+   "ref": "site/index.html:726",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Menus",
+   "ref": "site/index.html:734",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Chat ▸",
+   "ref": "site/index.html:744",
+   "who": null,
+   "mood": null,
+   "max": 10,
+   "tr": ""
+  },
+  {
+   "en": "Seeds and items",
+   "ref": "site/index.html:748",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Game menu",
+   "ref": "site/index.html:749",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "USE",
+   "ref": "site/index.html:751",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Turn your phone sideways",
+   "ref": "site/index.html:753",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "GH-1 Farm is made for landscape: the farm fills the screen, and your thumbs reach the stick and the buttons.",
+   "ref": "site/index.html:754",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Keep playing upright",
+   "ref": "site/index.html:755",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Starting the PLC…",
+   "ref": "site/index.html:757",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  }
+ ]
+}

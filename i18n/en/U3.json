@@ -1,0 +1,4679 @@
+{
+ "_meta": {
+  "chunk": "U3",
+  "lang": "en",
+  "source_rev": "1c03b37"
+ },
+ "entries": [
+  {
+   "en": "Ama Faogöli's omo hada",
+   "ref": "site/interiors.js:325",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Through the carved window: the whole square, and the Löwatö. An omo hada watches its village.",
+   "ref": "site/interiors.js:326",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The old gong. It calls the village to a feast, a meeting, or a wedding.",
+   "ref": "site/interiors.js:327",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Woven baskets and folded cloth for feasts.",
+   "ref": "site/interiors.js:327",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Look at the guest tray",
+   "ref": "site/interiors.js:328",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Two cups, water and coffee: the Folowi. Water for the road behind you, coffee for the talk ahead.",
+   "ref": "site/interiors.js:328",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Look at the old records",
+   "ref": "site/interiors.js:329",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ledgers of every Sowahau: who hosted, who sang, who still owes a verse. Ama Faogöli knows every page.",
+   "ref": "site/interiors.js:329",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Sit, sit! You're too thin. Have you eaten?",
+   "ref": "site/interiors.js:330",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "My husband talks about your PLC as if it were a buffalo. A good buffalo.",
+   "ref": "site/interiors.js:330",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The house was built without one nail. Pegs and joints. It has stood through every earthquake.",
+   "ref": "site/interiors.js:330",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The Yasokhi cottage",
+   "ref": "site/interiors.js:331",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Rozi's spare kite. The good one is always up in the sky.",
+   "ref": "site/interiors.js:332",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Smell the cooking",
+   "ref": "site/interiors.js:333",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "site/interiors.js:822"
+   ]
+  },
+  {
+   "en": "Fish curry with daun ubi. Ina Yasokhi waves the spoon at me: wait for dinner.",
+   "ref": "site/interiors.js:333",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Rice on one fire, sambal on the other. My stomach growls.",
+   "ref": "site/interiors.js:333",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ama Dodo's house",
+   "ref": "site/interiors.js:336",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A spare net, mended so many times it's more knot than net.",
+   "ref": "site/interiors.js:337",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The harbour. Ama Dodo can tell the weather by the colour of the water.",
+   "ref": "site/interiors.js:337",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "\"A 40-kilo tuna,\" says Ama Dodo. It looks about eight. I don't argue.",
+   "ref": "site/interiors.js:337",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Peek in the cool box",
+   "ref": "site/interiors.js:338",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ice, and this morning's catch: snapper, a few squid.",
+   "ref": "site/interiors.js:338",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "He says the fish were biting. The fish say otherwise.",
+   "ref": "site/interiors.js:340",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Take some dried fish home! No? Next time, then.",
+   "ref": "site/interiors.js:340",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The Zebua house",
+   "ref": "site/interiors.js:341",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The pasture, and the cows lined up at the fence like they're waiting for a bus.",
+   "ref": "site/interiors.js:342",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Look in the fridge",
+   "ref": "site/interiors.js:343",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Bottles of fresh milk, and a cake with a note: FOR SUNDAY. DO NOT.",
+   "ref": "site/interiors.js:343",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Bu Sari's house",
+   "ref": "site/interiors.js:346",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A nyiru: a woven tray for winnowing rice. Toss, catch, and the wind takes the chaff.",
+   "ref": "site/interiors.js:347",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Paddies to the horizon. Bu Sari's ducks in a row, literally.",
+   "ref": "site/interiors.js:347",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pak Darto's hut",
+   "ref": "site/interiors.js:350",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The grove and the hives. Bees zip past the window like little delivery bikes.",
+   "ref": "site/interiors.js:351",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Look at the honey",
+   "ref": "site/interiors.js:352",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "site/interiors.js:795"
+   ]
+  },
+  {
+   "en": "Jars of honey, dark as tea. Mango-blossom honey is his pride.",
+   "ref": "site/interiors.js:352",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Look at the hive frames",
+   "ref": "site/interiors.js:352",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Comb frames waiting to be spun. Each cell is a perfect hexagon. Engineers, the lot of them.",
+   "ref": "site/interiors.js:352",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pak Jeremi's stone house",
+   "ref": "site/interiors.js:355",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A tractor, painted lovingly. Same tractor as outside. Bigger, somehow.",
+   "ref": "site/interiors.js:356",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "\"Soil and Its Secrets\". \"Tractors of the World\". \"Tractors of the World, Volume 2\".",
+   "ref": "site/interiors.js:357",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A seed catalogue from his home country, read to rags.",
+   "ref": "site/interiors.js:357",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A fireplace. On Hulayo. He says it reminds him of home. It has never been lit.",
+   "ref": "site/interiors.js:358",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "SALE! Everything 10% off. The date on it is from three years ago.",
+   "ref": "site/interiors.js:362",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Try clothes in the mirror",
+   "ref": "site/interiors.js:362",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Look at the snacks",
+   "ref": "site/interiors.js:363",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "site/interiors.js:421"
+   ]
+  },
+  {
+   "en": "Kerupuk, instant noodles, kacang. Koh Hendra knows the price of every one, and of everything in Medan.",
+   "ref": "site/interiors.js:363",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Look at the shelves",
+   "ref": "site/interiors.js:364",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Soap, matches, batteries, mosquito coils, and one very dusty umbrella.",
+   "ref": "site/interiors.js:364",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Have a cold drink",
+   "ref": "site/interiors.js:365",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "site/interiors.js:824"
+   ]
+  },
+  {
+   "en": "A cold teh botol. Koh Hendra waves the money away: 'Next time!'",
+   "ref": "site/interiors.js:365",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Browse the clothes",
+   "ref": "site/interiors.js:366",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Talk at the counter",
+   "ref": "site/interiors.js:367",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Budi, at the till",
+   "ref": "site/interiors.js:368",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Koh Hendra's at the front. I mind the till.",
+   "ref": "site/interiors.js:368",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "We have everything. If we don't, he can get it by Thursday.",
+   "ref": "site/interiors.js:368",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Every spanner traced in marker, so you know which one went missing. Very PLC.",
+   "ref": "site/interiors.js:370",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Check the fuse board",
+   "ref": "site/interiors.js:370",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Breakers all in, the RCD tests fine. Yuni keeps the village supply in good shape.",
+   "ref": "site/interiors.js:370",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Look at the workbench",
+   "ref": "site/interiors.js:372",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "site/interiors.js:792"
+   ]
+  },
+  {
+   "en": "A motorbike with its carburettor in a tray beside it. Patient, like a cat at the vet.",
+   "ref": "site/interiors.js:372",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Look at parts and oil",
+   "ref": "site/interiors.js:373",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Look at the air line",
+   "ref": "site/interiors.js:373",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Air line for tyres. Yuni pumps up the kids' footballs for free.",
+   "ref": "site/interiors.js:373",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ucok, the apprentice",
+   "ref": "site/interiors.js:374",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Kak Yuni says I'm not allowed to touch the welder yet. Soon.",
+   "ref": "site/interiors.js:374",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Tools and parts are on the bench. Pick what you need!",
+   "ref": "site/interiors.js:374",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Sell your harvest",
+   "ref": "site/interiors.js:377",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Look at the fruit",
+   "ref": "site/interiors.js:377",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Rambutan, salak, and mangoes so ripe the flies queue up.",
+   "ref": "site/interiors.js:377",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Bananas: six kinds, and the seller has an opinion on every one.",
+   "ref": "site/interiors.js:377",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Sell fish and produce",
+   "ref": "site/interiors.js:378",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Look at the spices",
+   "ref": "site/interiors.js:378",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Turmeric, galangal, chillies, candlenuts. The air makes my eyes water.",
+   "ref": "site/interiors.js:378",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Look at the cloth",
+   "ref": "site/interiors.js:379",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Sarongs and batik. 'For your wedding!' says the seller. Whose wedding?",
+   "ref": "site/interiors.js:379",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Teas, lamps and boosts",
+   "ref": "site/interiors.js:379",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Weigh yourself",
+   "ref": "site/interiors.js:380",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "site/interiors.js:437"
+   ]
+  },
+  {
+   "en": "The market scale says {kg} kg. Rice is working.",
+   "ref": "site/interiors.js:380",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The vegetable seller",
+   "ref": "site/interiors.js:381",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Fresh from the hills this morning! Selling? I'll give you a fair price.",
+   "ref": "site/interiors.js:381",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Kangkung moves fast. Long beans too.",
+   "ref": "site/interiors.js:381",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The fruit seller",
+   "ref": "site/interiors.js:382",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Try one! No? Your loss.",
+   "ref": "site/interiors.js:382",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Durian next month. You'll smell it before you see it.",
+   "ref": "site/interiors.js:382",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ina Dodo, at the fish stall",
+   "ref": "site/interiors.js:383",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Dodo's catch, sold by me, because he'd give it all away.",
+   "ref": "site/interiors.js:383",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Catfish from your pond sells well here.",
+   "ref": "site/interiors.js:383",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The spice seller",
+   "ref": "site/interiors.js:384",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A little turmeric in everything. Everything!",
+   "ref": "site/interiors.js:384",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Candlenuts for the sambal. Not for eating raw, trust me.",
+   "ref": "site/interiors.js:384",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The jamu seller",
+   "ref": "site/interiors.js:385",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Teas and tonics for your plants and you. Lamps too.",
+   "ref": "site/interiors.js:385",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ginger tea for the farmer, a boost for the beds.",
+   "ref": "site/interiors.js:385",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The Zebua barn",
+   "ref": "site/interiors.js:386",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Buy feed and timber",
+   "ref": "site/interiors.js:389",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pak Zebua's nephew",
+   "ref": "site/interiors.js:391",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Milking's at five. The cows are more punctual than me.",
+   "ref": "site/interiors.js:391",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Feed and medicine are by the door. Tell Pak Zebua what you take.",
+   "ref": "site/interiors.js:391",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pak Jeremi's farm shop",
+   "ref": "site/interiors.js:392",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "SEEDS",
+   "ref": "site/interiors.js:393",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "BIG TRACTOR, BIG HARVEST. He designed it himself.",
+   "ref": "site/interiors.js:393",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Look at the seed packets",
+   "ref": "site/interiors.js:394",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Seeds from three continents, sorted by how much he likes them.",
+   "ref": "site/interiors.js:394",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Look at the tools",
+   "ref": "site/interiors.js:394",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hoes, sickles and a spare tractor seat. Just in case.",
+   "ref": "site/interiors.js:394",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ring the bell",
+   "ref": "site/interiors.js:395",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ding! A shout from the field: \"Coming! Unless it's about the tractor. Then I'm already there.\"",
+   "ref": "site/interiors.js:395",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pak Jeremi's greenhouse",
+   "ref": "site/interiors.js:397",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Look at the controller",
+   "ref": "site/interiors.js:398",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "His 'controller': a kitchen timer taped to a valve. It ticks. Sometimes it waters. I keep my PLC to myself.",
+   "ref": "site/interiors.js:398",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "TOMATO",
+   "ref": "site/interiors.js:398",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Compost: his own, and very proud of it. It smells like it too.",
+   "ref": "site/interiors.js:400",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Bu Sari's rice barn",
+   "ref": "site/interiors.js:401",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Work the thresher",
+   "ref": "site/interiors.js:403",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Whirr: rice grains rattle into the drum.",
+   "ref": "site/interiors.js:403",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pound some rice",
+   "ref": "site/interiors.js:404",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Thok, thok, thok. Husks off, rice white.",
+   "ref": "site/interiors.js:404",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A plain wooden cross. Most of Molaö is Christian; on Sunday the whole road empties toward this door.",
+   "ref": "site/interiors.js:407",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "White cloth, candles, and flowers from somebody's garden every week.",
+   "ref": "site/interiors.js:408",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The caretaker",
+   "ref": "site/interiors.js:410",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Choir practice is Thursday. You have a singing face.",
+   "ref": "site/interiors.js:410",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "On Sunday every pew is full, and the singing carries to the harbour.",
+   "ref": "site/interiors.js:410",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A neighbour",
+   "ref": "site/interiors.js:411",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "site/interiors.js:434"
+   ]
+  },
+  {
+   "en": "Shh, I'm resting my eyes.",
+   "ref": "site/interiors.js:411",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Good morning! Sit anywhere.",
+   "ref": "site/interiors.js:411",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Lovely singing today.",
+   "ref": "site/interiors.js:411",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "SD Molaö, the primary school",
+   "ref": "site/interiors.js:412",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The football pitch. Twenty kids, one ball, no rules I can follow.",
+   "ref": "site/interiors.js:413",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "2+2=4, and BUNGA, flower. Somebody drew a kite in the corner.",
+   "ref": "site/interiors.js:413",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A map of Hulayo. Somebody added our farm with a sticker. It's a cow.",
+   "ref": "site/interiors.js:413",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Look at the books",
+   "ref": "site/interiors.js:414",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Exercise books, an atlas, and a pile of drawings of the bus.",
+   "ref": "site/interiors.js:414",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Spin the globe",
+   "ref": "site/interiors.js:414",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Spin! It stops on the Indian Ocean. Of course.",
+   "ref": "site/interiors.js:414",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A pupil",
+   "ref": "site/interiors.js:416",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "site/interiors.js:417"
+   ]
+  },
+  {
+   "en": "Is it true your greenhouse talks?",
+   "ref": "site/interiors.js:416",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "I'm going to be a farmer. Or a bus driver.",
+   "ref": "site/interiors.js:416",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Shh, she's looking!",
+   "ref": "site/interiors.js:417",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Rozi's kite is the best kite.",
+   "ref": "site/interiors.js:417",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Order a kopi",
+   "ref": "site/interiors.js:420",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "site/interiors.js:422"
+   ]
+  },
+  {
+   "en": "Kopi tubruk, thick and sweet. The first cup's on the house for the PLC farmer.",
+   "ref": "site/interiors.js:420",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Gorengan: fried banana, tempe, tahu. Still warm.",
+   "ref": "site/interiors.js:421",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Football on the TV. Everybody is a coach.",
+   "ref": "site/interiors.js:421",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Kopi tubruk, thick and sweet. Ahh.",
+   "ref": "site/interiors.js:422",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ibu warung",
+   "ref": "site/interiors.js:424",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Kopi? Teh? Both?",
+   "ref": "site/interiors.js:424",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The men here argue about football. The women run the village.",
+   "ref": "site/interiors.js:424",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A regular",
+   "ref": "site/interiors.js:425",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "site/interiors.js:426"
+   ]
+  },
+  {
+   "en": "Your bus is late? The bus is always late. That's how you know it's the bus.",
+   "ref": "site/interiors.js:425",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "They say you grow vegetables with a computer. Can it pick the winner tonight?",
+   "ref": "site/interiors.js:426",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Shoes off at the door, like everyone else's.",
+   "ref": "site/interiors.js:427",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The harbour, and the boats coming in. The call to prayer carries right out over the water.",
+   "ref": "site/interiors.js:428",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The mihrab, the niche in the wall that shows which way to face for prayer.",
+   "ref": "site/interiors.js:428",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Today's prayer times, chalked up neatly. Fajr before dawn, Isha after dark; the fishermen plan their day by them.",
+   "ref": "site/interiors.js:429",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The bedug, a big drum stretched with buffalo hide. It's beaten before the call to prayer, and all night at the end of Ramadan.",
+   "ref": "site/interiors.js:430",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The minbar, the stepped pulpit for the Friday sermon.",
+   "ref": "site/interiors.js:431",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Look at the shelf",
+   "ref": "site/interiors.js:431",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "site/interiors.js:790",
+    "site/interiors.js:842"
+   ]
+  },
+  {
+   "en": "Copies of the Qur'an on wooden stands, and a stack of prayer caps for whoever forgot theirs.",
+   "ref": "site/interiors.js:431",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A fisherman",
+   "ref": "site/interiors.js:433",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Resting before the night catch. Shh, the fish might hear.",
+   "ref": "site/interiors.js:433",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Jumat mubarak!",
+   "ref": "site/interiors.js:434",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Good to see you here.",
+   "ref": "site/interiors.js:434",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The sermon was about patience. My wife says I should listen twice.",
+   "ref": "site/interiors.js:434",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Puskesmas Molaö, the clinic",
+   "ref": "site/interiors.js:435",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "site/village.js:124"
+   ]
+  },
+  {
+   "en": "WASH YOUR HANDS. Drink clean water. Sleep under a net.",
+   "ref": "site/interiors.js:436",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Bandages, ORS sachets, antimalarials. Everything labelled, everything in date.",
+   "ref": "site/interiors.js:437",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The nurse writes it down. 'Eat more vegetables.' I grow vegetables!",
+   "ref": "site/interiors.js:437",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Someone waiting",
+   "ref": "site/interiors.js:439",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Just a check-up. The nurse has a scale that doesn't lie.",
+   "ref": "site/interiors.js:439",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Someone from the {family} family",
+   "ref": "site/interiors.js:483",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Come in, come in! Coffee? It's already made.",
+   "ref": "site/interiors.js:485",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "So you're the one with the talking greenhouse!",
+   "ref": "site/interiors.js:485",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Sit down, you've walked a long way. Everyone walks a long way here.",
+   "ref": "site/interiors.js:485",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "My son wants to study engineering now. Because of you.",
+   "ref": "site/interiors.js:486",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Take a mango for the road.",
+   "ref": "site/interiors.js:486",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The house of the {family} family",
+   "ref": "site/interiors.js:487",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Your farmhouse",
+   "ref": "site/interiors.js:495",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "site/interiors.js:1011"
+   ]
+  },
+  {
+   "en": "Neatly made, with a batik blanket. Not mine to nap on.",
+   "ref": "site/interiors.js:773",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A big bed, a mosquito net tied up above it.",
+   "ref": "site/interiors.js:773",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A bed under a white mosquito net, tucked in all round. Nobody sleeps without one here.",
+   "ref": "site/interiors.js:773",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A tikar, a woven sleeping mat. Rolled out at night, rolled up by day.",
+   "ref": "site/interiors.js:773",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A carved chest. Family things, not mine to open.",
+   "ref": "site/interiors.js:774",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Plates, glasses for guests, and the good tablecloth.",
+   "ref": "site/interiors.js:774",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Books, papers and a photo album.",
+   "ref": "site/interiors.js:774",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A clay water jar. The water inside stays cool all day.",
+   "ref": "site/interiors.js:775",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Somebody waters this every morning. It shows.",
+   "ref": "site/interiors.js:775",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A potted palm. Inside, out of the wind, it looks almost smug.",
+   "ref": "site/interiors.js:775",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Rice sacks, 25 kilos each.",
+   "ref": "site/interiors.js:776",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Crates of produce, waiting for the market.",
+   "ref": "site/interiors.js:776",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A stack of tyres.",
+   "ref": "site/interiors.js:776",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A drum of oil. Do not stand downwind.",
+   "ref": "site/interiors.js:776",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A cool box, full of ice.",
+   "ref": "site/interiors.js:777",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Sweet-smelling hay.",
+   "ref": "site/interiors.js:777",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A milk can, still cold.",
+   "ref": "site/interiors.js:777",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Clean water in the trough.",
+   "ref": "site/interiors.js:777",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A woven basket.",
+   "ref": "site/interiors.js:777",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A clean bed with fresh sheets.",
+   "ref": "site/interiors.js:778",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A long wooden pew, worn smooth.",
+   "ref": "site/interiors.js:778",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "An old organ.",
+   "ref": "site/interiors.js:778",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The pulpit, with the Bible open.",
+   "ref": "site/interiors.js:778",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Papers to mark, and a mangosteen for later.",
+   "ref": "site/interiors.js:778",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Somebody carved 'ROZI' into this desk.",
+   "ref": "site/interiors.js:779",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Talewu bay at sunset, painted by somebody who loves it.",
+   "ref": "site/interiors.js:779",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A painting of a farm. Not as good as mine.",
+   "ref": "site/interiors.js:779",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A mounted fish. It looks surprised.",
+   "ref": "site/interiors.js:780",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A poster: a ladder diagram, rung by rung. Somebody has been studying.",
+   "ref": "site/interiors.js:780",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Carved timber: lozenges and zigzags, the old island patterns.",
+   "ref": "site/interiors.js:780",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A fishing net with orange floats.",
+   "ref": "site/interiors.js:781",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A nyiru, a woven winnowing tray.",
+   "ref": "site/interiors.js:781",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A painted sign.",
+   "ref": "site/interiors.js:781",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Merah putih, red and white.",
+   "ref": "site/interiors.js:781",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Coloured glass: the light comes through like a fruit stall.",
+   "ref": "site/interiors.js:781",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A map of Hulayo.",
+   "ref": "site/interiors.js:782",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Tools on a pegboard.",
+   "ref": "site/interiors.js:782",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A kite on the wall.",
+   "ref": "site/interiors.js:782",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The view outside.",
+   "ref": "site/interiors.js:782",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A hose, coiled neatly. Unlike mine.",
+   "ref": "site/interiors.js:782",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Honeycomb frames.",
+   "ref": "site/interiors.js:783",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Jars of honey.",
+   "ref": "site/interiors.js:783",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A weighing scale.",
+   "ref": "site/interiors.js:783",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A pedal rice thresher.",
+   "ref": "site/interiors.js:783",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A rice mortar and pestle.",
+   "ref": "site/interiors.js:783",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Fishing rods.",
+   "ref": "site/interiors.js:783",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A motorbike.",
+   "ref": "site/interiors.js:784",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The shop counter.",
+   "ref": "site/interiors.js:784",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Shelves of goods.",
+   "ref": "site/interiors.js:784",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A rail of clothes.",
+   "ref": "site/interiors.js:784",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A market stall.",
+   "ref": "site/interiors.js:784",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A workbench.",
+   "ref": "site/interiors.js:784",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A cabinet.",
+   "ref": "site/interiors.js:785",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Sacks of feed.",
+   "ref": "site/interiors.js:785",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A bronze gong.",
+   "ref": "site/interiors.js:785",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A desk.",
+   "ref": "site/interiors.js:785",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A table.",
+   "ref": "site/interiors.js:785",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A long table.",
+   "ref": "site/interiors.js:785",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A globe.",
+   "ref": "site/interiors.js:785",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A betel tray.",
+   "ref": "site/interiors.js:785",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The altar.",
+   "ref": "site/interiors.js:785",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Sit down",
+   "ref": "site/interiors.js:787",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Sit on the bench",
+   "ref": "site/interiors.js:787",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Sit on the sofa",
+   "ref": "site/interiors.js:787",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Sit in the pew",
+   "ref": "site/interiors.js:787",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Sit at the desk",
+   "ref": "site/interiors.js:787",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Sit in the armchair",
+   "ref": "site/interiors.js:787",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Look at the desk",
+   "ref": "site/interiors.js:790",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Look at the chest",
+   "ref": "site/interiors.js:790",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Look at the table",
+   "ref": "site/interiors.js:790",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Look at the table long",
+   "ref": "site/interiors.js:790",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Look at the cupboard",
+   "ref": "site/interiors.js:791",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Look at the counter",
+   "ref": "site/interiors.js:791",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Look at the goods",
+   "ref": "site/interiors.js:791",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Look at the rack",
+   "ref": "site/interiors.js:791",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Look at the stall",
+   "ref": "site/interiors.js:791",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Look at the scale",
+   "ref": "site/interiors.js:791",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Look at the sacks",
+   "ref": "site/interiors.js:792",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Look at the crates",
+   "ref": "site/interiors.js:792",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Look at the icebox",
+   "ref": "site/interiors.js:792",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Look at the motorbike",
+   "ref": "site/interiors.js:792",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Look at the tires",
+   "ref": "site/interiors.js:793",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Look at the drum",
+   "ref": "site/interiors.js:793",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Look at the altar",
+   "ref": "site/interiors.js:793",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Look at the pulpit",
+   "ref": "site/interiors.js:793",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Look at the tdesk",
+   "ref": "site/interiors.js:793",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Look at the globe",
+   "ref": "site/interiors.js:793",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Look at the clinicbed",
+   "ref": "site/interiors.js:794",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Look at the cabinet",
+   "ref": "site/interiors.js:794",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Look at the milkcan",
+   "ref": "site/interiors.js:794",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Look at the feed",
+   "ref": "site/interiors.js:794",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Look at the thresher",
+   "ref": "site/interiors.js:794",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Look at the lesung",
+   "ref": "site/interiors.js:795",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Look at the hosereel",
+   "ref": "site/interiors.js:795",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Look at the frames",
+   "ref": "site/interiors.js:795",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Look at the fireplace",
+   "ref": "site/interiors.js:795",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Look at the kettle",
+   "ref": "site/interiors.js:796",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Look at the rods",
+   "ref": "site/interiors.js:796",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Look at the basket",
+   "ref": "site/interiors.js:796",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Look at the sirih",
+   "ref": "site/interiors.js:796",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Look at the bedug",
+   "ref": "site/interiors.js:796",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Look at the minbar",
+   "ref": "site/interiors.js:796",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Look at the blackboard",
+   "ref": "site/interiors.js:797",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Look at the cross",
+   "ref": "site/interiors.js:797",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Look at the fish",
+   "ref": "site/interiors.js:797",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Look at the gong",
+   "ref": "site/interiors.js:797",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Look at the jadwal",
+   "ref": "site/interiors.js:797",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Look at the kite",
+   "ref": "site/interiors.js:797",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Look at the mapposter",
+   "ref": "site/interiors.js:798",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Look at the mihrab",
+   "ref": "site/interiors.js:798",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Look at the net",
+   "ref": "site/interiors.js:798",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Look at the nyiru",
+   "ref": "site/interiors.js:798",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Look at the picture farm",
+   "ref": "site/interiors.js:798",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Look at the poster",
+   "ref": "site/interiors.js:799",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Look at the toolwall",
+   "ref": "site/interiors.js:799",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Look at the tv",
+   "ref": "site/interiors.js:799",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Look at the window",
+   "ref": "site/interiors.js:799",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Say hi to {name}",
+   "ref": "site/interiors.js:802",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Say hi to little Dodo",
+   "ref": "site/interiors.js:802",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "site/village.js:989"
+   ]
+  },
+  {
+   "en": "Say hi to the kid",
+   "ref": "site/interiors.js:802",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Sleep till morning",
+   "ref": "site/interiors.js:812",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Have a quick nap",
+   "ref": "site/interiors.js:813",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Five minutes. Okay, ten. The greenhouse can run itself: that's the whole point of the PLC.",
+   "ref": "site/interiors.js:813",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Open the farm book",
+   "ref": "site/interiors.js:814",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Decorate the house",
+   "ref": "site/interiors.js:815",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Change my outfit",
+   "ref": "site/interiors.js:816",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Cook a meal",
+   "ref": "site/interiors.js:820",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Rice, kangkung with garlic and a fried egg. Perfect.",
+   "ref": "site/interiors.js:821",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Fish curry with daun ubi. Like Ina Yasokhi's, almost.",
+   "ref": "site/interiors.js:821",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Mie goreng with chillies from my own beds.",
+   "ref": "site/interiors.js:821",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Something with garlic and lemongrass. My stomach growls.",
+   "ref": "site/interiors.js:822",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Drink some water",
+   "ref": "site/interiors.js:823",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Cool water from the jar. Ahh.",
+   "ref": "site/interiors.js:823",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Cold tea from the fridge. The best invention after the PLC.",
+   "ref": "site/interiors.js:824",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A cold drink, offered before I can say no.",
+   "ref": "site/interiors.js:824",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Water the plant",
+   "ref": "site/interiors.js:825",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Watered. It perks up already.",
+   "ref": "site/interiors.js:825",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Switch off the lamp",
+   "ref": "site/interiors.js:826",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Switch on the lamp",
+   "ref": "site/interiors.js:826",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Click: warm light.",
+   "ref": "site/interiors.js:826",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Click: off.",
+   "ref": "site/interiors.js:826",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Switch off the fan",
+   "ref": "site/interiors.js:827",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Switch on the fan",
+   "ref": "site/interiors.js:827",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Whirr: a breeze at last.",
+   "ref": "site/interiors.js:827",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The fan winds down.",
+   "ref": "site/interiors.js:827",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Switch off the TV",
+   "ref": "site/interiors.js:828",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Watch some TV",
+   "ref": "site/interiors.js:828",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Football. Somebody is about to score. Or not.",
+   "ref": "site/interiors.js:828",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Off. Back to work.",
+   "ref": "site/interiors.js:828",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Switch off the radio",
+   "ref": "site/interiors.js:829",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Switch on the radio",
+   "ref": "site/interiors.js:829",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Radio Hulayo: dangdut, then the fish prices.",
+   "ref": "site/interiors.js:829",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Off.",
+   "ref": "site/interiors.js:829",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Play a song",
+   "ref": "site/interiors.js:830",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Play a chord",
+   "ref": "site/interiors.js:831",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A soft chord fills the church.",
+   "ref": "site/interiors.js:831",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Strike the gong",
+   "ref": "site/interiors.js:832",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pet the cat",
+   "ref": "site/interiors.js:833",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Purrrr.",
+   "ref": "site/interiors.js:833",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Feed the fish",
+   "ref": "site/interiors.js:834",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A pinch of flakes: the fish race up like it's market day.",
+   "ref": "site/interiors.js:834",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pet the cow",
+   "ref": "site/interiors.js:835",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "site/player.js:395"
+   ]
+  },
+  {
+   "en": "She leans into the scratch and moos.",
+   "ref": "site/interiors.js:835",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Fork some hay",
+   "ref": "site/interiors.js:836",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hay into the manger. The cows approve.",
+   "ref": "site/interiors.js:836",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Top up the trough",
+   "ref": "site/interiors.js:837",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Fresh water for the cows.",
+   "ref": "site/interiors.js:837",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Check the time",
+   "ref": "site/interiors.js:838",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "It's {time}.",
+   "ref": "site/interiors.js:838",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Look at the calendar",
+   "ref": "site/interiors.js:839",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Day {day} of the {season} season, year {year}.",
+   "ref": "site/interiors.js:839",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Look out of the window",
+   "ref": "site/interiors.js:840",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The greenhouses, GH-1's vents open, the tank half full. All quiet.",
+   "ref": "site/interiors.js:840",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The yard, the road and, far off, the village roofs.",
+   "ref": "site/interiors.js:840",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Palms, the road, and a goat looking back at me.",
+   "ref": "site/interiors.js:840",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The village going about its day.",
+   "ref": "site/interiors.js:840",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Look at the {crop}",
+   "ref": "site/interiors.js:841",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Seedlings, just in. He waters them by hand, by feel.",
+   "ref": "site/interiors.js:841",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Young plants, finding their feet.",
+   "ref": "site/interiors.js:841",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Growing well. He talks to them. In two languages.",
+   "ref": "site/interiors.js:841",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "In flower. He's counting the flowers. Out loud.",
+   "ref": "site/interiors.js:841",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Fruit setting! He'll be insufferable.",
+   "ref": "site/interiors.js:841",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ready to pick. He offers me one; it's very good.",
+   "ref": "site/interiors.js:841",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Honey jars, catching the light like amber.",
+   "ref": "site/interiors.js:842",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Jars of spices, a little plant, a few books.",
+   "ref": "site/interiors.js:842",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Look at the bed",
+   "ref": "site/interiors.js:843",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pour a glass of water",
+   "ref": "site/interiors.js:844",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Glug, glug. Cold water from the galon.",
+   "ref": "site/interiors.js:844",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Check the gas tank",
+   "ref": "site/interiors.js:845",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The green 3 kg \"melon\" tank. Every kitchen on the island has one, and nobody ever knows how full it is.",
+   "ref": "site/interiors.js:845",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Look at the kitchen",
+   "ref": "site/interiors.js:846",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Rice in the cooker, plates drying in the rack, chillies on the board: dinner's on its way.",
+   "ref": "site/interiors.js:846",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A clean kitchen. Somebody here is very organised.",
+   "ref": "site/interiors.js:846",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Look at the shoe rack",
+   "ref": "site/interiors.js:847",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Sandals for every day, shoes for church and one pair of football boots.",
+   "ref": "site/interiors.js:847",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Shoes off at the door; everyone does it.",
+   "ref": "site/interiors.js:847",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Look in the glass cabinet",
+   "ref": "site/interiors.js:848",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The good plates, only for weddings. A trophy for a football match in 1998. A photo of a grandchild in a graduation cap.",
+   "ref": "site/interiors.js:848",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Wedding plates, tea cups never used, and a model ship.",
+   "ref": "site/interiors.js:848",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Tidy the toys",
+   "ref": "site/interiors.js:849",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Look at the toys",
+   "ref": "site/interiors.js:849",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Tidied. Where do they all come from?",
+   "ref": "site/interiors.js:849",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A toy truck with three wheels, a ball and some blocks. Well loved.",
+   "ref": "site/interiors.js:849",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Look at the bucket",
+   "ref": "site/interiors.js:850",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A bucket and a gayung, the dipper for the mandi: the bathroom's scoop-and-pour shower.",
+   "ref": "site/interiors.js:850",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Sweep the floor",
+   "ref": "site/interiors.js:851",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Swept. It'll last till lunch.",
+   "ref": "site/interiors.js:851",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A quick sweep, to say thank you for having me.",
+   "ref": "site/interiors.js:851",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Look at the school bag",
+   "ref": "site/interiors.js:852",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A school bag: exercise books, a pencil case, and half a banana. Homework is due tomorrow.",
+   "ref": "site/interiors.js:852",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Whistle to the bird",
+   "ref": "site/interiors.js:853",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "It whistles back. Show-off.",
+   "ref": "site/interiors.js:853",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Sew a patch",
+   "ref": "site/interiors.js:854",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Look at the sewing machine",
+   "ref": "site/interiors.js:854",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A neat patch on my work trousers.",
+   "ref": "site/interiors.js:854",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "An old treadle machine, still the best one in the village.",
+   "ref": "site/interiors.js:854",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Feel the washing",
+   "ref": "site/interiors.js:855",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Still damp. In the wet season it's always still damp.",
+   "ref": "site/interiors.js:855",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Look at the photos",
+   "ref": "site/interiors.js:856",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A wedding, a graduation, and the whole family squeezed onto one motorbike.",
+   "ref": "site/interiors.js:856",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Grandparents in their best clothes, and a baby who is now the size of a door.",
+   "ref": "site/interiors.js:856",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Look at the hat",
+   "ref": "site/interiors.js:857",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A caping, a woven farm hat, wide enough to keep off sun and rain both.",
+   "ref": "site/interiors.js:857",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Look at the bunting",
+   "ref": "site/interiors.js:858",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Red and white flags, left up since Independence Day in August. Or the one before.",
+   "ref": "site/interiors.js:858",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Look at it",
+   "ref": "site/interiors.js:860",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Nothing special. Nice, though.",
+   "ref": "site/interiors.js:860",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Talk to {name}",
+   "ref": "site/interiors.js:869",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "site/interiors.js:871",
+    "site/player.js:549",
+    "site/village.js:993"
+   ]
+  },
+  {
+   "en": "{name}: \"{line}\"",
+   "ref": "site/interiors.js:871",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Go outside",
+   "ref": "site/interiors.js:873",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Nobody answers. The lights are off: it's late.",
+   "ref": "site/interiors.js:898",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A sleepy voice: \"Tomorrow!\"",
+   "ref": "site/interiors.js:898",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Tap a piece to move it, or open the box to add one",
+   "ref": "site/interiors.js:932",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "It doesn't fit there",
+   "ref": "site/interiors.js:936",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Decorate",
+   "ref": "site/interiors.js:951",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "<b>{item}</b>: tap where it goes",
+   "ref": "site/interiors.js:958",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Put in the box",
+   "ref": "site/interiors.js:958",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Cancel",
+   "ref": "site/interiors.js:958",
+   "who": null,
+   "mood": null,
+   "max": 12,
+   "tr": "",
+   "also": [
+    "site/i18n.js:152"
+   ]
+  },
+  {
+   "en": "Tap a piece to move it",
+   "ref": "site/interiors.js:959",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Open the box",
+   "ref": "site/interiors.js:959",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Done",
+   "ref": "site/interiors.js:959",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "site/games.js:617",
+    "site/games.js:623",
+    "site/games.js:629"
+   ]
+  },
+  {
+   "en": "In the box",
+   "ref": "site/interiors.js:977",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Buy furniture",
+   "ref": "site/interiors.js:977",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Walls & floor",
+   "ref": "site/interiors.js:977",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Place it",
+   "ref": "site/interiors.js:981",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The box is empty. Buy something, or tap Decorate and pick up a piece to put it away.",
+   "ref": "site/interiors.js:982",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "FURNITURE",
+   "ref": "site/interiors.js:984",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "RUGS AND MATS",
+   "ref": "site/interiors.js:984",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "ON THE WALL",
+   "ref": "site/interiors.js:984",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "You have {n}",
+   "ref": "site/interiors.js:985",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "WALLS",
+   "ref": "site/interiors.js:988",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "FLOOR",
+   "ref": "site/interiors.js:988",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "In the house",
+   "ref": "site/interiors.js:991",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Move things around",
+   "ref": "site/interiors.js:995",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Go inside your farmhouse to place things.",
+   "ref": "site/interiors.js:995",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "DECORATE YOUR HOUSE",
+   "ref": "site/interiors.js:996",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Go inside your farmhouse first",
+   "ref": "site/interiors.js:1004",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Tap the floor (or the wall) where it goes",
+   "ref": "site/interiors.js:1004",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "P-201 shaft turning when its contactor is in",
+   "ref": "site/player.js:380",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Stock tank A at normal strength",
+   "ref": "site/player.js:380",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Zone 2 drippers all dripping evenly",
+   "ref": "site/player.js:380",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Zone 3 drippers all dripping evenly",
+   "ref": "site/player.js:381",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Zone 4 laterals intact (no wet patch)",
+   "ref": "site/player.js:381",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Main line dry outside (no burst)",
+   "ref": "site/player.js:381",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Vent moves when its motor runs",
+   "ref": "site/player.js:382",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Shade net moves when its motor runs",
+   "ref": "site/player.js:382",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Fog pump inlet pressure normal",
+   "ref": "site/player.js:382",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Refill valve passes water when open",
+   "ref": "site/player.js:383",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Rain sensor dry and its wiring intact",
+   "ref": "site/player.js:383",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Strainer before the zone header clean",
+   "ref": "site/player.js:383",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Return line quiet with XV-301 closed",
+   "ref": "site/player.js:384",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "tank T-201",
+   "ref": "site/player.js:389",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "stock jug A",
+   "ref": "site/player.js:389",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "stock jug B",
+   "ref": "site/player.js:389",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "the acid jug",
+   "ref": "site/player.js:389",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "site/player.js:393"
+   ]
+  },
+  {
+   "en": "pump P-201",
+   "ref": "site/player.js:390",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "the main line",
+   "ref": "site/player.js:390",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "the strainer",
+   "ref": "site/player.js:390",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "valve XV-301",
+   "ref": "site/player.js:390",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "bed 1",
+   "ref": "site/player.js:391",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "bed 2",
+   "ref": "site/player.js:391",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "bed 3",
+   "ref": "site/player.js:391",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "bed 4",
+   "ref": "site/player.js:391",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "the thermometer",
+   "ref": "site/player.js:391",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "the weather sensors",
+   "ref": "site/player.js:392",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "the roof vent",
+   "ref": "site/player.js:392",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "the fans",
+   "ref": "site/player.js:392",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "the pad wall",
+   "ref": "site/player.js:392",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "jug A",
+   "ref": "site/player.js:393",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "jug B",
+   "ref": "site/player.js:393",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Let the hen sleep",
+   "ref": "site/player.js:394",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pet the hen",
+   "ref": "site/player.js:394",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Say hello to the hen",
+   "ref": "site/player.js:394",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Let the pig sleep",
+   "ref": "site/player.js:394",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pet the pig",
+   "ref": "site/player.js:394",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Say hello to the pig",
+   "ref": "site/player.js:394",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Let the cow sleep",
+   "ref": "site/player.js:395",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Say hello to the cow",
+   "ref": "site/player.js:395",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Let the sheep sleep",
+   "ref": "site/player.js:395",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pet the sheep",
+   "ref": "site/player.js:395",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Say hello to the sheep",
+   "ref": "site/player.js:395",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "{label}: meter {a}{unit} · PLC {b}{unit}",
+   "ref": "site/player.js:403",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "{jug}: {pct} % full",
+   "ref": "site/player.js:404",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Level",
+   "ref": "site/player.js:405",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Jug A",
+   "ref": "site/player.js:407",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Jug B",
+   "ref": "site/player.js:408",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Acid jug",
+   "ref": "site/player.js:409",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Drip line: {v} L/h",
+   "ref": "site/player.js:410",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Air",
+   "ref": "site/player.js:414",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Sensor cable intact",
+   "ref": "site/player.js:414",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Wind sensor cable intact",
+   "ref": "site/player.js:415",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Every fan runs when it is called",
+   "ref": "site/player.js:417",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pad wall wet while cooling",
+   "ref": "site/player.js:418",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Needs {items}",
+   "ref": "site/player.js:434",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Repair: {fault}",
+   "ref": "site/player.js:435",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Inspect {device}",
+   "ref": "site/player.js:436",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Check {device}",
+   "ref": "site/player.js:451",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Build this bed",
+   "ref": "site/player.js:455",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pests! Needs neem oil",
+   "ref": "site/player.js:458",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Clear the dead crop",
+   "ref": "site/player.js:459",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Plant {crop}",
+   "ref": "site/player.js:460",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pick a seed first",
+   "ref": "site/player.js:461",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pick a seed in the bar below, then plant it",
+   "ref": "site/player.js:461",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Water by hand",
+   "ref": "site/player.js:462",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Check the {crop}",
+   "ref": "site/player.js:463",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Read the sight glass",
+   "ref": "site/player.js:466",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Refill {jug}",
+   "ref": "site/player.js:470",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Refill {jug}: needs {item}",
+   "ref": "site/player.js:471",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Open the PLC cabinet",
+   "ref": "site/player.js:478",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Look at this lot",
+   "ref": "site/player.js:488",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Go inside (time for bed)",
+   "ref": "site/player.js:492",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Go inside",
+   "ref": "site/player.js:492",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Market stall",
+   "ref": "site/player.js:493",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pick the mushrooms",
+   "ref": "site/player.js:495",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Mushroom house",
+   "ref": "site/player.js:495",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Build a mushroom house",
+   "ref": "site/player.js:495",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Drink from the well",
+   "ref": "site/player.js:496",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "THE WELL",
+   "ref": "site/player.js:496",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Cool, clean water. Ahh!",
+   "ref": "site/player.js:496",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Talk to the merchant",
+   "ref": "site/player.js:497",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Deliver {product}",
+   "ref": "site/player.js:500",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Read the buyer's order",
+   "ref": "site/player.js:501",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pat the dog",
+   "ref": "site/player.js:503",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Check the {pen}",
+   "ref": "site/player.js:509",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "{action}: needs {item}",
+   "ref": "site/player.js:513",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "feed",
+   "ref": "site/player.js:513",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Feed the catfish",
+   "ref": "site/player.js:516",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Net the catfish",
+   "ref": "site/player.js:517",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Clean the pond",
+   "ref": "site/player.js:518",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Plant a mango tree",
+   "ref": "site/player.js:524",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pick mangoes",
+   "ref": "site/player.js:525",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Fertilise the trees",
+   "ref": "site/player.js:526",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pull the weeds",
+   "ref": "site/player.js:526",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Fill the feeder",
+   "ref": "site/player.js:530",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Collect {product}",
+   "ref": "site/player.js:532",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Treat the sick ones",
+   "ref": "site/player.js:534",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Muck out",
+   "ref": "site/player.js:535",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Land for sale: {cost}",
+   "ref": "site/player.js:547",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Read the signpost",
+   "ref": "site/player.js:551",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "I can't get there",
+   "ref": "site/player.js:595",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "That's me on the farm! Walk with the stick at the bottom left, or tap where you want me to go. Tap a thing to walk over and use it, or press the big button when I'm next to it.",
+   "ref": "site/player.js:669",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "That's me on the farm! Walk with WASD or the arrow keys (hold Shift to run), or click where you want me to go. Press E or Space to use what's in front of me. Clicking a thing walks me over and uses it.",
+   "ref": "site/player.js:670",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Gawalo, 34 km. The city's a long way on foot: the bus from Molaö goes there, and the buyers' trucks come from there.",
+   "ref": "site/player.js:679",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The village! Molaö is just west of here, with the market and the bus terminal. Talewu harbour is far west, the paddies are up north. Everyone has a spot they like: walk up and say hello. The road east takes me home.",
+   "ref": "site/player.js:698",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Waiting. A cycle starts when enough sunlight has fallen since the last one (rad_sum ≥ SP_RAD_SUM), or the longest gap runs out.",
+   "ref": "site/player.js:933",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pump P-201 circulates through return valve XV-301 while the dosing pumps bring EC and pH into their bands.",
+   "ref": "site/player.js:934",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A bed's valve is open and flow meter FT-201 counts the shot into it, bed after bed.",
+   "ref": "site/player.js:935",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "EC or pH drifted out of band, so the water goes back round the tank. The shot so far is kept.",
+   "ref": "site/player.js:936",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Dosing stops, the bed valve closes at 2 s and the pump stops at 5 s.",
+   "ref": "site/player.js:937",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Paused by STOP. START carries on, Abort drops the cycle.",
+   "ref": "site/player.js:938",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A trip stopped irrigation. Fix the cause, then RESET.",
+   "ref": "site/player.js:939",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Refill XV-201",
+   "ref": "site/player.js:940",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pump P-201",
+   "ref": "site/player.js:940",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Return XV-301",
+   "ref": "site/player.js:940",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Bed 1 XV-401",
+   "ref": "site/player.js:941",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Bed 2 XV-402",
+   "ref": "site/player.js:941",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Bed 3 XV-403",
+   "ref": "site/player.js:941",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Bed 4 XV-404",
+   "ref": "site/player.js:941",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Mode",
+   "ref": "site/player.js:948",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "PUSHBUTTONS",
+   "ref": "site/player.js:950",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Abort",
+   "ref": "site/player.js:952",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "IRRIGATION MODE",
+   "ref": "site/player.js:954",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "You drive the outputs now. The PLC still checks every interlock before it lets one run.",
+   "ref": "site/player.js:957",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Blocked ({group}): {list}",
+   "ref": "site/player.js:959",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "MAN hands the pump and valves to you. Try it: open the return valve, then start the pump.",
+   "ref": "site/player.js:960",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The PLC only hands over when irrigation is IDLE or in FAULT. Press STOP, then Abort, then MAN.",
+   "ref": "site/player.js:961",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "INPUTS",
+   "ref": "site/player.js:962",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "OUTPUTS",
+   "ref": "site/player.js:963",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "LIVE LOGIC · greenhouse.st",
+   "ref": "site/player.js:964",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Loading the program…",
+   "ref": "site/player.js:965",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "This is the code the PLC is running right now, step {step} of the irrigation sequence.",
+   "ref": "site/player.js:966",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Alarms, diagnosis and practice",
+   "ref": "site/player.js:967",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Watered by hand",
+   "ref": "site/player.js:1001",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Refilled {jug}",
+   "ref": "site/player.js:1002",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "They loved that (health +10)",
+   "ref": "site/player.js:1003",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Clean fix! +{xp} xp",
+   "ref": "site/player.js:1004",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Repaired · +{xp} xp",
+   "ref": "site/player.js:1004",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Walk round with the multimeter: use the tank, jugs, pump, valves, beds and sensors (E or tap) to compare what's really there with what the PLC reads.",
+   "ref": "site/player.js:1012",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "FIELD NOTES",
+   "ref": "site/player.js:1013",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  }
+ ]
+}

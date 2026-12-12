@@ -1,0 +1,5781 @@
+{
+ "_meta": {
+  "chunk": "U2",
+  "lang": "en",
+  "source_rev": "1c03b37"
+ },
+ "entries": [
+  {
+   "en": "Oh, the new farmer with the computer greenhouse! I'm Sari, I grow rice past the road.",
+   "ref": "site/app.js:3145",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Good morning! Your kangkung looks greener than mine this week.",
+   "ref": "site/app.js:3145",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "There you are, my friend! I came for coffee and brought advice.",
+   "ref": "site/app.js:3146",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Water early, before the sun gets proud. Plants drink better in the cool.",
+   "ref": "site/app.js:3147",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "When the wet season comes, keep the drains clear or the beds go sour.",
+   "ref": "site/app.js:3147",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "My grandmother read the rain from the ants. You have a PLC. Both work, mostly.",
+   "ref": "site/app.js:3148",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pests love tired plants. Keep them fed and they fight back.",
+   "ref": "site/app.js:3148",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Could you help me? I need {what} by day {day}. I'll pay you fairly.",
+   "ref": "site/app.js:3149",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "You saved my week! Come by the paddies for rice any time.",
+   "ref": "site/app.js:3149",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pak Darto, from the grove up the hill. Mind the bees, they're friendlier than they look.",
+   "ref": "site/app.js:3150",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ah, good. Your flowers kept my bees busy all morning.",
+   "ref": "site/app.js:3150",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "My favourite neighbour! The bees say hello too.",
+   "ref": "site/app.js:3151",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Bees work harder when something flowers in every season.",
+   "ref": "site/app.js:3152",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A strong colony sets more fruit. Your tomatoes will thank them.",
+   "ref": "site/app.js:3152",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Mangoes like a dry spell before they flower. Patience pays.",
+   "ref": "site/app.js:3153",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Never open a hive in a storm. Or a fuse box, Yuni says.",
+   "ref": "site/app.js:3153",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "My customers want more than I have. Could you find {what} for me by day {day}?",
+   "ref": "site/app.js:3154",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Wonderful! The bees and I are in your debt.",
+   "ref": "site/app.js:3154",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Yuni, electrician. I heard your greenhouse runs on a real PLC. Can I peek in the cabinet?",
+   "ref": "site/app.js:3155",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hi again! Any trips on that pump today?",
+   "ref": "site/app.js:3155",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "My favourite control panel and my favourite farmer, in one place.",
+   "ref": "site/app.js:3156",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "If a motor trips, measure all three phases. One loose terminal cooks the rest.",
+   "ref": "site/app.js:3157",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Calibrate against a reference, never against a guess.",
+   "ref": "site/app.js:3157",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Interlocks are there to say no. Listen to them before you blame them.",
+   "ref": "site/app.js:3158",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A clean cabinet is a happy cabinet. Dust and damp are the real enemies.",
+   "ref": "site/app.js:3158",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Quick favour? A client of mine wants {what} by day {day}. I'll pass on what they pay.",
+   "ref": "site/app.js:3159",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Perfect, they'll be thrilled. You're a lifesaver!",
+   "ref": "site/app.js:3159",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "You hold the ladder while Yuni rewires the street lamp. \"Phase, neutral, earth. Done. Thanks, partner!\"",
+   "ref": "site/app.js:3160",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ya'ahowu! Welcome to Molaö, young farmer. I am Faogöli, the Sotali here. Sit, drink the water first.",
+   "ref": "site/app.js:3161",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ya'ahowu! You walk the road more often now. Good. A village is its people.",
+   "ref": "site/app.js:3161",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ya'ahowu, child of the village. You are one of us now.",
+   "ref": "site/app.js:3162",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Every one of us carried a stone up the Löwatö and said a promise out loud. Your stone is that greenhouse.",
+   "ref": "site/app.js:3163",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The old houses stand on posts and braces, so when the earth shakes the house dances. Build like that.",
+   "ref": "site/app.js:3163",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The stones in the square remember every feast. Each was raised by someone who gave more than he took.",
+   "ref": "site/app.js:3164",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Listen to the sea in the morning. If it is loud, the rain is two days away.",
+   "ref": "site/app.js:3164",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The feast needs {what} by day {day}. Can the new farmer help the village?",
+   "ref": "site/app.js:3165",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The village will remember this. Ya'ahowu!",
+   "ref": "site/app.js:3165",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ama Faogöli tells the story of Sowaya and the first stone of the Löwatö, and why nobody stands on the top one. It takes all afternoon. It is worth it.",
+   "ref": "site/app.js:3166",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ya'ahowu! Come, come, sit on the porch. Ina is making ginger tea. The grandchildren are here from Gawalo!",
+   "ref": "site/app.js:3167",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ah, our farmer friend! Rozi won't stop asking about your tractor. We told him you don't have one.",
+   "ref": "site/app.js:3167",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Our favourite visitor! Ina saved you the biggest piece of cake.",
+   "ref": "site/app.js:3168",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Rozi wants to be a pilot. Lina wants to be a farmer like you. We said both are fine, as long as they visit.",
+   "ref": "site/app.js:3169",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "In my day we read the river: brown water, rain up the hill. Still true.",
+   "ref": "site/app.js:3169",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ina says compost is love you can dig. Forty years married, she's never been wrong.",
+   "ref": "site/app.js:3170",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The kite string is mine from 1978. The kite is new. Well, newer.",
+   "ref": "site/app.js:3170",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ina wants to cook for the grandchildren: could you bring {what} by day {day}?",
+   "ref": "site/app.js:3171",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Bless you! Rozi, Lina, say thank you to the farmer!",
+   "ref": "site/app.js:3171",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Rozi holds the string, Lina runs, and the kite climbs on the sea breeze until it's a red dot over the river. Ina claps from the porch.",
+   "ref": "site/app.js:3172",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ya'ahowu! Ama Dodo, from the harbour. My boy here is Dodo. Yes, named after me. I'm Dodo's father, so I'm Ama Dodo.",
+   "ref": "site/app.js:3173",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ah, the farmer! The fish are biting today. Well, they were. Then Dodo sang.",
+   "ref": "site/app.js:3173",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "My friend! Sit on the jetty, the evening is the best part.",
+   "ref": "site/app.js:3174",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Talewu bay is calm, but past the point it's the open ocean. Respect it.",
+   "ref": "site/app.js:3175",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Little Dodo can tie six knots already. Captain one day, he says. I believe him.",
+   "ref": "site/app.js:3175",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Fish keep best with ice and shade. Like farmers.",
+   "ref": "site/app.js:3176",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "When the swell comes from the south-west, stay home and mend the nets.",
+   "ref": "site/app.js:3176",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A boat from the city wants {what} by day {day}. Can you help a fisherman out?",
+   "ref": "site/app.js:3177",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Thank you! There's always a fish for you at my stall.",
+   "ref": "site/app.js:3177",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "You sit on the jetty with Ama Dodo and little Dodo. Two catfish later, Dodo declares himself captain of the jetty.",
+   "ref": "site/app.js:3178",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ya'ahowu! Pak Zebua. Cows, pigs, hens, and Ita, who runs all of them really.",
+   "ref": "site/app.js:3179",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Back again! Ita says your hens look healthier than ours. She's competitive.",
+   "ref": "site/app.js:3179",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Our friend from up the road! The pigs know your footsteps now.",
+   "ref": "site/app.js:3180",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A pig is a savings account with ears. The bank in Gawalo has no ears.",
+   "ref": "site/app.js:3181",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Cows like a routine: same time, same place, same song. Ita sings to them.",
+   "ref": "site/app.js:3181",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Clean water every day. Sick animals cost more than clean buckets.",
+   "ref": "site/app.js:3182",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hay in the dry season, fresh grass in the wet. Don't let them get fat and lazy. Like me.",
+   "ref": "site/app.js:3182",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "We're short for the market: could you bring {what} by day {day}?",
+   "ref": "site/app.js:3183",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ita says you're officially part of the ranch now.",
+   "ref": "site/app.js:3183",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ita shows you how to milk without getting kicked. You only get kicked once. Two litres of fresh milk go in your basket.",
+   "ref": "site/app.js:3184",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Welcome, welcome! Koh Hendra, from the city. Anything you want, I can get. For a price, of course.",
+   "ref": "site/app.js:3185",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "My best customer! I have new paint in, very modern, very city.",
+   "ref": "site/app.js:3185",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ah, my friend and partner! For you, the friends' price. Almost.",
+   "ref": "site/app.js:3186",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "In the city they pay double for anything that says 'organic'. You should put a label on everything.",
+   "ref": "site/app.js:3187",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Buy when everyone is selling, sell when everyone is buying. That's the whole secret.",
+   "ref": "site/app.js:3187",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The bus brings customers, the boat brings stock. Molaö is the middle of the world, if you think about it.",
+   "ref": "site/app.js:3188",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "I tell Ina Mawar my prices are fair. She laughs. We're good friends.",
+   "ref": "site/app.js:3188",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A buyer in the city wants {what} by day {day}. I take a small cut, you take the rest. Deal?",
+   "ref": "site/app.js:3189",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pleasure doing business! Come back soon.",
+   "ref": "site/app.js:3189",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ya'ahowu! Ina Mawar, best stall at Pasar Molaö. Don't tell the others.",
+   "ref": "site/app.js:3190",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "There's my farmer! Your chilies sold out before ten yesterday.",
+   "ref": "site/app.js:3190",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Sit down, have a coffee. I've got news, and some of it's even true.",
+   "ref": "site/app.js:3191",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Koh Hendra buys at my price and sells at his. I let him think I don't notice.",
+   "ref": "site/app.js:3192",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Market day is gossip day. I heard Pak Jeremi drove his tractor into the river. Again.",
+   "ref": "site/app.js:3192",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Fresh in the morning, cheaper by afternoon. Come early or come late, never at noon.",
+   "ref": "site/app.js:3193",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Rice up, chili down, fish steady. That's this week. Ask me again tomorrow.",
+   "ref": "site/app.js:3193",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "My regulars want {what} by day {day}. Can you bring it to my stall?",
+   "ref": "site/app.js:3194",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "You're a treasure! Your spot at the market is always free.",
+   "ref": "site/app.js:3194",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ya'ahowu! Jeremi Gulö. Thirty years on the radio in Medan, now I farm. It's going brilliantly, according to me.",
+   "ref": "site/app.js:3195",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ah, the farmer with the computer! I've ordered a bigger tractor. Don't tell anyone.",
+   "ref": "site/app.js:3195",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "My friend! Come and look at Si Gajah. She's MAGNIFICENT. She doesn't fit anywhere.",
+   "ref": "site/app.js:3196",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "I bought a farm, then I found out what a farm is. My wife says the order was wrong.",
+   "ref": "site/app.js:3197",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Si Gajah came secondhand from a palm plantation. Fourth owner. The first one who ever loved her.",
+   "ref": "site/app.js:3197",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "My farm shop is the best farm shop in the world. I announced it on the radio, so it's official.",
+   "ref": "site/app.js:3198",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The man at the bank says farming loses money. The man at the bank has never driven Si Gajah.",
+   "ref": "site/app.js:3198",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The farm shop needs {what} by day {day}, and I've run out. Again. Help?",
+   "ref": "site/app.js:3199",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Brilliant! You're the best neighbour in the world. I'll announce it.",
+   "ref": "site/app.js:3199",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ya'ahowu! Pak Ndruru, the post. If it has a stamp, I've carried it.",
+   "ref": "site/app.js:3200",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A letter for you? Not today. Tomorrow, maybe. Your grandmother writes a lot.",
+   "ref": "site/app.js:3200",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "My friend! I saved you the best gossip. And a stamp.",
+   "ref": "site/app.js:3201",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Thirty-one years on the post bike. She coughs, I cough, we get there.",
+   "ref": "site/app.js:3202",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Your grandmother's handwriting is the neatest on Hulayo. I can read it from the bike.",
+   "ref": "site/app.js:3202",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Never deliver to the Zebuas at milking time. Ita throws things.",
+   "ref": "site/app.js:3203",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "I know who writes to whom. I never tell. Well. Rarely.",
+   "ref": "site/app.js:3203",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "My sister in Talewu wants {what} by day {day}. She'll pay, and stop phoning me.",
+   "ref": "site/app.js:3204",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "You're faster than the post! Don't tell anyone I said that.",
+   "ref": "site/app.js:3204",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ya'ahowu! Pendeta Lase, from Gereja Molaö. You're the Mendrofa grandchild? Welcome to Molaö.",
+   "ref": "site/app.js:3205",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Good morning! The choir is short of tenors, if you can sing.",
+   "ref": "site/app.js:3205",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "My friend! Come and sit in the shade of the church a while.",
+   "ref": "site/app.js:3206",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The parish book goes back to 1912. Half of Molaö is in it, and the other half is in Pak Imam's.",
+   "ref": "site/app.js:3207",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "On Sunday the singing carries to the harbour, and the call to prayer carries back.",
+   "ref": "site/app.js:3207",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Your grandfather and I disagreed about God and agreed about pumps. We were good friends.",
+   "ref": "site/app.js:3208",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Rest is part of work. Even your greenhouse rests at night.",
+   "ref": "site/app.js:3208",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The church kitchen needs {what} by day {day} for the Sunday meal. Can you help?",
+   "ref": "site/app.js:3209",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Bless you! The whole congregation will eat well.",
+   "ref": "site/app.js:3209",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Assalamualaikum! Pak Zalukhu, imam at Masjid Talewu. You're welcome here. Sit, rest out of the sun.",
+   "ref": "site/app.js:3210",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Good to see you, farmer. The boats are in early today.",
+   "ref": "site/app.js:3210",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "My friend! Come, the tea is still hot.",
+   "ref": "site/app.js:3211",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "On Friday the whole harbour comes. The singing from the church in Molaö, the call from here: that's the north coast.",
+   "ref": "site/app.js:3212",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ama Dodo prays here before he takes the boat out. Then he blames the weather anyway.",
+   "ref": "site/app.js:3212",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Your grandparents' nikah is in my book. Your grandfather was late: he was mending our pump.",
+   "ref": "site/app.js:3213",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Patience is a farmer's prayer. You plant, you wait, you thank.",
+   "ref": "site/app.js:3214",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The harbour has quarrels, like any family. We settle them over food.",
+   "ref": "site/app.js:3214",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The harbour families need {what} by day {day}. Could you share some?",
+   "ref": "site/app.js:3215",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Alhamdulillah. The whole harbour thanks you.",
+   "ref": "site/app.js:3215",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hello! Bu Ernita, I teach at SD Molaö. The children talk about your greenhouse every day.",
+   "ref": "site/app.js:3216",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Good morning! Rozi asked if your PLC can do his homework.",
+   "ref": "site/app.js:3216",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "My friend! Come and see the school garden, it's growing.",
+   "ref": "site/app.js:3217",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Plants need water, light and food. So do children, and teachers.",
+   "ref": "site/app.js:3218",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "I grew up in Tanjung Faya, in the south. We leap, we don't carry. I came here for one year, eleven years ago.",
+   "ref": "site/app.js:3218",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Lina wants to be a pilot, Rozi a tractor. We're working on Rozi.",
+   "ref": "site/app.js:3219",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A school garden teaches patience. Mostly to me.",
+   "ref": "site/app.js:3219",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The school lunch needs {what} by day {day}. Could the farm help?",
+   "ref": "site/app.js:3220",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Thank you! Twenty children say thank you. Loudly.",
+   "ref": "site/app.js:3220",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hello! I'm dr. Rina, at the Puskesmas. Wear a hat in this sun, please.",
+   "ref": "site/app.js:3221",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Good morning! Drinking water? Good. Drink more.",
+   "ref": "site/app.js:3221",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "My friend! Sit, I'll take your blood pressure. It's a hobby.",
+   "ref": "site/app.js:3222",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Sunburn, a cut from a sickle, a cough: that's a normal Tuesday.",
+   "ref": "site/app.js:3223",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Drink water out there. Your PLC can't do that for you.",
+   "ref": "site/app.js:3223",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "In Medan I saw a hundred patients a day. Here I see thirty and know all their grandmothers.",
+   "ref": "site/app.js:3224",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pak Jeremi came in with a tractor bruise. Again.",
+   "ref": "site/app.js:3224",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The clinic needs {what} by day {day} for the patients. Can you spare it?",
+   "ref": "site/app.js:3225",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Thank you! Doctor's orders: take the afternoon off.",
+   "ref": "site/app.js:3225",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Budi Santoso, Santoso Coastal Resorts. Lovely land you have. Very lovely.",
+   "ref": "site/app.js:3226",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ah, the farmer. Still not selling? Kopi?",
+   "ref": "site/app.js:3226",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "My friend! Sit, sit. The kopi here is better than Jakarta's, don't tell Jakarta.",
+   "ref": "site/app.js:3227",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Sea view, flat land, a road. In Jakarta that's a fortune.",
+   "ref": "site/app.js:3228",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "My company builds resorts. Pools, villas, a golf course. You'd hardly see the farm.",
+   "ref": "site/app.js:3228",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "My father farmed in Java. I swore I'd never get mud on my shoes. Look at my shoes now.",
+   "ref": "site/app.js:3229",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Everyone has a price. I'm still finding yours.",
+   "ref": "site/app.js:3229",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "My office wants {what} by day {day}, for a meeting. Local is fashionable. Help?",
+   "ref": "site/app.js:3230",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Excellent. You'd make a fine businessman. Think about it.",
+   "ref": "site/app.js:3230",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ya'ahowu! Pak Halawa, bus driver. Molaö, Talewu, Fanuwö and your farm road. Hop on!",
+   "ref": "site/app.js:3231",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Morning! Bus is on time today. Don't get used to it.",
+   "ref": "site/app.js:3231",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "My friend! Front seat's yours. Best view on the island.",
+   "ref": "site/app.js:3232",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Thirty years on this road. I know every pothole by name.",
+   "ref": "site/app.js:3233",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The bus waits for no one. Except Ina Yasokhi. Everyone waits for Ina Yasokhi.",
+   "ref": "site/app.js:3233",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Best stretch? Talewu harbour at sunset. Worst? Behind Pak Jeremi's tractor.",
+   "ref": "site/app.js:3234",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "If you hear a horn three times, it's me saying hello.",
+   "ref": "site/app.js:3234",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "My wife wants {what} by day {day}. Could you help me keep the peace?",
+   "ref": "site/app.js:3235",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "You've saved my marriage. Ride free any time. Well, almost.",
+   "ref": "site/app.js:3235",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "You sort the new stock with Koh Hendra: city crates to the left, local to the right. He counts the till twice and pays you anyway.",
+   "ref": "site/app.js:3237",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "You serve the lunchtime rush at Ina Mawar's stall. \"Not bad! Come back tomorrow, I'll teach you to haggle.\"",
+   "ref": "site/app.js:3238",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "You ride up front and call every stop. Pak Halawa honks twice at the bridge, for luck.",
+   "ref": "site/app.js:3239",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "You wade into the paddy behind Bu Sari, pushing seedlings into the mud in neat rows. Your back aches. Your rows are crooked. She says they're perfect.",
+   "ref": "site/app.js:3240",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pak Darto lifts a frame of honeycomb in the sun. You taste it straight from the comb. He sends you home with a jar for your tea.",
+   "ref": "site/app.js:3241",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "You hold the choke while Pak Jeremi turns the key. Si Gajah coughs, roars, and drives straight through his own hedge. He calls it a triumph.",
+   "ref": "site/app.js:3242",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "You sort the post with Pak Ndruru: Molaö, Talewu, Fanuwö, and a parcel for the Mendrofa farm. He winks.",
+   "ref": "site/app.js:3243",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "You sing with the choir. Badly, but loudly. Pendeta Lase says that's the right way round.",
+   "ref": "site/app.js:3244",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "You mend nets on the harbour wall with Pak Zalukhu. He sends you home with a fish the fishermen didn't want.",
+   "ref": "site/app.js:3245",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "You help Bu Ernita with the class: twenty children, one watering can, and a lot of opinions.",
+   "ref": "site/app.js:3246",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "You hand dr. Rina bandages and keep the queue moving. Nobody faints. A good day.",
+   "ref": "site/app.js:3247",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "You drink a kopi with Pak Budi. He talks about golf courses. You talk about tomatoes. He pays.",
+   "ref": "site/app.js:3248",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "THE NORTH COAST",
+   "ref": "site/app.js:3326",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Your farm sits east of Molaö: the main road runs out of the village, past your front path, and on east to Gawalo. The bus runs between Molaö, Talewu harbour, Fanuwö and the farm road.",
+   "ref": "site/app.js:3327",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Map of the north coast: the village, and your farm to the east",
+   "ref": "site/app.js:3328",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Your farm",
+   "ref": "site/app.js:3332",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Walk home to the farm",
+   "ref": "site/app.js:3335",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "site/village.js:83"
+   ]
+  },
+  {
+   "en": "Walk to the village",
+   "ref": "site/app.js:3336",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "site/player.js:550"
+   ]
+  },
+  {
+   "en": "seedling",
+   "ref": "site/app.js:3338",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "growing",
+   "ref": "site/app.js:3338",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "flowering",
+   "ref": "site/app.js:3338",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "ripe",
+   "ref": "site/app.js:3338",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "heat",
+   "ref": "site/app.js:3339",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "cold",
+   "ref": "site/app.js:3339",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "water",
+   "ref": "site/app.js:3339",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "{house} · BED {n}",
+   "ref": "site/app.js:3343",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Build bed {n} first.",
+   "ref": "site/app.js:3348",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "sells for {n} coins/kg",
+   "ref": "site/app.js:3353",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Growth",
+   "ref": "site/app.js:3354",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Health",
+   "ref": "site/app.js:3355",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "site/app.js:3542"
+   ]
+  },
+  {
+   "en": "Likes {tlo}–{thi} °C and EC {eclo}–{echi}. Last water: {last}.",
+   "ref": "site/app.js:3357",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Harvest",
+   "ref": "site/app.js:3358",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "site/player.js:456"
+   ]
+  },
+  {
+   "en": "Replant {crop}",
+   "ref": "site/app.js:3360",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Stress: {list}",
+   "ref": "site/app.js:3363",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Happy",
+   "ref": "site/app.js:3363",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "none yet",
+   "ref": "site/app.js:3364",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Empty bed. Pick a seed below, then click this bed.",
+   "ref": "site/app.js:3366",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Plant {crop} here",
+   "ref": "site/app.js:3367",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "PESTS!",
+   "ref": "site/app.js:3369",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Bugs are eating this bed. Neem oil in stock: {n}.",
+   "ref": "site/app.js:3369",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Spray neem oil",
+   "ref": "site/app.js:3370",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "site/player.js:457"
+   ]
+  },
+  {
+   "en": "WATERING",
+   "ref": "site/app.js:3372",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Shot size for this bed (L)",
+   "ref": "site/app.js:3372",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "EC now",
+   "ref": "site/app.js:3378",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "EC set",
+   "ref": "site/app.js:3378",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "pH now",
+   "ref": "site/app.js:3378",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "pH set",
+   "ref": "site/app.js:3378",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Tank T-201",
+   "ref": "site/app.js:3378",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Dosing A · B · acid",
+   "ref": "site/app.js:3378",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "FEED SET POINTS",
+   "ref": "site/app.js:3379",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Crop recipe",
+   "ref": "site/app.js:3379",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "One dosing line feeds all four beds, so planting sets the mean of the crops' needs.",
+   "ref": "site/app.js:3381",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "{house} · FEED TANK",
+   "ref": "site/app.js:3384",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Irrigation",
+   "ref": "site/app.js:3390",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "site/player.js:948"
+   ]
+  },
+  {
+   "en": "Bed",
+   "ref": "site/app.js:3390",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "site/player.js:948"
+   ]
+  },
+  {
+   "en": "Flow",
+   "ref": "site/app.js:3390",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "site/player.js:406"
+   ]
+  },
+  {
+   "en": "Pressure",
+   "ref": "site/app.js:3390",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "site/player.js:406"
+   ]
+  },
+  {
+   "en": "Light since watering",
+   "ref": "site/app.js:3391",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Minutes since",
+   "ref": "site/app.js:3391",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Cycles today",
+   "ref": "site/app.js:3391",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Water today",
+   "ref": "site/app.js:3391",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Irrigate now",
+   "ref": "site/app.js:3392",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "site/player.js:953"
+   ]
+  },
+  {
+   "en": "Stop",
+   "ref": "site/app.js:3393",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Start",
+   "ref": "site/app.js:3393",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "site/games.js:308"
+   ]
+  },
+  {
+   "en": "WHEN TO WATER",
+   "ref": "site/app.js:3394",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Sunlight before watering (J/cm²)",
+   "ref": "site/app.js:3395",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Water at least every (min)",
+   "ref": "site/app.js:3395",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "{house} · PUMP P-201",
+   "ref": "site/app.js:3398",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "{step} (off)",
+   "ref": "site/app.js:3399",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "site/player.js:970"
+   ]
+  },
+  {
+   "en": "Air inside",
+   "ref": "site/app.js:3404",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Outside",
+   "ref": "site/app.js:3404",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Roof vent",
+   "ref": "site/app.js:3404",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Fans",
+   "ref": "site/app.js:3404",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "site/diagnose.js:44"
+   ]
+  },
+  {
+   "en": "Shade net",
+   "ref": "site/app.js:3404",
+   "who": null,
+   "mood": null,
+   "max": 20,
+   "soft": true,
+   "tr": "",
+   "also": [
+    "site/app.js:4004",
+    "site/diagnose.js:57"
+   ]
+  },
+  {
+   "en": "Climate mode",
+   "ref": "site/app.js:3404",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "CLIMATE SET POINTS",
+   "ref": "site/app.js:3405",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Vent opens above (°C)",
+   "ref": "site/app.js:3406",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pad-and-fan above (°C)",
+   "ref": "site/app.js:3406",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Humidity limit (%)",
+   "ref": "site/app.js:3407",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Shade net above (W/m²)",
+   "ref": "site/app.js:3407",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Fog when the air is drier than (kPa)",
+   "ref": "site/app.js:3407",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "{house} · CLIMATE",
+   "ref": "site/app.js:3410",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "stage {n}",
+   "ref": "site/app.js:3412",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "site/diagnose.js:409"
+   ]
+  },
+  {
+   "en": "none",
+   "ref": "site/app.js:3412",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "site/app.js:3485"
+   ]
+  },
+  {
+   "en": "(cleared)",
+   "ref": "site/app.js:3417",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "No alarms. All quiet.",
+   "ref": "site/app.js:3418",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Reset alarms",
+   "ref": "site/app.js:3419",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Last diagnosis: {mark} {fault}",
+   "ref": "site/app.js:3420",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Symptoms",
+   "ref": "site/app.js:3421",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Confirm",
+   "ref": "site/app.js:3421",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Cause",
+   "ref": "site/app.js:3421",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "site/diagnose.js:459"
+   ]
+  },
+  {
+   "en": "Fix",
+   "ref": "site/app.js:3421",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "PRACTICE",
+   "ref": "site/app.js:3424",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "site/diagnose.js:371"
+   ]
+  },
+  {
+   "en": "Hide a random fault here",
+   "ref": "site/app.js:3424",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Random problems: on",
+   "ref": "site/app.js:3425",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Random problems: off",
+   "ref": "site/app.js:3425",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "REPAIR JOBS",
+   "ref": "site/app.js:3426",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Practise the jobs a found fault is fixed with. Nothing is used up.",
+   "ref": "site/app.js:3427",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "BREAK SOMETHING",
+   "ref": "site/app.js:3428",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Fix all",
+   "ref": "site/app.js:3428",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "· = raises no alarm: find it from the numbers.",
+   "ref": "site/app.js:3430",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "{house} · PLC CABINET",
+   "ref": "site/app.js:3431",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "site/player.js:968"
+   ]
+  },
+  {
+   "en": "Next at level {n}",
+   "ref": "site/app.js:3443",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The farm is fully grown.",
+   "ref": "site/app.js:3443",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "THE FARMHOUSE ROAD",
+   "ref": "site/app.js:3445",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "start",
+   "ref": "site/app.js:3448",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "gift",
+   "ref": "site/app.js:3448",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "UPGRADES",
+   "ref": "site/app.js:3449",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "site/app.js:3762"
+   ]
+  },
+  {
+   "en": "✔ Installed",
+   "ref": "site/app.js:3451",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "EXPAND",
+   "ref": "site/app.js:3456",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Every bed and greenhouse is built.",
+   "ref": "site/app.js:3457",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "ACHIEVEMENTS",
+   "ref": "site/app.js:3458",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Saved in this browser.",
+   "ref": "site/app.js:3460",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "New farm",
+   "ref": "site/app.js:3460",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "site/app.js:3885"
+   ]
+  },
+  {
+   "en": "FARM BOOK",
+   "ref": "site/app.js:3461",
+   "who": null,
+   "mood": null,
+   "max": 18,
+   "soft": true,
+   "tr": ""
+  },
+  {
+   "en": "{xp} / {to} xp to level {n}",
+   "ref": "site/app.js:3461",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "{xp} xp · max level",
+   "ref": "site/app.js:3461",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Seeds",
+   "ref": "site/app.js:3469",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "site/app.js:4353"
+   ]
+  },
+  {
+   "en": "Sell",
+   "ref": "site/app.js:3469",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Boosts",
+   "ref": "site/app.js:3469",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Tools & parts",
+   "ref": "site/app.js:3469",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ranch",
+   "ref": "site/app.js:3469",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Cosmetics",
+   "ref": "site/app.js:3469",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "{n} in stock",
+   "ref": "site/app.js:3472",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "One packet plants one bed. Seed prices move with the market: dear when a crop is in demand, cheap in a glut. Heirloom seed comes from the villagers' stories.",
+   "ref": "site/app.js:3477",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "in demand",
+   "ref": "site/app.js:3480",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "glut",
+   "ref": "site/app.js:3480",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "heirloom",
+   "ref": "site/app.js:3482",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "site/app.js:3484"
+   ]
+  },
+  {
+   "en": "{n} packets in the shed",
+   "ref": "site/app.js:3484",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "one": "{n} packet in the shed",
+   "tr": "",
+   "also": [
+    "site/app.js:3863"
+   ]
+  },
+  {
+   "en": "Buy {n}",
+   "ref": "site/app.js:3486",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "site/app.js:3487",
+    "site/app.js:3760",
+    "site/app.js:3761",
+    "site/app.js:3864"
+   ]
+  },
+  {
+   "en": "What your animals made. Prices change with the market: everything sells for double at Pekan Talewu, the harbour fair.",
+   "ref": "site/app.js:3491",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "{n} {unit} in the basket · {total} for all",
+   "ref": "site/app.js:3492",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Sell 1",
+   "ref": "site/app.js:3494",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Sell all",
+   "ref": "site/app.js:3494",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The basket is empty. Collect eggs, milk, wool, truffles, fish or mangoes from your pens first.",
+   "ref": "site/app.js:3495",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "One-day helpers for the whole farm. Buy them now, use them when you need them.",
+   "ref": "site/app.js:3497",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "active · {n} h",
+   "ref": "site/app.js:3499",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "{n} owned",
+   "ref": "site/app.js:3499",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Use",
+   "ref": "site/app.js:3502",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "site/app.js:3519",
+    "site/interiors.js:992",
+    "site/index.html:751"
+   ]
+  },
+  {
+   "en": "Tools are yours for good. Parts are used up by a repair or a build.",
+   "ref": "site/app.js:3504",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "✔ Owned",
+   "ref": "site/app.js:3506",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "tool",
+   "ref": "site/app.js:3506",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Feed, medicine and timber for the pens west of the yard.",
+   "ref": "site/app.js:3510",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Make the farm yours. Bought looks stay bought; swap them any time.",
+   "ref": "site/app.js:3513",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "FARMER OUTFIT",
+   "ref": "site/app.js:3515",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "GREENHOUSE PAINT",
+   "ref": "site/app.js:3515",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "PATH",
+   "ref": "site/app.js:3515",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "FARMYARD DECOR",
+   "ref": "site/app.js:3515",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A gift",
+   "ref": "site/app.js:3519",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Remove",
+   "ref": "site/app.js:3519",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Place",
+   "ref": "site/app.js:3519",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Wearing",
+   "ref": "site/app.js:3519",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "From {name}.",
+   "ref": "site/app.js:3521",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Shows once the {place} is built.",
+   "ref": "site/app.js:3522",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "✔ On the farm",
+   "ref": "site/app.js:3523",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Owned",
+   "ref": "site/app.js:3523",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "site/interiors.js:991"
+   ]
+  },
+  {
+   "en": "Hens lay eggs every hour they are fed and clean. Their manure makes compost tea.",
+   "ref": "site/app.js:3535",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Goats give milk while fed and clean, and lots of manure for compost.",
+   "ref": "site/app.js:3536",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Catfish grow while fed; harvest the whole pond when they are big enough.",
+   "ref": "site/app.js:3537",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "{n} / {cap} {animal}s",
+   "ref": "site/app.js:3541",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "one": "{n} / {cap} {animal}",
+   "tr": ""
+  },
+  {
+   "en": "Feed",
+   "ref": "site/app.js:3542",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Water",
+   "ref": "site/app.js:3542",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Clean",
+   "ref": "site/app.js:3542",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "site/app.js:3547"
+   ]
+  },
+  {
+   "en": "Harvest the pond",
+   "ref": "site/app.js:3545",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Collect",
+   "ref": "site/app.js:3545",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Feed ({n})",
+   "ref": "site/app.js:3546",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Change water",
+   "ref": "site/app.js:3547",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Treat ({n})",
+   "ref": "site/app.js:3548",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Stock {n} fingerlings",
+   "ref": "site/app.js:3551",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Buy a {animal}",
+   "ref": "site/app.js:3551",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Production halves above {temp} °C outside.",
+   "ref": "site/app.js:3554",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Production halves above —.",
+   "ref": "site/app.js:3554",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Manure turns into compost tea when you collect.",
+   "ref": "site/app.js:3554",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Grown: {n} %",
+   "ref": "site/app.js:3555",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "{n} eggs waiting · {price} coins each",
+   "ref": "site/app.js:3556",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "{n} L of milk waiting · {price} coins each",
+   "ref": "site/app.js:3556",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "empty",
+   "ref": "site/app.js:3557",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "sick!",
+   "ref": "site/app.js:3557",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "hungry!",
+   "ref": "site/app.js:3557",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "dirty!",
+   "ref": "site/app.js:3557",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "too hot: half production",
+   "ref": "site/app.js:3557",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "happy",
+   "ref": "site/app.js:3557",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "{name} is away in Klaten.",
+   "ref": "site/app.js:3566",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "{name} is over at your farm today.",
+   "ref": "site/app.js:3566",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "site/app.js:4234"
+   ]
+  },
+  {
+   "en": "{name} is right here.",
+   "ref": "site/app.js:3567",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "{name} is at {place}.",
+   "ref": "site/app.js:3567",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "site/app.js:4234"
+   ]
+  },
+  {
+   "en": "Request · by day {n}",
+   "ref": "site/app.js:3569",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Harvest {n} kg of {crop} (harvests count on their own): {got} / {n} kg",
+   "ref": "site/app.js:3570",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "{n} {unit} of {product} from the basket: {got} / {n} (you have {have})",
+   "ref": "site/app.js:3571",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pays {coin} {n} and a heart.",
+   "ref": "site/app.js:3573",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pays {coin} {n} and friendship.",
+   "ref": "site/app.js:3573",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Give from the basket",
+   "ref": "site/app.js:3574",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Their story is told",
+   "ref": "site/app.js:3578",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "His news will come by post.",
+   "ref": "site/app.js:3580",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Their story",
+   "ref": "site/app.js:3581",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The next part at {n} hearts (now {now}).",
+   "ref": "site/app.js:3581",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Reward: {what}",
+   "ref": "site/app.js:3583",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "site/app.js:3647"
+   ]
+  },
+  {
+   "en": "their story",
+   "ref": "site/app.js:3583",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "This part is told on a feast day.",
+   "ref": "site/app.js:3584",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ready! Walk up and talk to {name} to go on.",
+   "ref": "site/app.js:3584",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Walk up and talk to {name} when it's done.",
+   "ref": "site/app.js:3584",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Go and find them for a chat.",
+   "ref": "site/app.js:3591",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ask about:",
+   "ref": "site/app.js:3600",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Give a present from the basket (one a day; they love {likes}):",
+   "ref": "site/app.js:3602",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The basket is empty.",
+   "ref": "site/app.js:3604",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Present given today ✔",
+   "ref": "site/app.js:3605",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Done today ✔",
+   "ref": "site/app.js:3607",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "once a day · {reward}",
+   "ref": "site/app.js:3607",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "+{n} friendship",
+   "ref": "site/app.js:3607",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "+{n} coins",
+   "ref": "site/app.js:3607",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "+{n} {unit} of {product}",
+   "ref": "site/app.js:3608",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "+{n} {item}",
+   "ref": "site/app.js:3608",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "At your farm today",
+   "ref": "site/app.js:3614",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Right here",
+   "ref": "site/app.js:3614",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Talk",
+   "ref": "site/app.js:3615",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "About",
+   "ref": "site/app.js:3615",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "site/app.js:3683",
+    "site/app.js:3879"
+   ]
+  },
+  {
+   "en": "NEIGHBOURS ON THE FARM ROAD",
+   "ref": "site/app.js:3616",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "They drop by the farm most mornings. Chat once a day, bring presents and help with their requests. Every 3 points is a heart, and at 2, 5 and 8 hearts they build something for the farm.",
+   "ref": "site/app.js:3616",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "THE VILLAGE",
+   "ref": "site/app.js:3618",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Walk west along the main road in front of your house to reach the village. Everyone has a favourite spot; find them there to chat, give presents and spend time together. At 3 and 6 hearts they give you something special.",
+   "ref": "site/app.js:3618",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "NEIGHBOURS",
+   "ref": "site/app.js:3620",
+   "who": null,
+   "mood": null,
+   "max": 18,
+   "soft": true,
+   "tr": ""
+  },
+  {
+   "en": "Notebook",
+   "ref": "site/app.js:3627",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "site/diagnose.js:107",
+    "site/diagnose.js:369",
+    "site/diagnose.js:428"
+   ]
+  },
+  {
+   "en": "People",
+   "ref": "site/app.js:3627",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Village",
+   "ref": "site/app.js:3627",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Margins",
+   "ref": "site/app.js:3627",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Keepsakes",
+   "ref": "site/app.js:3628",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Letters",
+   "ref": "site/app.js:3628",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Molaö decides at the Ladunö, one evening soon.",
+   "ref": "site/app.js:3633",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The wet season is coming.",
+   "ref": "site/app.js:3633",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "site/app.js:4174"
+   ]
+  },
+  {
+   "en": "Nearly: the coast has a few more things to tell you first.",
+   "ref": "site/app.js:3634",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ready: hand it over when you like.",
+   "ref": "site/app.js:3634",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "When it's done, you hand it over yourself.",
+   "ref": "site/app.js:3634",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Done! The page turns by itself in a moment.",
+   "ref": "site/app.js:3635",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The page turns by itself when this is done.",
+   "ref": "site/app.js:3635",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ride to Gawalo with Pak Halawa",
+   "ref": "site/app.js:3641",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The bus leaves in the morning (05:00 to 11:00).",
+   "ref": "site/app.js:3642",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Sit by Grandpa's grave, under the jambu",
+   "ref": "site/app.js:3644",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "PAGE {n} OF {total} · {title}",
+   "ref": "site/app.js:3645",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Drive to Toyawa airport",
+   "ref": "site/app.js:3648",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Whenever you're ready. The farm runs on after you go, and you can keep playing.",
+   "ref": "site/app.js:3649",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "When it's done, you choose when to go.",
+   "ref": "site/app.js:3649",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The notebook is finished.",
+   "ref": "site/app.js:3652",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "STORY FUNDS",
+   "ref": "site/app.js:3654",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "At {place}",
+   "ref": "site/app.js:3657",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "✔ Paid",
+   "ref": "site/app.js:3658",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pay it",
+   "ref": "site/app.js:3659",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "THE SECOND NOTEBOOK",
+   "ref": "site/app.js:3661",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Write it",
+   "ref": "site/app.js:3664",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Alidar Mendrofa wired this farm's first PLC. His last page: “A farm that runs itself, kept by good people, so the family can come home to rest, not to work.”",
+   "ref": "site/app.js:3666",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The notebook",
+   "ref": "site/app.js:3667",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "How it started",
+   "ref": "site/app.js:3667",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Replay",
+   "ref": "site/app.js:3667",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "site/app.js:3670",
+    "site/app.js:3673",
+    "site/app.js:3684"
+   ]
+  },
+  {
+   "en": "A page you haven't reached",
+   "ref": "site/app.js:3669",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "MOMENTS",
+   "ref": "site/app.js:3672",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Everyone on the coast has a story. Make friends and, at 2, 5, 8 and 10 hearts, they'll tell you the next part and ask for your help. A gold ! over someone's head means they're ready.",
+   "ref": "site/app.js:3675",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Away in Klaten",
+   "ref": "site/app.js:3681",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Story told",
+   "ref": "site/app.js:3681",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "By post",
+   "ref": "site/app.js:3681",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "New",
+   "ref": "site/app.js:3681",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ready",
+   "ref": "site/app.js:3681",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "site/app.js:4185"
+   ]
+  },
+  {
+   "en": "In progress",
+   "ref": "site/app.js:3681",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Find them",
+   "ref": "site/app.js:3683",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "What the farm's money builds for Molaö and the coast. Each project goes up in three stages; every stage counts as a friendship with its patrons (a heart each, two for the last stage), and the farm grows with the village (xp). Grandpa's last pages ask for some of them. Funded so far: {n} of {total} stages.",
+   "ref": "site/app.js:3687",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "✔ Finished",
+   "ref": "site/app.js:3697",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Stage {k} of {n}",
+   "ref": "site/app.js:3697",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Fund it",
+   "ref": "site/app.js:3699",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Grandpa wrote in the margins of the notebook, in pencil, when something on the farm reminded him. Found: {n} of {total}.",
+   "ref": "site/app.js:3703",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A margin note not found yet",
+   "ref": "site/app.js:3705",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Things people gave you along the way: {n} of {total}. Some of them will matter later.",
+   "ref": "site/app.js:3708",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Not yet.",
+   "ref": "site/app.js:3710",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "site/games.js:34"
+   ]
+  },
+  {
+   "en": "from {name}",
+   "ref": "site/app.js:3713",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "No letters yet. Letters come from Gawalo, and from further away.",
+   "ref": "site/app.js:3714",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "STORY",
+   "ref": "site/app.js:3716",
+   "who": null,
+   "mood": null,
+   "max": 18,
+   "soft": true,
+   "tr": ""
+  },
+  {
+   "en": "HOW MUSHROOMS GROW",
+   "ref": "site/app.js:3721",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A <b>baglog</b> is a bag of sawdust and rice bran, sterilised and seeded with spawn. First the white mycelium <b>runs</b> through the bag in the dark, faster when the air suits the species. Then <b>pins</b> form and swell into mushrooms, but only in <b>humid</b> air: below the species' humidity they dry and shrink back.",
+   "ref": "site/app.js:3721",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pick them when <b>ready</b>, or they drop spores (half the packs) and then rot. After a short <b>rest</b> the bag fruits again, for a few flushes, and then it's <b>spent</b>: take it out for the compost (four bags make a sack of fertilizer).",
+   "ref": "site/app.js:3722",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Stale air full of CO₂ grows leggy, light mushrooms, so <b>air the house</b> now and then. Hygiene slips a little every hour; a dirty or soaking-wet house lets <b>green mould</b> in, and a mouldy bag spreads it to its neighbours: take it out fast and <b>sweep</b>.",
+   "ref": "site/app.js:3723",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A KUMBUNG FOR MUSHROOMS",
+   "ref": "site/app.js:3726",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A bamboo mushroom house with a thick thatch roof, in the shady top corner of the homestead. One rack holds 12 baglogs. Mushrooms grow in hours, not weeks, and sell well at the market.",
+   "ref": "site/app.js:3727",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Build it · {n}",
+   "ref": "site/app.js:3728",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Reach level {n} first.",
+   "ref": "site/app.js:3729",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "WHAT YOU CAN GROW",
+   "ref": "site/app.js:3730",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "{n} flushes · {lo}–{hi} °C, humidity {rh} %+",
+   "ref": "site/app.js:3731",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "MUSHROOM HOUSE",
+   "ref": "site/app.js:3732",
+   "who": null,
+   "mood": null,
+   "max": 18,
+   "soft": true,
+   "tr": "",
+   "also": [
+    "site/app.js:3769"
+   ]
+  },
+  {
+   "en": "{n} running",
+   "ref": "site/app.js:3737",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "{n} pinning",
+   "ref": "site/app.js:3737",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "{n} ready",
+   "ref": "site/app.js:3737",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "{n} resting",
+   "ref": "site/app.js:3737",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "{n} spent",
+   "ref": "site/app.js:3738",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "{n} mouldy",
+   "ref": "site/app.js:3738",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The racks of baglogs",
+   "ref": "site/app.js:3739",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Temperature",
+   "ref": "site/app.js:3741",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "✔ suits them",
+   "ref": "site/app.js:3741",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "✘ outside their band",
+   "ref": "site/app.js:3741",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Humidity",
+   "ref": "site/app.js:3742",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "✔ pins can grow",
+   "ref": "site/app.js:3742",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "✘ too dry for pins",
+   "ref": "site/app.js:3742",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Stale air (CO₂)",
+   "ref": "site/app.js:3743",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "✘ leggy mushrooms",
+   "ref": "site/app.js:3743",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hygiene",
+   "ref": "site/app.js:3744",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "✘ mould risk",
+   "ref": "site/app.js:3744",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "No baglogs yet: buy some below.",
+   "ref": "site/app.js:3745",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pick {n} packs",
+   "ref": "site/app.js:3748",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "one": "Pick {n} pack",
+   "tr": ""
+  },
+  {
+   "en": "Mist",
+   "ref": "site/app.js:3749",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Air it out",
+   "ref": "site/app.js:3750",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Sweep and lime",
+   "ref": "site/app.js:3751",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Take out {n} old bags",
+   "ref": "site/app.js:3752",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The humidistat mists by itself below 86 %.",
+   "ref": "site/app.js:3754",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "BUY BAGLOGS",
+   "ref": "site/app.js:3755",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "room for {n}",
+   "ref": "site/app.js:3755",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "runs in {spawn} h, fruits in {fruit} h · {n} flushes · {lo}–{hi} °C · humidity {rh} %+ · sells {coin} {price} a pack",
+   "ref": "site/app.js:3758",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Level {n}",
+   "ref": "site/app.js:3763",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Second rack first",
+   "ref": "site/app.js:3763",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Installed",
+   "ref": "site/app.js:3765",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Install",
+   "ref": "site/app.js:3766",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Molaö: the market, Toko Hendra, Bengkel Yuni and the stone square.",
+   "ref": "site/app.js:3773",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Talewu harbour: Ama Dodo's jetty and boats, and the lighthouse.",
+   "ref": "site/app.js:3773",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Fanuwö: Bu Sari's rice paddies on the north-east coast.",
+   "ref": "site/app.js:3774",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The farm road: a short walk east to your own gate.",
+   "ref": "site/app.js:3774",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Friends ride free! Where to?",
+   "ref": "site/app.js:3776",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Where to? It's {n} coins anywhere on the line.",
+   "ref": "site/app.js:3776",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Free pass",
+   "ref": "site/app.js:3778",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ride",
+   "ref": "site/app.js:3778",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "VILLAGE BUS",
+   "ref": "site/app.js:3779",
+   "who": null,
+   "mood": null,
+   "max": 18,
+   "soft": true,
+   "tr": ""
+  },
+  {
+   "en": "Heatwave: 4 °C hotter outside.",
+   "ref": "site/app.js:3792",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Drought: the well refills slowly.",
+   "ref": "site/app.js:3793",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Flood: the storm muddied the pens.",
+   "ref": "site/app.js:3793",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The travelling merchant is at the house.",
+   "ref": "site/app.js:3793",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Year {y}, day {d} of {days}. {season}, day {sd} of {sdays}.",
+   "ref": "site/app.js:3794",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Growing faster this season: {crops}.",
+   "ref": "site/app.js:3796",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "FORECAST",
+   "ref": "site/app.js:3798",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Today",
+   "ref": "site/app.js:3798",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "site/index.html:722"
+   ]
+  },
+  {
+   "en": "Tomorrow",
+   "ref": "site/app.js:3798",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "In 2 days",
+   "ref": "site/app.js:3798",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "In 3 days",
+   "ref": "site/app.js:3798",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "hot",
+   "ref": "site/app.js:3798",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "THE FARM YEAR",
+   "ref": "site/app.js:3799",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "★ festivals: {list}. The weather comes from each season's odds; you can't change it.",
+   "ref": "site/app.js:3800",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "CALENDAR",
+   "ref": "site/app.js:3801",
+   "who": null,
+   "mood": null,
+   "max": 18,
+   "soft": true,
+   "tr": ""
+  },
+  {
+   "en": "TRAVELLING MERCHANT",
+   "ref": "site/app.js:3805",
+   "who": null,
+   "mood": null,
+   "max": 25,
+   "soft": true,
+   "tr": ""
+  },
+  {
+   "en": "\"Only today, friend: a {item}, cheaper than in any market.\"",
+   "ref": "site/app.js:3806",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "(market price {n})",
+   "ref": "site/app.js:3808",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The merchant has moved on. Maybe another day.",
+   "ref": "site/app.js:3810",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "PLAY IT LIKE AN APP",
+   "ref": "site/app.js:3813",
+   "who": null,
+   "mood": null,
+   "max": 25,
+   "soft": true,
+   "tr": ""
+  },
+  {
+   "en": "You are playing the installed app. Nice!",
+   "ref": "site/app.js:3814",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Add the farm to your home screen: it opens full screen like an app, and after the first visit it plays without a connection.",
+   "ref": "site/app.js:3815",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Install the app",
+   "ref": "site/app.js:3816",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "WHAT IS REAL AND WHAT IS GAME",
+   "ref": "site/app.js:3819",
+   "who": null,
+   "mood": null,
+   "max": 35,
+   "soft": true,
+   "tr": ""
+  },
+  {
+   "en": "<b>Real:</b> the PLC program {file} runs unmodified in an IEC 61131-3 interpreter, scan by scan (50 ms), in your browser: one copy for each greenhouse. It is the same file that passes the automated tests and runs on OpenPLC Runtime v4.",
+   "ref": "site/app.js:3820",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "<b>Model:</b> each greenhouse — weather, air, crop water use, pump and dripper hydraulics, nutrient and pH chemistry — is a physics model. The PLC only sees it through its sensors. The map draws the physical plant; the panels show what the sensors say.",
+   "ref": "site/app.js:3821",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "<b>Upgrades:</b> the shade net, pad-and-fan cooling, fogging and light-sum watering are functions the PLC always has; until you buy the hardware their set points are parked where they never act.",
+   "ref": "site/app.js:3822",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "<b>Game:</b> crops, animals, land, coins, levels, items, problems and achievements are added for this page, on an accelerated clock.",
+   "ref": "site/app.js:3823",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Animal sprites and the soil texture: supplied by the author. Farmer character: GelasTinta character pack.",
+   "ref": "site/app.js:3824",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Project, documents and tests",
+   "ref": "site/app.js:3825",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Homestead",
+   "ref": "site/app.js:3830",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Coop + sty",
+   "ref": "site/app.js:3830",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Cow barn",
+   "ref": "site/app.js:3830",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Sheep meadow",
+   "ref": "site/app.js:3830",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Fish pond",
+   "ref": "site/app.js:3830",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Mango grove",
+   "ref": "site/app.js:3830",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The farm is nine plots. Buy the ones next to land you own to grow in any direction.",
+   "ref": "site/app.js:3831",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "owned",
+   "ref": "site/app.js:3835",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "beyond reach",
+   "ref": "site/app.js:3835",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "tap to buy",
+   "ref": "site/app.js:3836",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Zoom in",
+   "ref": "site/app.js:3838",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "site/app.js:3880"
+   ]
+  },
+  {
+   "en": "Zoom out",
+   "ref": "site/app.js:3838",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "site/app.js:3880"
+   ]
+  },
+  {
+   "en": "MAP",
+   "ref": "site/app.js:3839",
+   "who": null,
+   "mood": null,
+   "max": 18,
+   "soft": true,
+   "tr": ""
+  },
+  {
+   "en": "a second greenhouse with its own PLC",
+   "ref": "site/app.js:3843",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "a third greenhouse with its own PLC",
+   "ref": "site/app.js:3843",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "a chicken coop and a pig sty",
+   "ref": "site/app.js:3843",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "a cow barn",
+   "ref": "site/app.js:3844",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "a sheep meadow",
+   "ref": "site/app.js:3844",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "a fish pond",
+   "ref": "site/app.js:3844",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "a mango grove",
+   "ref": "site/app.js:3844",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Wild land. Once it is yours, it has room for {what}.",
+   "ref": "site/app.js:3846",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Buy the land next to it first.",
+   "ref": "site/app.js:3847",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Thirty-four kilometres down the coast road. The big market buys once a day, Nenek expects you once a season, and the wholesaler sells seed in packs of {n} at {pct} % off.",
+   "ref": "site/app.js:3853",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Nenek Aminah's house",
+   "ref": "site/app.js:3855",
+   "who": null,
+   "mood": null,
+   "max": 26,
+   "soft": true,
+   "tr": ""
+  },
+  {
+   "en": "Lunch, twice. She sends you home with ginger tea and seed coating.",
+   "ref": "site/app.js:3855",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Visited",
+   "ref": "site/app.js:3856",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "You've been this season",
+   "ref": "site/app.js:3856",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Visit",
+   "ref": "site/app.js:3857",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The big market pays {pct} % more for the whole basket.",
+   "ref": "site/app.js:3858",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Sold here today",
+   "ref": "site/app.js:3859",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The basket is empty",
+   "ref": "site/app.js:3859",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Sell the basket",
+   "ref": "site/app.js:3860",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "THE SEED WHOLESALER",
+   "ref": "site/app.js:3862",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pause",
+   "ref": "site/app.js:3868",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "site/app.js:4394"
+   ]
+  },
+  {
+   "en": "Max",
+   "ref": "site/app.js:3868",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "SPEED",
+   "ref": "site/app.js:3870",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Next morning",
+   "ref": "site/app.js:3871",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "SEASON",
+   "ref": "site/app.js:3872",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "FARM",
+   "ref": "site/app.js:3873",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hide farmer",
+   "ref": "site/app.js:3876",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Problems: on",
+   "ref": "site/app.js:3877",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Problems: off",
+   "ref": "site/app.js:3877",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Install app",
+   "ref": "site/app.js:3878",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Sound: on",
+   "ref": "site/app.js:3881",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Sound: off",
+   "ref": "site/app.js:3881",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Music volume",
+   "ref": "site/app.js:3883",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Show me around",
+   "ref": "site/app.js:3884",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "CHEATS",
+   "ref": "site/app.js:3886",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "What are you cooking?",
+   "ref": "site/app.js:3886",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Cheat",
+   "ref": "site/app.js:3886",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Run",
+   "ref": "site/app.js:3887",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "This farm has used cheats.",
+   "ref": "site/app.js:3888",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Running as an app.",
+   "ref": "site/app.js:3889",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Install it to play full screen from your home screen.",
+   "ref": "site/app.js:3889",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The PLC program is real; the farm around it is a game.",
+   "ref": "site/app.js:3890",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "How it works",
+   "ref": "site/app.js:3890",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "MORE",
+   "ref": "site/app.js:3891",
+   "who": null,
+   "mood": null,
+   "max": 18,
+   "tr": ""
+  },
+  {
+   "en": "{v} /kg",
+   "ref": "site/app.js:3896",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The buyer wants {what} by day {n}.",
+   "ref": "site/app.js:3897",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Harvests of it count automatically.",
+   "ref": "site/app.js:3898",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Collect it from your animals, then deliver it from the basket (you have {n}).",
+   "ref": "site/app.js:3898",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Bonus when it's full: {coin} {n}.",
+   "ref": "site/app.js:3899",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Deliver from the basket",
+   "ref": "site/app.js:3901",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "No buyer today. Orders come with the morning.",
+   "ref": "site/app.js:3902",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "TODAY'S PRICES",
+   "ref": "site/app.js:3903",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "BUYER'S ORDER",
+   "ref": "site/app.js:3904",
+   "who": null,
+   "mood": null,
+   "max": 18,
+   "soft": true,
+   "tr": ""
+  },
+  {
+   "en": "Crop tree",
+   "ref": "site/app.js:3907",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Upgrade tree",
+   "ref": "site/app.js:3907",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "TREES",
+   "ref": "site/app.js:3910",
+   "who": null,
+   "mood": null,
+   "max": 18,
+   "soft": true,
+   "tr": ""
+  },
+  {
+   "en": "harvested / owned",
+   "ref": "site/app.js:3911",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "ready to plant or buy",
+   "ref": "site/app.js:3911",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "locked",
+   "ref": "site/app.js:3911",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Harvest a crop to open the ones below it. Some need an upgrade or a level too.",
+   "ref": "site/app.js:3913",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Tools are the roots. Each upgrade needs the one above it. Click a node to buy or build it.",
+   "ref": "site/app.js:3914",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "An empty lot. A new greenhouse here gets its own PLC running the same program.",
+   "ref": "site/app.js:3919",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Build {house} first.",
+   "ref": "site/app.js:3920",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "LOT {house}",
+   "ref": "site/app.js:3921",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "✔ harvested · {v}/kg",
+   "ref": "site/app.js:3984",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Plant it · LV{n}",
+   "ref": "site/app.js:3984",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "✔ in the toolbox",
+   "ref": "site/app.js:3993",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Buy · {n} coins",
+   "ref": "site/app.js:3993",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "✔ installed",
+   "ref": "site/app.js:3997",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "after {list}",
+   "ref": "site/app.js:3997",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "{n} coins · LV{lv}",
+   "ref": "site/app.js:3998",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Sun sensor",
+   "ref": "site/app.js:4004",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Clear film",
+   "ref": "site/app.js:4004",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Cooling",
+   "ref": "site/app.js:4004",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Fogging",
+   "ref": "site/app.js:4004",
+   "who": null,
+   "mood": null,
+   "max": 20,
+   "soft": true,
+   "tr": "",
+   "also": [
+    "site/diagnose.js:57"
+   ]
+  },
+  {
+   "en": "Robot",
+   "ref": "site/app.js:4004",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Cold room",
+   "ref": "site/app.js:4004",
+   "who": null,
+   "mood": null,
+   "max": 20,
+   "soft": true,
+   "tr": ""
+  },
+  {
+   "en": "Wrench",
+   "ref": "site/app.js:4005",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Multimeter",
+   "ref": "site/app.js:4005",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ladder",
+   "ref": "site/app.js:4005",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "{crop} is locked: {why}",
+   "ref": "site/app.js:4010",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "site/app.js:4330"
+   ]
+  },
+  {
+   "en": "{crop} seed ready: click an empty bed",
+   "ref": "site/app.js:4011",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "site/app.js:4332"
+   ]
+  },
+  {
+   "en": "Needs {list}",
+   "ref": "site/app.js:4017",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "level {n}",
+   "ref": "site/app.js:4029",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "roadblock ahead",
+   "ref": "site/app.js:4029",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Buy the land next to it first",
+   "ref": "site/app.js:4093",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "+{n} catfish into the basket.",
+   "ref": "site/app.js:4106",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Start a new farm? Coins, buildings, upgrades and achievements in this browser are reset.",
+   "ref": "site/app.js:4143",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "PAGE {n} · {t}",
+   "ref": "site/app.js:4171",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Molaö decides at the Ladunö",
+   "ref": "site/app.js:4174",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Nearly: a few more things first",
+   "ref": "site/app.js:4174",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Done! The page turns soon",
+   "ref": "site/app.js:4174",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "SECOND NOTEBOOK · {t}",
+   "ref": "site/app.js:4177",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "{name}: {what}",
+   "ref": "site/app.js:4185",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "site/app.js:4199"
+   ]
+  },
+  {
+   "en": "feast day",
+   "ref": "site/app.js:4185",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "{t} · stage {k}/{n}",
+   "ref": "site/app.js:4196",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Order: {what}",
+   "ref": "site/app.js:4198",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "day {d}",
+   "ref": "site/app.js:4200",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Page {n}",
+   "ref": "site/app.js:4211",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "{n} stories",
+   "ref": "site/app.js:4211",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "✔ All caught up",
+   "ref": "site/app.js:4211",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Go to {who}",
+   "ref": "site/app.js:4223",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "+{n} more",
+   "ref": "site/app.js:4224",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Home",
+   "ref": "site/app.js:4253",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Coop",
+   "ref": "site/app.js:4253",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Barn",
+   "ref": "site/app.js:4253",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Meadow",
+   "ref": "site/app.js:4253",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pond",
+   "ref": "site/app.js:4253",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Grove",
+   "ref": "site/app.js:4253",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "YEAR {y} · DAY {d}",
+   "ref": "site/app.js:4257",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "{x}× real time · {n} PLCs running",
+   "ref": "site/app.js:4264",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "one": "{x}× real time · {n} PLC running",
+   "tr": ""
+  },
+  {
+   "en": "{n}h",
+   "ref": "site/app.js:4266",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Today's forecast",
+   "ref": "site/app.js:4268",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Heatwave",
+   "ref": "site/app.js:4268",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Sells high today: {n} more beds",
+   "ref": "site/app.js:4269",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "one": "Sells high today: {n} more bed",
+   "tr": ""
+  },
+  {
+   "en": "Cheap today",
+   "ref": "site/app.js:4270",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The buyer's order",
+   "ref": "site/app.js:4271",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "locked: {why}",
+   "ref": "site/app.js:4320",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "No {crop} seed left: buy a packet",
+   "ref": "site/app.js:4331",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "An empty box: pick something from All",
+   "ref": "site/app.js:4342",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Every seed, item and the basket",
+   "ref": "site/app.js:4343",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "All ▸",
+   "ref": "site/app.js:4344",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pick a seed or an item: it goes on your bar and is ready to use. The bar holds {n}; keys 1 to {n} pick them.",
+   "ref": "site/app.js:4352",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Items",
+   "ref": "site/app.js:4354",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Basket",
+   "ref": "site/app.js:4355",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "{product}: {n} in the basket. Tap to sell.",
+   "ref": "site/app.js:4356",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Empty. Harvest a bed and the crop lands here, ready to sell.",
+   "ref": "site/app.js:4357",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "SEEDS & ITEMS",
+   "ref": "site/app.js:4358",
+   "who": null,
+   "mood": null,
+   "max": 18,
+   "soft": true,
+   "tr": ""
+  },
+  {
+   "en": "Pick a seed, then click an empty bed. Click a ripe bed to harvest. Drag the farm to look around.",
+   "ref": "site/app.js:4382",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "{n} packets ({price} each) · {kg} coins/kg · likes {lo}–{hi} °C · EC {ec}",
+   "ref": "site/app.js:4384",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "{n} d · {kg} kg/m²",
+   "ref": "site/app.js:4385",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "1× real time",
+   "ref": "site/app.js:4394",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "As fast as this device can",
+   "ref": "site/app.js:4394",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Skip to the next morning",
+   "ref": "site/app.js:4395",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Calendar: seasons, festivals and the forecast",
+   "ref": "site/app.js:4400",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Farm",
+   "ref": "site/app.js:4402",
+   "who": null,
+   "mood": null,
+   "max": 8,
+   "tr": ""
+  },
+  {
+   "en": "Paused: tap to play",
+   "ref": "site/app.js:4417",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Speed {v}: tap to change",
+   "ref": "site/app.js:4417",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "max",
+   "ref": "site/app.js:4417",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Installed: open it from your home screen",
+   "ref": "site/app.js:4425",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "<b>Android (Chrome):</b> tap {menu} at the top right, then <i>Install app</i> or <i>Add to Home screen</i>, then <i>Install</i>.",
+   "ref": "site/app.js:4435",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "<b>iPhone and iPad (Safari):</b> tap the Share button {share}, scroll down, tap <i>Add to Home Screen</i>, then <i>Add</i>. In another app's browser, open the page in Safari first.",
+   "ref": "site/app.js:4436",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "<b>Computer (Chrome or Edge):</b> click the install icon at the right of the address bar, or open the browser menu and choose <i>Install</i>.",
+   "ref": "site/app.js:4437",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Loading Python (Pyodide)…",
+   "ref": "site/app.js:4446",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "site/screens.js:43",
+    "site/index.html:757"
+   ]
+  },
+  {
+   "en": "Loading the PLC program and the plant model…",
+   "ref": "site/app.js:4446",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Compiling greenhouse.st…",
+   "ref": "site/app.js:4447",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Save could not be read, starting a new farm.",
+   "ref": "site/app.js:4447",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Sim error: {err}",
+   "ref": "site/app.js:4448",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Could not start: {err}",
+   "ref": "site/app.js:4461",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Your save could not be read: it is kept aside as gh1-farm-broken, and a new farm has started.",
+   "ref": "site/app.js:4464",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Offline: the story stays in English until your language can be downloaded.",
+   "ref": "site/app.js:4470",
+   "who": null,
+   "mood": null,
+   "max": 120,
+   "soft": true,
+   "tr": ""
+  },
+  {
+   "en": "+{n} xp",
+   "ref": "site/app.js:4486",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "site/app.js:4519"
+   ]
+  },
+  {
+   "en": "Harvested {kg} kg · +{coins} coins",
+   "ref": "site/app.js:4488",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Planted {crop} in {house} bed {n}",
+   "ref": "site/app.js:4489",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The big market paid {n} coins for the basket",
+   "ref": "site/app.js:4491",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Nenek fed me twice, sent me home with her ginger tea and a bag of seed coating, and told me I look thin.",
+   "ref": "site/app.js:4493",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "{n} packets of {crop} seed · {coins} coins",
+   "ref": "site/app.js:4497",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Bought {item}",
+   "ref": "site/app.js:4499",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Sold {n} {unit} · +{coins} coins",
+   "ref": "site/app.js:4501",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Our kumbung is up! Buy a few oyster baglogs to start: they're forgiving. Keep the air humid (mist it), air it out now and then, and keep it clean, or green mould moves in.",
+   "ref": "site/app.js:4504",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "{n} {mushroom} baglogs on the rack",
+   "ref": "site/app.js:4505",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "one": "{n} {mushroom} baglog on the rack",
+   "tr": ""
+  },
+  {
+   "en": "Picked {list} · into the basket",
+   "ref": "site/app.js:4506",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "{n} {product}",
+   "ref": "site/app.js:4506",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Misted · humidity {n} %",
+   "ref": "site/app.js:4507",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Doors open, fresh air in",
+   "ref": "site/app.js:4508",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Swept and limed: spotless",
+   "ref": "site/app.js:4509",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Took out {n} bags",
+   "ref": "site/app.js:4510",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "+{n} fertilizer",
+   "ref": "site/app.js:4510",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Installed: {item}",
+   "ref": "site/app.js:4511",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Delivered {n} to the buyer",
+   "ref": "site/app.js:4513",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Bought from the merchant: find it in the market's Cosmetics tab",
+   "ref": "site/app.js:4514",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "{n} {unit} of {product} into the basket (worth {value})",
+   "ref": "site/app.js:4520",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "+{n} compost tea",
+   "ref": "site/app.js:4521",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  }
+ ]
+}

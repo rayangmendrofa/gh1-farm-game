@@ -154,7 +154,7 @@
       for (let y = 6; y < 32; y += 4) for (let x = 3; x < w - 3; x += 4) R(x, y, 3, 3, cs[Math.floor(hash(x * 7 + y) * 5)]); R(w / 2 - 1, 5, 2, 28, "#4a4a42"); disc(w / 2, 7, 5, "#7a7a70"); disc(w / 2, 8, 3, "#f2c14e"); },
     mapposter(w) { R(1, 8, w - 2, 22, "#f1ecd8"); R(1, 8, w - 2, 2, "#3a78b8"); R(2, 10, w - 4, 19, "#a6d6f2");
       for (const [x, y, ww] of [[10, 12, 6], [8, 14, 10], [7, 17, 12], [9, 20, 10], [11, 23, 7], [13, 26, 3]]) R(x, y, ww, 3, "#7cc242"); R(14, 18, 2, 2, "#e0574b"); text("HULAYO", 3, 17, "#3a2418", 5); },
-    sign(w, h, v) { R(0, 10, w, 12, "#3a2418"); R(1, 11, w - 2, 10, v === "PUSKESMAS" ? "#f4f4f0" : "#f2c14e"); const s = String(v || "").slice(0, Math.floor((w - 2) / 4)); text(s, Math.floor((w - s.length * 4 + 1) / 2), 19, v === "PUSKESMAS" ? "#2c6a42" : "#3a2418", 5); },
+    sign(w, h, v) { R(0, 10, w, 12, "#3a2418"); R(1, 11, w - 2, 10, v === "PUSKESMAS" ? "#f4f4f0" : "#f2c14e"); const s = String(v || "").slice(0, Math.floor((w - 2) / 4)); text(s, Math.floor((w - I18N.width(s) * 4 + 1) / 2), 19, v === "PUSKESMAS" ? "#2c6a42" : "#3a2418", 5); },
     sign3(w, h, v) { ART.sign(w, h, v); },                                // a wider board, for a longer name
     kite() { for (let k = 0; k < 6; k++) { R(8 - k, 10 + k, 1 + k * 2, 1, "#e0574b"); R(8 - k, 21 - k, 1 + k * 2, 1, "#e0574b"); } R(8, 10, 1, 12, "#f2c14e"); R(3, 15, 11, 1, "#f2c14e"); for (let k = 0; k < 4; k++) R(8 + (k % 2), 22 + k * 3, 2, 1, ["#5aa9e6", "#f2c14e"][k % 2]); },
     // ---- the village's pieces
@@ -322,121 +322,121 @@
   // items: [kind, x, y, options]; options: v (a variant), verb, say (lines), shop (a market tab), run
   const P_ = (o, x, y, name, lines, when = "day", kid = false) => ({o, x, y, name, lines, when, kid});
   const ROOMS = {
-    elder: {title: "Ama Faogöli's omo hada", w: 16, h: 8, wall: "carved", floor: "darkplanks", items: [
-      ["carving", 1, -1], ["window", 4, -1, {v: 1, say: "Through the carved window: the whole square, and the Löwatö. An omo hada watches its village."}], ["carving", 7, -1], ["window", 10, -1, {v: 1}], ["carving", 13, -1],
-      ["gong", 0, 0, {say: "The old gong. It calls the village to a feast, a meeting, or a wedding."}], ["bench", 2, 0], ["cupboard", 14, 0, {v: 1, say: "Woven baskets and folded cloth for feasts."}],
-      ["rug_red", 6, 2], ["table_long", 6, 2, {v: 5, verb: "Look at the guest tray", say: "Two cups, water and coffee: the Folowi. Water for the road behind you, coffee for the talk ahead."}],
-      ["mat", 12, 2], ["jar", 0, 6], ["sirih", 3, 3], ["plant", 15, 6, {v: 2}], ["shelf", 11, 0, {v: 3, verb: "Look at the old records", say: "Ledgers of every Sowahau: who hosted, who sang, who still owes a verse. Ama Faogöli knows every page."}]],
-      spots: {faogoli: [8, 5]}, extras: [P_("walker_d", 13, 5, "Ina Faogöli", ["Sit, sit! You're too thin. Have you eaten?", "My husband talks about your PLC as if it were a buffalo. A good buffalo.", "The house was built without one nail. Pegs and joints. It has stood through every earthquake."], "always")]},
-    cottage: {title: "The Yasokhi cottage", w: 12, h: 7, wall: "plaster", floor: "planks", items: [
-      ["window", 1, -1, {v: 0}], ["shelfwall", 4, -1], ["kite", 7, -1, {say: "Rozi's spare kite. The good one is always up in the sky."}], ["calendar", 8, -1], ["window", 9, -1, {v: 2}],
-      ["stove", 0, 0, {verb: "Smell the cooking", say: ["Fish curry with daun ubi. Ina Yasokhi waves the spoon at me: wait for dinner.", "Rice on one fire, sambal on the other. My stomach growls."]}], ["jar", 2, 0], ["cupboard", 5, 0],
+    elder: {title: t("Ama Faogöli's omo hada"), w: 16, h: 8, wall: "carved", floor: "darkplanks", items: [
+      ["carving", 1, -1], ["window", 4, -1, {v: 1, say: t("Through the carved window: the whole square, and the Löwatö. An omo hada watches its village.")}], ["carving", 7, -1], ["window", 10, -1, {v: 1}], ["carving", 13, -1],
+      ["gong", 0, 0, {say: t("The old gong. It calls the village to a feast, a meeting, or a wedding.")}], ["bench", 2, 0], ["cupboard", 14, 0, {v: 1, say: t("Woven baskets and folded cloth for feasts.")}],
+      ["rug_red", 6, 2], ["table_long", 6, 2, {v: 5, verb: t("Look at the guest tray"), say: t("Two cups, water and coffee: the Folowi. Water for the road behind you, coffee for the talk ahead.")}],
+      ["mat", 12, 2], ["jar", 0, 6], ["sirih", 3, 3], ["plant", 15, 6, {v: 2}], ["shelf", 11, 0, {v: 3, verb: t("Look at the old records"), say: t("Ledgers of every Sowahau: who hosted, who sang, who still owes a verse. Ama Faogöli knows every page.")}]],
+      spots: {faogoli: [8, 5]}, extras: [P_("walker_d", 13, 5, "Ina Faogöli", [t("Sit, sit! You're too thin. Have you eaten?"), t("My husband talks about your PLC as if it were a buffalo. A good buffalo."), t("The house was built without one nail. Pegs and joints. It has stood through every earthquake.")], "always")]},
+    cottage: {title: t("The Yasokhi cottage"), w: 12, h: 7, wall: "plaster", floor: "planks", items: [
+      ["window", 1, -1, {v: 0}], ["shelfwall", 4, -1], ["kite", 7, -1, {say: t("Rozi's spare kite. The good one is always up in the sky.")}], ["calendar", 8, -1], ["window", 9, -1, {v: 2}],
+      ["stove", 0, 0, {verb: t("Smell the cooking"), say: [t("Fish curry with daun ubi. Ina Yasokhi waves the spoon at me: wait for dinner."), t("Rice on one fire, sambal on the other. My stomach growls.")]}], ["jar", 2, 0], ["cupboard", 5, 0],
       ["bed2", 9, 0, {v: 3}], ["rug_red", 3, 2], ["table", 4, 3, {v: 1}], ["stool", 3, 3], ["stool", 6, 3], ["stool", 3, 4], ["stool", 6, 4], ["radio", 8, 5], ["cat", 10, 5, {v: 0}], ["mat", 0, 3, {v: 1}]],
       spots: {yasokhi: [7, 3], ina_yasokhi: [1, 1], rozi: [9, 4], lina: [10, 3]}},
-    dodo: {title: "Ama Dodo's house", w: 10, h: 6, wall: "blue", floor: "concrete", items: [
-      ["net", 0, -1, {say: "A spare net, mended so many times it's more knot than net."}], ["window", 3, -1, {v: 1, say: "The harbour. Ama Dodo can tell the weather by the colour of the water."}], ["fish", 6, -1, {say: "\"A 40-kilo tuna,\" says Ama Dodo. It looks about eight. I don't argue."}], ["clock", 8, -1],
-      ["icebox", 0, 0, {verb: "Peek in the cool box", say: "Ice, and this morning's catch: snapper, a few squid."}], ["rods", 2, 0], ["radio", 6, 0], ["netbed", 8, 0, {v: 1}],
+    dodo: {title: t("Ama Dodo's house"), w: 10, h: 6, wall: "blue", floor: "concrete", items: [
+      ["net", 0, -1, {say: t("A spare net, mended so many times it's more knot than net.")}], ["window", 3, -1, {v: 1, say: t("The harbour. Ama Dodo can tell the weather by the colour of the water.")}], ["fish", 6, -1, {say: t("\"A 40-kilo tuna,\" says Ama Dodo. It looks about eight. I don't argue.")}], ["clock", 8, -1],
+      ["icebox", 0, 0, {verb: t("Peek in the cool box"), say: t("Ice, and this morning's catch: snapper, a few squid.")}], ["rods", 2, 0], ["radio", 6, 0], ["netbed", 8, 0, {v: 1}],
       ["table", 3, 2, {v: 1}], ["chair", 2, 2], ["chair", 5, 2], ["jar", 0, 4], ["basket", 0, 2, {v: "fish"}]],
-      spots: {dodo: [5, 4], dodo_kid: [7, 4]}, extras: [P_("walker_b", 1, 3, "Ina Dodo", ["He says the fish were biting. The fish say otherwise.", "Take some dried fish home! No? Next time, then."], "always")]},
-    ranch: {title: "The Zebua house", w: 12, h: 7, wall: "wood", floor: "tiles", items: [
-      ["window", 1, -1, {v: 3, say: "The pasture, and the cows lined up at the fence like they're waiting for a bus."}], ["picture_farm", 4, -1, {v: 1}], ["clock", 5, -1], ["window", 8, -1, {v: 3}], ["calendar", 11, -1],
-      ["fridge", 0, 0, {verb: "Look in the fridge", say: "Bottles of fresh milk, and a cake with a note: FOR SUNDAY. DO NOT."}], ["tv", 3, 0], ["cupboard", 6, 0, {v: 2}], ["bed2", 9, 0, {v: 2}],
+      spots: {dodo: [5, 4], dodo_kid: [7, 4]}, extras: [P_("walker_b", 1, 3, "Ina Dodo", [t("He says the fish were biting. The fish say otherwise."), t("Take some dried fish home! No? Next time, then.")], "always")]},
+    ranch: {title: t("The Zebua house"), w: 12, h: 7, wall: "wood", floor: "tiles", items: [
+      ["window", 1, -1, {v: 3, say: t("The pasture, and the cows lined up at the fence like they're waiting for a bus.")}], ["picture_farm", 4, -1, {v: 1}], ["clock", 5, -1], ["window", 8, -1, {v: 3}], ["calendar", 11, -1],
+      ["fridge", 0, 0, {verb: t("Look in the fridge"), say: t("Bottles of fresh milk, and a cake with a note: FOR SUNDAY. DO NOT.")}], ["tv", 3, 0], ["cupboard", 6, 0, {v: 2}], ["bed2", 9, 0, {v: 2}],
       ["milkcan", 0, 2], ["milkcan", 0, 3], ["rug_blue", 3, 2], ["table", 4, 3, {v: 2}], ["chair", 3, 3], ["chair", 6, 3], ["sofa", 1, 5, {v: 2}], ["plant", 11, 5]],
       spots: {zebua: [7, 5], ita: [2, 3]}},
-    sari: {title: "Bu Sari's house", w: 10, h: 6, wall: "bamboo", floor: "bamboo", items: [
-      ["nyiru", 0, -1, {say: "A nyiru: a woven tray for winnowing rice. Toss, catch, and the wind takes the chaff."}], ["window", 2, -1, {v: 0, say: "Paddies to the horizon. Bu Sari's ducks in a row, literally."}], ["picture_farm", 5, -1, {v: 2}], ["window", 6, -1, {v: 2}], ["calendar", 9, -1],
+    sari: {title: t("Bu Sari's house"), w: 10, h: 6, wall: "bamboo", floor: "bamboo", items: [
+      ["nyiru", 0, -1, {say: t("A nyiru: a woven tray for winnowing rice. Toss, catch, and the wind takes the chaff.")}], ["window", 2, -1, {v: 0, say: t("Paddies to the horizon. Bu Sari's ducks in a row, literally.")}], ["picture_farm", 5, -1, {v: 2}], ["window", 6, -1, {v: 2}], ["calendar", 9, -1],
       ["sacks", 0, 0], ["sacks", 1, 0], ["cupboard", 3, 0, {v: 2}], ["mat", 8, 0], ["table", 4, 3, {v: 2}], ["radio", 8, 4], ["jar", 0, 4], ["basket", 1, 4, {v: "rice"}], ["plant", 9, 5, {v: 1}]],
       spots: {sari: [6, 3]}},
-    hut: {title: "Pak Darto's hut", w: 8, h: 5, wall: "bamboo", floor: "earth", items: [
-      ["window", 1, -1, {v: 1, say: "The grove and the hives. Bees zip past the window like little delivery bikes."}], ["shelfwall", 4, -1, {v: 1}], ["nyiru", 7, -1],
-      ["honey", 0, 0, {verb: "Look at the honey", say: "Jars of honey, dark as tea. Mango-blossom honey is his pride."}], ["frames", 3, 0, {verb: "Look at the hive frames", say: "Comb frames waiting to be spun. Each cell is a perfect hexagon. Engineers, the lot of them."}],
+    hut: {title: t("Pak Darto's hut"), w: 8, h: 5, wall: "bamboo", floor: "earth", items: [
+      ["window", 1, -1, {v: 1, say: t("The grove and the hives. Bees zip past the window like little delivery bikes.")}], ["shelfwall", 4, -1, {v: 1}], ["nyiru", 7, -1],
+      ["honey", 0, 0, {verb: t("Look at the honey"), say: t("Jars of honey, dark as tea. Mango-blossom honey is his pride.")}], ["frames", 3, 0, {verb: t("Look at the hive frames"), say: t("Comb frames waiting to be spun. Each cell is a perfect hexagon. Engineers, the lot of them.")}],
       ["mat", 6, 0, {v: 1}], ["stove", 0, 3], ["stool", 5, 3], ["jar", 2, 4]],
       spots: {darto: [4, 2]}},
-    jeremy: {title: "Pak Jeremi's stone house", w: 12, h: 7, wall: "stone", floor: "planks", items: [
-      ["window", 1, -1, {v: 1}], ["picture_farm", 4, -1, {v: 1, say: "A tractor, painted lovingly. Same tractor as outside. Bigger, somehow."}], ["clock", 6, -1], ["window", 8, -1, {v: 1}], ["shelfwall", 10, -1],
-      ["shelf", 0, 0, {v: 5, say: ["\"Soil and Its Secrets\". \"Tractors of the World\". \"Tractors of the World, Volume 2\".", "A seed catalogue from his home country, read to rags."]}],
-      ["fireplace", 5, 0, {say: "A fireplace. On Hulayo. He says it reminds him of home. It has never been lit."}], ["bed", 10, 0, {v: 1}],
+    jeremy: {title: t("Pak Jeremi's stone house"), w: 12, h: 7, wall: "stone", floor: "planks", items: [
+      ["window", 1, -1, {v: 1}], ["picture_farm", 4, -1, {v: 1, say: t("A tractor, painted lovingly. Same tractor as outside. Bigger, somehow.")}], ["clock", 6, -1], ["window", 8, -1, {v: 1}], ["shelfwall", 10, -1],
+      ["shelf", 0, 0, {v: 5, say: [t("\"Soil and Its Secrets\". \"Tractors of the World\". \"Tractors of the World, Volume 2\"."), t("A seed catalogue from his home country, read to rags.")]}],
+      ["fireplace", 5, 0, {say: t("A fireplace. On Hulayo. He says it reminds him of home. It has never been lit.")}], ["bed", 10, 0, {v: 1}],
       ["rug_red", 4, 2], ["armchair", 4, 2, {v: 0}], ["armchair", 7, 2, {v: 0}], ["table", 5, 3, {v: 2}], ["palm", 0, 5], ["radio", 9, 5], ["crates", 0, 3, {v: "potato"}]],
       spots: {jeremy: [8, 4]}},
     toko: {title: "Toko Hendra", w: 12, h: 6, wall: "plaster", floor: "tiles", items: [
-      ["sign", 0, -1, {v: "TOKO"}], ["clock", 3, -1], ["poster", 4, -1, {v: 1, say: "SALE! Everything 10% off. The date on it is from three years ago."}], ["window", 6, -1, {v: 0}], ["mirror", 9, -1, {verb: "Try clothes in the mirror", shop: "style"}], ["calendar", 11, -1],
-      ["goods", 0, 0, {v: "snacks", verb: "Look at the snacks", say: "Kerupuk, instant noodles, kacang. Koh Hendra knows the price of every one, and of everything in Medan."}],
-      ["goods", 2, 0, {v: "soap", verb: "Look at the shelves", say: "Soap, matches, batteries, mosquito coils, and one very dusty umbrella."}],
-      ["fridge", 4, 0, {verb: "Have a cold drink", run: () => { toast("A cold teh botol. Koh Hendra waves the money away: 'Next time!'"); Farmer.heart(); }}],
-      ["rack", 9, 0, {verb: "Browse the clothes", shop: "style"}], ["rack", 9, 2, {v: 1, verb: "Browse the clothes", shop: "style"}],
-      ["counter", 1, 3, {verb: "Talk at the counter", run: () => S.farm.today.merchant ? openPop("merchant") : Farmer.talk("hendra")}], ["sacks", 0, 5, {v: 1}], ["crates", 3, 5, {v: "onion"}], ["fan", 11, 4]],
-      spots: {hendra: [2, 2]}, extras: [P_("walker_a", 2, 2, "Budi, at the till", ["Koh Hendra's at the front. I mind the till.", "We have everything. If we don't, he can get it by Thursday."], "work")]},
+      ["sign", 0, -1, {v: "TOKO"}], ["clock", 3, -1], ["poster", 4, -1, {v: 1, say: t("SALE! Everything 10% off. The date on it is from three years ago.")}], ["window", 6, -1, {v: 0}], ["mirror", 9, -1, {verb: t("Try clothes in the mirror"), shop: "style"}], ["calendar", 11, -1],
+      ["goods", 0, 0, {v: "snacks", verb: t("Look at the snacks"), say: t("Kerupuk, instant noodles, kacang. Koh Hendra knows the price of every one, and of everything in Medan.")}],
+      ["goods", 2, 0, {v: "soap", verb: t("Look at the shelves"), say: t("Soap, matches, batteries, mosquito coils, and one very dusty umbrella.")}],
+      ["fridge", 4, 0, {verb: t("Have a cold drink"), run: () => { toast(t("A cold teh botol. Koh Hendra waves the money away: 'Next time!'")); Farmer.heart(); }}],
+      ["rack", 9, 0, {verb: t("Browse the clothes"), shop: "style"}], ["rack", 9, 2, {v: 1, verb: t("Browse the clothes"), shop: "style"}],
+      ["counter", 1, 3, {verb: t("Talk at the counter"), run: () => S.farm.today.merchant ? openPop("merchant") : Farmer.talk("hendra")}], ["sacks", 0, 5, {v: 1}], ["crates", 3, 5, {v: "onion"}], ["fan", 11, 4]],
+      spots: {hendra: [2, 2]}, extras: [P_("walker_a", 2, 2, t("Budi, at the till"), [t("Koh Hendra's at the front. I mind the till."), t("We have everything. If we don't, he can get it by Thursday.")], "work")]},
     bengkel: {title: "Bengkel Yuni", w: 12, h: 6, wall: "zinc", floor: "concrete", items: [
-      ["toolwall", 0, -1, {say: "Every spanner traced in marker, so you know which one went missing. Very PLC."}], ["fusebox", 4, -1, {verb: "Check the fuse board", tool: "meter", pose: "use", ms: 600, say: "Breakers all in, the RCD tests fine. Yuni keeps the village supply in good shape."}],
+      ["toolwall", 0, -1, {say: t("Every spanner traced in marker, so you know which one went missing. Very PLC.")}], ["fusebox", 4, -1, {verb: t("Check the fuse board"), tool: "meter", pose: "use", ms: 600, say: t("Breakers all in, the RCD tests fine. Yuni keeps the village supply in good shape.")}],
       ["window", 6, -1, {v: 1}], ["calendar", 9, -1], ["sign", 10, -1, {v: "BENGKEL"}],
-      ["workbench", 0, 0, {verb: "Look at the workbench", shop: "tools"}], ["motorbike", 4, 2, {say: "A motorbike with its carburettor in a tray beside it. Patient, like a cat at the vet."}],
-      ["goods", 6, 0, {v: "oil", verb: "Look at parts and oil", shop: "tools"}], ["tires", 9, 0], ["tires", 10, 0], ["drum", 11, 0], ["crates", 0, 4, {v: "parts"}], ["hosereel", 11, 4, {verb: "Look at the air line", say: "Air line for tyres. Yuni pumps up the kids' footballs for free."}]],
-      spots: {yuni: [3, 3]}, extras: [P_("walker_c", 6, 3, "Ucok, the apprentice", ["Kak Yuni says I'm not allowed to touch the welder yet. Soon.", "Tools and parts are on the bench. Pick what you need!"], "work")]},
+      ["workbench", 0, 0, {verb: t("Look at the workbench"), shop: "tools"}], ["motorbike", 4, 2, {say: t("A motorbike with its carburettor in a tray beside it. Patient, like a cat at the vet.")}],
+      ["goods", 6, 0, {v: "oil", verb: t("Look at parts and oil"), shop: "tools"}], ["tires", 9, 0], ["tires", 10, 0], ["drum", 11, 0], ["crates", 0, 4, {v: "parts"}], ["hosereel", 11, 4, {verb: t("Look at the air line"), say: t("Air line for tyres. Yuni pumps up the kids' footballs for free.")}]],
+      spots: {yuni: [3, 3]}, extras: [P_("walker_c", 6, 3, t("Ucok, the apprentice"), [t("Kak Yuni says I'm not allowed to touch the welder yet. Soon."), t("Tools and parts are on the bench. Pick what you need!")], "work")]},
     market: {title: "Pasar Molaö", w: 16, h: 8, wall: "wood", floor: "concrete", items: [
       ["sign", 0, -1, {v: "PASAR"}], ["window", 3, -1, {v: 1}], ["clock", 8, -1], ["window", 11, -1, {v: 1}], ["sign", 14, -1, {v: "MOLAO"}],
-      ["stall", 0, 1, {v: "veg", verb: "Sell your harvest", shop: "sell"}], ["stall", 4, 1, {v: "fruit", verb: "Look at the fruit", say: ["Rambutan, salak, and mangoes so ripe the flies queue up.", "Bananas: six kinds, and the seller has an opinion on every one."]}],
-      ["stall", 9, 1, {v: "fish", verb: "Sell fish and produce", shop: "sell"}], ["stall", 13, 1, {v: "spice", verb: "Look at the spices", say: "Turmeric, galangal, chillies, candlenuts. The air makes my eyes water."}],
-      ["stall", 1, 5, {v: "cloth", verb: "Look at the cloth", say: "Sarongs and batik. 'For your wedding!' says the seller. Whose wedding?"}], ["stall", 12, 5, {v: "tea", verb: "Teas, lamps and boosts", shop: "boosts"}],
-      ["scale", 7, 3, {verb: "Weigh yourself", run: () => { toast(`The market scale says ${58 + Math.round(hash(S.farm.calendar.day) * 6)} kg. Rice is working.`); }}], ["sacks", 15, 3], ["crates", 4, 4, {v: "mango"}], ["basket", 5, 4, {v: "chili"}], ["basket", 10, 4, {v: "egg"}]],
-      extras: [P_("walker_a", 1, 0, "The vegetable seller", ["Fresh from the hills this morning! Selling? I'll give you a fair price.", "Kangkung moves fast. Long beans too."], "market"),
-        P_("walker_c", 5, 0, "The fruit seller", ["Try one! No? Your loss.", "Durian next month. You'll smell it before you see it."], "market"),
-        P_("walker_b", 10, 0, "Ina Dodo, at the fish stall", ["Dodo's catch, sold by me, because he'd give it all away.", "Catfish from your pond sells well here."], "market"),
-        P_("walker_d", 14, 0, "The spice seller", ["A little turmeric in everything. Everything!", "Candlenuts for the sambal. Not for eating raw, trust me."], "market"),
-        P_("walker_b", 15, 6, "The jamu seller", ["Teas and tonics for your plants and you. Lamps too.", "Ginger tea for the farmer, a boost for the beds."], "market")]},
-    barn: {title: "The Zebua barn", w: 14, h: 7, wall: "barn", floor: "earth", items: [
+      ["stall", 0, 1, {v: "veg", verb: t("Sell your harvest"), shop: "sell"}], ["stall", 4, 1, {v: "fruit", verb: t("Look at the fruit"), say: [t("Rambutan, salak, and mangoes so ripe the flies queue up."), t("Bananas: six kinds, and the seller has an opinion on every one.")]}],
+      ["stall", 9, 1, {v: "fish", verb: t("Sell fish and produce"), shop: "sell"}], ["stall", 13, 1, {v: "spice", verb: t("Look at the spices"), say: t("Turmeric, galangal, chillies, candlenuts. The air makes my eyes water.")}],
+      ["stall", 1, 5, {v: "cloth", verb: t("Look at the cloth"), say: t("Sarongs and batik. 'For your wedding!' says the seller. Whose wedding?")}], ["stall", 12, 5, {v: "tea", verb: t("Teas, lamps and boosts"), shop: "boosts"}],
+      ["scale", 7, 3, {verb: t("Weigh yourself"), run: () => { toast(t("The market scale says {kg} kg. Rice is working.", {kg: I18N.num(58 + Math.round(hash(S.farm.calendar.day) * 6))})); }}], ["sacks", 15, 3], ["crates", 4, 4, {v: "mango"}], ["basket", 5, 4, {v: "chili"}], ["basket", 10, 4, {v: "egg"}]],
+      extras: [P_("walker_a", 1, 0, t("The vegetable seller"), [t("Fresh from the hills this morning! Selling? I'll give you a fair price."), t("Kangkung moves fast. Long beans too.")], "market"),
+        P_("walker_c", 5, 0, t("The fruit seller"), [t("Try one! No? Your loss."), t("Durian next month. You'll smell it before you see it.")], "market"),
+        P_("walker_b", 10, 0, t("Ina Dodo, at the fish stall"), [t("Dodo's catch, sold by me, because he'd give it all away."), t("Catfish from your pond sells well here.")], "market"),
+        P_("walker_d", 14, 0, t("The spice seller"), [t("A little turmeric in everything. Everything!"), t("Candlenuts for the sambal. Not for eating raw, trust me.")], "market"),
+        P_("walker_b", 15, 6, t("The jamu seller"), [t("Teas and tonics for your plants and you. Lamps too."), t("Ginger tea for the farmer, a boost for the beds.")], "market")]},
+    barn: {title: t("The Zebua barn"), w: 14, h: 7, wall: "barn", floor: "earth", items: [
       ["window", 1, -1, {v: 1}], ["toolwall", 5, -1], ["window", 10, -1, {v: 1}],
       ["cowstall", 0, 0, {v: 0}], ["cowstall", 3, 0, {v: 1}], ["cowstall", 6, 0, {v: 2}], ["hay", 10, 0], ["hay", 11, 0], ["hay", 10, 1],
-      ["feed", 13, 0, {verb: "Buy feed and timber", shop: "ranch"}], ["feed", 13, 1, {verb: "Buy feed and timber", shop: "ranch"}],
+      ["feed", 13, 0, {verb: t("Buy feed and timber"), shop: "ranch"}], ["feed", 13, 1, {verb: t("Buy feed and timber"), shop: "ranch"}],
       ["milkcan", 0, 4], ["milkcan", 1, 4], ["trough", 9, 3], ["basket", 3, 5, {v: "egg"}], ["cat", 12, 5, {v: 2}]],
-      extras: [P_("walker_c", 4, 3, "Pak Zebua's nephew", ["Milking's at five. The cows are more punctual than me.", "Feed and medicine are by the door. Tell Pak Zebua what you take."], "day")]},
-    shop: {title: "Pak Jeremi's farm shop", w: 8, h: 5, wall: "wood", floor: "planks", items: [
-      ["sign", 0, -1, {v: "SEEDS"}], ["window", 3, -1, {v: 1}], ["poster", 6, -1, {v: 1, say: "BIG TRACTOR, BIG HARVEST. He designed it himself."}],
-      ["goods", 0, 0, {v: "seeds", verb: "Look at the seed packets", say: "Seeds from three continents, sorted by how much he likes them."}], ["goods", 5, 0, {v: "tools", verb: "Look at the tools", say: "Hoes, sickles and a spare tractor seat. Just in case."}], ["sacks", 7, 0],
-      ["counter", 2, 2, {verb: "Ring the bell", run: () => { tone({f: 1800, type: "triangle", dur: 0.5, vol: 0.06}); guide("Ding! A shout from the field: \"Coming! Unless it's about the tractor. Then I'm already there.\"", "laugh"); }}],
+      extras: [P_("walker_c", 4, 3, t("Pak Zebua's nephew"), [t("Milking's at five. The cows are more punctual than me."), t("Feed and medicine are by the door. Tell Pak Zebua what you take.")], "day")]},
+    shop: {title: t("Pak Jeremi's farm shop"), w: 8, h: 5, wall: "wood", floor: "planks", items: [
+      ["sign", 0, -1, {v: t("SEEDS")}], ["window", 3, -1, {v: 1}], ["poster", 6, -1, {v: 1, say: t("BIG TRACTOR, BIG HARVEST. He designed it himself.")}],
+      ["goods", 0, 0, {v: "seeds", verb: t("Look at the seed packets"), say: t("Seeds from three continents, sorted by how much he likes them.")}], ["goods", 5, 0, {v: "tools", verb: t("Look at the tools"), say: t("Hoes, sickles and a spare tractor seat. Just in case.")}], ["sacks", 7, 0],
+      ["counter", 2, 2, {verb: t("Ring the bell"), run: () => { tone({f: 1800, type: "triangle", dur: 0.5, vol: 0.06}); guide(t("Ding! A shout from the field: \"Coming! Unless it's about the tractor. Then I'm already there.\""), "laugh"); }}],
       ["crates", 0, 3, {v: "potato"}], ["crates", 7, 3, {v: "carrot"}]]},
-    jgreen: {title: "Pak Jeremi's greenhouse", w: 14, h: 7, wall: "glass", floor: "earth", items: [
-      ["timer", 2, -1, {verb: "Look at the controller", say: "His 'controller': a kitchen timer taped to a valve. It ticks. Sometimes it waters. I keep my PLC to myself."}], ["sign", 10, -1, {v: "TOMATO"}],
+    jgreen: {title: t("Pak Jeremi's greenhouse"), w: 14, h: 7, wall: "glass", floor: "earth", items: [
+      ["timer", 2, -1, {verb: t("Look at the controller"), say: t("His 'controller': a kitchen timer taped to a valve. It ticks. Sometimes it waters. I keep my PLC to myself.")}], ["sign", 10, -1, {v: t("TOMATO")}],
       ["croprow", 0, 1, {v: "tomato"}], ["croprow", 0, 3, {v: "chili"}], ["croprow", 0, 5, {v: "eggplant"}], ["croprow", 9, 1, {v: "cucumber"}], ["croprow", 9, 3, {v: "paprika"}], ["croprow", 9, 5, {v: "lettuce"}],
-      ["hosereel", 6, 0], ["sacks", 7, 0, {v: 1, say: "Compost: his own, and very proud of it. It smells like it too."}]]},
-    lumbung: {title: "Bu Sari's rice barn", w: 8, h: 6, wall: "bamboo", floor: "earth", items: [
+      ["hosereel", 6, 0], ["sacks", 7, 0, {v: 1, say: t("Compost: his own, and very proud of it. It smells like it too.")}]]},
+    lumbung: {title: t("Bu Sari's rice barn"), w: 8, h: 6, wall: "bamboo", floor: "earth", items: [
       ["nyiru", 1, -1], ["nyiru", 3, -1], ["window", 5, -1, {v: 1}],
-      ["sacks", 0, 0], ["sacks", 1, 0], ["sacks", 2, 0], ["thresher", 5, 0, {verb: "Work the thresher", pose: "use", ms: 900, run: () => { hiss({dur: 0.6, vol: 0.08, filter: ["bandpass", 900]}); toast("Whirr: rice grains rattle into the drum."); }}],
-      ["lesung", 0, 3, {verb: "Pound some rice", pose: "use", ms: 1000, run: () => { for (let k = 0; k < 3; k++) tone({f: 90, f2: 50, dur: 0.12, vol: 0.14, at: k * 0.3}); toast("Thok, thok, thok. Husks off, rice white."); }}],
+      ["sacks", 0, 0], ["sacks", 1, 0], ["sacks", 2, 0], ["thresher", 5, 0, {verb: t("Work the thresher"), pose: "use", ms: 900, run: () => { hiss({dur: 0.6, vol: 0.08, filter: ["bandpass", 900]}); toast(t("Whirr: rice grains rattle into the drum.")); }}],
+      ["lesung", 0, 3, {verb: t("Pound some rice"), pose: "use", ms: 1000, run: () => { for (let k = 0; k < 3; k++) tone({f: 90, f2: 50, dur: 0.12, vol: 0.14, at: k * 0.3}); toast(t("Thok, thok, thok. Husks off, rice white.")); }}],
       ["scale", 6, 3], ["basket", 7, 5, {v: "rice"}], ["hay", 7, 2]]},
     church: {title: "Gereja Molaö", w: 14, h: 9, wall: "white", floor: "whitetiles", items: [
-      ["stained", 1, -1], ["cross", 6, -1, {say: "A plain wooden cross. Most of Molaö is Christian; on Sunday the whole road empties toward this door."}], ["stained", 11, -1],
-      ["palm", 0, 0], ["plant", 5, 0, {v: 2}], ["altar", 6, 0, {say: "White cloth, candles, and flowers from somebody's garden every week."}], ["plant", 8, 0, {v: 2}], ["organ", 10, 0], ["palm", 13, 0],
+      ["stained", 1, -1], ["cross", 6, -1, {say: t("A plain wooden cross. Most of Molaö is Christian; on Sunday the whole road empties toward this door.")}], ["stained", 11, -1],
+      ["palm", 0, 0], ["plant", 5, 0, {v: 2}], ["altar", 6, 0, {say: t("White cloth, candles, and flowers from somebody's garden every week.")}], ["plant", 8, 0, {v: 2}], ["organ", 10, 0], ["palm", 13, 0],
       ["pulpit", 4, 1], ["pew", 1, 3], ["pew", 10, 3], ["pew", 1, 5], ["pew", 10, 5], ["pew", 1, 7], ["pew", 10, 7]],
-      extras: [P_("walker_c", 9, 2, "The caretaker", ["Choir practice is Thursday. You have a singing face.", "On Sunday every pew is full, and the singing carries to the harbour."], "day"),
-        P_("walker_a", 2, 4, "A neighbour", ["Shh, I'm resting my eyes."], "sunday"), P_("walker_d", 11, 6, "A neighbour", ["Good morning! Sit anywhere."], "sunday"), P_("walker_b", 12, 4, "A neighbour", ["Lovely singing today."], "sunday")]},
-    school: {title: "SD Molaö, the primary school", w: 14, h: 8, wall: "school", floor: "tiles", items: [
-      ["window", 1, -1, {v: 1, say: "The football pitch. Twenty kids, one ball, no rules I can follow."}], ["flag", 4, -1], ["blackboard", 5, -1, {say: "2+2=4, and BUNGA, flower. Somebody drew a kite in the corner."}], ["clock", 9, -1], ["mapposter", 11, -1, {say: "A map of Hulayo. Somebody added our farm with a sticker. It's a cow."}],
-      ["shelf", 0, 0, {v: 2, verb: "Look at the books", say: "Exercise books, an atlas, and a pile of drawings of the bus."}], ["tdesk", 6, 1], ["globe", 9, 1, {verb: "Spin the globe", run: () => toast("Spin! It stops on the Indian Ocean. Of course.")}], ["plant", 13, 0],
+      extras: [P_("walker_c", 9, 2, t("The caretaker"), [t("Choir practice is Thursday. You have a singing face."), t("On Sunday every pew is full, and the singing carries to the harbour.")], "day"),
+        P_("walker_a", 2, 4, t("A neighbour"), [t("Shh, I'm resting my eyes.")], "sunday"), P_("walker_d", 11, 6, t("A neighbour"), [t("Good morning! Sit anywhere.")], "sunday"), P_("walker_b", 12, 4, t("A neighbour"), [t("Lovely singing today.")], "sunday")]},
+    school: {title: t("SD Molaö, the primary school"), w: 14, h: 8, wall: "school", floor: "tiles", items: [
+      ["window", 1, -1, {v: 1, say: t("The football pitch. Twenty kids, one ball, no rules I can follow.")}], ["flag", 4, -1], ["blackboard", 5, -1, {say: t("2+2=4, and BUNGA, flower. Somebody drew a kite in the corner.")}], ["clock", 9, -1], ["mapposter", 11, -1, {say: t("A map of Hulayo. Somebody added our farm with a sticker. It's a cow.")}],
+      ["shelf", 0, 0, {v: 2, verb: t("Look at the books"), say: t("Exercise books, an atlas, and a pile of drawings of the bus.")}], ["tdesk", 6, 1], ["globe", 9, 1, {verb: t("Spin the globe"), run: () => toast(t("Spin! It stops on the Indian Ocean. Of course."))}], ["plant", 13, 0],
       ["sdesk", 2, 3], ["sdesk", 4, 3], ["sdesk", 9, 3], ["sdesk", 11, 3, {v: 1}], ["sdesk", 2, 5, {v: 1}], ["sdesk", 4, 5], ["sdesk", 9, 5], ["sdesk", 11, 5, {v: 1}]],
-      extras: [P_("walker_a", 2, 4, "A pupil", ["Is it true your greenhouse talks?"], "school", true), P_("walker_b", 4, 4, "A pupil", ["I'm going to be a farmer. Or a bus driver."], "school", true),
-        P_("walker_c", 9, 4, "A pupil", ["Shh, she's looking!"], "school", true), P_("walker_d", 11, 6, "A pupil", ["Rozi's kite is the best kite."], "school", true)]},
+      extras: [P_("walker_a", 2, 4, t("A pupil"), [t("Is it true your greenhouse talks?")], "school", true), P_("walker_b", 4, 4, t("A pupil"), [t("I'm going to be a farmer. Or a bus driver.")], "school", true),
+        P_("walker_c", 9, 4, t("A pupil"), [t("Shh, she's looking!")], "school", true), P_("walker_d", 11, 6, t("A pupil"), [t("Rozi's kite is the best kite.")], "school", true)]},
     warung: {title: "Warung Kopi", w: 10, h: 6, wall: "wood", floor: "concrete", items: [
       ["sign", 0, -1, {v: "KOPI"}], ["shelfwall", 3, -1], ["window", 6, -1, {v: 2}], ["calendar", 9, -1],
-      ["kettle", 1, 0, {verb: "Order a kopi", run: () => { hiss({dur: 0.5, vol: 0.05, filter: ["bandpass", 2400]}); toast("Kopi tubruk, thick and sweet. The first cup's on the house for the PLC farmer."); Farmer.heart(); }}],
-      ["goods", 4, 0, {v: "snacks", verb: "Look at the snacks", say: "Gorengan: fried banana, tempe, tahu. Still warm."}], ["fridge", 6, 0], ["tv", 8, 0, {say: "Football on the TV. Everybody is a coach."}],
-      ["counter", 1, 2, {verb: "Order a kopi", run: () => { toast("Kopi tubruk, thick and sweet. Ahh."); Farmer.heart(); }}],
+      ["kettle", 1, 0, {verb: t("Order a kopi"), run: () => { hiss({dur: 0.5, vol: 0.05, filter: ["bandpass", 2400]}); toast(t("Kopi tubruk, thick and sweet. The first cup's on the house for the PLC farmer.")); Farmer.heart(); }}],
+      ["goods", 4, 0, {v: "snacks", verb: t("Look at the snacks"), say: t("Gorengan: fried banana, tempe, tahu. Still warm.")}], ["fridge", 6, 0], ["tv", 8, 0, {say: t("Football on the TV. Everybody is a coach.")}],
+      ["counter", 1, 2, {verb: t("Order a kopi"), run: () => { toast(t("Kopi tubruk, thick and sweet. Ahh.")); Farmer.heart(); }}],
       ["table", 6, 3, {v: 2}], ["stool", 8, 3], ["stool", 8, 4], ["table", 1, 4, {v: 2}], ["stool", 0, 4], ["stool", 3, 4]],
-      extras: [P_("walker_b", 2, 1, "Ibu warung", ["Kopi? Teh? Both?", "The men here argue about football. The women run the village."], "always"),
-        P_("walker_a", 9, 3, "A regular", ["Your bus is late? The bus is always late. That's how you know it's the bus."], "day"),
-        P_("walker_c", 3, 5, "A regular", ["They say you grow vegetables with a computer. Can it pick the winner tonight?"], "day")]},
-    mosque: {title: "Masjid Talewu", w: 14, h: 8, wall: "mosque", floor: "sajadah", hello: "Shoes off at the door, like everyone else's.", items: [
-      ["window", 1, -1, {v: 1, say: "The harbour, and the boats coming in. The call to prayer carries right out over the water."}], ["geometric", 4, -1], ["mihrab", 6, -1, {say: "The mihrab, the niche in the wall that shows which way to face for prayer."}],
-      ["geometric", 8, -1], ["jadwal", 10, -1, {say: "Today's prayer times, chalked up neatly. Fajr before dawn, Isha after dark; the fishermen plan their day by them."}], ["window", 12, -1, {v: 1}],
-      ["bedug", 0, 0, {say: "The bedug, a big drum stretched with buffalo hide. It's beaten before the call to prayer, and all night at the end of Ramadan."}],
-      ["minbar", 9, 0, {say: "The minbar, the stepped pulpit for the Friday sermon."}], ["shelf", 12, 0, {v: 4, verb: "Look at the shelf", say: "Copies of the Qur'an on wooden stands, and a stack of prayer caps for whoever forgot theirs."}],
+      extras: [P_("walker_b", 2, 1, t("Ibu warung"), [t("Kopi? Teh? Both?"), t("The men here argue about football. The women run the village.")], "always"),
+        P_("walker_a", 9, 3, t("A regular"), [t("Your bus is late? The bus is always late. That's how you know it's the bus.")], "day"),
+        P_("walker_c", 3, 5, t("A regular"), [t("They say you grow vegetables with a computer. Can it pick the winner tonight?")], "day")]},
+    mosque: {title: "Masjid Talewu", w: 14, h: 8, wall: "mosque", floor: "sajadah", hello: t("Shoes off at the door, like everyone else's."), items: [
+      ["window", 1, -1, {v: 1, say: t("The harbour, and the boats coming in. The call to prayer carries right out over the water.")}], ["geometric", 4, -1], ["mihrab", 6, -1, {say: t("The mihrab, the niche in the wall that shows which way to face for prayer.")}],
+      ["geometric", 8, -1], ["jadwal", 10, -1, {say: t("Today's prayer times, chalked up neatly. Fajr before dawn, Isha after dark; the fishermen plan their day by them.")}], ["window", 12, -1, {v: 1}],
+      ["bedug", 0, 0, {say: t("The bedug, a big drum stretched with buffalo hide. It's beaten before the call to prayer, and all night at the end of Ramadan.")}],
+      ["minbar", 9, 0, {say: t("The minbar, the stepped pulpit for the Friday sermon.")}], ["shelf", 12, 0, {v: 4, verb: t("Look at the shelf"), say: t("Copies of the Qur'an on wooden stands, and a stack of prayer caps for whoever forgot theirs.")}],
       ["fan", 3, 0], ["fan", 11, 4], ["plant", 13, 5, {v: 1}], ["plant", 0, 5, {v: 1}]],
-      extras: [P_("walker_a", 3, 4, "A fisherman", ["Resting before the night catch. Shh, the fish might hear."], "day"),
-        P_("walker_c", 2, 3, "A neighbour", ["Jumat mubarak!"], "friday"), P_("walker_a", 5, 3, "A neighbour", ["Good to see you here."], "friday"), P_("walker_d", 11, 3, "A neighbour", ["The sermon was about patience. My wife says I should listen twice."], "friday")]},
-    clinic: {title: "Puskesmas Molaö, the clinic", w: 12, h: 6, wall: "white", floor: "terrazzo", items: [
-      ["window", 1, -1, {v: 1}], ["poster", 4, -1, {v: 2, say: "WASH YOUR HANDS. Drink clean water. Sleep under a net."}], ["clock", 6, -1], ["sign3", 9, -1, {v: "PUSKESMAS"}],
-      ["clinicbed", 0, 0], ["clinicbed", 2, 0], ["cabinet", 4, 0, {say: "Bandages, ORS sachets, antimalarials. Everything labelled, everything in date."}], ["tdesk", 7, 1], ["chair", 7, 2], ["scale", 10, 0, {verb: "Weigh yourself", run: () => toast("The nurse writes it down. 'Eat more vegetables.' I grow vegetables!")}],
+      extras: [P_("walker_a", 3, 4, t("A fisherman"), [t("Resting before the night catch. Shh, the fish might hear.")], "day"),
+        P_("walker_c", 2, 3, t("A neighbour"), [t("Jumat mubarak!")], "friday"), P_("walker_a", 5, 3, t("A neighbour"), [t("Good to see you here.")], "friday"), P_("walker_d", 11, 3, t("A neighbour"), [t("The sermon was about patience. My wife says I should listen twice.")], "friday")]},
+    clinic: {title: t("Puskesmas Molaö, the clinic"), w: 12, h: 6, wall: "white", floor: "terrazzo", items: [
+      ["window", 1, -1, {v: 1}], ["poster", 4, -1, {v: 2, say: t("WASH YOUR HANDS. Drink clean water. Sleep under a net.")}], ["clock", 6, -1], ["sign3", 9, -1, {v: "PUSKESMAS"}],
+      ["clinicbed", 0, 0], ["clinicbed", 2, 0], ["cabinet", 4, 0, {say: t("Bandages, ORS sachets, antimalarials. Everything labelled, everything in date.")}], ["tdesk", 7, 1], ["chair", 7, 2], ["scale", 10, 0, {verb: t("Weigh yourself"), run: () => toast(t("The nurse writes it down. 'Eat more vegetables.' I grow vegetables!"))}],
       ["bench", 8, 4], ["bench", 0, 4], ["plant", 11, 5]],
-      extras: [P_("walker_a", 11, 4, "Someone waiting", ["Just a check-up. The nurse has a scale that doesn't lie."], "day")]},
+      extras: [P_("walker_a", 11, 4, t("Someone waiting"), [t("Just a check-up. The nurse has a scale that doesn't lie.")], "day")]},
   };
   // the everyday things that make a room lived in: water, gas, shoes, the broom in the corner, the kids' things
   const MORE = {
@@ -465,7 +465,7 @@
 
   // the other houses in the village: one of three layouts, chosen by the house, with the family that lives there
   const GENERIC = ["lotu1", "lotu2", "lotu3", "lotu4", "lotu5", "lahewa1", "lahewa2", "lahewa3", "lahewa4", "lahewa5", "tuhe1", "tuhe2", "tuhe3", "tuhe4"];
-  const FAMILY = ["the Gulö family", "the Harefa family", "the Laia family", "the Zalukhu family", "the Telaumbanua family", "the Hia family", "the Bu'ulölö family"];
+  const FAMILY = ["Gulö", "Harefa", "Laia", "Zalukhu", "Telaumbanua", "Hia", "Bu'ulölö"];                // family names: they stay as they are
   function generic(k) {
     const n = GENERIC.indexOf(k), lay = n % 3, fam = FAMILY[n % FAMILY.length], walls = ["plaster", "blue", "flowers", "wood", "bamboo"], floors = ["tiles", "planks", "concrete", "bamboo"];
     const items = [
@@ -480,10 +480,11 @@
        ["caping", 0, -1], ["calendar", 5, -1], ["birdcage", 6, 0], ["galon", 7, 0], ["shoerack", 6, 5], ["toys", 5, 3], ["bag", 9, 3, {v: n}]],
     ][lay];
     const [ax, ay] = [[6, 4], [6, 4], [7, 4]][lay], [bx, by] = [[4, 2], [3, 4], [4, 2]][lay];
-    const ex = [P_(["walker_a", "walker_b", "walker_c", "walker_d"][n % 4], ax, ay, `Someone from ${fam}`,
-                   ["Come in, come in! Coffee? It's already made.", "So you're the one with the talking greenhouse!", "Sit down, you've walked a long way. Everyone walks a long way here."], "home"),
-                P_(["walker_d", "walker_c", "walker_a", "walker_b"][n % 4], bx, by, `Someone from ${fam}`, ["My son wants to study engineering now. Because of you.", "Take a mango for the road."], "night")];
-    return {title: `The house of ${fam}`, cfan: lay === 2, w: 10, h: 6, wall: walls[n % walls.length], floor: floors[n % floors.length], items, extras: ex};
+    const who = t("Someone from the {family} family", {family: fam});
+    const ex = [P_(["walker_a", "walker_b", "walker_c", "walker_d"][n % 4], ax, ay, who,
+                   [t("Come in, come in! Coffee? It's already made."), t("So you're the one with the talking greenhouse!"), t("Sit down, you've walked a long way. Everyone walks a long way here.")], "home"),
+                P_(["walker_d", "walker_c", "walker_a", "walker_b"][n % 4], bx, by, who, [t("My son wants to study engineering now. Because of you."), t("Take a mango for the road.")], "night")];
+    return {title: t("The house of the {family} family", {family: fam}), cfan: lay === 2, w: 10, h: 6, wall: walls[n % walls.length], floor: floors[n % floors.length], items, extras: ex};
   }
   const HOME_OF = {mawar: "lotu2", ernita: "lotu4"};                                  // Mawar keeps her stall at the market but lives in the yellow house
 
@@ -491,7 +492,7 @@
   let cur = null, curKey = "", stat = null, statKey = "";
   function homeRoom() {
     const h = S.farm.home, [w, hh] = h.size;
-    return {title: "Your farmhouse", mine: true, w, h: hh, wall: h.wall, floor: h.floor, items: h.items.map(([k, x, y], i) => [k, x, y, {i}])};
+    return {title: t("Your farmhouse"), mine: true, w, h: hh, wall: h.wall, floor: h.floor, items: h.items.map(([k, x, y], i) => [k, x, y, {i}])};
   }
   function room() {
     const k = rid(), key = k === "home" ? "home" + JSON.stringify(S.farm.home) : k;
@@ -769,21 +770,36 @@
     return out;
   }
   const SAY = {
-    bed: "Neatly made, with a batik blanket. Not mine to nap on.", bed2: "A big bed, a mosquito net tied up above it.", netbed: "A bed under a white mosquito net, tucked in all round. Nobody sleeps without one here.", mat: "A tikar, a woven sleeping mat. Rolled out at night, rolled up by day.",
-    chest: "A carved chest. Family things, not mine to open.", cupboard: "Plates, glasses for guests, and the good tablecloth.", shelf: "Books, papers and a photo album.",
-    jar: "A clay water jar. The water inside stays cool all day.", plant: "Somebody waters this every morning. It shows.", palm: "A potted palm. Inside, out of the wind, it looks almost smug.",
-    sacks: "Rice sacks, 25 kilos each.", crates: "Crates of produce, waiting for the market.", tires: "A stack of tyres.", drum: "A drum of oil. Do not stand downwind.",
-    icebox: "A cool box, full of ice.", hay: "Sweet-smelling hay.", milkcan: "A milk can, still cold.", trough: "Clean water in the trough.", basket: "A woven basket.",
-    clinicbed: "A clean bed with fresh sheets.", pew: "A long wooden pew, worn smooth.", organ: "An old organ.", pulpit: "The pulpit, with the Bible open.", tdesk: "Papers to mark, and a mangosteen for later.",
-    sdesk: "Somebody carved 'ROZI' into this desk.", picture_sea: "Talewu bay at sunset, painted by somebody who loves it.", picture_farm: "A painting of a farm. Not as good as mine.",
-    fish: "A mounted fish. It looks surprised.", poster: "A poster: a ladder diagram, rung by rung. Somebody has been studying.", carving: "Carved timber: lozenges and zigzags, the old island patterns.",
-    net: "A fishing net with orange floats.", nyiru: "A nyiru, a woven winnowing tray.", sign: "A painted sign.", sign3: "A painted sign.", flag: "Merah putih, red and white.", stained: "Coloured glass: the light comes through like a fruit stall.",
-    mapposter: "A map of Hulayo.", toolwall: "Tools on a pegboard.", kite: "A kite on the wall.", window: "The view outside.", hosereel: "A hose, coiled neatly. Unlike mine.",
-    frames: "Honeycomb frames.", honey: "Jars of honey.", scale: "A weighing scale.", thresher: "A pedal rice thresher.", lesung: "A rice mortar and pestle.", rods: "Fishing rods.",
-    motorbike: "A motorbike.", counter: "The shop counter.", goods: "Shelves of goods.", rack: "A rail of clothes.", stall: "A market stall.", workbench: "A workbench.",
-    cabinet: "A cabinet.", feed: "Sacks of feed.", gong: "A bronze gong.", desk: "A desk.", table: "A table.", table_long: "A long table.", globe: "A globe.", sirih: "A betel tray.", altar: "The altar.",
+    bed: t("Neatly made, with a batik blanket. Not mine to nap on."), bed2: t("A big bed, a mosquito net tied up above it."), netbed: t("A bed under a white mosquito net, tucked in all round. Nobody sleeps without one here."), mat: t("A tikar, a woven sleeping mat. Rolled out at night, rolled up by day."),
+    chest: t("A carved chest. Family things, not mine to open."), cupboard: t("Plates, glasses for guests, and the good tablecloth."), shelf: t("Books, papers and a photo album."),
+    jar: t("A clay water jar. The water inside stays cool all day."), plant: t("Somebody waters this every morning. It shows."), palm: t("A potted palm. Inside, out of the wind, it looks almost smug."),
+    sacks: t("Rice sacks, 25 kilos each."), crates: t("Crates of produce, waiting for the market."), tires: t("A stack of tyres."), drum: t("A drum of oil. Do not stand downwind."),
+    icebox: t("A cool box, full of ice."), hay: t("Sweet-smelling hay."), milkcan: t("A milk can, still cold."), trough: t("Clean water in the trough."), basket: t("A woven basket."),
+    clinicbed: t("A clean bed with fresh sheets."), pew: t("A long wooden pew, worn smooth."), organ: t("An old organ."), pulpit: t("The pulpit, with the Bible open."), tdesk: t("Papers to mark, and a mangosteen for later."),
+    sdesk: t("Somebody carved 'ROZI' into this desk."), picture_sea: t("Talewu bay at sunset, painted by somebody who loves it."), picture_farm: t("A painting of a farm. Not as good as mine."),
+    fish: t("A mounted fish. It looks surprised."), poster: t("A poster: a ladder diagram, rung by rung. Somebody has been studying."), carving: t("Carved timber: lozenges and zigzags, the old island patterns."),
+    net: t("A fishing net with orange floats."), nyiru: t("A nyiru, a woven winnowing tray."), sign: t("A painted sign."), sign3: t("A painted sign."), flag: t("Merah putih, red and white."), stained: t("Coloured glass: the light comes through like a fruit stall."),
+    mapposter: t("A map of Hulayo."), toolwall: t("Tools on a pegboard."), kite: t("A kite on the wall."), window: t("The view outside."), hosereel: t("A hose, coiled neatly. Unlike mine."),
+    frames: t("Honeycomb frames."), honey: t("Jars of honey."), scale: t("A weighing scale."), thresher: t("A pedal rice thresher."), lesung: t("A rice mortar and pestle."), rods: t("Fishing rods."),
+    motorbike: t("A motorbike."), counter: t("The shop counter."), goods: t("Shelves of goods."), rack: t("A rail of clothes."), stall: t("A market stall."), workbench: t("A workbench."),
+    cabinet: t("A cabinet."), feed: t("Sacks of feed."), gong: t("A bronze gong."), desk: t("A desk."), table: t("A table."), table_long: t("A long table."), globe: t("A globe."), sirih: t("A betel tray."), altar: t("The altar."),
   };
-  const SEATS = {chair: "Sit down", stool: "Sit down", bench: "Sit on the bench", sofa: "Sit on the sofa", pew: "Sit in the pew", sdesk: "Sit at the desk", armchair: "Sit in the armchair"};
+  const SEATS = {chair: t("Sit down"), stool: t("Sit down"), bench: t("Sit on the bench"), sofa: t("Sit on the sofa"), pew: t("Sit in the pew"), sdesk: t("Sit at the desk"), armchair: t("Sit in the armchair")};
+  // "Look at the ..." for the pieces without their own verb: one whole sentence each (the English is the old k.replace("_", " "))
+  const LOOK = {
+    desk: t("Look at the desk"), chest: t("Look at the chest"), table: t("Look at the table"), table_long: t("Look at the table long"), shelf: t("Look at the shelf"),
+    cupboard: t("Look at the cupboard"), counter: t("Look at the counter"), goods: t("Look at the goods"), rack: t("Look at the rack"), stall: t("Look at the stall"), scale: t("Look at the scale"),
+    sacks: t("Look at the sacks"), crates: t("Look at the crates"), icebox: t("Look at the icebox"), workbench: t("Look at the workbench"), motorbike: t("Look at the motorbike"),
+    tires: t("Look at the tires"), drum: t("Look at the drum"), altar: t("Look at the altar"), pulpit: t("Look at the pulpit"), tdesk: t("Look at the tdesk"), globe: t("Look at the globe"),
+    clinicbed: t("Look at the clinicbed"), cabinet: t("Look at the cabinet"), milkcan: t("Look at the milkcan"), feed: t("Look at the feed"), thresher: t("Look at the thresher"),
+    lesung: t("Look at the lesung"), hosereel: t("Look at the hosereel"), honey: t("Look at the honey"), frames: t("Look at the frames"), fireplace: t("Look at the fireplace"),
+    kettle: t("Look at the kettle"), rods: t("Look at the rods"), basket: t("Look at the basket"), sirih: t("Look at the sirih"), bedug: t("Look at the bedug"), minbar: t("Look at the minbar"),
+    blackboard: t("Look at the blackboard"), cross: t("Look at the cross"), fish: t("Look at the fish"), gong: t("Look at the gong"), jadwal: t("Look at the jadwal"), kite: t("Look at the kite"),
+    mapposter: t("Look at the mapposter"), mihrab: t("Look at the mihrab"), net: t("Look at the net"), nyiru: t("Look at the nyiru"), picture_farm: t("Look at the picture farm"),
+    poster: t("Look at the poster"), toolwall: t("Look at the toolwall"), tv: t("Look at the tv"), window: t("Look at the window"),
+  };
+  const lookAt = k => LOOK[k] || `Look at the ${k.replace("_", " ")}`;      // every piece in K that can get here is listed above
+  const HI = {rozi: t("Say hi to {name}", {name: "Rozi"}), lina: t("Say hi to {name}", {name: "Lina"}), dodo_kid: t("Say hi to little Dodo")}, HI_KID = t("Say hi to the kid");
   function useOf(r, it) {
     const o = it.o, k = it.kind, say = s => () => guide(typeof s === "function" ? s() : Array.isArray(s) ? pick(s) : s, "thinking");
     if (o.run) return {verb: o.verb, run: o.run, pose: o.pose, ms: o.ms};
@@ -793,55 +809,55 @@
     if (SEATS[k]) return {verb: o.verb || SEATS[k], run: () => { const sx = Math.max(it.x * T + 8, Math.min(it.x * T + it.fw * T - 8, Math.round(Farmer.pos().x)));
       Farmer.act("crouch", 2400, "", [sx, WH + it.y * T + SEAT_Y[k]]); if (o.say) say(o.say)(); }};
     if (r.mine) {
-      if (k === "bed" || k === "bed2" || k === "netbed" || k === "mat") return late || night() ? {verb: "Sleep till morning", run: () => Farmer.sleep([it.x * T + it.fw * T + 6, WH + it.y * T + 20])}
-                                                                           : {verb: "Have a quick nap", run: () => { Farmer.act("crouch", 1800); guide("Five minutes. Okay, ten. The greenhouse can run itself: that's the whole point of the PLC.", "thinking"); }};
-      if (k === "desk") return {verb: "Open the farm book", run: () => openPop("farm")};
-      if (k === "chest") return {verb: "Decorate the house", run: () => openPop("home")};
-      if (k === "mirror") return {verb: "Change my outfit", run: () => { mtab = "style"; openPop("market"); }};
+      if (k === "bed" || k === "bed2" || k === "netbed" || k === "mat") return late || night() ? {verb: t("Sleep till morning"), run: () => Farmer.sleep([it.x * T + it.fw * T + 6, WH + it.y * T + 20])}
+                                                                           : {verb: t("Have a quick nap"), run: () => { Farmer.act("crouch", 1800); guide(t("Five minutes. Okay, ten. The greenhouse can run itself: that's the whole point of the PLC."), "thinking"); }};
+      if (k === "desk") return {verb: t("Open the farm book"), run: () => openPop("farm")};
+      if (k === "chest") return {verb: t("Decorate the house"), run: () => openPop("home")};
+      if (k === "mirror") return {verb: t("Change my outfit"), run: () => { mtab = "style"; openPop("market"); }};
     }
-    if (o.say) return {verb: o.verb || `Look at the ${k.replace("_", " ")}`, run: say(o.say)};
+    if (o.say) return {verb: o.verb || lookAt(k), run: say(o.say)};
     switch (k) {
-      case "stove": return r.mine ? {verb: "Cook a meal", pose: "use", ms: 1400, run: () => { ON[onKey(r, it)] = true; hiss({dur: 1.1, vol: 0.06, filter: ["highpass", 2800]});
-        setTimeout(() => { toast(pick(["Rice, kangkung with garlic and a fried egg. Perfect.", "Fish curry with daun ubi. Like Ina Yasokhi's, almost.", "Mie goreng with chillies from my own beds."])); Farmer.heart(); ON[onKey(r, it)] = false; }, 1500); }}
-                                  : {verb: "Smell the cooking", run: say("Something with garlic and lemongrass. My stomach growls.")};
-      case "jar": return {verb: "Drink some water", pose: "use", ms: 800, run: () => { hiss({dur: 0.3, vol: 0.05, filter: ["bandpass", 1800]}); toast("Cool water from the jar. Ahh."); }};
-      case "fridge": return {verb: "Have a cold drink", run: () => toast(r.mine ? "Cold tea from the fridge. The best invention after the PLC." : "A cold drink, offered before I can say no.")};
-      case "plant": case "palm": return {verb: "Water the plant", tool: "can", pose: "use", ms: 700, pour: true, run: () => toast("Watered. It perks up already.")};
-      case "lamp": return {verb: isOn(r, it) ? "Switch off the lamp" : "Switch on the lamp", run: toggle("Click: warm light.", "Click: off.")};
-      case "fan": return {verb: isOn(r, it) ? "Switch off the fan" : "Switch on the fan", run: toggle("Whirr: a breeze at last.", "The fan winds down.")};
-      case "tv": return {verb: isOn(r, it) ? "Switch off the TV" : "Watch some TV", run: toggle("Football. Somebody is about to score. Or not.", "Off. Back to work.")};
-      case "radio": return {verb: isOn(r, it) ? "Switch off the radio" : "Switch on the radio", run: () => { toggle("Radio Hulayo: dangdut, then the fish prices.", "Off.")(); if (isOn(r, it)) [523, 659, 784, 659].forEach((f, i) => tone({f, type: "triangle", dur: 0.18, vol: 0.04, at: i * 0.2})); }};
-      case "guitar": return {verb: "Play a song", pose: "use", ms: 1600, run: () => { [262, 330, 392, 523, 392, 330].forEach((f, i) => tone({f, type: "triangle", dur: 0.35, vol: 0.05, at: i * 0.22})); floaters.push({text: "♪", x: Farmer.pos().x - 4, y: Farmer.pos().y - 30, t0: now()}); }};
-      case "organ": return {verb: "Play a chord", pose: "use", ms: 1200, run: () => { for (const f of [262, 330, 392]) tone({f, type: "square", dur: 1.4, vol: 0.025, filter: ["lowpass", 1200]}); toast("A soft chord fills the church."); }};
-      case "gong": return {verb: "Strike the gong", pose: "use", ms: 600, run: () => { it.ring = now(); tone({f: 110, f2: 104, type: "sine", dur: 2.6, vol: 0.22}); tone({f: 220, f2: 214, type: "sine", dur: 1.6, vol: 0.06}); }};
-      case "cat": return {verb: "Pet the cat", pose: "crouch", ms: 900, run: () => { tone({f: 38, type: "sawtooth", dur: 0.9, vol: 0.05, trem: 24, filter: ["lowpass", 300]}); Farmer.heart(); toast("Purrrr."); }};
-      case "aquarium": return {verb: "Feed the fish", pose: "use", ms: 700, run: () => toast("A pinch of flakes: the fish race up like it's market day.")};
-      case "cowstall": return {verb: "Pet the cow", pose: "use", ms: 800, run: () => { CALLS.cow(0); Farmer.heart(); toast("She leans into the scratch and moos."); }};
-      case "hay": return {verb: "Fork some hay", pose: "use", ms: 800, run: () => { hiss({dur: 0.3, vol: 0.05, filter: ["bandpass", 1400]}); toast("Hay into the manger. The cows approve."); }};
-      case "trough": return {verb: "Top up the trough", pose: "use", ms: 800, pour: true, tool: "can", run: () => toast("Fresh water for the cows.")};
-      case "clock": return {verb: "Check the time", run: () => toast(`It's ${String(Math.floor(S.clock_min / 60)).padStart(2, "0")}:${String(S.clock_min % 60).padStart(2, "0")}.`)};
-      case "calendar": return {verb: "Look at the calendar", run: () => toast(`Day ${S.farm.calendar.season_day} of the ${SEASON_SHORT[S.farm.calendar.season].toLowerCase()} season, year ${S.farm.calendar.year}.`)};
-      case "window": return {verb: "Look out of the window", run: say(r.mine ? ["The greenhouses, GH-1's vents open, the tank half full. All quiet.", "The yard, the road and, far off, the village roofs."] : ["Palms, the road, and a goat looking back at me.", "The village going about its day."])};
-      case "croprow": { const st = stageOf(it), nm = (META.crops[it.o.v] || {}).name || it.o.v; return {verb: `Look at the ${nm.toLowerCase()}`, run: say(["Seedlings, just in. He waters them by hand, by feel.", "Young plants, finding their feet.", "Growing well. He talks to them. In two languages.", "In flower. He's counting the flowers. Out loud.", "Fruit setting! He'll be insufferable.", "Ready to pick. He offers me one; it's very good."][st])}; }
-      case "shelfwall": return {verb: "Look at the shelf", run: say(it.o.v === 1 ? "Honey jars, catching the light like amber." : "Jars of spices, a little plant, a few books.")};
-      case "bed": case "bed2": case "netbed": case "mat": return {verb: "Look at the bed", run: say(SAY[k])};
-      case "galon": return {verb: "Pour a glass of water", pose: "use", ms: 700, run: () => { it.glug = now(); for (let k = 0; k < 3; k++) tone({f: 180 + k * 40, f2: 120, type: "sine", dur: 0.08, vol: 0.06, at: k * 0.12}); toast("Glug, glug. Cold water from the galon."); }};
-      case "lpg": return {verb: "Check the gas tank", run: say("The green 3 kg \"melon\" tank. Every kitchen on the island has one, and nobody ever knows how full it is.")};
-      case "dapur": return r.mine ? useOf(r, {...it, kind: "stove"}) : {verb: "Look at the kitchen", run: say(["Rice in the cooker, plates drying in the rack, chillies on the board: dinner's on its way.", "A clean kitchen. Somebody here is very organised."])};
-      case "shoerack": return {verb: "Look at the shoe rack", run: say(["Sandals for every day, shoes for church and one pair of football boots.", "Shoes off at the door; everyone does it."])};
-      case "vitrine": return {verb: "Look in the glass cabinet", run: say(["The good plates, only for weddings. A trophy for a football match in 1998. A photo of a grandchild in a graduation cap.", "Wedding plates, tea cups never used, and a model ship."])};
-      case "toys": return {verb: r.mine ? "Tidy the toys" : "Look at the toys", pose: r.mine ? "crouch" : null, ms: 600, run: say(r.mine ? "Tidied. Where do they all come from?" : "A toy truck with three wheels, a ball and some blocks. Well loved.")};
-      case "bucket": return {verb: "Look at the bucket", run: say("A bucket and a gayung, the dipper for the mandi: the bathroom's scoop-and-pour shower.")};
-      case "broom": return {verb: "Sweep the floor", pose: "use", ms: 1200, run: () => { hiss({dur: 0.9, vol: 0.04, filter: ["bandpass", 3000]}); toast(r.mine ? "Swept. It'll last till lunch." : "A quick sweep, to say thank you for having me."); }};
-      case "bag": return {verb: "Look at the school bag", run: say("A school bag: exercise books, a pencil case, and half a banana. Homework is due tomorrow.")};
-      case "birdcage": return {verb: "Whistle to the bird", run: () => { it.sing = now(); [2400, 2900, 2600, 3200, 2800].forEach((f, i) => tone({f, f2: f * 1.1, type: "sine", dur: 0.07, vol: 0.03, at: i * 0.11})); toast("It whistles back. Show-off."); }};
-      case "sewing": return {verb: r.mine ? "Sew a patch" : "Look at the sewing machine", pose: r.mine ? "use" : null, ms: 1400, run: () => { if (r.mine) for (let k = 0; k < 14; k++) tone({f: 900, type: "square", dur: 0.02, vol: 0.02, at: k * 0.07, filter: ["lowpass", 1500]}); toast(r.mine ? "A neat patch on my work trousers." : "An old treadle machine, still the best one in the village."); }};
-      case "laundry": return {verb: "Feel the washing", run: say("Still damp. In the wet season it's always still damp.")};
-      case "photos": return {verb: "Look at the photos", run: say(["A wedding, a graduation, and the whole family squeezed onto one motorbike.", "Grandparents in their best clothes, and a baby who is now the size of a door."])};
-      case "caping": return {verb: "Look at the hat", run: say("A caping, a woven farm hat, wide enough to keep off sun and rain both.")};
-      case "bunting": return {verb: "Look at the bunting", run: say("Red and white flags, left up since Independence Day in August. Or the one before.")};
+      case "stove": return r.mine ? {verb: t("Cook a meal"), pose: "use", ms: 1400, run: () => { ON[onKey(r, it)] = true; hiss({dur: 1.1, vol: 0.06, filter: ["highpass", 2800]});
+        setTimeout(() => { toast(pick([t("Rice, kangkung with garlic and a fried egg. Perfect."), t("Fish curry with daun ubi. Like Ina Yasokhi's, almost."), t("Mie goreng with chillies from my own beds.")])); Farmer.heart(); ON[onKey(r, it)] = false; }, 1500); }}
+                                  : {verb: t("Smell the cooking"), run: say(t("Something with garlic and lemongrass. My stomach growls."))};
+      case "jar": return {verb: t("Drink some water"), pose: "use", ms: 800, run: () => { hiss({dur: 0.3, vol: 0.05, filter: ["bandpass", 1800]}); toast(t("Cool water from the jar. Ahh.")); }};
+      case "fridge": return {verb: t("Have a cold drink"), run: () => toast(r.mine ? t("Cold tea from the fridge. The best invention after the PLC.") : t("A cold drink, offered before I can say no."))};
+      case "plant": case "palm": return {verb: t("Water the plant"), tool: "can", pose: "use", ms: 700, pour: true, run: () => toast(t("Watered. It perks up already."))};
+      case "lamp": return {verb: isOn(r, it) ? t("Switch off the lamp") : t("Switch on the lamp"), run: toggle(t("Click: warm light."), t("Click: off."))};
+      case "fan": return {verb: isOn(r, it) ? t("Switch off the fan") : t("Switch on the fan"), run: toggle(t("Whirr: a breeze at last."), t("The fan winds down."))};
+      case "tv": return {verb: isOn(r, it) ? t("Switch off the TV") : t("Watch some TV"), run: toggle(t("Football. Somebody is about to score. Or not."), t("Off. Back to work."))};
+      case "radio": return {verb: isOn(r, it) ? t("Switch off the radio") : t("Switch on the radio"), run: () => { toggle(t("Radio Hulayo: dangdut, then the fish prices."), t("Off."))(); if (isOn(r, it)) [523, 659, 784, 659].forEach((f, i) => tone({f, type: "triangle", dur: 0.18, vol: 0.04, at: i * 0.2})); }};
+      case "guitar": return {verb: t("Play a song"), pose: "use", ms: 1600, run: () => { [262, 330, 392, 523, 392, 330].forEach((f, i) => tone({f, type: "triangle", dur: 0.35, vol: 0.05, at: i * 0.22})); floaters.push({text: "♪", x: Farmer.pos().x - 4, y: Farmer.pos().y - 30, t0: now()}); }};
+      case "organ": return {verb: t("Play a chord"), pose: "use", ms: 1200, run: () => { for (const f of [262, 330, 392]) tone({f, type: "square", dur: 1.4, vol: 0.025, filter: ["lowpass", 1200]}); toast(t("A soft chord fills the church.")); }};
+      case "gong": return {verb: t("Strike the gong"), pose: "use", ms: 600, run: () => { it.ring = now(); tone({f: 110, f2: 104, type: "sine", dur: 2.6, vol: 0.22}); tone({f: 220, f2: 214, type: "sine", dur: 1.6, vol: 0.06}); }};
+      case "cat": return {verb: t("Pet the cat"), pose: "crouch", ms: 900, run: () => { tone({f: 38, type: "sawtooth", dur: 0.9, vol: 0.05, trem: 24, filter: ["lowpass", 300]}); Farmer.heart(); toast(t("Purrrr.")); }};
+      case "aquarium": return {verb: t("Feed the fish"), pose: "use", ms: 700, run: () => toast(t("A pinch of flakes: the fish race up like it's market day."))};
+      case "cowstall": return {verb: t("Pet the cow"), pose: "use", ms: 800, run: () => { CALLS.cow(0); Farmer.heart(); toast(t("She leans into the scratch and moos.")); }};
+      case "hay": return {verb: t("Fork some hay"), pose: "use", ms: 800, run: () => { hiss({dur: 0.3, vol: 0.05, filter: ["bandpass", 1400]}); toast(t("Hay into the manger. The cows approve.")); }};
+      case "trough": return {verb: t("Top up the trough"), pose: "use", ms: 800, pour: true, tool: "can", run: () => toast(t("Fresh water for the cows."))};
+      case "clock": return {verb: t("Check the time"), run: () => toast(t("It's {time}.", {time: `${String(Math.floor(S.clock_min / 60)).padStart(2, "0")}:${String(S.clock_min % 60).padStart(2, "0")}`}))};
+      case "calendar": return {verb: t("Look at the calendar"), run: () => toast(t("Day {day} of the {season} season, year {year}.", {day: I18N.num(S.farm.calendar.season_day), season: SEASON_SHORT[S.farm.calendar.season].toLowerCase(), year: I18N.num(S.farm.calendar.year)}))};
+      case "window": return {verb: t("Look out of the window"), run: say(r.mine ? [t("The greenhouses, GH-1's vents open, the tank half full. All quiet."), t("The yard, the road and, far off, the village roofs.")] : [t("Palms, the road, and a goat looking back at me."), t("The village going about its day.")])};
+      case "croprow": { const st = stageOf(it), nm = (META.crops[it.o.v] || {}).name || it.o.v; return {verb: t("Look at the {crop}", {crop: nm.toLowerCase()}), run: say([t("Seedlings, just in. He waters them by hand, by feel."), t("Young plants, finding their feet."), t("Growing well. He talks to them. In two languages."), t("In flower. He's counting the flowers. Out loud."), t("Fruit setting! He'll be insufferable."), t("Ready to pick. He offers me one; it's very good.")][st])}; }
+      case "shelfwall": return {verb: t("Look at the shelf"), run: say(it.o.v === 1 ? t("Honey jars, catching the light like amber.") : t("Jars of spices, a little plant, a few books."))};
+      case "bed": case "bed2": case "netbed": case "mat": return {verb: t("Look at the bed"), run: say(SAY[k])};
+      case "galon": return {verb: t("Pour a glass of water"), pose: "use", ms: 700, run: () => { it.glug = now(); for (let k = 0; k < 3; k++) tone({f: 180 + k * 40, f2: 120, type: "sine", dur: 0.08, vol: 0.06, at: k * 0.12}); toast(t("Glug, glug. Cold water from the galon.")); }};
+      case "lpg": return {verb: t("Check the gas tank"), run: say(t("The green 3 kg \"melon\" tank. Every kitchen on the island has one, and nobody ever knows how full it is."))};
+      case "dapur": return r.mine ? useOf(r, {...it, kind: "stove"}) : {verb: t("Look at the kitchen"), run: say([t("Rice in the cooker, plates drying in the rack, chillies on the board: dinner's on its way."), t("A clean kitchen. Somebody here is very organised.")])};
+      case "shoerack": return {verb: t("Look at the shoe rack"), run: say([t("Sandals for every day, shoes for church and one pair of football boots."), t("Shoes off at the door; everyone does it.")])};
+      case "vitrine": return {verb: t("Look in the glass cabinet"), run: say([t("The good plates, only for weddings. A trophy for a football match in 1998. A photo of a grandchild in a graduation cap."), t("Wedding plates, tea cups never used, and a model ship.")])};
+      case "toys": return {verb: r.mine ? t("Tidy the toys") : t("Look at the toys"), pose: r.mine ? "crouch" : null, ms: 600, run: say(r.mine ? t("Tidied. Where do they all come from?") : t("A toy truck with three wheels, a ball and some blocks. Well loved."))};
+      case "bucket": return {verb: t("Look at the bucket"), run: say(t("A bucket and a gayung, the dipper for the mandi: the bathroom's scoop-and-pour shower."))};
+      case "broom": return {verb: t("Sweep the floor"), pose: "use", ms: 1200, run: () => { hiss({dur: 0.9, vol: 0.04, filter: ["bandpass", 3000]}); toast(r.mine ? t("Swept. It'll last till lunch.") : t("A quick sweep, to say thank you for having me.")); }};
+      case "bag": return {verb: t("Look at the school bag"), run: say(t("A school bag: exercise books, a pencil case, and half a banana. Homework is due tomorrow."))};
+      case "birdcage": return {verb: t("Whistle to the bird"), run: () => { it.sing = now(); [2400, 2900, 2600, 3200, 2800].forEach((f, i) => tone({f, f2: f * 1.1, type: "sine", dur: 0.07, vol: 0.03, at: i * 0.11})); toast(t("It whistles back. Show-off.")); }};
+      case "sewing": return {verb: r.mine ? t("Sew a patch") : t("Look at the sewing machine"), pose: r.mine ? "use" : null, ms: 1400, run: () => { if (r.mine) for (let k = 0; k < 14; k++) tone({f: 900, type: "square", dur: 0.02, vol: 0.02, at: k * 0.07, filter: ["lowpass", 1500]}); toast(r.mine ? t("A neat patch on my work trousers.") : t("An old treadle machine, still the best one in the village.")); }};
+      case "laundry": return {verb: t("Feel the washing"), run: say(t("Still damp. In the wet season it's always still damp."))};
+      case "photos": return {verb: t("Look at the photos"), run: say([t("A wedding, a graduation, and the whole family squeezed onto one motorbike."), t("Grandparents in their best clothes, and a baby who is now the size of a door.")])};
+      case "caping": return {verb: t("Look at the hat"), run: say(t("A caping, a woven farm hat, wide enough to keep off sun and rain both."))};
+      case "bunting": return {verb: t("Look at the bunting"), run: say(t("Red and white flags, left up since Independence Day in August. Or the one before."))};
     }
-    return {verb: o.verb || (it.layer === "wall" ? "Look at it" : `Look at the ${k.replace("_", " ")}`), run: say(SAY[k] || "Nothing special. Nice, though.")};
+    return {verb: o.verb || (it.layer === "wall" ? t("Look at it") : lookAt(k)), run: say(SAY[k] || t("Nothing special. Nice, though."))};
   }
   function things() {
     const r = room();
@@ -850,11 +866,11 @@
     for (const it of r.list) { if (it.layer === "rug" && it.kind !== "mat") continue; const u = useOf(r, it); out.push({key: `in:${it.idx}`, r: footRect(it), ...u}); }
     for (const q of seen) {
       const s = q.s, k = q.kid ? 0.75 : 1, rect = [s.x - 7 * k, s.y - (q.kid ? 22 : 28), 14 * k, q.kid ? 22 : 28];
-      if (q.id) out.push({key: `p:${q.key}`, r: rect, verb: q.kid ? `Say hi to ${({rozi: "Rozi", lina: "Lina", dodo_kid: "little Dodo"})[q.o] || "the kid"}` : q.o === "ina_yasokhi" ? "Talk to Ina Yasokhi" : q.o === "ita" ? "Talk to Ita" : `Talk to ${npcName(q.id)}`,
+      if (q.id) out.push({key: `p:${q.key}`, r: rect, verb: q.kid ? (HI[q.o] || HI_KID) : t("Talk to {name}", {name: q.o === "ina_yasokhi" ? "Ina Yasokhi" : q.o === "ita" ? "Ita" : npcName(q.id)}),
         run: () => Farmer.talk(q.id, q.o)});
-      else out.push({key: `p:${q.key}`, r: rect, verb: `Talk to ${q.extra.name}`, run: () => guide(`${q.extra.name}: "${pick(q.extra.lines)}"`, "happy")});
+      else out.push({key: `p:${q.key}`, r: rect, verb: t("Talk to {name}", {name: q.extra.name}), run: () => guide(t('{name}: "{line}"', {name: q.extra.name, line: pick(q.extra.lines)}), "happy")});
     }
-    out.push({key: "door", r: [r.W / 2 - T, r.H - 4, 2 * T, 4], verb: "Go outside", run: leave});
+    out.push({key: "door", r: [r.W / 2 - T, r.H - 4, 2 * T, 4], verb: t("Go outside"), run: leave});
     return out;
   }
   const close = q => Math.hypot(Farmer.pos().x - q.s.x, Farmer.pos().y - q.s.y) < 60;
@@ -879,7 +895,7 @@
   function knock(k) {                                // the other houses: in daytime they ask you in
     const h = hour();
     if (h >= 7 && h < 21) { sfx2knock(); setTimeout(() => enter(k), 350); }
-    else { sfx2knock(); guide(pick(["Nobody answers. The lights are off: it's late.", "A sleepy voice: \"Tomorrow!\""]), "thinking"); }
+    else { sfx2knock(); guide(pick([t("Nobody answers. The lights are off: it's late."), t("A sleepy voice: \"Tomorrow!\"")]), "thinking"); }
   }
   function sfx2knock() { for (let k = 0; k < 3; k++) tone({f: 160, f2: 120, type: "square", dur: 0.05, vol: 0.08, at: k * 0.14, filter: ["lowpass", 600]}); }
 
@@ -913,11 +929,11 @@
       const hit = [...r.list].reverse().filter(it => it.layer === "floor").find(it => fx >= it.x && fx < it.x + it.fw && fy >= it.y - it.up / T && fy < it.y + it.fh)
         || r.list.find(it => it.layer === "wall" && w.y < WH && fx >= it.x && fx < it.x + it.fw)
         || [...r.list].reverse().find(it => it.layer === "rug" && fx >= it.x && fx < it.x + it.fw && fy >= it.y && fy < it.y + it.fh);
-      if (!hit) { toast("Tap a piece to move it, or open the box to add one"); return; }
+      if (!hit) { toast(t("Tap a piece to move it, or open the box to add one")); return; }
       dec.pick = {kind: hit.kind, i: hit.o.i}; aim(w); stat = null; bar(); Farmer.state(); return;
     }
     aim(w);
-    if (!dec.ok) { toast("It doesn't fit there"); return; }
+    if (!dec.ok) { toast(t("It doesn't fit there")); return; }
     const [x, y] = dec.at;
     send(dec.pick.i == null ? {cmd: "home", action: "place", id: dec.pick.kind, x, y} : {cmd: "home", action: "move", i: dec.pick.i, x, y});
     tone({f: 520, f2: 320, type: "triangle", dur: 0.08, vol: 0.06});
@@ -932,15 +948,15 @@
   barEl.id = "decoBar"; barEl.hidden = true;
   document.body.appendChild(barEl);
   const btnEl = document.createElement("button");
-  btnEl.id = "decoBtn"; btnEl.className = "btn sm go"; btnEl.hidden = true; btnEl.innerHTML = "🛠 Decorate";
+  btnEl.id = "decoBtn"; btnEl.className = "btn sm go"; btnEl.hidden = true; btnEl.innerHTML = "🛠 " + esc(t("Decorate"));
   btnEl.onclick = () => openPop("home");
   document.body.appendChild(btnEl);
   function bar() {
     barEl.hidden = !dec.on; btnEl.hidden = rid() !== "home" || dec.on || !inside();
     if (!dec.on) return;
     const p = dec.pick, name = p ? ((furn(p.kind) || {}).title || p.kind) : "";
-    barEl.innerHTML = p ? `<span><b>${esc(name)}</b>: tap where it goes</span>${p.i != null ? `<button class="btn sm warn" data-deco="take">Put in the box</button>` : ""}<button class="btn sm" data-deco="drop">Cancel</button>`
-                        : `<span>Tap a piece to move it</span><button class="btn sm" data-deco="box">Open the box</button><button class="btn sm go" data-deco="done">Done</button>`;
+    barEl.innerHTML = p ? `<span>${t("<b>{item}</b>: tap where it goes", {item: esc(name)})}</span>${p.i != null ? `<button class="btn sm warn" data-deco="take">${esc(t("Put in the box"))}</button>` : ""}<button class="btn sm" data-deco="drop">${esc(t("Cancel"))}</button>`
+                        : `<span>${esc(t("Tap a piece to move it"))}</span><button class="btn sm" data-deco="box">${esc(t("Open the box"))}</button><button class="btn sm go" data-deco="done">${esc(t("Done"))}</button>`;
   }
   barEl.addEventListener("click", e => {
     const b = e.target.closest("[data-deco]");
@@ -958,26 +974,26 @@
   POPS.home = () => {
     const h = S.farm.home, coins = S.farm.coins, owned = id => h.box[id] || 0, placed = id => h.items.filter(it => it[0] === id).length;
     const pic = (k, v) => `<img src="${icon(k, v)}" alt="" style="width:44px;height:44px;object-fit:contain;image-rendering:pixelated">`;
-    const tabs = [["box", "In the box"], ["shop", "Buy furniture"], ["looks", "Walls & floor"]].map(([k, l]) => `<button class="btn sm ${htab === k ? "on" : ""}" data-home="tab" data-v="${k}">${l}</button>`).join("");
+    const tabs = [["box", t("In the box")], ["shop", t("Buy furniture")], ["looks", t("Walls & floor")]].map(([k, l]) => `<button class="btn sm ${htab === k ? "on" : ""}" data-home="tab" data-v="${k}">${esc(l)}</button>`).join("");
     let body = "";
     if (htab === "box") {
       const ids = Object.keys(h.box);
-      body = ids.length ? ids.map(id => { const f = furn(id); return card({pic: pic(id), title: f.title, tag: `×${h.box[id]}`, tagc: "n", acts: `<button class="btn sm go" data-home="place" data-v="${id}">Place it</button>`}); }).join("")
-                        : `<div class="note wide">The box is empty. Buy something, or tap Decorate and pick up a piece to put it away.</div>`;
+      body = ids.length ? ids.map(id => { const f = furn(id); return card({pic: pic(id), title: f.title, tag: `×${I18N.num(h.box[id])}`, tagc: "n", acts: `<button class="btn sm go" data-home="place" data-v="${id}">${esc(t("Place it"))}</button>`}); }).join("")
+                        : `<div class="note wide">${esc(t("The box is empty. Buy something, or tap Decorate and pick up a piece to put it away."))}</div>`;
     } else if (htab === "shop") {
-      body = ["floor", "rug", "wall"].map(layer => `<h3 class="wide">${{floor: "FURNITURE", rug: "RUGS AND MATS", wall: "ON THE WALL"}[layer]}</h3>` +
-        META.furniture.filter(f => f.layer === layer && f.cost > 0).map(f => card({pic: pic(f.id), title: f.title, price: f.cost, tag: placed(f.id) + owned(f.id) ? `You have ${placed(f.id) + owned(f.id)}` : "", tagc: "n",
-          acts: `<button class="btn sm" data-home="buy" data-v="${f.id}" ${coins < f.cost ? "disabled" : ""}>Buy</button>`})).join("")).join("");
+      body = ["floor", "rug", "wall"].map(layer => `<h3 class="wide">${esc({floor: t("FURNITURE"), rug: t("RUGS AND MATS"), wall: t("ON THE WALL")}[layer])}</h3>` +
+        META.furniture.filter(f => f.layer === layer && f.cost > 0).map(f => card({pic: pic(f.id), title: f.title, price: f.cost, tag: placed(f.id) + owned(f.id) ? t("You have {n}", {n: I18N.num(placed(f.id) + owned(f.id))}) : "", tagc: "n",
+          acts: `<button class="btn sm" data-home="buy" data-v="${f.id}" ${coins < f.cost ? "disabled" : ""}>${esc(t("Buy"))}</button>`})).join("")).join("");
     } else {
-      body = ["wall", "floor"].map(slot => `<h3 class="wide">${slot === "wall" ? "WALLS" : "FLOOR"}</h3>` + META.home_looks.filter(l => l.id.startsWith(slot)).map(l => {
+      body = ["wall", "floor"].map(slot => `<h3 class="wide">${esc(slot === "wall" ? t("WALLS") : t("FLOOR"))}</h3>` + META.home_looks.filter(l => l.id.startsWith(slot)).map(l => {
         const own = h.looks.includes(l.id), on = h[slot] === l.id.split(":")[1], sw = canvas2(40, 30);
         paintOn(sw, () => (slot === "wall" ? WALL : FLOOR)[l.id.split(":")[1]](40, 30));
-        return card({pic: `<img src="${sw.toDataURL()}" alt="" style="width:44px;height:33px;image-rendering:pixelated">`, title: l.title, price: own ? null : l.cost, tag: on ? "✔ In the house" : own ? "Owned" : "", tagc: on ? "" : "n", cls: on ? "owned" : "",
-          acts: `<button class="btn sm ${own && !on ? "go" : ""}" data-home="look" data-v="${l.id}" ${on || (!own && coins < l.cost) ? "disabled" : ""}>${own ? "Use" : "Buy"}</button>`});
+        return card({pic: `<img src="${sw.toDataURL()}" alt="" style="width:44px;height:33px;image-rendering:pixelated">`, title: l.title, price: own ? null : l.cost, tag: on ? "✔ " + t("In the house") : own ? t("Owned") : "", tagc: on ? "" : "n", cls: on ? "owned" : "",
+          acts: `<button class="btn sm ${own && !on ? "go" : ""}" data-home="look" data-v="${l.id}" ${on || (!own && coins < l.cost) ? "disabled" : ""}>${esc(own ? t("Use") : t("Buy"))}</button>`});
       }).join("")).join("");
     }
-    const lead = rid() === "home" ? `<div class="row"><button class="btn sm go" data-home="decor">🛠 Move things around</button></div>` : `<div class="note">Go inside your farmhouse to place things.</div>`;
-    return {title: "DECORATE YOUR HOUSE", html: `<div class="tabs">${tabs}</div>${lead}<div class="cards">${body}</div>`, vals: {}, key: JSON.stringify([htab, h, Math.floor(coins / 10), rid()])};
+    const lead = rid() === "home" ? `<div class="row"><button class="btn sm go" data-home="decor">🛠 ${esc(t("Move things around"))}</button></div>` : `<div class="note">${esc(t("Go inside your farmhouse to place things."))}</div>`;
+    return {title: t("DECORATE YOUR HOUSE"), html: `<div class="tabs">${tabs}</div>${lead}<div class="cards">${body}</div>`, vals: {}, key: JSON.stringify([htab, h, Math.floor(coins / 10), rid()])};
   };
   $("popBody").addEventListener("click", e => {
     const b = e.target.closest("[data-home]");
@@ -985,14 +1001,14 @@
     const a = b.dataset.home, v = b.dataset.v;
     if (a === "tab") { htab = v; renderPop(); }
     else if (a === "buy") { send({cmd: "home", action: "buy", id: v}); sfx.coin(); htab = "box"; setTimeout(renderPop, 250); }
-    else if (a === "place") { if (rid() !== "home") { toast("Go inside your farmhouse first"); return; } startDecor(v); toast("Tap the floor (or the wall) where it goes"); }
+    else if (a === "place") { if (rid() !== "home") { toast(t("Go inside your farmhouse first")); return; } startDecor(v); toast(t("Tap the floor (or the wall) where it goes")); }
     else if (a === "look") { send({cmd: "home", action: "look", id: v}); }
     else if (a === "decor") startDecor(null);
   });
 
   window.Interior = {
     is: inside, W: () => (room() || {W: 200}).W, H: () => (room() || {H: 160}).H, pad: 28,
-    key: () => { room(); return rid() + "|" + curKey + "|" + (dec.pick ? dec.pick.i : "-"); }, title: k => IN_TITLE[k] || (GENERIC.includes(k) ? generic(k).title : k === "home" ? "Your farmhouse" : k),
+    key: () => { room(); return rid() + "|" + curKey + "|" + (dec.pick ? dec.pick.i : "-"); }, title: k => IN_TITLE[k] || (GENERIC.includes(k) ? generic(k).title : k === "home" ? t("Your farmhouse") : k),
     draw, front, lights, solids, things, near, who, exitAt, exitTo, entry, enter, knock, holds, generic: GENERIC,
     decorating: () => inside() && dec.on, tapDecor, hover: w => { if (dec.on && dec.pick) aim(w); }, sync: bar,
     bedSide: () => { const r = room(), b = r && r.list.find(it => it.kind === "bed" || it.kind === "bed2"); return b ? [b.x * T + b.fw * T + 6, WH + b.y * T + 20] : entry(); },

@@ -2,19 +2,20 @@
 // the card that names where you're going when you walk between the farm and the village, and title cards for big moments.
 const Screens = (() => {
   const TIPS = [
-    "Every greenhouse runs the same PLC program, line for line.",
-    "Kangkung grows fast and forgives a lot: a good first crop.",
-    "Crops in their season grow faster. The calendar shows which.",
-    "An alarm is the PLC shouting early. Read it before you silence it.",
-    "Neem oil sends the bugs packing. A scarecrow keeps the birds off.",
-    "Walk west along the main road in front of your house to reach Molaö village.",
-    "Bring the neighbours presents: at 3, 5 and 8 hearts they build for the farm.",
-    "Mist the mushroom house and keep it clean, or green mould moves in.",
-    "The moon button skips to morning when you're done for the day.",
-    "Ride Pak Halawa's bus between Molaö, Talewu and Fanuwö.",
+    t("Every greenhouse runs the same PLC program, line for line."),
+    t("Kangkung grows fast and forgives a lot: a good first crop."),
+    t("Crops in their season grow faster. The calendar shows which."),
+    t("An alarm is the PLC shouting early. Read it before you silence it."),
+    t("Neem oil sends the bugs packing. A scarecrow keeps the birds off."),
+    t("Walk west along the main road in front of your house to reach Molaö village."),
+    t("Bring the neighbours presents: at 3, 5 and 8 hearts they build for the farm."),
+    t("Mist the mushroom house and keep it clean, or green mould moves in."),
+    t("The moon button skips to morning when you're done for the day."),
+    t("Ride Pak Halawa's bus between Molaö, Talewu and Fanuwö."),
   ];
   // the boot steps the worker reports, and how far along each one is
-  const STEPS = [[/Pyodide/, 12, 58], [/PLC program/, 62, 78], [/Compiling/, 80, 94]];
+  const STEPS = [[/Pyodide/, 12, 58], [/PLC program/, 62, 78], [/Compiling/, 80, 94]];   // an older worker's English messages
+  const STEP_OF = {"boot.py": [12, 58], "boot.plc": [62, 78], "boot.st": [80, 94]};          // the worker's status codes
   let boot = null;
 
   // ---------------------------------------------------------------- the painted scenes on screen, at a whole-number scale so every pixel is square
@@ -36,20 +37,22 @@ const Screens = (() => {
     el.innerHTML = `<div class="boot">
       <canvas id="bootArt" width="${Scenes.W}" height="${Scenes.H}"></canvas>
       <div class="bootTitle">GH-1 FARM</div>
-      <div class="small bootSub">a farm run by a real PLC program</div>
+      <div class="small bootSub">${esc(t("a farm run by a real PLC program"))}</div>
+      ${I18N.bootRow()}
       <div class="bootBar"><i id="bootFill"></i></div>
-      <div class="small" id="loadmsg">Loading Python (Pyodide)…</div>
+      <div class="small" id="loadmsg">${esc(t("Loading Python (Pyodide)…"))}</div>
       <div class="small bootTip" id="bootTip"></div>
-      <div class="small bootNote">The first visit downloads about 10 MB, then it is cached and works offline.</div></div>`;
+      <div class="small bootNote">${esc(t("The first visit downloads about 10 MB, then it is cached and works offline."))}</div></div>`;
     const cv = document.getElementById("bootArt");
-    fitArt(cv, 0.94, 0.62); addEventListener("resize", () => boot && !boot.gone && fitArt(cv, 0.94, 0.62));
+    const artH = () => I18N.firstRun ? 0.5 : 0.62;                                 // the language row needs a little of the height
+    fitArt(cv, 0.94, artH()); addEventListener("resize", () => boot && !boot.gone && fitArt(cv, 0.94, artH()));
     boot = {cv, t0: performance.now(), pct: 4, goal: [12, 58], tip: Math.floor(Math.random() * TIPS.length), tipT: -1e9, which: "farm", swapT: 0, last: canvas2(Scenes.W, Scenes.H)};
     const tick = now => {
       if (!boot || boot.gone) return;
       const t = now - boot.t0, [lo, hi] = boot.goal;
       boot.pct = Math.max(boot.pct, lo) + (hi - Math.max(boot.pct, lo)) * 0.012;  // creeps toward the end of the current step
       document.getElementById("bootFill").style.width = boot.pct.toFixed(1) + "%";
-      if (now - boot.tipT > 4200) { boot.tipT = now; boot.tip = (boot.tip + 1) % TIPS.length; document.getElementById("bootTip").textContent = "Tip: " + TIPS[boot.tip]; }
+      if (now - boot.tipT > 4200) { boot.tipT = now; boot.tip = (boot.tip + 1) % TIPS.length; document.getElementById("bootTip").textContent = I18N.t("Tip: {tip}", {tip: TIPS[boot.tip]}); }
       if (t - boot.swapT > 7000) {                                                   // a long load shows the farm, then the village, then the farm...
         boot.last.getContext("2d").drawImage(cv, 0, 0); boot.swapT = t; if (t > 1000) boot.which = boot.which === "farm" ? "village" : "farm";
       }
@@ -59,9 +62,10 @@ const Screens = (() => {
     };
     requestAnimationFrame(tick);
   }
-  function status(msg) {
+  function status(msg, code) {
     const m = document.getElementById("loadmsg"); if (m) m.textContent = msg;
     if (!boot) return;
+    if (STEP_OF[code]) { boot.goal = STEP_OF[code]; return; }
     for (const [re, lo, hi] of STEPS) if (re.test(msg)) boot.goal = [lo, hi];
   }
   function done() {                     // fill the bar, then fade the title away

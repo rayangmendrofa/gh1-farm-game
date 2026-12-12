@@ -1,0 +1,6 @@
+{
+ "_meta": {"chunk": "S1", "lang": "id", "source_rev": "test", "note": "A test catalog (tests/test_i18n.py and the browser round trip), never shipped."},
+ "entries": [
+  {"en": "Ama Ahmad's Farm", "ref": "story.CHAPTERS.0.title", "who": null, "mood": null, "max": null, "tr": "Kebun Ama Ahmad"}
+ ]
+}

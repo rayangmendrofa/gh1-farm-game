@@ -1,5 +1,6 @@
 """The words of the faith group: Pendeta Lase (Gereja Molaö), Pak Imam Zalukhu (Masjid Talewu) and Bu Guru Ernita
 (SD Molaö). Same shapes as talkdata.py; see dialogue.py for the contract."""
+from .i18n import localize
 
 POOLS = {
     # ------------------------------------------------------------------ Pendeta Lase: warm, preacherly, "three things"
@@ -277,6 +278,7 @@ POOLS = {
         "act": "You help Bu Ernita with the class: twenty children, one watering can and a lot of opinions. You get a gold star for not raising your voice.",
     },
 }
+POOLS = localize("talk_faith.POOLS", POOLS)
 
 KIDS: dict = {}
 
@@ -407,6 +409,7 @@ CHOICES = {
         ),
     },
 }
+CHOICES = localize("talk_faith.CHOICES", CHOICES)
 
 BANTER = {
     # ------------------------------------------------------------------ Lase speaks first
@@ -491,3 +494,4 @@ BANTER = {
                   ("ernita", "happy", "Three for three, and the last one is the best word in the book. Gold star, Pak.")),
     },
 }
+BANTER = localize("talk_faith.BANTER", BANTER)

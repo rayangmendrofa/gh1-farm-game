@@ -1,0 +1,2241 @@
+{
+ "_meta": {
+  "chunk": "S2",
+  "lang": "id",
+  "source_rev": "1c03b37"
+ },
+ "entries": [
+  {
+   "en": "The last seed sack",
+   "ref": "story.CHAINS.sari.0.title",
+   "who": "sari",
+   "mood": null,
+   "max": null,
+   "tr": "Karung bibit terakhir"
+  },
+  {
+   "en": "The paddy ditch",
+   "ref": "story.CHAINS.sari.1.title",
+   "who": "sari",
+   "mood": null,
+   "max": null,
+   "tr": "Parit sawah"
+  },
+  {
+   "en": "Red rice again",
+   "ref": "story.CHAINS.sari.2.title",
+   "who": "sari",
+   "mood": null,
+   "max": null,
+   "tr": "Beras merah lagi"
+  },
+  {
+   "en": "Planting day for two",
+   "ref": "story.CHAINS.sari.3.title",
+   "who": "sari",
+   "mood": null,
+   "max": null,
+   "tr": "Hari tanam berdua"
+  },
+  {
+   "en": "Mice got into my shed. My late husband's red rice, the old kind, is down to one sack. A mouse-proof tin costs 150 coins. I'm not asking. I'm mentioning.",
+   "ref": "story.CHAINS.sari.0.ask",
+   "who": "sari",
+   "mood": null,
+   "max": null,
+   "tr": "Tikus masuk ke gudangku. Beras merah almarhum suamiku, yang jenis lama, tinggal satu karung. Kaleng antitikus harganya 150 koin. Aku tidak minta. Cuma menyebut."
+  },
+  {
+   "en": "The ditch to my seed bed silted up in the storms. With drip line from your greenhouse I could water a seed bed properly. Two packs of drippers?",
+   "ref": "story.CHAINS.sari.1.ask",
+   "who": "sari",
+   "mood": null,
+   "max": null,
+   "tr": "Parit ke persemaianku tertimbun lumpur waktu badai. Dengan selang tetes dari rumah kacamu, persemaian bisa kusiram dengan benar. Dua bungkus penetes?"
+  },
+  {
+   "en": "Grow rice under your glass so I know you understand it. Then I'll tell you something I haven't told anyone. Not even the ducks.",
+   "ref": "story.CHAINS.sari.2.ask",
+   "who": "sari",
+   "mood": null,
+   "max": null,
+   "tr": "Tanam padi di bawah kacamu, biar aku tahu kamu paham. Nanti kuceritakan sesuatu yang belum pernah kuceritakan ke siapa pun. Bahkan ke bebek-bebek."
+  },
+  {
+   "en": "Yos comes on Saturday's bus. I told him I need a mechanic. I lied: I need a planter. Bring the red rice you grew and four eggs, and help me ambush my own son.",
+   "ref": "story.CHAINS.sari.3.ask",
+   "who": "sari",
+   "mood": null,
+   "max": null,
+   "tr": "Yos datang naik bus hari Sabtu. Kubilang aku butuh montir. Aku bohong: aku butuh penanam. Bawa beras merah tanamanmu dan empat telur, lalu bantu aku menyergap anakku sendiri."
+  },
+  {
+   "en": "He brought it north in a cigarette tin in 1988, from his mother's village in Tanjung Faya. One tin. Look at it now.",
+   "ref": "story.CHAINS.sari.0.scene.0.2",
+   "who": "sari",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Dia membawanya ke utara dalam kaleng rokok tahun 1988, dari kampung ibunya di Tanjung Faya. Satu kaleng. Lihat sekarang."
+  },
+  {
+   "en": "Red rice, the colour of the sky over the paddy at six o'clock. He planted it every year. Then he didn't.",
+   "ref": "story.CHAINS.sari.0.scene.1.2",
+   "who": "sari",
+   "mood": "sad",
+   "max": null,
+   "tr": "Beras merah, warnanya seperti langit di atas sawah jam enam sore. Dia menanamnya tiap tahun. Lalu tidak lagi."
+  },
+  {
+   "en": "Grandpa kept a notebook like that. Every seed, every season, every price since 1998.",
+   "ref": "story.CHAINS.sari.0.scene.2.2",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Kakek punya buku catatan seperti itu. Setiap bibit, setiap musim, setiap harga sejak 1998."
+  },
+  {
+   "en": "Now it sits in a tin no mouse can chew. Thank you, truly. Sensible money.",
+   "ref": "story.CHAINS.sari.0.scene.3.2",
+   "who": "sari",
+   "mood": "happy",
+   "max": null,
+   "tr": "Sekarang dia tersimpan di kaleng yang tak bisa digigit tikus. Terima kasih, sungguh. Uang yang masuk akal."
+  },
+  {
+   "en": "Your grandfather fixed our pump with his own bicycle chain once. Of course you're his.",
+   "ref": "story.CHAINS.sari.0.scene.4.2",
+   "who": "sari",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Kakekmu pernah membetulkan pompa kami pakai rantai sepedanya sendiri. Pantas saja kamu cucunya."
+  },
+  {
+   "en": "Dig there. No, there. Eh, eh, eh. Follow the bend, don't fight it.",
+   "ref": "story.CHAINS.sari.1.scene.0.2",
+   "who": "sari",
+   "mood": "determined",
+   "max": null,
+   "tr": "Gali di situ. Bukan, di situ. Eh, eh, eh. Ikuti tikungannya, jangan dilawan."
+  },
+  {
+   "en": "He dug it the way they dig in Tanjung Faya: crooked, so the water slows down and stays to talk.",
+   "ref": "story.CHAINS.sari.1.scene.1.2",
+   "who": "sari",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Dia menggalinya seperti orang Tanjung Faya menggali: berkelok, supaya airnya melambat dan mampir mengobrol."
+  },
+  {
+   "en": "Your husband was a hydraulic engineer and nobody told him.",
+   "ref": "story.CHAINS.sari.1.scene.2.2",
+   "who": "me",
+   "mood": "wipe_sweat",
+   "max": null,
+   "tr": "Suami Ibu itu insinyur hidrolika, dan tidak ada yang memberi tahu dia."
+  },
+  {
+   "en": "The north laughed at him for ten years. Then the north flooded and he didn't. Then they stopped laughing.",
+   "ref": "story.CHAINS.sari.1.scene.3.2",
+   "who": "sari",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Orang utara menertawakannya sepuluh tahun. Lalu utara kebanjiran, dia tidak. Lalu mereka berhenti tertawa."
+  },
+  {
+   "en": "The seed bed drinks again. Next season, red rice. Sensible.",
+   "ref": "story.CHAINS.sari.1.scene.4.2",
+   "who": "sari",
+   "mood": "happy",
+   "max": null,
+   "tr": "Persemaiannya minum lagi. Musim depan, beras merah. Masuk akal."
+  },
+  {
+   "en": "Rice under glass. My mother would have called it witchcraft. I call it sensible. Same thing.",
+   "ref": "story.CHAINS.sari.2.scene.0.2",
+   "who": "sari",
+   "mood": "proud",
+   "max": null,
+   "tr": "Padi di bawah kaca. Ibuku pasti menyebutnya sihir. Aku menyebutnya masuk akal. Sama saja."
+  },
+  {
+   "en": "There's a letter in the rice tin. Santoso Coastal, a Pak Wiryo. A good price for two hectares and a dead man's ditch.",
+   "ref": "story.CHAINS.sari.2.scene.1.2",
+   "who": "sari",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Ada surat di kaleng beras. Santoso Coastal, seorang Pak Wiryo. Harga bagus untuk dua hektare dan parit orang yang sudah meninggal."
+  },
+  {
+   "en": "Yos won't farm. Wati's in Pekanbaru. I was going to sign after this harvest. I was tired of being the last one.",
+   "ref": "story.CHAINS.sari.2.scene.2.2",
+   "who": "sari",
+   "mood": "crying",
+   "max": null,
+   "tr": "Yos tidak mau bertani. Wati di Pekanbaru. Aku mau tanda tangan setelah panen ini. Aku capek jadi yang terakhir."
+  },
+  {
+   "en": "Then don't sign this harvest. Give me half the seed, and the paddy has two farmers.",
+   "ref": "story.CHAINS.sari.2.scene.3.2",
+   "who": "me",
+   "mood": "determined",
+   "max": null,
+   "tr": "Kalau begitu jangan tanda tangan panen ini. Beri saya separuh bibitnya, dan sawah ini punya dua petani."
+  },
+  {
+   "en": "You fly back to Jakarta. A farmer in Jakarta is a farmer with a very long ditch.",
+   "ref": "story.CHAINS.sari.2.scene.4.2",
+   "who": "sari",
+   "mood": "sad",
+   "max": null,
+   "tr": "Kamu terbang balik ke Jakarta. Petani di Jakarta itu petani dengan parit yang sangat panjang."
+  },
+  {
+   "en": "Then I'll dig a long ditch. Yuni can wire it. Half the seed, Bu.",
+   "ref": "story.CHAINS.sari.2.scene.5.2",
+   "who": "me",
+   "mood": "determined",
+   "max": null,
+   "tr": "Kalau begitu saya gali parit yang panjang. Yuni bisa pasang kabelnya. Separuh bibitnya, Bu."
+  },
+  {
+   "en": "Half the sack is yours. His rice goes on after both of us. The letter stays in the tin. Unanswered.",
+   "ref": "story.CHAINS.sari.2.scene.6.2",
+   "who": "sari",
+   "mood": "proud",
+   "max": null,
+   "tr": "Separuh karung ini milikmu. Padinya terus tumbuh setelah kita berdua tiada. Suratnya tetap di kaleng. Tidak dibalas."
+  },
+  {
+   "en": "Yos, shoes off. There's no engine in a paddy. Only you, and your mother, and her friend from Jakarta.",
+   "ref": "story.CHAINS.sari.3.scene.0.2",
+   "who": "sari",
+   "mood": "determined",
+   "max": null,
+   "tr": "Yos, lepas sepatu. Tidak ada mesin di sawah. Cuma kamu, ibumu, dan temannya dari Jakarta."
+  },
+  {
+   "en": "He's planting faster than both of us. And crooked.",
+   "ref": "story.CHAINS.sari.3.scene.1.2",
+   "who": "me",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Dia menanam lebih cepat dari kami berdua. Dan bengkok."
+  },
+  {
+   "en": "His father planted exactly like that. Crooked on purpose. He just didn't know it was on purpose.",
+   "ref": "story.CHAINS.sari.3.scene.2.2",
+   "who": "sari",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Bapaknya menanam persis seperti itu. Berkelok dengan sengaja. Cuma dia tidak tahu itu sengaja."
+  },
+  {
+   "en": "My mother's planting song. I haven't sung it in this paddy since the funeral.",
+   "ref": "story.CHAINS.sari.3.scene.3.2",
+   "who": "sari",
+   "mood": "sad",
+   "max": null,
+   "tr": "Lagu tanam ibuku. Belum pernah kunyanyikan di sawah ini sejak pemakaman."
+  },
+  {
+   "en": "Yos knows the words. Of course he does. He was on my back when I sang it.",
+   "ref": "story.CHAINS.sari.3.scene.4.2",
+   "who": "sari",
+   "mood": "happy",
+   "max": null,
+   "tr": "Yos hafal liriknya. Tentu saja. Dulu dia ada di gendonganku waktu aku menyanyikannya."
+  },
+  {
+   "en": "He's staying through harvest, with Rani and Natan. Not forever. Through harvest is enough.",
+   "ref": "story.CHAINS.sari.3.scene.5.2",
+   "who": "sari",
+   "mood": "proud",
+   "max": null,
+   "tr": "Dia tinggal sampai panen, dengan Rani dan Natan. Bukan selamanya. Sampai panen sudah cukup."
+  },
+  {
+   "en": "And the letter in the tin? Natan drew a duck on the back of it. It's a better letter now.",
+   "ref": "story.CHAINS.sari.3.scene.6.2",
+   "who": "sari",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Dan surat di kaleng itu? Natan menggambar bebek di baliknya. Sekarang suratnya lebih bagus."
+  },
+  {
+   "en": "Take the hoe. It hung on the nail beside his hat. One of them should go back to work.",
+   "ref": "story.CHAINS.sari.3.scene.7.2",
+   "who": "sari",
+   "mood": "happy",
+   "max": null,
+   "tr": "Ambil cangkul ini. Dulu tergantung di paku, di samping topinya. Salah satunya harus kembali bekerja."
+  },
+  {
+   "en": "Silent hives",
+   "ref": "story.CHAINS.darto.0.title",
+   "who": "darto",
+   "mood": null,
+   "max": null,
+   "tr": "Sarang yang sunyi"
+  },
+  {
+   "en": "Flowers for every season",
+   "ref": "story.CHAINS.darto.1.title",
+   "who": "darto",
+   "mood": null,
+   "max": null,
+   "tr": "Bunga untuk setiap musim"
+  },
+  {
+   "en": "Madu Nur",
+   "ref": "story.CHAINS.darto.3.title",
+   "who": "darto",
+   "mood": null,
+   "max": null,
+   "tr": "Madu Nur"
+  },
+  {
+   "en": "Half my hives have gone quiet. Twelve years on a palm plantation in Sabah, I came home for the bees, and now they're dying. Bring a neem spray, lah?",
+   "ref": "story.CHAINS.darto.0.ask",
+   "who": "darto",
+   "mood": null,
+   "max": null,
+   "tr": "Separuh sarangku jadi sunyi. Dua belas tahun di kebun sawit di Sabah, aku pulang demi lebah, dan sekarang mereka sekarat. Bawakan semprotan mimba, lah?"
+  },
+  {
+   "en": "Bees starve between seasons. Grow tomatoes and melons: their flowers carry my bees through the dry months.",
+   "ref": "story.CHAINS.darto.1.ask",
+   "who": "darto",
+   "mood": null,
+   "max": null,
+   "tr": "Lebah kelaparan di antara musim. Tanam tomat dan melon: bunganya menghidupi lebahku melewati bulan-bulan kering."
+  },
+  {
+   "en": "The hives hum again. Come for the first honey, and bring three mangoes: the bees love the blossom and I love the fruit.",
+   "ref": "story.CHAINS.darto.2.ask",
+   "who": "darto",
+   "mood": null,
+   "max": null,
+   "tr": "Sarangnya berdengung lagi. Datanglah untuk madu pertama, dan bawa tiga mangga: lebah suka bunganya, aku suka buahnya."
+  },
+  {
+   "en": "Nur finishes her practicum this week. I want to give her a jar with her name on it, and tell her something. Bring milk for Salma's kue and mangoes, and stand next to me so I don't run away, lah.",
+   "ref": "story.CHAINS.darto.3.ask",
+   "who": "darto",
+   "mood": null,
+   "max": null,
+   "tr": "Nur selesai praktikum minggu ini. Aku mau memberinya toples bertuliskan namanya, dan memberitahunya sesuatu. Bawa susu untuk kue Salma dan mangga, dan berdiri di sebelahku supaya aku tidak kabur, lah."
+  },
+  {
+   "en": "Listen. A good hive hums like a fridge. This one whispers.",
+   "ref": "story.CHAINS.darto.0.scene.0.2",
+   "who": "darto",
+   "mood": "sad",
+   "max": null,
+   "tr": "Dengar. Sarang yang sehat berdengung seperti kulkas. Yang ini berbisik."
+  },
+  {
+   "en": "Mites. Look at the brood cells. Neem first, then we watch.",
+   "ref": "story.CHAINS.darto.0.scene.1.2",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Tungau. Lihat sel-sel larvanya. Mimba dulu, lalu kita amati."
+  },
+  {
+   "en": "Bismillah. Steady, steady. Don't breathe on them. They hate garlic and Jakarta.",
+   "ref": "story.CHAINS.darto.0.scene.2.2",
+   "who": "darto",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Bismillah. Pelan, pelan. Jangan napas ke arah mereka. Mereka benci bawang putih dan Jakarta."
+  },
+  {
+   "en": "Hear that? Louder already. Like a family that's stopped sulking.",
+   "ref": "story.CHAINS.darto.0.scene.3.2",
+   "who": "darto",
+   "mood": "happy",
+   "max": null,
+   "tr": "Dengar itu? Sudah lebih keras. Seperti keluarga yang berhenti merajuk."
+  },
+  {
+   "en": "On the plantation there were no bees at all, just spray. I swore I'd never let mine go quiet.",
+   "ref": "story.CHAINS.darto.0.scene.4.2",
+   "who": "darto",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Di perkebunan itu tidak ada lebah sama sekali, cuma semprotan. Aku bersumpah tidak akan membiarkan lebahku sunyi."
+  },
+  {
+   "en": "They've found your greenhouse. Every vent, a little traffic jam of bees.",
+   "ref": "story.CHAINS.darto.1.scene.0.2",
+   "who": "darto",
+   "mood": "starstruck",
+   "max": null,
+   "tr": "Mereka sudah menemukan rumah kacamu. Tiap ventilasi, macet kecil-kecilan oleh lebah."
+  },
+  {
+   "en": "Your bees have better attendance than I do.",
+   "ref": "story.CHAINS.darto.1.scene.1.2",
+   "who": "me",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Lebah Bapak lebih rajin hadir daripada saya."
+  },
+  {
+   "en": "Even Bu Sari's ducks stopped chasing them. Professional courtesy.",
+   "ref": "story.CHAINS.darto.1.scene.2.2",
+   "who": "darto",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Bebek Bu Sari pun berhenti mengejar mereka. Sopan santun sesama profesional."
+  },
+  {
+   "en": "Your grandfather planted the big mango by his step the year he came home from Medan. My bees still visit it first.",
+   "ref": "story.CHAINS.darto.1.scene.3.2",
+   "who": "darto",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Kakekmu menanam mangga besar di dekat tangganya tahun dia pulang dari Medan. Lebahku masih mengunjunginya duluan."
+  },
+  {
+   "en": "Your tomatoes set fruit, my bees eat. Better contract than any I signed in Sabah.",
+   "ref": "story.CHAINS.darto.1.scene.4.2",
+   "who": "darto",
+   "mood": "happy",
+   "max": null,
+   "tr": "Tomatmu berbuah, lebahku makan. Kontrak yang lebih baik dari semua yang pernah kuteken di Sabah."
+  },
+  {
+   "en": "First honey from hives that nearly died. Bismillah. Taste. That's your flowers in there.",
+   "ref": "story.CHAINS.darto.2.scene.0.2",
+   "who": "darto",
+   "mood": "proud",
+   "max": null,
+   "tr": "Madu pertama dari sarang yang hampir mati. Bismillah. Cicipi. Itu bunga-bungamu di dalamnya."
+  },
+  {
+   "en": "It tastes like the whole coast.",
+   "ref": "story.CHAINS.darto.2.scene.1.2",
+   "who": "me",
+   "mood": "starstruck",
+   "max": null,
+   "tr": "Rasanya seperti seluruh pesisir."
+  },
+  {
+   "en": "I hoped Nur would come up for this. She had a shift. She always has a shift.",
+   "ref": "story.CHAINS.darto.2.scene.2.2",
+   "who": "darto",
+   "mood": "sad",
+   "max": null,
+   "tr": "Kuharap Nur datang untuk ini. Dia ada sif. Dia selalu ada sif."
+  },
+  {
+   "en": "Your grandfather got the first jar every year. He'd hold it to the light like a doctor with an X-ray.",
+   "ref": "story.CHAINS.darto.2.scene.3.2",
+   "who": "darto",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Kakekmu dapat toples pertama tiap tahun. Diangkatnya ke arah cahaya, seperti dokter membaca rontgen."
+  },
+  {
+   "en": "So you get the first jar now. Steady, steady. Don't drop it. That's a year of bees.",
+   "ref": "story.CHAINS.darto.2.scene.4.2",
+   "who": "darto",
+   "mood": "happy",
+   "max": null,
+   "tr": "Jadi sekarang kamu yang dapat toples pertama. Pelan, pelan. Jangan dijatuhkan. Itu setahun kerja lebah."
+  },
+  {
+   "en": "Bismillah. Nur, sit. Your Pak has a confession. dr. Rina, you stay too. You're a witness.",
+   "ref": "story.CHAINS.darto.3.scene.0.2",
+   "who": "darto",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Bismillah. Nur, duduk. Pak-mu ini mau mengaku. dr. Rina, Ibu juga tetap di sini. Ibu saksinya."
+  },
+  {
+   "en": "I didn't come home for the bees. My permit ran out. They sent me home through Nunukan with a plastic bag.",
+   "ref": "story.CHAINS.darto.3.scene.1.2",
+   "who": "darto",
+   "mood": "sad",
+   "max": null,
+   "tr": "Aku pulang bukan demi lebah. Izin kerjaku habis. Mereka memulangkanku lewat Nunukan dengan satu kantong plastik."
+  },
+  {
+   "en": "The bees were the only thing I could think of that would stay if I looked after it.",
+   "ref": "story.CHAINS.darto.3.scene.2.2",
+   "who": "darto",
+   "mood": "crying",
+   "max": null,
+   "tr": "Cuma lebah yang terpikir olehku, yang akan tetap tinggal kalau kurawat."
+  },
+  {
+   "en": "She's reading the label on the jar. 'Madu Nur, Molaö.' She reads it twice.",
+   "ref": "story.CHAINS.darto.3.scene.3.2",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Dia membaca label di toples. 'Madu Nur, Molaö.' Dibacanya dua kali."
+  },
+  {
+   "en": "She said 'Bapak'. Not 'Pak'. You heard it. You're a witness. dr. Rina is a witness. Two witnesses.",
+   "ref": "story.CHAINS.darto.3.scene.4.2",
+   "who": "darto",
+   "mood": "starstruck",
+   "max": null,
+   "tr": "Dia bilang 'Bapak'. Bukan 'Pak'. Kamu dengar. Kamu saksi. dr. Rina saksi. Dua saksi."
+  },
+  {
+   "en": "Take the smoker. I made it in Sabah out of a milk-powder tin. I'm finished carrying Sabah around.",
+   "ref": "story.CHAINS.darto.3.scene.5.2",
+   "who": "darto",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Ambil pengasap ini. Kubuat di Sabah dari kaleng susu bubuk. Aku sudah selesai memikul Sabah ke mana-mana."
+  },
+  {
+   "en": "Steady, steady. Everything's steady now. Alhamdulillah.",
+   "ref": "story.CHAINS.darto.3.scene.6.2",
+   "who": "darto",
+   "mood": "happy",
+   "max": null,
+   "tr": "Pelan, pelan. Sekarang semuanya sudah tenang. Alhamdulillah."
+  },
+  {
+   "en": "The old pump",
+   "ref": "story.CHAINS.yuni.0.title",
+   "who": "yuni",
+   "mood": null,
+   "max": null,
+   "tr": "Pompa tua"
+  },
+  {
+   "en": "The offer from Batam",
+   "ref": "story.CHAINS.yuni.2.title",
+   "who": "yuni",
+   "mood": null,
+   "max": null,
+   "tr": "Tawaran dari Batam"
+  },
+  {
+   "en": "Gea Listrik",
+   "ref": "story.CHAINS.yuni.3.title",
+   "who": "yuni",
+   "mood": null,
+   "max": null,
+   "tr": "Gea Listrik"
+  },
+  {
+   "en": "Your grandpa's borehole pump trips again. I wired it at nineteen, my very first job. Bring a coil of cable and I'll show you what I did wrong back then.",
+   "ref": "story.CHAINS.yuni.0.ask",
+   "who": "yuni",
+   "mood": null,
+   "max": null,
+   "tr": "Pompa sumur bor kakekmu trip lagi. Aku yang pasang kabelnya umur sembilan belas, kerjaan pertamaku. Bawa segulung kabel, nanti kutunjukkan salahku waktu itu."
+  },
+  {
+   "en": "He bought two PLCs, you know. The spare is in your farmhouse somewhere. Build a second greenhouse and we'll put it to work.",
+   "ref": "story.CHAINS.yuni.1.ask",
+   "who": "yuni",
+   "mood": null,
+   "max": null,
+   "tr": "Dia beli dua PLC, lho. Yang cadangan ada di rumahmu, entah di mana. Bangun rumah kaca kedua, biar kita suruh dia kerja."
+  },
+  {
+   "en": "Ferry sent me a job. Batam, a shipyard, four times the money. I can't even think about it unless someone watches Mama's foot. Get to know dr. Rina, and help me buy Mama a glucose meter?",
+   "ref": "story.CHAINS.yuni.2.ask",
+   "who": "yuni",
+   "mood": null,
+   "max": null,
+   "tr": "Ferry kirim lowongan kerja. Batam, galangan kapal, gaji empat kali lipat. Memikirkannya saja aku tidak bisa kalau tidak ada yang menjaga kaki Mama. Kenalan dengan dr. Rina, dan bantu aku belikan Mama alat cek gula darah?"
+  },
+  {
+   "en": "I'm opening a proper bengkel. Real sign, real licence, real prices. Be my first paying customer? Bring two cables and wool for the ribbon-cutter's shawl.",
+   "ref": "story.CHAINS.yuni.3.ask",
+   "who": "yuni",
+   "mood": null,
+   "max": null,
+   "tr": "Aku mau buka bengkel beneran. Papan nama asli, izin asli, harga asli. Mau jadi pelanggan berbayar pertamaku? Bawa dua kabel dan wol untuk selendang si pengunting pita."
+  },
+  {
+   "en": "Look at that joint. Nineteen-year-old me thought tape was a connector.",
+   "ref": "story.CHAINS.yuni.0.scene.0.2",
+   "who": "yuni",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Lihat sambungan itu. Aku umur sembilan belas mengira selotip itu konektor."
+  },
+  {
+   "en": "Okay, so: SMK in Gawalo, then this pump, then three years of polytechnic in Medan. Then Mama's foot got bad and I came home.",
+   "ref": "story.CHAINS.yuni.0.scene.1.2",
+   "who": "yuni",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Oke, jadi: SMK di Gawalo, lalu pompa ini, lalu tiga tahun politeknik di Medan. Lalu kaki Mama memburuk dan aku pulang."
+  },
+  {
+   "en": "He wrote 'Yuni: good hands, better head' in the margin of his notebook.",
+   "ref": "story.CHAINS.yuni.0.scene.2.2",
+   "who": "me",
+   "mood": "happy",
+   "max": null,
+   "tr": "Kakek menulis 'Yuni: tangan bagus, kepala lebih bagus' di pinggir buku catatannya."
+  },
+  {
+   "en": "He did? Oh. Give me a minute. The pump can wait. It's waited eleven years.",
+   "ref": "story.CHAINS.yuni.0.scene.3.2",
+   "who": "yuni",
+   "mood": "crying",
+   "max": null,
+   "tr": "Masa? Oh. Kasih aku semenit. Pompanya bisa menunggu. Sudah menunggu sebelas tahun."
+  },
+  {
+   "en": "There. New cable, proper lugs, no tape. Nineteen-year-old me is embarrassed. Thirty-year-old me is fine.",
+   "ref": "story.CHAINS.yuni.0.scene.4.2",
+   "who": "yuni",
+   "mood": "proud",
+   "max": null,
+   "tr": "Nah. Kabel baru, sepatu kabel yang benar, tanpa selotip. Aku yang sembilan belas tahun malu. Aku yang tiga puluh tahun santai saja."
+  },
+  {
+   "en": "Under the bed, in a rice sack, wrapped in a sarung. Very Pak Alidar.",
+   "ref": "story.CHAINS.yuni.1.scene.0.2",
+   "who": "yuni",
+   "mood": "starstruck",
+   "max": null,
+   "tr": "Di bawah ranjang, di karung beras, dibungkus sarung. Pak Alidar banget."
+  },
+  {
+   "en": "He made me label every terminal in letters this big. He said it was for you. I thought he was joking.",
+   "ref": "story.CHAINS.yuni.1.scene.1.2",
+   "who": "yuni",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Dia menyuruhku melabeli setiap terminal dengan huruf segede ini. Katanya untukmu. Kukira dia bercanda."
+  },
+  {
+   "en": "For me? I was in Jakarta. I didn't even answer his calls.",
+   "ref": "story.CHAINS.yuni.1.scene.2.2",
+   "who": "me",
+   "mood": "shocked",
+   "max": null,
+   "tr": "Untukku? Aku di Jakarta. Teleponnya saja tidak kuangkat."
+  },
+  {
+   "en": "Same program as GH-1, copied across. Two greenhouses, one brain each. Copy?",
+   "ref": "story.CHAINS.yuni.1.scene.3.2",
+   "who": "yuni",
+   "mood": "proud",
+   "max": null,
+   "tr": "Program yang sama dengan GH-1, disalin. Dua rumah kaca, masing-masing satu otak. Copy?"
+  },
+  {
+   "en": "He planned for a second greenhouse in 2019. And for a grandchild who reads big letters.",
+   "ref": "story.CHAINS.yuni.1.scene.4.2",
+   "who": "me",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Dia sudah merencanakan rumah kaca kedua tahun 2019. Dan cucu yang membaca huruf besar."
+  },
+  {
+   "en": "dr. Rina will come twice a week. The meter beeps if Mama cheats with kue. Mama says it's a spy.",
+   "ref": "story.CHAINS.yuni.2.scene.0.2",
+   "who": "yuni",
+   "mood": "thinking",
+   "max": null,
+   "tr": "dr. Rina akan datang dua kali seminggu. Alatnya bunyi kalau Mama curang makan kue. Kata Mama itu mata-mata."
+  },
+  {
+   "en": "So I could go now. Big switchboards. Clean cabinets. Nobody's grandfather's pencil.",
+   "ref": "story.CHAINS.yuni.2.scene.1.2",
+   "who": "yuni",
+   "mood": "sad",
+   "max": null,
+   "tr": "Jadi aku bisa pergi sekarang. Panel besar. Lemari panel bersih. Tanpa coretan pensil kakek siapa pun."
+  },
+  {
+   "en": "...Are you going?",
+   "ref": "story.CHAINS.yuni.2.scene.2.2",
+   "who": "me",
+   "mood": "nervous",
+   "max": null,
+   "tr": "...Kakak mau pergi?"
+  },
+  {
+   "en": "Okay, so: I told Ferry Batam's panels are too clean. Nothing to fix. Also my mother is here, and my mangoes.",
+   "ref": "story.CHAINS.yuni.2.scene.3.2",
+   "who": "yuni",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Oke, jadi: kubilang ke Ferry panel di Batam terlalu bersih. Tidak ada yang bisa dibetulkan. Lagi pula ibuku di sini, dan mangga-manggaku."
+  },
+  {
+   "en": "When you go back to Jakarta, I'll keep your machines. Every wire. That's a promise.",
+   "ref": "story.CHAINS.yuni.2.scene.4.2",
+   "who": "yuni",
+   "mood": "proud",
+   "max": null,
+   "tr": "Nanti kalau kamu balik ke Jakarta, aku yang jaga mesin-mesinmu. Setiap kabel. Itu janji."
+  },
+  {
+   "en": "I'll pay you. In money. Not mangoes.",
+   "ref": "story.CHAINS.yuni.2.scene.5.2",
+   "who": "me",
+   "mood": "happy",
+   "max": null,
+   "tr": "Nanti kubayar. Pakai uang. Bukan mangga."
+  },
+  {
+   "en": "Both. I've got used to the mangoes.",
+   "ref": "story.CHAINS.yuni.2.scene.6.2",
+   "who": "yuni",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Dua-duanya. Aku sudah kebiasaan dapat mangga."
+  },
+  {
+   "en": "'Gea Listrik. Licensed.' Mama cut the ribbon with my wire strippers. In her new shawl.",
+   "ref": "story.CHAINS.yuni.3.scene.0.2",
+   "who": "yuni",
+   "mood": "proud",
+   "max": null,
+   "tr": "'Gea Listrik. Berizin.' Mama menggunting pitanya pakai tang kupas kabelku. Dengan selendang barunya."
+  },
+  {
+   "en": "Five hundred. Full price. First customer.",
+   "ref": "story.CHAINS.yuni.3.scene.1.2",
+   "who": "me",
+   "mood": "happy",
+   "max": null,
+   "tr": "Lima ratus. Harga penuh. Pelanggan pertama."
+  },
+  {
+   "en": "I'll frame it. No, I'll spend it. Okay, so: I'll frame the receipt.",
+   "ref": "story.CHAINS.yuni.3.scene.2.2",
+   "who": "yuni",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Mau kubingkai. Eh, mau kubelanjakan. Oke, jadi: kuitansinya yang kubingkai."
+  },
+  {
+   "en": "This is yours. Your grandpa's invoice, 2019. One sack of mangoes, and one for Mama.",
+   "ref": "story.CHAINS.yuni.3.scene.3.2",
+   "who": "yuni",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Ini punyamu. Nota kakekmu, 2019. Sekarung mangga, dan satu lagi untuk Mama."
+  },
+  {
+   "en": "He wrote 'PAID IN FULL'. It wasn't. It was worth so much more. Give me a minute.",
+   "ref": "story.CHAINS.yuni.3.scene.4.2",
+   "who": "yuni",
+   "mood": "crying",
+   "max": null,
+   "tr": "Dia tulis 'LUNAS'. Padahal belum. Nilainya jauh lebih dari itu. Kasih aku semenit."
+  },
+  {
+   "en": "Status: sign up, lights on, Mama walking to church on her own feet. All green.",
+   "ref": "story.CHAINS.yuni.3.scene.5.2",
+   "who": "yuni",
+   "mood": "happy",
+   "max": null,
+   "tr": "Status: papan nama terpasang, lampu nyala, Mama jalan ke gereja pakai kakinya sendiri. Semua hijau."
+  },
+  {
+   "en": "Grandpa's story",
+   "ref": "story.CHAINS.faogoli.0.title",
+   "who": "faogoli",
+   "mood": null,
+   "max": null,
+   "tr": "Cerita Kakek"
+  },
+  {
+   "en": "The Ulayang feast",
+   "ref": "story.CHAINS.faogoli.1.title",
+   "who": "faogoli",
+   "mood": null,
+   "max": null,
+   "tr": "Pesta Ulayang"
+  },
+  {
+   "en": "Nando's stone",
+   "ref": "story.CHAINS.faogoli.3.title",
+   "who": "faogoli",
+   "mood": null,
+   "max": null,
+   "tr": "Batu Nando"
+  },
+  {
+   "en": "Sit. Listen first. You should know who your grandfather was in this village before you decide what to sell.",
+   "ref": "story.CHAINS.faogoli.0.ask",
+   "who": "faogoli",
+   "mood": null,
+   "max": null,
+   "tr": "Duduk. Dengarkan dulu. Kamu harus tahu siapa kakekmu di desa ini sebelum memutuskan apa yang akan dijual."
+  },
+  {
+   "en": "At Hari Ulayang the young ones carry their stones, and the village feasts. Bring two mangoes from the big tree for the cooks, as your grandfather would have.",
+   "ref": "story.CHAINS.faogoli.1.ask",
+   "who": "faogoli",
+   "mood": null,
+   "max": null,
+   "tr": "Pada Hari Ulayang, yang muda memikul batu mereka, dan desa berpesta. Bawalah dua mangga dari pohon besar untuk para juru masak, seperti yang akan dilakukan kakekmu."
+  },
+  {
+   "en": "When Molaö has tied its year's knot, I'll tie one for your farm. Reach level 6 and come to me after the Ladunö.",
+   "ref": "story.CHAINS.faogoli.2.ask",
+   "who": "faogoli",
+   "mood": null,
+   "max": null,
+   "tr": "Setelah Molaö mengikat simpul tahunannya, aku akan mengikat satu untuk kebunmu. Capailah level 6 dan datanglah kepadaku setelah Ladunö."
+  },
+  {
+   "en": "Nando missed his stone at seventeen, weighing octopus with his father. He wants to carry it late, on the next feast day. Bring fish and eggs for the one pot, and stand where he can see you.",
+   "ref": "story.CHAINS.faogoli.3.ask",
+   "who": "faogoli",
+   "mood": null,
+   "max": null,
+   "tr": "Nando melewatkan batunya pada umur tujuh belas, karena menimbang gurita bersama ayahnya. Ia ingin memikulnya terlambat, pada hari pesta berikutnya. Bawalah ikan dan telur untuk satu periuk bersama, dan berdirilah di tempat ia bisa melihatmu."
+  },
+  {
+   "en": "Alidar carried his stone up the Löwatö in 1971, home from Medan. The biggest anyone had tried. It wouldn't go on.",
+   "ref": "story.CHAINS.faogoli.0.scene.0.2",
+   "who": "faogoli",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Alidar memikul batunya naik ke Löwatö tahun 1971, sepulang dari Medan. Yang terbesar yang pernah dicoba orang. Batu itu tidak mau naik."
+  },
+  {
+   "en": "So he built a lever from a coconut trunk and two ropes, and a great deal of shouting. I held one rope. I still have the burn.",
+   "ref": "story.CHAINS.faogoli.0.scene.1.2",
+   "who": "faogoli",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Maka ia membuat tuas dari batang kelapa dan dua tali, dan banyak sekali teriakan. Aku memegang satu tali. Bekas lecetnya masih ada."
+  },
+  {
+   "en": "His promise, out loud, to the whole square: that nobody in Molaö would carry water uphill if he could help it.",
+   "ref": "story.CHAINS.faogoli.0.scene.2.2",
+   "who": "faogoli",
+   "mood": "proud",
+   "max": null,
+   "tr": "Janjinya, lantang, kepada seluruh alun-alun: tidak ada orang Molaö yang akan memikul air mendaki selama ia bisa mencegahnya."
+  },
+  {
+   "en": "The spring line. The pump. The PLC. He was still keeping it.",
+   "ref": "story.CHAINS.faogoli.0.scene.3.2",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Pipa mata air. Pompa. PLC. Kakek masih menepatinya."
+  },
+  {
+   "en": "Aminah was visiting from Gawalo. She said he showed off. She married him anyway.",
+   "ref": "story.CHAINS.faogoli.0.scene.4.2",
+   "who": "faogoli",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Aminah sedang berkunjung dari Gawalo. Katanya ia pamer. Ia tetap menikahinya."
+  },
+  {
+   "en": "Here. A photograph: him at the Löwatö, stone on his shoulder. Keep it in the farmhouse, where he can see the kettle.",
+   "ref": "story.CHAINS.faogoli.0.scene.5.2",
+   "who": "faogoli",
+   "mood": "happy",
+   "max": null,
+   "tr": "Ini. Sebuah foto: dia di Löwatö, batu di pundaknya. Simpan di rumah kebun, di tempat ia bisa melihat ceret."
+  },
+  {
+   "en": "The kites, the stones, the feast. And the Mendrofa farm brought mangoes from his tree. Like old times.",
+   "ref": "story.CHAINS.faogoli.1.scene.0.2",
+   "who": "faogoli",
+   "mood": "proud",
+   "max": null,
+   "tr": "Layang-layang, batu-batu, pesta. Dan kebun Mendrofa membawa mangga dari pohonnya. Seperti dulu."
+  },
+  {
+   "en": "One pot for everyone: fish, rice, löma. Pak Imam's table and the church ladies' table, side by side. Nobody minds.",
+   "ref": "story.CHAINS.faogoli.1.scene.1.2",
+   "who": "faogoli",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Satu periuk untuk semua: ikan, nasi, löma. Meja Pak Imam dan meja ibu-ibu gereja, berdampingan. Tidak ada yang keberatan."
+  },
+  {
+   "en": "Should I carry a stone?",
+   "ref": "story.CHAINS.faogoli.1.scene.2.2",
+   "who": "me",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Perlukah saya memikul batu?"
+  },
+  {
+   "en": "Your grandfather would say yes. Your grandmother would say: after lunch.",
+   "ref": "story.CHAINS.faogoli.1.scene.3.2",
+   "who": "faogoli",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Kakekmu akan bilang ya. Nenekmu akan bilang: sesudah makan siang."
+  },
+  {
+   "en": "Then the Olayo. I made a verse about your crooked rows. The ring answered louder than for the pumpkin.",
+   "ref": "story.CHAINS.faogoli.1.scene.4.2",
+   "who": "faogoli",
+   "mood": "happy",
+   "max": null,
+   "tr": "Lalu Olayo. Aku membuat satu bait tentang barisan tanammu yang bengkok. Lingkaran menjawab lebih lantang daripada untuk labu."
+  },
+  {
+   "en": "Pendeta Lase and Pak Imam each prayed at home this morning. Here, I only tie the knot. The Mendrofa farm has its own now.",
+   "ref": "story.CHAINS.faogoli.2.scene.0.2",
+   "who": "faogoli",
+   "mood": "proud",
+   "max": null,
+   "tr": "Pendeta Lase dan Pak Imam sudah berdoa di rumah masing-masing pagi ini. Di sini, aku hanya mengikat simpul. Kebun Mendrofa kini punya simpulnya sendiri."
+  },
+  {
+   "en": "You belong to Molaö now, wherever you live.",
+   "ref": "story.CHAINS.faogoli.2.scene.1.2",
+   "who": "faogoli",
+   "mood": "happy",
+   "max": null,
+   "tr": "Kamu sekarang milik Molaö, di mana pun kamu tinggal."
+  },
+  {
+   "en": "Seventh from the end. A small knot. His thumb finds it straight away.",
+   "ref": "story.CHAINS.faogoli.2.scene.2.2",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Ketujuh dari ujung. Simpul kecil. Jempolnya langsung menemukannya."
+  },
+  {
+   "en": "We don't untie a knot. If you're ever wrong, you come back and tie a better one after it. I know. I did, this year.",
+   "ref": "story.CHAINS.faogoli.2.scene.3.2",
+   "who": "faogoli",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Kami tidak membuka simpul. Kalau suatu saat kamu salah, kamu kembali dan mengikat simpul yang lebih baik sesudahnya. Aku tahu. Aku melakukannya, tahun ini."
+  },
+  {
+   "en": "Take this: your grandfather's red Löwatö jacket from 1971, and a durian seed from the tree he planted for your grandmother.",
+   "ref": "story.CHAINS.faogoli.2.scene.4.2",
+   "who": "faogoli",
+   "mood": "proud",
+   "max": null,
+   "tr": "Terimalah ini: jaket Löwatö merah kakekmu dari tahun 1971, dan sebutir biji durian dari pohon yang ia tanam untuk nenekmu."
+  },
+  {
+   "en": "Look at him. Nineteen, and the stone is the size of a goat. His grandmother says I chose it. I did.",
+   "ref": "story.CHAINS.faogoli.3.scene.0.2",
+   "who": "faogoli",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Lihat dia. Sembilan belas tahun, dan batunya sebesar kambing. Neneknya bilang aku yang memilihnya. Memang aku."
+  },
+  {
+   "en": "Sungai Maö to the square. Then the promise, out loud. Short. Molaö is listening, and so is Ita Zebua.",
+   "ref": "story.CHAINS.faogoli.3.scene.1.2",
+   "who": "faogoli",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Dari Sungai Maö ke alun-alun. Lalu janjinya, lantang. Singkat. Molaö mendengarkan, begitu pula Ita Zebua."
+  },
+  {
+   "en": "'I'll keep the stories. Slowly. With the pauses in.' He said it without his phone.",
+   "ref": "story.CHAINS.faogoli.3.scene.2.2",
+   "who": "me",
+   "mood": "happy",
+   "max": null,
+   "tr": "'Aku akan menjaga cerita-cerita. Pelan-pelan. Lengkap dengan jedanya.' Ia mengucapkannya tanpa ponsel."
+  },
+  {
+   "en": "And who will remind you? ...That was my question. My voice went. Say it for me, cucu. Ask him.",
+   "ref": "story.CHAINS.faogoli.3.scene.3.2",
+   "who": "faogoli",
+   "mood": "crying",
+   "max": null,
+   "tr": "Dan siapa yang akan mengingatkanmu? ...Itu pertanyaanku. Suaraku hilang. Ucapkan untukku, cucu. Tanyakan padanya."
+  },
+  {
+   "en": "And who will remind you, Nando? ...Ita says she will. So do I. From Jakarta, every Hari Ulayang, by phone.",
+   "ref": "story.CHAINS.faogoli.3.scene.4.2",
+   "who": "me",
+   "mood": "determined",
+   "max": null,
+   "tr": "Dan siapa yang akan mengingatkanmu, Nando? ...Kata Ita, dia. Aku juga. Dari Jakarta, tiap Hari Ulayang, lewat telepon."
+  },
+  {
+   "en": "A phone. Fine. A phone can carry a reminder. Just not a story.",
+   "ref": "story.CHAINS.faogoli.3.scene.5.2",
+   "who": "faogoli",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Telepon. Baiklah. Telepon bisa membawa pengingat. Tapi tidak cerita."
+  },
+  {
+   "en": "Take the kentongan beater. Whoever holds it may call Molaö. If it must be called when I'm gone, you call it. Phone Nando. He'll strike it.",
+   "ref": "story.CHAINS.faogoli.3.scene.6.2",
+   "who": "faogoli",
+   "mood": "proud",
+   "max": null,
+   "tr": "Terimalah pemukul kentongan ini. Siapa yang memegangnya boleh memanggil Molaö. Bila Molaö harus dipanggil saat aku sudah tiada, kamulah yang memanggil. Telepon Nando. Ia yang akan memukulnya."
+  },
+  {
+   "en": "A letter to Batam",
+   "ref": "story.CHAINS.yasokhi.0.title",
+   "who": "yasokhi",
+   "mood": null,
+   "max": null,
+   "tr": "Surat ke Batam"
+  },
+  {
+   "en": "The school play",
+   "ref": "story.CHAINS.yasokhi.1.title",
+   "who": "yasokhi",
+   "mood": null,
+   "max": null,
+   "tr": "Drama sekolah"
+  },
+  {
+   "en": "Ferry comes home",
+   "ref": "story.CHAINS.yasokhi.2.title",
+   "who": "yasokhi",
+   "mood": null,
+   "max": null,
+   "tr": "Ferry pulang"
+  },
+  {
+   "en": "Fifty years",
+   "ref": "story.CHAINS.yasokhi.3.title",
+   "who": "yasokhi",
+   "mood": null,
+   "max": null,
+   "tr": "Lima puluh tahun"
+  },
+  {
+   "en": "Our son Ferry works in the shipyards in Batam. He doesn't write. Would you post a letter for us? Ina wrote it. I added one line. The stamps are 50 coins.",
+   "ref": "story.CHAINS.yasokhi.0.ask",
+   "who": "yasokhi",
+   "mood": null,
+   "max": null,
+   "tr": "Anak kami Ferry kerja di galangan kapal di Batam. Dia tidak pernah kirim surat. Maukah kamu mengeposkan surat untuk kami? Ina yang menulis. Aku menambah satu kalimat. Perangkonya 50 koin."
+  },
+  {
+   "en": "Rozi and Lina are in the school play, 'The farmer and the clever machine'. They need costumes. Two bags of wool, for the sheep?",
+   "ref": "story.CHAINS.yasokhi.1.ask",
+   "who": "yasokhi",
+   "mood": null,
+   "max": null,
+   "tr": "Rozi dan Lina main di drama sekolah, 'Petani dan Mesin Pintar'. Mereka butuh kostum. Dua kantong wol, untuk dombanya?"
+  },
+  {
+   "en": "Ferry wrote back! He's coming for the holiday. Bring three fish for the homecoming meal? Ina is already cooking for twenty. There will be six.",
+   "ref": "story.CHAINS.yasokhi.2.ask",
+   "who": "yasokhi",
+   "mood": null,
+   "max": null,
+   "tr": "Ferry membalas! Dia pulang untuk liburan. Bawa tiga ikan untuk makan penyambutan? Ina sudah masak untuk dua puluh orang. Yang datang enam."
+  },
+  {
+   "en": "Fifty years married on Sunday. Ferry's still here, Yasokhi's coming, Kiel's ferry is in. One table, for once. And Ama has a tin he won't open. Help me cook, and help him.",
+   "ref": "story.CHAINS.yasokhi.3.ask",
+   "who": "yasokhi",
+   "mood": null,
+   "max": null,
+   "tr": "Lima puluh tahun menikah hari Minggu. Ferry masih di sini, Yasokhi datang, kapal Kiel sudah merapat. Satu meja, sekali ini. Dan Ama punya kaleng yang tak mau dia buka. Bantu aku masak, dan bantu dia."
+  },
+  {
+   "en": "Three years. Yasokhi comes every Saturday on the bus. Ferry, never.",
+   "ref": "story.CHAINS.yasokhi.0.scene.0.2",
+   "who": "ina_yasokhi",
+   "mood": "sad",
+   "max": null,
+   "tr": "Tiga tahun. Yasokhi datang tiap Sabtu naik bus. Ferry, tidak pernah."
+  },
+  {
+   "en": "Write that the roof leaks. He always fixed the roof. ...Don't write that I said so.",
+   "ref": "story.CHAINS.yasokhi.0.scene.1.2",
+   "who": "yasokhi",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Tulis bahwa atapnya bocor. Dia selalu yang memperbaiki atap. ...Jangan tulis bahwa aku yang bilang."
+  },
+  {
+   "en": "That was your one line, Pak. 'The roof leaks.' Fifty years married and that's his love letter.",
+   "ref": "story.CHAINS.yasokhi.0.scene.2.2",
+   "who": "ina_yasokhi",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Itu satu kalimatmu, Pak. 'Atapnya bocor.' Lima puluh tahun menikah dan itu surat cintanya."
+  },
+  {
+   "en": "Posted. Pak Ndruru says it'll be in Batam in a week.",
+   "ref": "story.CHAINS.yasokhi.0.scene.3.2",
+   "who": "me",
+   "mood": "happy",
+   "max": null,
+   "tr": "Sudah diposkan. Kata Pak Ndruru, seminggu lagi sampai di Batam."
+  },
+  {
+   "en": "In my day a letter to Batam took a month and came back with a fish in it. Hadia duria? Nothing. Good.",
+   "ref": "story.CHAINS.yasokhi.0.scene.4.2",
+   "who": "yasokhi",
+   "mood": "proud",
+   "max": null,
+   "tr": "Zamanku dulu, surat ke Batam makan waktu sebulan dan pulang membawa ikan. Hadia duria? Tidak ada. Bagus."
+  },
+  {
+   "en": "I'm the sheep! Rozi is the machine. He keeps beeping at people.",
+   "ref": "story.CHAINS.yasokhi.1.scene.0.2",
+   "who": "lina",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Aku dombanya! Rozi mesinnya. Dia terus bunyi bip ke orang-orang."
+  },
+  {
+   "en": "Beep. Watering. Beep. This week I'm going to be a machine.",
+   "ref": "story.CHAINS.yasokhi.1.scene.1.2",
+   "who": "rozi",
+   "mood": "proud",
+   "max": null,
+   "tr": "Bip. Menyiram. Bip. Minggu ini aku mau jadi mesin."
+  },
+  {
+   "en": "And who do you think the farmer is? They dressed up as you. Muddy trousers, phone in the pocket.",
+   "ref": "story.CHAINS.yasokhi.1.scene.2.2",
+   "who": "ina_yasokhi",
+   "mood": "happy",
+   "max": null,
+   "tr": "Dan menurutmu siapa petaninya? Mereka berdandan jadi kamu. Celana berlumpur, ponsel di saku."
+  },
+  {
+   "en": "I don't look at my phone that much. ...Fine. I do.",
+   "ref": "story.CHAINS.yasokhi.1.scene.3.2",
+   "who": "me",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Saya tidak sesering itu lihat ponsel. ...Ya sudah. Memang sering."
+  },
+  {
+   "en": "In my day school plays had a real buffalo. It ate the scenery. This was better. Don't tell my day.",
+   "ref": "story.CHAINS.yasokhi.1.scene.4.2",
+   "who": "yasokhi",
+   "mood": "proud",
+   "max": null,
+   "tr": "Zamanku dulu drama sekolah pakai kerbau sungguhan. Dekorasinya dia makan. Yang ini lebih bagus. Jangan bilang ke zamanku."
+  },
+  {
+   "en": "He came on the morning bus. He fixed the roof before he took his shoes off.",
+   "ref": "story.CHAINS.yasokhi.2.scene.0.2",
+   "who": "ina_yasokhi",
+   "mood": "crying",
+   "max": null,
+   "tr": "Dia datang naik bus pagi. Dia memperbaiki atap sebelum melepas sepatu."
+  },
+  {
+   "en": "He hasn't said a word to me. He fixed my roof. That is a word, I suppose.",
+   "ref": "story.CHAINS.yasokhi.2.scene.1.2",
+   "who": "yasokhi",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Dia belum bicara sepatah kata pun padaku. Dia memperbaiki atapku. Itu juga sepatah kata, kurasa."
+  },
+  {
+   "en": "He told me he read about the PLC farm in a newspaper in Batam. Molaö, in a Batam newspaper. He kept the page.",
+   "ref": "story.CHAINS.yasokhi.2.scene.2.2",
+   "who": "ina_yasokhi",
+   "mood": "proud",
+   "max": null,
+   "tr": "Katanya dia baca soal kebun PLC itu di koran di Batam. Molaö, di koran Batam. Halamannya dia simpan."
+  },
+  {
+   "en": "Ama Yasokhi keeps looking at the new roof. Then at Ferry. Then at the roof.",
+   "ref": "story.CHAINS.yasokhi.2.scene.3.2",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Ama Yasokhi terus memandangi atap baru. Lalu Ferry. Lalu atapnya lagi."
+  },
+  {
+   "en": "Here, a photo of all of us. You're in it. You're family now. Sit, sit. Manga ita!",
+   "ref": "story.CHAINS.yasokhi.2.scene.4.2",
+   "who": "ina_yasokhi",
+   "mood": "happy",
+   "max": null,
+   "tr": "Ini, foto kita semua. Kamu ada di situ. Kamu keluarga sekarang. Duduk, duduk. Manga ita!"
+  },
+  {
+   "en": "Manga ita! Fifty years. Not five plates: nine. Nella came too. Sit, sit, everybody sit.",
+   "ref": "story.CHAINS.yasokhi.3.scene.0.2",
+   "who": "ina_yasokhi",
+   "mood": "happy",
+   "max": null,
+   "tr": "Manga ita! Lima puluh tahun. Bukan lima piring: sembilan. Nella juga datang. Duduk, duduk, semua duduk."
+  },
+  {
+   "en": "Ferry. Thirty-six letters. One a month. I never posted one. Here. The tin.",
+   "ref": "story.CHAINS.yasokhi.3.scene.1.2",
+   "who": "yasokhi",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Ferry. Tiga puluh enam surat. Satu tiap bulan. Tak satu pun kukirim. Ini. Kalengnya."
+  },
+  {
+   "en": "And Pak Ndruru finally told me about the money with no name. I knew, Ferry. You slant your letters like your father.",
+   "ref": "story.CHAINS.yasokhi.3.scene.2.2",
+   "who": "ina_yasokhi",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Dan Pak Ndruru akhirnya cerita soal uang tanpa nama itu. Aku sudah tahu, Ferry. Tulisanmu miring seperti bapakmu."
+  },
+  {
+   "en": "He read the first one aloud. My own letter, to me. Fifty years married and I've never been so embarrassed.",
+   "ref": "story.CHAINS.yasokhi.3.scene.3.2",
+   "who": "yasokhi",
+   "mood": "crying",
+   "max": null,
+   "tr": "Dia membacakan yang pertama keras-keras. Suratku sendiri, untukku. Lima puluh tahun menikah dan aku belum pernah semalu ini."
+  },
+  {
+   "en": "A field is not sold. But a carpenter can build a house on it. With his son. If his son will hold the other end.",
+   "ref": "story.CHAINS.yasokhi.3.scene.4.2",
+   "who": "yasokhi",
+   "mood": "determined",
+   "max": null,
+   "tr": "Ladang tidak dijual. Tapi tukang kayu boleh membangun rumah di atasnya. Bersama anaknya. Kalau anaknya mau memegang ujung yang satu lagi."
+  },
+  {
+   "en": "Ferry took a pinch of soil and a seed out of his pocket. His Kawöla. Three years in Batam. He planted it by the new posts.",
+   "ref": "story.CHAINS.yasokhi.3.scene.5.2",
+   "who": "me",
+   "mood": "happy",
+   "max": null,
+   "tr": "Ferry mengeluarkan sejumput tanah dan sebutir biji dari sakunya. Kawöla-nya. Tiga tahun di Batam. Ia menanamnya di dekat tiang-tiang baru."
+  },
+  {
+   "en": "Say 'aaa', everybody. The table's heartbeat is very fast but happy.",
+   "ref": "story.CHAINS.yasokhi.3.scene.6.2",
+   "who": "lina",
+   "mood": "happy",
+   "max": null,
+   "tr": "Bilang 'aaa', semuanya. Detak jantung mejanya cepat sekali, tapi bahagia."
+  },
+  {
+   "en": "Take the string. My kite string, 1978. The kite is always new; the string holds. Like this table.",
+   "ref": "story.CHAINS.yasokhi.3.scene.7.2",
+   "who": "yasokhi",
+   "mood": "proud",
+   "max": null,
+   "tr": "Ambil benang ini. Benang layanganku, 1978. Layangannya selalu baru; benangnya tetap kuat. Seperti meja ini."
+  },
+  {
+   "en": "This week I'm going to be a postman. Beep.",
+   "ref": "story.CHAINS.yasokhi.3.scene.8.2",
+   "who": "rozi",
+   "mood": "proud",
+   "max": null,
+   "tr": "Minggu ini aku mau jadi tukang pos. Bip."
+  },
+  {
+   "en": "The engine that coughs",
+   "ref": "story.CHAINS.dodo.0.title",
+   "who": "dodo",
+   "mood": null,
+   "max": null,
+   "tr": "Mesin yang batuk-batuk"
+  },
+  {
+   "en": "Out past the reef",
+   "ref": "story.CHAINS.dodo.1.title",
+   "who": "dodo",
+   "mood": null,
+   "max": null,
+   "tr": "Melewati karang"
+  },
+  {
+   "en": "The captain's first catch",
+   "ref": "story.CHAINS.dodo.2.title",
+   "who": "dodo",
+   "mood": null,
+   "max": null,
+   "tr": "Tangkapan pertama sang kapten"
+  },
+  {
+   "en": "Swimming lessons",
+   "ref": "story.CHAINS.dodo.3.title",
+   "who": "dodo",
+   "mood": null,
+   "max": null,
+   "tr": "Les berenang"
+  },
+  {
+   "en": "My boat's engine coughs like an old man. Little Dodo says you're good with machines. Bring a pipe kit?",
+   "ref": "story.CHAINS.dodo.0.ask",
+   "who": "dodo",
+   "mood": null,
+   "max": null,
+   "tr": "Mesin perahuku batuk-batuk seperti orang tua. Kata Dodo Kecil kamu jago soal mesin. Bawakan satu set pipa?"
+  },
+  {
+   "en": "Little Dodo wants to take the boat past Karang Hitam himself. Come with us, so his mother stops worrying. When you're at level 4.",
+   "ref": "story.CHAINS.dodo.1.ask",
+   "who": "dodo",
+   "mood": null,
+   "max": null,
+   "tr": "Dodo Kecil mau membawa perahu melewati Karang Hitam sendirian. Ikutlah dengan kami, supaya ibunya berhenti cemas. Kalau kamu sudah level 4."
+  },
+  {
+   "en": "Dodo's first catch from his own little boat. The first catch is never sold: he carries it to the oldest on our street who can't fish any more. Do you have a pond? You'll see why.",
+   "ref": "story.CHAINS.dodo.2.ask",
+   "who": "dodo",
+   "mood": null,
+   "max": null,
+   "tr": "Tangkapan pertama Dodo dari perahu kecilnya sendiri. Tangkapan pertama tidak pernah dijual: dia membawanya ke orang tertua di jalan kami yang sudah tak bisa melaut. Kamu punya kolam? Nanti kamu lihat kenapa."
+  },
+  {
+   "en": "Your pond, at dawn. Bring nobody. Bring three eggs and two mangoes for after. Dodo is going to teach me something. I need a witness who laughs quietly.",
+   "ref": "story.CHAINS.dodo.3.ask",
+   "who": "dodo",
+   "mood": null,
+   "max": null,
+   "tr": "Kolammu, waktu fajar. Jangan ajak siapa-siapa. Bawa tiga telur dan dua mangga untuk sesudahnya. Dodo mau mengajariku sesuatu. Aku butuh saksi yang tertawanya pelan."
+  },
+  {
+   "en": "Hear that? Cough, cough, then nothing. Like Pak Imam on the third verse.",
+   "ref": "story.CHAINS.dodo.0.scene.0.2",
+   "who": "dodo",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Dengar itu? Batuk, batuk, lalu diam. Seperti Pak Imam di bait ketiga."
+  },
+  {
+   "en": "The fuel line's split. New hose, new clamp. Try it.",
+   "ref": "story.CHAINS.dodo.0.scene.1.2",
+   "who": "me",
+   "mood": "happy",
+   "max": null,
+   "tr": "Selang bahan bakarnya pecah. Selang baru, klem baru. Coba."
+  },
+  {
+   "en": "It purrs! Papa, it purrs!",
+   "ref": "story.CHAINS.dodo.0.scene.2.2",
+   "who": "dodo_kid",
+   "mood": "starstruck",
+   "max": null,
+   "tr": "Mendengkur! Papa, mesinnya mendengkur!"
+  },
+  {
+   "en": "Your grandfather rebuilt this engine on his kitchen floor. Your grandmother stepped over pistons for a month.",
+   "ref": "story.CHAINS.dodo.0.scene.3.2",
+   "who": "dodo",
+   "mood": "proud",
+   "max": null,
+   "tr": "Kakekmu membongkar-pasang mesin ini di lantai dapurnya. Nenekmu melangkahi piston selama sebulan."
+  },
+  {
+   "en": "Take some fish. And don't tell Halimah it was this simple. She married a man who fixes things.",
+   "ref": "story.CHAINS.dodo.0.scene.4.2",
+   "who": "dodo",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Bawa ikan sedikit. Dan jangan bilang Halimah ini segampang itu. Dia menikahi lelaki yang bisa membetulkan barang."
+  },
+  {
+   "en": "Dodo. The vest. Wear the vest.",
+   "ref": "story.CHAINS.dodo.1.scene.0.2",
+   "who": "dodo",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Dodo. Rompinya. Pakai rompinya."
+  },
+  {
+   "en": "Papa, you're wearing two.",
+   "ref": "story.CHAINS.dodo.1.scene.1.2",
+   "who": "dodo_kid",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Papa, Papa pakai dua."
+  },
+  {
+   "en": "Left of the black rock, then straight. Papa, stop pointing. Siap, Kapten, I know.",
+   "ref": "story.CHAINS.dodo.1.scene.2.2",
+   "who": "dodo_kid",
+   "mood": "determined",
+   "max": null,
+   "tr": "Kiri batu hitam, lalu lurus. Papa, berhenti menunjuk. Siap, Kapten, aku tahu."
+  },
+  {
+   "en": "He didn't need me. Not once. The sea decides, and today it decided he's ready.",
+   "ref": "story.CHAINS.dodo.1.scene.3.2",
+   "who": "dodo",
+   "mood": "proud",
+   "max": null,
+   "tr": "Dia tidak butuh aku. Sekali pun tidak. Laut yang memutuskan, dan hari ini laut memutuskan dia siap."
+  },
+  {
+   "en": "I needed a bucket, once or twice.",
+   "ref": "story.CHAINS.dodo.1.scene.4.2",
+   "who": "me",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Aku yang butuh ember, sekali dua kali."
+  },
+  {
+   "en": "Twice is good for a farmer. Halimah needed four, the first time. Don't tell her I counted.",
+   "ref": "story.CHAINS.dodo.1.scene.5.2",
+   "who": "dodo",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Dua kali itu bagus untuk petani. Halimah butuh empat, pertama kali. Jangan bilang ke dia aku menghitung."
+  },
+  {
+   "en": "Twelve fish! From my boat! I'm not even cleaning them. That's the rule, Papa said.",
+   "ref": "story.CHAINS.dodo.2.scene.0.2",
+   "who": "dodo_kid",
+   "mood": "proud",
+   "max": null,
+   "tr": "Dua belas ikan! Dari perahuku! Aku bahkan tidak membersihkannya. Itu aturannya, kata Papa."
+  },
+  {
+   "en": "Up from the jetty, wet, to Pak Usman. Ninety. He mends nets with his toes now. He taught my father.",
+   "ref": "story.CHAINS.dodo.2.scene.1.2",
+   "who": "dodo",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Naik dari dermaga, masih basah, ke Pak Usman. Sembilan puluh tahun. Sekarang dia menambal jaring pakai jari kaki. Dia yang mengajari bapakku."
+  },
+  {
+   "en": "Pak Usman, these are yours. My first catch. The Odulö. ...Is that how you say it?",
+   "ref": "story.CHAINS.dodo.2.scene.2.2",
+   "who": "dodo_kid",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Pak Usman, ini punya Bapak. Tangkapan pertamaku. Odulö. ...Begitu kan bilangnya?"
+  },
+  {
+   "en": "He gave the boy one thing back, like you're meant to: a net knot for the boat, and advice.",
+   "ref": "story.CHAINS.dodo.2.scene.3.2",
+   "who": "dodo",
+   "mood": "proud",
+   "max": null,
+   "tr": "Dia memberi satu balasan untuk anak itu, seperti seharusnya: simpul jaring untuk perahunya, dan nasihat."
+  },
+  {
+   "en": "He said he can't eat twelve fish. Six in the Mendrofa pond to grow, and bring him one a week. Forever.",
+   "ref": "story.CHAINS.dodo.2.scene.4.2",
+   "who": "dodo_kid",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Katanya dia tidak bisa makan dua belas ikan. Enam masuk kolam Mendrofa biar besar, dan bawakan dia satu tiap minggu. Selamanya."
+  },
+  {
+   "en": "Your pond's good water. Make it bigger, put a jetty on it, and people would pay to fish there. An empang.",
+   "ref": "story.CHAINS.dodo.2.scene.5.2",
+   "who": "dodo",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Air kolammu bagus. Perbesar, pasang dermaga, pasti orang mau bayar untuk mancing di situ. Empang."
+  },
+  {
+   "en": "A fishing spot for the whole coast. I'll write that in the notebook.",
+   "ref": "story.CHAINS.dodo.2.scene.6.2",
+   "who": "me",
+   "mood": "starstruck",
+   "max": null,
+   "tr": "Tempat mancing untuk seluruh pesisir. Kutulis di buku catatan."
+  },
+  {
+   "en": "Thirty years on the water. I can swim four strokes. Five, if a shark is watching.",
+   "ref": "story.CHAINS.dodo.3.scene.0.2",
+   "who": "dodo",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Tiga puluh tahun di laut. Aku bisa berenang empat kayuhan. Lima, kalau ada hiu yang menonton."
+  },
+  {
+   "en": "Kick from the hips, Papa. You're splashing the fish. They're Pak Usman's fish.",
+   "ref": "story.CHAINS.dodo.3.scene.1.2",
+   "who": "dodo_kid",
+   "mood": "determined",
+   "max": null,
+   "tr": "Tendang dari pinggul, Papa. Ikannya kecipratan. Itu ikannya Pak Usman."
+  },
+  {
+   "en": "He let go. He let go of me. I'm... doing it?",
+   "ref": "story.CHAINS.dodo.3.scene.2.2",
+   "who": "dodo",
+   "mood": "shocked",
+   "max": null,
+   "tr": "Dia melepas. Dia melepasku. Aku... bisa?"
+  },
+  {
+   "en": "Siap, Kapten! Twelve strokes! New record!",
+   "ref": "story.CHAINS.dodo.3.scene.3.2",
+   "who": "dodo_kid",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Siap, Kapten! Dua belas kayuhan! Rekor baru!"
+  },
+  {
+   "en": "Most of the old men never learned. I swore my son would swim. I forgot to swear it for me.",
+   "ref": "story.CHAINS.dodo.3.scene.4.2",
+   "who": "dodo",
+   "mood": "crying",
+   "max": null,
+   "tr": "Kebanyakan bapak-bapak tua tidak pernah belajar. Aku bersumpah anakku harus bisa berenang. Aku lupa bersumpah untuk diriku sendiri."
+  },
+  {
+   "en": "Don't tell Halimah. No. Tell Halimah. Tell her twelve. Alhamdulillah.",
+   "ref": "story.CHAINS.dodo.3.scene.5.2",
+   "who": "dodo",
+   "mood": "happy",
+   "max": null,
+   "tr": "Jangan bilang Halimah. Eh, bukan. Bilang Halimah. Bilang dua belas. Alhamdulillah."
+  },
+  {
+   "en": "Pak Usman's knot, the one from my Odulö. I tied you one. For your jetty. Or for Papa.",
+   "ref": "story.CHAINS.dodo.3.scene.6.2",
+   "who": "dodo_kid",
+   "mood": "proud",
+   "max": null,
+   "tr": "Simpul Pak Usman, yang dari Odulö-ku. Aku ikatkan satu untukmu. Untuk dermagamu. Atau untuk Papa."
+  },
+  {
+   "en": "A sick calf",
+   "ref": "story.CHAINS.zebua.0.title",
+   "who": "zebua",
+   "mood": null,
+   "max": null,
+   "tr": "Anak sapi yang sakit"
+  },
+  {
+   "en": "The vet exam",
+   "ref": "story.CHAINS.zebua.1.title",
+   "who": "zebua",
+   "mood": null,
+   "max": null,
+   "tr": "Ujian dokter hewan"
+  },
+  {
+   "en": "The scholarship",
+   "ref": "story.CHAINS.zebua.2.title",
+   "who": "zebua",
+   "mood": null,
+   "max": null,
+   "tr": "Beasiswa"
+  },
+  {
+   "en": "Ear tag number one",
+   "ref": "story.CHAINS.zebua.3.title",
+   "who": "zebua",
+   "mood": null,
+   "max": null,
+   "tr": "Anting telinga nomor satu"
+  },
+  {
+   "en": "One of our calves won't stand. Mama says wait, vets cost money. I don't want to wait. Do you have a vet kit?",
+   "ref": "story.CHAINS.zebua.0.ask",
+   "who": "zebua",
+   "mood": null,
+   "max": null,
+   "tr": "Salah satu anak sapi kami tidak mau berdiri. Kata Mama tunggu dulu, dokter hewan mahal. Aku tidak mau menunggu. Kamu punya kit dokter hewan?"
+  },
+  {
+   "en": "The entrance exam is next month. I need to practise on all kinds of animals. Keep two kinds of animals on your farm and let me visit?",
+   "ref": "story.CHAINS.zebua.1.ask",
+   "who": "zebua",
+   "mood": null,
+   "max": null,
+   "tr": "Ujian masuknya bulan depan. Aku harus latihan dengan segala macam hewan. Pelihara dua jenis hewan di kebunmu dan biarkan aku berkunjung?"
+  },
+  {
+   "en": "I passed! But the first term's fees are 1,500 coins. The village is collecting. Would you add your share?",
+   "ref": "story.CHAINS.zebua.2.ask",
+   "who": "zebua",
+   "mood": null,
+   "max": null,
+   "tr": "Aku lulus! Tapi biaya semester pertama 1.500 koin. Desa sedang patungan. Mau ikut menyumbang bagianmu?"
+  },
+  {
+   "en": "I'm home for the break, and your cow is due. The calf's turned wrong. dr. Rina holds the torch, you hold the cow. Bring two vet kits.",
+   "ref": "story.CHAINS.zebua.3.ask",
+   "who": "zebua",
+   "mood": null,
+   "max": null,
+   "tr": "Aku pulang liburan, dan sapimu mau melahirkan. Posisi anaknya terbalik. dr. Rina pegang senter, kamu pegang sapinya. Bawa dua kit dokter hewan."
+  },
+  {
+   "en": "Hold her head. Gently. Like that. Talk to her. No, not about Jakarta.",
+   "ref": "story.CHAINS.zebua.0.scene.0.2",
+   "who": "ita",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Pegang kepalanya. Pelan. Begitu. Ajak dia ngobrol. Bukan, jangan soal Jakarta."
+  },
+  {
+   "en": "Debora says wait. Debora is usually right. Ita is usually righter.",
+   "ref": "story.CHAINS.zebua.0.scene.1.2",
+   "who": "zebua",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Kata Debora tunggu. Debora biasanya benar. Ita biasanya lebih benar."
+  },
+  {
+   "en": "Seventy-two... seventy-four. Temperature's up. Shot here. Hold still, girl.",
+   "ref": "story.CHAINS.zebua.0.scene.2.2",
+   "who": "ita",
+   "mood": "determined",
+   "max": null,
+   "tr": "Tujuh puluh dua... tujuh puluh empat. Suhunya naik. Suntik di sini. Diam, cantik."
+  },
+  {
+   "en": "She's standing! Look at her wobble.",
+   "ref": "story.CHAINS.zebua.0.scene.3.2",
+   "who": "ita",
+   "mood": "happy",
+   "max": null,
+   "tr": "Dia berdiri! Lihat dia goyang-goyang."
+  },
+  {
+   "en": "Ita wants to be a vet. Real school, in Medan. We'll see. Hm. We'll see.",
+   "ref": "story.CHAINS.zebua.0.scene.4.2",
+   "who": "zebua",
+   "mood": "proud",
+   "max": null,
+   "tr": "Ita mau jadi dokter hewan. Sekolah beneran, di Medan. Kita lihat nanti. Hm. Kita lihat nanti."
+  },
+  {
+   "en": "Heart rate, temperature, teeth. Your animals are very patient.",
+   "ref": "story.CHAINS.zebua.1.scene.0.2",
+   "who": "ita",
+   "mood": "determined",
+   "max": null,
+   "tr": "Detak jantung, suhu, gigi. Hewan-hewanmu sabar sekali."
+  },
+  {
+   "en": "Except the hens. The hens are not patient.",
+   "ref": "story.CHAINS.zebua.1.scene.1.2",
+   "who": "ita",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Kecuali ayam. Ayam tidak sabar."
+  },
+  {
+   "en": "Hm. She practised on me last night. Said I'm 'overweight but cooperative'.",
+   "ref": "story.CHAINS.zebua.1.scene.2.2",
+   "who": "zebua",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Hm. Semalam dia latihan pakai saya. Katanya saya 'kelebihan berat badan tapi kooperatif'."
+  },
+  {
+   "en": "You'll pass. You talk to them like Grandpa talked to his tomatoes.",
+   "ref": "story.CHAINS.zebua.1.scene.3.2",
+   "who": "me",
+   "mood": "happy",
+   "max": null,
+   "tr": "Kamu pasti lulus. Kamu bicara pada mereka seperti Kakek bicara pada tomatnya."
+  },
+  {
+   "en": "dr. Rina says the exam is just animals who can't talk and examiners who won't. I can do both.",
+   "ref": "story.CHAINS.zebua.1.scene.4.2",
+   "who": "ita",
+   "mood": "proud",
+   "max": null,
+   "tr": "Kata dr. Rina, ujian itu cuma hewan yang tidak bisa bicara dan penguji yang tidak mau bicara. Aku sanggup dua-duanya."
+  },
+  {
+   "en": "The whole village. Even Koh Hendra, and he never gives anything away. Apparently.",
+   "ref": "story.CHAINS.zebua.2.scene.0.2",
+   "who": "ita",
+   "mood": "crying",
+   "max": null,
+   "tr": "Satu desa. Bahkan Koh Hendra, padahal dia tidak pernah memberi apa pun gratis. Katanya."
+  },
+  {
+   "en": "Debora sold Tuti. The big sow. Twenty years of piglets. She said a sow can't read, but Ita can.",
+   "ref": "story.CHAINS.zebua.2.scene.1.2",
+   "who": "zebua",
+   "mood": "sad",
+   "max": null,
+   "tr": "Debora menjual Tuti. Babi induk yang besar. Dua puluh tahun beranak. Katanya babi tidak bisa membaca, tapi Ita bisa."
+  },
+  {
+   "en": "Our girl, a vet. Hm. I said it out loud. Now it's true.",
+   "ref": "story.CHAINS.zebua.2.scene.2.2",
+   "who": "zebua",
+   "mood": "proud",
+   "max": null,
+   "tr": "Anak kami, dokter hewan. Hm. Sudah saya ucapkan keras-keras. Sekarang jadi benar."
+  },
+  {
+   "en": "Every holiday I'll look after your animals. In term, Yoel runs my rota and I check him by video. He hates it.",
+   "ref": "story.CHAINS.zebua.2.scene.3.2",
+   "who": "ita",
+   "mood": "determined",
+   "max": null,
+   "tr": "Tiap liburan aku yang merawat hewan-hewanmu. Waktu kuliah, Yoel yang pegang jadwalku dan aku cek dia lewat video. Dia benci itu."
+  },
+  {
+   "en": "And when I qualify, every day. That's a promise. Write it down. In pen.",
+   "ref": "story.CHAINS.zebua.2.scene.4.2",
+   "who": "ita",
+   "mood": "proud",
+   "max": null,
+   "tr": "Dan kalau aku sudah lulus, tiap hari. Itu janji. Catat. Pakai pulpen."
+  },
+  {
+   "en": "In pen. Like a vet.",
+   "ref": "story.CHAINS.zebua.2.scene.5.2",
+   "who": "me",
+   "mood": "happy",
+   "max": null,
+   "tr": "Pakai pulpen. Seperti dokter hewan."
+  },
+  {
+   "en": "Hold her head. Talk to her. Not about Jakarta, she doesn't care about Jakarta.",
+   "ref": "story.CHAINS.zebua.3.scene.0.2",
+   "who": "ita",
+   "mood": "determined",
+   "max": null,
+   "tr": "Pegang kepalanya. Ajak ngobrol. Jangan soal Jakarta, dia tidak peduli Jakarta."
+  },
+  {
+   "en": "Back legs first. I've done this on a plastic cow. Plastic cows don't kick.",
+   "ref": "story.CHAINS.zebua.3.scene.1.2",
+   "who": "ita",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Kaki belakang dulu. Aku pernah melakukannya di sapi plastik. Sapi plastik tidak menendang."
+  },
+  {
+   "en": "She's breathing. dr. Rina, she's breathing!",
+   "ref": "story.CHAINS.zebua.3.scene.2.2",
+   "who": "ita",
+   "mood": "happy",
+   "max": null,
+   "tr": "Dia bernapas. dr. Rina, dia bernapas!"
+  },
+  {
+   "en": "Hm. I'm not crying. The barn is dusty.",
+   "ref": "story.CHAINS.zebua.3.scene.3.2",
+   "who": "zebua",
+   "mood": "crying",
+   "max": null,
+   "tr": "Hm. Saya tidak menangis. Kandangnya berdebu."
+  },
+  {
+   "en": "She read me the vet books every night since she was eight. Now she writes in them.",
+   "ref": "story.CHAINS.zebua.3.scene.4.2",
+   "who": "zebua",
+   "mood": "proud",
+   "max": null,
+   "tr": "Dia membacakan buku-buku dokter hewan untuk saya tiap malam sejak umur delapan. Sekarang dia yang menulis di buku-buku itu."
+  },
+  {
+   "en": "Ear tag number one. Her name's yours. Don't argue, it's in pen.",
+   "ref": "story.CHAINS.zebua.3.scene.5.2",
+   "who": "ita",
+   "mood": "proud",
+   "max": null,
+   "tr": "Anting telinga nomor satu. Namanya namamu. Jangan membantah, sudah ditulis pakai pulpen."
+  },
+  {
+   "en": "The lost shipment",
+   "ref": "story.CHAINS.hendra.0.title",
+   "who": "hendra",
+   "mood": null,
+   "max": null,
+   "tr": "Kiriman yang hilang"
+  },
+  {
+   "en": "The price war",
+   "ref": "story.CHAINS.hendra.1.title",
+   "who": "hendra",
+   "mood": null,
+   "max": null,
+   "tr": "Perang harga"
+  },
+  {
+   "en": "Partners",
+   "ref": "story.CHAINS.hendra.2.title",
+   "who": "hendra",
+   "mood": null,
+   "max": null,
+   "tr": "Mitra"
+  },
+  {
+   "en": "Akong's abacus",
+   "ref": "story.CHAINS.hendra.3.title",
+   "who": "hendra",
+   "mood": null,
+   "max": null,
+   "tr": "Sempoa Akong"
+  },
+  {
+   "en": "A crate of seed packets went missing between Gawalo and Molaö. Pak Halawa might know. Get friendly with him and ask? Very urgent. Moderately urgent.",
+   "ref": "story.CHAINS.hendra.0.ask",
+   "who": "hendra",
+   "mood": null,
+   "max": null,
+   "tr": "Satu peti bungkus bibit hilang antara Gawalo dan Molaö. Mungkin Pak Halawa tahu. Akrabi dia dan tanyakan? Sangat mendesak. Lumayan mendesak."
+  },
+  {
+   "en": "A big supplier in Gawalo is undercutting me. Local produce is my answer. Three eggs and two milk for my shelf?",
+   "ref": "story.CHAINS.hendra.1.ask",
+   "who": "hendra",
+   "mood": null,
+   "max": null,
+   "tr": "Pemasok besar di Gawalo banting harga. Jawaban saya: hasil kebun lokal. Tiga telur dan dua susu untuk rak saya?"
+  },
+  {
+   "en": "Grow your farm to level 6 and I'll make you a partner in my seed business. Not a real partner. A seed partner. Very interesting.",
+   "ref": "story.CHAINS.hendra.2.ask",
+   "who": "hendra",
+   "mood": null,
+   "max": null,
+   "tr": "Kembangkan kebunmu sampai level 6, nanti saya jadikan mitra di usaha bibit saya. Bukan mitra sungguhan. Mitra bibit. Menarik sekali."
+  },
+  {
+   "en": "Imlek is coming. I want to close a book. Not the shop, a book. Come after hours with two truffles for the table, and bring Ina Mawar to laugh at me.",
+   "ref": "story.CHAINS.hendra.3.ask",
+   "who": "hendra",
+   "mood": null,
+   "max": null,
+   "tr": "Imlek sudah dekat. Saya mau menutup buku. Bukan tokonya, bukunya. Datang setelah jam tutup dengan dua truffle untuk meja, dan ajak Ina Mawar untuk menertawakan saya."
+  },
+  {
+   "en": "That crate? Under my driver's seat. It was raining, I kept it dry. Nobody asked for it.",
+   "ref": "story.CHAINS.hendra.0.scene.0.2",
+   "who": "halawa",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Peti itu? Di bawah kursi sopir saya. Waktu itu hujan, saya jaga biar kering. Tidak ada yang menanyakan."
+  },
+  {
+   "en": "Three weeks! Three weeks I phoned Gawalo, and it was under a seat in Molaö.",
+   "ref": "story.CHAINS.hendra.0.scene.1.2",
+   "who": "hendra",
+   "mood": "shocked",
+   "max": null,
+   "tr": "Tiga minggu! Tiga minggu saya menelepon Gawalo, ternyata di bawah kursi di Molaö."
+  },
+  {
+   "en": "Three generations of trading and the best warehouse in Molaö is a bus seat.",
+   "ref": "story.CHAINS.hendra.0.scene.2.2",
+   "who": "hendra",
+   "mood": "happy",
+   "max": null,
+   "tr": "Tiga generasi berdagang, dan gudang terbaik di Molaö ternyata kursi bus."
+  },
+  {
+   "en": "My grandfather came up from Gawalo in 1958 with one cart. Now look. Ten shelves and a fridge.",
+   "ref": "story.CHAINS.hendra.0.scene.3.2",
+   "who": "hendra",
+   "mood": "proud",
+   "max": null,
+   "tr": "Kakek saya datang dari Gawalo tahun 1958 dengan satu gerobak. Sekarang lihat. Sepuluh rak dan satu kulkas."
+  },
+  {
+   "en": "Pak Halawa, storage fee? ...No? Very interesting. Free storage. I'll write it in.",
+   "ref": "story.CHAINS.hendra.0.scene.4.2",
+   "who": "hendra",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Pak Halawa, biaya penyimpanan? ...Tidak? Menarik sekali. Penyimpanan gratis. Saya catat."
+  },
+  {
+   "en": "The city brings cheap eggs. I bring eggs from a farm with a PLC. Guess which sells.",
+   "ref": "story.CHAINS.hendra.1.scene.0.2",
+   "who": "hendra",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Kota bawa telur murah. Saya bawa telur dari kebun ber-PLC. Tebak mana yang laku."
+  },
+  {
+   "en": "And the supplier is courting Pak Budi's resort. Cheap eggs in, Molaö out. Not on my shelf.",
+   "ref": "story.CHAINS.hendra.1.scene.1.2",
+   "who": "hendra",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Dan pemasok itu sedang merayu resor Pak Budi. Telur murah masuk, Molaö keluar. Tidak di rak saya."
+  },
+  {
+   "en": "'PLC eggs.' You wrote that on the sign.",
+   "ref": "story.CHAINS.hendra.1.scene.2.2",
+   "who": "me",
+   "mood": "laugh",
+   "max": null,
+   "tr": "'Telur PLC.' Koh tulis itu di papan."
+  },
+  {
+   "en": "Marketing. Ci Ling says it's lying. It's not lying. The PLC watered the grass the hens walked on.",
+   "ref": "story.CHAINS.hendra.1.scene.3.2",
+   "who": "hendra",
+   "mood": "proud",
+   "max": null,
+   "tr": "Pemasaran. Kata Ci Ling itu bohong. Bukan bohong. PLC-nya menyiram rumput yang diinjak ayam-ayam itu."
+  },
+  {
+   "en": "Sold out by noon. Here: two market days on me. Friends' price. Almost free.",
+   "ref": "story.CHAINS.hendra.1.scene.4.2",
+   "who": "hendra",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Habis sebelum siang. Ini: dua hari pasar, saya yang tanggung. Harga teman. Hampir gratis."
+  },
+  {
+   "en": "A counter just for seeds, with the rare ones from the city at the front. For partners, cost price.",
+   "ref": "story.CHAINS.hendra.2.scene.0.2",
+   "who": "hendra",
+   "mood": "proud",
+   "max": null,
+   "tr": "Konter khusus bibit, dengan bibit langka dari kota di depan. Untuk mitra, harga modal."
+  },
+  {
+   "en": "Koh Hendra, giving something at cost price?",
+   "ref": "story.CHAINS.hendra.2.scene.1.2",
+   "who": "me",
+   "mood": "starstruck",
+   "max": null,
+   "tr": "Koh Hendra, memberi sesuatu dengan harga modal?"
+  },
+  {
+   "en": "Pak Budi offered me 'exclusive supplier'. My exclusives are the people who owe me money. Which is everybody.",
+   "ref": "story.CHAINS.hendra.2.scene.2.2",
+   "who": "hendra",
+   "mood": "determined",
+   "max": null,
+   "tr": "Pak Budi menawari saya jadi 'pemasok eksklusif'. Eksklusif saya itu orang-orang yang berutang pada saya. Yaitu semua orang."
+  },
+  {
+   "en": "So I said no. Then I said it again, louder, so Ina Mawar could hear it across the pasar.",
+   "ref": "story.CHAINS.hendra.2.scene.3.2",
+   "who": "hendra",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Jadi saya bilang tidak. Lalu saya bilang lagi, lebih keras, supaya Ina Mawar dengar dari seberang pasar."
+  },
+  {
+   "en": "Don't tell anyone about the cost price. My reputation.",
+   "ref": "story.CHAINS.hendra.2.scene.4.2",
+   "who": "hendra",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Jangan bilang siapa-siapa soal harga modal itu. Reputasi saya."
+  },
+  {
+   "en": "The bon book. Twenty years of rice on credit. Kerosene. School shoes. Nobody paid. I never asked.",
+   "ref": "story.CHAINS.hendra.3.scene.0.2",
+   "who": "hendra",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Buku bon. Dua puluh tahun beras utang. Minyak tanah. Sepatu sekolah. Tidak ada yang bayar. Saya tidak pernah menagih."
+  },
+  {
+   "en": "Koh! Half the market owes you, and you let me call you stingy for twenty years?",
+   "ref": "story.CHAINS.hendra.3.scene.1.2",
+   "who": "mawar",
+   "mood": "shocked",
+   "max": null,
+   "tr": "Koh! Separuh pasar berutang padamu, dan kamu biarkan aku menyebutmu pelit dua puluh tahun?"
+  },
+  {
+   "en": "Good for business. Nobody borrows from a generous man. They borrow from a stingy one and feel clever.",
+   "ref": "story.CHAINS.hendra.3.scene.2.2",
+   "who": "hendra",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Bagus untuk bisnis. Tidak ada yang mau berutang pada orang dermawan. Mereka berutang pada yang pelit, lalu merasa pintar."
+  },
+  {
+   "en": "After the big quake your grandfather paid a month ahead for the village. 'Put it in your little book.' He knew.",
+   "ref": "story.CHAINS.hendra.3.scene.3.2",
+   "who": "hendra",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Sesudah gempa besar, kakekmu membayar sebulan di muka untuk desa. 'Masukkan ke buku kecilmu.' Dia tahu."
+  },
+  {
+   "en": "New year, clean ledger. Ci Ling says I can forgive it all if I stop pretending. Very interesting deal. Accepted.",
+   "ref": "story.CHAINS.hendra.3.scene.4.2",
+   "who": "hendra",
+   "mood": "determined",
+   "max": null,
+   "tr": "Tahun baru, buku bersih. Kata Ci Ling saya boleh menghapus semuanya asal berhenti pura-pura. Kesepakatan yang menarik sekali. Diterima."
+  },
+  {
+   "en": "Kevin wants an app. You get the abacus. You know how to count what matters.",
+   "ref": "story.CHAINS.hendra.3.scene.5.2",
+   "who": "hendra",
+   "mood": "proud",
+   "max": null,
+   "tr": "Kevin mau aplikasi. Kamu dapat sempoanya. Kamu tahu cara menghitung yang penting."
+  },
+  {
+   "en": "I'm still telling everyone you're stingy.",
+   "ref": "story.CHAINS.hendra.3.scene.6.2",
+   "who": "mawar",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Aku tetap akan bilang ke semua orang kamu pelit."
+  },
+  {
+   "en": "Please. My reputation.",
+   "ref": "story.CHAINS.hendra.3.scene.7.2",
+   "who": "hendra",
+   "mood": "happy",
+   "max": null,
+   "tr": "Tolong. Reputasi saya."
+  },
+  {
+   "en": "Who's buying?",
+   "ref": "story.CHAINS.mawar.0.title",
+   "who": "mawar",
+   "mood": null,
+   "max": null,
+   "tr": "Siapa yang beli?"
+  },
+  {
+   "en": "The resort man",
+   "ref": "story.CHAINS.mawar.1.title",
+   "who": "mawar",
+   "mood": null,
+   "max": null,
+   "tr": "Orang resor itu"
+  },
+  {
+   "en": "The seed trail",
+   "ref": "story.CHAINS.mawar.2.title",
+   "who": "mawar",
+   "mood": null,
+   "max": null,
+   "tr": "Jejak bibit"
+  },
+  {
+   "en": "Read it to me",
+   "ref": "story.CHAINS.mawar.3.title",
+   "who": "mawar",
+   "mood": null,
+   "max": null,
+   "tr": "Bacakan untukku"
+  },
+  {
+   "en": "Every price in Pasar Molaö goes through my ears. Bring me two eggs and I'll tell you who's buying what.",
+   "ref": "story.CHAINS.mawar.0.ask",
+   "who": "mawar",
+   "mood": null,
+   "max": null,
+   "tr": "Setiap harga di Pasar Molaö lewat telingaku. Bawakan aku dua telur, nanti kuberi tahu siapa beli apa."
+  },
+  {
+   "en": "That Jakarta man asks everyone the price of things. Pak Budi. Get to know him: I want to know what he's up to.",
+   "ref": "story.CHAINS.mawar.1.ask",
+   "who": "mawar",
+   "mood": null,
+   "max": null,
+   "tr": "Orang Jakarta itu tanya harga apa saja ke semua orang. Pak Budi. Kenalan dengan dia: aku mau tahu apa rencananya."
+  },
+  {
+   "en": "I heard about old seeds nobody wants. Reach level 5 and I'll tell you where.",
+   "ref": "story.CHAINS.mawar.2.ask",
+   "who": "mawar",
+   "mood": null,
+   "max": null,
+   "tr": "Aku dengar soal bibit lama yang tak diinginkan siapa pun. Capai level 5, nanti kuberi tahu di mana."
+  },
+  {
+   "en": "Close the stall with me tonight. Bring your eyes. Mine are fine for prices.",
+   "ref": "story.CHAINS.mawar.3.ask",
+   "who": "mawar",
+   "mood": null,
+   "max": null,
+   "tr": "Tutup lapak bersamaku malam ini. Bawa matamu. Mataku cuma bagus untuk harga."
+  },
+  {
+   "en": "Chili's up on Thursdays, the Talewu women pickle. Mangoes drop after rain. Eggs never drop. Eggs are loyal.",
+   "ref": "story.CHAINS.mawar.0.scene.0.2",
+   "who": "mawar",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Cabai naik tiap Kamis, ibu-ibu Talewu bikin acar. Mangga turun sesudah hujan. Telur tidak pernah turun. Telur itu setia."
+  },
+  {
+   "en": "And your grandfather? Always sold early, always went home at noon for his nap.",
+   "ref": "story.CHAINS.mawar.0.scene.1.2",
+   "who": "mawar",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Dan kakekmu? Selalu jualan pagi-pagi, selalu pulang tengah hari untuk tidur siang."
+  },
+  {
+   "en": "Mondays he bought one boiled egg 'for the bus'. Exact coins, wrapped in a torn page from his notebook.",
+   "ref": "story.CHAINS.mawar.0.scene.2.2",
+   "who": "mawar",
+   "mood": "happy",
+   "max": null,
+   "tr": "Tiap Senin dia beli satu telur rebus 'untuk di bus'. Uang pas, dibungkus sobekan halaman buku catatannya."
+  },
+  {
+   "en": "I kept one wrapper. Look. Half a drawing. Six years I've stared at it. It's not a price, that much I know.",
+   "ref": "story.CHAINS.mawar.0.scene.3.2",
+   "who": "mawar",
+   "mood": "proud",
+   "max": null,
+   "tr": "Satu bungkusnya kusimpan. Lihat. Setengah gambar. Enam tahun kupandangi. Ini bukan harga, itu saja yang aku tahu."
+  },
+  {
+   "en": "It's a rung of the GH-1 program: the pump interlock. Grandpa paid for an egg with my favourite page.",
+   "ref": "story.CHAINS.mawar.0.scene.4.2",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Ini satu rung program GH-1: interlock pompa. Kakek membayar telur pakai halaman favorit saya."
+  },
+  {
+   "en": "He asked me how much for the market. The whole market. Like Pasar Molaö was a bag of chilies.",
+   "ref": "story.CHAINS.mawar.1.scene.0.2",
+   "who": "mawar",
+   "mood": "shocked",
+   "max": null,
+   "tr": "Dia tanya ke aku berapa harga pasar. Seluruh pasar. Seolah Pasar Molaö itu sekantong cabai."
+  },
+  {
+   "en": "Ina, I think he asked how much it costs to rent a stall.",
+   "ref": "story.CHAINS.mawar.1.scene.1.2",
+   "who": "me",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Ina, sepertinya dia tanya berapa sewa satu lapak."
+  },
+  {
+   "en": "Same thing, in a Jakarta mouth. First the rent, then a roof, then a kiosk row with a fence round it.",
+   "ref": "story.CHAINS.mawar.1.scene.2.2",
+   "who": "mawar",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Sama saja, di mulut orang Jakarta. Pertama sewa, lalu atap, lalu deretan kios berpagar."
+  },
+  {
+   "en": "Thirty years this tarp has stood on this spot. Yanus put the poles in. Eleven years gone, and they still stand.",
+   "ref": "story.CHAINS.mawar.1.scene.3.2",
+   "who": "mawar",
+   "mood": "sad",
+   "max": null,
+   "tr": "Tiga puluh tahun terpal ini berdiri di tempat ini. Yanus yang pasang tiangnya. Sudah sebelas tahun dia pergi, dan tiangnya masih berdiri."
+  },
+  {
+   "en": "So we keep our eyes open. The market hears everything, and I hear the market.",
+   "ref": "story.CHAINS.mawar.1.scene.4.2",
+   "who": "mawar",
+   "mood": "determined",
+   "max": null,
+   "tr": "Jadi kita pasang mata. Pasar mendengar semuanya, dan aku mendengar pasar."
+  },
+  {
+   "en": "Pak Budi asks questions the way Ina Mawar sells eggs: cheerfully, and to everyone.",
+   "ref": "story.CHAINS.mawar.1.scene.5.2",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Pak Budi bertanya seperti Ina Mawar menjual telur: dengan ceria, dan ke semua orang."
+  },
+  {
+   "en": "The old agriculture office in Gawalo keeps seeds from the 1980s. Island rice, beans, and vanilla someone planted when the price went mad.",
+   "ref": "story.CHAINS.mawar.2.scene.0.2",
+   "who": "mawar",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Kantor pertanian lama di Gawalo menyimpan bibit dari tahun 1980-an. Padi pulau, kacang, dan vanili yang ditanam orang waktu harganya gila-gilaan."
+  },
+  {
+   "en": "Start with the vanilla. It pays for the rest. Rice is for love, vanilla is for school fees.",
+   "ref": "story.CHAINS.mawar.2.scene.1.2",
+   "who": "mawar",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Mulai dari vanili. Itu yang membayar sisanya. Padi untuk cinta, vanili untuk uang sekolah."
+  },
+  {
+   "en": "How do you know what's in a seed store nobody visits?",
+   "ref": "story.CHAINS.mawar.2.scene.2.2",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Dari mana Ina tahu isi gudang bibit yang tak pernah dikunjungi orang?"
+  },
+  {
+   "en": "The man there reads me the labels over the phone. My eyes are for prices. Anyway.",
+   "ref": "story.CHAINS.mawar.2.scene.3.2",
+   "who": "mawar",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Bapak di sana membacakan labelnya lewat telepon. Mataku untuk harga. Sudahlah."
+  },
+  {
+   "en": "Nobody goes. You would. You've got the face of somebody who'd go.",
+   "ref": "story.CHAINS.mawar.2.scene.4.2",
+   "who": "mawar",
+   "mood": "happy",
+   "max": null,
+   "tr": "Tidak ada yang pergi ke sana. Kamu pasti mau. Tampangmu tampang orang yang bakal pergi."
+  },
+  {
+   "en": "Six letters. One every Natal, in my cash tin. I know the first word. Elisabet. Nobody calls me that.",
+   "ref": "story.CHAINS.mawar.3.scene.0.2",
+   "who": "mawar",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Enam surat. Satu tiap Natal, di kaleng uangku. Aku tahu kata pertamanya. Elisabet. Tidak ada yang memanggilku begitu."
+  },
+  {
+   "en": "'Elisabet. Your stall is the first thing I look for on my round, and the last thing I think of at night.'",
+   "ref": "story.CHAINS.mawar.3.scene.1.2",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": "'Elisabet. Lapakmu hal pertama yang kucari saat keliling, dan hal terakhir yang kupikirkan di malam hari.'"
+  },
+  {
+   "en": "You knew, that day with the price list. You kept quiet. That's rarer than eggs.",
+   "ref": "story.CHAINS.mawar.3.scene.2.2",
+   "who": "mawar",
+   "mood": "sad",
+   "max": null,
+   "tr": "Kamu sudah tahu, hari itu dengan daftar harga. Kamu diam saja. Itu lebih langka daripada telur."
+  },
+  {
+   "en": "Six years. And I thought he was writing to complain about the price of onions.",
+   "ref": "story.CHAINS.mawar.3.scene.3.2",
+   "who": "mawar",
+   "mood": "crying",
+   "max": null,
+   "tr": "Enam tahun. Dan kukira dia menulis untuk mengeluh soal harga bawang."
+  },
+  {
+   "en": "Don't you dare tell the market I cried. I'll tell them you squeezed tomatoes.",
+   "ref": "story.CHAINS.mawar.3.scene.4.2",
+   "who": "mawar",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Awas kalau kamu bilang ke pasar aku menangis. Nanti kubilang kamu suka memencet-mencet tomat."
+  },
+  {
+   "en": "Write this. 'Filemon. I couldn't read your letters. Now I have. The answer to all six: ask me out loud.'",
+   "ref": "story.CHAINS.mawar.3.scene.5.2",
+   "who": "mawar",
+   "mood": "determined",
+   "max": null,
+   "tr": "Tulis ini. 'Filemon. Dulu aku tidak bisa membaca suratmu. Sekarang sudah. Jawaban untuk keenamnya: tanya aku langsung.'"
+  },
+  {
+   "en": "Seal it. Give it to him. And take the scarf: red, so I can always find you in a crowd.",
+   "ref": "story.CHAINS.mawar.3.scene.6.2",
+   "who": "mawar",
+   "mood": "happy",
+   "max": null,
+   "tr": "Segel. Berikan padanya. Dan ambil selendang ini: merah, supaya aku selalu bisa menemukanmu di keramaian."
+  }
+ ]
+}

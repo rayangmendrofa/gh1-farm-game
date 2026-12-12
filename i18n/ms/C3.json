@@ -1,0 +1,1332 @@
+{
+ "_meta": {
+  "chunk": "C3",
+  "lang": "ms",
+  "source_rev": "1c03b37"
+ },
+ "entries": [
+  {
+   "en": "Twelve turns at noon",
+   "ref": "cuts_neighbours_elders.CUTS.sari_h4.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dua belas putaran tengah hari",
+   "also": [
+    "cuts_neighbours_elders.CUTS.sari_h4_told.title"
+   ]
+  },
+  {
+   "en": "Bu Sari! The north beds are drying out, the pump's making a noise, and I still haven't even...",
+   "ref": "cuts_neighbours_elders.CUTS.sari_h4.script.9.3",
+   "who": "me",
+   "mood": "wipe_sweat",
+   "max": null,
+   "tr": "Bu Sari! Batas utara makin kering, pam berbunyi pelik, dan saya belum pun...",
+   "also": [
+    "cuts_neighbours_elders.CUTS.sari_h4_told.script.9.3"
+   ]
+  },
+  {
+   "en": "...Bu Sari?",
+   "ref": "cuts_neighbours_elders.CUTS.sari_h4.script.11.3",
+   "who": "me",
+   "mood": "confused",
+   "max": null,
+   "tr": "...Bu Sari?",
+   "also": [
+    "cuts_neighbours_elders.CUTS.sari_h4_told.script.11.3"
+   ]
+  },
+  {
+   "en": "It's twelve.",
+   "ref": "cuts_neighbours_elders.CUTS.sari_h4.script.12.3",
+   "who": "sari",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Sudah pukul dua belas.",
+   "also": [
+    "cuts_neighbours_elders.CUTS.sari_h4_told.script.12.3"
+   ]
+  },
+  {
+   "en": "Molombase, nak. The beds will still be dry at one. Dry is very patient.",
+   "ref": "cuts_neighbours_elders.CUTS.sari_h4.script.16.3",
+   "who": "sari",
+   "mood": "happy",
+   "max": null,
+   "tr": "Molombase, nak. Pukul satu nanti batas itu masih kering. Kering ini sangat sabar.",
+   "also": [
+    "cuts_neighbours_elders.CUTS.sari_h4_told.script.16.3"
+   ]
+  },
+  {
+   "en": "Eh, eh, eh. Two minutes. Jakarta fell asleep sitting up. Sensible.",
+   "ref": "cuts_neighbours_elders.CUTS.sari_h4.script.29.3",
+   "who": "sari",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Eh, eh, eh. Dua minit. Jakarta tertidur sambil duduk. Bijak.",
+   "also": [
+    "cuts_neighbours_elders.CUTS.sari_h4_told.script.29.3"
+   ]
+  },
+  {
+   "en": "I wasn't asleep. I was listening to the ducks. Very closely.",
+   "ref": "cuts_neighbours_elders.CUTS.sari_h4.script.30.3",
+   "who": "me",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Saya tak tidur. Saya sedang dengar itik. Dengan sangat teliti.",
+   "also": [
+    "cuts_neighbours_elders.CUTS.sari_h4_told.script.30.3"
+   ]
+  },
+  {
+   "en": "See this cigarette tin? He carried the red rice north in it, in 1988. The rice lives in your tin now. Mouse-proof.",
+   "ref": "cuts_neighbours_elders.CUTS.sari_h4.script.34.3",
+   "who": "sari",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Nampak tin rokok ini? Dia bawa beras merah ke utara dalam tin ini, tahun 1988. Beras itu tinggal dalam tin kamu sekarang. Kalis tikus.",
+   "also": [
+    "cuts_neighbours_elders.CUTS.sari_h4_told.script.34.3"
+   ]
+  },
+  {
+   "en": "So his tin was empty, and an empty tin is a sad thing. I gave it his watch. I wind it at noon. Twelve turns.",
+   "ref": "cuts_neighbours_elders.CUTS.sari_h4.script.35.3",
+   "who": "sari",
+   "mood": "happy",
+   "max": null,
+   "tr": "Jadi tin dia kosong, dan tin kosong itu benda yang sedih. Saya isikan dengan jam tangannya. Saya putar kuncinya setiap tengah hari. Dua belas putaran.",
+   "also": [
+    "cuts_neighbours_elders.CUTS.sari_h4_told.script.35.3"
+   ]
+  },
+  {
+   "en": "Does it still keep time?",
+   "ref": "cuts_neighbours_elders.CUTS.sari_h4.script.42.3",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Masih tepat lagi masanya?",
+   "also": [
+    "cuts_neighbours_elders.CUTS.sari_h4_told.script.42.3"
+   ]
+  },
+  {
+   "en": "To the minute. He'd be furious. Something in this house is finally on time.",
+   "ref": "cuts_neighbours_elders.CUTS.sari_h4.script.43.3",
+   "who": "sari",
+   "mood": "proud",
+   "max": null,
+   "tr": "Tepat sampai ke minit. Mesti dia marah betul. Akhirnya ada juga benda dalam rumah ini yang tepat masa.",
+   "also": [
+    "cuts_neighbours_elders.CUTS.sari_h4_told.script.43.3"
+   ]
+  },
+  {
+   "en": "Every noon you're on this road, you sit here. Not for you.",
+   "ref": "cuts_neighbours_elders.CUTS.sari_h4.script.45.3",
+   "who": "sari",
+   "mood": "determined",
+   "max": null,
+   "tr": "Setiap tengah hari kamu lalu jalan ini, kamu duduk sini. Bukan untuk kamu."
+  },
+  {
+   "en": "...For you?",
+   "ref": "cuts_neighbours_elders.CUTS.sari_h4.script.46.3",
+   "who": "me",
+   "mood": "happy",
+   "max": null,
+   "tr": "...Untuk Bu Sari?"
+  },
+  {
+   "en": "For the ducks. They worry. Drink your tea.",
+   "ref": "cuts_neighbours_elders.CUTS.sari_h4.script.48.3",
+   "who": "sari",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Untuk itik. Mereka risau. Minum teh kamu."
+  },
+  {
+   "en": "You know why I stop at noon. I told you once. That's the good thing about telling someone once.",
+   "ref": "cuts_neighbours_elders.CUTS.sari_h4_told.script.45.3",
+   "who": "sari",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Kamu tahu kenapa saya berhenti waktu tengah hari. Saya dah cerita sekali. Itulah baiknya bercerita sekali kepada seseorang."
+  },
+  {
+   "en": "After that you don't have to say it again. You can just sit. Like this.",
+   "ref": "cuts_neighbours_elders.CUTS.sari_h4_told.script.46.3",
+   "who": "sari",
+   "mood": "happy",
+   "max": null,
+   "tr": "Lepas itu tak perlu cakap lagi. Boleh duduk saja. Macam ini."
+  },
+  {
+   "en": "Same time tomorrow, then?",
+   "ref": "cuts_neighbours_elders.CUTS.sari_h4_told.script.48.3",
+   "who": "me",
+   "mood": "happy",
+   "max": null,
+   "tr": "Masa yang sama esok, ya?"
+  },
+  {
+   "en": "Same time. Bring your own cup. The ducks drank out of that one.",
+   "ref": "cuts_neighbours_elders.CUTS.sari_h4_told.script.50.3",
+   "who": "sari",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Masa yang sama. Bawa cawan sendiri. Itik dah minum dari cawan itu."
+  },
+  {
+   "en": "Crooked water thinks",
+   "ref": "cuts_neighbours_elders.CUTS.sari_h7.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Air berliku itu berfikir"
+  },
+  {
+   "en": "Bu Sari, you're soaked through. Even the ducks went inside.",
+   "ref": "cuts_neighbours_elders.CUTS.sari_h7.script.7.3",
+   "who": "me",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Bu Sari, dah basah kuyup. Itik pun dah masuk ke dalam."
+  },
+  {
+   "en": "The ducks have no interest in engineering. Come and look at the water.",
+   "ref": "cuts_neighbours_elders.CUTS.sari_h7.script.8.3",
+   "who": "sari",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Itik langsung tak berminat dengan kejuruteraan. Mari tengok air ini."
+  },
+  {
+   "en": "See it bend, and bend again? At every bend the water stops to think. Straight water runs. Crooked water thinks.",
+   "ref": "cuts_neighbours_elders.CUTS.sari_h7.script.10.3",
+   "who": "sari",
+   "mood": "proud",
+   "max": null,
+   "tr": "Nampak ia membelok, dan membelok lagi? Di setiap belokan air berhenti berfikir. Air lurus berlari. Air berliku berfikir."
+  },
+  {
+   "en": "Eleven bends. He counted them out loud at dinner, every rain. Eleven arguments with the north, and he won them all.",
+   "ref": "cuts_neighbours_elders.CUTS.sari_h7.script.12.3",
+   "who": "sari",
+   "mood": "happy",
+   "max": null,
+   "tr": "Sebelas belokan. Dia kira kuat-kuat masa makan malam, setiap kali hujan. Sebelas pertengkaran dengan utara, dan semuanya dia menang."
+  },
+  {
+   "en": "The sixth bend. That's where. At noon. I walk it when it rains. The rain makes it shorter, somehow.",
+   "ref": "cuts_neighbours_elders.CUTS.sari_h7.script.24.3",
+   "who": "sari",
+   "mood": "sad",
+   "max": null,
+   "tr": "Belokan keenam. Di situlah. Tengah hari. Saya susuri parit ini bila hujan. Entah kenapa, hujan buat jalannya terasa lebih pendek."
+  },
+  {
+   "en": "Eh! Now you're the wet one. Sensible child, no sense at all.",
+   "ref": "cuts_neighbours_elders.CUTS.sari_h7.script.31.3",
+   "who": "sari",
+   "mood": "shocked",
+   "max": null,
+   "tr": "Eh! Sekarang kamu pula yang basah. Budak bijak, akal tak ada langsung."
+  },
+  {
+   "en": "I brought his hat out for you today. I had it in my hand at the door. Then the nail looked at me.",
+   "ref": "cuts_neighbours_elders.CUTS.sari_h7.script.33.3",
+   "who": "sari",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Hari ini saya keluarkan topinya untuk kamu. Dah ada di tangan saya, di pintu. Lepas itu paku itu pandang saya."
+  },
+  {
+   "en": "...The nail?",
+   "ref": "cuts_neighbours_elders.CUTS.sari_h7.script.34.3",
+   "who": "me",
+   "mood": "confused",
+   "max": null,
+   "tr": "...Paku?"
+  },
+  {
+   "en": "The nail it hangs on. Three years that nail has had a hat. So it stays. Next rain, maybe. Or the one after.",
+   "ref": "cuts_neighbours_elders.CUTS.sari_h7.script.35.3",
+   "who": "sari",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Paku tempat topi itu tergantung. Tiga tahun paku itu ada topi. Jadi topi itu kekal di situ. Hujan depan, mungkin. Atau yang lepas itu."
+  },
+  {
+   "en": "It can stay on the nail. I've got a hat.",
+   "ref": "cuts_neighbours_elders.CUTS.sari_h7.script.36.3",
+   "who": "me",
+   "mood": "wave_hat",
+   "max": null,
+   "tr": "Biarlah di paku itu. Saya ada topi."
+  },
+  {
+   "en": "You do. Crooked. Come here. ...Eh, eh, eh. There. Sensible.",
+   "ref": "cuts_neighbours_elders.CUTS.sari_h7.script.40.3",
+   "who": "sari",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Ada. Senget. Mari sini. ...Eh, eh, eh. Dah. Bijak."
+  },
+  {
+   "en": "The old queen moves next door",
+   "ref": "cuts_neighbours_elders.CUTS.darto_h7.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ratu tua pindah ke sebelah"
+  },
+  {
+   "en": "Shh. Come, but slowly. Don't talk. Watch the door of the hive and tell me where they go.",
+   "ref": "cuts_neighbours_elders.CUTS.darto_h7.script.7.3",
+   "who": "darto",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Syy. Mari, tapi perlahan-lahan. Jangan bercakap. Tengok pintu sarang itu dan beritahu saya ke mana mereka pergi."
+  },
+  {
+   "en": "They're going... everywhere? That one just flew in a circle.",
+   "ref": "cuts_neighbours_elders.CUTS.darto_h7.script.11.3",
+   "who": "me",
+   "mood": "confused",
+   "max": null,
+   "tr": "Mereka pergi... ke mana-mana? Yang itu baru terbang berpusing-pusing."
+  },
+  {
+   "en": "That one's showing off. Look past the show-offs. The ones that go straight, come back, and go straight again.",
+   "ref": "cuts_neighbours_elders.CUTS.darto_h7.script.12.3",
+   "who": "darto",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Yang itu tunjuk lagak. Abaikan yang suka tunjuk lagak. Tengok yang terbang lurus, balik, dan terbang lurus lagi."
+  },
+  {
+   "en": "That way. All the straight ones. Down the hill, east... toward our farm?",
+   "ref": "cuts_neighbours_elders.CUTS.darto_h7.script.18.3",
+   "who": "me",
+   "mood": "shocked",
+   "max": null,
+   "tr": "Ke sana. Semua yang lurus. Turun bukit, ke timur... ke arah ladang kita?"
+  },
+  {
+   "en": "Toward your grandfather's mango, by the step. The scouts have been dancing about that tree for three days, lah.",
+   "ref": "cuts_neighbours_elders.CUTS.darto_h7.script.25.3",
+   "who": "darto",
+   "mood": "happy",
+   "max": null,
+   "tr": "Ke arah pokok mangga Kakek kamu, tepi tangga. Lebah peninjau dah tiga hari menari pasal pokok itu, lah."
+  },
+  {
+   "en": "A full hive splits. Half go off with the old queen to a new house. The young queen stays home and runs things.",
+   "ref": "cuts_neighbours_elders.CUTS.darto_h7.script.26.3",
+   "who": "darto",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Sarang yang penuh akan berpecah. Separuh ikut ratu tua ke rumah baru. Ratu muda tinggal di rumah dan uruskan semuanya."
+  },
+  {
+   "en": "The old one leaves, and the young one keeps the house. Bees knew that before I did.",
+   "ref": "cuts_neighbours_elders.CUTS.darto_h7.script.28.3",
+   "who": "darto",
+   "mood": "sad",
+   "max": null,
+   "tr": "Yang tua pergi, yang muda jaga rumah. Lebah tahu itu lebih dulu daripada saya."
+  },
+  {
+   "en": "Will the old one ever come back?",
+   "ref": "cuts_neighbours_elders.CUTS.darto_h7.script.30.3",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Ratu tua itu akan balik lagi tak?"
+  },
+  {
+   "en": "No. But she's only going next door. Next door is not Sabah. Steady, steady.",
+   "ref": "cuts_neighbours_elders.CUTS.darto_h7.script.32.3",
+   "who": "darto",
+   "mood": "happy",
+   "max": null,
+   "tr": "Tidak. Tapi dia cuma pindah ke sebelah. Sebelah bukannya Sabah. Tenang, tenang."
+  },
+  {
+   "en": "Swarm basket. Hang it in the mango tonight; if she likes it, she moves in. A queen in a new house needs a name. You name her, boss.",
+   "ref": "cuts_neighbours_elders.CUTS.darto_h7.script.36.3",
+   "who": "darto",
+   "mood": "proud",
+   "max": null,
+   "tr": "Bakul kawanan. Gantung di pokok mangga malam ini; kalau dia suka, dia pindah masuk. Ratu di rumah baru perlukan nama. Kamu namakan dia, bos."
+  },
+  {
+   "en": "Steady. Her name is Steady.",
+   "ref": "cuts_neighbours_elders.CUTS.darto_h7.script.38.3",
+   "who": "me",
+   "mood": "happy",
+   "max": null,
+   "tr": "Tenang. Namanya Tenang."
+  },
+  {
+   "en": "Steady! Alamak. Now every time I calm myself down, I'm calling your bees.",
+   "ref": "cuts_neighbours_elders.CUTS.darto_h7.script.40.3",
+   "who": "darto",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Tenang! Alamak. Sekarang setiap kali saya tenangkan diri, saya terpanggil lebah kamu."
+  },
+  {
+   "en": "Go slowly, lah. She's watching you carry her house.",
+   "ref": "cuts_neighbours_elders.CUTS.darto_h7.script.41.3",
+   "who": "darto",
+   "mood": "happy",
+   "max": null,
+   "tr": "Perlahan-lahan, lah. Dia tengok kamu bawa rumahnya."
+  },
+  {
+   "en": "A light kept working",
+   "ref": "cuts_neighbours_elders.CUTS.yuni_h4.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lampu yang dijaga menyala"
+  },
+  {
+   "en": "Kak Yuni? Yours is the only light on in Molaö. I followed it like a moth.",
+   "ref": "cuts_neighbours_elders.CUTS.yuni_h4.script.11.3",
+   "who": "me",
+   "mood": "happy",
+   "max": null,
+   "tr": "Kak Yuni? Lampu awak saja yang menyala di Molaö. Saya ikut macam kelkatu."
+  },
+  {
+   "en": "Not the only one. Mine works. This one doesn't. Small screwdriver, by your foot. No. The small one.",
+   "ref": "cuts_neighbours_elders.CUTS.yuni_h4.script.12.3",
+   "who": "yuni",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Bukan satu-satunya. Lampu saya berfungsi. Yang ini tak. Pemutar skru kecil, tepi kaki awak. Bukan. Yang kecil."
+  },
+  {
+   "en": "That's an old lamp. Whose is it?",
+   "ref": "cuts_neighbours_elders.CUTS.yuni_h4.script.22.3",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Itu lampu lama. Siapa punya?"
+  },
+  {
+   "en": "Okay, so— it's a rocker switch from the nineties. The spring's tired. Springs get tired, holding one position for years.",
+   "ref": "cuts_neighbours_elders.CUTS.yuni_h4.script.24.3",
+   "who": "yuni",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Okey, jadi— ini suis rocker dari tahun sembilan puluhan. Springnya dah penat. Spring memang penat, tahan satu kedudukan bertahun-tahun."
+  },
+  {
+   "en": "...How many years?",
+   "ref": "cuts_neighbours_elders.CUTS.yuni_h4.script.26.3",
+   "who": "me",
+   "mood": "sad",
+   "max": null,
+   "tr": "...Berapa tahun?"
+  },
+  {
+   "en": "Eighteen. Mama sets it on the porch every night, facing the sea. For Bapak. Batam, since 2008.",
+   "ref": "cuts_neighbours_elders.CUTS.yuni_h4.script.28.3",
+   "who": "yuni",
+   "mood": "sad",
+   "max": null,
+   "tr": "Lapan belas. Mama letak di beranda setiap malam, menghadap laut. Untuk Bapak. Di Batam, sejak 2008."
+  },
+  {
+   "en": "If it won't light, she sits up with it till it does. Last week, till four. Her foot hates four.",
+   "ref": "cuts_neighbours_elders.CUTS.yuni_h4.script.29.3",
+   "who": "yuni",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Kalau tak menyala, dia berjaga dengannya sampai menyala. Minggu lepas, sampai pukul empat. Kaki dia benci pukul empat."
+  },
+  {
+   "en": "So it gets a timer. On at dusk, off at eleven. She'll think it got tired. She'll go to bed.",
+   "ref": "cuts_neighbours_elders.CUTS.yuni_h4.script.31.3",
+   "who": "yuni",
+   "mood": "determined",
+   "max": null,
+   "tr": "Jadi saya pasang pemasa. Hidup waktu senja, padam pukul sebelas. Dia akan ingat lampu itu penat. Dia akan pergi tidur."
+  },
+  {
+   "en": "Eighteen years she's kept a light on for him. I only keep the light working.",
+   "ref": "cuts_neighbours_elders.CUTS.yuni_h4.script.40.3",
+   "who": "yuni",
+   "mood": "proud",
+   "max": null,
+   "tr": "Lapan belas tahun dia pastikan lampu menyala untuk Bapak. Saya cuma pastikan lampu itu berfungsi."
+  },
+  {
+   "en": "Back on the porch before she wakes. She doesn't know it ever went out. Don't tell her.",
+   "ref": "cuts_neighbours_elders.CUTS.yuni_h4.script.47.3",
+   "who": "yuni",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Balik ke beranda sebelum dia bangun. Dia tak tahu lampu itu pernah padam. Jangan beritahu dia."
+  },
+  {
+   "en": "Copy. Not a word.",
+   "ref": "cuts_neighbours_elders.CUTS.yuni_h4.script.48.3",
+   "who": "me",
+   "mood": "happy",
+   "max": null,
+   "tr": "Copy. Tak sepatah pun."
+  },
+  {
+   "en": "Don't steal my words, client. ...Thanks. Really.",
+   "ref": "cuts_neighbours_elders.CUTS.yuni_h4.script.49.3",
+   "who": "yuni",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Jangan curi ayat saya, klien. ...Terima kasih. Betul-betul."
+  },
+  {
+   "en": "Now it reaches",
+   "ref": "cuts_neighbours_elders.CUTS.yuni_h7.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sekarang ia sampai",
+   "also": [
+    "cuts_neighbours_elders.CUTS.yuni_h7_needed.title"
+   ]
+  },
+  {
+   "en": "Mendrofa. Today you stop being a client. Iron's hot. Rule one: heat the wire, not the solder.",
+   "ref": "cuts_neighbours_elders.CUTS.yuni_h7.script.8.3",
+   "who": "yuni",
+   "mood": "happy",
+   "max": null,
+   "tr": "Mendrofa. Mulai hari ini awak bukan klien lagi. Besi dah panas. Peraturan satu: panaskan wayar, bukan timah pateri.",
+   "also": [
+    "cuts_neighbours_elders.CUTS.yuni_h7_needed.script.8.3"
+   ]
+  },
+  {
+   "en": "Solder goes where it's warm. Touch the wire, wait, then feed it in. Go.",
+   "ref": "cuts_neighbours_elders.CUTS.yuni_h7.script.9.3",
+   "who": "yuni",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Timah pergi ke tempat yang panas. Sentuh wayar, tunggu, kemudian suapkan timah. Mula.",
+   "also": [
+    "cuts_neighbours_elders.CUTS.yuni_h7_needed.script.9.3"
+   ]
+  },
+  {
+   "en": "Ow! It made a little silver ball. It's just sitting there, judging me.",
+   "ref": "cuts_neighbours_elders.CUTS.yuni_h7.script.14.3",
+   "who": "me",
+   "mood": "shocked",
+   "max": null,
+   "tr": "Aduh! Jadi bola perak kecil. Dia duduk saja situ, menghakimi saya.",
+   "also": [
+    "cuts_neighbours_elders.CUTS.yuni_h7_needed.script.14.3"
+   ]
+  },
+  {
+   "en": "Cold joint. Looks connected, isn't. Half the coast is held together with those. Again. Breathe out first.",
+   "ref": "cuts_neighbours_elders.CUTS.yuni_h7.script.15.3",
+   "who": "yuni",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Sambungan sejuk. Nampak bersambung, padahal tak. Separuh pantai ini diikat dengan sambungan macam itu. Lagi. Hembus nafas dulu.",
+   "also": [
+    "cuts_neighbours_elders.CUTS.yuni_h7_needed.script.15.3"
+   ]
+  },
+  {
+   "en": "Shiny, like a tiny volcano. That's a joint. Copy?",
+   "ref": "cuts_neighbours_elders.CUTS.yuni_h7.script.21.3",
+   "who": "yuni",
+   "mood": "proud",
+   "max": null,
+   "tr": "Berkilat, macam gunung berapi kecil. Itulah sambungan. Copy?",
+   "also": [
+    "cuts_neighbours_elders.CUTS.yuni_h7_needed.script.21.3"
+   ]
+  },
+  {
+   "en": "Copy. I made a volcano.",
+   "ref": "cuts_neighbours_elders.CUTS.yuni_h7.script.22.3",
+   "who": "me",
+   "mood": "proud",
+   "max": null,
+   "tr": "Copy. Saya buat gunung berapi.",
+   "also": [
+    "cuts_neighbours_elders.CUTS.yuni_h7_needed.script.22.3"
+   ]
+  },
+  {
+   "en": "This came out of your grandpa's cabinet in 2019, the night we typed his program. He cut it, measured twice. Still too short.",
+   "ref": "cuts_neighbours_elders.CUTS.yuni_h7.script.28.3",
+   "who": "yuni",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Wayar ini keluar dari kabinet Kakek awak tahun 2019, malam kami taip program dia. Dia potong, ukur dua kali. Tetap terlalu pendek.",
+   "also": [
+    "cuts_neighbours_elders.CUTS.yuni_h7_needed.script.28.3"
+   ]
+  },
+  {
+   "en": "He held it up and said, 'Good. Now we both know I can be wrong.' I kept it. It comes on every job that scares me.",
+   "ref": "cuts_neighbours_elders.CUTS.yuni_h7.script.29.3",
+   "who": "yuni",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Dia angkat dan kata, 'Bagus. Sekarang kita berdua tahu saya boleh silap.' Saya simpan. Ia ikut saya setiap kali ada kerja yang menakutkan.",
+   "also": [
+    "cuts_neighbours_elders.CUTS.yuni_h7_needed.script.29.3"
+   ]
+  },
+  {
+   "en": "It's still too short. Join it to this one. Your joint, his wire.",
+   "ref": "cuts_neighbours_elders.CUTS.yuni_h7.script.30.3",
+   "who": "yuni",
+   "mood": "determined",
+   "max": null,
+   "tr": "Masih terlalu pendek. Sambungkan dengan yang ini. Sambungan awak, wayar dia.",
+   "also": [
+    "cuts_neighbours_elders.CUTS.yuni_h7_needed.script.32.3"
+   ]
+  },
+  {
+   "en": "There. Now it reaches.",
+   "ref": "cuts_neighbours_elders.CUTS.yuni_h7.script.36.3",
+   "who": "yuni",
+   "mood": "happy",
+   "max": null,
+   "tr": "Dah. Sekarang ia sampai.",
+   "also": [
+    "cuts_neighbours_elders.CUTS.yuni_h7_needed.script.38.3"
+   ]
+  },
+  {
+   "en": "Keep it. Half his, half yours. When something sparks in Jakarta, you'll know a good joint from a liar.",
+   "ref": "cuts_neighbours_elders.CUTS.yuni_h7.script.42.3",
+   "who": "yuni",
+   "mood": "proud",
+   "max": null,
+   "tr": "Simpan. Separuh dia, separuh awak. Bila ada benda berpercik di Jakarta, awak boleh beza sambungan yang bagus dengan yang penipu."
+  },
+  {
+   "en": "You said you need me. Logged. So I'm teaching you to need me a little less. That's how it lasts.",
+   "ref": "cuts_neighbours_elders.CUTS.yuni_h7_needed.script.31.3",
+   "who": "yuni",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Awak kata awak perlukan saya. Dicatat. Jadi saya ajar awak supaya kurang sikit perlukan saya. Begitu baru tahan lama."
+  },
+  {
+   "en": "Keep it. Half his, half yours. And when you need me, call anyway. That part I'm not teaching you out of.",
+   "ref": "cuts_neighbours_elders.CUTS.yuni_h7_needed.script.44.3",
+   "who": "yuni",
+   "mood": "proud",
+   "max": null,
+   "tr": "Simpan. Separuh dia, separuh awak. Dan bila awak perlukan saya, telefon juga. Yang itu saya tak akan ajar awak tinggalkan."
+  },
+  {
+   "en": "Water first, then the talk",
+   "ref": "cuts_neighbours_elders.CUTS.faogoli_h4.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Air dahulu, baru bicara"
+  },
+  {
+   "en": "Sit. Not there, that's my deaf side. There. The cups were here before you, so they go first.",
+   "ref": "cuts_neighbours_elders.CUTS.faogoli_h4.script.9.3",
+   "who": "faogoli",
+   "mood": "happy",
+   "max": null,
+   "tr": "Duduk. Bukan di situ, itu sebelah pekak saya. Di sana. Cawan-cawan ini sampai lebih dahulu daripada kamu, jadi ia didahulukan."
+  },
+  {
+   "en": "Böi. Not that one, cucu. Water first.",
+   "ref": "cuts_neighbours_elders.CUTS.faogoli_h4.script.13.3",
+   "who": "faogoli",
+   "mood": "determined",
+   "max": null,
+   "tr": "Böi. Bukan yang itu, cucu. Air dahulu."
+  },
+  {
+   "en": "Water for the road behind you. Coffee for the talk ahead. You may refuse the talk. Nobody refuses the road.",
+   "ref": "cuts_neighbours_elders.CUTS.faogoli_h4.script.17.3",
+   "who": "faogoli",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Air untuk jalan di belakangmu. Kopi untuk bicara di hadapan. Kamu boleh menolak bicara. Tiada siapa menolak jalan."
+  },
+  {
+   "en": "It's... just water, Ama.",
+   "ref": "cuts_neighbours_elders.CUTS.faogoli_h4.script.23.3",
+   "who": "me",
+   "mood": "confused",
+   "max": null,
+   "tr": "Ini... air kosong saja, Ama."
+  },
+  {
+   "en": "It is the road from Jakarta. A long road. Finish it. ...Good. Now you have arrived.",
+   "ref": "cuts_neighbours_elders.CUTS.faogoli_h4.script.24.3",
+   "who": "faogoli",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Inilah jalan dari Jakarta. Jalan yang panjang. Habiskan. ...Bagus. Sekarang kamu sudah tiba."
+  },
+  {
+   "en": "Now the talk. A short story, the old way, spoken. When I stop, you answer 'Olayo'. That is your whole job.",
+   "ref": "cuts_neighbours_elders.CUTS.faogoli_h4.script.28.3",
+   "who": "faogoli",
+   "mood": "proud",
+   "max": null,
+   "tr": "Sekarang bicara. Sebuah cerita pendek, cara lama, dituturkan. Bila saya berhenti, kamu jawab 'Olayo'. Itu sahaja tugasmu."
+  },
+  {
+   "en": "In seventy-two a thin boy climbed a porch in the rain / his hair combed with water, then combed with it again.",
+   "ref": "cuts_neighbours_elders.CUTS.faogoli_h4.script.29.3",
+   "who": "faogoli",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Tahun tujuh puluh dua, budak kurus memanjat beranda dalam hujan / rambutnya disikat dengan air, kemudian disikat lagi perlahan-lahan."
+  },
+  {
+   "en": "...Oh! Olayo!",
+   "ref": "cuts_neighbours_elders.CUTS.faogoli_h4.script.33.3",
+   "who": "me",
+   "mood": "shocked",
+   "max": null,
+   "tr": "...Oh! Olayo!"
+  },
+  {
+   "en": "Late, like the rain. Again. Her mother brought two cups, the water and the brew / the boy drank the coffee first. The way that you did too.",
+   "ref": "cuts_neighbours_elders.CUTS.faogoli_h4.script.34.3",
+   "who": "faogoli",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Lambat, seperti hujan. Lagi. Ibunya bawa dua cawan, air dan kopi bancuhan / budak itu minum kopi dahulu. Sama seperti kamu, tanpa pertimbangan."
+  },
+  {
+   "en": "Olayo! That's slander, Ama.",
+   "ref": "cuts_neighbours_elders.CUTS.faogoli_h4.script.35.3",
+   "who": "me",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Olayo! Itu fitnah, Ama."
+  },
+  {
+   "en": "The girl said nothing. She laughed into her sleeve / fifty-four years, cucu, and she still won't let me leave.",
+   "ref": "cuts_neighbours_elders.CUTS.faogoli_h4.script.36.3",
+   "who": "faogoli",
+   "mood": "happy",
+   "max": null,
+   "tr": "Gadis itu diam. Dia ketawa ke dalam lengan baju / lima puluh empat tahun, cucu, dan dia masih tidak lepaskan aku."
+  },
+  {
+   "en": "Olayo, Ama! Olayo!",
+   "ref": "cuts_neighbours_elders.CUTS.faogoli_h4.script.37.3",
+   "who": "me",
+   "mood": "happy",
+   "max": null,
+   "tr": "Olayo, Ama! Olayo!"
+  },
+  {
+   "en": "Good. You answered in the right places. Most answer in the wrong ones. Ina Faogöli does it on purpose.",
+   "ref": "cuts_neighbours_elders.CUTS.faogoli_h4.script.39.3",
+   "who": "faogoli",
+   "mood": "proud",
+   "max": null,
+   "tr": "Bagus. Kamu menjawab di tempat yang betul. Kebanyakan orang menjawab di tempat yang salah. Ina Faogöli sengaja begitu."
+  },
+  {
+   "en": "Come back when the cup is empty. The road gets shorter every time. That one is mine, not the ancestors'.",
+   "ref": "cuts_neighbours_elders.CUTS.faogoli_h4.script.40.3",
+   "who": "faogoli",
+   "mood": "happy",
+   "max": null,
+   "tr": "Datanglah lagi bila cawan sudah kosong. Jalan itu semakin pendek setiap kali. Yang itu pepatah saya, bukan pepatah nenek moyang."
+  },
+  {
+   "en": "Somebody keeps the pauses",
+   "ref": "cuts_neighbours_elders.CUTS.faogoli_h7.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ada yang menyimpan jeda"
+  },
+  {
+   "en": "Cucu. Good, a young thumb. Nando left me his phone. He said: press the red one and talk. Which one is the red one?",
+   "ref": "cuts_neighbours_elders.CUTS.faogoli_h7.script.8.3",
+   "who": "faogoli",
+   "mood": "confused",
+   "max": null,
+   "tr": "Cucu. Bagus, ibu jari muda. Nando tinggalkan telefonnya pada saya. Katanya: tekan yang merah dan bercakap. Yang mana satu yang merah?"
+  },
+  {
+   "en": "This one. There, it's recording. What does he want on it?",
+   "ref": "cuts_neighbours_elders.CUTS.faogoli_h7.script.13.3",
+   "who": "me",
+   "mood": "happy",
+   "max": null,
+   "tr": "Yang ini. Dah, sedang merakam. Dia nak apa dalam ini?"
+  },
+  {
+   "en": "A story, for when he's away. He's nineteen. At nineteen everyone is away, even at the table.",
+   "ref": "cuts_neighbours_elders.CUTS.faogoli_h7.script.14.3",
+   "who": "faogoli",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Sebuah cerita, untuk masa dia berjauhan. Umurnya sembilan belas. Pada usia sembilan belas semua orang berjauhan, walaupun di meja makan."
+  },
+  {
+   "en": "Long ago a sister and brother were fishing past the reef / when the storm put the stars out, and the dark was a thief.",
+   "ref": "cuts_neighbours_elders.CUTS.faogoli_h7.script.17.3",
+   "who": "faogoli",
+   "mood": "proud",
+   "max": null,
+   "tr": "Dahulu kala seorang kakak dan adiknya memancing melepasi terumbu / bila ribut memadamkan bintang, dan gelap mencuri tanpa bunyi, tanpa tahu malu."
+  },
+  {
+   "en": "Olayo, Ama.",
+   "ref": "cuts_neighbours_elders.CUTS.faogoli_h7.script.19.3",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Olayo, Ama."
+  },
+  {
+   "en": "They called till their voices broke, and out of the black / came a voice: 'Olayo! Here!' And the island called back.",
+   "ref": "cuts_neighbours_elders.CUTS.faogoli_h7.script.23.3",
+   "who": "faogoli",
+   "mood": "happy",
+   "max": null,
+   "tr": "Mereka memanggil sampai suara pecah, dan dari gelap yang hitam / datang satu suara: 'Olayo! Di sini!' Dan pulau menyahut dalam malam."
+  },
+  {
+   "en": "Olayo! Here!",
+   "ref": "cuts_neighbours_elders.CUTS.faogoli_h7.script.25.3",
+   "who": "me",
+   "mood": "starstruck",
+   "max": null,
+   "tr": "Olayo! Di sini!"
+  },
+  {
+   "en": "Hear that? Nothing going into the phone now. Only the sea, and you. The phone keeps the words. Somebody has to keep the pauses.",
+   "ref": "cuts_neighbours_elders.CUTS.faogoli_h7.script.30.3",
+   "who": "faogoli",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Dengar itu? Tiada apa yang masuk ke dalam telefon sekarang. Hanya laut, dan kamu. Telefon menyimpan kata-kata. Mesti ada orang yang menyimpan jedanya."
+  },
+  {
+   "en": "When Nando plays it, he'll hear an old man, and then a Jakarta voice answering. He'll laugh. Then one day he'll answer too.",
+   "ref": "cuts_neighbours_elders.CUTS.faogoli_h7.script.31.3",
+   "who": "faogoli",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Bila Nando mainkan rakaman ini, dia akan dengar seorang lelaki tua, kemudian suara Jakarta menjawab. Dia akan ketawa. Kemudian satu hari nanti, dia pun akan menjawab."
+  },
+  {
+   "en": "Should I stop it? The red one again?",
+   "ref": "cuts_neighbours_elders.CUTS.faogoli_h7.script.32.3",
+   "who": "me",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Patut saya hentikan? Tekan yang merah lagi?"
+  },
+  {
+   "en": "Stop it. Some of tonight should stay out here, with us.",
+   "ref": "cuts_neighbours_elders.CUTS.faogoli_h7.script.33.3",
+   "who": "faogoli",
+   "mood": "happy",
+   "max": null,
+   "tr": "Hentikan. Sebahagian malam ini biarlah tinggal di luar sini, bersama kita."
+  },
+  {
+   "en": "Ama Dodo says it was a very loud goat. Don't tell Nando. The phone doesn't need everything.",
+   "ref": "cuts_neighbours_elders.CUTS.faogoli_h7.script.38.3",
+   "who": "faogoli",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Ama Dodo kata itu seekor kambing yang sangat bising. Jangan beritahu Nando. Telefon tidak perlu tahu semuanya."
+  },
+  {
+   "en": "Sunday, seven o'clock",
+   "ref": "cuts_neighbours_elders.CUTS.yasokhi_h4.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ahad, pukul tujuh"
+  },
+  {
+   "en": "Papa! It's me, Lina. I'm doing my rounds. Kakek's pulse is very old but still going.",
+   "ref": "cuts_neighbours_elders.CUTS.yasokhi_h4.script.9.3",
+   "who": "lina",
+   "mood": "happy",
+   "max": null,
+   "tr": "Papa! Ini Lina. Saya sedang buat rondaan. Nadi Kakek sangat tua tapi masih berdenyut."
+  },
+  {
+   "en": "Beep! Papa, this week I'm going to be a ship. A big one. With you on it. Beep.",
+   "ref": "cuts_neighbours_elders.CUTS.yasokhi_h4.script.10.3",
+   "who": "rozi",
+   "mood": "proud",
+   "max": null,
+   "tr": "Bip! Papa, minggu ini saya nak jadi kapal. Yang besar. Dengan Papa di atasnya. Bip."
+  },
+  {
+   "en": "Sit, sit. Shh. Sunday, seven o'clock, Batam's on the line. Eggs on the step. Thank you.",
+   "ref": "cuts_neighbours_elders.CUTS.yasokhi_h4.script.17.3",
+   "who": "ina_yasokhi",
+   "mood": "happy",
+   "max": null,
+   "tr": "Duduk, duduk. Syy. Ahad, pukul tujuh, Batam di talian. Telur letak di tangga. Terima kasih."
+  },
+  {
+   "en": "Who's the pouch for, Ina?",
+   "ref": "cuts_neighbours_elders.CUTS.yasokhi_h4.script.21.3",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Uncang itu untuk siapa, Ina?"
+  },
+  {
+   "en": "Whoever leaves next. There's always a next. I keep one ready, like rice.",
+   "ref": "cuts_neighbours_elders.CUTS.yasokhi_h4.script.22.3",
+   "who": "ina_yasokhi",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Untuk sesiapa yang pergi lepas ini. Selalu ada yang seterusnya. Saya sentiasa sediakan satu, macam beras."
+  },
+  {
+   "en": "Ama. Your paper's upside down.",
+   "ref": "cuts_neighbours_elders.CUTS.yasokhi_h4.script.27.3",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Ama. Surat khabar Ama terbalik."
+  },
+  {
+   "en": "In my day the news was the right way up. Now it's this way. I'm keeping up.",
+   "ref": "cuts_neighbours_elders.CUTS.yasokhi_h4.script.28.3",
+   "who": "yasokhi",
+   "mood": "proud",
+   "max": null,
+   "tr": "Zaman saya, berita betul arahnya. Sekarang arahnya begini. Saya ikut perkembangan."
+  },
+  {
+   "en": "Papa says hello to Nenek Ina. And to the farmer! Papa, the line's going crackly...",
+   "ref": "cuts_neighbours_elders.CUTS.yasokhi_h4.script.29.3",
+   "who": "lina",
+   "mood": "happy",
+   "max": null,
+   "tr": "Papa kirim salam pada Nenek Ina. Dan pada petani! Papa, talian dah berdesir..."
+  },
+  {
+   "en": "Does he say hello to anyone else?",
+   "ref": "cuts_neighbours_elders.CUTS.yasokhi_h4.script.33.3",
+   "who": "yasokhi",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Dia kirim salam pada orang lain tak?"
+  },
+  {
+   "en": "He said 'tell Kakek the roof', and then it went. Just went. Is 'the roof' a code?",
+   "ref": "cuts_neighbours_elders.CUTS.yasokhi_h4.script.35.3",
+   "who": "lina",
+   "mood": "confused",
+   "max": null,
+   "tr": "Dia kata 'beritahu Kakek pasal bumbung', lepas itu terputus. Terus putus. 'Bumbung' itu kod ke?"
+  },
+  {
+   "en": "'Tell Kakek the roof.' Four words. That's four more than last Sunday.",
+   "ref": "cuts_neighbours_elders.CUTS.yasokhi_h4.script.38.3",
+   "who": "ina_yasokhi",
+   "mood": "thinking",
+   "max": null,
+   "tr": "'Beritahu Kakek pasal bumbung.' Empat patah kata. Empat lebih banyak daripada Ahad lepas."
+  },
+  {
+   "en": "Farmer. Sit in that chair. I made it for Ferry when he was ten. Somebody should sit in it on a Sunday.",
+   "ref": "cuts_neighbours_elders.CUTS.yasokhi_h4.script.42.3",
+   "who": "yasokhi",
+   "mood": "happy",
+   "max": null,
+   "tr": "Petani. Duduk di kerusi itu. Saya buat untuk Ferry masa dia sepuluh tahun. Mesti ada orang duduk di situ pada hari Ahad."
+  },
+  {
+   "en": "Beep. The farmer's in Papa's chair. This week I'm going to be a chair. Beep.",
+   "ref": "cuts_neighbours_elders.CUTS.yasokhi_h4.script.46.3",
+   "who": "rozi",
+   "mood": "happy",
+   "max": null,
+   "tr": "Bip. Petani duduk di kerusi Papa. Minggu ini saya nak jadi kerusi. Bip."
+  },
+  {
+   "en": "The leak he lets leak",
+   "ref": "cuts_neighbours_elders.CUTS.yasokhi_h7.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bocor yang dibiar bocor",
+   "also": [
+    "cuts_neighbours_elders.CUTS.yasokhi_h7_louder.title"
+   ]
+  },
+  {
+   "en": "Kakek, the bucket's full again. Lina's homework got a drip on it. This week I'm going to be a bucket. Beep.",
+   "ref": "cuts_neighbours_elders.CUTS.yasokhi_h7.script.7.3",
+   "who": "rozi",
+   "mood": "determined",
+   "max": null,
+   "tr": "Kakek, baldi dah penuh lagi. Kerja sekolah Lina kena titisan air. Minggu ini saya nak jadi baldi. Bip.",
+   "also": [
+    "cuts_neighbours_elders.CUTS.yasokhi_h7_louder.script.7.3"
+   ]
+  },
+  {
+   "en": "Farmer. Good. Hold the ladder, both of you. Rozi, with your hands, not your beeps.",
+   "ref": "cuts_neighbours_elders.CUTS.yasokhi_h7.script.11.3",
+   "who": "yasokhi",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Petani. Bagus. Pegang tangga, kamu berdua. Rozi, dengan tangan, bukan dengan bip.",
+   "also": [
+    "cuts_neighbours_elders.CUTS.yasokhi_h7_louder.script.11.3"
+   ]
+  },
+  {
+   "en": "Ama? It's one tile. I can see it from here.",
+   "ref": "cuts_neighbours_elders.CUTS.yasokhi_h7.script.22.3",
+   "who": "me",
+   "mood": "confused",
+   "max": null,
+   "tr": "Ama? Satu genting saja. Saya boleh nampak dari sini.",
+   "also": [
+    "cuts_neighbours_elders.CUTS.yasokhi_h7_louder.script.22.3"
+   ]
+  },
+  {
+   "en": "I know which tile. I've known for three years. Ferry fixed it every rain, before anyone asked.",
+   "ref": "cuts_neighbours_elders.CUTS.yasokhi_h7.script.23.3",
+   "who": "yasokhi",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Saya tahu genting yang mana. Dah tiga tahun saya tahu. Ferry baiki setiap kali hujan, sebelum sesiapa minta.",
+   "also": [
+    "cuts_neighbours_elders.CUTS.yasokhi_h7_louder.script.23.3"
+   ]
+  },
+  {
+   "en": "I don't know why I leave it.",
+   "ref": "cuts_neighbours_elders.CUTS.yasokhi_h7.script.25.3",
+   "who": "yasokhi",
+   "mood": "sad",
+   "max": null,
+   "tr": "Saya tak tahu kenapa saya biarkan.",
+   "also": [
+    "cuts_neighbours_elders.CUTS.yasokhi_h7_louder.script.25.3"
+   ]
+  },
+  {
+   "en": "Yes, I do.",
+   "ref": "cuts_neighbours_elders.CUTS.yasokhi_h7.script.28.3",
+   "who": "yasokhi",
+   "mood": "sad",
+   "max": null,
+   "tr": "Ya, saya tahu.",
+   "also": [
+    "cuts_neighbours_elders.CUTS.yasokhi_h7_louder.script.28.3"
+   ]
+  },
+  {
+   "en": "If I fix it, there's nothing left on this house that only he could do.",
+   "ref": "cuts_neighbours_elders.CUTS.yasokhi_h7.script.30.3",
+   "who": "yasokhi",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Kalau saya baiki, tak ada lagi apa-apa di rumah ini yang hanya dia boleh buat."
+  },
+  {
+   "en": "Kakek... when I'm big, I'll fix it.",
+   "ref": "cuts_neighbours_elders.CUTS.yasokhi_h7.script.33.3",
+   "who": "rozi",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Kakek... bila saya besar, saya baiki.",
+   "also": [
+    "cuts_neighbours_elders.CUTS.yasokhi_h7_louder.script.33.3"
+   ]
+  },
+  {
+   "en": "No. You'll be a pilot. Pilots don't fix roofs.",
+   "ref": "cuts_neighbours_elders.CUTS.yasokhi_h7.script.35.3",
+   "who": "yasokhi",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Tidak. Kamu akan jadi juruterbang. Juruterbang tak baiki bumbung.",
+   "also": [
+    "cuts_neighbours_elders.CUTS.yasokhi_h7_louder.script.35.3"
+   ]
+  },
+  {
+   "en": "...Fix it anyway. Pilots can do both.",
+   "ref": "cuts_neighbours_elders.CUTS.yasokhi_h7.script.37.3",
+   "who": "yasokhi",
+   "mood": "happy",
+   "max": null,
+   "tr": "...Baiki juga. Juruterbang boleh buat dua-dua.",
+   "also": [
+    "cuts_neighbours_elders.CUTS.yasokhi_h7_louder.script.37.3"
+   ]
+  },
+  {
+   "en": "When he comes, it will be leaking exactly where he left it. A man should find his work waiting for him.",
+   "ref": "cuts_neighbours_elders.CUTS.yasokhi_h7.script.50.3",
+   "who": "yasokhi",
+   "mood": "proud",
+   "max": null,
+   "tr": "Bila dia balik, bumbung itu akan bocor tepat di tempat dia tinggalkan. Lelaki patut jumpa kerjanya menunggu dia.",
+   "also": [
+    "cuts_neighbours_elders.CUTS.yasokhi_h7_louder.script.50.3"
+   ]
+  },
+  {
+   "en": "You said I loved the field louder than him. This leak is the only quiet thing I have left of him. I let it talk.",
+   "ref": "cuts_neighbours_elders.CUTS.yasokhi_h7_louder.script.30.3",
+   "who": "yasokhi",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Kamu kata saya sayang ladang lebih lantang daripada dia. Bocor ini satu-satunya benda senyap yang tinggal daripada dia. Saya biarkan ia bercakap."
+  },
+  {
+   "en": "The swell, felt at the knees",
+   "ref": "cuts_neighbours_elders.CUTS.dodo_h4.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ombak, dirasa di lutut"
+  },
+  {
+   "en": "Farmer. Shoes off. The sea doesn't like shoes. Neither does my wife's floor.",
+   "ref": "cuts_neighbours_elders.CUTS.dodo_h4.script.7.3",
+   "who": "dodo",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Petani. Buka kasut. Laut tak suka kasut. Lantai isteri saya pun tak suka."
+  },
+  {
+   "en": "Close your eyes. Don't look at the water, water lies to eyes. Listen with your knees.",
+   "ref": "cuts_neighbours_elders.CUTS.dodo_h4.script.14.3",
+   "who": "dodo",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Pejam mata. Jangan tengok air, air menipu mata. Dengar dengan lutut."
+  },
+  {
+   "en": "I feel... wet. Cold. Something just touched my foot.",
+   "ref": "cuts_neighbours_elders.CUTS.dodo_h4.script.18.3",
+   "who": "me",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Saya rasa... basah. Sejuk. Ada sesuatu sentuh kaki saya."
+  },
+  {
+   "en": "A fish. Ignore him, he's nosy. Again. Out, and back. Out, and back. Which way does it lean?",
+   "ref": "cuts_neighbours_elders.CUTS.dodo_h4.script.19.3",
+   "who": "dodo",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Ikan. Biarkan dia, dia memang suka menyibuk. Lagi. Keluar, dan balik. Keluar, dan balik. Ke mana ia condong?"
+  },
+  {
+   "en": "It pulls out, then back. And every time, a little bit... that way. Left.",
+   "ref": "cuts_neighbours_elders.CUTS.dodo_h4.script.25.3",
+   "who": "me",
+   "mood": "shocked",
+   "max": null,
+   "tr": "Ia tarik keluar, kemudian balik. Dan setiap kali, sikit... ke sana. Kiri."
+  },
+  {
+   "en": "South-west. Tomorrow the sea says no. The sea decides, but it tells you first, if you stand still long enough.",
+   "ref": "cuts_neighbours_elders.CUTS.dodo_h4.script.26.3",
+   "who": "dodo",
+   "mood": "proud",
+   "max": null,
+   "tr": "Barat daya. Esok laut kata tidak. Laut yang menentukan, tapi ia beritahu dulu, kalau kamu berdiri diam cukup lama."
+  },
+  {
+   "en": "My father taught me that on the turtle beach. Standing just like this. He never said one word more than he needed.",
+   "ref": "cuts_neighbours_elders.CUTS.dodo_h4.script.27.3",
+   "who": "dodo",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Ayah saya ajar saya itu di pantai penyu. Berdiri betul-betul macam ini. Dia tak pernah cakap sepatah pun lebih daripada perlu."
+  },
+  {
+   "en": "Papa! Why are you only in up to your knees? You're always only in up to your knees!",
+   "ref": "cuts_neighbours_elders.CUTS.dodo_h4.script.28.3",
+   "who": "dodo_kid",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Papa! Kenapa Papa masuk air sampai lutut saja? Papa selalu masuk sampai lutut saja!"
+  },
+  {
+   "en": "The swell is felt in the knees, Ridho. Everybody knows that. Go and fold the net.",
+   "ref": "cuts_neighbours_elders.CUTS.dodo_h4.script.31.3",
+   "who": "dodo",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Ombak itu dirasa di lutut, Ridho. Semua orang tahu. Pergi lipat jala."
+  },
+  {
+   "en": "Your grandfather got the first fish every Friday. He never once stood in the water for it.",
+   "ref": "cuts_neighbours_elders.CUTS.dodo_h4.script.43.3",
+   "who": "dodo",
+   "mood": "happy",
+   "max": null,
+   "tr": "Kakek kamu dapat ikan pertama setiap Jumaat. Tak pernah sekali pun dia berdiri dalam air untuknya."
+  },
+  {
+   "en": "You did. So you get the second fish. The second one is the honest one. The first is for showing off.",
+   "ref": "cuts_neighbours_elders.CUTS.dodo_h4.script.47.3",
+   "who": "dodo",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Kamu berdiri. Jadi kamu dapat ikan kedua. Yang kedua itu yang jujur. Yang pertama untuk menunjuk-nunjuk."
+  },
+  {
+   "en": "Lamps out for the turtles",
+   "ref": "cuts_neighbours_elders.CUTS.dodo_h7.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lampu padam untuk penyu"
+  },
+  {
+   "en": "Here. Now the lamp goes out. Turtles climb toward the dark. A lamp tells them this beach is a road.",
+   "ref": "cuts_neighbours_elders.CUTS.dodo_h7.script.12.3",
+   "who": "dodo",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Sini. Sekarang lampu dipadam. Penyu naik ke arah gelap. Lampu beritahu mereka pantai ini jalan raya."
+  },
+  {
+   "en": "It's very dark. How long do we wait?",
+   "ref": "cuts_neighbours_elders.CUTS.dodo_h7.script.16.3",
+   "who": "me",
+   "mood": "nervous",
+   "max": null,
+   "tr": "Gelap sangat. Berapa lama kita tunggu?"
+  },
+  {
+   "en": "Until they come, or the sun does. Either way, a good night.",
+   "ref": "cuts_neighbours_elders.CUTS.dodo_h7.script.17.3",
+   "who": "dodo",
+   "mood": "happy",
+   "max": null,
+   "tr": "Sampai mereka datang, atau matahari yang datang. Apa pun, malam yang baik."
+  },
+  {
+   "en": "Your captain's asleep on watch.",
+   "ref": "cuts_neighbours_elders.CUTS.dodo_h7.script.21.3",
+   "who": "me",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Kapten Ama tertidur masa berjaga."
+  },
+  {
+   "en": "Like his father at his age. My father let me sleep too. He woke me only for the turtles.",
+   "ref": "cuts_neighbours_elders.CUTS.dodo_h7.script.22.3",
+   "who": "dodo",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Macam ayahnya masa sebaya dia. Ayah saya pun biar saya tidur. Dia kejutkan saya hanya untuk penyu."
+  },
+  {
+   "en": "There. By the dark patch, left of the foam. See her head?",
+   "ref": "cuts_neighbours_elders.CUTS.dodo_h7.script.27.3",
+   "who": "dodo",
+   "mood": "shocked",
+   "max": null,
+   "tr": "Itu. Tepi tompok gelap, kiri buih. Nampak kepalanya?"
+  },
+  {
+   "en": "Where? ...I can't see anything. Just foam.",
+   "ref": "cuts_neighbours_elders.CUTS.dodo_h7.script.28.3",
+   "who": "me",
+   "mood": "confused",
+   "max": null,
+   "tr": "Mana? ...Saya tak nampak apa-apa. Buih saja."
+  },
+  {
+   "en": "Gone. She looked at the beach and decided: not tonight. The sea decides. Turtles too.",
+   "ref": "cuts_neighbours_elders.CUTS.dodo_h7.script.32.3",
+   "who": "dodo",
+   "mood": "happy",
+   "max": null,
+   "tr": "Dah pergi. Dia tengok pantai dan putuskan: bukan malam ini. Laut yang menentukan. Penyu pun sama."
+  },
+  {
+   "en": "We missed her.",
+   "ref": "cuts_neighbours_elders.CUTS.dodo_h7.script.33.3",
+   "who": "me",
+   "mood": "sad",
+   "max": null,
+   "tr": "Kita terlepas dia."
+  },
+  {
+   "en": "You didn't see her. She didn't see you. You were both here anyway. On this beach, that's enough.",
+   "ref": "cuts_neighbours_elders.CUTS.dodo_h7.script.34.3",
+   "who": "dodo",
+   "mood": "thinking",
+   "max": null,
+   "tr": "Kamu tak nampak dia. Dia tak nampak kamu. Kamu berdua tetap ada di sini. Di pantai ini, itu sudah cukup."
+  },
+  {
+   "en": "Some things you only get by sitting still in the dark. Fish. Turtles. Sons.",
+   "ref": "cuts_neighbours_elders.CUTS.dodo_h7.script.38.3",
+   "who": "dodo",
+   "mood": "happy",
+   "max": null,
+   "tr": "Ada benda yang hanya dapat bila duduk diam dalam gelap. Ikan. Penyu. Anak lelaki."
+  },
+  {
+   "en": "Ridho. Up, Kapten. Home.",
+   "ref": "cuts_neighbours_elders.CUTS.dodo_h7.script.40.3",
+   "who": "dodo",
+   "mood": "laugh",
+   "max": null,
+   "tr": "Ridho. Bangun, Kapten. Balik."
+  },
+  {
+   "en": "Siap, Kapten... Did it come? Did the turtle come?",
+   "ref": "cuts_neighbours_elders.CUTS.dodo_h7.script.41.3",
+   "who": "dodo_kid",
+   "mood": "sleepy",
+   "max": null,
+   "tr": "Siap, Kapten... Dah datang? Penyu dah datang?"
+  },
+  {
+   "en": "It came. You slept through it. Next year I'll wake you.",
+   "ref": "cuts_neighbours_elders.CUTS.dodo_h7.script.42.3",
+   "who": "dodo",
+   "mood": "happy",
+   "max": null,
+   "tr": "Dah datang. Kamu tertidur. Tahun depan Papa kejutkan kamu."
+  }
+ ]
+}

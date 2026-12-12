@@ -1,0 +1,5903 @@
+{
+ "_meta": {
+  "chunk": "U2",
+  "lang": "fil",
+  "source_rev": "1c03b37"
+ },
+ "entries": [
+  {
+   "en": "Oh, the new farmer with the computer greenhouse! I'm Sari, I grow rice past the road.",
+   "ref": "site/app.js:3145",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Uy, ang bagong magsasaka na may computer na greenhouse! Ako si Sari, nagtatanim ako ng palay sa lampas ng kalsada."
+  },
+  {
+   "en": "Good morning! Your kangkung looks greener than mine this week.",
+   "ref": "site/app.js:3145",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Magandang umaga! Mas berde pa ang kangkung mo kaysa sa akin ngayong linggo."
+  },
+  {
+   "en": "There you are, my friend! I came for coffee and brought advice.",
+   "ref": "site/app.js:3146",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nandiyan ka pala, kaibigan! Nagpunta ako para sa kape, at may dala akong payo."
+  },
+  {
+   "en": "Water early, before the sun gets proud. Plants drink better in the cool.",
+   "ref": "site/app.js:3147",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Magdilig nang maaga, bago pa magyabang ang araw. Mas umiinom ang halaman habang malamig."
+  },
+  {
+   "en": "When the wet season comes, keep the drains clear or the beds go sour.",
+   "ref": "site/app.js:3147",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pag dumating ang tag-ulan, linisin mo ang mga kanal, kundi aasim ang mga taniman."
+  },
+  {
+   "en": "My grandmother read the rain from the ants. You have a PLC. Both work, mostly.",
+   "ref": "site/app.js:3148",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Binabasa ng lola ko ang ulan sa mga langgam. Ikaw, may PLC. Pareho namang gumagana, kadalasan."
+  },
+  {
+   "en": "Pests love tired plants. Keep them fed and they fight back.",
+   "ref": "site/app.js:3148",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Gustong-gusto ng peste ang pagod na halaman. Pakainin mo sila, at lalaban sila."
+  },
+  {
+   "en": "Could you help me? I need {what} by day {day}. I'll pay you fairly.",
+   "ref": "site/app.js:3149",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Matutulungan mo ba ako? Kailangan ko ng {what} hanggang araw {day}. Babayaran kita nang patas."
+  },
+  {
+   "en": "You saved my week! Come by the paddies for rice any time.",
+   "ref": "site/app.js:3149",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Iniligtas mo ang linggo ko! Dumaan ka sa palayan, may bigas para sa iyo kahit kailan."
+  },
+  {
+   "en": "Pak Darto, from the grove up the hill. Mind the bees, they're friendlier than they look.",
+   "ref": "site/app.js:3150",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pak Darto, mula sa taniman sa taas ng burol. Ingat sa mga bubuyog, mas mabait sila kaysa sa itsura nila."
+  },
+  {
+   "en": "Ah, good. Your flowers kept my bees busy all morning.",
+   "ref": "site/app.js:3150",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ah, mabuti. Buong umaga, pinagkaabalahan ng mga bubuyog ko ang mga bulaklak mo."
+  },
+  {
+   "en": "My favourite neighbour! The bees say hello too.",
+   "ref": "site/app.js:3151",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang paborito kong kapitbahay! Kumukumusta rin ang mga bubuyog."
+  },
+  {
+   "en": "Bees work harder when something flowers in every season.",
+   "ref": "site/app.js:3152",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mas masipag ang bubuyog kapag may namumulaklak sa bawat panahon."
+  },
+  {
+   "en": "A strong colony sets more fruit. Your tomatoes will thank them.",
+   "ref": "site/app.js:3152",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mas maraming bunga ang nagagawa ng malakas na kolonya. Magpapasalamat sa kanila ang mga kamatis mo."
+  },
+  {
+   "en": "Mangoes like a dry spell before they flower. Patience pays.",
+   "ref": "site/app.js:3153",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Gusto ng mangga ang kaunting tagtuyot bago mamulaklak. Nagbubunga ang pasensya."
+  },
+  {
+   "en": "Never open a hive in a storm. Or a fuse box, Yuni says.",
+   "ref": "site/app.js:3153",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Huwag kang magbubukas ng bahay-pukyutan habang may bagyo. O ng fuse box, sabi ni Yuni."
+  },
+  {
+   "en": "My customers want more than I have. Could you find {what} for me by day {day}?",
+   "ref": "site/app.js:3154",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mas marami ang gusto ng mga suki ko kaysa sa meron ako. Mahahanapan mo ba ako ng {what} hanggang araw {day}?"
+  },
+  {
+   "en": "Wonderful! The bees and I are in your debt.",
+   "ref": "site/app.js:3154",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Napakaganda! Utang namin sa iyo ng mga bubuyog ito."
+  },
+  {
+   "en": "Yuni, electrician. I heard your greenhouse runs on a real PLC. Can I peek in the cabinet?",
+   "ref": "site/app.js:3155",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Yuni, electrician. Balita ko, totoong PLC ang nagpapatakbo ng greenhouse mo. Pwede bang sumilip sa cabinet?"
+  },
+  {
+   "en": "Hi again! Any trips on that pump today?",
+   "ref": "site/app.js:3155",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hi ulit! May trip ba ang bombang 'yan ngayon?"
+  },
+  {
+   "en": "My favourite control panel and my favourite farmer, in one place.",
+   "ref": "site/app.js:3156",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang paborito kong control panel at paborito kong magsasaka, nasa iisang lugar."
+  },
+  {
+   "en": "If a motor trips, measure all three phases. One loose terminal cooks the rest.",
+   "ref": "site/app.js:3157",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pag nag-trip ang motor, sukatin mo ang tatlong phase. Isang maluwag na terminal, luto ang lahat."
+  },
+  {
+   "en": "Calibrate against a reference, never against a guess.",
+   "ref": "site/app.js:3157",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mag-calibrate laban sa reference, hindi laban sa hula."
+  },
+  {
+   "en": "Interlocks are there to say no. Listen to them before you blame them.",
+   "ref": "site/app.js:3158",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nandiyan ang interlock para humindi. Pakinggan mo muna bago mo sisihin."
+  },
+  {
+   "en": "A clean cabinet is a happy cabinet. Dust and damp are the real enemies.",
+   "ref": "site/app.js:3158",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang malinis na cabinet ay masayang cabinet. Alikabok at halumigmig ang tunay na kaaway."
+  },
+  {
+   "en": "Quick favour? A client of mine wants {what} by day {day}. I'll pass on what they pay.",
+   "ref": "site/app.js:3159",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pakisuyo lang? May kliyente akong gusto ng {what} hanggang araw {day}. Ibibigay ko sa iyo ang bayad nila."
+  },
+  {
+   "en": "Perfect, they'll be thrilled. You're a lifesaver!",
+   "ref": "site/app.js:3159",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Perfect, matutuwa sila nang husto. Lifesaver ka talaga!"
+  },
+  {
+   "en": "You hold the ladder while Yuni rewires the street lamp. \"Phase, neutral, earth. Done. Thanks, partner!\"",
+   "ref": "site/app.js:3160",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hawak mo ang hagdan habang nire-rewire ni Yuni ang ilaw sa kalye. \"Phase, neutral, earth. Tapos. Salamat, partner!\""
+  },
+  {
+   "en": "Ya'ahowu! Welcome to Molaö, young farmer. I am Faogöli, the Sotali here. Sit, drink the water first.",
+   "ref": "site/app.js:3161",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ya'ahowu! Maligayang pagdating sa Molaö, batang magsasaka. Ako si Faogöli, ang Sotali rito. Umupo ka, inumin mo muna ang tubig."
+  },
+  {
+   "en": "Ya'ahowu! You walk the road more often now. Good. A village is its people.",
+   "ref": "site/app.js:3161",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ya'ahowu! Mas madalas ka nang naglalakad sa daan. Mabuti. Ang baryo ay ang mga tao nito."
+  },
+  {
+   "en": "Ya'ahowu, child of the village. You are one of us now.",
+   "ref": "site/app.js:3162",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ya'ahowu, anak ng baryo. Isa ka na sa amin."
+  },
+  {
+   "en": "Every one of us carried a stone up the Löwatö and said a promise out loud. Your stone is that greenhouse.",
+   "ref": "site/app.js:3163",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bawat isa sa amin ay nagbuhat ng bato paakyat sa Löwatö at nagbitaw ng pangako nang malakas. Ang bato mo ay ang greenhouse na iyan."
+  },
+  {
+   "en": "The old houses stand on posts and braces, so when the earth shakes the house dances. Build like that.",
+   "ref": "site/app.js:3163",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nakatayo ang mga lumang bahay sa mga poste at tukod, kaya pag yumanig ang lupa, sumasayaw ang bahay. Ganyan ka magtayo."
+  },
+  {
+   "en": "The stones in the square remember every feast. Each was raised by someone who gave more than he took.",
+   "ref": "site/app.js:3164",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Naaalala ng mga bato sa plaza ang bawat piging. Bawat isa ay itinayo ng taong mas maraming ibinigay kaysa kinuha."
+  },
+  {
+   "en": "Listen to the sea in the morning. If it is loud, the rain is two days away.",
+   "ref": "site/app.js:3164",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pakinggan mo ang dagat sa umaga. Kung maingay ito, dalawang araw na lang at uulan."
+  },
+  {
+   "en": "The feast needs {what} by day {day}. Can the new farmer help the village?",
+   "ref": "site/app.js:3165",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kailangan ng piging ng {what} hanggang araw {day}. Matutulungan ba ng bagong magsasaka ang baryo?"
+  },
+  {
+   "en": "The village will remember this. Ya'ahowu!",
+   "ref": "site/app.js:3165",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hindi ito malilimutan ng baryo. Ya'ahowu!"
+  },
+  {
+   "en": "Ama Faogöli tells the story of Sowaya and the first stone of the Löwatö, and why nobody stands on the top one. It takes all afternoon. It is worth it.",
+   "ref": "site/app.js:3166",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ikinukuwento ni Ama Faogöli ang tungkol kay Sowaya at sa unang bato ng Löwatö, at kung bakit walang tumatayo sa pinakaitaas. Inaabot ito ng buong hapon. Sulit."
+  },
+  {
+   "en": "Ya'ahowu! Come, come, sit on the porch. Ina is making ginger tea. The grandchildren are here from Gawalo!",
+   "ref": "site/app.js:3167",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ya'ahowu! Halika, halika, upo ka sa balkonahe. Nagluluto si Ina ng salabat. Nandito ang mga apo galing Gawalo!"
+  },
+  {
+   "en": "Ah, our farmer friend! Rozi won't stop asking about your tractor. We told him you don't have one.",
+   "ref": "site/app.js:3167",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ah, ang kaibigan naming magsasaka! Walang tigil si Rozi sa pagtatanong tungkol sa traktora mo. Sinabi naming wala ka niyon."
+  },
+  {
+   "en": "Our favourite visitor! Ina saved you the biggest piece of cake.",
+   "ref": "site/app.js:3168",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang paborito naming bisita! Itinabi ni Ina para sa iyo ang pinakamalaking hiwa ng keyk."
+  },
+  {
+   "en": "Rozi wants to be a pilot. Lina wants to be a farmer like you. We said both are fine, as long as they visit.",
+   "ref": "site/app.js:3169",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Gustong maging piloto ni Rozi. Gustong maging magsasaka ni Lina, tulad mo. Sabi namin, ayos lang pareho, basta bumibisita sila."
+  },
+  {
+   "en": "In my day we read the river: brown water, rain up the hill. Still true.",
+   "ref": "site/app.js:3169",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Noong panahon ko, binabasa namin ang ilog: kayumangging tubig, umuulan sa taas ng burol. Totoo pa rin."
+  },
+  {
+   "en": "Ina says compost is love you can dig. Forty years married, she's never been wrong.",
+   "ref": "site/app.js:3170",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sabi ni Ina, ang compost ay pagmamahal na nahuhukay. Apatnapung taon na kaming kasal, hindi pa siya nagkakamali."
+  },
+  {
+   "en": "The kite string is mine from 1978. The kite is new. Well, newer.",
+   "ref": "site/app.js:3170",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Akin ang pisi ng saranggola, mula pa 1978. Bago ang saranggola. Well, mas bago."
+  },
+  {
+   "en": "Ina wants to cook for the grandchildren: could you bring {what} by day {day}?",
+   "ref": "site/app.js:3171",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Gustong ipagluto ni Ina ang mga apo: madadalhan mo ba kami ng {what} hanggang araw {day}?"
+  },
+  {
+   "en": "Bless you! Rozi, Lina, say thank you to the farmer!",
+   "ref": "site/app.js:3171",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pagpalain ka! Rozi, Lina, magpasalamat kayo sa magsasaka!"
+  },
+  {
+   "en": "Rozi holds the string, Lina runs, and the kite climbs on the sea breeze until it's a red dot over the river. Ina claps from the porch.",
+   "ref": "site/app.js:3172",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hawak ni Rozi ang tali, tumatakbo si Lina, at umaakyat ang saranggola sa simoy ng dagat hanggang maging pulang tuldok sa ibabaw ng ilog. Pumapalakpak si Ina mula sa beranda."
+  },
+  {
+   "en": "Ya'ahowu! Ama Dodo, from the harbour. My boy here is Dodo. Yes, named after me. I'm Dodo's father, so I'm Ama Dodo.",
+   "ref": "site/app.js:3173",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ya'ahowu! Ama Dodo, mula sa daungan. Itong bata ko ay si Dodo. Oo, ipinangalan sa akin. Ako ang tatay ni Dodo, kaya Ama Dodo ako."
+  },
+  {
+   "en": "Ah, the farmer! The fish are biting today. Well, they were. Then Dodo sang.",
+   "ref": "site/app.js:3173",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ah, ang magsasaka! Kumakagat ang isda ngayon. Well, kanina. Tapos kumanta si Dodo."
+  },
+  {
+   "en": "My friend! Sit on the jetty, the evening is the best part.",
+   "ref": "site/app.js:3174",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kaibigan! Umupo ka sa pantalan, ang gabi ang pinakamagandang bahagi."
+  },
+  {
+   "en": "Talewu bay is calm, but past the point it's the open ocean. Respect it.",
+   "ref": "site/app.js:3175",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kalmado ang look ng Talewu, pero lampas sa tangos, bukas na karagatan na. Igalang mo ito."
+  },
+  {
+   "en": "Little Dodo can tie six knots already. Captain one day, he says. I believe him.",
+   "ref": "site/app.js:3175",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Anim na buhol na ang kayang itali ni Munting Dodo. Magiging kapitan daw siya balang araw. Naniniwala ako."
+  },
+  {
+   "en": "Fish keep best with ice and shade. Like farmers.",
+   "ref": "site/app.js:3176",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pinakamatagal ang isda sa yelo at lilim. Parang magsasaka."
+  },
+  {
+   "en": "When the swell comes from the south-west, stay home and mend the nets.",
+   "ref": "site/app.js:3176",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pag galing sa timog-kanluran ang alon, sa bahay ka lang at magtagpi ng lambat."
+  },
+  {
+   "en": "A boat from the city wants {what} by day {day}. Can you help a fisherman out?",
+   "ref": "site/app.js:3177",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "May bangka galing siyudad na gusto ng {what} hanggang araw {day}. Matutulungan mo ba ang isang mangingisda?"
+  },
+  {
+   "en": "Thank you! There's always a fish for you at my stall.",
+   "ref": "site/app.js:3177",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Salamat! Laging may isda para sa iyo sa puwesto ko."
+  },
+  {
+   "en": "You sit on the jetty with Ama Dodo and little Dodo. Two catfish later, Dodo declares himself captain of the jetty.",
+   "ref": "site/app.js:3178",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nakaupo ka sa pantalan kasama si Ama Dodo at si Munting Dodo. Dalawang hito ang lumipas, idineklara ni Dodo ang sarili niyang kapitan ng pantalan."
+  },
+  {
+   "en": "Ya'ahowu! Pak Zebua. Cows, pigs, hens, and Ita, who runs all of them really.",
+   "ref": "site/app.js:3179",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ya'ahowu! Pak Zebua. Mga baka, baboy, manok, at si Ita, na siya talagang namamahala sa lahat."
+  },
+  {
+   "en": "Back again! Ita says your hens look healthier than ours. She's competitive.",
+   "ref": "site/app.js:3179",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bumalik ka! Sabi ni Ita, mas malusog daw ang mga manok mo kaysa sa amin. Palaban siya."
+  },
+  {
+   "en": "Our friend from up the road! The pigs know your footsteps now.",
+   "ref": "site/app.js:3180",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang kaibigan namin sa taas ng daan! Kilala na ng mga baboy ang yabag mo."
+  },
+  {
+   "en": "A pig is a savings account with ears. The bank in Gawalo has no ears.",
+   "ref": "site/app.js:3181",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang baboy ay savings account na may tainga. Ang bangko sa Gawalo, walang tainga."
+  },
+  {
+   "en": "Cows like a routine: same time, same place, same song. Ita sings to them.",
+   "ref": "site/app.js:3181",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Gusto ng baka ang routine: parehong oras, parehong lugar, parehong kanta. Kinakantahan sila ni Ita."
+  },
+  {
+   "en": "Clean water every day. Sick animals cost more than clean buckets.",
+   "ref": "site/app.js:3182",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Malinis na tubig araw-araw. Mas mahal ang may-sakit na hayop kaysa sa malinis na timba."
+  },
+  {
+   "en": "Hay in the dry season, fresh grass in the wet. Don't let them get fat and lazy. Like me.",
+   "ref": "site/app.js:3182",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dayami sa tag-init, sariwang damo sa tag-ulan. Huwag mong hayaang tumaba at tamarin sila. Parang ako."
+  },
+  {
+   "en": "We're short for the market: could you bring {what} by day {day}?",
+   "ref": "site/app.js:3183",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kulang kami para sa palengke: madadalhan mo ba kami ng {what} hanggang araw {day}?"
+  },
+  {
+   "en": "Ita says you're officially part of the ranch now.",
+   "ref": "site/app.js:3183",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sabi ni Ita, opisyal ka nang bahagi ng rantso."
+  },
+  {
+   "en": "Ita shows you how to milk without getting kicked. You only get kicked once. Two litres of fresh milk go in your basket.",
+   "ref": "site/app.js:3184",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tinuruan ka ni Ita kung paano gumatas nang hindi nasisipa. Isang beses ka lang nasipa. Dalawang litro ng sariwang gatas ang napunta sa basket mo."
+  },
+  {
+   "en": "Welcome, welcome! Koh Hendra, from the city. Anything you want, I can get. For a price, of course.",
+   "ref": "site/app.js:3185",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Welcome, welcome! Koh Hendra, galing siyudad. Kahit anong gusto mo, kaya kong kunin. May presyo, siyempre."
+  },
+  {
+   "en": "My best customer! I have new paint in, very modern, very city.",
+   "ref": "site/app.js:3185",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang pinakamagaling kong suki! May bago akong pintura, napaka-moderno, napaka-siyudad."
+  },
+  {
+   "en": "Ah, my friend and partner! For you, the friends' price. Almost.",
+   "ref": "site/app.js:3186",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ah, kaibigan at partner ko! Para sa iyo, presyong-kaibigan. Halos."
+  },
+  {
+   "en": "In the city they pay double for anything that says 'organic'. You should put a label on everything.",
+   "ref": "site/app.js:3187",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sa siyudad, doble ang bayad nila sa kahit anong may nakasulat na 'organic'. Lagyan mo ng label ang lahat."
+  },
+  {
+   "en": "Buy when everyone is selling, sell when everyone is buying. That's the whole secret.",
+   "ref": "site/app.js:3187",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bumili kapag nagbebenta ang lahat, magbenta kapag bumibili ang lahat. 'Yan na ang buong sikreto."
+  },
+  {
+   "en": "The bus brings customers, the boat brings stock. Molaö is the middle of the world, if you think about it.",
+   "ref": "site/app.js:3188",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang bus ang nagdadala ng customer, ang bangka ang nagdadala ng paninda. Ang Molaö ang gitna ng mundo, kung iisipin mo."
+  },
+  {
+   "en": "I tell Ina Mawar my prices are fair. She laughs. We're good friends.",
+   "ref": "site/app.js:3188",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sinasabi ko kay Ina Mawar na patas ang presyo ko. Tumatawa siya. Magkaibigan kami."
+  },
+  {
+   "en": "A buyer in the city wants {what} by day {day}. I take a small cut, you take the rest. Deal?",
+   "ref": "site/app.js:3189",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "May buyer sa siyudad na gusto ng {what} hanggang araw {day}. Maliit na hati sa akin, sa iyo ang iba. Deal?"
+  },
+  {
+   "en": "Pleasure doing business! Come back soon.",
+   "ref": "site/app.js:3189",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Masarap kang kanegosyo! Bumalik ka agad."
+  },
+  {
+   "en": "Ya'ahowu! Ina Mawar, best stall at Pasar Molaö. Don't tell the others.",
+   "ref": "site/app.js:3190",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ya'ahowu! Ina Mawar, pinakamagandang puwesto sa Pasar Molaö. Huwag mong sabihin sa iba."
+  },
+  {
+   "en": "There's my farmer! Your chilies sold out before ten yesterday.",
+   "ref": "site/app.js:3190",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ayan ang magsasaka ko! Ubos ang sili mo kahapon bago pa mag-alas-diyes."
+  },
+  {
+   "en": "Sit down, have a coffee. I've got news, and some of it's even true.",
+   "ref": "site/app.js:3191",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Umupo ka, magkape ka. May balita ako, at may ilan pa ngang totoo."
+  },
+  {
+   "en": "Koh Hendra buys at my price and sells at his. I let him think I don't notice.",
+   "ref": "site/app.js:3192",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bumibili si Koh Hendra sa presyo ko at nagbebenta sa presyo niya. Hinahayaan ko siyang isiping hindi ko napapansin."
+  },
+  {
+   "en": "Market day is gossip day. I heard Pak Jeremi drove his tractor into the river. Again.",
+   "ref": "site/app.js:3192",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang araw ng palengke ay araw ng tsismis. Balita ko, isinubsob na naman ni Pak Jeremi ang traktora niya sa ilog. Na naman."
+  },
+  {
+   "en": "Fresh in the morning, cheaper by afternoon. Come early or come late, never at noon.",
+   "ref": "site/app.js:3193",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sariwa sa umaga, mas mura sa hapon. Pumunta ka nang maaga o huli, huwag lang sa tanghali."
+  },
+  {
+   "en": "Rice up, chili down, fish steady. That's this week. Ask me again tomorrow.",
+   "ref": "site/app.js:3193",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bigas pataas, sili pababa, isda steady. 'Yan ang linggong ito. Tanungin mo ulit ako bukas."
+  },
+  {
+   "en": "My regulars want {what} by day {day}. Can you bring it to my stall?",
+   "ref": "site/app.js:3194",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Gusto ng mga suki ko ng {what} hanggang araw {day}. Madadala mo ba sa puwesto ko?"
+  },
+  {
+   "en": "You're a treasure! Your spot at the market is always free.",
+   "ref": "site/app.js:3194",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kayamanan ka! Laging libre ang puwesto mo sa palengke."
+  },
+  {
+   "en": "Ya'ahowu! Jeremi Gulö. Thirty years on the radio in Medan, now I farm. It's going brilliantly, according to me.",
+   "ref": "site/app.js:3195",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ya'ahowu! Jeremi Gulö. Tatlumpung taon sa radyo sa Medan, ngayon nagsasaka na ako. Napakahusay ng takbo, ayon sa akin."
+  },
+  {
+   "en": "Ah, the farmer with the computer! I've ordered a bigger tractor. Don't tell anyone.",
+   "ref": "site/app.js:3195",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ah, ang magsasakang may computer! Umorder ako ng mas malaking traktora. Huwag mong ipagsabi."
+  },
+  {
+   "en": "My friend! Come and look at Si Gajah. She's MAGNIFICENT. She doesn't fit anywhere.",
+   "ref": "site/app.js:3196",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kaibigan! Halika't tingnan mo: Si Gajah. NAPAKAGANDA niya. Wala siyang kasya kahit saan."
+  },
+  {
+   "en": "I bought a farm, then I found out what a farm is. My wife says the order was wrong.",
+   "ref": "site/app.js:3197",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bumili ako ng bukid, saka ko nalaman kung ano ang bukid. Sabi ng asawa ko, baligtad ang pagkakasunod."
+  },
+  {
+   "en": "Si Gajah came secondhand from a palm plantation. Fourth owner. The first one who ever loved her.",
+   "ref": "site/app.js:3197",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Si Gajah: segunda-mano, galing sa plantasyon ng palm oil. Pang-apat na may-ari. Ang una talagang nagmahal sa kanya."
+  },
+  {
+   "en": "My farm shop is the best farm shop in the world. I announced it on the radio, so it's official.",
+   "ref": "site/app.js:3198",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang farm shop ko ang pinakamagaling na farm shop sa mundo. Inanunsyo ko sa radyo, kaya opisyal na."
+  },
+  {
+   "en": "The man at the bank says farming loses money. The man at the bank has never driven Si Gajah.",
+   "ref": "site/app.js:3198",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sabi ng taga-bangko, lugi raw ang pagsasaka. Hindi pa naman nakapagmaneho ng Si Gajah ang taga-bangko."
+  },
+  {
+   "en": "The farm shop needs {what} by day {day}, and I've run out. Again. Help?",
+   "ref": "site/app.js:3199",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kailangan ng farm shop ng {what} hanggang araw {day}, at naubusan ako. Na naman. Tulong?"
+  },
+  {
+   "en": "Brilliant! You're the best neighbour in the world. I'll announce it.",
+   "ref": "site/app.js:3199",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Brilliant! Ikaw ang pinakamagaling na kapitbahay sa mundo. Iaanunsyo ko."
+  },
+  {
+   "en": "Ya'ahowu! Pak Ndruru, the post. If it has a stamp, I've carried it.",
+   "ref": "site/app.js:3200",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ya'ahowu! Pak Ndruru, ang kartero. Kung may selyo, nadala ko na."
+  },
+  {
+   "en": "A letter for you? Not today. Tomorrow, maybe. Your grandmother writes a lot.",
+   "ref": "site/app.js:3200",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Liham para sa iyo? Wala ngayon. Bukas, siguro. Madalas sumulat si Nenek mo."
+  },
+  {
+   "en": "My friend! I saved you the best gossip. And a stamp.",
+   "ref": "site/app.js:3201",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kaibigan! Itinabi ko para sa iyo ang pinakamasarap na tsismis. At isang selyo."
+  },
+  {
+   "en": "Thirty-one years on the post bike. She coughs, I cough, we get there.",
+   "ref": "site/app.js:3202",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tatlumpu't isang taon sa bisikleta ng koreo. Umuubo siya, umuubo ako, nakakarating kami."
+  },
+  {
+   "en": "Your grandmother's handwriting is the neatest on Hulayo. I can read it from the bike.",
+   "ref": "site/app.js:3202",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang sulat-kamay ng Nenek mo ang pinakamaayos sa Hulayo. Nababasa ko kahit nasa bisikleta."
+  },
+  {
+   "en": "Never deliver to the Zebuas at milking time. Ita throws things.",
+   "ref": "site/app.js:3203",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Huwag kang maghahatid sa mga Zebua habang gatasan. Nambabato si Ita."
+  },
+  {
+   "en": "I know who writes to whom. I never tell. Well. Rarely.",
+   "ref": "site/app.js:3203",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Alam ko kung sino ang sumusulat kanino. Hindi ako nagsasabi. Well. Bihira."
+  },
+  {
+   "en": "My sister in Talewu wants {what} by day {day}. She'll pay, and stop phoning me.",
+   "ref": "site/app.js:3204",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Gusto ng kapatid kong babae sa Talewu ng {what} hanggang araw {day}. Magbabayad siya, at titigil na sa kakatawag sa akin."
+  },
+  {
+   "en": "You're faster than the post! Don't tell anyone I said that.",
+   "ref": "site/app.js:3204",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mas mabilis ka pa sa koreo! Huwag mong sabihing sinabi ko 'yan."
+  },
+  {
+   "en": "Ya'ahowu! Pendeta Lase, from Gereja Molaö. You're the Mendrofa grandchild? Welcome to Molaö.",
+   "ref": "site/app.js:3205",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ya'ahowu! Pendeta Lase, mula sa Gereja Molaö. Ikaw ba ang apo ng mga Mendrofa? Maligayang pagdating sa Molaö."
+  },
+  {
+   "en": "Good morning! The choir is short of tenors, if you can sing.",
+   "ref": "site/app.js:3205",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Magandang umaga! Kulang sa tenor ang koro, kung marunong kang kumanta."
+  },
+  {
+   "en": "My friend! Come and sit in the shade of the church a while.",
+   "ref": "site/app.js:3206",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kaibigan! Halika, umupo ka muna sa lilim ng simbahan."
+  },
+  {
+   "en": "The parish book goes back to 1912. Half of Molaö is in it, and the other half is in Pak Imam's.",
+   "ref": "site/app.js:3207",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hanggang 1912 ang aklat ng parokya. Nandito ang kalahati ng Molaö, at ang kalahati ay nasa aklat ni Pak Imam."
+  },
+  {
+   "en": "On Sunday the singing carries to the harbour, and the call to prayer carries back.",
+   "ref": "site/app.js:3207",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tuwing Linggo, umaabot sa daungan ang kanta, at bumabalik naman ang tawag sa pagdarasal."
+  },
+  {
+   "en": "Your grandfather and I disagreed about God and agreed about pumps. We were good friends.",
+   "ref": "site/app.js:3208",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hindi kami magkasundo ng lolo mo tungkol sa Diyos, pero magkasundo tungkol sa bomba. Mabuti kaming magkaibigan."
+  },
+  {
+   "en": "Rest is part of work. Even your greenhouse rests at night.",
+   "ref": "site/app.js:3208",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bahagi ng trabaho ang pahinga. Kahit ang greenhouse mo, nagpapahinga sa gabi."
+  },
+  {
+   "en": "The church kitchen needs {what} by day {day} for the Sunday meal. Can you help?",
+   "ref": "site/app.js:3209",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kailangan ng kusina ng simbahan ng {what} hanggang araw {day} para sa salu-salo sa Linggo. Makakatulong ka ba?"
+  },
+  {
+   "en": "Bless you! The whole congregation will eat well.",
+   "ref": "site/app.js:3209",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pagpalain ka! Kakain nang mabuti ang buong kongregasyon."
+  },
+  {
+   "en": "Assalamualaikum! Pak Zalukhu, imam at Masjid Talewu. You're welcome here. Sit, rest out of the sun.",
+   "ref": "site/app.js:3210",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Assalamualaikum! Pak Zalukhu, imam sa Masjid Talewu. Malugod kang tinatanggap dito. Umupo ka, magpahinga sa lilim."
+  },
+  {
+   "en": "Good to see you, farmer. The boats are in early today.",
+   "ref": "site/app.js:3210",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mabuti't nakita kita, magsasaka. Maagang dumating ang mga bangka ngayon."
+  },
+  {
+   "en": "My friend! Come, the tea is still hot.",
+   "ref": "site/app.js:3211",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kaibigan! Halika, mainit pa ang tsaa."
+  },
+  {
+   "en": "On Friday the whole harbour comes. The singing from the church in Molaö, the call from here: that's the north coast.",
+   "ref": "site/app.js:3212",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tuwing Biyernes, dumarating ang buong daungan. Ang kanta mula sa simbahan sa Molaö, ang tawag mula rito: 'yan ang hilagang baybayin."
+  },
+  {
+   "en": "Ama Dodo prays here before he takes the boat out. Then he blames the weather anyway.",
+   "ref": "site/app.js:3212",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dito nagdarasal si Ama Dodo bago pumalaot. Tapos ang panahon pa rin ang sinisisi niya."
+  },
+  {
+   "en": "Your grandparents' nikah is in my book. Your grandfather was late: he was mending our pump.",
+   "ref": "site/app.js:3213",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nasa aklat ko ang nikah ng lolo't lola mo. Nahuli ang lolo mo: inaayos niya ang bomba namin."
+  },
+  {
+   "en": "Patience is a farmer's prayer. You plant, you wait, you thank.",
+   "ref": "site/app.js:3214",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang pasensya ay dasal ng magsasaka. Magtanim, maghintay, magpasalamat."
+  },
+  {
+   "en": "The harbour has quarrels, like any family. We settle them over food.",
+   "ref": "site/app.js:3214",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "May mga away sa daungan, tulad ng kahit anong pamilya. Inaayos namin sa harap ng pagkain."
+  },
+  {
+   "en": "The harbour families need {what} by day {day}. Could you share some?",
+   "ref": "site/app.js:3215",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kailangan ng mga pamilya sa daungan ng {what} hanggang araw {day}. Makakapagbahagi ka ba?"
+  },
+  {
+   "en": "Alhamdulillah. The whole harbour thanks you.",
+   "ref": "site/app.js:3215",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Alhamdulillah. Nagpapasalamat sa iyo ang buong daungan."
+  },
+  {
+   "en": "Hello! Bu Ernita, I teach at SD Molaö. The children talk about your greenhouse every day.",
+   "ref": "site/app.js:3216",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hello! Bu Ernita, guro ako sa SD Molaö. Araw-araw pinag-uusapan ng mga bata ang greenhouse mo."
+  },
+  {
+   "en": "Good morning! Rozi asked if your PLC can do his homework.",
+   "ref": "site/app.js:3216",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Magandang umaga! Tanong ni Rozi kung kaya raw ng PLC mo ang homework niya."
+  },
+  {
+   "en": "My friend! Come and see the school garden, it's growing.",
+   "ref": "site/app.js:3217",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kaibigan! Halika't tingnan mo ang hardin ng paaralan, lumalaki na!"
+  },
+  {
+   "en": "Plants need water, light and food. So do children, and teachers.",
+   "ref": "site/app.js:3218",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kailangan ng halaman ng tubig, liwanag at pagkain. Ganoon din ang mga bata, at ang mga guro."
+  },
+  {
+   "en": "I grew up in Tanjung Faya, in the south. We leap, we don't carry. I came here for one year, eleven years ago.",
+   "ref": "site/app.js:3218",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lumaki ako sa Tanjung Faya, sa timog. Doon, tumatalon kami, hindi nagbubuhat. Pumunta ako rito para sa isang taon, labing-isang taon na ang nakalipas."
+  },
+  {
+   "en": "Lina wants to be a pilot, Rozi a tractor. We're working on Rozi.",
+   "ref": "site/app.js:3219",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Gustong maging piloto ni Lina, si Rozi naman, traktora. Inaayos pa namin si Rozi."
+  },
+  {
+   "en": "A school garden teaches patience. Mostly to me.",
+   "ref": "site/app.js:3219",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nagtuturo ng pasensya ang hardin ng paaralan. Sa akin, kadalasan."
+  },
+  {
+   "en": "The school lunch needs {what} by day {day}. Could the farm help?",
+   "ref": "site/app.js:3220",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kailangan ng tanghalian sa paaralan ng {what} hanggang araw {day}. Makakatulong ba ang bukid?"
+  },
+  {
+   "en": "Thank you! Twenty children say thank you. Loudly.",
+   "ref": "site/app.js:3220",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Salamat! Dalawampung bata ang nagpapasalamat. Malakas."
+  },
+  {
+   "en": "Hello! I'm dr. Rina, at the Puskesmas. Wear a hat in this sun, please.",
+   "ref": "site/app.js:3221",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hello! Ako si dr. Rina, sa Puskesmas. Mag-sumbrero ka sa ganitong araw, please."
+  },
+  {
+   "en": "Good morning! Drinking water? Good. Drink more.",
+   "ref": "site/app.js:3221",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Magandang umaga! Umiinom ng tubig? Mabuti. Uminom ka pa."
+  },
+  {
+   "en": "My friend! Sit, I'll take your blood pressure. It's a hobby.",
+   "ref": "site/app.js:3222",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kaibigan! Umupo ka, kukunan kita ng blood pressure. Hobby ko 'yan."
+  },
+  {
+   "en": "Sunburn, a cut from a sickle, a cough: that's a normal Tuesday.",
+   "ref": "site/app.js:3223",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sunog sa araw, hiwa ng karit, ubo: normal na Martes 'yan."
+  },
+  {
+   "en": "Drink water out there. Your PLC can't do that for you.",
+   "ref": "site/app.js:3223",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Uminom ka ng tubig diyan sa labas. Hindi 'yan kaya ng PLC mo para sa iyo."
+  },
+  {
+   "en": "In Medan I saw a hundred patients a day. Here I see thirty and know all their grandmothers.",
+   "ref": "site/app.js:3224",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sa Medan, isandaang pasyente ang nakikita ko araw-araw. Dito, tatlumpu, at kilala ko lahat ng lola nila."
+  },
+  {
+   "en": "Pak Jeremi came in with a tractor bruise. Again.",
+   "ref": "site/app.js:3224",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pumasok si Pak Jeremi na may pasa mula sa traktora. Na naman."
+  },
+  {
+   "en": "The clinic needs {what} by day {day} for the patients. Can you spare it?",
+   "ref": "site/app.js:3225",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kailangan ng klinika ng {what} hanggang araw {day} para sa mga pasyente. May maibibigay ka ba?"
+  },
+  {
+   "en": "Thank you! Doctor's orders: take the afternoon off.",
+   "ref": "site/app.js:3225",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Salamat! Utos ng doktor: mag-day off ka ngayong hapon."
+  },
+  {
+   "en": "Budi Santoso, Santoso Coastal Resorts. Lovely land you have. Very lovely.",
+   "ref": "site/app.js:3226",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Budi Santoso, Santoso Coastal Resorts. Magandang lupa ang meron ka. Napakaganda."
+  },
+  {
+   "en": "Ah, the farmer. Still not selling? Kopi?",
+   "ref": "site/app.js:3226",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ah, ang magsasaka. Hindi pa rin nagbebenta? Kopi?"
+  },
+  {
+   "en": "My friend! Sit, sit. The kopi here is better than Jakarta's, don't tell Jakarta.",
+   "ref": "site/app.js:3227",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kaibigan! Upo, upo. Mas masarap ang kopi rito kaysa sa Jakarta, huwag mong sabihin sa Jakarta."
+  },
+  {
+   "en": "Sea view, flat land, a road. In Jakarta that's a fortune.",
+   "ref": "site/app.js:3228",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tanaw ang dagat, patag na lupa, may kalsada. Sa Jakarta, kayamanan na 'yan."
+  },
+  {
+   "en": "My company builds resorts. Pools, villas, a golf course. You'd hardly see the farm.",
+   "ref": "site/app.js:3228",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Resort ang itinatayo ng kompanya ko. Pool, villa, golf course. Halos hindi mo na makikita ang bukid."
+  },
+  {
+   "en": "My father farmed in Java. I swore I'd never get mud on my shoes. Look at my shoes now.",
+   "ref": "site/app.js:3229",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nagsaka ang tatay ko sa Java. Isinumpa kong hinding-hindi ako mapuputikan ng sapatos. Tingnan mo ang sapatos ko ngayon."
+  },
+  {
+   "en": "Everyone has a price. I'm still finding yours.",
+   "ref": "site/app.js:3229",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lahat may presyo. Hinahanap ko pa ang sa iyo."
+  },
+  {
+   "en": "My office wants {what} by day {day}, for a meeting. Local is fashionable. Help?",
+   "ref": "site/app.js:3230",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Gusto ng opisina ko ng {what} hanggang araw {day}, para sa isang meeting. Uso ang lokal. Tulong?"
+  },
+  {
+   "en": "Excellent. You'd make a fine businessman. Think about it.",
+   "ref": "site/app.js:3230",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Excellent. Magaling kang negosyante kung sakali. Pag-isipan mo."
+  },
+  {
+   "en": "Ya'ahowu! Pak Halawa, bus driver. Molaö, Talewu, Fanuwö and your farm road. Hop on!",
+   "ref": "site/app.js:3231",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ya'ahowu! Pak Halawa, drayber ng bus. Molaö, Talewu, Fanuwö at ang daan papunta sa bukid mo. Sakay na!"
+  },
+  {
+   "en": "Morning! Bus is on time today. Don't get used to it.",
+   "ref": "site/app.js:3231",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Umaga! On time ang bus ngayon. Huwag kang masanay."
+  },
+  {
+   "en": "My friend! Front seat's yours. Best view on the island.",
+   "ref": "site/app.js:3232",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kaibigan! Sa iyo ang upuan sa harap. Pinakamagandang tanawin sa isla."
+  },
+  {
+   "en": "Thirty years on this road. I know every pothole by name.",
+   "ref": "site/app.js:3233",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tatlumpung taon sa daang ito. Kilala ko sa pangalan ang bawat lubak."
+  },
+  {
+   "en": "The bus waits for no one. Except Ina Yasokhi. Everyone waits for Ina Yasokhi.",
+   "ref": "site/app.js:3233",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Walang hinihintay ang bus. Maliban kay Ina Yasokhi. Lahat naghihintay kay Ina Yasokhi."
+  },
+  {
+   "en": "Best stretch? Talewu harbour at sunset. Worst? Behind Pak Jeremi's tractor.",
+   "ref": "site/app.js:3234",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pinakamagandang bahagi? Daungan ng Talewu sa paglubog ng araw. Pinakapangit? Sa likod ng traktora ni Pak Jeremi."
+  },
+  {
+   "en": "If you hear a horn three times, it's me saying hello.",
+   "ref": "site/app.js:3234",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pag nakarinig ka ng busina nang tatlong beses, ako 'yon, kumukumusta."
+  },
+  {
+   "en": "My wife wants {what} by day {day}. Could you help me keep the peace?",
+   "ref": "site/app.js:3235",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Gusto ng asawa ko ng {what} hanggang araw {day}. Matutulungan mo ba akong panatilihin ang kapayapaan?"
+  },
+  {
+   "en": "You've saved my marriage. Ride free any time. Well, almost.",
+   "ref": "site/app.js:3235",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Iniligtas mo ang kasal ko! Libre ang sakay mo kahit kailan. Well, halos."
+  },
+  {
+   "en": "You sort the new stock with Koh Hendra: city crates to the left, local to the right. He counts the till twice and pays you anyway.",
+   "ref": "site/app.js:3237",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Inaayos mo ang bagong paninda kasama si Koh Hendra: mga kahon ng siyudad sa kaliwa, lokal sa kanan. Dalawang beses niyang binilang ang kaha at binayaran ka pa rin."
+  },
+  {
+   "en": "You serve the lunchtime rush at Ina Mawar's stall. \"Not bad! Come back tomorrow, I'll teach you to haggle.\"",
+   "ref": "site/app.js:3238",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ikaw ang nagsilbi sa dagsa ng tanghalian sa puwesto ni Ina Mawar. \"Hindi masama! Bumalik ka bukas, tuturuan kita kung paano tumawad.\""
+  },
+  {
+   "en": "You ride up front and call every stop. Pak Halawa honks twice at the bridge, for luck.",
+   "ref": "site/app.js:3239",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sumakay ka sa harap at isinigaw ang bawat hintuan. Dalawang beses bumusina si Pak Halawa sa tulay, pampasuwerte."
+  },
+  {
+   "en": "You wade into the paddy behind Bu Sari, pushing seedlings into the mud in neat rows. Your back aches. Your rows are crooked. She says they're perfect.",
+   "ref": "site/app.js:3240",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lumusong ka sa palayan sa likod ni Bu Sari, itinutusok ang mga punla sa putik nang maayos na hanay. Masakit ang likod mo. Baluktot ang hanay mo. Sabi niya, perpekto."
+  },
+  {
+   "en": "Pak Darto lifts a frame of honeycomb in the sun. You taste it straight from the comb. He sends you home with a jar for your tea.",
+   "ref": "site/app.js:3241",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Iniangat ni Pak Darto ang isang frame ng pulot-pukyutan sa araw. Tinikman mo nang diretso mula sa bahay-pukyutan. Pinauwi ka niyang may garapon para sa tsaa mo."
+  },
+  {
+   "en": "You hold the choke while Pak Jeremi turns the key. Si Gajah coughs, roars, and drives straight through his own hedge. He calls it a triumph.",
+   "ref": "site/app.js:3242",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hawak mo ang choke habang pinipihit ni Pak Jeremi ang susi. Si Gajah: ubo, ugong, at diretso sa sariling bakod ni Pak Jeremi. Tagumpay raw iyon."
+  },
+  {
+   "en": "You sort the post with Pak Ndruru: Molaö, Talewu, Fanuwö, and a parcel for the Mendrofa farm. He winks.",
+   "ref": "site/app.js:3243",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Inaayos mo ang koreo kasama si Pak Ndruru: Molaö, Talewu, Fanuwö, at isang pakete para sa bukid ng mga Mendrofa. Kumindat siya."
+  },
+  {
+   "en": "You sing with the choir. Badly, but loudly. Pendeta Lase says that's the right way round.",
+   "ref": "site/app.js:3244",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kumanta ka kasama ang koro. Pangit, pero malakas. Sabi ni Pendeta Lase, 'yan ang tamang pagkakasunod."
+  },
+  {
+   "en": "You mend nets on the harbour wall with Pak Zalukhu. He sends you home with a fish the fishermen didn't want.",
+   "ref": "site/app.js:3245",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nagtagpi ka ng lambat sa pader ng daungan kasama si Pak Zalukhu. Pinauwi ka niyang may isdang ayaw ng mga mangingisda."
+  },
+  {
+   "en": "You help Bu Ernita with the class: twenty children, one watering can, and a lot of opinions.",
+   "ref": "site/app.js:3246",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tinulungan mo si Bu Ernita sa klase: dalawampung bata, isang regadera, at napakaraming opinyon."
+  },
+  {
+   "en": "You hand dr. Rina bandages and keep the queue moving. Nobody faints. A good day.",
+   "ref": "site/app.js:3247",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Inaabutan mo si dr. Rina ng benda at pinapausad ang pila. Walang nahimatay. Magandang araw."
+  },
+  {
+   "en": "You drink a kopi with Pak Budi. He talks about golf courses. You talk about tomatoes. He pays.",
+   "ref": "site/app.js:3248",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nagkape kayo ni Pak Budi ng kopi. Golf course ang kuwento niya. Kamatis ang kuwento mo. Siya ang nagbayad."
+  },
+  {
+   "en": "THE NORTH COAST",
+   "ref": "site/app.js:3326",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "ANG HILAGANG BAYBAYIN"
+  },
+  {
+   "en": "Your farm sits east of Molaö: the main road runs out of the village, past your front path, and on east to Gawalo. The bus runs between Molaö, Talewu harbour, Fanuwö and the farm road.",
+   "ref": "site/app.js:3327",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nasa silangan ng Molaö ang bukid mo: lumalabas ng baryo ang pangunahing kalsada, dumadaan sa harap ng daan mo, at tuloy pasilangan hanggang Gawalo. Bumibiyahe ang bus sa pagitan ng Molaö, daungan ng Talewu, Fanuwö at ang daan papunta sa bukid."
+  },
+  {
+   "en": "Map of the north coast: the village, and your farm to the east",
+   "ref": "site/app.js:3328",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mapa ng hilagang baybayin: ang baryo, at ang bukid mo sa silangan"
+  },
+  {
+   "en": "Your farm",
+   "ref": "site/app.js:3332",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang bukid mo"
+  },
+  {
+   "en": "Walk home to the farm",
+   "ref": "site/app.js:3335",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Umuwi sa bukid",
+   "also": [
+    "site/village.js:83"
+   ]
+  },
+  {
+   "en": "Walk to the village",
+   "ref": "site/app.js:3336",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Maglakad sa baryo",
+   "also": [
+    "site/player.js:550"
+   ]
+  },
+  {
+   "en": "seedling",
+   "ref": "site/app.js:3338",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "punla"
+  },
+  {
+   "en": "growing",
+   "ref": "site/app.js:3338",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "lumalaki"
+  },
+  {
+   "en": "flowering",
+   "ref": "site/app.js:3338",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "namumulaklak"
+  },
+  {
+   "en": "ripe",
+   "ref": "site/app.js:3338",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "hinog"
+  },
+  {
+   "en": "heat",
+   "ref": "site/app.js:3339",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "init"
+  },
+  {
+   "en": "cold",
+   "ref": "site/app.js:3339",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "lamig"
+  },
+  {
+   "en": "water",
+   "ref": "site/app.js:3339",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "tubig"
+  },
+  {
+   "en": "{house} · BED {n}",
+   "ref": "site/app.js:3343",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{house} · TANIMAN {n}"
+  },
+  {
+   "en": "Build bed {n} first.",
+   "ref": "site/app.js:3348",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Itayo muna ang taniman {n}."
+  },
+  {
+   "en": "sells for {n} coins/kg",
+   "ref": "site/app.js:3353",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "benta: {n} coins/kg"
+  },
+  {
+   "en": "Growth",
+   "ref": "site/app.js:3354",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Paglaki"
+  },
+  {
+   "en": "Health",
+   "ref": "site/app.js:3355",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kalusugan",
+   "also": [
+    "site/app.js:3542"
+   ]
+  },
+  {
+   "en": "Likes {tlo}–{thi} °C and EC {eclo}–{echi}. Last water: {last}.",
+   "ref": "site/app.js:3357",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Gusto ang {tlo}–{thi} °C at EC {eclo}–{echi}. Huling dilig: {last}."
+  },
+  {
+   "en": "Harvest",
+   "ref": "site/app.js:3358",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ani",
+   "also": [
+    "site/player.js:456"
+   ]
+  },
+  {
+   "en": "Replant {crop}",
+   "ref": "site/app.js:3360",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Itanim ulit ang {crop}"
+  },
+  {
+   "en": "Stress: {list}",
+   "ref": "site/app.js:3363",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Stress: {list}"
+  },
+  {
+   "en": "Happy",
+   "ref": "site/app.js:3363",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Masaya"
+  },
+  {
+   "en": "none yet",
+   "ref": "site/app.js:3364",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "wala pa"
+  },
+  {
+   "en": "Empty bed. Pick a seed below, then click this bed.",
+   "ref": "site/app.js:3366",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bakanteng taniman. Pumili ng binhi sa ibaba, saka i-click ang taniman."
+  },
+  {
+   "en": "Plant {crop} here",
+   "ref": "site/app.js:3367",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Itanim dito ang {crop}"
+  },
+  {
+   "en": "PESTS!",
+   "ref": "site/app.js:3369",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "PESTE!"
+  },
+  {
+   "en": "Bugs are eating this bed. Neem oil in stock: {n}.",
+   "ref": "site/app.js:3369",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "May kumakaing insekto sa taniman na ito. Neem oil na meron ka: {n}."
+  },
+  {
+   "en": "Spray neem oil",
+   "ref": "site/app.js:3370",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mag-spray ng neem oil",
+   "also": [
+    "site/player.js:457"
+   ]
+  },
+  {
+   "en": "WATERING",
+   "ref": "site/app.js:3372",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "PAGDIDILIG"
+  },
+  {
+   "en": "Shot size for this bed (L)",
+   "ref": "site/app.js:3372",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dami ng dilig sa taniman na ito (L)"
+  },
+  {
+   "en": "EC now",
+   "ref": "site/app.js:3378",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "EC ngayon"
+  },
+  {
+   "en": "EC set",
+   "ref": "site/app.js:3378",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "EC set"
+  },
+  {
+   "en": "pH now",
+   "ref": "site/app.js:3378",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "pH ngayon"
+  },
+  {
+   "en": "pH set",
+   "ref": "site/app.js:3378",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "pH set"
+  },
+  {
+   "en": "Tank T-201",
+   "ref": "site/app.js:3378",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tangke T-201"
+  },
+  {
+   "en": "Dosing A · B · acid",
+   "ref": "site/app.js:3378",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dosing A · B · asido"
+  },
+  {
+   "en": "FEED SET POINTS",
+   "ref": "site/app.js:3379",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "FEED SETPOINT"
+  },
+  {
+   "en": "Crop recipe",
+   "ref": "site/app.js:3379",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Recipe ng pananim"
+  },
+  {
+   "en": "One dosing line feeds all four beds, so planting sets the mean of the crops' needs.",
+   "ref": "site/app.js:3381",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Iisang dosing line ang nagpapakain sa apat na taniman, kaya ang pagtatanim ang nagtatakda ng average ng kailangan ng mga pananim."
+  },
+  {
+   "en": "{house} · FEED TANK",
+   "ref": "site/app.js:3384",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{house} · TANGKE NG FEED"
+  },
+  {
+   "en": "Irrigation",
+   "ref": "site/app.js:3390",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Irigasyon",
+   "also": [
+    "site/player.js:948"
+   ]
+  },
+  {
+   "en": "Bed",
+   "ref": "site/app.js:3390",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Taniman",
+   "also": [
+    "site/player.js:948"
+   ]
+  },
+  {
+   "en": "Flow",
+   "ref": "site/app.js:3390",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Daloy",
+   "also": [
+    "site/player.js:406"
+   ]
+  },
+  {
+   "en": "Pressure",
+   "ref": "site/app.js:3390",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Presyon",
+   "also": [
+    "site/player.js:406"
+   ]
+  },
+  {
+   "en": "Light since watering",
+   "ref": "site/app.js:3391",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Liwanag mula sa dilig"
+  },
+  {
+   "en": "Minutes since",
+   "ref": "site/app.js:3391",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Minuto mula noon"
+  },
+  {
+   "en": "Cycles today",
+   "ref": "site/app.js:3391",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Cycle ngayon"
+  },
+  {
+   "en": "Water today",
+   "ref": "site/app.js:3391",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tubig ngayon"
+  },
+  {
+   "en": "Irrigate now",
+   "ref": "site/app.js:3392",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Magdilig na",
+   "also": [
+    "site/player.js:953"
+   ]
+  },
+  {
+   "en": "Stop",
+   "ref": "site/app.js:3393",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Itigil"
+  },
+  {
+   "en": "Start",
+   "ref": "site/app.js:3393",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Simulan",
+   "also": [
+    "site/games.js:308"
+   ]
+  },
+  {
+   "en": "WHEN TO WATER",
+   "ref": "site/app.js:3394",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "KAILAN MAGDIDILIG"
+  },
+  {
+   "en": "Sunlight before watering (J/cm²)",
+   "ref": "site/app.js:3395",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sikat ng araw bago magdilig (J/cm²)"
+  },
+  {
+   "en": "Water at least every (min)",
+   "ref": "site/app.js:3395",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Magdilig kahit tuwing (min)"
+  },
+  {
+   "en": "{house} · PUMP P-201",
+   "ref": "site/app.js:3398",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{house} · BOMBA P-201"
+  },
+  {
+   "en": "{step} (off)",
+   "ref": "site/app.js:3399",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{step} (off)",
+   "also": [
+    "site/player.js:970"
+   ]
+  },
+  {
+   "en": "Air inside",
+   "ref": "site/app.js:3404",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hangin sa loob"
+  },
+  {
+   "en": "Outside",
+   "ref": "site/app.js:3404",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sa labas"
+  },
+  {
+   "en": "Roof vent",
+   "ref": "site/app.js:3404",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Vent sa bubong"
+  },
+  {
+   "en": "Fans",
+   "ref": "site/app.js:3404",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bentilador",
+   "also": [
+    "site/diagnose.js:44"
+   ]
+  },
+  {
+   "en": "Shade net",
+   "ref": "site/app.js:3404",
+   "who": null,
+   "mood": null,
+   "max": 20,
+   "soft": true,
+   "tr": "Shade net",
+   "also": [
+    "site/app.js:4004",
+    "site/diagnose.js:57"
+   ]
+  },
+  {
+   "en": "Climate mode",
+   "ref": "site/app.js:3404",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Climate mode"
+  },
+  {
+   "en": "CLIMATE SET POINTS",
+   "ref": "site/app.js:3405",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "CLIMATE SETPOINT"
+  },
+  {
+   "en": "Vent opens above (°C)",
+   "ref": "site/app.js:3406",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bukas ang vent kapag lampas (°C)"
+  },
+  {
+   "en": "Pad-and-fan above (°C)",
+   "ref": "site/app.js:3406",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pad-and-fan kapag lampas (°C)"
+  },
+  {
+   "en": "Humidity limit (%)",
+   "ref": "site/app.js:3407",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Limit ng humidity (%)"
+  },
+  {
+   "en": "Shade net above (W/m²)",
+   "ref": "site/app.js:3407",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Shade net kapag lampas (W/m²)"
+  },
+  {
+   "en": "Fog when the air is drier than (kPa)",
+   "ref": "site/app.js:3407",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mag-fog kapag mas tuyo ang hangin kaysa (kPa)"
+  },
+  {
+   "en": "{house} · CLIMATE",
+   "ref": "site/app.js:3410",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{house} · CLIMATE"
+  },
+  {
+   "en": "stage {n}",
+   "ref": "site/app.js:3412",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "yugto {n}",
+   "also": [
+    "site/diagnose.js:409"
+   ]
+  },
+  {
+   "en": "none",
+   "ref": "site/app.js:3412",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "wala",
+   "also": [
+    "site/app.js:3485"
+   ]
+  },
+  {
+   "en": "(cleared)",
+   "ref": "site/app.js:3417",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "(na-clear)"
+  },
+  {
+   "en": "No alarms. All quiet.",
+   "ref": "site/app.js:3418",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Walang alarm. Tahimik lahat."
+  },
+  {
+   "en": "Reset alarms",
+   "ref": "site/app.js:3419",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "I-reset ang alarm"
+  },
+  {
+   "en": "Last diagnosis: {mark} {fault}",
+   "ref": "site/app.js:3420",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Huling diagnosis: {mark} {fault}"
+  },
+  {
+   "en": "Symptoms",
+   "ref": "site/app.js:3421",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sintomas"
+  },
+  {
+   "en": "Confirm",
+   "ref": "site/app.js:3421",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kumpirmahin"
+  },
+  {
+   "en": "Cause",
+   "ref": "site/app.js:3421",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sanhi",
+   "also": [
+    "site/diagnose.js:459"
+   ]
+  },
+  {
+   "en": "Fix",
+   "ref": "site/app.js:3421",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ayusin"
+  },
+  {
+   "en": "PRACTICE",
+   "ref": "site/app.js:3424",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "PRAKTIS",
+   "also": [
+    "site/diagnose.js:371"
+   ]
+  },
+  {
+   "en": "Hide a random fault here",
+   "ref": "site/app.js:3424",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Magtago ng random na sira dito"
+  },
+  {
+   "en": "Random problems: on",
+   "ref": "site/app.js:3425",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Random na problema: on"
+  },
+  {
+   "en": "Random problems: off",
+   "ref": "site/app.js:3425",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Random na problema: off"
+  },
+  {
+   "en": "REPAIR JOBS",
+   "ref": "site/app.js:3426",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "MGA PAG-AAYOS"
+  },
+  {
+   "en": "Practise the jobs a found fault is fixed with. Nothing is used up.",
+   "ref": "site/app.js:3427",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sanayin ang mga trabahong pang-ayos ng nahanap na sira. Walang nauubos."
+  },
+  {
+   "en": "BREAK SOMETHING",
+   "ref": "site/app.js:3428",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "MAGSIRA NG KAHIT ANO"
+  },
+  {
+   "en": "Fix all",
+   "ref": "site/app.js:3428",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ayusin lahat"
+  },
+  {
+   "en": "· = raises no alarm: find it from the numbers.",
+   "ref": "site/app.js:3430",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "· = walang alarm: hanapin sa mga numero."
+  },
+  {
+   "en": "{house} · PLC CABINET",
+   "ref": "site/app.js:3431",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{house} · PLC CABINET",
+   "also": [
+    "site/player.js:968"
+   ]
+  },
+  {
+   "en": "Next at level {n}",
+   "ref": "site/app.js:3443",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Susunod sa level {n}"
+  },
+  {
+   "en": "The farm is fully grown.",
+   "ref": "site/app.js:3443",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lubos nang lumaki ang bukid."
+  },
+  {
+   "en": "THE FARMHOUSE ROAD",
+   "ref": "site/app.js:3445",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "ANG DAAN NG BAHAY-BUKID"
+  },
+  {
+   "en": "start",
+   "ref": "site/app.js:3448",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "simula"
+  },
+  {
+   "en": "gift",
+   "ref": "site/app.js:3448",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "regalo"
+  },
+  {
+   "en": "UPGRADES",
+   "ref": "site/app.js:3449",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "UPGRADES",
+   "also": [
+    "site/app.js:3762"
+   ]
+  },
+  {
+   "en": "✔ Installed",
+   "ref": "site/app.js:3451",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "✔ Naka-install"
+  },
+  {
+   "en": "EXPAND",
+   "ref": "site/app.js:3456",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "PALAWAKIN"
+  },
+  {
+   "en": "Every bed and greenhouse is built.",
+   "ref": "site/app.js:3457",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Naitayo na ang bawat taniman at greenhouse."
+  },
+  {
+   "en": "ACHIEVEMENTS",
+   "ref": "site/app.js:3458",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "ACHIEVEMENTS"
+  },
+  {
+   "en": "Saved in this browser.",
+   "ref": "site/app.js:3460",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Naka-save sa browser na ito."
+  },
+  {
+   "en": "New farm",
+   "ref": "site/app.js:3460",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bagong bukid",
+   "also": [
+    "site/app.js:3885"
+   ]
+  },
+  {
+   "en": "FARM BOOK",
+   "ref": "site/app.js:3461",
+   "who": null,
+   "mood": null,
+   "max": 18,
+   "soft": true,
+   "tr": "AKLAT NG BUKID"
+  },
+  {
+   "en": "{xp} / {to} xp to level {n}",
+   "ref": "site/app.js:3461",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{xp} / {to} xp papuntang level {n}"
+  },
+  {
+   "en": "{xp} xp · max level",
+   "ref": "site/app.js:3461",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{xp} xp · max level"
+  },
+  {
+   "en": "Seeds",
+   "ref": "site/app.js:3469",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Binhi",
+   "also": [
+    "site/app.js:4353"
+   ]
+  },
+  {
+   "en": "Sell",
+   "ref": "site/app.js:3469",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ibenta"
+  },
+  {
+   "en": "Boosts",
+   "ref": "site/app.js:3469",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Boosts"
+  },
+  {
+   "en": "Tools & parts",
+   "ref": "site/app.js:3469",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Gamit at piyesa"
+  },
+  {
+   "en": "Ranch",
+   "ref": "site/app.js:3469",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Rantso"
+  },
+  {
+   "en": "Cosmetics",
+   "ref": "site/app.js:3469",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Cosmetics"
+  },
+  {
+   "en": "{n} in stock",
+   "ref": "site/app.js:3472",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{n} ang stock"
+  },
+  {
+   "en": "One packet plants one bed. Seed prices move with the market: dear when a crop is in demand, cheap in a glut. Heirloom seed comes from the villagers' stories.",
+   "ref": "site/app.js:3477",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Isang pakete, isang taniman. Gumagalaw ang presyo ng binhi kasabay ng palengke: mahal kapag hinahanap ang pananim, mura kapag sobra. Galing sa mga kuwento ng mga taga-baryo ang heirloom na binhi."
+  },
+  {
+   "en": "in demand",
+   "ref": "site/app.js:3480",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "hinahanap"
+  },
+  {
+   "en": "glut",
+   "ref": "site/app.js:3480",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "sobra"
+  },
+  {
+   "en": "heirloom",
+   "ref": "site/app.js:3482",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "heirloom",
+   "also": [
+    "site/app.js:3484"
+   ]
+  },
+  {
+   "en": "{n} packets in the shed",
+   "ref": "site/app.js:3484",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "one": "{n} packet in the shed",
+   "tr": "{n} pakete sa kamalig",
+   "also": [
+    "site/app.js:3863"
+   ]
+  },
+  {
+   "en": "Buy {n}",
+   "ref": "site/app.js:3486",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bumili ng {n}",
+   "also": [
+    "site/app.js:3487",
+    "site/app.js:3760",
+    "site/app.js:3761",
+    "site/app.js:3864"
+   ]
+  },
+  {
+   "en": "What your animals made. Prices change with the market: everything sells for double at Pekan Talewu, the harbour fair.",
+   "ref": "site/app.js:3491",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang gawa ng mga hayop mo. Nagbabago ang presyo kasabay ng palengke: doble ang benta ng lahat sa Pekan Talewu, ang perya sa daungan."
+  },
+  {
+   "en": "{n} {unit} in the basket · {total} for all",
+   "ref": "site/app.js:3492",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{n} {unit} sa basket · {total} lahat"
+  },
+  {
+   "en": "Sell 1",
+   "ref": "site/app.js:3494",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ibenta ang 1"
+  },
+  {
+   "en": "Sell all",
+   "ref": "site/app.js:3494",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ibenta lahat"
+  },
+  {
+   "en": "The basket is empty. Collect eggs, milk, wool, truffles, fish or mangoes from your pens first.",
+   "ref": "site/app.js:3495",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Walang laman ang basket. Mangolekta muna ng itlog, gatas, lana, truffle, isda o mangga mula sa mga kulungan mo."
+  },
+  {
+   "en": "One-day helpers for the whole farm. Buy them now, use them when you need them.",
+   "ref": "site/app.js:3497",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pang-isang-araw na tulong para sa buong bukid. Bilhin ngayon, gamitin kapag kailangan."
+  },
+  {
+   "en": "active · {n} h",
+   "ref": "site/app.js:3499",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "aktibo · {n} h"
+  },
+  {
+   "en": "{n} owned",
+   "ref": "site/app.js:3499",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{n} ang meron"
+  },
+  {
+   "en": "Use",
+   "ref": "site/app.js:3502",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Gamitin",
+   "also": [
+    "site/app.js:3519",
+    "site/interiors.js:992",
+    "site/index.html:751"
+   ]
+  },
+  {
+   "en": "Tools are yours for good. Parts are used up by a repair or a build.",
+   "ref": "site/app.js:3504",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sa iyo na habambuhay ang gamit. Nauubos ang piyesa sa pag-aayos o pagtatayo."
+  },
+  {
+   "en": "✔ Owned",
+   "ref": "site/app.js:3506",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "✔ Meron na"
+  },
+  {
+   "en": "tool",
+   "ref": "site/app.js:3506",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "gamit"
+  },
+  {
+   "en": "Feed, medicine and timber for the pens west of the yard.",
+   "ref": "site/app.js:3510",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pakain, gamot at kahoy para sa mga kulungan sa kanluran ng bakuran."
+  },
+  {
+   "en": "Make the farm yours. Bought looks stay bought; swap them any time.",
+   "ref": "site/app.js:3513",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Gawing iyo ang bukid. Sa iyo na ang nabiling itsura; palitan kahit kailan."
+  },
+  {
+   "en": "FARMER OUTFIT",
+   "ref": "site/app.js:3515",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "DAMIT NG MAGSASAKA"
+  },
+  {
+   "en": "GREENHOUSE PAINT",
+   "ref": "site/app.js:3515",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "PINTURA NG GREENHOUSE"
+  },
+  {
+   "en": "PATH",
+   "ref": "site/app.js:3515",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "DAANAN"
+  },
+  {
+   "en": "FARMYARD DECOR",
+   "ref": "site/app.js:3515",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "DEKORASYON SA BAKURAN"
+  },
+  {
+   "en": "A gift",
+   "ref": "site/app.js:3519",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Isang regalo"
+  },
+  {
+   "en": "Remove",
+   "ref": "site/app.js:3519",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Alisin"
+  },
+  {
+   "en": "Place",
+   "ref": "site/app.js:3519",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ilagay"
+  },
+  {
+   "en": "Wearing",
+   "ref": "site/app.js:3519",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Suot"
+  },
+  {
+   "en": "From {name}.",
+   "ref": "site/app.js:3521",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mula kay {name}."
+  },
+  {
+   "en": "Shows once the {place} is built.",
+   "ref": "site/app.js:3522",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lalabas kapag naitayo na ang {place}."
+  },
+  {
+   "en": "✔ On the farm",
+   "ref": "site/app.js:3523",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "✔ Nasa bukid"
+  },
+  {
+   "en": "Owned",
+   "ref": "site/app.js:3523",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Meron na",
+   "also": [
+    "site/interiors.js:991"
+   ]
+  },
+  {
+   "en": "Hens lay eggs every hour they are fed and clean. Their manure makes compost tea.",
+   "ref": "site/app.js:3535",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nangingitlog ang manok bawat oras na pinakain at malinis sila. Nagiging compost tea ang dumi nila."
+  },
+  {
+   "en": "Goats give milk while fed and clean, and lots of manure for compost.",
+   "ref": "site/app.js:3536",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nagbibigay ng gatas ang kambing habang pinakain at malinis, at maraming dumi para sa compost."
+  },
+  {
+   "en": "Catfish grow while fed; harvest the whole pond when they are big enough.",
+   "ref": "site/app.js:3537",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lumalaki ang hito habang pinapakain; anihin ang buong palaisdaan kapag malaki na sila."
+  },
+  {
+   "en": "{n} / {cap} {animal}s",
+   "ref": "site/app.js:3541",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "one": "{n} / {cap} {animal}",
+   "tr": "{animal}: {n} / {cap}"
+  },
+  {
+   "en": "Feed",
+   "ref": "site/app.js:3542",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pakainin"
+  },
+  {
+   "en": "Water",
+   "ref": "site/app.js:3542",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Painumin"
+  },
+  {
+   "en": "Clean",
+   "ref": "site/app.js:3542",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Linisin",
+   "also": [
+    "site/app.js:3547"
+   ]
+  },
+  {
+   "en": "Harvest the pond",
+   "ref": "site/app.js:3545",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Anihin ang palaisdaan"
+  },
+  {
+   "en": "Collect",
+   "ref": "site/app.js:3545",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kunin"
+  },
+  {
+   "en": "Feed ({n})",
+   "ref": "site/app.js:3546",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pakainin ({n})"
+  },
+  {
+   "en": "Change water",
+   "ref": "site/app.js:3547",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Palitan ang tubig"
+  },
+  {
+   "en": "Treat ({n})",
+   "ref": "site/app.js:3548",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Gamutin ({n})"
+  },
+  {
+   "en": "Stock {n} fingerlings",
+   "ref": "site/app.js:3551",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Maglagay ng {n} semilya"
+  },
+  {
+   "en": "Buy a {animal}",
+   "ref": "site/app.js:3551",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bumili ng {animal}"
+  },
+  {
+   "en": "Production halves above {temp} °C outside.",
+   "ref": "site/app.js:3554",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nangangalahati ang produksyon kapag lampas {temp} °C sa labas."
+  },
+  {
+   "en": "Production halves above —.",
+   "ref": "site/app.js:3554",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nangangalahati ang produksyon kapag lampas —."
+  },
+  {
+   "en": "Manure turns into compost tea when you collect.",
+   "ref": "site/app.js:3554",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nagiging compost tea ang dumi pag kinolekta mo."
+  },
+  {
+   "en": "Grown: {n} %",
+   "ref": "site/app.js:3555",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Laki: {n} %"
+  },
+  {
+   "en": "{n} eggs waiting · {price} coins each",
+   "ref": "site/app.js:3556",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{n} itlog ang naghihintay · {price} coins bawat isa"
+  },
+  {
+   "en": "{n} L of milk waiting · {price} coins each",
+   "ref": "site/app.js:3556",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{n} L ng gatas ang naghihintay · {price} coins bawat isa"
+  },
+  {
+   "en": "empty",
+   "ref": "site/app.js:3557",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "walang laman"
+  },
+  {
+   "en": "sick!",
+   "ref": "site/app.js:3557",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "may sakit!"
+  },
+  {
+   "en": "hungry!",
+   "ref": "site/app.js:3557",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "gutom!"
+  },
+  {
+   "en": "dirty!",
+   "ref": "site/app.js:3557",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "marumi!"
+  },
+  {
+   "en": "too hot: half production",
+   "ref": "site/app.js:3557",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "sobrang init: kalahating produksyon"
+  },
+  {
+   "en": "happy",
+   "ref": "site/app.js:3557",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "masaya"
+  },
+  {
+   "en": "{name} is away in Klaten.",
+   "ref": "site/app.js:3566",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nasa Klaten si {name}."
+  },
+  {
+   "en": "{name} is over at your farm today.",
+   "ref": "site/app.js:3566",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nasa bukid mo si {name} ngayon.",
+   "also": [
+    "site/app.js:4234"
+   ]
+  },
+  {
+   "en": "{name} is right here.",
+   "ref": "site/app.js:3567",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nandito lang si {name}."
+  },
+  {
+   "en": "{name} is at {place}.",
+   "ref": "site/app.js:3567",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nasa {place} si {name}.",
+   "also": [
+    "site/app.js:4234"
+   ]
+  },
+  {
+   "en": "Request · by day {n}",
+   "ref": "site/app.js:3569",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hiling · hanggang araw {n}"
+  },
+  {
+   "en": "Harvest {n} kg of {crop} (harvests count on their own): {got} / {n} kg",
+   "ref": "site/app.js:3570",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mag-ani ng {n} kg na {crop} (hiwalay ang bilang ng ani): {got} / {n} kg"
+  },
+  {
+   "en": "{n} {unit} of {product} from the basket: {got} / {n} (you have {have})",
+   "ref": "site/app.js:3571",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{n} {unit} na {product} mula sa basket: {got} / {n} (meron kang {have})"
+  },
+  {
+   "en": "Pays {coin} {n} and a heart.",
+   "ref": "site/app.js:3573",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bayad: {coin} {n} at isang puso."
+  },
+  {
+   "en": "Pays {coin} {n} and friendship.",
+   "ref": "site/app.js:3573",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bayad: {coin} {n} at pagkakaibigan."
+  },
+  {
+   "en": "Give from the basket",
+   "ref": "site/app.js:3574",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ibigay mula sa basket"
+  },
+  {
+   "en": "Their story is told",
+   "ref": "site/app.js:3578",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Naikuwento na nila ang kuwento"
+  },
+  {
+   "en": "His news will come by post.",
+   "ref": "site/app.js:3580",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Darating sa koreo ang balita niya."
+  },
+  {
+   "en": "Their story",
+   "ref": "site/app.js:3581",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang kuwento nila"
+  },
+  {
+   "en": "The next part at {n} hearts (now {now}).",
+   "ref": "site/app.js:3581",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang susunod na bahagi sa {n} puso (ngayon {now})."
+  },
+  {
+   "en": "Reward: {what}",
+   "ref": "site/app.js:3583",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Gantimpala: {what}",
+   "also": [
+    "site/app.js:3647"
+   ]
+  },
+  {
+   "en": "their story",
+   "ref": "site/app.js:3583",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "ang kuwento nila"
+  },
+  {
+   "en": "This part is told on a feast day.",
+   "ref": "site/app.js:3584",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ikinukuwento ang bahaging ito sa araw ng pista."
+  },
+  {
+   "en": "Ready! Walk up and talk to {name} to go on.",
+   "ref": "site/app.js:3584",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Handa na! Lapitan at kausapin si {name} para magpatuloy."
+  },
+  {
+   "en": "Walk up and talk to {name} when it's done.",
+   "ref": "site/app.js:3584",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lapitan at kausapin si {name} kapag tapos na."
+  },
+  {
+   "en": "Go and find them for a chat.",
+   "ref": "site/app.js:3591",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hanapin sila para makipagkuwentuhan."
+  },
+  {
+   "en": "Ask about:",
+   "ref": "site/app.js:3600",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Itanong tungkol sa:"
+  },
+  {
+   "en": "Give a present from the basket (one a day; they love {likes}):",
+   "ref": "site/app.js:3602",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Magbigay ng regalo mula sa basket (isa bawat araw; gustong-gusto nila ang {likes}):"
+  },
+  {
+   "en": "The basket is empty.",
+   "ref": "site/app.js:3604",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Walang laman ang basket."
+  },
+  {
+   "en": "Present given today ✔",
+   "ref": "site/app.js:3605",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nakapagregalo na ngayon ✔"
+  },
+  {
+   "en": "Done today ✔",
+   "ref": "site/app.js:3607",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tapos na ngayon ✔"
+  },
+  {
+   "en": "once a day · {reward}",
+   "ref": "site/app.js:3607",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "isang beses bawat araw · {reward}"
+  },
+  {
+   "en": "+{n} friendship",
+   "ref": "site/app.js:3607",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "+{n} pagkakaibigan"
+  },
+  {
+   "en": "+{n} coins",
+   "ref": "site/app.js:3607",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "+{n} coins"
+  },
+  {
+   "en": "+{n} {unit} of {product}",
+   "ref": "site/app.js:3608",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "+{n} {unit} na {product}"
+  },
+  {
+   "en": "+{n} {item}",
+   "ref": "site/app.js:3608",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "+{n} {item}"
+  },
+  {
+   "en": "At your farm today",
+   "ref": "site/app.js:3614",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nasa bukid mo ngayon"
+  },
+  {
+   "en": "Right here",
+   "ref": "site/app.js:3614",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nandito lang"
+  },
+  {
+   "en": "Talk",
+   "ref": "site/app.js:3615",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kausapin"
+  },
+  {
+   "en": "About",
+   "ref": "site/app.js:3615",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tungkol",
+   "also": [
+    "site/app.js:3683",
+    "site/app.js:3879"
+   ]
+  },
+  {
+   "en": "NEIGHBOURS ON THE FARM ROAD",
+   "ref": "site/app.js:3616",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "MGA KAPITBAHAY SA DAAN NG BUKID"
+  },
+  {
+   "en": "They drop by the farm most mornings. Chat once a day, bring presents and help with their requests. Every 3 points is a heart, and at 2, 5 and 8 hearts they build something for the farm.",
+   "ref": "site/app.js:3616",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dumadaan sila sa bukid halos tuwing umaga. Makipagkuwentuhan isang beses bawat araw, magdala ng regalo at tumulong sa mga hiling nila. Bawat 3 puntos ay isang puso, at sa 2, 5 at 8 puso, may itatayo sila para sa bukid."
+  },
+  {
+   "en": "THE VILLAGE",
+   "ref": "site/app.js:3618",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "ANG BARYO"
+  },
+  {
+   "en": "Walk west along the main road in front of your house to reach the village. Everyone has a favourite spot; find them there to chat, give presents and spend time together. At 3 and 6 hearts they give you something special.",
+   "ref": "site/app.js:3618",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Maglakad pakanluran sa pangunahing kalsada sa harap ng bahay mo para marating ang baryo. May paboritong puwesto ang bawat isa; hanapin sila roon para makipagkuwentuhan, magregalo at magsama. Sa 3 at 6 na puso, may espesyal silang ibibigay sa iyo."
+  },
+  {
+   "en": "NEIGHBOURS",
+   "ref": "site/app.js:3620",
+   "who": null,
+   "mood": null,
+   "max": 18,
+   "soft": true,
+   "tr": "KAPITBAHAY"
+  },
+  {
+   "en": "Notebook",
+   "ref": "site/app.js:3627",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kuwaderno",
+   "also": [
+    "site/diagnose.js:107",
+    "site/diagnose.js:369",
+    "site/diagnose.js:428"
+   ]
+  },
+  {
+   "en": "People",
+   "ref": "site/app.js:3627",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mga tao"
+  },
+  {
+   "en": "Village",
+   "ref": "site/app.js:3627",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Baryo"
+  },
+  {
+   "en": "Margins",
+   "ref": "site/app.js:3627",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Gilid"
+  },
+  {
+   "en": "Keepsakes",
+   "ref": "site/app.js:3628",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mga alaala"
+  },
+  {
+   "en": "Letters",
+   "ref": "site/app.js:3628",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Liham"
+  },
+  {
+   "en": "Molaö decides at the Ladunö, one evening soon.",
+   "ref": "site/app.js:3633",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Magpapasya ang Molaö sa Ladunö, isang gabi, malapit na."
+  },
+  {
+   "en": "The wet season is coming.",
+   "ref": "site/app.js:3633",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Paparating na ang tag-ulan.",
+   "also": [
+    "site/app.js:4174"
+   ]
+  },
+  {
+   "en": "Nearly: the coast has a few more things to tell you first.",
+   "ref": "site/app.js:3634",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Malapit na: may ilan pang sasabihin sa iyo ang baybayin."
+  },
+  {
+   "en": "Ready: hand it over when you like.",
+   "ref": "site/app.js:3634",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Handa na: iabot mo kung kailan mo gusto."
+  },
+  {
+   "en": "When it's done, you hand it over yourself.",
+   "ref": "site/app.js:3634",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pag tapos na, ikaw mismo ang mag-aabot."
+  },
+  {
+   "en": "Done! The page turns by itself in a moment.",
+   "ref": "site/app.js:3635",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tapos! Kusang lilipat ang pahina maya-maya."
+  },
+  {
+   "en": "The page turns by itself when this is done.",
+   "ref": "site/app.js:3635",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kusang lilipat ang pahina pag tapos na ito."
+  },
+  {
+   "en": "Ride to Gawalo with Pak Halawa",
+   "ref": "site/app.js:3641",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sumakay papuntang Gawalo kasama si Pak Halawa"
+  },
+  {
+   "en": "The bus leaves in the morning (05:00 to 11:00).",
+   "ref": "site/app.js:3642",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Umaalis ang bus sa umaga (05:00 hanggang 11:00)."
+  },
+  {
+   "en": "Sit by Grandpa's grave, under the jambu",
+   "ref": "site/app.js:3644",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Umupo sa tabi ng puntod ni Lolo, sa ilalim ng jambu"
+  },
+  {
+   "en": "PAGE {n} OF {total} · {title}",
+   "ref": "site/app.js:3645",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "PAHINA {n} NG {total} · {title}"
+  },
+  {
+   "en": "Drive to Toyawa airport",
+   "ref": "site/app.js:3648",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Magmaneho papuntang paliparan ng Toyawa"
+  },
+  {
+   "en": "Whenever you're ready. The farm runs on after you go, and you can keep playing.",
+   "ref": "site/app.js:3649",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kung kailan ka handa. Tuloy ang takbo ng bukid pag-alis mo, at pwede ka pang maglaro."
+  },
+  {
+   "en": "When it's done, you choose when to go.",
+   "ref": "site/app.js:3649",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pag tapos na, ikaw ang pipili kung kailan aalis."
+  },
+  {
+   "en": "The notebook is finished.",
+   "ref": "site/app.js:3652",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tapos na ang kuwaderno."
+  },
+  {
+   "en": "STORY FUNDS",
+   "ref": "site/app.js:3654",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "PONDO NG KUWENTO"
+  },
+  {
+   "en": "At {place}",
+   "ref": "site/app.js:3657",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sa {place}"
+  },
+  {
+   "en": "✔ Paid",
+   "ref": "site/app.js:3658",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "✔ Bayad na"
+  },
+  {
+   "en": "Pay it",
+   "ref": "site/app.js:3659",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bayaran"
+  },
+  {
+   "en": "THE SECOND NOTEBOOK",
+   "ref": "site/app.js:3661",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "ANG IKALAWANG KUWADERNO"
+  },
+  {
+   "en": "Write it",
+   "ref": "site/app.js:3664",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Isulat"
+  },
+  {
+   "en": "Alidar Mendrofa wired this farm's first PLC. His last page: “A farm that runs itself, kept by good people, so the family can come home to rest, not to work.”",
+   "ref": "site/app.js:3666",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Si Alidar Mendrofa ang nag-wire ng unang PLC ng bukid na ito. Ang huling pahina niya: “Isang bukid na kusang tumatakbo, inaalagaan ng mabubuting tao, para umuwi ang pamilya upang magpahinga, hindi magtrabaho.”"
+  },
+  {
+   "en": "The notebook",
+   "ref": "site/app.js:3667",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang kuwaderno"
+  },
+  {
+   "en": "How it started",
+   "ref": "site/app.js:3667",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Paano nagsimula"
+  },
+  {
+   "en": "Replay",
+   "ref": "site/app.js:3667",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ulitin",
+   "also": [
+    "site/app.js:3670",
+    "site/app.js:3673",
+    "site/app.js:3684"
+   ]
+  },
+  {
+   "en": "A page you haven't reached",
+   "ref": "site/app.js:3669",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pahinang hindi mo pa naaabot"
+  },
+  {
+   "en": "MOMENTS",
+   "ref": "site/app.js:3672",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "MGA SANDALI"
+  },
+  {
+   "en": "Everyone on the coast has a story. Make friends and, at 2, 5, 8 and 10 hearts, they'll tell you the next part and ask for your help. A gold ! over someone's head means they're ready.",
+   "ref": "site/app.js:3675",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "May kuwento ang bawat isa sa baybayin. Makipagkaibigan, at sa 2, 5, 8 at 10 puso, ikukuwento nila ang susunod na bahagi at hihingi sila ng tulong mo. Ang gintong ! sa ibabaw ng ulo ng isang tao ay nangangahulugang handa na sila."
+  },
+  {
+   "en": "Away in Klaten",
+   "ref": "site/app.js:3681",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nasa Klaten"
+  },
+  {
+   "en": "Story told",
+   "ref": "site/app.js:3681",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Naikuwento na"
+  },
+  {
+   "en": "By post",
+   "ref": "site/app.js:3681",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sa koreo"
+  },
+  {
+   "en": "New",
+   "ref": "site/app.js:3681",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bago"
+  },
+  {
+   "en": "Ready",
+   "ref": "site/app.js:3681",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Handa",
+   "also": [
+    "site/app.js:4185"
+   ]
+  },
+  {
+   "en": "In progress",
+   "ref": "site/app.js:3681",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ginagawa"
+  },
+  {
+   "en": "Find them",
+   "ref": "site/app.js:3683",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hanapin sila"
+  },
+  {
+   "en": "What the farm's money builds for Molaö and the coast. Each project goes up in three stages; every stage counts as a friendship with its patrons (a heart each, two for the last stage), and the farm grows with the village (xp). Grandpa's last pages ask for some of them. Funded so far: {n} of {total} stages.",
+   "ref": "site/app.js:3687",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang naitatayo ng pera ng bukid para sa Molaö at sa baybayin. Tatlong yugto ang bawat proyekto; bawat yugto ay bilang na pagkakaibigan sa mga patron nito (isang puso bawat isa, dalawa sa huling yugto), at lumalaki ang bukid kasabay ng baryo (xp). Hinihingi ng mga huling pahina ni Lolo ang ilan sa mga ito. Napondohan na: {n} sa {total} na yugto."
+  },
+  {
+   "en": "✔ Finished",
+   "ref": "site/app.js:3697",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "✔ Tapos na"
+  },
+  {
+   "en": "Stage {k} of {n}",
+   "ref": "site/app.js:3697",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Yugto {k} ng {n}"
+  },
+  {
+   "en": "Fund it",
+   "ref": "site/app.js:3699",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pondohan"
+  },
+  {
+   "en": "Grandpa wrote in the margins of the notebook, in pencil, when something on the farm reminded him. Found: {n} of {total}.",
+   "ref": "site/app.js:3703",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sumusulat si Lolo sa gilid ng kuwaderno, gamit ang lapis, tuwing may naaalala siya sa bukid. Nahanap: {n} sa {total}."
+  },
+  {
+   "en": "A margin note not found yet",
+   "ref": "site/app.js:3705",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Talang hindi pa nahahanap"
+  },
+  {
+   "en": "Things people gave you along the way: {n} of {total}. Some of them will matter later.",
+   "ref": "site/app.js:3708",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mga bagay na ibinigay sa iyo ng mga tao sa daan: {n} sa {total}. Magiging mahalaga ang ilan sa mga ito balang araw."
+  },
+  {
+   "en": "Not yet.",
+   "ref": "site/app.js:3710",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Wala pa.",
+   "also": [
+    "site/games.js:34"
+   ]
+  },
+  {
+   "en": "from {name}",
+   "ref": "site/app.js:3713",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "mula kay {name}"
+  },
+  {
+   "en": "No letters yet. Letters come from Gawalo, and from further away.",
+   "ref": "site/app.js:3714",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Wala pang liham. Galing sa Gawalo ang mga liham, at mula sa mas malayo pa."
+  },
+  {
+   "en": "STORY",
+   "ref": "site/app.js:3716",
+   "who": null,
+   "mood": null,
+   "max": 18,
+   "soft": true,
+   "tr": "KUWENTO"
+  },
+  {
+   "en": "HOW MUSHROOMS GROW",
+   "ref": "site/app.js:3721",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "PAANO LUMALAKI ANG KABUTE"
+  },
+  {
+   "en": "A <b>baglog</b> is a bag of sawdust and rice bran, sterilised and seeded with spawn. First the white mycelium <b>runs</b> through the bag in the dark, faster when the air suits the species. Then <b>pins</b> form and swell into mushrooms, but only in <b>humid</b> air: below the species' humidity they dry and shrink back.",
+   "ref": "site/app.js:3721",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang <b>baglog</b> ay supot ng kusot at darak, isterilisado at tinamnan ng spawn. Una, <b>kumakalat</b> ang puting mycelium sa supot sa dilim, mas mabilis kapag bagay ang hangin sa uri nito. Saka nabubuo ang mga <b>pin</b> na lumalaki bilang kabute, pero sa <b>maalinsangang</b> hangin lang: kapag mas mababa sa humidity ng uri, natutuyo sila at umuurong."
+  },
+  {
+   "en": "Pick them when <b>ready</b>, or they drop spores (half the packs) and then rot. After a short <b>rest</b> the bag fruits again, for a few flushes, and then it's <b>spent</b>: take it out for the compost (four bags make a sack of fertilizer).",
+   "ref": "site/app.js:3722",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pitasin kapag <b>handa</b> na, kundi magbubuga sila ng spores (kalahati ng pack) at saka mabubulok. Pagkatapos ng maikling <b>pahinga</b>, mamumunga ulit ang supot, ilang flush, at saka ito <b>ubos</b> na: ilabas para sa compost (apat na supot, isang sako ng pataba)."
+  },
+  {
+   "en": "Stale air full of CO₂ grows leggy, light mushrooms, so <b>air the house</b> now and then. Hygiene slips a little every hour; a dirty or soaking-wet house lets <b>green mould</b> in, and a mouldy bag spreads it to its neighbours: take it out fast and <b>sweep</b>.",
+   "ref": "site/app.js:3723",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang kulob na hanging puno ng CO₂ ay nagpapalaki ng payat at magaang kabute, kaya <b>pahanginan ang bahay</b> paminsan-minsan. Bumababa nang kaunti ang kalinisan bawat oras; ang marumi o basang-basang bahay ay pinapasok ng <b>berdeng amag</b>, at ikinakalat ito ng inaamag na supot sa mga katabi: ilabas agad at <b>magwalis</b>."
+  },
+  {
+   "en": "A KUMBUNG FOR MUSHROOMS",
+   "ref": "site/app.js:3726",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "KUMBUNG PARA SA KABUTE"
+  },
+  {
+   "en": "A bamboo mushroom house with a thick thatch roof, in the shady top corner of the homestead. One rack holds 12 baglogs. Mushrooms grow in hours, not weeks, and sell well at the market.",
+   "ref": "site/app.js:3727",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bahay-kabuteng kawayan na may makapal na bubong na pawid, sa malilim na sulok sa taas ng bakuran. Kasya ang 12 baglog sa isang rack. Oras lang, hindi linggo, ang paglaki ng kabute, at mabenta sa palengke."
+  },
+  {
+   "en": "Build it · {n}",
+   "ref": "site/app.js:3728",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Itayo · {n}"
+  },
+  {
+   "en": "Reach level {n} first.",
+   "ref": "site/app.js:3729",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Umabot muna sa level {n}."
+  },
+  {
+   "en": "WHAT YOU CAN GROW",
+   "ref": "site/app.js:3730",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "ANG KAYA MONG PALAKIHIN"
+  },
+  {
+   "en": "{n} flushes · {lo}–{hi} °C, humidity {rh} %+",
+   "ref": "site/app.js:3731",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{n} flush · {lo}–{hi} °C, humidity {rh} %+"
+  },
+  {
+   "en": "MUSHROOM HOUSE",
+   "ref": "site/app.js:3732",
+   "who": null,
+   "mood": null,
+   "max": 18,
+   "soft": true,
+   "tr": "BAHAY-KABUTE",
+   "also": [
+    "site/app.js:3769"
+   ]
+  },
+  {
+   "en": "{n} running",
+   "ref": "site/app.js:3737",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{n} kumakalat"
+  },
+  {
+   "en": "{n} pinning",
+   "ref": "site/app.js:3737",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{n} nagpi-pin"
+  },
+  {
+   "en": "{n} ready",
+   "ref": "site/app.js:3737",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{n} handa"
+  },
+  {
+   "en": "{n} resting",
+   "ref": "site/app.js:3737",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{n} nagpapahinga"
+  },
+  {
+   "en": "{n} spent",
+   "ref": "site/app.js:3738",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{n} ubos"
+  },
+  {
+   "en": "{n} mouldy",
+   "ref": "site/app.js:3738",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{n} inaamag"
+  },
+  {
+   "en": "The racks of baglogs",
+   "ref": "site/app.js:3739",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang mga rack ng baglog"
+  },
+  {
+   "en": "Temperature",
+   "ref": "site/app.js:3741",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Temperatura"
+  },
+  {
+   "en": "✔ suits them",
+   "ref": "site/app.js:3741",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "✔ bagay sa kanila"
+  },
+  {
+   "en": "✘ outside their band",
+   "ref": "site/app.js:3741",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "✘ labas sa saklaw nila"
+  },
+  {
+   "en": "Humidity",
+   "ref": "site/app.js:3742",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Humidity"
+  },
+  {
+   "en": "✔ pins can grow",
+   "ref": "site/app.js:3742",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "✔ kayang lumaki ng pin"
+  },
+  {
+   "en": "✘ too dry for pins",
+   "ref": "site/app.js:3742",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "✘ sobrang tuyo para sa pin"
+  },
+  {
+   "en": "Stale air (CO₂)",
+   "ref": "site/app.js:3743",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kulob na hangin (CO₂)"
+  },
+  {
+   "en": "✘ leggy mushrooms",
+   "ref": "site/app.js:3743",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "✘ payat na kabute"
+  },
+  {
+   "en": "Hygiene",
+   "ref": "site/app.js:3744",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kalinisan"
+  },
+  {
+   "en": "✘ mould risk",
+   "ref": "site/app.js:3744",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "✘ panganib ng amag"
+  },
+  {
+   "en": "No baglogs yet: buy some below.",
+   "ref": "site/app.js:3745",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Wala pang baglog: bumili sa ibaba."
+  },
+  {
+   "en": "Pick {n} packs",
+   "ref": "site/app.js:3748",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "one": "Pick {n} pack",
+   "tr": "Pumitas ng {n} pack"
+  },
+  {
+   "en": "Mist",
+   "ref": "site/app.js:3749",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ambunan"
+  },
+  {
+   "en": "Air it out",
+   "ref": "site/app.js:3750",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pahanginan"
+  },
+  {
+   "en": "Sweep and lime",
+   "ref": "site/app.js:3751",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Walis at apog"
+  },
+  {
+   "en": "Take out {n} old bags",
+   "ref": "site/app.js:3752",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ilabas ang {n} lumang supot"
+  },
+  {
+   "en": "The humidistat mists by itself below 86 %.",
+   "ref": "site/app.js:3754",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kusang nag-aambon ang humidistat kapag mas mababa sa 86 %."
+  },
+  {
+   "en": "BUY BAGLOGS",
+   "ref": "site/app.js:3755",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "BUMILI NG BAGLOG"
+  },
+  {
+   "en": "room for {n}",
+   "ref": "site/app.js:3755",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "kasya ang {n}"
+  },
+  {
+   "en": "runs in {spawn} h, fruits in {fruit} h · {n} flushes · {lo}–{hi} °C · humidity {rh} %+ · sells {coin} {price} a pack",
+   "ref": "site/app.js:3758",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "kalat sa {spawn} h, bunga sa {fruit} h · {n} flush · {lo}–{hi} °C · humidity {rh} %+ · benta {coin} {price} bawat pack"
+  },
+  {
+   "en": "Level {n}",
+   "ref": "site/app.js:3763",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Level {n}"
+  },
+  {
+   "en": "Second rack first",
+   "ref": "site/app.js:3763",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ikalawang rack muna"
+  },
+  {
+   "en": "Installed",
+   "ref": "site/app.js:3765",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Naka-install"
+  },
+  {
+   "en": "Install",
+   "ref": "site/app.js:3766",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "I-install"
+  },
+  {
+   "en": "Molaö: the market, Toko Hendra, Bengkel Yuni and the stone square.",
+   "ref": "site/app.js:3773",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Molaö: ang palengke, Toko Hendra, Bengkel Yuni at ang plaza ng bato."
+  },
+  {
+   "en": "Talewu harbour: Ama Dodo's jetty and boats, and the lighthouse.",
+   "ref": "site/app.js:3773",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Daungan ng Talewu: ang pantalan at mga bangka ni Ama Dodo, at ang parola."
+  },
+  {
+   "en": "Fanuwö: Bu Sari's rice paddies on the north-east coast.",
+   "ref": "site/app.js:3774",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Fanuwö: ang mga palayan ni Bu Sari sa hilagang-silangang baybayin."
+  },
+  {
+   "en": "The farm road: a short walk east to your own gate.",
+   "ref": "site/app.js:3774",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang daan ng bukid: maikling lakad pasilangan papunta sa sarili mong tarangkahan."
+  },
+  {
+   "en": "Friends ride free! Where to?",
+   "ref": "site/app.js:3776",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Libre ang sakay ng kaibigan! Saan tayo?"
+  },
+  {
+   "en": "Where to? It's {n} coins anywhere on the line.",
+   "ref": "site/app.js:3776",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Saan tayo? {n} coins kahit saan sa ruta."
+  },
+  {
+   "en": "Free pass",
+   "ref": "site/app.js:3778",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Free pass"
+  },
+  {
+   "en": "Ride",
+   "ref": "site/app.js:3778",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sumakay"
+  },
+  {
+   "en": "VILLAGE BUS",
+   "ref": "site/app.js:3779",
+   "who": null,
+   "mood": null,
+   "max": 18,
+   "soft": true,
+   "tr": "BUS NG BARYO"
+  },
+  {
+   "en": "Heatwave: 4 °C hotter outside.",
+   "ref": "site/app.js:3792",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Heatwave: 4 °C na mas mainit sa labas."
+  },
+  {
+   "en": "Drought: the well refills slowly.",
+   "ref": "site/app.js:3793",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tagtuyot: mabagal mapuno ang balon."
+  },
+  {
+   "en": "Flood: the storm muddied the pens.",
+   "ref": "site/app.js:3793",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Baha: pinutik ng bagyo ang mga kulungan."
+  },
+  {
+   "en": "The travelling merchant is at the house.",
+   "ref": "site/app.js:3793",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nasa bahay ang naglalakbay na mangangalakal."
+  },
+  {
+   "en": "Year {y}, day {d} of {days}. {season}, day {sd} of {sdays}.",
+   "ref": "site/app.js:3794",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Taon {y}, araw {d} ng {days}. {season}, araw {sd} ng {sdays}."
+  },
+  {
+   "en": "Growing faster this season: {crops}.",
+   "ref": "site/app.js:3796",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mas mabilis lumaki ngayong panahon: {crops}."
+  },
+  {
+   "en": "FORECAST",
+   "ref": "site/app.js:3798",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "FORECAST"
+  },
+  {
+   "en": "Today",
+   "ref": "site/app.js:3798",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ngayon",
+   "also": [
+    "site/index.html:722"
+   ]
+  },
+  {
+   "en": "Tomorrow",
+   "ref": "site/app.js:3798",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bukas"
+  },
+  {
+   "en": "In 2 days",
+   "ref": "site/app.js:3798",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sa 2 araw"
+  },
+  {
+   "en": "In 3 days",
+   "ref": "site/app.js:3798",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sa 3 araw"
+  },
+  {
+   "en": "hot",
+   "ref": "site/app.js:3798",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "mainit"
+  },
+  {
+   "en": "THE FARM YEAR",
+   "ref": "site/app.js:3799",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "ANG TAON NG BUKID"
+  },
+  {
+   "en": "★ festivals: {list}. The weather comes from each season's odds; you can't change it.",
+   "ref": "site/app.js:3800",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "★ pista: {list}. Galing sa tsansa ng bawat panahon ang lagay ng panahon; hindi mo ito mababago."
+  },
+  {
+   "en": "CALENDAR",
+   "ref": "site/app.js:3801",
+   "who": null,
+   "mood": null,
+   "max": 18,
+   "soft": true,
+   "tr": "KALENDARYO"
+  },
+  {
+   "en": "TRAVELLING MERCHANT",
+   "ref": "site/app.js:3805",
+   "who": null,
+   "mood": null,
+   "max": 25,
+   "soft": true,
+   "tr": "LIBOT NA MANGANGALAKAL"
+  },
+  {
+   "en": "\"Only today, friend: a {item}, cheaper than in any market.\"",
+   "ref": "site/app.js:3806",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "\"Ngayon lang, kaibigan: isang {item}, mas mura kaysa sa kahit anong palengke.\""
+  },
+  {
+   "en": "(market price {n})",
+   "ref": "site/app.js:3808",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "(presyo sa palengke: {n})"
+  },
+  {
+   "en": "The merchant has moved on. Maybe another day.",
+   "ref": "site/app.js:3810",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Umalis na ang mangangalakal. Baka sa ibang araw."
+  },
+  {
+   "en": "PLAY IT LIKE AN APP",
+   "ref": "site/app.js:3813",
+   "who": null,
+   "mood": null,
+   "max": 25,
+   "soft": true,
+   "tr": "LARUIN NA PARANG APP"
+  },
+  {
+   "en": "You are playing the installed app. Nice!",
+   "ref": "site/app.js:3814",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nilalaro mo ang naka-install na app. Nice!"
+  },
+  {
+   "en": "Add the farm to your home screen: it opens full screen like an app, and after the first visit it plays without a connection.",
+   "ref": "site/app.js:3815",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Idagdag ang bukid sa home screen mo: bubukas ito nang full screen na parang app, at pagkatapos ng unang bisita, nalalaro ito kahit walang koneksyon."
+  },
+  {
+   "en": "Install the app",
+   "ref": "site/app.js:3816",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "I-install ang app"
+  },
+  {
+   "en": "WHAT IS REAL AND WHAT IS GAME",
+   "ref": "site/app.js:3819",
+   "who": null,
+   "mood": null,
+   "max": 35,
+   "soft": true,
+   "tr": "ANO ANG TOTOO AT ANO ANG LARO"
+  },
+  {
+   "en": "<b>Real:</b> the PLC program {file} runs unmodified in an IEC 61131-3 interpreter, scan by scan (50 ms), in your browser: one copy for each greenhouse. It is the same file that passes the automated tests and runs on OpenPLC Runtime v4.",
+   "ref": "site/app.js:3820",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "<b>Totoo:</b> tumatakbo nang walang binago ang PLC program na {file} sa isang IEC 61131-3 interpreter, scan kada scan (50 ms), sa browser mo: isang kopya para sa bawat greenhouse. Ito rin ang file na pumapasa sa mga automated test at tumatakbo sa OpenPLC Runtime v4."
+  },
+  {
+   "en": "<b>Model:</b> each greenhouse — weather, air, crop water use, pump and dripper hydraulics, nutrient and pH chemistry — is a physics model. The PLC only sees it through its sensors. The map draws the physical plant; the panels show what the sensors say.",
+   "ref": "site/app.js:3821",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "<b>Model:</b> ang bawat greenhouse — panahon, hangin, gamit ng tubig ng pananim, hydraulics ng bomba at dripper, kemistri ng sustansya at pH — ay isang physics model. Sa mga sensor lang ito nakikita ng PLC. Iginuguhit ng mapa ang pisikal na planta; ipinapakita ng mga panel ang sinasabi ng mga sensor."
+  },
+  {
+   "en": "<b>Upgrades:</b> the shade net, pad-and-fan cooling, fogging and light-sum watering are functions the PLC always has; until you buy the hardware their set points are parked where they never act.",
+   "ref": "site/app.js:3822",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "<b>Upgrades:</b> ang shade net, pad-and-fan cooling, fogging at light-sum watering ay mga function na laging meron ang PLC; hangga't hindi mo nabibili ang hardware, nakaparada ang mga setpoint nila kung saan hindi sila kumikilos."
+  },
+  {
+   "en": "<b>Game:</b> crops, animals, land, coins, levels, items, problems and achievements are added for this page, on an accelerated clock.",
+   "ref": "site/app.js:3823",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "<b>Laro:</b> idinagdag para sa pahinang ito ang mga pananim, hayop, lupa, coins, level, item, problema at achievement, sa pinabilis na orasan."
+  },
+  {
+   "en": "Animal sprites and the soil texture: supplied by the author. Farmer character: GelasTinta character pack.",
+   "ref": "site/app.js:3824",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mga sprite ng hayop at texture ng lupa: mula sa may-akda. Karakter ng magsasaka: GelasTinta character pack."
+  },
+  {
+   "en": "Project, documents and tests",
+   "ref": "site/app.js:3825",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Proyekto, dokumento at test"
+  },
+  {
+   "en": "Homestead",
+   "ref": "site/app.js:3830",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tahanan"
+  },
+  {
+   "en": "Coop + sty",
+   "ref": "site/app.js:3830",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Manukan + babuyan"
+  },
+  {
+   "en": "Cow barn",
+   "ref": "site/app.js:3830",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kamalig ng baka"
+  },
+  {
+   "en": "Sheep meadow",
+   "ref": "site/app.js:3830",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Parang ng tupa"
+  },
+  {
+   "en": "Fish pond",
+   "ref": "site/app.js:3830",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Palaisdaan"
+  },
+  {
+   "en": "Mango grove",
+   "ref": "site/app.js:3830",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Manggahan"
+  },
+  {
+   "en": "The farm is nine plots. Buy the ones next to land you own to grow in any direction.",
+   "ref": "site/app.js:3831",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Siyam na lote ang bukid. Bilhin ang mga katabi ng lupang pag-aari mo para lumawak sa kahit anong direksyon."
+  },
+  {
+   "en": "owned",
+   "ref": "site/app.js:3835",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "pag-aari"
+  },
+  {
+   "en": "beyond reach",
+   "ref": "site/app.js:3835",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "hindi pa abot"
+  },
+  {
+   "en": "tap to buy",
+   "ref": "site/app.js:3836",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "i-tap para bumili"
+  },
+  {
+   "en": "Zoom in",
+   "ref": "site/app.js:3838",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Zoom in",
+   "also": [
+    "site/app.js:3880"
+   ]
+  },
+  {
+   "en": "Zoom out",
+   "ref": "site/app.js:3838",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Zoom out",
+   "also": [
+    "site/app.js:3880"
+   ]
+  },
+  {
+   "en": "MAP",
+   "ref": "site/app.js:3839",
+   "who": null,
+   "mood": null,
+   "max": 18,
+   "soft": true,
+   "tr": "MAPA"
+  },
+  {
+   "en": "a second greenhouse with its own PLC",
+   "ref": "site/app.js:3843",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "ikalawang greenhouse na may sariling PLC"
+  },
+  {
+   "en": "a third greenhouse with its own PLC",
+   "ref": "site/app.js:3843",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "ikatlong greenhouse na may sariling PLC"
+  },
+  {
+   "en": "a chicken coop and a pig sty",
+   "ref": "site/app.js:3843",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "manukan at babuyan"
+  },
+  {
+   "en": "a cow barn",
+   "ref": "site/app.js:3844",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "kuwadra ng baka"
+  },
+  {
+   "en": "a sheep meadow",
+   "ref": "site/app.js:3844",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "pastulan ng tupa"
+  },
+  {
+   "en": "a fish pond",
+   "ref": "site/app.js:3844",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "palaisdaan"
+  },
+  {
+   "en": "a mango grove",
+   "ref": "site/app.js:3844",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "manggahan"
+  },
+  {
+   "en": "Wild land. Once it is yours, it has room for {what}.",
+   "ref": "site/app.js:3846",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ligaw na lupa. Kapag sa iyo na, may puwang ito para sa {what}."
+  },
+  {
+   "en": "Buy the land next to it first.",
+   "ref": "site/app.js:3847",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bilhin muna ang katabing lupa."
+  },
+  {
+   "en": "Thirty-four kilometres down the coast road. The big market buys once a day, Nenek expects you once a season, and the wholesaler sells seed in packs of {n} at {pct} % off.",
+   "ref": "site/app.js:3853",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tatlumpu't apat na kilometro sa kalsada sa baybayin. Isang beses bumibili bawat araw ang malaking palengke, inaasahan ka ni Nenek isang beses bawat panahon, at nagbebenta ang wholesaler ng binhi sa paketeng tig-{n}, may {pct} % discount."
+  },
+  {
+   "en": "Nenek Aminah's house",
+   "ref": "site/app.js:3855",
+   "who": null,
+   "mood": null,
+   "max": 26,
+   "soft": true,
+   "tr": "Bahay ni Nenek Aminah"
+  },
+  {
+   "en": "Lunch, twice. She sends you home with ginger tea and seed coating.",
+   "ref": "site/app.js:3855",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tanghalian, dalawang beses. Pinauwi ka niyang may salabat at seed coating."
+  },
+  {
+   "en": "Visited",
+   "ref": "site/app.js:3856",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nabisita na"
+  },
+  {
+   "en": "You've been this season",
+   "ref": "site/app.js:3856",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nakapunta ka na ngayong panahon"
+  },
+  {
+   "en": "Visit",
+   "ref": "site/app.js:3857",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bumisita"
+  },
+  {
+   "en": "The big market pays {pct} % more for the whole basket.",
+   "ref": "site/app.js:3858",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nagbabayad ang malaking palengke ng {pct} % na higit para sa buong basket."
+  },
+  {
+   "en": "Sold here today",
+   "ref": "site/app.js:3859",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nabenta rito ngayon"
+  },
+  {
+   "en": "The basket is empty",
+   "ref": "site/app.js:3859",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Walang laman ang basket"
+  },
+  {
+   "en": "Sell the basket",
+   "ref": "site/app.js:3860",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ibenta ang basket"
+  },
+  {
+   "en": "THE SEED WHOLESALER",
+   "ref": "site/app.js:3862",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "ANG WHOLESALER NG BINHI"
+  },
+  {
+   "en": "Pause",
+   "ref": "site/app.js:3868",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pause",
+   "also": [
+    "site/app.js:4394"
+   ]
+  },
+  {
+   "en": "Max",
+   "ref": "site/app.js:3868",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Max"
+  },
+  {
+   "en": "SPEED",
+   "ref": "site/app.js:3870",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "BILIS"
+  },
+  {
+   "en": "Next morning",
+   "ref": "site/app.js:3871",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kinaumagahan"
+  },
+  {
+   "en": "SEASON",
+   "ref": "site/app.js:3872",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "PANAHON"
+  },
+  {
+   "en": "FARM",
+   "ref": "site/app.js:3873",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "BUKID"
+  },
+  {
+   "en": "Hide farmer",
+   "ref": "site/app.js:3876",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Itago ang magsasaka"
+  },
+  {
+   "en": "Problems: on",
+   "ref": "site/app.js:3877",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Problema: on"
+  },
+  {
+   "en": "Problems: off",
+   "ref": "site/app.js:3877",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Problema: off"
+  },
+  {
+   "en": "Install app",
+   "ref": "site/app.js:3878",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "I-install ang app"
+  },
+  {
+   "en": "Sound: on",
+   "ref": "site/app.js:3881",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tunog: on"
+  },
+  {
+   "en": "Sound: off",
+   "ref": "site/app.js:3881",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tunog: off"
+  },
+  {
+   "en": "Music volume",
+   "ref": "site/app.js:3883",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lakas ng musika"
+  },
+  {
+   "en": "Show me around",
+   "ref": "site/app.js:3884",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ilibot mo ako"
+  },
+  {
+   "en": "CHEATS",
+   "ref": "site/app.js:3886",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "CHEATS"
+  },
+  {
+   "en": "What are you cooking?",
+   "ref": "site/app.js:3886",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ano'ng niluluto mo?"
+  },
+  {
+   "en": "Cheat",
+   "ref": "site/app.js:3886",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Cheat"
+  },
+  {
+   "en": "Run",
+   "ref": "site/app.js:3887",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Patakbuhin"
+  },
+  {
+   "en": "This farm has used cheats.",
+   "ref": "site/app.js:3888",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Gumamit na ng cheats ang bukid na ito."
+  },
+  {
+   "en": "Running as an app.",
+   "ref": "site/app.js:3889",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tumatakbo bilang app."
+  },
+  {
+   "en": "Install it to play full screen from your home screen.",
+   "ref": "site/app.js:3889",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "I-install para malaro nang full screen mula sa home screen mo."
+  },
+  {
+   "en": "The PLC program is real; the farm around it is a game.",
+   "ref": "site/app.js:3890",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Totoo ang PLC program; laro ang bukid sa paligid nito."
+  },
+  {
+   "en": "How it works",
+   "ref": "site/app.js:3890",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Paano ito gumagana"
+  },
+  {
+   "en": "MORE",
+   "ref": "site/app.js:3891",
+   "who": null,
+   "mood": null,
+   "max": 18,
+   "tr": "IBA PA"
+  },
+  {
+   "en": "{v} /kg",
+   "ref": "site/app.js:3896",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{v} /kg"
+  },
+  {
+   "en": "The buyer wants {what} by day {n}.",
+   "ref": "site/app.js:3897",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Gusto ng buyer ng {what} hanggang araw {n}."
+  },
+  {
+   "en": "Harvests of it count automatically.",
+   "ref": "site/app.js:3898",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kusang binibilang ang mga ani nito."
+  },
+  {
+   "en": "Collect it from your animals, then deliver it from the basket (you have {n}).",
+   "ref": "site/app.js:3898",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kunin ito sa mga hayop mo, saka i-deliver mula sa basket (meron kang {n})."
+  },
+  {
+   "en": "Bonus when it's full: {coin} {n}.",
+   "ref": "site/app.js:3899",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bonus kapag puno: {coin} {n}."
+  },
+  {
+   "en": "Deliver from the basket",
+   "ref": "site/app.js:3901",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "I-deliver mula sa basket"
+  },
+  {
+   "en": "No buyer today. Orders come with the morning.",
+   "ref": "site/app.js:3902",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Walang buyer ngayon. Dumarating ang order tuwing umaga."
+  },
+  {
+   "en": "TODAY'S PRICES",
+   "ref": "site/app.js:3903",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "PRESYO NGAYON"
+  },
+  {
+   "en": "BUYER'S ORDER",
+   "ref": "site/app.js:3904",
+   "who": null,
+   "mood": null,
+   "max": 18,
+   "soft": true,
+   "tr": "ORDER NG BUYER"
+  },
+  {
+   "en": "Crop tree",
+   "ref": "site/app.js:3907",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Crop tree"
+  },
+  {
+   "en": "Upgrade tree",
+   "ref": "site/app.js:3907",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Upgrade tree"
+  },
+  {
+   "en": "TREES",
+   "ref": "site/app.js:3910",
+   "who": null,
+   "mood": null,
+   "max": 18,
+   "soft": true,
+   "tr": "PUNO"
+  },
+  {
+   "en": "harvested / owned",
+   "ref": "site/app.js:3911",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "naani / pag-aari"
+  },
+  {
+   "en": "ready to plant or buy",
+   "ref": "site/app.js:3911",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "handang itanim o bilhin"
+  },
+  {
+   "en": "locked",
+   "ref": "site/app.js:3911",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "naka-lock"
+  },
+  {
+   "en": "Harvest a crop to open the ones below it. Some need an upgrade or a level too.",
+   "ref": "site/app.js:3913",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mag-ani ng pananim para mabuksan ang mga nasa ilalim nito. Ang ilan, kailangan din ng upgrade o level."
+  },
+  {
+   "en": "Tools are the roots. Each upgrade needs the one above it. Click a node to buy or build it.",
+   "ref": "site/app.js:3914",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang mga gamit ang ugat. Kailangan ng bawat upgrade ang nasa itaas nito. I-click ang node para bilhin o itayo."
+  },
+  {
+   "en": "An empty lot. A new greenhouse here gets its own PLC running the same program.",
+   "ref": "site/app.js:3919",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bakanteng lote. May sariling PLC ang bagong greenhouse dito, na pareho ang program."
+  },
+  {
+   "en": "Build {house} first.",
+   "ref": "site/app.js:3920",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Itayo muna ang {house}."
+  },
+  {
+   "en": "LOT {house}",
+   "ref": "site/app.js:3921",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "LOTE {house}"
+  },
+  {
+   "en": "✔ harvested · {v}/kg",
+   "ref": "site/app.js:3984",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "✔ naani · {v}/kg"
+  },
+  {
+   "en": "Plant it · LV{n}",
+   "ref": "site/app.js:3984",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Itanim · LV{n}"
+  },
+  {
+   "en": "✔ in the toolbox",
+   "ref": "site/app.js:3993",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "✔ nasa toolbox"
+  },
+  {
+   "en": "Buy · {n} coins",
+   "ref": "site/app.js:3993",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bilhin · {n} coins"
+  },
+  {
+   "en": "✔ installed",
+   "ref": "site/app.js:3997",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "✔ naka-install"
+  },
+  {
+   "en": "after {list}",
+   "ref": "site/app.js:3997",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "pagkatapos ng {list}"
+  },
+  {
+   "en": "{n} coins · LV{lv}",
+   "ref": "site/app.js:3998",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{n} coins · LV{lv}"
+  },
+  {
+   "en": "Sun sensor",
+   "ref": "site/app.js:4004",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sun sensor"
+  },
+  {
+   "en": "Clear film",
+   "ref": "site/app.js:4004",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Malinaw na film"
+  },
+  {
+   "en": "Cooling",
+   "ref": "site/app.js:4004",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Cooling"
+  },
+  {
+   "en": "Fogging",
+   "ref": "site/app.js:4004",
+   "who": null,
+   "mood": null,
+   "max": 20,
+   "soft": true,
+   "tr": "Fogging",
+   "also": [
+    "site/diagnose.js:57"
+   ]
+  },
+  {
+   "en": "Robot",
+   "ref": "site/app.js:4004",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Robot"
+  },
+  {
+   "en": "Cold room",
+   "ref": "site/app.js:4004",
+   "who": null,
+   "mood": null,
+   "max": 20,
+   "soft": true,
+   "tr": "Cold room"
+  },
+  {
+   "en": "Wrench",
+   "ref": "site/app.js:4005",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Liyabe"
+  },
+  {
+   "en": "Multimeter",
+   "ref": "site/app.js:4005",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Multimeter"
+  },
+  {
+   "en": "Ladder",
+   "ref": "site/app.js:4005",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hagdan"
+  },
+  {
+   "en": "{crop} is locked: {why}",
+   "ref": "site/app.js:4010",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "naka-lock ang {crop}: {why}",
+   "also": [
+    "site/app.js:4330"
+   ]
+  },
+  {
+   "en": "{crop} seed ready: click an empty bed",
+   "ref": "site/app.js:4011",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Handa ang binhi ng {crop}: i-click ang bakanteng taniman",
+   "also": [
+    "site/app.js:4332"
+   ]
+  },
+  {
+   "en": "Needs {list}",
+   "ref": "site/app.js:4017",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kailangan: {list}"
+  },
+  {
+   "en": "level {n}",
+   "ref": "site/app.js:4029",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "level {n}"
+  },
+  {
+   "en": "roadblock ahead",
+   "ref": "site/app.js:4029",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "may harang sa unahan"
+  },
+  {
+   "en": "Buy the land next to it first",
+   "ref": "site/app.js:4093",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bilhin muna ang katabing lupa"
+  },
+  {
+   "en": "+{n} catfish into the basket.",
+   "ref": "site/app.js:4106",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "+{n} hito sa basket."
+  },
+  {
+   "en": "Start a new farm? Coins, buildings, upgrades and achievements in this browser are reset.",
+   "ref": "site/app.js:4143",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Magsimula ng bagong bukid? Mare-reset ang coins, gusali, upgrade at achievement sa browser na ito."
+  },
+  {
+   "en": "PAGE {n} · {t}",
+   "ref": "site/app.js:4171",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "PAHINA {n} · {t}"
+  },
+  {
+   "en": "Molaö decides at the Ladunö",
+   "ref": "site/app.js:4174",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Magpapasya ang Molaö sa Ladunö"
+  },
+  {
+   "en": "Nearly: a few more things first",
+   "ref": "site/app.js:4174",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Malapit na: ilang bagay pa muna"
+  },
+  {
+   "en": "Done! The page turns soon",
+   "ref": "site/app.js:4174",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tapos! Lilipat na ang pahina"
+  },
+  {
+   "en": "SECOND NOTEBOOK · {t}",
+   "ref": "site/app.js:4177",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "IKALAWANG KUWADERNO · {t}"
+  },
+  {
+   "en": "{name}: {what}",
+   "ref": "site/app.js:4185",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{name}: {what}",
+   "also": [
+    "site/app.js:4199"
+   ]
+  },
+  {
+   "en": "feast day",
+   "ref": "site/app.js:4185",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "araw ng pista"
+  },
+  {
+   "en": "{t} · stage {k}/{n}",
+   "ref": "site/app.js:4196",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{t} · yugto {k}/{n}"
+  },
+  {
+   "en": "Order: {what}",
+   "ref": "site/app.js:4198",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Order: {what}"
+  },
+  {
+   "en": "day {d}",
+   "ref": "site/app.js:4200",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "araw {d}"
+  },
+  {
+   "en": "Page {n}",
+   "ref": "site/app.js:4211",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pah. {n}"
+  },
+  {
+   "en": "{n} stories",
+   "ref": "site/app.js:4211",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{n} kuwento"
+  },
+  {
+   "en": "✔ All caught up",
+   "ref": "site/app.js:4211",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "✔ Updated ka na"
+  },
+  {
+   "en": "Go to {who}",
+   "ref": "site/app.js:4223",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Puntahan si {who}"
+  },
+  {
+   "en": "+{n} more",
+   "ref": "site/app.js:4224",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "+{n} pa"
+  },
+  {
+   "en": "Home",
+   "ref": "site/app.js:4253",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tahanan"
+  },
+  {
+   "en": "Coop",
+   "ref": "site/app.js:4253",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Manukan"
+  },
+  {
+   "en": "Barn",
+   "ref": "site/app.js:4253",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kamalig"
+  },
+  {
+   "en": "Meadow",
+   "ref": "site/app.js:4253",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Parang"
+  },
+  {
+   "en": "Pond",
+   "ref": "site/app.js:4253",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Palaisdaan"
+  },
+  {
+   "en": "Grove",
+   "ref": "site/app.js:4253",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Manggahan"
+  },
+  {
+   "en": "YEAR {y} · DAY {d}",
+   "ref": "site/app.js:4257",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "TAON {y} · ARAW {d}"
+  },
+  {
+   "en": "{x}× real time · {n} PLCs running",
+   "ref": "site/app.js:4264",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "one": "{x}× real time · {n} PLC running",
+   "tr": "{x}× real time · {n} PLC ang tumatakbo"
+  },
+  {
+   "en": "{n}h",
+   "ref": "site/app.js:4266",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{n}h"
+  },
+  {
+   "en": "Today's forecast",
+   "ref": "site/app.js:4268",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Forecast ngayon"
+  },
+  {
+   "en": "Heatwave",
+   "ref": "site/app.js:4268",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Heatwave"
+  },
+  {
+   "en": "Sells high today: {n} more beds",
+   "ref": "site/app.js:4269",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "one": "Sells high today: {n} more bed",
+   "tr": "Mataas ang benta ngayon: {n} taniman pa"
+  },
+  {
+   "en": "Cheap today",
+   "ref": "site/app.js:4270",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mura ngayon"
+  },
+  {
+   "en": "The buyer's order",
+   "ref": "site/app.js:4271",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang order ng buyer"
+  },
+  {
+   "en": "locked: {why}",
+   "ref": "site/app.js:4320",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "naka-lock: {why}"
+  },
+  {
+   "en": "No {crop} seed left: buy a packet",
+   "ref": "site/app.js:4331",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ubos na ang binhi ng {crop}: bumili ng pakete"
+  },
+  {
+   "en": "An empty box: pick something from All",
+   "ref": "site/app.js:4342",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bakanteng kahon: pumili mula sa Lahat"
+  },
+  {
+   "en": "Every seed, item and the basket",
+   "ref": "site/app.js:4343",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lahat ng binhi, item at ang basket"
+  },
+  {
+   "en": "All ▸",
+   "ref": "site/app.js:4344",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lahat ▸"
+  },
+  {
+   "en": "Pick a seed or an item: it goes on your bar and is ready to use. The bar holds {n}; keys 1 to {n} pick them.",
+   "ref": "site/app.js:4352",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pumili ng binhi o item: mapupunta ito sa bar mo at handang gamitin. {n} ang kasya sa bar; pindutin ang 1 hanggang {n} para pumili."
+  },
+  {
+   "en": "Items",
+   "ref": "site/app.js:4354",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Items"
+  },
+  {
+   "en": "Basket",
+   "ref": "site/app.js:4355",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Basket"
+  },
+  {
+   "en": "{product}: {n} in the basket. Tap to sell.",
+   "ref": "site/app.js:4356",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{product}: {n} sa basket. I-tap para ibenta."
+  },
+  {
+   "en": "Empty. Harvest a bed and the crop lands here, ready to sell.",
+   "ref": "site/app.js:4357",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Walang laman. Mag-ani ng taniman at dito mapupunta ang pananim, handang ibenta."
+  },
+  {
+   "en": "SEEDS & ITEMS",
+   "ref": "site/app.js:4358",
+   "who": null,
+   "mood": null,
+   "max": 18,
+   "soft": true,
+   "tr": "BINHI AT ITEMS"
+  },
+  {
+   "en": "Pick a seed, then click an empty bed. Click a ripe bed to harvest. Drag the farm to look around.",
+   "ref": "site/app.js:4382",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pumili ng binhi, saka i-click ang bakanteng taniman. I-click ang hinog na taniman para mag-ani. I-drag ang bukid para tumingin-tingin."
+  },
+  {
+   "en": "{n} packets ({price} each) · {kg} coins/kg · likes {lo}–{hi} °C · EC {ec}",
+   "ref": "site/app.js:4384",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{n} pakete ({price} bawat isa) · {kg} coins/kg · gusto ang {lo}–{hi} °C · EC {ec}"
+  },
+  {
+   "en": "{n} d · {kg} kg/m²",
+   "ref": "site/app.js:4385",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{n} araw · {kg} kg/m²"
+  },
+  {
+   "en": "1× real time",
+   "ref": "site/app.js:4394",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "1× real time"
+  },
+  {
+   "en": "As fast as this device can",
+   "ref": "site/app.js:4394",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kasimbilis ng kaya ng device na ito"
+  },
+  {
+   "en": "Skip to the next morning",
+   "ref": "site/app.js:4395",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lumaktaw sa susunod na umaga"
+  },
+  {
+   "en": "Calendar: seasons, festivals and the forecast",
+   "ref": "site/app.js:4400",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kalendaryo: panahon, pista at forecast"
+  },
+  {
+   "en": "Farm",
+   "ref": "site/app.js:4402",
+   "who": null,
+   "mood": null,
+   "max": 8,
+   "tr": "Bukid"
+  },
+  {
+   "en": "Paused: tap to play",
+   "ref": "site/app.js:4417",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Naka-pause: i-tap para maglaro"
+  },
+  {
+   "en": "Speed {v}: tap to change",
+   "ref": "site/app.js:4417",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bilis {v}: i-tap para palitan"
+  },
+  {
+   "en": "max",
+   "ref": "site/app.js:4417",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "max"
+  },
+  {
+   "en": "Installed: open it from your home screen",
+   "ref": "site/app.js:4425",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Naka-install: buksan mula sa home screen mo"
+  },
+  {
+   "en": "<b>Android (Chrome):</b> tap {menu} at the top right, then <i>Install app</i> or <i>Add to Home screen</i>, then <i>Install</i>.",
+   "ref": "site/app.js:4435",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "<b>Android (Chrome):</b> i-tap ang {menu} sa kanang itaas, saka ang <i>Install app</i> o <i>Add to Home screen</i>, saka <i>Install</i>."
+  },
+  {
+   "en": "<b>iPhone and iPad (Safari):</b> tap the Share button {share}, scroll down, tap <i>Add to Home Screen</i>, then <i>Add</i>. In another app's browser, open the page in Safari first.",
+   "ref": "site/app.js:4436",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "<b>iPhone at iPad (Safari):</b> i-tap ang Share button {share}, mag-scroll pababa, i-tap ang <i>Add to Home Screen</i>, saka <i>Add</i>. Kung nasa browser ka ng ibang app, buksan muna ang pahina sa Safari."
+  },
+  {
+   "en": "<b>Computer (Chrome or Edge):</b> click the install icon at the right of the address bar, or open the browser menu and choose <i>Install</i>.",
+   "ref": "site/app.js:4437",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "<b>Computer (Chrome o Edge):</b> i-click ang install icon sa kanan ng address bar, o buksan ang menu ng browser at piliin ang <i>Install</i>."
+  },
+  {
+   "en": "Loading Python (Pyodide)…",
+   "ref": "site/app.js:4446",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nilo-load ang Python (Pyodide)…",
+   "also": [
+    "site/screens.js:43",
+    "site/index.html:757"
+   ]
+  },
+  {
+   "en": "Loading the PLC program and the plant model…",
+   "ref": "site/app.js:4446",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nilo-load ang PLC program at ang plant model…"
+  },
+  {
+   "en": "Compiling greenhouse.st…",
+   "ref": "site/app.js:4447",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kino-compile ang greenhouse.st…"
+  },
+  {
+   "en": "Save could not be read, starting a new farm.",
+   "ref": "site/app.js:4447",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hindi mabasa ang save, magsisimula ng bagong bukid."
+  },
+  {
+   "en": "Sim error: {err}",
+   "ref": "site/app.js:4448",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sim error: {err}"
+  },
+  {
+   "en": "Could not start: {err}",
+   "ref": "site/app.js:4461",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hindi makapagsimula: {err}"
+  },
+  {
+   "en": "Your save could not be read: it is kept aside as gh1-farm-broken, and a new farm has started.",
+   "ref": "site/app.js:4464",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hindi mabasa ang save mo: itinabi ito bilang gh1-farm-broken, at nagsimula ang bagong bukid."
+  },
+  {
+   "en": "Offline: the story stays in English until your language can be downloaded.",
+   "ref": "site/app.js:4470",
+   "who": null,
+   "mood": null,
+   "max": 120,
+   "soft": true,
+   "tr": "Offline: mananatiling English ang kuwento hanggang ma-download ang wika mo."
+  },
+  {
+   "en": "+{n} xp",
+   "ref": "site/app.js:4486",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "+{n} xp",
+   "also": [
+    "site/app.js:4519"
+   ]
+  },
+  {
+   "en": "Harvested {kg} kg · +{coins} coins",
+   "ref": "site/app.js:4488",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Naani: {kg} kg · +{coins} coins"
+  },
+  {
+   "en": "Planted {crop} in {house} bed {n}",
+   "ref": "site/app.js:4489",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Itinanim ang {crop} sa {house}, taniman {n}"
+  },
+  {
+   "en": "The big market paid {n} coins for the basket",
+   "ref": "site/app.js:4491",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nagbayad ang malaking palengke ng {n} coins para sa basket"
+  },
+  {
+   "en": "Nenek fed me twice, sent me home with her ginger tea and a bag of seed coating, and told me I look thin.",
+   "ref": "site/app.js:4493",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dalawang beses akong pinakain ni Nenek, pinauwi akong may salabat at isang supot ng seed coating, at sinabing payat daw ako."
+  },
+  {
+   "en": "{n} packets of {crop} seed · {coins} coins",
+   "ref": "site/app.js:4497",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{n} pakete ng binhi ng {crop} · {coins} coins"
+  },
+  {
+   "en": "Bought {item}",
+   "ref": "site/app.js:4499",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nabili: {item}"
+  },
+  {
+   "en": "Sold {n} {unit} · +{coins} coins",
+   "ref": "site/app.js:4501",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nabenta: {n} {unit} · +{coins} coins"
+  },
+  {
+   "en": "Our kumbung is up! Buy a few oyster baglogs to start: they're forgiving. Keep the air humid (mist it), air it out now and then, and keep it clean, or green mould moves in.",
+   "ref": "site/app.js:4504",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nakatayo na ang kumbung natin! Bumili ng ilang oyster baglog para magsimula: mapagpatawad sila. Panatilihing maalinsangan ang hangin (ambunan), pahanginan paminsan-minsan, at panatilihing malinis, kundi papasok ang berdeng amag."
+  },
+  {
+   "en": "{n} {mushroom} baglogs on the rack",
+   "ref": "site/app.js:4505",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "one": "{n} {mushroom} baglog on the rack",
+   "tr": "{n} {mushroom} baglog sa rack"
+  },
+  {
+   "en": "Picked {list} · into the basket",
+   "ref": "site/app.js:4506",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Napitas: {list} · nasa basket na"
+  },
+  {
+   "en": "{n} {product}",
+   "ref": "site/app.js:4506",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{n} {product}"
+  },
+  {
+   "en": "Misted · humidity {n} %",
+   "ref": "site/app.js:4507",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Naambunan · humidity {n} %"
+  },
+  {
+   "en": "Doors open, fresh air in",
+   "ref": "site/app.js:4508",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bukas ang pinto, pasok ang sariwang hangin"
+  },
+  {
+   "en": "Swept and limed: spotless",
+   "ref": "site/app.js:4509",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nawalisan at naapugan: walang bahid"
+  },
+  {
+   "en": "Took out {n} bags",
+   "ref": "site/app.js:4510",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Inilabas ang {n} supot"
+  },
+  {
+   "en": "+{n} fertilizer",
+   "ref": "site/app.js:4510",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "+{n} pataba"
+  },
+  {
+   "en": "Installed: {item}",
+   "ref": "site/app.js:4511",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Na-install: {item}"
+  },
+  {
+   "en": "Delivered {n} to the buyer",
+   "ref": "site/app.js:4513",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Na-deliver ang {n} sa buyer"
+  },
+  {
+   "en": "Bought from the merchant: find it in the market's Cosmetics tab",
+   "ref": "site/app.js:4514",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nabili sa mangangalakal: hanapin sa Cosmetics tab ng palengke"
+  },
+  {
+   "en": "{n} {unit} of {product} into the basket (worth {value})",
+   "ref": "site/app.js:4520",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{n} {unit} na {product} sa basket (halaga: {value})"
+  },
+  {
+   "en": "+{n} compost tea",
+   "ref": "site/app.js:4521",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "+{n} compost tea"
+  }
+ ],
+ "retired": [
+  {
+   "en": "Ama Faogöli tells the story of Sowaya and the first stone of the Löwatö, and why nobody stands on the top one. It takes all afternoon. It is worth it.",
+   "ref": "site/app.js:3123",
+   "tr": "Ikinukuwento ni Ama Faogöli si Sowaya at ang unang bato ng Löwatö, at kung bakit walang tumatayo sa pinakaitaas. Inaabot ito ng buong hapon. Sulit."
+  },
+  {
+   "en": "Rozi holds the string, Lina runs, and the kite climbs on the sea breeze until it's a red dot over the river. Ina claps from the porch.",
+   "ref": "site/app.js:3129",
+   "tr": "Hawak ni Rozi ang pisi, tumatakbo si Lina, at umaakyat ang saranggola sa simoy ng dagat hanggang maging pulang tuldok sa ibabaw ng ilog. Pumapalakpak si Ina mula sa balkonahe."
+  },
+  {
+   "en": "A pig is a savings account with ears. The bank in Gawalo has no ears.",
+   "ref": "site/app.js:3138",
+   "tr": "Ang baboy ay savings account na may tainga. Walang tainga ang bangko sa Gawalo."
+  },
+  {
+   "en": "Tank T-201",
+   "ref": "site/app.js:3335",
+   "tr": "Tangke T-201"
+  },
+  {
+   "en": "Shade net",
+   "ref": "site/app.js:3361",
+   "tr": "Shade net"
+  },
+  {
+   "en": "none",
+   "ref": "site/app.js:3369",
+   "tr": "wala"
+  },
+  {
+   "en": "Ranch",
+   "ref": "site/app.js:3426",
+   "tr": "Rantso"
+  },
+  {
+   "en": "Keepsakes",
+   "ref": "site/app.js:3585",
+   "tr": "Alaala"
+  },
+  {
+   "en": "Homestead",
+   "ref": "site/app.js:3787",
+   "tr": "Bakuran"
+  },
+  {
+   "en": "Cow barn",
+   "ref": "site/app.js:3787",
+   "tr": "Kuwadra ng baka"
+  },
+  {
+   "en": "Sheep meadow",
+   "ref": "site/app.js:3787",
+   "tr": "Pastulan ng tupa"
+  },
+  {
+   "en": "Fish pond",
+   "ref": "site/app.js:3787",
+   "tr": "Palaisdaan"
+  },
+  {
+   "en": "Mango grove",
+   "ref": "site/app.js:3787",
+   "tr": "Manggahan"
+  },
+  {
+   "en": "Fogging",
+   "ref": "site/app.js:3959",
+   "tr": "Fogging"
+  },
+  {
+   "en": "Cold room",
+   "ref": "site/app.js:3959",
+   "tr": "Cold room"
+  },
+  {
+   "en": "Multimeter",
+   "ref": "site/app.js:3960",
+   "tr": "Multimeter"
+  },
+  {
+   "en": "Ladder",
+   "ref": "site/app.js:3960",
+   "tr": "Hagdan"
+  },
+  {
+   "en": "{crop} is locked: {why}",
+   "ref": "site/app.js:3965",
+   "tr": "Naka-lock ang {crop}: {why}"
+  },
+  {
+   "en": "Home",
+   "ref": "site/app.js:4208",
+   "tr": "Bahay"
+  },
+  {
+   "en": "Coop",
+   "ref": "site/app.js:4208",
+   "tr": "Manukan"
+  },
+  {
+   "en": "Barn",
+   "ref": "site/app.js:4208",
+   "tr": "Kuwadra"
+  },
+  {
+   "en": "Meadow",
+   "ref": "site/app.js:4208",
+   "tr": "Pastulan"
+  },
+  {
+   "en": "Pond",
+   "ref": "site/app.js:4208",
+   "tr": "Palaisdaan"
+  },
+  {
+   "en": "Grove",
+   "ref": "site/app.js:4208",
+   "tr": "Manggahan"
+  }
+ ]
+}

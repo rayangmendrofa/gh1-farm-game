@@ -8,26 +8,31 @@
     burst_pipe: ["leak", {}], z4_leak: ["leak", {hose: true}],
     blocked_line: ["clog", {strainer: true, n: 7}], z2_partly_clogged: ["clog", {n: 3}], z3_clogged: ["clog", {n: 6}],
     p201_trip: ["overload", {motor: "pump P-201"}], f602_trip: ["overload", {motor: "fan F-602"}],
-    st101_break: ["splice", {cores: 3, what: "wind sensor"}], rain_wire_break: ["splice", {cores: 2, what: "rain sensor"}],
-    tt501_break: ["splice", {cores: 4, what: "temperature sensor"}],
-    ft201_reads_high: ["calibrate", {what: "Flow meter FT-201", key: "flow", ref: 1200, off: 0.25, rel: true, unit: " L/h", d: 0, tol: 40}],
-    ec_reads_high: ["calibrate", {what: "EC sensor", key: "ec", ref: 2.0, off: 0.6, unit: " mS/cm", d: 2, tol: 0.05}],
-    tt501_reads_low: ["calibrate", {what: "Thermometer TT-501", key: "t_in", ref: 27, off: -3, unit: " °C", d: 1, tol: 0.25}],
-    ph_b_drift: ["calibrate", {what: "pH sensor", key: "ph", ref: 6.0, off: 0.45, unit: "", d: 2, tol: 0.04}],
+    st101_break: ["splice", {cores: 3, what: t("wind sensor")}], rain_wire_break: ["splice", {cores: 2, what: t("rain sensor")}],
+    tt501_break: ["splice", {cores: 4, what: t("temperature sensor")}],
+    ft201_reads_high: ["calibrate", {what: t("Flow meter FT-201"), key: "flow", ref: 1200, off: 0.25, rel: true, unit: " L/h", d: 0, tol: 40}],
+    ec_reads_high: ["calibrate", {what: t("EC sensor"), key: "ec", ref: 2.0, off: 0.6, unit: " mS/cm", d: 2, tol: 0.05}],
+    tt501_reads_low: ["calibrate", {what: t("Thermometer TT-501"), key: "t_in", ref: 27, off: -3, unit: " °C", d: 1, tol: 0.25}],
+    ph_b_drift: ["calibrate", {what: t("pH sensor"), key: "ph", ref: 6.0, off: 0.45, unit: "", d: 2, tol: 0.04}],
     stock_a_empty: ["mix", {}], stock_a_weak: ["mix", {}], acid_empty: ["mix", {acid: true}],
     vent_stuck: ["free", {part: "vent"}], xv301_passing: ["free", {part: "valve"}], pad_sump_low: ["free", {part: "float"}],
   };
   const PRACTICE = {leak: "burst_pipe", clog: "z3_clogged", overload: "p201_trip", splice: "tt501_break",
                     calibrate: "ec_reads_high", mix: "stock_a_weak", free: "vent_stuck"};
   const INFO = {      // title, how to play, seconds allowed, seconds for a clean fix
-    leak: ["Patch the leak", "Water is spraying from the split. Tighten the clamp (tap, Space or E) only when the pressure needle is in the green, before the puddle spreads.", 30, 14],
-    clog: ["Unclog the drippers", "Poke every blocked dripper clear (tap it, or arrows and Space) before its plant wilts. More may block while you work. Don't poke the ones that drip.", 25, 14],
-    overload: ["Reset the overload", "Probe the three phases (tap a terminal). One draws too much current: that's the loose one. Then Isolate, tighten that terminal, reset the overload, restore power and start.", 35, 18],
-    splice: ["Splice the cable", "Join each core to the same colour on the other side: tap a left end, then its match (or arrows and Space).", 25, 12],
-    calibrate: ["Calibrate the sensor", "Turn the trim knob (drag up and down, or the arrow keys) until the PLC's needle sits on the reference meter's, and hold it there.", 30, 12],
-    mix: ["Mix the stock", "Hold to pour (hold the mouse, a finger or Space) and let go to stop. Land the strength in the marked band: it keeps rising a little after you stop.", 25, 12],
-    free: ["Free it up", "Work it back and forth: tap the left and right halves in turn (or ← and →). Keep the rhythm or it springs back.", 20, 10],
+    leak: [t("Patch the leak"), t("Water is spraying from the split. Tighten the clamp (tap, Space or E) only when the pressure needle is in the green, before the puddle spreads."), 30, 14],
+    clog: [t("Unclog the drippers"), t("Poke every blocked dripper clear (tap it, or arrows and Space) before its plant wilts. More may block while you work. Don't poke the ones that drip."), 25, 14],
+    overload: [t("Reset the overload"), t("Probe the three phases (tap a terminal). One draws too much current: that's the loose one. Then Isolate, tighten that terminal, reset the overload, restore power and start."), 35, 18],
+    splice: [t("Splice the cable"), t("Join each core to the same colour on the other side: tap a left end, then its match (or arrows and Space)."), 25, 12],
+    calibrate: [t("Calibrate the sensor"), t("Turn the trim knob (drag up and down, or the arrow keys) until the PLC's needle sits on the reference meter's, and hold it there."), 30, 12],
+    mix: [t("Mix the stock"), t("Hold to pour (hold the mouse, a finger or Space) and let go to stop. Land the strength in the marked band: it keeps rising a little after you stop."), 25, 12],
+    free: [t("Free it up"), t("Work it back and forth: tap the left and right halves in turn (or ← and →). Keep the rhythm or it springs back."), 20, 10],
   };
+  const COLOUR = {brown: t("brown"), blue: t("blue"), black: t("black"), grey: t("grey")};
+  const NEXT_STEP = [t("Probe, then Isolate"), t("Tap the loose terminal to tighten it"), t("Reset the overload"), t("Restore power"), t("Start the motor")];
+  const SLIP_WHY = {isolate: t("Isolate it first: never work on it live."), tighten: t("Tighten the loose terminal first (tap it)."),
+                    reset: t("Reset the overload first."), restore: t("Restore power first."), start: t("Not yet.")};
+  const FREE_WORD = {vent: n => t("Vent opening: <b>{n} %</b>", {n}), valve: n => t("Valve seated: <b>{n} %</b>", {n}), float: n => t("Float valve freed: <b>{n} %</b>", {n})};
   const css = `#mg{position:fixed;inset:0;z-index:20;display:grid;place-items:center;background:#05060dcc}#mg[hidden]{display:none}
     #mg .mgwin{width:min(620px,96vw);max-height:96vh;overflow:auto}#mg .mghead{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:18px;color:var(--gold)}
     #mg canvas{display:block;width:100%;aspect-ratio:${W}/${H};image-rendering:pixelated;margin:8px auto;touch-action:none;background:#0b0d18;box-shadow:0 0 0 3px var(--edge)}
@@ -166,14 +171,14 @@
       update(s, dt, t) {
         s.ph += dt * (2.2 + s.turns * 0.55);
         s.puddle += dt * (0.012 + 0.05 * (s.need - s.turns) / s.need);
-        if (s.puddle >= 1) return lose("The puddle spread too far. The water got the better of you this time.");
+        if (s.puddle >= 1) return lose(I18N.t("The puddle spread too far. The water got the better of you this time."));
         for (let k = 0; k < (s.need - s.turns) * 2; k++) s.drops.push({x: 96 + (Math.random() - 0.5) * 4, y: 50, vx: (Math.random() - 0.5) * 50, vy: -40 - Math.random() * 40, a: 0});
         s.drops = s.drops.filter(d => (d.a += dt) < 0.9);
-        status(`Clamp turns <b>${s.turns} / ${s.need}</b> · puddle ${Math.round(s.puddle * 100)} %`);
+        status(I18N.t("Clamp turns <b>{n} / {of}</b> · puddle {p} %", {n: s.turns, of: s.need, p: Math.round(s.puddle * 100)}));
       },
       press(s, t) {
         if (this.needle(s) < 0.24) { s.turns++; s.hitT = t; S2.clank(); if (s.turns >= s.need) win(); }
-        else { s.badT = t; mistake("Too much pressure: it sprayed you!"); s.puddle += 0.08; }
+        else { s.badT = t; mistake(I18N.t("Too much pressure: it sprayed you!")); s.puddle += 0.08; }
       },
       down(s, px, py, t) { this.press(s, t); },
       key(s, k, t) { if (k === " " || k === "e" || k === "Enter") this.press(s, t); },
@@ -233,14 +238,14 @@
         s.el += dt;
         while (s.spawn.length && s.el >= s.spawn[0]) { s.spawn.shift(); const free = s.slots.filter(q => !q.c); if (free.length) free[rnd(free.length)].c = true; }
         for (const q of s.slots) q.w = Math.max(0, q.w + (q.c ? 0.075 : -0.2) * dt);
-        if (!s.o.strainer && s.slots.some(q => q.w >= 1)) return lose("A plant wilted. Clear the blocked drippers sooner next time.");
+        if (!s.o.strainer && s.slots.some(q => q.w >= 1)) return lose(I18N.t("A plant wilted. Clear the blocked drippers sooner next time."));
         const left = s.slots.filter(q => q.c).length;
         if (!left && !s.spawn.length) return win();
-        status(`Blocked: <b>${left}</b>${s.spawn.length ? " · more may block" : ""}`);
+        status(I18N.t("Blocked: <b>{n}</b>", {n: left}) + (s.spawn.length ? " · " + I18N.t("more may block") : ""));
       },
       poke(s, q, t) {
         q.hit = t;
-        if (q.c) { q.c = false; S2.ok(); } else mistake(s.o.strainer ? "That bit was already clean." : "That one was dripping fine: now it's squirting!");
+        if (q.c) { q.c = false; S2.ok(); } else mistake(s.o.strainer ? I18N.t("That bit was already clean.") : I18N.t("That one was dripping fine: now it's squirting!"));
       },
       down(s, px, py, t) {
         const q = s.slots.reduce((a, b) => Math.hypot(b.x - px, b.y - py) < Math.hypot(a.x - px, a.y - py) ? b : a);
@@ -300,13 +305,12 @@
       init(o) { return {o, bad: rnd(3), probed: [false, false, false], stage: "probe", tight: false, done: [], probeAt: -1, read: 0, spin: 0, hit: -9, spark: -9}; },
       steps: ["isolate", "tighten", "reset", "restore", "start"],
       buttons(s) {
-        btns([["Isolate", "isolate"], ["Reset overload", "reset"], ["Restore power", "restore"], ["Start", "start"]], v => this.step(s, v));
+        btns([[t("Isolate"), "isolate"], [t("Reset overload"), "reset"], [t("Restore power"), "restore"], [t("Start"), "start"]], v => this.step(s, v));
       },
       step(s, v) {
-        if (!s.probed[s.bad]) return mistake("Probe the phases first: which one is drawing too much?");
+        if (!s.probed[s.bad]) return mistake(t("Probe the phases first: which one is drawing too much?"));
         const need = this.steps[s.done.length];
-        if (v !== need) { s.spark = performance.now(); return mistake({isolate: "Isolate it first: never work on it live.", tighten: "Tighten the loose terminal first (tap it).",
-                                          reset: "Reset the overload first.", restore: "Restore power first.", start: "Not yet."}[need]); }
+        if (v !== need) { s.spark = performance.now(); return mistake(SLIP_WHY[need]); }
         s.done.push(v); S2.ok();
         if (v === "start") win();
       },
@@ -316,14 +320,14 @@
         if (!s.done.length) {                         // live: probing with the clamp meter
           s.probed[i] = true; s.probeAt = i; s.read = i === s.bad ? 9.6 + Math.random() * 0.4 : 6.0 + Math.random() * 0.3; S2.tick();
         } else if (s.done.length === 1) {
-          if (i === s.bad) { s.done.push("tighten"); s.hit = t; S2.clank(); } else mistake("That terminal is tight already.");
-        } else mistake("That's done. Carry on with the buttons.");
+          if (i === s.bad) { s.done.push("tighten"); s.hit = t; S2.clank(); } else mistake(I18N.t("That terminal is tight already."));
+        } else mistake(I18N.t("That's done. Carry on with the buttons."));
       },
       key(s, k) { const i = {1: 0, 2: 1, 3: 2}[k]; if (i != null) this.down(s, [60, 96, 132][i], 40, performance.now()); },
       update(s, dt) {
         if (s.done.includes("start")) s.spin += dt * 14;
-        const n = s.done.length, next = ["Probe, then Isolate", "Tap the loose terminal to tighten it", "Reset the overload", "Restore power", "Start the motor"][n] || "";
-        status(`${s.probeAt >= 0 ? `Phase ${"UVW"[s.probeAt]}: <b class="${s.probeAt === s.bad ? "bad" : "ok"}">${s.read.toFixed(1)} A</b> · ` : ""}Next: ${next}`);
+        const n = s.done.length, next = NEXT_STEP[n] || "";
+        status((s.probeAt >= 0 ? t("Phase {phase}: {amps}", {phase: "UVW"[s.probeAt], amps: `<b class="${s.probeAt === s.bad ? "bad" : "ok"}">${t("{v} A", {v: I18N.dec(s.read, 1)})}</b>`}) + " · " : "") + t("Next: {step}", {step: next}));
       },
       draw(s, t) {
         x.drawImage(tex("wall"), 0, 0);
@@ -383,7 +387,7 @@
       pair(s, li, ri, t) {
         const L = s.left[li], Rt = s.right[ri];
         if (L.c[1] === Rt.c[1]) { L.done = true; L.to = Rt.y; S2.clank(); s.pick = -1; if (s.left.every(q => q.done)) win(); }
-        else { s.zap = t; s.pick = -1; mistake(`That's ${Rt.c[1]}: it goes with the ${Rt.c[1]} core.`); }
+        else { s.zap = t; s.pick = -1; mistake(I18N.t("That's {colour}: it goes with the {colour} core.", {colour: COLOUR[Rt.c[1]]})); }
       },
       down(s, px, py, t) {
         const near = list => list.findIndex(q => Math.abs(q.y - py) < 9);
@@ -399,7 +403,7 @@
           else { this.pair(s, s.pick, s.cur, t); s.side = 0; s.cur = Math.max(0, s.left.findIndex(q => !q.done)); }
         } else if (k === "Escape" || k === "Backspace") { s.side = 0; s.pick = -1; }
       },
-      update(s) { status(`Joined <b>${s.left.filter(q => q.done).length} / ${s.left.length}</b> cores of the ${s.o.what} cable${s.pick >= 0 ? ` · holding the <b>${s.left[s.pick].c[1]}</b> core` : ""}`); },
+      update(s) { status(t("Joined <b>{n} / {of}</b> cores of the {what} cable", {n: s.left.filter(q => q.done).length, of: s.left.length, what: s.o.what}) + (s.pick >= 0 ? " · " + t("holding the <b>{colour}</b> core", {colour: COLOUR[s.left[s.pick].c[1]]}) : "")); },
       draw(s, t) {
         x.drawImage(tex("trench"), 0, 0);
         pipeH(0, 22, 48, 16, "#9aa5af"); box(18, 46, 5, 20, "#b4bdc7");
@@ -432,7 +436,7 @@
         s.hold = ok ? s.hold + dt : Math.max(0, s.hold - dt * 2);
         s.cur = [ref, plc, ok];
         if (s.hold >= 2) return win();
-        status(`${s.o.what}: reference <b>${fx(ref, s.o.d)}${s.o.unit}</b> · PLC reads <b class="${ok ? "ok" : "bad"}">${fx(plc, s.o.d)}${s.o.unit}</b>${ok ? " · hold it…" : ""}`);
+        status(t("{what}: reference <b>{ref}</b> · PLC reads {plc}", {what: s.o.what, ref: I18N.dec(ref, s.o.d) + s.o.unit, plc: `<b class="${ok ? "ok" : "bad"}">${I18N.dec(plc, s.o.d)}${s.o.unit}</b>`}) + (ok ? " · " + t("hold it…") : ""));
       },
       nudge(s, v) { s.trim += v * this.range(s) / 40; },
       down(s, px, py) { s.dragY = py; },
@@ -480,13 +484,14 @@
         else if (s.glug > 0) { s.glug -= dt; s.rate *= 0.92; } else s.rate = 0;
         s.lv += s.rate * dt;
         if (s.lv > s.hi) {
-          if (s.dumped) return lose("Too strong again. Mix it fresh and try once more.");
-          s.dumped = true; s.lv = 0.3; s.rate = 0; s.pour = false; s.glug = 0; mistake("Too strong! You topped it up with water: try again, gently.");
+          if (s.dumped) return lose(t("Too strong again. Mix it fresh and try once more."));
+          s.dumped = true; s.lv = 0.3; s.rate = 0; s.pour = false; s.glug = 0; mistake(t("Too strong! You topped it up with water: try again, gently."));
         }
         const inBand = s.lv >= s.lo && !s.pour && s.glug <= 0;
         s.settle = inBand ? s.settle + dt : 0;
         if (s.settle > 1.2) return win();
-        status(`${s.o.acid ? "Acid" : "Stock A"} strength <b class="${s.lv >= s.lo ? "ok" : ""}">${Math.round(s.lv * 100)} %</b> · aim for ${Math.round(s.lo * 100)}–${Math.round(s.hi * 100)} %`);
+        const v = {v: `<b class="${s.lv >= s.lo ? "ok" : ""}">${t("{n} %", {n: Math.round(s.lv * 100)})}</b>`, lo: Math.round(s.lo * 100), hi: Math.round(s.hi * 100)};
+        status(s.o.acid ? t("Acid strength {v} · aim for {lo}–{hi} %", v) : t("Stock A strength {v} · aim for {lo}–{hi} %", v));
       },
       draw(s, t) {
         x.drawImage(tex("workshop"), 0, 0);
@@ -527,7 +532,7 @@
     free: {
       init(o) { return {o, p: 0, last: null, ang: 0, flash: -9, side: 0}; },
       push(s, side, t) {
-        if (side === s.last) { s.p = Math.max(0, s.p - 0.04); s.flash = t; mistake("Same way twice: it jammed. Back and forth!"); return; }
+        if (side === s.last) { s.p = Math.max(0, s.p - 0.04); s.flash = t; mistake(I18N.t("Same way twice: it jammed. Back and forth!")); return; }
         s.last = side; s.side = side; S2.tick();
         s.p += (s.p > 0.45 && s.p < 0.62 ? 0.028 : 0.05); s.ang += side ? 0.5 : -0.3;
         if (s.p >= 1) win();
@@ -536,8 +541,7 @@
       key(s, k, t) { if (k === "ArrowLeft" || k === "a") this.push(s, 0, t); if (k === "ArrowRight" || k === "d") this.push(s, 1, t); },
       update(s, dt) {
         s.p = Math.max(0, s.p - dt * 0.035);
-        const word = {vent: "Vent opening", valve: "Valve seated", float: "Float valve freed"}[s.o.part];
-        status(`${word}: <b>${Math.round(s.p * 100)} %</b>${s.p > 0.45 && s.p < 0.62 ? " · stiff bit, keep going!" : ""}`);
+        status(FREE_WORD[s.o.part](Math.round(s.p * 100)) + (s.p > 0.45 && s.p < 0.62 ? " · " + t("stiff bit, keep going!") : ""));
       },
       draw(s, t) {
         const part = s.o.part;
@@ -595,7 +599,7 @@
 
   // ------------------------------------------------------------------ the frame round every game
   let run = null, raf = 0;
-  function status(html) { if (run && run.live) $("mgMsg").innerHTML = html + (run.slips ? ` · <span class="bad">slips ${run.slips}</span>` : ""); }
+  function status(html) { if (run && run.live) $("mgMsg").innerHTML = html + (run.slips ? ` · <span class="bad">${t("slips {n}", {n: run.slips})}</span>` : ""); }
   function mistake(msg) { if (!run) return; run.slips++; S2.bad(); run.note = msg; run.noteT = performance.now(); }
   function btns(list, fn) {
     $("mgBtns").innerHTML = list.map(([label, v], i) => `<button class="btn sm ${i === 0 ? "go" : ""}" data-v="${v}">${esc(label)}</button>`).join("");
@@ -608,34 +612,34 @@
     const secs = (performance.now() - run.t0) / 1000, clean = !run.slips && secs <= INFO[run.kind][3];
     S2.win();
     if (run.solo) {                                  // a game of your own (fishing at the empang): the caller says what it wins
-      $("mgMsg").innerHTML = `<span class="ok">Done in ${secs.toFixed(1)} s!</span> ${esc(run.solo.won || "")}`;
+      $("mgMsg").innerHTML = `<span class="ok">${t("Done in {s} s!", {s: I18N.dec(secs, 1)})}</span> ${esc(run.solo.won || "")}`;
       run.solo.done();
-      btns([["Done", "done"]], close);
+      btns([[t("Done"), "done"]], close);
       return;
     }
     if (run.help) {                                  // a job for a neighbour: it counts as the day's time together
-      $("mgMsg").innerHTML = `<span class="ok">Done in ${secs.toFixed(1)} s!</span> ${esc(npcName(run.help))} is delighted.`;
+      $("mgMsg").innerHTML = `<span class="ok">${t("Done in {s} s!", {s: I18N.dec(secs, 1)})}</span> ${t("{name} is delighted.", {name: esc(npcName(run.help))})}`;
       send({cmd: "neighbour", action: "activity", who: run.help});
-      btns([["Done", "done"]], close);
+      btns([[t("Done"), "done"]], close);
       return;
     }
-    $("mgMsg").innerHTML = `<span class="ok">Fixed in ${secs.toFixed(1)} s!</span> ${clean ? `Clean work${run.practice ? "" : `: +${META.clean_fix_xp} xp`}.`
-                                                                                         : `${run.slips ? `${run.slips} slip${run.slips > 1 ? "s" : ""}` : "A bit slow"}: no bonus this time.`}`;
+    $("mgMsg").innerHTML = `<span class="ok">${t("Fixed in {s} s!", {s: I18N.dec(secs, 1)})}</span> ${clean ? (run.practice ? t("Clean work.") : t("Clean work: +{xp} xp.", {xp: I18N.num(META.clean_fix_xp)}))
+                                                                                         : run.slips ? tn("{n} slip: no bonus this time.", "{n} slips: no bonus this time.", run.slips) : t("A bit slow: no bonus this time.")}`;
     if (!run.practice) send({cmd: "repair", house: run.h, fault: run.fault, clean});
-    btns([["Done", "done"]], close);
+    btns([[t("Done"), "done"]], close);
   }
   function lose(msg) {
     if (!run || !run.live) return;
     run.live = false; S2.bad();
-    $("mgMsg").innerHTML = `<span class="bad">${esc(msg)}</span> ${run.help || run.solo ? "Have another go." : "Nothing was used up."}`;
+    $("mgMsg").innerHTML = `<span class="bad">${esc(msg)}</span> ${run.help || run.solo ? t("Have another go.") : t("Nothing was used up.")}`;
     const {fault, h, practice, help, solo} = run;
-    btns([["Try again", "again"], ["Leave it", "leave"]], v => v === "again" ? start(fault, h, practice, help, solo) : close());
+    btns([[t("Try again"), "again"], [t("Leave it"), "leave"]], v => v === "again" ? start(fault, h, practice, help, solo) : close());
   }
   function close() { run = null; mgBox.hidden = true; cancelAnimationFrame(raf); }
   function start(fault, h, practice, help, solo) {
     const [kind, o] = solo || help ? [fault, {who: help}] : KIND[fault], G = GAMES[kind];
     run = {fault, h, practice, help, solo, kind, G, s: G.init(o, h), t0: performance.now(), last: performance.now(), slips: 0, live: true, note: "", noteT: 0};
-    $("mgTitle").textContent = INFO[kind][0] + (practice ? " · practice" : "") + (help ? ` · with ${npcName(help)}` : "");
+    $("mgTitle").textContent = INFO[kind][0] + (practice ? " · " + t("practice") : "") + (help ? " · " + t("with {name}", {name: npcName(help)}) : "");
     $("mgHow").textContent = INFO[kind][1];
     $("mgBtns").innerHTML = ""; $("mgBtns").onclick = null;
     if (G.buttons) G.buttons(run.s);
@@ -658,9 +662,9 @@
     if (run.live) {
       run.G.update(run.s, dt, t);
       if (run.live && run.note && t - run.noteT < 1800) $("mgMsg").innerHTML += ` · <span class="bad">${esc(run.note)}</span>`;
-      if (run.live && left <= 0) lose("Out of time.");
+      if (run.live && left <= 0) lose(I18N.t("Out of time."));
       $("mgTime").style.width = `${Math.max(0, left / INFO[run.kind][2]) * 100}%`;
-      $("mgClock").textContent = `${Math.max(0, Math.ceil(left))} s`;
+      $("mgClock").textContent = I18N.t("{n} s", {n: Math.max(0, Math.ceil(left))});
     }
     run.G.draw(run.s, t);
     x.drawImage(tex("vignette"), 0, 0);

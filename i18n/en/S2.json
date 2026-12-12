@@ -1,0 +1,2241 @@
+{
+ "_meta": {
+  "chunk": "S2",
+  "lang": "en",
+  "source_rev": "1c03b37"
+ },
+ "entries": [
+  {
+   "en": "The last seed sack",
+   "ref": "story.CHAINS.sari.0.title",
+   "who": "sari",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The paddy ditch",
+   "ref": "story.CHAINS.sari.1.title",
+   "who": "sari",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Red rice again",
+   "ref": "story.CHAINS.sari.2.title",
+   "who": "sari",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Planting day for two",
+   "ref": "story.CHAINS.sari.3.title",
+   "who": "sari",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Mice got into my shed. My late husband's red rice, the old kind, is down to one sack. A mouse-proof tin costs 150 coins. I'm not asking. I'm mentioning.",
+   "ref": "story.CHAINS.sari.0.ask",
+   "who": "sari",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The ditch to my seed bed silted up in the storms. With drip line from your greenhouse I could water a seed bed properly. Two packs of drippers?",
+   "ref": "story.CHAINS.sari.1.ask",
+   "who": "sari",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Grow rice under your glass so I know you understand it. Then I'll tell you something I haven't told anyone. Not even the ducks.",
+   "ref": "story.CHAINS.sari.2.ask",
+   "who": "sari",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Yos comes on Saturday's bus. I told him I need a mechanic. I lied: I need a planter. Bring the red rice you grew and four eggs, and help me ambush my own son.",
+   "ref": "story.CHAINS.sari.3.ask",
+   "who": "sari",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "He brought it north in a cigarette tin in 1988, from his mother's village in Tanjung Faya. One tin. Look at it now.",
+   "ref": "story.CHAINS.sari.0.scene.0.2",
+   "who": "sari",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Red rice, the colour of the sky over the paddy at six o'clock. He planted it every year. Then he didn't.",
+   "ref": "story.CHAINS.sari.0.scene.1.2",
+   "who": "sari",
+   "mood": "sad",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Grandpa kept a notebook like that. Every seed, every season, every price since 1998.",
+   "ref": "story.CHAINS.sari.0.scene.2.2",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Now it sits in a tin no mouse can chew. Thank you, truly. Sensible money.",
+   "ref": "story.CHAINS.sari.0.scene.3.2",
+   "who": "sari",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Your grandfather fixed our pump with his own bicycle chain once. Of course you're his.",
+   "ref": "story.CHAINS.sari.0.scene.4.2",
+   "who": "sari",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Dig there. No, there. Eh, eh, eh. Follow the bend, don't fight it.",
+   "ref": "story.CHAINS.sari.1.scene.0.2",
+   "who": "sari",
+   "mood": "determined",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "He dug it the way they dig in Tanjung Faya: crooked, so the water slows down and stays to talk.",
+   "ref": "story.CHAINS.sari.1.scene.1.2",
+   "who": "sari",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Your husband was a hydraulic engineer and nobody told him.",
+   "ref": "story.CHAINS.sari.1.scene.2.2",
+   "who": "me",
+   "mood": "wipe_sweat",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The north laughed at him for ten years. Then the north flooded and he didn't. Then they stopped laughing.",
+   "ref": "story.CHAINS.sari.1.scene.3.2",
+   "who": "sari",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The seed bed drinks again. Next season, red rice. Sensible.",
+   "ref": "story.CHAINS.sari.1.scene.4.2",
+   "who": "sari",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Rice under glass. My mother would have called it witchcraft. I call it sensible. Same thing.",
+   "ref": "story.CHAINS.sari.2.scene.0.2",
+   "who": "sari",
+   "mood": "proud",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "There's a letter in the rice tin. Santoso Coastal, a Pak Wiryo. A good price for two hectares and a dead man's ditch.",
+   "ref": "story.CHAINS.sari.2.scene.1.2",
+   "who": "sari",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Yos won't farm. Wati's in Pekanbaru. I was going to sign after this harvest. I was tired of being the last one.",
+   "ref": "story.CHAINS.sari.2.scene.2.2",
+   "who": "sari",
+   "mood": "crying",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Then don't sign this harvest. Give me half the seed, and the paddy has two farmers.",
+   "ref": "story.CHAINS.sari.2.scene.3.2",
+   "who": "me",
+   "mood": "determined",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "You fly back to Jakarta. A farmer in Jakarta is a farmer with a very long ditch.",
+   "ref": "story.CHAINS.sari.2.scene.4.2",
+   "who": "sari",
+   "mood": "sad",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Then I'll dig a long ditch. Yuni can wire it. Half the seed, Bu.",
+   "ref": "story.CHAINS.sari.2.scene.5.2",
+   "who": "me",
+   "mood": "determined",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Half the sack is yours. His rice goes on after both of us. The letter stays in the tin. Unanswered.",
+   "ref": "story.CHAINS.sari.2.scene.6.2",
+   "who": "sari",
+   "mood": "proud",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Yos, shoes off. There's no engine in a paddy. Only you, and your mother, and her friend from Jakarta.",
+   "ref": "story.CHAINS.sari.3.scene.0.2",
+   "who": "sari",
+   "mood": "determined",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "He's planting faster than both of us. And crooked.",
+   "ref": "story.CHAINS.sari.3.scene.1.2",
+   "who": "me",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "His father planted exactly like that. Crooked on purpose. He just didn't know it was on purpose.",
+   "ref": "story.CHAINS.sari.3.scene.2.2",
+   "who": "sari",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "My mother's planting song. I haven't sung it in this paddy since the funeral.",
+   "ref": "story.CHAINS.sari.3.scene.3.2",
+   "who": "sari",
+   "mood": "sad",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Yos knows the words. Of course he does. He was on my back when I sang it.",
+   "ref": "story.CHAINS.sari.3.scene.4.2",
+   "who": "sari",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "He's staying through harvest, with Rani and Natan. Not forever. Through harvest is enough.",
+   "ref": "story.CHAINS.sari.3.scene.5.2",
+   "who": "sari",
+   "mood": "proud",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "And the letter in the tin? Natan drew a duck on the back of it. It's a better letter now.",
+   "ref": "story.CHAINS.sari.3.scene.6.2",
+   "who": "sari",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Take the hoe. It hung on the nail beside his hat. One of them should go back to work.",
+   "ref": "story.CHAINS.sari.3.scene.7.2",
+   "who": "sari",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Silent hives",
+   "ref": "story.CHAINS.darto.0.title",
+   "who": "darto",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Flowers for every season",
+   "ref": "story.CHAINS.darto.1.title",
+   "who": "darto",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Madu Nur",
+   "ref": "story.CHAINS.darto.3.title",
+   "who": "darto",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Half my hives have gone quiet. Twelve years on a palm plantation in Sabah, I came home for the bees, and now they're dying. Bring a neem spray, lah?",
+   "ref": "story.CHAINS.darto.0.ask",
+   "who": "darto",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Bees starve between seasons. Grow tomatoes and melons: their flowers carry my bees through the dry months.",
+   "ref": "story.CHAINS.darto.1.ask",
+   "who": "darto",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The hives hum again. Come for the first honey, and bring three mangoes: the bees love the blossom and I love the fruit.",
+   "ref": "story.CHAINS.darto.2.ask",
+   "who": "darto",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Nur finishes her practicum this week. I want to give her a jar with her name on it, and tell her something. Bring milk for Salma's kue and mangoes, and stand next to me so I don't run away, lah.",
+   "ref": "story.CHAINS.darto.3.ask",
+   "who": "darto",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Listen. A good hive hums like a fridge. This one whispers.",
+   "ref": "story.CHAINS.darto.0.scene.0.2",
+   "who": "darto",
+   "mood": "sad",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Mites. Look at the brood cells. Neem first, then we watch.",
+   "ref": "story.CHAINS.darto.0.scene.1.2",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Bismillah. Steady, steady. Don't breathe on them. They hate garlic and Jakarta.",
+   "ref": "story.CHAINS.darto.0.scene.2.2",
+   "who": "darto",
+   "mood": "nervous",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hear that? Louder already. Like a family that's stopped sulking.",
+   "ref": "story.CHAINS.darto.0.scene.3.2",
+   "who": "darto",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "On the plantation there were no bees at all, just spray. I swore I'd never let mine go quiet.",
+   "ref": "story.CHAINS.darto.0.scene.4.2",
+   "who": "darto",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "They've found your greenhouse. Every vent, a little traffic jam of bees.",
+   "ref": "story.CHAINS.darto.1.scene.0.2",
+   "who": "darto",
+   "mood": "starstruck",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Your bees have better attendance than I do.",
+   "ref": "story.CHAINS.darto.1.scene.1.2",
+   "who": "me",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Even Bu Sari's ducks stopped chasing them. Professional courtesy.",
+   "ref": "story.CHAINS.darto.1.scene.2.2",
+   "who": "darto",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Your grandfather planted the big mango by his step the year he came home from Medan. My bees still visit it first.",
+   "ref": "story.CHAINS.darto.1.scene.3.2",
+   "who": "darto",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Your tomatoes set fruit, my bees eat. Better contract than any I signed in Sabah.",
+   "ref": "story.CHAINS.darto.1.scene.4.2",
+   "who": "darto",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "First honey from hives that nearly died. Bismillah. Taste. That's your flowers in there.",
+   "ref": "story.CHAINS.darto.2.scene.0.2",
+   "who": "darto",
+   "mood": "proud",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "It tastes like the whole coast.",
+   "ref": "story.CHAINS.darto.2.scene.1.2",
+   "who": "me",
+   "mood": "starstruck",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "I hoped Nur would come up for this. She had a shift. She always has a shift.",
+   "ref": "story.CHAINS.darto.2.scene.2.2",
+   "who": "darto",
+   "mood": "sad",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Your grandfather got the first jar every year. He'd hold it to the light like a doctor with an X-ray.",
+   "ref": "story.CHAINS.darto.2.scene.3.2",
+   "who": "darto",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "So you get the first jar now. Steady, steady. Don't drop it. That's a year of bees.",
+   "ref": "story.CHAINS.darto.2.scene.4.2",
+   "who": "darto",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Bismillah. Nur, sit. Your Pak has a confession. dr. Rina, you stay too. You're a witness.",
+   "ref": "story.CHAINS.darto.3.scene.0.2",
+   "who": "darto",
+   "mood": "nervous",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "I didn't come home for the bees. My permit ran out. They sent me home through Nunukan with a plastic bag.",
+   "ref": "story.CHAINS.darto.3.scene.1.2",
+   "who": "darto",
+   "mood": "sad",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The bees were the only thing I could think of that would stay if I looked after it.",
+   "ref": "story.CHAINS.darto.3.scene.2.2",
+   "who": "darto",
+   "mood": "crying",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "She's reading the label on the jar. 'Madu Nur, Molaö.' She reads it twice.",
+   "ref": "story.CHAINS.darto.3.scene.3.2",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "She said 'Bapak'. Not 'Pak'. You heard it. You're a witness. dr. Rina is a witness. Two witnesses.",
+   "ref": "story.CHAINS.darto.3.scene.4.2",
+   "who": "darto",
+   "mood": "starstruck",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Take the smoker. I made it in Sabah out of a milk-powder tin. I'm finished carrying Sabah around.",
+   "ref": "story.CHAINS.darto.3.scene.5.2",
+   "who": "darto",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Steady, steady. Everything's steady now. Alhamdulillah.",
+   "ref": "story.CHAINS.darto.3.scene.6.2",
+   "who": "darto",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The old pump",
+   "ref": "story.CHAINS.yuni.0.title",
+   "who": "yuni",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The offer from Batam",
+   "ref": "story.CHAINS.yuni.2.title",
+   "who": "yuni",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Gea Listrik",
+   "ref": "story.CHAINS.yuni.3.title",
+   "who": "yuni",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Your grandpa's borehole pump trips again. I wired it at nineteen, my very first job. Bring a coil of cable and I'll show you what I did wrong back then.",
+   "ref": "story.CHAINS.yuni.0.ask",
+   "who": "yuni",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "He bought two PLCs, you know. The spare is in your farmhouse somewhere. Build a second greenhouse and we'll put it to work.",
+   "ref": "story.CHAINS.yuni.1.ask",
+   "who": "yuni",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ferry sent me a job. Batam, a shipyard, four times the money. I can't even think about it unless someone watches Mama's foot. Get to know dr. Rina, and help me buy Mama a glucose meter?",
+   "ref": "story.CHAINS.yuni.2.ask",
+   "who": "yuni",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "I'm opening a proper bengkel. Real sign, real licence, real prices. Be my first paying customer? Bring two cables and wool for the ribbon-cutter's shawl.",
+   "ref": "story.CHAINS.yuni.3.ask",
+   "who": "yuni",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Look at that joint. Nineteen-year-old me thought tape was a connector.",
+   "ref": "story.CHAINS.yuni.0.scene.0.2",
+   "who": "yuni",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Okay, so: SMK in Gawalo, then this pump, then three years of polytechnic in Medan. Then Mama's foot got bad and I came home.",
+   "ref": "story.CHAINS.yuni.0.scene.1.2",
+   "who": "yuni",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "He wrote 'Yuni: good hands, better head' in the margin of his notebook.",
+   "ref": "story.CHAINS.yuni.0.scene.2.2",
+   "who": "me",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "He did? Oh. Give me a minute. The pump can wait. It's waited eleven years.",
+   "ref": "story.CHAINS.yuni.0.scene.3.2",
+   "who": "yuni",
+   "mood": "crying",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "There. New cable, proper lugs, no tape. Nineteen-year-old me is embarrassed. Thirty-year-old me is fine.",
+   "ref": "story.CHAINS.yuni.0.scene.4.2",
+   "who": "yuni",
+   "mood": "proud",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Under the bed, in a rice sack, wrapped in a sarung. Very Pak Alidar.",
+   "ref": "story.CHAINS.yuni.1.scene.0.2",
+   "who": "yuni",
+   "mood": "starstruck",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "He made me label every terminal in letters this big. He said it was for you. I thought he was joking.",
+   "ref": "story.CHAINS.yuni.1.scene.1.2",
+   "who": "yuni",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "For me? I was in Jakarta. I didn't even answer his calls.",
+   "ref": "story.CHAINS.yuni.1.scene.2.2",
+   "who": "me",
+   "mood": "shocked",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Same program as GH-1, copied across. Two greenhouses, one brain each. Copy?",
+   "ref": "story.CHAINS.yuni.1.scene.3.2",
+   "who": "yuni",
+   "mood": "proud",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "He planned for a second greenhouse in 2019. And for a grandchild who reads big letters.",
+   "ref": "story.CHAINS.yuni.1.scene.4.2",
+   "who": "me",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "dr. Rina will come twice a week. The meter beeps if Mama cheats with kue. Mama says it's a spy.",
+   "ref": "story.CHAINS.yuni.2.scene.0.2",
+   "who": "yuni",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "So I could go now. Big switchboards. Clean cabinets. Nobody's grandfather's pencil.",
+   "ref": "story.CHAINS.yuni.2.scene.1.2",
+   "who": "yuni",
+   "mood": "sad",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "...Are you going?",
+   "ref": "story.CHAINS.yuni.2.scene.2.2",
+   "who": "me",
+   "mood": "nervous",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Okay, so: I told Ferry Batam's panels are too clean. Nothing to fix. Also my mother is here, and my mangoes.",
+   "ref": "story.CHAINS.yuni.2.scene.3.2",
+   "who": "yuni",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "When you go back to Jakarta, I'll keep your machines. Every wire. That's a promise.",
+   "ref": "story.CHAINS.yuni.2.scene.4.2",
+   "who": "yuni",
+   "mood": "proud",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "I'll pay you. In money. Not mangoes.",
+   "ref": "story.CHAINS.yuni.2.scene.5.2",
+   "who": "me",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Both. I've got used to the mangoes.",
+   "ref": "story.CHAINS.yuni.2.scene.6.2",
+   "who": "yuni",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "'Gea Listrik. Licensed.' Mama cut the ribbon with my wire strippers. In her new shawl.",
+   "ref": "story.CHAINS.yuni.3.scene.0.2",
+   "who": "yuni",
+   "mood": "proud",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Five hundred. Full price. First customer.",
+   "ref": "story.CHAINS.yuni.3.scene.1.2",
+   "who": "me",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "I'll frame it. No, I'll spend it. Okay, so: I'll frame the receipt.",
+   "ref": "story.CHAINS.yuni.3.scene.2.2",
+   "who": "yuni",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "This is yours. Your grandpa's invoice, 2019. One sack of mangoes, and one for Mama.",
+   "ref": "story.CHAINS.yuni.3.scene.3.2",
+   "who": "yuni",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "He wrote 'PAID IN FULL'. It wasn't. It was worth so much more. Give me a minute.",
+   "ref": "story.CHAINS.yuni.3.scene.4.2",
+   "who": "yuni",
+   "mood": "crying",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Status: sign up, lights on, Mama walking to church on her own feet. All green.",
+   "ref": "story.CHAINS.yuni.3.scene.5.2",
+   "who": "yuni",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Grandpa's story",
+   "ref": "story.CHAINS.faogoli.0.title",
+   "who": "faogoli",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The Ulayang feast",
+   "ref": "story.CHAINS.faogoli.1.title",
+   "who": "faogoli",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Nando's stone",
+   "ref": "story.CHAINS.faogoli.3.title",
+   "who": "faogoli",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Sit. Listen first. You should know who your grandfather was in this village before you decide what to sell.",
+   "ref": "story.CHAINS.faogoli.0.ask",
+   "who": "faogoli",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "At Hari Ulayang the young ones carry their stones, and the village feasts. Bring two mangoes from the big tree for the cooks, as your grandfather would have.",
+   "ref": "story.CHAINS.faogoli.1.ask",
+   "who": "faogoli",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "When Molaö has tied its year's knot, I'll tie one for your farm. Reach level 6 and come to me after the Ladunö.",
+   "ref": "story.CHAINS.faogoli.2.ask",
+   "who": "faogoli",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Nando missed his stone at seventeen, weighing octopus with his father. He wants to carry it late, on the next feast day. Bring fish and eggs for the one pot, and stand where he can see you.",
+   "ref": "story.CHAINS.faogoli.3.ask",
+   "who": "faogoli",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Alidar carried his stone up the Löwatö in 1971, home from Medan. The biggest anyone had tried. It wouldn't go on.",
+   "ref": "story.CHAINS.faogoli.0.scene.0.2",
+   "who": "faogoli",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "So he built a lever from a coconut trunk and two ropes, and a great deal of shouting. I held one rope. I still have the burn.",
+   "ref": "story.CHAINS.faogoli.0.scene.1.2",
+   "who": "faogoli",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "His promise, out loud, to the whole square: that nobody in Molaö would carry water uphill if he could help it.",
+   "ref": "story.CHAINS.faogoli.0.scene.2.2",
+   "who": "faogoli",
+   "mood": "proud",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The spring line. The pump. The PLC. He was still keeping it.",
+   "ref": "story.CHAINS.faogoli.0.scene.3.2",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Aminah was visiting from Gawalo. She said he showed off. She married him anyway.",
+   "ref": "story.CHAINS.faogoli.0.scene.4.2",
+   "who": "faogoli",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Here. A photograph: him at the Löwatö, stone on his shoulder. Keep it in the farmhouse, where he can see the kettle.",
+   "ref": "story.CHAINS.faogoli.0.scene.5.2",
+   "who": "faogoli",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The kites, the stones, the feast. And the Mendrofa farm brought mangoes from his tree. Like old times.",
+   "ref": "story.CHAINS.faogoli.1.scene.0.2",
+   "who": "faogoli",
+   "mood": "proud",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "One pot for everyone: fish, rice, löma. Pak Imam's table and the church ladies' table, side by side. Nobody minds.",
+   "ref": "story.CHAINS.faogoli.1.scene.1.2",
+   "who": "faogoli",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Should I carry a stone?",
+   "ref": "story.CHAINS.faogoli.1.scene.2.2",
+   "who": "me",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Your grandfather would say yes. Your grandmother would say: after lunch.",
+   "ref": "story.CHAINS.faogoli.1.scene.3.2",
+   "who": "faogoli",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Then the Olayo. I made a verse about your crooked rows. The ring answered louder than for the pumpkin.",
+   "ref": "story.CHAINS.faogoli.1.scene.4.2",
+   "who": "faogoli",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pendeta Lase and Pak Imam each prayed at home this morning. Here, I only tie the knot. The Mendrofa farm has its own now.",
+   "ref": "story.CHAINS.faogoli.2.scene.0.2",
+   "who": "faogoli",
+   "mood": "proud",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "You belong to Molaö now, wherever you live.",
+   "ref": "story.CHAINS.faogoli.2.scene.1.2",
+   "who": "faogoli",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Seventh from the end. A small knot. His thumb finds it straight away.",
+   "ref": "story.CHAINS.faogoli.2.scene.2.2",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "We don't untie a knot. If you're ever wrong, you come back and tie a better one after it. I know. I did, this year.",
+   "ref": "story.CHAINS.faogoli.2.scene.3.2",
+   "who": "faogoli",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Take this: your grandfather's red Löwatö jacket from 1971, and a durian seed from the tree he planted for your grandmother.",
+   "ref": "story.CHAINS.faogoli.2.scene.4.2",
+   "who": "faogoli",
+   "mood": "proud",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Look at him. Nineteen, and the stone is the size of a goat. His grandmother says I chose it. I did.",
+   "ref": "story.CHAINS.faogoli.3.scene.0.2",
+   "who": "faogoli",
+   "mood": "nervous",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Sungai Maö to the square. Then the promise, out loud. Short. Molaö is listening, and so is Ita Zebua.",
+   "ref": "story.CHAINS.faogoli.3.scene.1.2",
+   "who": "faogoli",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "'I'll keep the stories. Slowly. With the pauses in.' He said it without his phone.",
+   "ref": "story.CHAINS.faogoli.3.scene.2.2",
+   "who": "me",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "And who will remind you? ...That was my question. My voice went. Say it for me, cucu. Ask him.",
+   "ref": "story.CHAINS.faogoli.3.scene.3.2",
+   "who": "faogoli",
+   "mood": "crying",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "And who will remind you, Nando? ...Ita says she will. So do I. From Jakarta, every Hari Ulayang, by phone.",
+   "ref": "story.CHAINS.faogoli.3.scene.4.2",
+   "who": "me",
+   "mood": "determined",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A phone. Fine. A phone can carry a reminder. Just not a story.",
+   "ref": "story.CHAINS.faogoli.3.scene.5.2",
+   "who": "faogoli",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Take the kentongan beater. Whoever holds it may call Molaö. If it must be called when I'm gone, you call it. Phone Nando. He'll strike it.",
+   "ref": "story.CHAINS.faogoli.3.scene.6.2",
+   "who": "faogoli",
+   "mood": "proud",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A letter to Batam",
+   "ref": "story.CHAINS.yasokhi.0.title",
+   "who": "yasokhi",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The school play",
+   "ref": "story.CHAINS.yasokhi.1.title",
+   "who": "yasokhi",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ferry comes home",
+   "ref": "story.CHAINS.yasokhi.2.title",
+   "who": "yasokhi",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Fifty years",
+   "ref": "story.CHAINS.yasokhi.3.title",
+   "who": "yasokhi",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Our son Ferry works in the shipyards in Batam. He doesn't write. Would you post a letter for us? Ina wrote it. I added one line. The stamps are 50 coins.",
+   "ref": "story.CHAINS.yasokhi.0.ask",
+   "who": "yasokhi",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Rozi and Lina are in the school play, 'The farmer and the clever machine'. They need costumes. Two bags of wool, for the sheep?",
+   "ref": "story.CHAINS.yasokhi.1.ask",
+   "who": "yasokhi",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ferry wrote back! He's coming for the holiday. Bring three fish for the homecoming meal? Ina is already cooking for twenty. There will be six.",
+   "ref": "story.CHAINS.yasokhi.2.ask",
+   "who": "yasokhi",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Fifty years married on Sunday. Ferry's still here, Yasokhi's coming, Kiel's ferry is in. One table, for once. And Ama has a tin he won't open. Help me cook, and help him.",
+   "ref": "story.CHAINS.yasokhi.3.ask",
+   "who": "yasokhi",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Three years. Yasokhi comes every Saturday on the bus. Ferry, never.",
+   "ref": "story.CHAINS.yasokhi.0.scene.0.2",
+   "who": "ina_yasokhi",
+   "mood": "sad",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Write that the roof leaks. He always fixed the roof. ...Don't write that I said so.",
+   "ref": "story.CHAINS.yasokhi.0.scene.1.2",
+   "who": "yasokhi",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "That was your one line, Pak. 'The roof leaks.' Fifty years married and that's his love letter.",
+   "ref": "story.CHAINS.yasokhi.0.scene.2.2",
+   "who": "ina_yasokhi",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Posted. Pak Ndruru says it'll be in Batam in a week.",
+   "ref": "story.CHAINS.yasokhi.0.scene.3.2",
+   "who": "me",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "In my day a letter to Batam took a month and came back with a fish in it. Hadia duria? Nothing. Good.",
+   "ref": "story.CHAINS.yasokhi.0.scene.4.2",
+   "who": "yasokhi",
+   "mood": "proud",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "I'm the sheep! Rozi is the machine. He keeps beeping at people.",
+   "ref": "story.CHAINS.yasokhi.1.scene.0.2",
+   "who": "lina",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Beep. Watering. Beep. This week I'm going to be a machine.",
+   "ref": "story.CHAINS.yasokhi.1.scene.1.2",
+   "who": "rozi",
+   "mood": "proud",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "And who do you think the farmer is? They dressed up as you. Muddy trousers, phone in the pocket.",
+   "ref": "story.CHAINS.yasokhi.1.scene.2.2",
+   "who": "ina_yasokhi",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "I don't look at my phone that much. ...Fine. I do.",
+   "ref": "story.CHAINS.yasokhi.1.scene.3.2",
+   "who": "me",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "In my day school plays had a real buffalo. It ate the scenery. This was better. Don't tell my day.",
+   "ref": "story.CHAINS.yasokhi.1.scene.4.2",
+   "who": "yasokhi",
+   "mood": "proud",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "He came on the morning bus. He fixed the roof before he took his shoes off.",
+   "ref": "story.CHAINS.yasokhi.2.scene.0.2",
+   "who": "ina_yasokhi",
+   "mood": "crying",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "He hasn't said a word to me. He fixed my roof. That is a word, I suppose.",
+   "ref": "story.CHAINS.yasokhi.2.scene.1.2",
+   "who": "yasokhi",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "He told me he read about the PLC farm in a newspaper in Batam. Molaö, in a Batam newspaper. He kept the page.",
+   "ref": "story.CHAINS.yasokhi.2.scene.2.2",
+   "who": "ina_yasokhi",
+   "mood": "proud",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ama Yasokhi keeps looking at the new roof. Then at Ferry. Then at the roof.",
+   "ref": "story.CHAINS.yasokhi.2.scene.3.2",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Here, a photo of all of us. You're in it. You're family now. Sit, sit. Manga ita!",
+   "ref": "story.CHAINS.yasokhi.2.scene.4.2",
+   "who": "ina_yasokhi",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Manga ita! Fifty years. Not five plates: nine. Nella came too. Sit, sit, everybody sit.",
+   "ref": "story.CHAINS.yasokhi.3.scene.0.2",
+   "who": "ina_yasokhi",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ferry. Thirty-six letters. One a month. I never posted one. Here. The tin.",
+   "ref": "story.CHAINS.yasokhi.3.scene.1.2",
+   "who": "yasokhi",
+   "mood": "nervous",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "And Pak Ndruru finally told me about the money with no name. I knew, Ferry. You slant your letters like your father.",
+   "ref": "story.CHAINS.yasokhi.3.scene.2.2",
+   "who": "ina_yasokhi",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "He read the first one aloud. My own letter, to me. Fifty years married and I've never been so embarrassed.",
+   "ref": "story.CHAINS.yasokhi.3.scene.3.2",
+   "who": "yasokhi",
+   "mood": "crying",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A field is not sold. But a carpenter can build a house on it. With his son. If his son will hold the other end.",
+   "ref": "story.CHAINS.yasokhi.3.scene.4.2",
+   "who": "yasokhi",
+   "mood": "determined",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ferry took a pinch of soil and a seed out of his pocket. His Kawöla. Three years in Batam. He planted it by the new posts.",
+   "ref": "story.CHAINS.yasokhi.3.scene.5.2",
+   "who": "me",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Say 'aaa', everybody. The table's heartbeat is very fast but happy.",
+   "ref": "story.CHAINS.yasokhi.3.scene.6.2",
+   "who": "lina",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Take the string. My kite string, 1978. The kite is always new; the string holds. Like this table.",
+   "ref": "story.CHAINS.yasokhi.3.scene.7.2",
+   "who": "yasokhi",
+   "mood": "proud",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "This week I'm going to be a postman. Beep.",
+   "ref": "story.CHAINS.yasokhi.3.scene.8.2",
+   "who": "rozi",
+   "mood": "proud",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The engine that coughs",
+   "ref": "story.CHAINS.dodo.0.title",
+   "who": "dodo",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Out past the reef",
+   "ref": "story.CHAINS.dodo.1.title",
+   "who": "dodo",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The captain's first catch",
+   "ref": "story.CHAINS.dodo.2.title",
+   "who": "dodo",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Swimming lessons",
+   "ref": "story.CHAINS.dodo.3.title",
+   "who": "dodo",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "My boat's engine coughs like an old man. Little Dodo says you're good with machines. Bring a pipe kit?",
+   "ref": "story.CHAINS.dodo.0.ask",
+   "who": "dodo",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Little Dodo wants to take the boat past Karang Hitam himself. Come with us, so his mother stops worrying. When you're at level 4.",
+   "ref": "story.CHAINS.dodo.1.ask",
+   "who": "dodo",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Dodo's first catch from his own little boat. The first catch is never sold: he carries it to the oldest on our street who can't fish any more. Do you have a pond? You'll see why.",
+   "ref": "story.CHAINS.dodo.2.ask",
+   "who": "dodo",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Your pond, at dawn. Bring nobody. Bring three eggs and two mangoes for after. Dodo is going to teach me something. I need a witness who laughs quietly.",
+   "ref": "story.CHAINS.dodo.3.ask",
+   "who": "dodo",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hear that? Cough, cough, then nothing. Like Pak Imam on the third verse.",
+   "ref": "story.CHAINS.dodo.0.scene.0.2",
+   "who": "dodo",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The fuel line's split. New hose, new clamp. Try it.",
+   "ref": "story.CHAINS.dodo.0.scene.1.2",
+   "who": "me",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "It purrs! Papa, it purrs!",
+   "ref": "story.CHAINS.dodo.0.scene.2.2",
+   "who": "dodo_kid",
+   "mood": "starstruck",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Your grandfather rebuilt this engine on his kitchen floor. Your grandmother stepped over pistons for a month.",
+   "ref": "story.CHAINS.dodo.0.scene.3.2",
+   "who": "dodo",
+   "mood": "proud",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Take some fish. And don't tell Halimah it was this simple. She married a man who fixes things.",
+   "ref": "story.CHAINS.dodo.0.scene.4.2",
+   "who": "dodo",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Dodo. The vest. Wear the vest.",
+   "ref": "story.CHAINS.dodo.1.scene.0.2",
+   "who": "dodo",
+   "mood": "nervous",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Papa, you're wearing two.",
+   "ref": "story.CHAINS.dodo.1.scene.1.2",
+   "who": "dodo_kid",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Left of the black rock, then straight. Papa, stop pointing. Siap, Kapten, I know.",
+   "ref": "story.CHAINS.dodo.1.scene.2.2",
+   "who": "dodo_kid",
+   "mood": "determined",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "He didn't need me. Not once. The sea decides, and today it decided he's ready.",
+   "ref": "story.CHAINS.dodo.1.scene.3.2",
+   "who": "dodo",
+   "mood": "proud",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "I needed a bucket, once or twice.",
+   "ref": "story.CHAINS.dodo.1.scene.4.2",
+   "who": "me",
+   "mood": "nervous",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Twice is good for a farmer. Halimah needed four, the first time. Don't tell her I counted.",
+   "ref": "story.CHAINS.dodo.1.scene.5.2",
+   "who": "dodo",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Twelve fish! From my boat! I'm not even cleaning them. That's the rule, Papa said.",
+   "ref": "story.CHAINS.dodo.2.scene.0.2",
+   "who": "dodo_kid",
+   "mood": "proud",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Up from the jetty, wet, to Pak Usman. Ninety. He mends nets with his toes now. He taught my father.",
+   "ref": "story.CHAINS.dodo.2.scene.1.2",
+   "who": "dodo",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pak Usman, these are yours. My first catch. The Odulö. ...Is that how you say it?",
+   "ref": "story.CHAINS.dodo.2.scene.2.2",
+   "who": "dodo_kid",
+   "mood": "nervous",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "He gave the boy one thing back, like you're meant to: a net knot for the boat, and advice.",
+   "ref": "story.CHAINS.dodo.2.scene.3.2",
+   "who": "dodo",
+   "mood": "proud",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "He said he can't eat twelve fish. Six in the Mendrofa pond to grow, and bring him one a week. Forever.",
+   "ref": "story.CHAINS.dodo.2.scene.4.2",
+   "who": "dodo_kid",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Your pond's good water. Make it bigger, put a jetty on it, and people would pay to fish there. An empang.",
+   "ref": "story.CHAINS.dodo.2.scene.5.2",
+   "who": "dodo",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A fishing spot for the whole coast. I'll write that in the notebook.",
+   "ref": "story.CHAINS.dodo.2.scene.6.2",
+   "who": "me",
+   "mood": "starstruck",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Thirty years on the water. I can swim four strokes. Five, if a shark is watching.",
+   "ref": "story.CHAINS.dodo.3.scene.0.2",
+   "who": "dodo",
+   "mood": "nervous",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Kick from the hips, Papa. You're splashing the fish. They're Pak Usman's fish.",
+   "ref": "story.CHAINS.dodo.3.scene.1.2",
+   "who": "dodo_kid",
+   "mood": "determined",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "He let go. He let go of me. I'm... doing it?",
+   "ref": "story.CHAINS.dodo.3.scene.2.2",
+   "who": "dodo",
+   "mood": "shocked",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Siap, Kapten! Twelve strokes! New record!",
+   "ref": "story.CHAINS.dodo.3.scene.3.2",
+   "who": "dodo_kid",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Most of the old men never learned. I swore my son would swim. I forgot to swear it for me.",
+   "ref": "story.CHAINS.dodo.3.scene.4.2",
+   "who": "dodo",
+   "mood": "crying",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Don't tell Halimah. No. Tell Halimah. Tell her twelve. Alhamdulillah.",
+   "ref": "story.CHAINS.dodo.3.scene.5.2",
+   "who": "dodo",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pak Usman's knot, the one from my Odulö. I tied you one. For your jetty. Or for Papa.",
+   "ref": "story.CHAINS.dodo.3.scene.6.2",
+   "who": "dodo_kid",
+   "mood": "proud",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A sick calf",
+   "ref": "story.CHAINS.zebua.0.title",
+   "who": "zebua",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The vet exam",
+   "ref": "story.CHAINS.zebua.1.title",
+   "who": "zebua",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The scholarship",
+   "ref": "story.CHAINS.zebua.2.title",
+   "who": "zebua",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ear tag number one",
+   "ref": "story.CHAINS.zebua.3.title",
+   "who": "zebua",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "One of our calves won't stand. Mama says wait, vets cost money. I don't want to wait. Do you have a vet kit?",
+   "ref": "story.CHAINS.zebua.0.ask",
+   "who": "zebua",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The entrance exam is next month. I need to practise on all kinds of animals. Keep two kinds of animals on your farm and let me visit?",
+   "ref": "story.CHAINS.zebua.1.ask",
+   "who": "zebua",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "I passed! But the first term's fees are 1,500 coins. The village is collecting. Would you add your share?",
+   "ref": "story.CHAINS.zebua.2.ask",
+   "who": "zebua",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "I'm home for the break, and your cow is due. The calf's turned wrong. dr. Rina holds the torch, you hold the cow. Bring two vet kits.",
+   "ref": "story.CHAINS.zebua.3.ask",
+   "who": "zebua",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hold her head. Gently. Like that. Talk to her. No, not about Jakarta.",
+   "ref": "story.CHAINS.zebua.0.scene.0.2",
+   "who": "ita",
+   "mood": "nervous",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Debora says wait. Debora is usually right. Ita is usually righter.",
+   "ref": "story.CHAINS.zebua.0.scene.1.2",
+   "who": "zebua",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Seventy-two... seventy-four. Temperature's up. Shot here. Hold still, girl.",
+   "ref": "story.CHAINS.zebua.0.scene.2.2",
+   "who": "ita",
+   "mood": "determined",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "She's standing! Look at her wobble.",
+   "ref": "story.CHAINS.zebua.0.scene.3.2",
+   "who": "ita",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ita wants to be a vet. Real school, in Medan. We'll see. Hm. We'll see.",
+   "ref": "story.CHAINS.zebua.0.scene.4.2",
+   "who": "zebua",
+   "mood": "proud",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Heart rate, temperature, teeth. Your animals are very patient.",
+   "ref": "story.CHAINS.zebua.1.scene.0.2",
+   "who": "ita",
+   "mood": "determined",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Except the hens. The hens are not patient.",
+   "ref": "story.CHAINS.zebua.1.scene.1.2",
+   "who": "ita",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hm. She practised on me last night. Said I'm 'overweight but cooperative'.",
+   "ref": "story.CHAINS.zebua.1.scene.2.2",
+   "who": "zebua",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "You'll pass. You talk to them like Grandpa talked to his tomatoes.",
+   "ref": "story.CHAINS.zebua.1.scene.3.2",
+   "who": "me",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "dr. Rina says the exam is just animals who can't talk and examiners who won't. I can do both.",
+   "ref": "story.CHAINS.zebua.1.scene.4.2",
+   "who": "ita",
+   "mood": "proud",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The whole village. Even Koh Hendra, and he never gives anything away. Apparently.",
+   "ref": "story.CHAINS.zebua.2.scene.0.2",
+   "who": "ita",
+   "mood": "crying",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Debora sold Tuti. The big sow. Twenty years of piglets. She said a sow can't read, but Ita can.",
+   "ref": "story.CHAINS.zebua.2.scene.1.2",
+   "who": "zebua",
+   "mood": "sad",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Our girl, a vet. Hm. I said it out loud. Now it's true.",
+   "ref": "story.CHAINS.zebua.2.scene.2.2",
+   "who": "zebua",
+   "mood": "proud",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Every holiday I'll look after your animals. In term, Yoel runs my rota and I check him by video. He hates it.",
+   "ref": "story.CHAINS.zebua.2.scene.3.2",
+   "who": "ita",
+   "mood": "determined",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "And when I qualify, every day. That's a promise. Write it down. In pen.",
+   "ref": "story.CHAINS.zebua.2.scene.4.2",
+   "who": "ita",
+   "mood": "proud",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "In pen. Like a vet.",
+   "ref": "story.CHAINS.zebua.2.scene.5.2",
+   "who": "me",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hold her head. Talk to her. Not about Jakarta, she doesn't care about Jakarta.",
+   "ref": "story.CHAINS.zebua.3.scene.0.2",
+   "who": "ita",
+   "mood": "determined",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Back legs first. I've done this on a plastic cow. Plastic cows don't kick.",
+   "ref": "story.CHAINS.zebua.3.scene.1.2",
+   "who": "ita",
+   "mood": "nervous",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "She's breathing. dr. Rina, she's breathing!",
+   "ref": "story.CHAINS.zebua.3.scene.2.2",
+   "who": "ita",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Hm. I'm not crying. The barn is dusty.",
+   "ref": "story.CHAINS.zebua.3.scene.3.2",
+   "who": "zebua",
+   "mood": "crying",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "She read me the vet books every night since she was eight. Now she writes in them.",
+   "ref": "story.CHAINS.zebua.3.scene.4.2",
+   "who": "zebua",
+   "mood": "proud",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ear tag number one. Her name's yours. Don't argue, it's in pen.",
+   "ref": "story.CHAINS.zebua.3.scene.5.2",
+   "who": "ita",
+   "mood": "proud",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The lost shipment",
+   "ref": "story.CHAINS.hendra.0.title",
+   "who": "hendra",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The price war",
+   "ref": "story.CHAINS.hendra.1.title",
+   "who": "hendra",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Partners",
+   "ref": "story.CHAINS.hendra.2.title",
+   "who": "hendra",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Akong's abacus",
+   "ref": "story.CHAINS.hendra.3.title",
+   "who": "hendra",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A crate of seed packets went missing between Gawalo and Molaö. Pak Halawa might know. Get friendly with him and ask? Very urgent. Moderately urgent.",
+   "ref": "story.CHAINS.hendra.0.ask",
+   "who": "hendra",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A big supplier in Gawalo is undercutting me. Local produce is my answer. Three eggs and two milk for my shelf?",
+   "ref": "story.CHAINS.hendra.1.ask",
+   "who": "hendra",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Grow your farm to level 6 and I'll make you a partner in my seed business. Not a real partner. A seed partner. Very interesting.",
+   "ref": "story.CHAINS.hendra.2.ask",
+   "who": "hendra",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Imlek is coming. I want to close a book. Not the shop, a book. Come after hours with two truffles for the table, and bring Ina Mawar to laugh at me.",
+   "ref": "story.CHAINS.hendra.3.ask",
+   "who": "hendra",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "That crate? Under my driver's seat. It was raining, I kept it dry. Nobody asked for it.",
+   "ref": "story.CHAINS.hendra.0.scene.0.2",
+   "who": "halawa",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Three weeks! Three weeks I phoned Gawalo, and it was under a seat in Molaö.",
+   "ref": "story.CHAINS.hendra.0.scene.1.2",
+   "who": "hendra",
+   "mood": "shocked",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Three generations of trading and the best warehouse in Molaö is a bus seat.",
+   "ref": "story.CHAINS.hendra.0.scene.2.2",
+   "who": "hendra",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "My grandfather came up from Gawalo in 1958 with one cart. Now look. Ten shelves and a fridge.",
+   "ref": "story.CHAINS.hendra.0.scene.3.2",
+   "who": "hendra",
+   "mood": "proud",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pak Halawa, storage fee? ...No? Very interesting. Free storage. I'll write it in.",
+   "ref": "story.CHAINS.hendra.0.scene.4.2",
+   "who": "hendra",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The city brings cheap eggs. I bring eggs from a farm with a PLC. Guess which sells.",
+   "ref": "story.CHAINS.hendra.1.scene.0.2",
+   "who": "hendra",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "And the supplier is courting Pak Budi's resort. Cheap eggs in, Molaö out. Not on my shelf.",
+   "ref": "story.CHAINS.hendra.1.scene.1.2",
+   "who": "hendra",
+   "mood": "nervous",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "'PLC eggs.' You wrote that on the sign.",
+   "ref": "story.CHAINS.hendra.1.scene.2.2",
+   "who": "me",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Marketing. Ci Ling says it's lying. It's not lying. The PLC watered the grass the hens walked on.",
+   "ref": "story.CHAINS.hendra.1.scene.3.2",
+   "who": "hendra",
+   "mood": "proud",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Sold out by noon. Here: two market days on me. Friends' price. Almost free.",
+   "ref": "story.CHAINS.hendra.1.scene.4.2",
+   "who": "hendra",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "A counter just for seeds, with the rare ones from the city at the front. For partners, cost price.",
+   "ref": "story.CHAINS.hendra.2.scene.0.2",
+   "who": "hendra",
+   "mood": "proud",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Koh Hendra, giving something at cost price?",
+   "ref": "story.CHAINS.hendra.2.scene.1.2",
+   "who": "me",
+   "mood": "starstruck",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pak Budi offered me 'exclusive supplier'. My exclusives are the people who owe me money. Which is everybody.",
+   "ref": "story.CHAINS.hendra.2.scene.2.2",
+   "who": "hendra",
+   "mood": "determined",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "So I said no. Then I said it again, louder, so Ina Mawar could hear it across the pasar.",
+   "ref": "story.CHAINS.hendra.2.scene.3.2",
+   "who": "hendra",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Don't tell anyone about the cost price. My reputation.",
+   "ref": "story.CHAINS.hendra.2.scene.4.2",
+   "who": "hendra",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The bon book. Twenty years of rice on credit. Kerosene. School shoes. Nobody paid. I never asked.",
+   "ref": "story.CHAINS.hendra.3.scene.0.2",
+   "who": "hendra",
+   "mood": "nervous",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Koh! Half the market owes you, and you let me call you stingy for twenty years?",
+   "ref": "story.CHAINS.hendra.3.scene.1.2",
+   "who": "mawar",
+   "mood": "shocked",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Good for business. Nobody borrows from a generous man. They borrow from a stingy one and feel clever.",
+   "ref": "story.CHAINS.hendra.3.scene.2.2",
+   "who": "hendra",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "After the big quake your grandfather paid a month ahead for the village. 'Put it in your little book.' He knew.",
+   "ref": "story.CHAINS.hendra.3.scene.3.2",
+   "who": "hendra",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "New year, clean ledger. Ci Ling says I can forgive it all if I stop pretending. Very interesting deal. Accepted.",
+   "ref": "story.CHAINS.hendra.3.scene.4.2",
+   "who": "hendra",
+   "mood": "determined",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Kevin wants an app. You get the abacus. You know how to count what matters.",
+   "ref": "story.CHAINS.hendra.3.scene.5.2",
+   "who": "hendra",
+   "mood": "proud",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "I'm still telling everyone you're stingy.",
+   "ref": "story.CHAINS.hendra.3.scene.6.2",
+   "who": "mawar",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Please. My reputation.",
+   "ref": "story.CHAINS.hendra.3.scene.7.2",
+   "who": "hendra",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Who's buying?",
+   "ref": "story.CHAINS.mawar.0.title",
+   "who": "mawar",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The resort man",
+   "ref": "story.CHAINS.mawar.1.title",
+   "who": "mawar",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The seed trail",
+   "ref": "story.CHAINS.mawar.2.title",
+   "who": "mawar",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Read it to me",
+   "ref": "story.CHAINS.mawar.3.title",
+   "who": "mawar",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Every price in Pasar Molaö goes through my ears. Bring me two eggs and I'll tell you who's buying what.",
+   "ref": "story.CHAINS.mawar.0.ask",
+   "who": "mawar",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "That Jakarta man asks everyone the price of things. Pak Budi. Get to know him: I want to know what he's up to.",
+   "ref": "story.CHAINS.mawar.1.ask",
+   "who": "mawar",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "I heard about old seeds nobody wants. Reach level 5 and I'll tell you where.",
+   "ref": "story.CHAINS.mawar.2.ask",
+   "who": "mawar",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Close the stall with me tonight. Bring your eyes. Mine are fine for prices.",
+   "ref": "story.CHAINS.mawar.3.ask",
+   "who": "mawar",
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Chili's up on Thursdays, the Talewu women pickle. Mangoes drop after rain. Eggs never drop. Eggs are loyal.",
+   "ref": "story.CHAINS.mawar.0.scene.0.2",
+   "who": "mawar",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "And your grandfather? Always sold early, always went home at noon for his nap.",
+   "ref": "story.CHAINS.mawar.0.scene.1.2",
+   "who": "mawar",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Mondays he bought one boiled egg 'for the bus'. Exact coins, wrapped in a torn page from his notebook.",
+   "ref": "story.CHAINS.mawar.0.scene.2.2",
+   "who": "mawar",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "I kept one wrapper. Look. Half a drawing. Six years I've stared at it. It's not a price, that much I know.",
+   "ref": "story.CHAINS.mawar.0.scene.3.2",
+   "who": "mawar",
+   "mood": "proud",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "It's a rung of the GH-1 program: the pump interlock. Grandpa paid for an egg with my favourite page.",
+   "ref": "story.CHAINS.mawar.0.scene.4.2",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "He asked me how much for the market. The whole market. Like Pasar Molaö was a bag of chilies.",
+   "ref": "story.CHAINS.mawar.1.scene.0.2",
+   "who": "mawar",
+   "mood": "shocked",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Ina, I think he asked how much it costs to rent a stall.",
+   "ref": "story.CHAINS.mawar.1.scene.1.2",
+   "who": "me",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Same thing, in a Jakarta mouth. First the rent, then a roof, then a kiosk row with a fence round it.",
+   "ref": "story.CHAINS.mawar.1.scene.2.2",
+   "who": "mawar",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Thirty years this tarp has stood on this spot. Yanus put the poles in. Eleven years gone, and they still stand.",
+   "ref": "story.CHAINS.mawar.1.scene.3.2",
+   "who": "mawar",
+   "mood": "sad",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "So we keep our eyes open. The market hears everything, and I hear the market.",
+   "ref": "story.CHAINS.mawar.1.scene.4.2",
+   "who": "mawar",
+   "mood": "determined",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pak Budi asks questions the way Ina Mawar sells eggs: cheerfully, and to everyone.",
+   "ref": "story.CHAINS.mawar.1.scene.5.2",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The old agriculture office in Gawalo keeps seeds from the 1980s. Island rice, beans, and vanilla someone planted when the price went mad.",
+   "ref": "story.CHAINS.mawar.2.scene.0.2",
+   "who": "mawar",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Start with the vanilla. It pays for the rest. Rice is for love, vanilla is for school fees.",
+   "ref": "story.CHAINS.mawar.2.scene.1.2",
+   "who": "mawar",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "How do you know what's in a seed store nobody visits?",
+   "ref": "story.CHAINS.mawar.2.scene.2.2",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The man there reads me the labels over the phone. My eyes are for prices. Anyway.",
+   "ref": "story.CHAINS.mawar.2.scene.3.2",
+   "who": "mawar",
+   "mood": "nervous",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Nobody goes. You would. You've got the face of somebody who'd go.",
+   "ref": "story.CHAINS.mawar.2.scene.4.2",
+   "who": "mawar",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Six letters. One every Natal, in my cash tin. I know the first word. Elisabet. Nobody calls me that.",
+   "ref": "story.CHAINS.mawar.3.scene.0.2",
+   "who": "mawar",
+   "mood": "nervous",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "'Elisabet. Your stall is the first thing I look for on my round, and the last thing I think of at night.'",
+   "ref": "story.CHAINS.mawar.3.scene.1.2",
+   "who": "me",
+   "mood": "thinking",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "You knew, that day with the price list. You kept quiet. That's rarer than eggs.",
+   "ref": "story.CHAINS.mawar.3.scene.2.2",
+   "who": "mawar",
+   "mood": "sad",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Six years. And I thought he was writing to complain about the price of onions.",
+   "ref": "story.CHAINS.mawar.3.scene.3.2",
+   "who": "mawar",
+   "mood": "crying",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Don't you dare tell the market I cried. I'll tell them you squeezed tomatoes.",
+   "ref": "story.CHAINS.mawar.3.scene.4.2",
+   "who": "mawar",
+   "mood": "laugh",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Write this. 'Filemon. I couldn't read your letters. Now I have. The answer to all six: ask me out loud.'",
+   "ref": "story.CHAINS.mawar.3.scene.5.2",
+   "who": "mawar",
+   "mood": "determined",
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Seal it. Give it to him. And take the scarf: red, so I can always find you in a crowd.",
+   "ref": "story.CHAINS.mawar.3.scene.6.2",
+   "who": "mawar",
+   "mood": "happy",
+   "max": null,
+   "tr": ""
+  }
+ ]
+}

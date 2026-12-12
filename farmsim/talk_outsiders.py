@@ -2,6 +2,7 @@
 
 Same shape as talkdata.py; see dialogue.py for the contract.
 """
+from .i18n import localize
 
 POOLS = {
     "rina": {
@@ -194,6 +195,7 @@ POOLS = {
         "act": "You drink a kopi with Pak Budi at the warung. He talks about the empang, you talk about tomatoes. He listens, then insists on paying.",
     },
 }
+POOLS = localize("talk_outsiders.POOLS", POOLS)
 
 KIDS: dict = {}
 
@@ -285,6 +287,7 @@ CHOICES = {
         ),
     },
 }
+CHOICES = localize("talk_outsiders.CHOICES", CHOICES)
 
 BANTER = {
     "rina_ndruru_house": {
@@ -342,3 +345,4 @@ BANTER = {
                   ("zebua", "thinking", "Hm. Then I'll come on Tuesday. With Ita. For the chart.")),
     },
 }
+BANTER = localize("talk_outsiders.BANTER", BANTER)

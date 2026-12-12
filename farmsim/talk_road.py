@@ -2,6 +2,7 @@
 
 Shape as in dialogue.py. Place names follow the Hulayo world guide (Molaö, Talewu, Fanuwö, Gawalo, Sinalu, Toyawa).
 """
+from .i18n import localize
 
 POOLS = {
     # ------------------------------------------------------------------ Pak Jeremi Gulö, retired Medan radio voice
@@ -284,6 +285,7 @@ POOLS = {
         "act": "You sort the post with Pak Ndruru: Molaö, Talewu, Fanuwö, and a parcel for the Mendrofa farm. He counts under his breath and winks at the last one.",
     },
 }
+POOLS = localize("talk_road.POOLS", POOLS)
 
 KIDS: dict = {}
 
@@ -413,6 +415,7 @@ CHOICES = {
         ),
     },
 }
+CHOICES = localize("talk_road.CHOICES", CHOICES)
 
 BANTER = {
     # ---------------------------------------------------------------- Pak Jeremi first
@@ -491,3 +494,4 @@ BANTER = {
                   ("halawa", "laugh", "It was the wet season. Sit down, Darto. You're home. The bus says so.")),
     },
 }
+BANTER = localize("talk_road.BANTER", BANTER)

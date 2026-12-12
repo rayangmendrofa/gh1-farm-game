@@ -1,0 +1,5757 @@
+{
+ "_meta": {
+  "chunk": "F1",
+  "lang": "fil",
+  "source_rev": "1c03b37"
+ },
+ "entries": [
+  {
+   "en": "E-stop pressed",
+   "ref": "faults.FAULT_INFO.estop.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pinindot ang E-stop"
+  },
+  {
+   "en": "A00, every output off, irrigation in FAULT (99), red lamp. RESET is refused while the button is in.",
+   "ref": "faults.FAULT_INFO.estop.symptoms",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "A00, patay lahat ng output, nasa FAULT (99) ang irrigation, pulang ilaw. Ayaw tanggapin ang RESET habang nakapindot pa ang button."
+  },
+  {
+   "en": "Walk the E-stop stations (irrigation panel, pump station); check the safety relay -K0 LEDs.",
+   "ref": "faults.FAULT_INFO.estop.checks",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Libutin ang mga E-stop station (irrigation panel, pump station); tingnan ang mga LED ng safety relay -K0."
+  },
+  {
+   "en": "Someone pressed an E-stop, or the safety circuit opened (loose wire, failed relay).",
+   "ref": "faults.FAULT_INFO.estop.cause",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "May pumindot ng E-stop, o bumukas ang safety circuit (maluwag na wire, sirang relay)."
+  },
+  {
+   "en": "Find out why it was pressed. Release, reset -K0, RESET on the HMI, then START.",
+   "ref": "faults.FAULT_INFO.estop.fix",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Alamin kung bakit ito pinindot. I-release, i-reset ang -K0, RESET sa HMI, saka START."
+  },
+  {
+   "en": "T-201 low level (LSL-201 dry)",
+   "ref": "faults.FAULT_INFO.lsl201_dry.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mababa ang T-201 (tuyo ang LSL-201)"
+  },
+  {
+   "en": "A02 trip; P-201 blocked (dry-run protection).",
+   "ref": "faults.FAULT_INFO.lsl201_dry.symptoms",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "A02 trip; naka-block ang P-201 (proteksyon laban sa dry-run)."
+  },
+  {
+   "en": "Compare LT-201 with the tank's sight tube. If the tank is really low, check refill (XV-201, A03).",
+   "ref": "faults.FAULT_INFO.lsl201_dry.checks",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ikumpara ang LT-201 sa sight tube ng tangke. Kung talagang mababa ang tangke, suriin ang refill (XV-201, A03)."
+  },
+  {
+   "en": "Tank empty (refill failed or water used faster than refilled), or a failed/dirty LSL switch.",
+   "ref": "faults.FAULT_INFO.lsl201_dry.cause",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ubos ang tangke (pumalya ang refill o mas mabilis ang gamit kaysa sa refill), o sira/marumi ang LSL switch."
+  },
+  {
+   "en": "Restore the level, find why refill did not keep up, RESET.",
+   "ref": "faults.FAULT_INFO.lsl201_dry.fix",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ibalik ang level, alamin kung bakit hindi nakahabol ang refill, RESET."
+  },
+  {
+   "en": "Refill valve XV-201 fails to open",
+   "ref": "faults.FAULT_INFO.refill_fail.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ayaw bumukas ng refill valve XV-201"
+  },
+  {
+   "en": "A03 warning: XV-201 commanded for 10 min with less than 2 % level rise. The tank keeps falling; later A02 and a trip.",
+   "ref": "faults.FAULT_INFO.refill_fail.symptoms",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "A03 warning: 10 min nang inuutusan ang XV-201 pero wala pang 2 % ang itinaas ng level. Patuloy na bumababa ang tangke; kalaunan A02 at trip."
+  },
+  {
+   "en": "DO LED and 24 V at the XV-201 solenoid; manual override on the valve; supply pressure and the inlet strainer.",
+   "ref": "faults.FAULT_INFO.refill_fail.checks",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "DO LED at 24 V sa solenoid ng XV-201; manual override sa valve; supply pressure at ang inlet strainer."
+  },
+  {
+   "en": "Burnt solenoid coil, stuck valve, no supply pressure (well pump off, mains shut).",
+   "ref": "faults.FAULT_INFO.refill_fail.cause",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sunog na solenoid coil, naipit na valve, walang supply pressure (patay ang well pump, sarado ang mains)."
+  },
+  {
+   "en": "Repair, then test a refill in IRR MANUAL. Check the well pump.",
+   "ref": "faults.FAULT_INFO.refill_fail.fix",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ayusin, saka mag-test ng refill sa IRR MANUAL. Suriin ang well pump."
+  },
+  {
+   "en": "LT-201 tank level loop open",
+   "ref": "faults.FAULT_INFO.lt201_break.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bukas ang level loop ng tangke (LT-201)"
+  },
+  {
+   "en": "A20 warning; level frozen at the last good value; refill blocked. Irrigation continues, protected by LSL-201.",
+   "ref": "faults.FAULT_INFO.lt201_break.symptoms",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "A20 warning; nakatigil ang level sa huling tamang value; naka-block ang refill. Tuloy ang irrigation, protektado ng LSL-201."
+  },
+  {
+   "en": "Loop current at the -A1 analog terminal in series (0 mA = open loop); junction box, transmitter.",
+   "ref": "faults.FAULT_INFO.lt201_break.checks",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Loop current sa -A1 analog terminal, naka-series (0 mA = bukas ang loop); junction box, transmitter."
+  },
+  {
+   "en": "Broken cable, loose terminal, water in the junction box, failed transmitter.",
+   "ref": "faults.FAULT_INFO.lt201_break.cause",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Putol na cable, maluwag na terminal, may tubig sa junction box, sirang transmitter."
+  },
+  {
+   "en": "Repair, then check 4/12/20 mA with a loop calibrator (I/O checkout).",
+   "ref": "faults.FAULT_INFO.lt201_break.fix",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ayusin, saka suriin ang 4/12/20 mA gamit ang loop calibrator (I/O checkout)."
+  },
+  {
+   "en": "FT-201 flow loop open",
+   "ref": "faults.FAULT_INFO.ft201_break.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bukas ang flow loop ng FT-201"
+  },
+  {
+   "en": "A21 trip: shot metering and dosing are impossible without flow.",
+   "ref": "faults.FAULT_INFO.ft201_break.symptoms",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "A21 trip: imposible ang shot metering at dosing kung walang flow."
+  },
+  {
+   "en": "Loop current at -A1; flowmeter display/LED; cable to the pump station.",
+   "ref": "faults.FAULT_INFO.ft201_break.checks",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Loop current sa -A1; display/LED ng flowmeter; cable papunta sa pump station."
+  },
+  {
+   "en": "Broken cable or failed flowmeter electronics.",
+   "ref": "faults.FAULT_INFO.ft201_break.cause",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Putol na cable o sirang electronics ng flowmeter."
+  },
+  {
+   "en": "Repair; verify the reading against a timed volume (bucket and stopwatch on one zone).",
+   "ref": "faults.FAULT_INFO.ft201_break.fix",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ayusin; i-verify ang reading laban sa sinukat na volume sa takdang oras (balde at stopwatch sa isang zone)."
+  },
+  {
+   "en": "PT-201 pressure loop open",
+   "ref": "faults.FAULT_INFO.pt201_break.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bukas ang pressure loop ng PT-201"
+  },
+  {
+   "en": "A22 trip; pump blocked (pressure protection lost).",
+   "ref": "faults.FAULT_INFO.pt201_break.symptoms",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "A22 trip; naka-block ang bomba (nawala ang pressure protection)."
+  },
+  {
+   "en": "Loop current at -A1; compare with the local gauge.",
+   "ref": "faults.FAULT_INFO.pt201_break.checks",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Loop current sa -A1; ikumpara sa lokal na gauge."
+  },
+  {
+   "en": "Broken cable or failed transmitter.",
+   "ref": "faults.FAULT_INFO.pt201_break.cause",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Putol na cable o sirang transmitter."
+  },
+  {
+   "en": "Repair; check zero with the line drained and one point against the gauge.",
+   "ref": "faults.FAULT_INFO.pt201_break.fix",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ayusin; suriin ang zero habang drained ang linya, at isang punto laban sa gauge."
+  },
+  {
+   "en": "AIT-301 EC loop open",
+   "ref": "faults.FAULT_INFO.ec_break.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bukas ang EC loop ng AIT-301"
+  },
+  {
+   "en": "A23 trip; A/B dosing blocked (interlock names 'EC signal fault').",
+   "ref": "faults.FAULT_INFO.ec_break.symptoms",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "A23 trip; naka-block ang A/B dosing (ang interlock ay nagsasabing 'EC signal fault')."
+  },
+  {
+   "en": "Loop current from the EC analyser; analyser display and power.",
+   "ref": "faults.FAULT_INFO.ec_break.checks",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Loop current mula sa EC analyser; display at power ng analyser."
+  },
+  {
+   "en": "Broken cable, analyser fault, analyser powered off.",
+   "ref": "faults.FAULT_INFO.ec_break.cause",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Putol na cable, sira ang analyser, patay ang analyser."
+  },
+  {
+   "en": "Repair; then check the EC against a hand-held meter in the line.",
+   "ref": "faults.FAULT_INFO.ec_break.fix",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ayusin; saka suriin ang EC laban sa hand-held meter sa linya."
+  },
+  {
+   "en": "AIT-302 pH probe A loop open",
+   "ref": "faults.FAULT_INFO.ph_a_break.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bukas ang loop ng pH probe A (AIT-302)"
+  },
+  {
+   "en": "A24 warning; the PLC controls on probe B alone (1oo2 with fallback). Irrigation continues.",
+   "ref": "faults.FAULT_INFO.ph_a_break.symptoms",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "A24 warning; sa probe B na lang kumukontrol ang PLC (1oo2 na may fallback). Tuloy ang irrigation."
+  },
+  {
+   "en": "Loop current; analyser A display; probe cable.",
+   "ref": "faults.FAULT_INFO.ph_a_break.checks",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Loop current; display ng analyser A; cable ng probe."
+  },
+  {
+   "en": "Broken probe cable or analyser fault.",
+   "ref": "faults.FAULT_INFO.ph_a_break.cause",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Putol na cable ng probe o sira ang analyser.",
+   "also": [
+    "faults.FAULT_INFO.ph_b_break.cause"
+   ]
+  },
+  {
+   "en": "Repair soon: with one probe left, the next failure trips irrigation (A26).",
+   "ref": "faults.FAULT_INFO.ph_a_break.fix",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ayusin agad: isang probe na lang ang natitira, kaya ang susunod na sira ay magti-trip ng irrigation (A26)."
+  },
+  {
+   "en": "AIT-303 pH probe B loop open",
+   "ref": "faults.FAULT_INFO.ph_b_break.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bukas ang loop ng pH probe B (AIT-303)"
+  },
+  {
+   "en": "A25 warning; the PLC controls on probe A alone.",
+   "ref": "faults.FAULT_INFO.ph_b_break.symptoms",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "A25 warning; sa probe A na lang kumukontrol ang PLC."
+  },
+  {
+   "en": "Loop current; analyser B display; probe cable.",
+   "ref": "faults.FAULT_INFO.ph_b_break.checks",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Loop current; display ng analyser B; cable ng probe."
+  },
+  {
+   "en": "Repair soon: one more failure trips irrigation (A26).",
+   "ref": "faults.FAULT_INFO.ph_b_break.fix",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ayusin agad: isa pang sira at magti-trip ang irrigation (A26)."
+  },
+  {
+   "en": "pH probe B drifting",
+   "ref": "faults.FAULT_INFO.ph_b_drift.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nagda-drift ang pH probe B"
+  },
+  {
+   "en": "A09 trip: the two pH probes disagree by more than the limit. The alarm does not say which probe is wrong.",
+   "ref": "faults.FAULT_INFO.ph_b_drift.symptoms",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "A09 trip: lampas sa limit ang hindi pagkakasundo ng dalawang pH probe. Hindi sinasabi ng alarm kung aling probe ang mali."
+  },
+  {
+   "en": "Take a sample at the analysers and measure it with a calibrated hand-held pH meter; the probe that disagrees is the bad one. Check its age and last calibration.",
+   "ref": "faults.FAULT_INFO.ph_b_drift.checks",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kumuha ng sample sa mga analyser at sukatin ito gamit ang calibrated na hand-held pH meter; ang probe na hindi sumasang-ayon ang may sira. Tingnan ang edad nito at huling calibration."
+  },
+  {
+   "en": "Ageing glass electrode, fouled junction, calibration drift.",
+   "ref": "faults.FAULT_INFO.ph_b_drift.cause",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lumang glass electrode, maruming junction, calibration drift."
+  },
+  {
+   "en": "Clean and two-point calibrate (pH 4 and 7) or replace the probe; RESET.",
+   "ref": "faults.FAULT_INFO.ph_b_drift.fix",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Linisin at i-two-point calibrate (pH 4 at 7) o palitan ang probe; RESET."
+  },
+  {
+   "en": "FT-402 drain flow loop open",
+   "ref": "faults.FAULT_INFO.ft402_break.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bukas ang drain flow loop ng FT-402"
+  },
+  {
+   "en": "A27 warning; drain % stops updating. Irrigation continues.",
+   "ref": "faults.FAULT_INFO.ft402_break.symptoms",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "A27 warning; hindi na nag-a-update ang drain %. Tuloy ang irrigation."
+  },
+  {
+   "en": "Loop current; the drain gutter's flow sensor (often blocked by substrate fines).",
+   "ref": "faults.FAULT_INFO.ft402_break.checks",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Loop current; ang flow sensor ng drain gutter (madalas barado ng pinong substrate)."
+  },
+  {
+   "en": "Broken cable, failed sensor.",
+   "ref": "faults.FAULT_INFO.ft402_break.cause",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Putol na cable, sirang sensor."
+  },
+  {
+   "en": "Repair; check the drain % against a manual collection over one cycle.",
+   "ref": "faults.FAULT_INFO.ft402_break.fix",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ayusin; suriin ang drain % laban sa manual na pag-ipon sa isang cycle."
+  },
+  {
+   "en": "RT-101 radiation loop open",
+   "ref": "faults.FAULT_INFO.rt101_break.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bukas ang radiation loop ng RT-101"
+  },
+  {
+   "en": "A29 warning; radiation sum frozen, so cycles start on the maximum interval only; the shade net follows temperature only.",
+   "ref": "faults.FAULT_INFO.rt101_break.symptoms",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "A29 warning; nakatigil ang radiation sum, kaya sa maximum interval lang nagsisimula ang mga cycle; temperatura lang ang sinusundan ng shade net."
+  },
+  {
+   "en": "Loop current from the weather station; pyranometer dome clean and cable intact.",
+   "ref": "faults.FAULT_INFO.rt101_break.checks",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Loop current mula sa weather station; malinis ang dome ng pyranometer at buo ang cable."
+  },
+  {
+   "en": "Broken cable, failed pyranometer or its transmitter.",
+   "ref": "faults.FAULT_INFO.rt101_break.cause",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Putol na cable, sirang pyranometer o ang transmitter nito."
+  },
+  {
+   "en": "Repair; compare with a neighbouring station or the clear-sky value at noon.",
+   "ref": "faults.FAULT_INFO.rt101_break.fix",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ayusin; ikumpara sa kalapit na station o sa clear-sky value pagtanghali."
+  },
+  {
+   "en": "ST-101 wind loop open",
+   "ref": "faults.FAULT_INFO.st101_break.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bukas ang wind loop ng ST-101"
+  },
+  {
+   "en": "A30 warning; storm assumed: vents closed, shade net retracted, even in calm weather. The house heats up.",
+   "ref": "faults.FAULT_INFO.st101_break.symptoms",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "A30 warning; inaakalang may bagyo: sarado ang vents, nakarolyo ang shade net, kahit kalmado ang panahon. Umiinit ang greenhouse."
+  },
+  {
+   "en": "Loop current; anemometer cups turning freely; mast cable.",
+   "ref": "faults.FAULT_INFO.st101_break.checks",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Loop current; malayang umiikot ang cups ng anemometer; cable sa poste."
+  },
+  {
+   "en": "Broken cable or failed anemometer. Fail-safe design: no wind signal is treated as a storm.",
+   "ref": "faults.FAULT_INFO.st101_break.cause",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Putol na cable o sirang anemometer. Fail-safe ang disenyo: kapag walang wind signal, bagyo ang turing."
+  },
+  {
+   "en": "Repair quickly (the house overheats with closed vents); spin-test the anemometer.",
+   "ref": "faults.FAULT_INFO.st101_break.fix",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ayusin agad (nag-o-overheat ang greenhouse kapag sarado ang vents); i-spin-test ang anemometer."
+  },
+  {
+   "en": "TT-101 / MT-101 outside sensor loop open",
+   "ref": "faults.FAULT_INFO.tt101_break.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bukas ang loop ng outside sensor TT-101 / MT-101"
+  },
+  {
+   "en": "A31 warning; outside temperature and humidity frozen; climate decisions that use them fall back.",
+   "ref": "faults.FAULT_INFO.tt101_break.symptoms",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "A31 warning; nakatigil ang temperatura at humidity sa labas; nagfa-fallback ang mga climate decision na gumagamit nito."
+  },
+  {
+   "en": "Loop currents of both channels; the radiation screen of the sensor.",
+   "ref": "faults.FAULT_INFO.tt101_break.checks",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Loop current ng dalawang channel; ang radiation screen ng sensor."
+  },
+  {
+   "en": "Shared cable to the weather station cut, or the combined sensor failed.",
+   "ref": "faults.FAULT_INFO.tt101_break.cause",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Naputol ang shared cable papunta sa weather station, o sira ang combined sensor."
+  },
+  {
+   "en": "Repair; compare with a hand-held thermo-hygrometer in the shade.",
+   "ref": "faults.FAULT_INFO.tt101_break.fix",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ayusin; ikumpara sa hand-held thermo-hygrometer sa lilim."
+  },
+  {
+   "en": "TT-501 greenhouse temperature loop open",
+   "ref": "faults.FAULT_INFO.tt501_break.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bukas ang temperature loop ng greenhouse (TT-501)"
+  },
+  {
+   "en": "A32 alarm; climate in temperature fallback (flag shown on the Climate page); fogging blocked.",
+   "ref": "faults.FAULT_INFO.tt501_break.symptoms",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "A32 alarm; nasa temperature fallback ang climate (may flag sa Klima page); naka-block ang fogging."
+  },
+  {
+   "en": "Loop current; the aspirated sensor box (fan running?); cable along the truss.",
+   "ref": "faults.FAULT_INFO.tt501_break.checks",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Loop current; ang aspirated sensor box (umaandar ba ang fan?); cable sa kahabaan ng truss."
+  },
+  {
+   "en": "Broken cable, failed sensor or its aspiration fan.",
+   "ref": "faults.FAULT_INFO.tt501_break.cause",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Putol na cable, sirang sensor o ang aspiration fan nito."
+  },
+  {
+   "en": "Repair with priority: climate control is degraded.",
+   "ref": "faults.FAULT_INFO.tt501_break.fix",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Unahing ayusin: humina ang climate control."
+  },
+  {
+   "en": "MT-501 greenhouse humidity loop open",
+   "ref": "faults.FAULT_INFO.mt501_break.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bukas ang humidity loop ng greenhouse (MT-501)"
+  },
+  {
+   "en": "A33 warning; humidity venting and fogging blocked (fog interlock names the MT-501 fault).",
+   "ref": "faults.FAULT_INFO.mt501_break.symptoms",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "A33 warning; naka-block ang humidity venting at fogging (binabanggit ng fog interlock ang sira ng MT-501)."
+  },
+  {
+   "en": "Loop current; sensor in the aspirated box.",
+   "ref": "faults.FAULT_INFO.mt501_break.checks",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Loop current; sensor sa aspirated box."
+  },
+  {
+   "en": "Broken cable or failed humidity sensor (they age in a humid house).",
+   "ref": "faults.FAULT_INFO.mt501_break.cause",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Putol na cable o sirang humidity sensor (mabilis silang tumanda sa maalinsangang greenhouse)."
+  },
+  {
+   "en": "Repair or replace; check against a hand-held hygrometer.",
+   "ref": "faults.FAULT_INFO.mt501_break.fix",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ayusin o palitan; ikumpara sa hand-held hygrometer."
+  },
+  {
+   "en": "AT-502 CO2 loop open",
+   "ref": "faults.FAULT_INFO.at502_break.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bukas ang CO2 loop ng AT-502"
+  },
+  {
+   "en": "A34 warning; CO2 display frozen. Control is not affected (CO2 is monitored only).",
+   "ref": "faults.FAULT_INFO.at502_break.symptoms",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "A34 warning; nakatigil ang CO2 display. Walang epekto sa control (mino-monitor lang ang CO2)."
+  },
+  {
+   "en": "Loop current; analyser power and its sample filter.",
+   "ref": "faults.FAULT_INFO.at502_break.checks",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Loop current; power ng analyser at ang sample filter nito."
+  },
+  {
+   "en": "Broken cable or failed analyser.",
+   "ref": "faults.FAULT_INFO.at502_break.cause",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Putol na cable o sirang analyser."
+  },
+  {
+   "en": "Repair when convenient.",
+   "ref": "faults.FAULT_INFO.at502_break.fix",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ayusin kapag may oras."
+  },
+  {
+   "en": "ZT-511 vent position loop open",
+   "ref": "faults.FAULT_INFO.zt511_break.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bukas ang vent position loop ng ZT-511"
+  },
+  {
+   "en": "A35 warning; the vent positioner loses its feedback and can only drive to the limit switches.",
+   "ref": "faults.FAULT_INFO.zt511_break.symptoms",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "A35 warning; nawawalan ng feedback ang vent positioner at hanggang limit switch lang ang kaya nitong takbuhin."
+  },
+  {
+   "en": "Loop current; the potentiometer/encoder on the rack-and-pinion drive.",
+   "ref": "faults.FAULT_INFO.zt511_break.checks",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Loop current; ang potentiometer/encoder sa rack-and-pinion drive."
+  },
+  {
+   "en": "Broken cable or failed position transmitter.",
+   "ref": "faults.FAULT_INFO.zt511_break.cause",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Putol na cable o sirang position transmitter."
+  },
+  {
+   "en": "Repair; recalibrate 0 and 100 % at the limit switches.",
+   "ref": "faults.FAULT_INFO.zt511_break.fix",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ayusin; i-recalibrate ang 0 at 100 % sa mga limit switch."
+  },
+  {
+   "en": "I/O clock frozen",
+   "ref": "faults.FAULT_INFO.clock_frozen.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nakatigil ang I/O clock",
+   "also": [
+    "diagnose.MODES.cab.1.1"
+   ]
+  },
+  {
+   "en": "A01 warning after 150 s; the clock on the HMI stops; the day window is replaced by 'daylight' (RT-101 above 50 W/m2 for 5 min).",
+   "ref": "faults.FAULT_INFO.clock_frozen.symptoms",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "A01 warning pagkalipas ng 150 s; tumitigil ang orasan sa HMI; ang day window ay pinapalitan ng 'daylight' (RT-101 lampas 50 W/m2 nang 5 min)."
+  },
+  {
+   "en": "Compare the HMI clock with real time; the I/O coupler's clock/NTP status; a coupler restart that lost the time.",
+   "ref": "faults.FAULT_INFO.clock_frozen.checks",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ikumpara ang orasan ng HMI sa totoong oras; clock/NTP status ng I/O coupler; restart ng coupler na nawalan ng oras."
+  },
+  {
+   "en": "Clock module failed, NTP server unreachable, coupler lost its time after a power cut.",
+   "ref": "faults.FAULT_INFO.clock_frozen.cause",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sira ang clock module, hindi maabot ang NTP server, nawalan ng oras ang coupler pagkatapos ng brownout."
+  },
+  {
+   "en": "Restore the time source; RESET. Irrigation kept working on daylight in the meantime.",
+   "ref": "faults.FAULT_INFO.clock_frozen.fix",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ibalik ang time source; RESET. Tuloy ang irrigation sa daylight habang wala pa."
+  },
+  {
+   "en": "Rain sensor wire broken",
+   "ref": "faults.FAULT_INFO.rain_wire_break.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Putol ang wire ng rain sensor"
+  },
+  {
+   "en": "No alarm. The HMI shows 'rain' on a dry, sunny day and the vents never open beyond the rain limit (10 %); the house runs hot.",
+   "ref": "faults.FAULT_INFO.rain_wire_break.symptoms",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Walang alarm. 'Rain' ang palabas ng HMI kahit tuyo at maaraw, at hindi bumubukas ang vents lampas sa rain limit (10 %); mainit ang greenhouse."
+  },
+  {
+   "en": "Look outside, then at the input LED of RAIN_DRY (off = rain). Measure 24 V at the rain sensor terminals; check the sensor plate is dry.",
+   "ref": "faults.FAULT_INFO.rain_wire_break.checks",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tumingin sa labas, saka sa input LED ng RAIN_DRY (off = ulan). Sukatin ang 24 V sa mga terminal ng rain sensor; tiyaking tuyo ang sensor plate."
+  },
+  {
+   "en": "Broken wire or loose terminal in the NC rain circuit: fail-safe design reads it as rain.",
+   "ref": "faults.FAULT_INFO.rain_wire_break.cause",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Putol na wire o maluwag na terminal sa NC rain circuit: dahil fail-safe ang disenyo, ulan ang basa nito."
+  },
+  {
+   "en": "Repair the wiring; test with a wet cloth on the sensor.",
+   "ref": "faults.FAULT_INFO.rain_wire_break.fix",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ayusin ang wiring; i-test gamit ang basang tela sa sensor."
+  },
+  {
+   "en": "Burst pipe on the main line",
+   "ref": "faults.FAULT_INFO.burst_pipe.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pumutok na tubo sa main line"
+  },
+  {
+   "en": "A06 trip: pressure low with the pump running; flow higher than any zone explains.",
+   "ref": "faults.FAULT_INFO.burst_pipe.symptoms",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "A06 trip: mababa ang pressure habang umaandar ang bomba; mas mataas ang flow kaysa kaya ng kahit anong zone."
+  },
+  {
+   "en": "Walk the main line: wet ground, spray. FT-201 against the zone reference flow.",
+   "ref": "faults.FAULT_INFO.burst_pipe.checks",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Libutin ang main line: basang lupa, sumisirit na tubig. FT-201 laban sa reference flow ng zone."
+  },
+  {
+   "en": "Mechanical damage, pressure surge, ageing PE pipe or fitting.",
+   "ref": "faults.FAULT_INFO.burst_pipe.cause",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mekanikal na pinsala, pressure surge, lumang PE pipe o fitting."
+  },
+  {
+   "en": "Isolate, repair, flush, then run one cycle and watch pressure and flow.",
+   "ref": "faults.FAULT_INFO.burst_pipe.fix",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "I-isolate, ayusin, i-flush, saka magpatakbo ng isang cycle at bantayan ang pressure at flow."
+  },
+  {
+   "en": "Blocked main line (strainer or valve)",
+   "ref": "faults.FAULT_INFO.blocked_line.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Barado ang main line (strainer o valve)"
+  },
+  {
+   "en": "A05 trip: pressure high with little or no flow.",
+   "ref": "faults.FAULT_INFO.blocked_line.symptoms",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "A05 trip: mataas ang pressure pero kaunti o walang flow."
+  },
+  {
+   "en": "Strainer differential/inspection; manual valves in the header; zone valves really opening.",
+   "ref": "faults.FAULT_INFO.blocked_line.checks",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Differential/inspeksyon ng strainer; mga manual valve sa header; talaga bang bumubukas ang mga zone valve."
+  },
+  {
+   "en": "Clogged strainer (algae, sand, precipitated fertiliser), closed manual valve.",
+   "ref": "faults.FAULT_INFO.blocked_line.cause",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Barado ang strainer (lumot, buhangin, namuong abono), saradong manual valve."
+  },
+  {
+   "en": "Clean the strainer, open the valve, RESET. Review the filter maintenance interval.",
+   "ref": "faults.FAULT_INFO.blocked_line.fix",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Linisin ang strainer, buksan ang valve, RESET. Rebyuhin ang interval ng filter maintenance."
+  },
+  {
+   "en": "Zone 3 drippers clogged",
+   "ref": "faults.FAULT_INFO.z3_clogged.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Barado ang mga dripper ng zone 3"
+  },
+  {
+   "en": "A18 warning on zone 3: flow more than 25 % below the reference; the shot takes much longer but the volume is still delivered (metered).",
+   "ref": "faults.FAULT_INFO.z3_clogged.symptoms",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "A18 warning sa zone 3: mahigit 25 % na mas mababa ang flow sa reference; mas matagal ang shot pero naibibigay pa rin ang volume (metered)."
+  },
+  {
+   "en": "Bucket test of several drippers in zone 3; inspect for precipitate (Ca phosphate) or root intrusion.",
+   "ref": "faults.FAULT_INFO.z3_clogged.checks",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bucket test ng ilang dripper sa zone 3; tingnan kung may namuo (Ca phosphate) o pumasok na ugat."
+  },
+  {
+   "en": "Chemical precipitation (high pH, mixing A and B concentrates), biofilm, particles past the filter.",
+   "ref": "faults.FAULT_INFO.z3_clogged.cause",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Chemical precipitation (mataas na pH, pinaghalong A at B concentrate), biofilm, mga particle na nakalusot sa filter."
+  },
+  {
+   "en": "Acid flush the zone (pH ~2 for a short time) or replace laterals; check the filter.",
+   "ref": "faults.FAULT_INFO.z3_clogged.fix",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "I-acid flush ang zone (pH ~2 nang saglit) o palitan ang mga lateral; suriin ang filter."
+  },
+  {
+   "en": "Zone 4 leak / broken dripper",
+   "ref": "faults.FAULT_INFO.z4_leak.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tagas sa zone 4 / sirang dripper"
+  },
+  {
+   "en": "A17 warning on zone 4: flow more than 25 % above the reference. Shot completes quickly; plants near the leak are waterlogged, the rest under-watered.",
+   "ref": "faults.FAULT_INFO.z4_leak.symptoms",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "A17 warning sa zone 4: mahigit 25 % na mas mataas ang flow sa reference. Mabilis matapos ang shot; lunod ang mga halamang malapit sa tagas, kulang sa dilig ang iba."
+  },
+  {
+   "en": "Walk zone 4 during a shot: wet patches, a lateral off its connector, a split pipe.",
+   "ref": "faults.FAULT_INFO.z4_leak.checks",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Libutin ang zone 4 habang may shot: mga basang bahagi, lateral na natanggal sa connector, biyak na tubo."
+  },
+  {
+   "en": "Lateral pulled off, rodent damage, dripper missing.",
+   "ref": "faults.FAULT_INFO.z4_leak.cause",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nahila ang lateral, kinagat ng daga, nawawalang dripper."
+  },
+  {
+   "en": "Repair; re-run a shot and check the flow against the reference.",
+   "ref": "faults.FAULT_INFO.z4_leak.fix",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ayusin; magpatakbo ulit ng shot at ikumpara ang flow sa reference."
+  },
+  {
+   "en": "Return valve XV-301 passing",
+   "ref": "faults.FAULT_INFO.xv301_passing.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tumatagas ang return valve XV-301"
+  },
+  {
+   "en": "No alarm. Every zone's flow reads about 20 % above its reference (just under the 25 % alarm), shots finish early, A/B dosing runs higher than usual and the drain % falls: the zones are getting less water than the PLC counts.",
+   "ref": "faults.FAULT_INFO.xv301_passing.symptoms",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Walang alarm. Ang flow ng bawat zone ay mga 20 % na mas mataas sa reference nito (kulang lang nang kaunti sa 25 % na alarm), maagang natatapos ang mga shot, mas mataas kaysa karaniwan ang A/B dosing at bumababa ang drain %: mas kaunti ang tubig na natatanggap ng mga zone kaysa binibilang ng PLC."
+  },
+  {
+   "en": "During a shot, listen at XV-301 and feel the return line; a clamp-on flowmeter on the return pipe shows flow with the valve closed. FT-201 itself reads true.",
+   "ref": "faults.FAULT_INFO.xv301_passing.checks",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Habang may shot, pakinggan ang XV-301 at kapain ang return line; ang clamp-on flowmeter sa return pipe ay may flow kahit sarado ang valve. Tama ang basa ng FT-201 mismo."
+  },
+  {
+   "en": "Worn seat or debris holding the return valve slightly open.",
+   "ref": "faults.FAULT_INFO.xv301_passing.cause",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pudpod na seat o duming nagpapanatiling bahagyang bukas ang return valve."
+  },
+  {
+   "en": "Overhaul or replace XV-301; compare the zone flows with their references afterwards.",
+   "ref": "faults.FAULT_INFO.xv301_passing.fix",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "I-overhaul o palitan ang XV-301; pagkatapos, ikumpara ang flow ng mga zone sa reference nila."
+  },
+  {
+   "en": "Zone 2 drippers partly clogged",
+   "ref": "faults.FAULT_INFO.z2_partly_clogged.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bahagyang barado ang mga dripper ng zone 2"
+  },
+  {
+   "en": "No alarm. Zone 2 flow is about 18 % below its reference (the alarm needs 25 %), so its shot takes longer than the others. Plants in some rows of zone 2 wilt at midday.",
+   "ref": "faults.FAULT_INFO.z2_partly_clogged.symptoms",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Walang alarm. Mga 18 % na mas mababa ang flow ng zone 2 sa reference nito (25 % ang kailangan para mag-alarm), kaya mas matagal ang shot nito kaysa sa iba. Nalalanta pagtanghali ang halaman sa ilang hilera ng zone 2."
+  },
+  {
+   "en": "Compare zone flows on the Irrigation page or the 10 min trend; bucket-test drippers along zone 2; look for white deposits.",
+   "ref": "faults.FAULT_INFO.z2_partly_clogged.checks",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ikumpara ang flow ng mga zone sa Irigasyon page o sa 10 min trend; i-bucket-test ang mga dripper sa zone 2; hanapin ang puting deposito."
+  },
+  {
+   "en": "Early precipitation or biofilm, not yet bad enough to alarm.",
+   "ref": "faults.FAULT_INFO.z2_partly_clogged.cause",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Maagang precipitation o biofilm, hindi pa sapat na malala para mag-alarm."
+  },
+  {
+   "en": "Acid flush the zone; review the pH set point and filter maintenance. Consider a tighter flow-low limit.",
+   "ref": "faults.FAULT_INFO.z2_partly_clogged.fix",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "I-acid flush ang zone; rebyuhin ang pH set point at filter maintenance. Pag-isipan ang mas mahigpit na flow-low limit."
+  },
+  {
+   "en": "FT-201 reads 20 % high (calibration)",
+   "ref": "faults.FAULT_INFO.ft201_reads_high.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "20 % na mataas ang basa ng FT-201 (calibration)"
+  },
+  {
+   "en": "No alarm. Every zone reads about 20 % above its reference flow, shots end early, and the drain % drops: the crop gets less water than the PLC counts.",
+   "ref": "faults.FAULT_INFO.ft201_reads_high.symptoms",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Walang alarm. Mga 20 % na mas mataas sa reference flow ang basa ng bawat zone, maagang natatapos ang mga shot, at bumababa ang drain %: mas kaunti ang tubig na natatanggap ng tanim kaysa binibilang ng PLC."
+  },
+  {
+   "en": "Bucket test: time a known volume on one zone, or fit a clamp-on flowmeter next to FT-201. Here the return line is quiet (unlike a passing XV-301).",
+   "ref": "faults.FAULT_INFO.ft201_reads_high.checks",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bucket test: orasan ang kilalang volume sa isang zone, o maglagay ng clamp-on flowmeter katabi ng FT-201. Dito, tahimik ang return line (hindi gaya ng tumatagas na XV-301)."
+  },
+  {
+   "en": "Flowmeter calibration drift, wrong K-factor after a replacement, air in the line.",
+   "ref": "faults.FAULT_INFO.ft201_reads_high.cause",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Calibration drift ng flowmeter, maling K-factor pagkatapos magpalit, hangin sa linya."
+  },
+  {
+   "en": "Recalibrate or correct the scaling; record as-found/as-left.",
+   "ref": "faults.FAULT_INFO.ft201_reads_high.fix",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "I-recalibrate o itama ang scaling; itala ang as-found/as-left."
+  },
+  {
+   "en": "Stock tank A empty",
+   "ref": "faults.FAULT_INFO.stock_a_empty.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ubos ang stock tank A"
+  },
+  {
+   "en": "A11 warning; A and B dosing both stop (they must stay in ratio), EC falls out of band, HOLD, then A10 trip after 180 s.",
+   "ref": "faults.FAULT_INFO.stock_a_empty.symptoms",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "A11 warning; parehong humihinto ang A at B dosing (dapat manatili silang naka-ratio), lumalabas sa band ang EC, HOLD, saka A10 trip pagkalipas ng 180 s."
+  },
+  {
+   "en": "Tank A level; LSL-311 switch.",
+   "ref": "faults.FAULT_INFO.stock_a_empty.checks",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Level ng tangke A; LSL-311 switch."
+  },
+  {
+   "en": "Concentrate used up.",
+   "ref": "faults.FAULT_INFO.stock_a_empty.cause",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Naubos ang concentrate.",
+   "also": [
+    "faults.FAULT_INFO.stock_b_empty.cause"
+   ]
+  },
+  {
+   "en": "Mix a new batch (same recipe as B), RESET.",
+   "ref": "faults.FAULT_INFO.stock_a_empty.fix",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Magtimpla ng bagong batch (parehong recipe ng B), RESET."
+  },
+  {
+   "en": "Stock tank B empty",
+   "ref": "faults.FAULT_INFO.stock_b_empty.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ubos ang stock tank B"
+  },
+  {
+   "en": "A12 warning; A and B dosing stop together; EC out of band, then A10.",
+   "ref": "faults.FAULT_INFO.stock_b_empty.symptoms",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "A12 warning; sabay na humihinto ang A at B dosing; labas sa band ang EC, saka A10."
+  },
+  {
+   "en": "Tank B level; LSL-312 switch.",
+   "ref": "faults.FAULT_INFO.stock_b_empty.checks",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Level ng tangke B; LSL-312 switch."
+  },
+  {
+   "en": "Mix a new batch, RESET.",
+   "ref": "faults.FAULT_INFO.stock_b_empty.fix",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Magtimpla ng bagong batch, RESET."
+  },
+  {
+   "en": "Acid tank empty",
+   "ref": "faults.FAULT_INFO.acid_empty.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ubos ang tangke ng asido"
+  },
+  {
+   "en": "A13 warning; acid dosing stops; pH rises out of band, HOLD, then A10.",
+   "ref": "faults.FAULT_INFO.acid_empty.symptoms",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "A13 warning; humihinto ang acid dosing; tumataas ang pH palabas ng band, HOLD, saka A10."
+  },
+  {
+   "en": "Acid tank level; LSL-313 switch. Wear acid PPE.",
+   "ref": "faults.FAULT_INFO.acid_empty.checks",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Level ng tangke ng asido; LSL-313 switch. Magsuot ng PPE para sa asido."
+  },
+  {
+   "en": "Acid used up.",
+   "ref": "faults.FAULT_INFO.acid_empty.cause",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Naubos ang asido."
+  },
+  {
+   "en": "Refill (acid into water, never the reverse), RESET.",
+   "ref": "faults.FAULT_INFO.acid_empty.fix",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Punuin ulit (asido sa tubig, hindi kailanman baligtad), RESET."
+  },
+  {
+   "en": "Stock tank A mixed too weak",
+   "ref": "faults.FAULT_INFO.stock_a_weak.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Masyadong mahina ang timpla ng stock tank A"
+  },
+  {
+   "en": "No alarm. EC and pH are in band, but A/B dosing runs about a third higher than usual: the PLC makes up EC with extra B. The crop gets too much of B's nutrients and too little calcium/nitrate.",
+   "ref": "faults.FAULT_INFO.stock_a_weak.symptoms",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Walang alarm. Nasa band ang EC at pH, pero mga isang-katlo na mas mataas kaysa karaniwan ang A/B dosing: dinadagdagan ng PLC ang EC gamit ang sobrang B. Sobra ang nutrients ng B na natatanggap ng tanim at kulang sa calcium/nitrate."
+  },
+  {
+   "en": "Compare today's dosing outputs with the usual; measure the EC of a diluted sample of each stock tank (A and B should match).",
+   "ref": "faults.FAULT_INFO.stock_a_weak.checks",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ikumpara ang dosing output ngayon sa karaniwan; sukatin ang EC ng diluted sample ng bawat stock tank (dapat magkapareho ang A at B)."
+  },
+  {
+   "en": "Mixing error: too little fertiliser or too much water in tank A.",
+   "ref": "faults.FAULT_INFO.stock_a_weak.cause",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mali sa pagtimpla: kulang ang abono o sobra ang tubig sa tangke A."
+  },
+  {
+   "en": "Re-mix tank A to recipe; check with a diluted EC test before connecting it.",
+   "ref": "faults.FAULT_INFO.stock_a_weak.fix",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Timplahin ulit ang tangke A ayon sa recipe; suriin gamit ang diluted EC test bago ikonekta."
+  },
+  {
+   "en": "AIT-301 EC reads 0.4 mS/cm high (calibration drift)",
+   "ref": "faults.FAULT_INFO.ec_reads_high.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "0.4 mS/cm na mataas ang basa ng EC sa AIT-301 (calibration drift)"
+  },
+  {
+   "en": "No alarm. The HMI shows EC exactly on set point and dosing a bit lower than usual, but the crop actually gets EC 2.1 instead of 2.5; growth slows over days.",
+   "ref": "faults.FAULT_INFO.ec_reads_high.symptoms",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Walang alarm. Eksaktong nasa set point ang EC sa HMI at medyo mas mababa ang dosing kaysa karaniwan, pero EC 2.1 talaga ang natatanggap ng tanim imbes na 2.5; bumabagal ang paglaki sa loob ng ilang araw."
+  },
+  {
+   "en": "Measure a sample from a dripper with a calibrated hand-held EC meter and compare with AIT-301.",
+   "ref": "faults.FAULT_INFO.ec_reads_high.checks",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sukatin ang sample mula sa dripper gamit ang calibrated na hand-held EC meter at ikumpara sa AIT-301."
+  },
+  {
+   "en": "Fouled or drifted conductivity cell, wrong temperature compensation.",
+   "ref": "faults.FAULT_INFO.ec_reads_high.cause",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Marumi o nag-drift na conductivity cell, maling temperature compensation."
+  },
+  {
+   "en": "Clean and calibrate with a reference solution; check the dripper EC weekly.",
+   "ref": "faults.FAULT_INFO.ec_reads_high.fix",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Linisin at i-calibrate gamit ang reference solution; suriin ang EC sa dripper linggo-linggo."
+  },
+  {
+   "en": "P-311 dosing pump A tripped",
+   "ref": "faults.FAULT_INFO.p311_trip.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nag-trip ang P-311 dosing pump A"
+  },
+  {
+   "en": "A14 trip: P-311 commanded but no running feedback; locked out until RESET.",
+   "ref": "faults.FAULT_INFO.p311_trip.symptoms",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "A14 trip: inuutusan ang P-311 pero walang running feedback; naka-lock out hanggang RESET."
+  },
+  {
+   "en": "MCB -F311 and the pump's own fault LED; diaphragm and suction (air lock); 230 V at the pump.",
+   "ref": "faults.FAULT_INFO.p311_trip.checks",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "MCB -F311 at ang sariling fault LED ng bomba; diaphragm at suction (air lock); 230 V sa bomba."
+  },
+  {
+   "en": "Overcurrent, pump fault, MCB tripped.",
+   "ref": "faults.FAULT_INFO.p311_trip.cause",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Overcurrent, sira sa bomba, nag-trip ang MCB.",
+   "also": [
+    "faults.FAULT_INFO.p312_trip.cause"
+   ]
+  },
+  {
+   "en": "Repair, reset -F311, RESET A14; prime the pump.",
+   "ref": "faults.FAULT_INFO.p311_trip.fix",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ayusin, i-reset ang -F311, RESET A14; i-prime ang bomba."
+  },
+  {
+   "en": "P-312 dosing pump B tripped",
+   "ref": "faults.FAULT_INFO.p312_trip.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nag-trip ang P-312 dosing pump B"
+  },
+  {
+   "en": "A15 trip: P-312 commanded but no running feedback.",
+   "ref": "faults.FAULT_INFO.p312_trip.symptoms",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "A15 trip: inuutusan ang P-312 pero walang running feedback."
+  },
+  {
+   "en": "MCB -F312, pump fault LED, suction.",
+   "ref": "faults.FAULT_INFO.p312_trip.checks",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "MCB -F312, fault LED ng bomba, suction."
+  },
+  {
+   "en": "Repair, reset -F312, RESET A15; prime the pump.",
+   "ref": "faults.FAULT_INFO.p312_trip.fix",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ayusin, i-reset ang -F312, RESET A15; i-prime ang bomba."
+  },
+  {
+   "en": "P-313 acid pump tripped",
+   "ref": "faults.FAULT_INFO.p313_trip.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nag-trip ang P-313 acid pump"
+  },
+  {
+   "en": "A16 trip: P-313 commanded but no running feedback.",
+   "ref": "faults.FAULT_INFO.p313_trip.symptoms",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "A16 trip: inuutusan ang P-313 pero walang running feedback."
+  },
+  {
+   "en": "MCB -F313, pump fault LED; acid-resistant parts (PPE).",
+   "ref": "faults.FAULT_INFO.p313_trip.checks",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "MCB -F313, fault LED ng bomba; mga piyesang hindi tinatablan ng asido (PPE)."
+  },
+  {
+   "en": "Overcurrent, pump fault, corroded connector.",
+   "ref": "faults.FAULT_INFO.p313_trip.cause",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Overcurrent, sira sa bomba, kinalawang na connector."
+  },
+  {
+   "en": "Repair, reset -F313, RESET A16.",
+   "ref": "faults.FAULT_INFO.p313_trip.fix",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ayusin, i-reset ang -F313, RESET A16."
+  },
+  {
+   "en": "P-201 irrigation pump overload tripped",
+   "ref": "faults.FAULT_INFO.p201_trip.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nag-trip sa overload ang irrigation pump P-201"
+  },
+  {
+   "en": "A04 trip: P-201 commanded but no running feedback; locked out until RESET.",
+   "ref": "faults.FAULT_INFO.p201_trip.symptoms",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "A04 trip: inuutusan ang P-201 pero walang running feedback; naka-lock out hanggang RESET."
+  },
+  {
+   "en": "Motor-protection breaker -Q201 tripped? Current per phase, insulation resistance, pump turning freely.",
+   "ref": "faults.FAULT_INFO.p201_trip.checks",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nag-trip ba ang motor-protection breaker -Q201? Current bawat phase, insulation resistance, malayang umiikot ang bomba."
+  },
+  {
+   "en": "Mechanical overload, blocked impeller, single phasing, winding fault.",
+   "ref": "faults.FAULT_INFO.p201_trip.cause",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mekanikal na overload, barado ang impeller, single phasing, sira sa winding."
+  },
+  {
+   "en": "Fix the cause before resetting -Q201; never just reset repeatedly.",
+   "ref": "faults.FAULT_INFO.p201_trip.fix",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ayusin muna ang sanhi bago i-reset ang -Q201; huwag basta i-reset nang paulit-ulit."
+  },
+  {
+   "en": "Roof vent jammed",
+   "ref": "faults.FAULT_INFO.vent_stuck.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Naipit ang roof vent"
+  },
+  {
+   "en": "A36 lock-out: the vent motor runs but the position and limit switches do not change (travel fault).",
+   "ref": "faults.FAULT_INFO.vent_stuck.symptoms",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "A36 lock-out: umaandar ang vent motor pero hindi nagbabago ang position at limit switches (travel fault)."
+  },
+  {
+   "en": "Look at the vent: rack-and-pinion jammed, broken drive shaft, obstruction, ice/debris. Is the motor turning? (If not, see the motor overload fault.)",
+   "ref": "faults.FAULT_INFO.vent_stuck.checks",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tingnan ang vent: naipit na rack-and-pinion, putol na drive shaft, harang, yelo/kalat. Umiikot ba ang motor? (Kung hindi, tingnan ang motor overload fault.)"
+  },
+  {
+   "en": "Mechanical jam, sheared coupling, broken gear.",
+   "ref": "faults.FAULT_INFO.vent_stuck.cause",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mekanikal na pagkaipit, naputol na coupling, sirang gear."
+  },
+  {
+   "en": "Repair the drive; stroke the vent in CLIM MANUAL; RESET.",
+   "ref": "faults.FAULT_INFO.vent_stuck.fix",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ayusin ang drive; i-stroke ang vent sa CLIM MANUAL; RESET."
+  },
+  {
+   "en": "Vent motor M-511 protection tripped",
+   "ref": "faults.FAULT_INFO.m511_overload.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nag-trip ang protection ng vent motor M-511"
+  },
+  {
+   "en": "A38 lock-out: motor protection -Q511 tripped; the vent cannot move.",
+   "ref": "faults.FAULT_INFO.m511_overload.symptoms",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "A38 lock-out: nag-trip ang motor protection -Q511; hindi makagalaw ang vent."
+  },
+  {
+   "en": "-Q511 trip indicator; current per phase; drive mechanically free?",
+   "ref": "faults.FAULT_INFO.m511_overload.checks",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Trip indicator ng -Q511; current bawat phase; malaya ba ang drive?"
+  },
+  {
+   "en": "Overload from a stiff drive, both contactors pulled in (should be impossible: interlocked), motor fault.",
+   "ref": "faults.FAULT_INFO.m511_overload.cause",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Overload dahil sa matigas na drive, parehong contactor ang humila (dapat imposible: may interlock), sira sa motor."
+  },
+  {
+   "en": "Find the cause, reset -Q511, RESET.",
+   "ref": "faults.FAULT_INFO.m511_overload.fix",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hanapin ang sanhi, i-reset ang -Q511, RESET."
+  },
+  {
+   "en": "Shade net jammed",
+   "ref": "faults.FAULT_INFO.net_stuck.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Naipit ang shade net"
+  },
+  {
+   "en": "A37 lock-out: the net motor runs but no limit switch is reached in 150 s.",
+   "ref": "faults.FAULT_INFO.net_stuck.symptoms",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "A37 lock-out: umaandar ang motor ng net pero walang naabot na limit switch sa loob ng 150 s."
+  },
+  {
+   "en": "Look at the net: snagged fabric, broken wire rope, drive shaft.",
+   "ref": "faults.FAULT_INFO.net_stuck.checks",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tingnan ang net: sumabit na tela, putol na wire rope, drive shaft."
+  },
+  {
+   "en": "Mechanical jam or broken pull wire.",
+   "ref": "faults.FAULT_INFO.net_stuck.cause",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mekanikal na pagkaipit o putol na pull wire."
+  },
+  {
+   "en": "Repair; run the net in CLIM MANUAL; RESET.",
+   "ref": "faults.FAULT_INFO.net_stuck.fix",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ayusin; patakbuhin ang net sa CLIM MANUAL; RESET."
+  },
+  {
+   "en": "Shade net motor M-521 protection tripped",
+   "ref": "faults.FAULT_INFO.m521_overload.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nag-trip ang protection ng shade net motor M-521"
+  },
+  {
+   "en": "A39 lock-out: the net cannot move.",
+   "ref": "faults.FAULT_INFO.m521_overload.symptoms",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "A39 lock-out: hindi makagalaw ang net."
+  },
+  {
+   "en": "-Q521 trip indicator; motor current; net free to move?",
+   "ref": "faults.FAULT_INFO.m521_overload.checks",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Trip indicator ng -Q521; motor current; malayang nakakagalaw ba ang net?"
+  },
+  {
+   "en": "Overload from a snagged net, motor fault.",
+   "ref": "faults.FAULT_INFO.m521_overload.cause",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Overload dahil sa sumabit na net, sira sa motor."
+  },
+  {
+   "en": "Find the cause, reset -Q521, RESET.",
+   "ref": "faults.FAULT_INFO.m521_overload.fix",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hanapin ang sanhi, i-reset ang -Q521, RESET."
+  },
+  {
+   "en": "Exhaust fan F-601 tripped",
+   "ref": "faults.FAULT_INFO.f601_trip.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nag-trip ang exhaust fan F-601"
+  },
+  {
+   "en": "A40 lock-out: F-601 commanded without running feedback; the next fan takes its place in the stage.",
+   "ref": "faults.FAULT_INFO.f601_trip.symptoms",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "A40 lock-out: inuutusan ang F-601 pero walang running feedback; ang kasunod na fan ang pumapalit sa stage."
+  },
+  {
+   "en": "-Q601 trip indicator; belt and bearings; current per phase.",
+   "ref": "faults.FAULT_INFO.f601_trip.checks",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Trip indicator ng -Q601; belt at bearings; current bawat phase."
+  },
+  {
+   "en": "Overload, broken belt jammed in the pulley, bearing seizure.",
+   "ref": "faults.FAULT_INFO.f601_trip.cause",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Overload, putol na belt na naipit sa pulley, na-seize na bearing."
+  },
+  {
+   "en": "Repair, reset -Q601, RESET.",
+   "ref": "faults.FAULT_INFO.f601_trip.fix",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ayusin, i-reset ang -Q601, RESET."
+  },
+  {
+   "en": "Exhaust fan F-602 tripped",
+   "ref": "faults.FAULT_INFO.f602_trip.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nag-trip ang exhaust fan F-602"
+  },
+  {
+   "en": "A41 lock-out: F-602 commanded without running feedback; replaced by the next fan.",
+   "ref": "faults.FAULT_INFO.f602_trip.symptoms",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "A41 lock-out: inuutusan ang F-602 pero walang running feedback; pinapalitan ng kasunod na fan."
+  },
+  {
+   "en": "-Q602 trip indicator; belt and bearings.",
+   "ref": "faults.FAULT_INFO.f602_trip.checks",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Trip indicator ng -Q602; belt at bearings."
+  },
+  {
+   "en": "Overload or mechanical fault.",
+   "ref": "faults.FAULT_INFO.f602_trip.cause",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Overload o mekanikal na sira.",
+   "also": [
+    "faults.FAULT_INFO.f603_trip.cause"
+   ]
+  },
+  {
+   "en": "Repair, reset -Q602, RESET.",
+   "ref": "faults.FAULT_INFO.f602_trip.fix",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ayusin, i-reset ang -Q602, RESET."
+  },
+  {
+   "en": "Exhaust fan F-603 tripped",
+   "ref": "faults.FAULT_INFO.f603_trip.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nag-trip ang exhaust fan F-603"
+  },
+  {
+   "en": "A42 lock-out: F-603 commanded without running feedback.",
+   "ref": "faults.FAULT_INFO.f603_trip.symptoms",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "A42 lock-out: inuutusan ang F-603 pero walang running feedback."
+  },
+  {
+   "en": "-Q603 trip indicator; belt and bearings.",
+   "ref": "faults.FAULT_INFO.f603_trip.checks",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Trip indicator ng -Q603; belt at bearings."
+  },
+  {
+   "en": "Repair, reset -Q603, RESET.",
+   "ref": "faults.FAULT_INFO.f603_trip.fix",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ayusin, i-reset ang -Q603, RESET."
+  },
+  {
+   "en": "Pad pump P-531 tripped",
+   "ref": "faults.FAULT_INFO.p531_trip.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nag-trip ang pad pump P-531"
+  },
+  {
+   "en": "A43 lock-out: the pads stay dry, so pad-and-fan cooling only ventilates.",
+   "ref": "faults.FAULT_INFO.p531_trip.symptoms",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "A43 lock-out: tuyo ang mga pad, kaya hangin lang ang naibibigay ng pad-and-fan cooling."
+  },
+  {
+   "en": "-Q531 trip indicator; pump running dry? sump level; impeller.",
+   "ref": "faults.FAULT_INFO.p531_trip.checks",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Trip indicator ng -Q531; tumatakbo bang tuyo ang bomba? level ng sump; impeller."
+  },
+  {
+   "en": "Overload, dry running, blocked impeller.",
+   "ref": "faults.FAULT_INFO.p531_trip.cause",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Overload, dry running, barado ang impeller."
+  },
+  {
+   "en": "Repair, reset -Q531, RESET.",
+   "ref": "faults.FAULT_INFO.p531_trip.fix",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ayusin, i-reset ang -Q531, RESET."
+  },
+  {
+   "en": "Pad sump low",
+   "ref": "faults.FAULT_INFO.pad_sump_low.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mababa ang pad sump"
+  },
+  {
+   "en": "A44 warning; P-531 blocked (dry-run protection); pads dry out.",
+   "ref": "faults.FAULT_INFO.pad_sump_low.symptoms",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "A44 warning; naka-block ang P-531 (proteksyon laban sa dry-run); natutuyo ang mga pad."
+  },
+  {
+   "en": "Float valve feeding the sump; clean-water supply; leaks.",
+   "ref": "faults.FAULT_INFO.pad_sump_low.checks",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Float valve na nagpapakain sa sump; supply ng malinis na tubig; mga tagas."
+  },
+  {
+   "en": "Stuck float valve, closed supply, leak from the sump.",
+   "ref": "faults.FAULT_INFO.pad_sump_low.cause",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Naipit na float valve, saradong supply, tagas sa sump."
+  },
+  {
+   "en": "Restore the supply; the pump restarts on its own when the level returns.",
+   "ref": "faults.FAULT_INFO.pad_sump_low.fix",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ibalik ang supply; kusang aandar ulit ang bomba pagbalik ng level."
+  },
+  {
+   "en": "Fog pump P-541 tripped",
+   "ref": "faults.FAULT_INFO.p541_trip.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nag-trip ang fog pump P-541"
+  },
+  {
+   "en": "A45 lock-out: P-541 commanded without running feedback; no fogging.",
+   "ref": "faults.FAULT_INFO.p541_trip.symptoms",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "A45 lock-out: inuutusan ang P-541 pero walang running feedback; walang fogging."
+  },
+  {
+   "en": "-Q541 trip indicator; high-pressure pump oil and seals; motor current.",
+   "ref": "faults.FAULT_INFO.p541_trip.checks",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Trip indicator ng -Q541; langis at seals ng high-pressure pump; motor current."
+  },
+  {
+   "en": "Overload or pump fault.",
+   "ref": "faults.FAULT_INFO.p541_trip.cause",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Overload o sira sa bomba."
+  },
+  {
+   "en": "Repair, reset -Q541, RESET.",
+   "ref": "faults.FAULT_INFO.p541_trip.fix",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ayusin, i-reset ang -Q541, RESET."
+  },
+  {
+   "en": "Fog pump inlet starved",
+   "ref": "faults.FAULT_INFO.fog_inlet_low.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Gutom sa tubig ang inlet ng fog pump"
+  },
+  {
+   "en": "A45 lock-out like a pump trip, but -Q541 is not tripped: the pump's low-inlet-pressure switch stops it.",
+   "ref": "faults.FAULT_INFO.fog_inlet_low.symptoms",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "A45 lock-out na parang pump trip, pero hindi nag-trip ang -Q541: ang low-inlet-pressure switch ng bomba ang nagpapahinto rito."
+  },
+  {
+   "en": "Inlet pressure gauge; clean-water supply; the fine filter before the pump.",
+   "ref": "faults.FAULT_INFO.fog_inlet_low.checks",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Inlet pressure gauge; supply ng malinis na tubig; ang fine filter bago ang bomba."
+  },
+  {
+   "en": "Clogged fine filter, closed supply valve, low mains pressure.",
+   "ref": "faults.FAULT_INFO.fog_inlet_low.cause",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Barado ang fine filter, saradong supply valve, mahinang pressure ng mains."
+  },
+  {
+   "en": "Clean the filter or restore the supply; RESET. Never run the HP pump without inlet pressure.",
+   "ref": "faults.FAULT_INFO.fog_inlet_low.fix",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Linisin ang filter o ibalik ang supply; RESET. Huwag kailanman patakbuhin ang HP pump nang walang inlet pressure."
+  },
+  {
+   "en": "TT-501 reads 3 °C low (calibration drift)",
+   "ref": "faults.FAULT_INFO.tt501_reads_low.title",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "3 °C na mababa ang basa ng TT-501 (calibration drift)"
+  },
+  {
+   "en": "No alarm. On a hot day the HMI shows about 30 °C while it is clearly hotter in the house; pad-and-fan cooling never starts and the vents open less than expected.",
+   "ref": "faults.FAULT_INFO.tt501_reads_low.symptoms",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Walang alarm. Sa mainit na araw, mga 30 °C ang palabas ng HMI kahit halatang mas mainit sa greenhouse; hindi umaandar ang pad-and-fan cooling at mas kaunti ang bukas ng vents kaysa inaasahan."
+  },
+  {
+   "en": "Compare TT-501 with a calibrated reference thermometer in the same aspirated box; check the box fan and that the sensor is not in the sun.",
+   "ref": "faults.FAULT_INFO.tt501_reads_low.checks",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ikumpara ang TT-501 sa calibrated na reference thermometer sa parehong aspirated box; suriin ang fan ng box at tiyaking hindi naaarawan ang sensor."
+  },
+  {
+   "en": "Sensor drift, failed aspiration fan (sensor heats unevenly), wrong scaling after replacement.",
+   "ref": "faults.FAULT_INFO.tt501_reads_low.cause",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sensor drift, sirang aspiration fan (hindi pantay ang init ng sensor), maling scaling pagkatapos magpalit."
+  },
+  {
+   "en": "Recalibrate or replace; review the crop for heat stress since the last good calibration.",
+   "ref": "faults.FAULT_INFO.tt501_reads_low.fix",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "I-recalibrate o palitan; suriin ang tanim para sa heat stress mula noong huling maayos na calibration."
+  },
+  {
+   "en": "Refill valve XV-201",
+   "ref": "diagnose.ASSEMBLIES.xv201.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Refill valve XV-201"
+  },
+  {
+   "en": "Tank T-201",
+   "ref": "diagnose.ASSEMBLIES.t201.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tangke T-201"
+  },
+  {
+   "en": "Pump P-201",
+   "ref": "diagnose.ASSEMBLIES.p201.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bomba P-201"
+  },
+  {
+   "en": "Strainer",
+   "ref": "diagnose.ASSEMBLIES.strainer.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Strainer"
+  },
+  {
+   "en": "Pressure PT-201",
+   "ref": "diagnose.ASSEMBLIES.pt201.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pressure PT-201"
+  },
+  {
+   "en": "Flowmeter FT-201",
+   "ref": "diagnose.ASSEMBLIES.ft201.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Flowmeter FT-201"
+  },
+  {
+   "en": "Main line",
+   "ref": "diagnose.ASSEMBLIES.main.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Main line"
+  },
+  {
+   "en": "Return valve XV-301",
+   "ref": "diagnose.ASSEMBLIES.xv301.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Return valve XV-301"
+  },
+  {
+   "en": "Bed 1 drippers",
+   "ref": "diagnose.ASSEMBLIES.z1.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Drippers ng taniman 1"
+  },
+  {
+   "en": "Bed 2 drippers",
+   "ref": "diagnose.ASSEMBLIES.z2.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Drippers ng taniman 2"
+  },
+  {
+   "en": "Bed 3 drippers",
+   "ref": "diagnose.ASSEMBLIES.z3.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Drippers ng taniman 3"
+  },
+  {
+   "en": "Bed 4 drippers",
+   "ref": "diagnose.ASSEMBLIES.z4.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Drippers ng taniman 4"
+  },
+  {
+   "en": "Drain sensor FT-402",
+   "ref": "diagnose.ASSEMBLIES.ft402.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Drain sensor FT-402"
+  },
+  {
+   "en": "Stock tank A",
+   "ref": "diagnose.ASSEMBLIES.tka.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Stock tank A",
+   "also": [
+    "farmsim/diagnose.py:1132"
+   ]
+  },
+  {
+   "en": "Stock tank B",
+   "ref": "diagnose.ASSEMBLIES.tkb.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Stock tank B",
+   "also": [
+    "farmsim/diagnose.py:1134"
+   ]
+  },
+  {
+   "en": "Acid tank",
+   "ref": "diagnose.ASSEMBLIES.tkac.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tangke ng asido"
+  },
+  {
+   "en": "Dosing pumps",
+   "ref": "diagnose.ASSEMBLIES.dosing.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mga dosing pump"
+  },
+  {
+   "en": "EC analyser AIT-301",
+   "ref": "diagnose.ASSEMBLIES.ait301.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "EC analyser AIT-301"
+  },
+  {
+   "en": "pH probes A and B",
+   "ref": "diagnose.ASSEMBLIES.ph.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "pH probe A at B"
+  },
+  {
+   "en": "Sensor box TT/MT-501",
+   "ref": "diagnose.ASSEMBLIES.sbox.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sensor box TT/MT-501"
+  },
+  {
+   "en": "CO2 analyser AT-502",
+   "ref": "diagnose.ASSEMBLIES.at502.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "CO2 analyser AT-502"
+  },
+  {
+   "en": "Roof vent M-511",
+   "ref": "diagnose.ASSEMBLIES.vent.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Roof vent M-511"
+  },
+  {
+   "en": "Shade net M-521",
+   "ref": "diagnose.ASSEMBLIES.net.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Shade net M-521"
+  },
+  {
+   "en": "Exhaust fans",
+   "ref": "diagnose.ASSEMBLIES.fans.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mga exhaust fan"
+  },
+  {
+   "en": "Pad wall, P-531",
+   "ref": "diagnose.ASSEMBLIES.pad.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pad wall, P-531"
+  },
+  {
+   "en": "Fog pump P-541",
+   "ref": "diagnose.ASSEMBLIES.fog.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Fog pump P-541"
+  },
+  {
+   "en": "Weather mast",
+   "ref": "diagnose.ASSEMBLIES.wx.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Weather mast",
+   "also": [
+    "progress.NEIGHBOURS.2.4.2.2"
+   ]
+  },
+  {
+   "en": "PLC cabinet",
+   "ref": "diagnose.ASSEMBLIES.cab.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "PLC cabinet"
+  },
+  {
+   "en": "Look",
+   "ref": "diagnose.METHODS.look",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tingnan"
+  },
+  {
+   "en": "Listen",
+   "ref": "diagnose.METHODS.listen",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pakinggan"
+  },
+  {
+   "en": "Feel",
+   "ref": "diagnose.METHODS.feel",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kapain"
+  },
+  {
+   "en": "Multimeter",
+   "ref": "diagnose.METHODS.meter",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Multimeter",
+   "also": [
+    "progress.TOOLS.1.1"
+   ]
+  },
+  {
+   "en": "Hand meters",
+   "ref": "diagnose.METHODS.gauge",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hand meter",
+   "also": [
+    "progress.TOOLS.3.1"
+   ]
+  },
+  {
+   "en": "Bucket test",
+   "ref": "diagnose.METHODS.bucket",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bucket test"
+  },
+  {
+   "en": "Test run",
+   "ref": "diagnose.METHODS.test",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Test run"
+  },
+  {
+   "en": "PLC I/O",
+   "ref": "diagnose.METHODS.plc",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "PLC I/O"
+  },
+  {
+   "en": "Trend",
+   "ref": "diagnose.METHODS.trend",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Trend"
+  },
+  {
+   "en": "Signal loop open",
+   "ref": "diagnose.MODES.xv201.0.1",
+   "who": "loop",
+   "mood": null,
+   "max": null,
+   "tr": "Bukas ang signal loop",
+   "also": [
+    "diagnose.MODES.pt201.1.1",
+    "diagnose.MODES.ft201.2.1",
+    "diagnose.MODES.ft402.1.1",
+    "diagnose.MODES.ait301.2.1",
+    "diagnose.MODES.at502.1.1"
+   ]
+  },
+  {
+   "en": "Valve does not open",
+   "ref": "diagnose.MODES.xv201.1.1",
+   "who": "noopen",
+   "mood": null,
+   "max": null,
+   "tr": "Ayaw bumukas ng valve"
+  },
+  {
+   "en": "Valve passing",
+   "ref": "diagnose.MODES.xv201.2.1",
+   "who": "passing",
+   "mood": null,
+   "max": null,
+   "tr": "Tumatagas ang valve"
+  },
+  {
+   "en": "Low-level switch LSL-201 reads dry",
+   "ref": "diagnose.MODES.t201.0.1",
+   "who": "lsl",
+   "mood": null,
+   "max": null,
+   "tr": "Tuyo ang basa ng low-level switch LSL-201"
+  },
+  {
+   "en": "Signal loop open (LT-201)",
+   "ref": "diagnose.MODES.t201.1.1",
+   "who": "loop",
+   "mood": null,
+   "max": null,
+   "tr": "Bukas ang signal loop (LT-201)"
+  },
+  {
+   "en": "Tank leaking",
+   "ref": "diagnose.MODES.t201.2.1",
+   "who": "leak",
+   "mood": null,
+   "max": null,
+   "tr": "Tumutulo ang tangke"
+  },
+  {
+   "en": "Contactor welded",
+   "ref": "diagnose.MODES.p201.0.1",
+   "who": "welded",
+   "mood": null,
+   "max": null,
+   "tr": "Na-weld ang contactor"
+  },
+  {
+   "en": "Impeller worn",
+   "ref": "diagnose.MODES.p201.1.1",
+   "who": "impeller",
+   "mood": null,
+   "max": null,
+   "tr": "Pudpod ang impeller"
+  },
+  {
+   "en": "Motor protection tripped",
+   "ref": "diagnose.MODES.p201.2.1",
+   "who": "trip",
+   "mood": null,
+   "max": null,
+   "tr": "Nag-trip ang motor protection",
+   "also": [
+    "diagnose.MODES.vent.2.1",
+    "diagnose.MODES.net.0.1"
+   ]
+  },
+  {
+   "en": "Header valve left closed",
+   "ref": "diagnose.MODES.strainer.0.1",
+   "who": "valve",
+   "mood": null,
+   "max": null,
+   "tr": "Naiwang sarado ang header valve"
+  },
+  {
+   "en": "Strainer clogged",
+   "ref": "diagnose.MODES.strainer.1.1",
+   "who": "clogged",
+   "mood": null,
+   "max": null,
+   "tr": "Barado ang strainer"
+  },
+  {
+   "en": "Reads high (calibration)",
+   "ref": "diagnose.MODES.pt201.0.1",
+   "who": "high",
+   "mood": null,
+   "max": null,
+   "tr": "Mataas ang basa (calibration)",
+   "also": [
+    "diagnose.MODES.ft201.0.1"
+   ]
+  },
+  {
+   "en": "Reads low",
+   "ref": "diagnose.MODES.ft201.1.1",
+   "who": "low",
+   "mood": null,
+   "max": null,
+   "tr": "Mababa ang basa",
+   "also": [
+    "diagnose.MODES.ait301.1.1"
+   ]
+  },
+  {
+   "en": "Air lock",
+   "ref": "diagnose.MODES.main.0.1",
+   "who": "air",
+   "mood": null,
+   "max": null,
+   "tr": "Air lock"
+  },
+  {
+   "en": "Burst / split pipe",
+   "ref": "diagnose.MODES.main.1.1",
+   "who": "burst",
+   "mood": null,
+   "max": null,
+   "tr": "Pumutok / biyak na tubo"
+  },
+  {
+   "en": "Seat passing (leaks when closed)",
+   "ref": "diagnose.MODES.xv301.0.1",
+   "who": "passing",
+   "mood": null,
+   "max": null,
+   "tr": "Tumatagas ang seat (tumutulo kahit sarado)"
+  },
+  {
+   "en": "Stuck closed",
+   "ref": "diagnose.MODES.xv301.1.1",
+   "who": "stuck",
+   "mood": null,
+   "max": null,
+   "tr": "Naipit nang sarado"
+  },
+  {
+   "en": "Drippers clogged",
+   "ref": "diagnose.MODES.z1.0.1",
+   "who": "clog",
+   "mood": null,
+   "max": null,
+   "tr": "Barado ang mga dripper",
+   "also": [
+    "diagnose.MODES.z3.0.1",
+    "diagnose.MODES.z4.0.1"
+   ]
+  },
+  {
+   "en": "Lateral off / leak",
+   "ref": "diagnose.MODES.z1.1.1",
+   "who": "lateral",
+   "mood": null,
+   "max": null,
+   "tr": "Natanggal ang lateral / tagas",
+   "also": [
+    "diagnose.MODES.z2.1.1",
+    "diagnose.MODES.z3.1.1",
+    "diagnose.MODES.z4.1.1"
+   ]
+  },
+  {
+   "en": "Drippers partly clogged",
+   "ref": "diagnose.MODES.z2.0.1",
+   "who": "partclog",
+   "mood": null,
+   "max": null,
+   "tr": "Bahagyang barado ang mga dripper"
+  },
+  {
+   "en": "Gutter blocked",
+   "ref": "diagnose.MODES.ft402.0.1",
+   "who": "gutter",
+   "mood": null,
+   "max": null,
+   "tr": "Barado ang gutter"
+  },
+  {
+   "en": "Mixed too strong",
+   "ref": "diagnose.MODES.tka.0.1",
+   "who": "strong",
+   "mood": null,
+   "max": null,
+   "tr": "Masyadong matapang ang timpla"
+  },
+  {
+   "en": "Mixed too weak",
+   "ref": "diagnose.MODES.tka.1.1",
+   "who": "weak",
+   "mood": null,
+   "max": null,
+   "tr": "Masyadong mahina ang timpla",
+   "also": [
+    "diagnose.MODES.tkb.0.1"
+   ]
+  },
+  {
+   "en": "Tank empty",
+   "ref": "diagnose.MODES.tka.2.1",
+   "who": "empty",
+   "mood": null,
+   "max": null,
+   "tr": "Ubos ang tangke",
+   "also": [
+    "diagnose.MODES.tkb.1.1",
+    "diagnose.MODES.tkac.1.1"
+   ]
+  },
+  {
+   "en": "Acid too weak",
+   "ref": "diagnose.MODES.tkac.0.1",
+   "who": "weakacid",
+   "mood": null,
+   "max": null,
+   "tr": "Masyadong mahina ang asido"
+  },
+  {
+   "en": "P-311 (A) tripped",
+   "ref": "diagnose.MODES.dosing.0.1",
+   "who": "p311",
+   "mood": null,
+   "max": null,
+   "tr": "Nag-trip ang P-311 (A)"
+  },
+  {
+   "en": "P-312 (B) tripped",
+   "ref": "diagnose.MODES.dosing.1.1",
+   "who": "p312",
+   "mood": null,
+   "max": null,
+   "tr": "Nag-trip ang P-312 (B)"
+  },
+  {
+   "en": "P-313 (acid) tripped",
+   "ref": "diagnose.MODES.dosing.2.1",
+   "who": "p313",
+   "mood": null,
+   "max": null,
+   "tr": "Nag-trip ang P-313 (asido)"
+  },
+  {
+   "en": "Pump lost prime",
+   "ref": "diagnose.MODES.dosing.3.1",
+   "who": "prime",
+   "mood": null,
+   "max": null,
+   "tr": "Nawalan ng prime ang bomba"
+  },
+  {
+   "en": "Reads high (calibration drift)",
+   "ref": "diagnose.MODES.ait301.0.1",
+   "who": "high",
+   "mood": null,
+   "max": null,
+   "tr": "Mataas ang basa (calibration drift)"
+  },
+  {
+   "en": "Probe A drifting",
+   "ref": "diagnose.MODES.ph.0.1",
+   "who": "adrift",
+   "mood": null,
+   "max": null,
+   "tr": "Nagda-drift ang probe A"
+  },
+  {
+   "en": "Probe A loop open",
+   "ref": "diagnose.MODES.ph.1.1",
+   "who": "aloop",
+   "mood": null,
+   "max": null,
+   "tr": "Bukas ang loop ng probe A"
+  },
+  {
+   "en": "Probe B drifting",
+   "ref": "diagnose.MODES.ph.2.1",
+   "who": "bdrift",
+   "mood": null,
+   "max": null,
+   "tr": "Nagda-drift ang probe B"
+  },
+  {
+   "en": "Probe B loop open",
+   "ref": "diagnose.MODES.ph.3.1",
+   "who": "bloop",
+   "mood": null,
+   "max": null,
+   "tr": "Bukas ang loop ng probe B"
+  },
+  {
+   "en": "Aspiration fan stopped",
+   "ref": "diagnose.MODES.sbox.0.1",
+   "who": "fan",
+   "mood": null,
+   "max": null,
+   "tr": "Huminto ang aspiration fan"
+  },
+  {
+   "en": "Humidity MT-501 loop open",
+   "ref": "diagnose.MODES.sbox.1.1",
+   "who": "hloop",
+   "mood": null,
+   "max": null,
+   "tr": "Bukas ang loop ng humidity MT-501"
+  },
+  {
+   "en": "Temperature TT-501 loop open",
+   "ref": "diagnose.MODES.sbox.2.1",
+   "who": "tloop",
+   "mood": null,
+   "max": null,
+   "tr": "Bukas ang loop ng temperature TT-501"
+  },
+  {
+   "en": "Temperature reads low (drift)",
+   "ref": "diagnose.MODES.sbox.3.1",
+   "who": "tlow",
+   "mood": null,
+   "max": null,
+   "tr": "Mababa ang basa ng temperatura (drift)"
+  },
+  {
+   "en": "Sample filter blocked",
+   "ref": "diagnose.MODES.at502.0.1",
+   "who": "filter",
+   "mood": null,
+   "max": null,
+   "tr": "Barado ang sample filter"
+  },
+  {
+   "en": "Drive jammed",
+   "ref": "diagnose.MODES.vent.0.1",
+   "who": "jam",
+   "mood": null,
+   "max": null,
+   "tr": "Naipit ang drive"
+  },
+  {
+   "en": "Limit switch out of place",
+   "ref": "diagnose.MODES.vent.1.1",
+   "who": "limit",
+   "mood": null,
+   "max": null,
+   "tr": "Wala sa puwesto ang limit switch"
+  },
+  {
+   "en": "Position transmitter ZT-511 loop open",
+   "ref": "diagnose.MODES.vent.3.1",
+   "who": "zloop",
+   "mood": null,
+   "max": null,
+   "tr": "Bukas ang loop ng position transmitter ZT-511"
+  },
+  {
+   "en": "Net jammed",
+   "ref": "diagnose.MODES.net.1.1",
+   "who": "jam",
+   "mood": null,
+   "max": null,
+   "tr": "Naipit ang net"
+  },
+  {
+   "en": "Belt slipping",
+   "ref": "diagnose.MODES.fans.0.1",
+   "who": "belt",
+   "mood": null,
+   "max": null,
+   "tr": "Dumudulas ang belt"
+  },
+  {
+   "en": "F-601 tripped",
+   "ref": "diagnose.MODES.fans.1.1",
+   "who": "f601",
+   "mood": null,
+   "max": null,
+   "tr": "Nag-trip ang F-601"
+  },
+  {
+   "en": "F-602 tripped",
+   "ref": "diagnose.MODES.fans.2.1",
+   "who": "f602",
+   "mood": null,
+   "max": null,
+   "tr": "Nag-trip ang F-602"
+  },
+  {
+   "en": "F-603 tripped",
+   "ref": "diagnose.MODES.fans.3.1",
+   "who": "f603",
+   "mood": null,
+   "max": null,
+   "tr": "Nag-trip ang F-603"
+  },
+  {
+   "en": "Pad pump tripped",
+   "ref": "diagnose.MODES.pad.0.1",
+   "who": "trip",
+   "mood": null,
+   "max": null,
+   "tr": "Nag-trip ang pad pump"
+  },
+  {
+   "en": "Pads scaled",
+   "ref": "diagnose.MODES.pad.1.1",
+   "who": "scaled",
+   "mood": null,
+   "max": null,
+   "tr": "May scale ang mga pad"
+  },
+  {
+   "en": "Sump low (float valve / supply)",
+   "ref": "diagnose.MODES.pad.2.1",
+   "who": "sump",
+   "mood": null,
+   "max": null,
+   "tr": "Mababa ang sump (float valve / supply)"
+  },
+  {
+   "en": "Fog pump tripped",
+   "ref": "diagnose.MODES.fog.0.1",
+   "who": "trip",
+   "mood": null,
+   "max": null,
+   "tr": "Nag-trip ang fog pump"
+  },
+  {
+   "en": "Inlet starved (filter / supply)",
+   "ref": "diagnose.MODES.fog.1.1",
+   "who": "inlet",
+   "mood": null,
+   "max": null,
+   "tr": "Gutom ang inlet (filter / supply)"
+  },
+  {
+   "en": "Nozzles blocked",
+   "ref": "diagnose.MODES.fog.2.1",
+   "who": "nozzles",
+   "mood": null,
+   "max": null,
+   "tr": "Barado ang mga nozzle"
+  },
+  {
+   "en": "Outside temp/RH loop open",
+   "ref": "diagnose.MODES.wx.0.1",
+   "who": "tloop",
+   "mood": null,
+   "max": null,
+   "tr": "Bukas ang loop ng temp/RH sa labas"
+  },
+  {
+   "en": "Radiation RT-101 loop open",
+   "ref": "diagnose.MODES.wx.1.1",
+   "who": "rloop",
+   "mood": null,
+   "max": null,
+   "tr": "Bukas ang loop ng radiation RT-101"
+  },
+  {
+   "en": "Rain contact wire broken",
+   "ref": "diagnose.MODES.wx.2.1",
+   "who": "rain",
+   "mood": null,
+   "max": null,
+   "tr": "Putol ang wire ng rain contact"
+  },
+  {
+   "en": "Wind ST-101 loop open",
+   "ref": "diagnose.MODES.wx.3.1",
+   "who": "wloop",
+   "mood": null,
+   "max": null,
+   "tr": "Bukas ang loop ng wind ST-101"
+  },
+  {
+   "en": "E-stop pressed / safety circuit open",
+   "ref": "diagnose.MODES.cab.0.1",
+   "who": "estop",
+   "mood": null,
+   "max": null,
+   "tr": "Pinindot ang E-stop / bukas ang safety circuit"
+  },
+  {
+   "en": "PLC in STOP",
+   "ref": "diagnose.MODES.cab.2.1",
+   "who": "stop",
+   "mood": null,
+   "max": null,
+   "tr": "Nasa STOP ang PLC"
+  },
+  {
+   "en": "An E-stop was pressed, or the safety circuit opened",
+   "ref": "diagnose.DIAG.estop.why.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "May pumindot ng E-stop, o bumukas ang safety circuit"
+  },
+  {
+   "en": "safety relay -K0 drops out and cuts every output",
+   "ref": "diagnose.DIAG.estop.why.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "bumibitaw ang safety relay -K0 at pinuputol ang lahat ng output"
+  },
+  {
+   "en": "A00, every output off, RESET refused",
+   "ref": "diagnose.DIAG.estop.why.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "A00, patay lahat ng output, ayaw ng RESET"
+  },
+  {
+   "en": "Dirty or failed low-level switch",
+   "ref": "diagnose.DIAG.lsl201_dry.why.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Marumi o sirang low-level switch"
+  },
+  {
+   "en": "LSL-201 reports dry with water in the tank",
+   "ref": "diagnose.DIAG.lsl201_dry.why.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "'tuyo' ang ulat ng LSL-201 kahit may tubig sa tangke"
+  },
+  {
+   "en": "A02 trip, P-201 blocked by dry-run protection",
+   "ref": "diagnose.DIAG.lsl201_dry.why.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "A02 trip, naka-block ang P-201 ng dry-run protection"
+  },
+  {
+   "en": "Burnt solenoid coil on XV-201",
+   "ref": "diagnose.DIAG.refill_fail.why.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sunog na solenoid coil sa XV-201"
+  },
+  {
+   "en": "the PLC calls the valve but it never opens",
+   "ref": "diagnose.DIAG.refill_fail.why.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "inuutusan ng PLC ang valve pero hindi ito bumubukas"
+  },
+  {
+   "en": "the tank keeps falling, A03 after 10 min",
+   "ref": "diagnose.DIAG.refill_fail.why.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "patuloy na bumababa ang tangke, A03 pagkalipas ng 10 min"
+  },
+  {
+   "en": "The I/O coupler lost its time source",
+   "ref": "diagnose.DIAG.clock_frozen.why.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nawalan ng time source ang I/O coupler"
+  },
+  {
+   "en": "the clock the PLC reads stops counting",
+   "ref": "diagnose.DIAG.clock_frozen.why.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "tumitigil sa pagbilang ang orasang binabasa ng PLC"
+  },
+  {
+   "en": "A01 after 150 s, watering falls back to daylight",
+   "ref": "diagnose.DIAG.clock_frozen.why.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "A01 pagkalipas ng 150 s, sa daylight na nakabatay ang dilig"
+  },
+  {
+   "en": "Broken cable or wet junction box",
+   "ref": "diagnose.DIAG.lt201_break.why.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Putol na cable o basang junction box"
+  },
+  {
+   "en": "LT-201 sends 0 mA: an open loop (NE 43)",
+   "ref": "diagnose.DIAG.lt201_break.why.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "0 mA ang padala ng LT-201: bukas na loop (NE 43)"
+  },
+  {
+   "en": "A20, level frozen on the HMI, refill blocked",
+   "ref": "diagnose.DIAG.lt201_break.why.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "A20, nakatigil ang level sa HMI, naka-block ang refill"
+  },
+  {
+   "en": "Broken cable or flowmeter electronics",
+   "ref": "diagnose.DIAG.ft201_break.why.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Putol na cable o electronics ng flowmeter"
+  },
+  {
+   "en": "FT-201 sends 0 mA, the PLC loses the flow",
+   "ref": "diagnose.DIAG.ft201_break.why.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "0 mA ang padala ng FT-201, nawawala sa PLC ang flow"
+  },
+  {
+   "en": "A21 trip: no metering, no dosing",
+   "ref": "diagnose.DIAG.ft201_break.why.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "A21 trip: walang metering, walang dosing"
+  },
+  {
+   "en": "Broken cable or failed transmitter",
+   "ref": "diagnose.DIAG.pt201_break.why.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Putol na cable o sirang transmitter"
+  },
+  {
+   "en": "PT-201 sends 0 mA, pressure protection is lost",
+   "ref": "diagnose.DIAG.pt201_break.why.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "0 mA ang padala ng PT-201, nawawala ang pressure protection"
+  },
+  {
+   "en": "A22 trip, the pump is blocked",
+   "ref": "diagnose.DIAG.pt201_break.why.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "A22 trip, naka-block ang bomba"
+  },
+  {
+   "en": "Broken cable from the EC analyser",
+   "ref": "diagnose.DIAG.ec_break.why.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Putol na cable mula sa EC analyser"
+  },
+  {
+   "en": "AIT-301 sends 0 mA though its display works",
+   "ref": "diagnose.DIAG.ec_break.why.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "0 mA ang padala ng AIT-301 kahit gumagana ang display nito"
+  },
+  {
+   "en": "A23 trip, A/B dosing blocked",
+   "ref": "diagnose.DIAG.ec_break.why.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "A23 trip, naka-block ang A/B dosing"
+  },
+  {
+   "en": "Chafed cable on probe A",
+   "ref": "diagnose.DIAG.ph_a_break.why.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Gasgas na cable sa probe A"
+  },
+  {
+   "en": "AIT-302 sends 0 mA, the PLC runs on probe B alone",
+   "ref": "diagnose.DIAG.ph_a_break.why.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "0 mA ang padala ng AIT-302, sa probe B na lang tumatakbo ang PLC"
+  },
+  {
+   "en": "A24 warning, irrigation carries on",
+   "ref": "diagnose.DIAG.ph_a_break.why.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "A24 warning, tuloy ang irrigation"
+  },
+  {
+   "en": "Broken cable on probe B",
+   "ref": "diagnose.DIAG.ph_b_break.why.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Putol na cable sa probe B"
+  },
+  {
+   "en": "AIT-303 sends 0 mA, the PLC runs on probe A alone",
+   "ref": "diagnose.DIAG.ph_b_break.why.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "0 mA ang padala ng AIT-303, sa probe A na lang tumatakbo ang PLC"
+  },
+  {
+   "en": "A25 warning, irrigation carries on",
+   "ref": "diagnose.DIAG.ph_b_break.why.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "A25 warning, tuloy ang irrigation"
+  },
+  {
+   "en": "Drain sensor packed with substrate fines",
+   "ref": "diagnose.DIAG.ft402_break.why.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Siksik sa pinong substrate ang drain sensor"
+  },
+  {
+   "en": "FT-402 sends 0 mA",
+   "ref": "diagnose.DIAG.ft402_break.why.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "0 mA ang padala ng FT-402"
+  },
+  {
+   "en": "A27 warning, drain % stops updating",
+   "ref": "diagnose.DIAG.ft402_break.why.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "A27 warning, hindi na nag-a-update ang drain %"
+  },
+  {
+   "en": "Cable to the pyranometer cut",
+   "ref": "diagnose.DIAG.rt101_break.why.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Naputol ang cable papunta sa pyranometer"
+  },
+  {
+   "en": "RT-101 sends 0 mA, the light sum freezes",
+   "ref": "diagnose.DIAG.rt101_break.why.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "0 mA ang padala ng RT-101, nakatigil ang light sum"
+  },
+  {
+   "en": "A29, watering only on the longest interval",
+   "ref": "diagnose.DIAG.rt101_break.why.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "A29, dilig sa pinakamahabang interval lang"
+  },
+  {
+   "en": "Anemometer cable broken",
+   "ref": "diagnose.DIAG.st101_break.why.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Putol ang cable ng anemometer"
+  },
+  {
+   "en": "fail-safe: no wind signal is taken as a storm",
+   "ref": "diagnose.DIAG.st101_break.why.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "fail-safe: kapag walang wind signal, bagyo ang turing"
+  },
+  {
+   "en": "A30, vents shut and net in on a calm day",
+   "ref": "diagnose.DIAG.st101_break.why.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "A30, sarado ang vents at nakarolyo ang net kahit kalmado"
+  },
+  {
+   "en": "Shared cable to the outside sensor cut",
+   "ref": "diagnose.DIAG.tt101_break.why.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Naputol ang shared cable papunta sa outside sensor"
+  },
+  {
+   "en": "TT-101 and MT-101 both send 0 mA",
+   "ref": "diagnose.DIAG.tt101_break.why.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "parehong 0 mA ang padala ng TT-101 at MT-101"
+  },
+  {
+   "en": "A31, outside values frozen",
+   "ref": "diagnose.DIAG.tt101_break.why.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "A31, nakatigil ang mga value sa labas"
+  },
+  {
+   "en": "Cable along the truss broken",
+   "ref": "diagnose.DIAG.tt501_break.why.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Putol ang cable sa kahabaan ng truss"
+  },
+  {
+   "en": "TT-501 sends 0 mA, the climate runs on a fallback",
+   "ref": "diagnose.DIAG.tt501_break.why.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "0 mA ang padala ng TT-501, naka-fallback ang climate"
+  },
+  {
+   "en": "A32, temperature fallback, fogging blocked",
+   "ref": "diagnose.DIAG.tt501_break.why.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "A32, temperature fallback, naka-block ang fogging"
+  },
+  {
+   "en": "Humidity sensor aged out",
+   "ref": "diagnose.DIAG.mt501_break.why.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Laspag na sa edad ang humidity sensor"
+  },
+  {
+   "en": "MT-501 sends 0 mA",
+   "ref": "diagnose.DIAG.mt501_break.why.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "0 mA ang padala ng MT-501"
+  },
+  {
+   "en": "A33, humidity venting and fogging blocked",
+   "ref": "diagnose.DIAG.mt501_break.why.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "A33, naka-block ang humidity venting at fogging"
+  },
+  {
+   "en": "Cable to the CO2 analyser broken",
+   "ref": "diagnose.DIAG.at502_break.why.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Putol ang cable papunta sa CO2 analyser"
+  },
+  {
+   "en": "AT-502 sends 0 mA",
+   "ref": "diagnose.DIAG.at502_break.why.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "0 mA ang padala ng AT-502"
+  },
+  {
+   "en": "A34, CO2 display frozen",
+   "ref": "diagnose.DIAG.at502_break.why.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "A34, nakatigil ang CO2 display"
+  },
+  {
+   "en": "Position transmitter cable broken",
+   "ref": "diagnose.DIAG.zt511_break.why.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Putol ang cable ng position transmitter"
+  },
+  {
+   "en": "ZT-511 sends 0 mA, the positioner loses feedback",
+   "ref": "diagnose.DIAG.zt511_break.why.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "0 mA ang padala ng ZT-511, nawawalan ng feedback ang positioner"
+  },
+  {
+   "en": "A35, the vent only drives to its limits",
+   "ref": "diagnose.DIAG.zt511_break.why.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "A35, hanggang limit lang ang takbo ng vent"
+  },
+  {
+   "en": "Old PE main split under a pressure surge",
+   "ref": "diagnose.DIAG.burst_pipe.why.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Biniyak ng pressure surge ang lumang PE main"
+  },
+  {
+   "en": "water escapes before it reaches any bed",
+   "ref": "diagnose.DIAG.burst_pipe.why.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "tumatakas ang tubig bago umabot sa kahit anong taniman"
+  },
+  {
+   "en": "A06: pressure low, flow higher than any bed explains",
+   "ref": "diagnose.DIAG.burst_pipe.why.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "A06: mababa ang pressure, mas mataas ang flow kaysa kaya ng kahit anong taniman"
+  },
+  {
+   "en": "Sand and algae caked on the screen",
+   "ref": "diagnose.DIAG.blocked_line.why.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Buhangin at lumot na nanigas sa screen"
+  },
+  {
+   "en": "the pump pushes against a closed path",
+   "ref": "diagnose.DIAG.blocked_line.why.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "tumutulak ang bomba sa saradong daan"
+  },
+  {
+   "en": "A05: pressure high with almost no flow",
+   "ref": "diagnose.DIAG.blocked_line.why.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "A05: mataas ang pressure pero halos walang flow"
+  },
+  {
+   "en": "Calcium phosphate crust in the drippers",
+   "ref": "diagnose.DIAG.z3_clogged.why.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Crust ng calcium phosphate sa mga dripper"
+  },
+  {
+   "en": "bed 3 drippers pass about half their flow",
+   "ref": "diagnose.DIAG.z3_clogged.why.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "mga kalahati lang ng flow ang nailalabas ng drippers ng taniman 3"
+  },
+  {
+   "en": "A18 flow low on bed 3, long shots",
+   "ref": "diagnose.DIAG.z3_clogged.why.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "A18 flow low sa taniman 3, mahahabang shot"
+  },
+  {
+   "en": "A lateral pulled off its connector",
+   "ref": "diagnose.DIAG.z4_leak.why.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lateral na natanggal sa connector nito"
+  },
+  {
+   "en": "water pours out of the open end",
+   "ref": "diagnose.DIAG.z4_leak.why.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "bumubulwak ang tubig sa bukas na dulo"
+  },
+  {
+   "en": "A17 flow high on bed 4, a puddle, dry plants",
+   "ref": "diagnose.DIAG.z4_leak.why.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "A17 flow high sa taniman 4, may putik, tuyong halaman"
+  },
+  {
+   "en": "Early deposits in the bed 2 drippers",
+   "ref": "diagnose.DIAG.z2_partly_clogged.why.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Maagang deposito sa drippers ng taniman 2"
+  },
+  {
+   "en": "bed 2 passes about 18 % less than its reference",
+   "ref": "diagnose.DIAG.z2_partly_clogged.why.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "mga 18 % na kulang ang flow ng taniman 2 sa reference nito"
+  },
+  {
+   "en": "no alarm (needs 25 %), slow shots, midday wilt",
+   "ref": "diagnose.DIAG.z2_partly_clogged.why.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "walang alarm (25 % ang kailangan), mabagal na shot, lanta pagtanghali"
+  },
+  {
+   "en": "Debris on the XV-301 seat",
+   "ref": "diagnose.DIAG.xv301_passing.why.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dumi sa seat ng XV-301"
+  },
+  {
+   "en": "part of the pump flow goes back to T-201, FT-201 counts it",
+   "ref": "diagnose.DIAG.xv301_passing.why.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "bumabalik sa T-201 ang bahagi ng flow ng bomba, binibilang ito ng FT-201"
+  },
+  {
+   "en": "every bed reads about 20 % high, shots end early",
+   "ref": "diagnose.DIAG.xv301_passing.why.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "mga 20 % na mataas ang basa ng bawat taniman, maagang natatapos ang shot"
+  },
+  {
+   "en": "Wrong K-factor after a swap",
+   "ref": "diagnose.DIAG.ft201_reads_high.why.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Maling K-factor pagkatapos magpalit"
+  },
+  {
+   "en": "FT-201 counts 120 L for every 100 L",
+   "ref": "diagnose.DIAG.ft201_reads_high.why.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "120 L ang bilang ng FT-201 sa bawat 100 L"
+  },
+  {
+   "en": "every bed reads +20 %, but the return line is quiet",
+   "ref": "diagnose.DIAG.ft201_reads_high.why.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "+20 % ang basa ng bawat taniman, pero tahimik ang return line"
+  },
+  {
+   "en": "Mechanical overload on the pump",
+   "ref": "diagnose.DIAG.p201_trip.why.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mekanikal na overload sa bomba"
+  },
+  {
+   "en": "motor protection -Q201 opens, the contactor gets no answer",
+   "ref": "diagnose.DIAG.p201_trip.why.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "bumubukas ang motor protection -Q201, walang sagot sa contactor"
+  },
+  {
+   "en": "A04: P-201 called, no running feedback",
+   "ref": "diagnose.DIAG.p201_trip.why.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "A04: inuutusan ang P-201, walang running feedback"
+  },
+  {
+   "en": "Stock A used up",
+   "ref": "diagnose.DIAG.stock_a_empty.why.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Naubos ang stock A"
+  },
+  {
+   "en": "LSL-311 drops, A and B dosing stop together",
+   "ref": "diagnose.DIAG.stock_a_empty.why.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "bumababa ang LSL-311, sabay humihinto ang A at B dosing"
+  },
+  {
+   "en": "A11, then EC out of band and A10",
+   "ref": "diagnose.DIAG.stock_a_empty.why.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "A11, saka labas sa band ang EC at A10"
+  },
+  {
+   "en": "Stock B used up",
+   "ref": "diagnose.DIAG.stock_b_empty.why.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Naubos ang stock B"
+  },
+  {
+   "en": "LSL-312 drops, A and B dosing stop together",
+   "ref": "diagnose.DIAG.stock_b_empty.why.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "bumababa ang LSL-312, sabay humihinto ang A at B dosing"
+  },
+  {
+   "en": "A12, then EC out of band and A10",
+   "ref": "diagnose.DIAG.stock_b_empty.why.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "A12, saka labas sa band ang EC at A10"
+  },
+  {
+   "en": "Acid used up",
+   "ref": "diagnose.DIAG.acid_empty.why.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Naubos ang asido"
+  },
+  {
+   "en": "LSL-313 drops, acid dosing stops",
+   "ref": "diagnose.DIAG.acid_empty.why.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "bumababa ang LSL-313, humihinto ang acid dosing"
+  },
+  {
+   "en": "A13, pH rises out of band, A10",
+   "ref": "diagnose.DIAG.acid_empty.why.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "A13, tumataas ang pH palabas ng band, A10"
+  },
+  {
+   "en": "Tank A mixed with too much water",
+   "ref": "diagnose.DIAG.stock_a_weak.why.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sobra ang tubig sa timpla ng tangke A"
+  },
+  {
+   "en": "the EC loop makes up with extra A and B",
+   "ref": "diagnose.DIAG.stock_a_weak.why.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "pinupunan ng EC loop gamit ang dagdag na A at B"
+  },
+  {
+   "en": "dosing a third above usual, EC still on set point",
+   "ref": "diagnose.DIAG.stock_a_weak.why.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "dosing na isang-katlo ang lampas sa karaniwan, pero nasa set point pa rin ang EC"
+  },
+  {
+   "en": "Fouled conductivity cell",
+   "ref": "diagnose.DIAG.ec_reads_high.why.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Maruming conductivity cell"
+  },
+  {
+   "en": "AIT-301 reads 0.4 high, the loop doses less",
+   "ref": "diagnose.DIAG.ec_reads_high.why.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "0.4 na mataas ang basa ng AIT-301, mas kaunti ang dose ng loop"
+  },
+  {
+   "en": "EC on set point on the HMI, the crop gets 0.4 less",
+   "ref": "diagnose.DIAG.ec_reads_high.why.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "nasa set point ang EC sa HMI, 0.4 na kulang ang natatanggap ng tanim"
+  },
+  {
+   "en": "Ageing glass electrode on probe B",
+   "ref": "diagnose.DIAG.ph_b_drift.why.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lumang glass electrode sa probe B"
+  },
+  {
+   "en": "probe B reads about 0.6 pH off",
+   "ref": "diagnose.DIAG.ph_b_drift.why.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "mga 0.6 pH ang layo ng basa ng probe B"
+  },
+  {
+   "en": "A09: the probes disagree, the alarm can't say which",
+   "ref": "diagnose.DIAG.ph_b_drift.why.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "A09: hindi magkasundo ang mga probe, hindi masabi ng alarm kung alin"
+  },
+  {
+   "en": "Overcurrent in dosing pump A",
+   "ref": "diagnose.DIAG.p311_trip.why.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Overcurrent sa dosing pump A"
+  },
+  {
+   "en": "MCB -F311 trips, no running feedback",
+   "ref": "diagnose.DIAG.p311_trip.why.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "nag-trip ang MCB -F311, walang running feedback"
+  },
+  {
+   "en": "A14 lock-out",
+   "ref": "diagnose.DIAG.p311_trip.why.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "A14 lock-out"
+  },
+  {
+   "en": "Overcurrent in dosing pump B",
+   "ref": "diagnose.DIAG.p312_trip.why.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Overcurrent sa dosing pump B"
+  },
+  {
+   "en": "MCB -F312 trips, no running feedback",
+   "ref": "diagnose.DIAG.p312_trip.why.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "nag-trip ang MCB -F312, walang running feedback"
+  },
+  {
+   "en": "A15 lock-out",
+   "ref": "diagnose.DIAG.p312_trip.why.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "A15 lock-out"
+  },
+  {
+   "en": "Corroded connector on the acid pump",
+   "ref": "diagnose.DIAG.p313_trip.why.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kinalawang na connector sa acid pump"
+  },
+  {
+   "en": "MCB -F313 trips, no running feedback",
+   "ref": "diagnose.DIAG.p313_trip.why.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "nag-trip ang MCB -F313, walang running feedback"
+  },
+  {
+   "en": "A16 lock-out",
+   "ref": "diagnose.DIAG.p313_trip.why.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "A16 lock-out"
+  },
+  {
+   "en": "Sheared coupling on the rack drive",
+   "ref": "diagnose.DIAG.vent_stuck.why.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Naputol na coupling sa rack drive"
+  },
+  {
+   "en": "the motor turns, the vent does not",
+   "ref": "diagnose.DIAG.vent_stuck.why.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "umiikot ang motor, ang vent hindi"
+  },
+  {
+   "en": "A36 travel fault: no limit switch reached",
+   "ref": "diagnose.DIAG.vent_stuck.why.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "A36 travel fault: walang naabot na limit switch"
+  },
+  {
+   "en": "Stiff drive overloaded the motor",
+   "ref": "diagnose.DIAG.m511_overload.why.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Na-overload ng matigas na drive ang motor"
+  },
+  {
+   "en": "-Q511 opens, the motor stops",
+   "ref": "diagnose.DIAG.m511_overload.why.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "bumubukas ang -Q511, humihinto ang motor"
+  },
+  {
+   "en": "A38: the vent cannot move",
+   "ref": "diagnose.DIAG.m511_overload.why.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "A38: hindi makagalaw ang vent"
+  },
+  {
+   "en": "Snagged fabric or a broken pull wire",
+   "ref": "diagnose.DIAG.net_stuck.why.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sumabit na tela o putol na pull wire"
+  },
+  {
+   "en": "the motor runs, the net does not travel",
+   "ref": "diagnose.DIAG.net_stuck.why.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "umaandar ang motor, hindi umuusad ang net"
+  },
+  {
+   "en": "A37 travel fault after 150 s",
+   "ref": "diagnose.DIAG.net_stuck.why.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "A37 travel fault pagkalipas ng 150 s"
+  },
+  {
+   "en": "Overload from a snagged net",
+   "ref": "diagnose.DIAG.m521_overload.why.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Overload dahil sa sumabit na net"
+  },
+  {
+   "en": "-Q521 opens, the motor stops",
+   "ref": "diagnose.DIAG.m521_overload.why.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "bumubukas ang -Q521, humihinto ang motor"
+  },
+  {
+   "en": "A39: the net cannot move",
+   "ref": "diagnose.DIAG.m521_overload.why.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "A39: hindi makagalaw ang net"
+  },
+  {
+   "en": "Bearing seizure in F-601",
+   "ref": "diagnose.DIAG.f601_trip.why.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Na-seize na bearing sa F-601"
+  },
+  {
+   "en": "-Q601 opens, no running feedback",
+   "ref": "diagnose.DIAG.f601_trip.why.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "bumubukas ang -Q601, walang running feedback"
+  },
+  {
+   "en": "A40, the next fan takes over",
+   "ref": "diagnose.DIAG.f601_trip.why.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "A40, ang kasunod na fan ang sumasalo"
+  },
+  {
+   "en": "Belt jammed in the F-602 pulley",
+   "ref": "diagnose.DIAG.f602_trip.why.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Naipit ang belt sa pulley ng F-602"
+  },
+  {
+   "en": "-Q602 opens, no running feedback",
+   "ref": "diagnose.DIAG.f602_trip.why.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "bumubukas ang -Q602, walang running feedback"
+  },
+  {
+   "en": "A41, the next fan takes over",
+   "ref": "diagnose.DIAG.f602_trip.why.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "A41, ang kasunod na fan ang sumasalo"
+  },
+  {
+   "en": "Overload on F-603",
+   "ref": "diagnose.DIAG.f603_trip.why.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Overload sa F-603"
+  },
+  {
+   "en": "-Q603 opens, no running feedback",
+   "ref": "diagnose.DIAG.f603_trip.why.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "bumubukas ang -Q603, walang running feedback"
+  },
+  {
+   "en": "A42 lock-out",
+   "ref": "diagnose.DIAG.f603_trip.why.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "A42 lock-out"
+  },
+  {
+   "en": "Blocked impeller in the pad pump",
+   "ref": "diagnose.DIAG.p531_trip.why.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Barado ang impeller ng pad pump"
+  },
+  {
+   "en": "-Q531 opens, the pads get no water",
+   "ref": "diagnose.DIAG.p531_trip.why.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "bumubukas ang -Q531, walang tubig ang mga pad"
+  },
+  {
+   "en": "A43, pad-and-fan only ventilates",
+   "ref": "diagnose.DIAG.p531_trip.why.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "A43, hangin lang ang naibibigay ng pad-and-fan"
+  },
+  {
+   "en": "Float valve stuck shut",
+   "ref": "diagnose.DIAG.pad_sump_low.why.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Naipit nang sarado ang float valve"
+  },
+  {
+   "en": "the sump empties, dry-run protection holds P-531",
+   "ref": "diagnose.DIAG.pad_sump_low.why.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "nauubos ang sump, pinipigil ng dry-run protection ang P-531"
+  },
+  {
+   "en": "A44, the pads dry out",
+   "ref": "diagnose.DIAG.pad_sump_low.why.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "A44, natutuyo ang mga pad"
+  },
+  {
+   "en": "Worn seals overloaded the fog pump",
+   "ref": "diagnose.DIAG.p541_trip.why.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Na-overload ng pudpod na seals ang fog pump"
+  },
+  {
+   "en": "-Q541 opens, no running feedback",
+   "ref": "diagnose.DIAG.p541_trip.why.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "bumubukas ang -Q541, walang running feedback"
+  },
+  {
+   "en": "A45 lock-out",
+   "ref": "diagnose.DIAG.p541_trip.why.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "A45 lock-out"
+  },
+  {
+   "en": "Fine filter clogged",
+   "ref": "diagnose.DIAG.fog_inlet_low.why.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Barado ang fine filter"
+  },
+  {
+   "en": "the pump's own low-inlet switch stops it",
+   "ref": "diagnose.DIAG.fog_inlet_low.why.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "ang sariling low-inlet switch ng bomba ang nagpapahinto rito"
+  },
+  {
+   "en": "A45 like a trip, but -Q541 is not tripped",
+   "ref": "diagnose.DIAG.fog_inlet_low.why.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "A45 na parang trip, pero hindi nag-trip ang -Q541"
+  },
+  {
+   "en": "TT-501 drifted 3 degrees low",
+   "ref": "diagnose.DIAG.tt501_reads_low.why.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "3 degrees na bumaba ang drift ng TT-501"
+  },
+  {
+   "en": "the PLC thinks the house is cooler than it is",
+   "ref": "diagnose.DIAG.tt501_reads_low.why.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "akala ng PLC mas malamig ang greenhouse kaysa totoo"
+  },
+  {
+   "en": "no alarm, pad-and-fan never starts on hot days",
+   "ref": "diagnose.DIAG.tt501_reads_low.why.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "walang alarm, hindi umaandar ang pad-and-fan kahit mainit"
+  },
+  {
+   "en": "Wire off in the closed-circuit rain contact",
+   "ref": "diagnose.DIAG.rain_wire_break.why.0",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Natanggal ang wire sa closed-circuit rain contact"
+  },
+  {
+   "en": "fail-safe: no signal reads as rain",
+   "ref": "diagnose.DIAG.rain_wire_break.why.1",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "fail-safe: kapag walang signal, ulan ang basa"
+  },
+  {
+   "en": "vents capped at 10 % on a sunny day, no alarm",
+   "ref": "diagnose.DIAG.rain_wire_break.why.2",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "hanggang 10 % lang ang vents kahit maaraw, walang alarm"
+  },
+  {
+   "en": "Start at the water side: the pump, the pipes and the beds.",
+   "ref": "diagnose.AREA_HINT.water",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Magsimula sa tubig: ang bomba, ang mga tubo at ang mga taniman."
+  },
+  {
+   "en": "Start at the feed: the stock tanks, the dosing pumps and the analysers.",
+   "ref": "diagnose.AREA_HINT.feed",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Magsimula sa feed: ang mga stock tank, ang mga dosing pump at ang mga analyser."
+  },
+  {
+   "en": "Start with the climate gear: the sensors, the vent, the fans and the weather mast.",
+   "ref": "diagnose.AREA_HINT.climate",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Magsimula sa climate gear: ang mga sensor, ang vent, ang mga fan at ang weather mast."
+  },
+  {
+   "en": "Start at the PLC cabinet.",
+   "ref": "diagnose.AREA_HINT.signals",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Magsimula sa PLC cabinet."
+  },
+  {
+   "en": "Take a close look at {part}.",
+   "ref": "diagnose.HOW_HINT.look",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tingnang mabuti ang {part}."
+  },
+  {
+   "en": "Listen at {part}.",
+   "ref": "diagnose.HOW_HINT.listen",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pakinggan ang {part}."
+  },
+  {
+   "en": "Put a hand on {part}.",
+   "ref": "diagnose.HOW_HINT.feel",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hawakan ang {part}."
+  },
+  {
+   "en": "Put the multimeter on {part}.",
+   "ref": "diagnose.HOW_HINT.meter",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ilagay ang multimeter sa {part}."
+  },
+  {
+   "en": "Use the hand meters on {part}.",
+   "ref": "diagnose.HOW_HINT.gauge",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Gamitin ang mga hand meter sa {part}."
+  },
+  {
+   "en": "Do a bucket test on {part}.",
+   "ref": "diagnose.HOW_HINT.bucket",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mag-bucket test sa {part}."
+  },
+  {
+   "en": "Give a test run to {part}.",
+   "ref": "diagnose.HOW_HINT.test",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "I-test run ang {part}."
+  },
+  {
+   "en": "Read the PLC I/O for {part}.",
+   "ref": "diagnose.HOW_HINT.plc",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Basahin ang PLC I/O para sa {part}."
+  },
+  {
+   "en": "Read the trend for {part}.",
+   "ref": "diagnose.HOW_HINT.trend",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Basahin ang trend para sa {part}."
+  },
+  {
+   "en": "Last shots, FT-201 against each bed's reference: {beds}.",
+   "ref": "farmsim/diagnose.py:561",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mga huling shot, FT-201 laban sa reference ng bawat taniman: {beds}."
+  },
+  {
+   "en": "Hand pH pen: {pen}. {probes}.",
+   "ref": "farmsim/diagnose.py:821",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hand pH pen: {pen}. {probes}."
+  },
+  {
+   "en": "RT-101 {rad} W/m², ST-101 {wind} m/s, TT-101 {t_out} °C",
+   "ref": "farmsim/diagnose.py:1062",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "RT-101 {rad} W/m², ST-101 {wind} m/s, TT-101 {t_out} °C"
+  },
+  {
+   "en": "Think it through: {symptom}. That happens when {mechanism}. Here, take my hand meters for one reading.",
+   "ref": "farmsim/diagnose.py:1316",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pag-isipan mo: {symptom}. Nangyayari 'yan kapag {mechanism}. O, hiramin mo ang hand meters ko para sa isang reading."
+  },
+  {
+   "en": "Loop current at -A1: {loops}.",
+   "ref": "farmsim/diagnose.py:343",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Loop current sa -A1: {loops}."
+  },
+  {
+   "en": "{q} set, 0 A (not running)",
+   "ref": "farmsim/diagnose.py:355",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{q} naka-set, 0 A (hindi umaandar)"
+  },
+  {
+   "en": "{name} is quiet: not called",
+   "ref": "farmsim/diagnose.py:364",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tahimik ang {name}: hindi inuutusan"
+  },
+  {
+   "en": "No shot through here since the problem began. Start one (Irrigate now) or give it a test run, then check again.",
+   "ref": "farmsim/diagnose.py:368",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Walang shot na dumaan dito mula nang magsimula ang problema. Magsimula ng isa (Magdilig na) o i-test run, saka suriin ulit."
+  },
+  {
+   "en": "Refill valve closed, not called. Supply pipe full.",
+   "ref": "farmsim/diagnose.py:392",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sarado ang refill valve, hindi inuutusan. Puno ang supply pipe."
+  },
+  {
+   "en": "Quiet: the valve is not called.",
+   "ref": "farmsim/diagnose.py:400",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tahimik: hindi inuutusan ang valve."
+  },
+  {
+   "en": "Coil 31 Ω; 24 V across it when the PLC calls it.",
+   "ref": "farmsim/diagnose.py:407",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Coil 31 Ω; may 24 V dito kapag inuutusan ng PLC."
+  },
+  {
+   "en": "DO XV201 {state}; level {level} %.",
+   "ref": "farmsim/diagnose.py:411",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "DO XV201 {state}; level {level} %."
+  },
+  {
+   "en": "no reading",
+   "ref": "farmsim/diagnose.py:418",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "walang reading",
+   "also": [
+    "farmsim/diagnose.py:492"
+   ]
+  },
+  {
+   "en": "Sight tube: {lvl} %. HMI level: {v}.",
+   "ref": "farmsim/diagnose.py:420",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sight tube: {lvl} %. Level sa HMI: {v}."
+  },
+  {
+   "en": "LSL201_OK LED {state}; LT-201 {level} %.",
+   "ref": "farmsim/diagnose.py:427",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "LSL201_OK LED {state}; LT-201 {level} %."
+  },
+  {
+   "en": "Shaft still: the pump is not called.",
+   "ref": "farmsim/diagnose.py:436",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hindi gumagalaw ang shaft: hindi inuutusan ang bomba."
+  },
+  {
+   "en": "Motor cool and still.",
+   "ref": "farmsim/diagnose.py:450",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Malamig at tahimik ang motor."
+  },
+  {
+   "en": "DO P201 {state}, DI P201_FB {state2}: they agree.",
+   "ref": "farmsim/diagnose.py:462",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "DO P201 {state}, DI P201_FB {state2}: magkatugma."
+  },
+  {
+   "en": "Screen clean, header valves open.",
+   "ref": "farmsim/diagnose.py:470",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Malinis ang screen, bukas ang mga header valve."
+  },
+  {
+   "en": "ΔP across the strainer 0.1 bar: clean.",
+   "ref": "farmsim/diagnose.py:479",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "ΔP sa strainer 0.1 bar: malinis."
+  },
+  {
+   "en": "PT-201 {press} bar, FT-201 {flow} L/h.",
+   "ref": "farmsim/diagnose.py:486",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "PT-201 {press} bar, FT-201 {flow} L/h."
+  },
+  {
+   "en": "Local gauge {press} bar; HMI {v}.",
+   "ref": "farmsim/diagnose.py:493",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lokal na gauge {press} bar; HMI {v}."
+  },
+  {
+   "en": "Test gauge {press} bar, PT-201 {plc} bar.",
+   "ref": "farmsim/diagnose.py:506",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Test gauge {press} bar, PT-201 {plc} bar."
+  },
+  {
+   "en": "Local display {flow} L/h, the same as the HMI.",
+   "ref": "farmsim/diagnose.py:513",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lokal na display {flow} L/h, kapareho ng HMI."
+  },
+  {
+   "en": "Clamp-on flowmeter beside FT-201: {true} L/h; FT-201 says {plc} L/h ({dev} %).",
+   "ref": "farmsim/diagnose.py:533",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Clamp-on flowmeter katabi ng FT-201: {true} L/h; sabi ng FT-201 {plc} L/h ({dev} %)."
+  },
+  {
+   "en": "Bucket and stopwatch on bed {bed}: {q} L/h; FT-201 said {ft} L/h meanwhile ({dev} %).",
+   "ref": "farmsim/diagnose.py:544",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Balde at stopwatch sa taniman {bed}: {q} L/h; sabi ng FT-201 noon {ft} L/h ({dev} %)."
+  },
+  {
+   "en": "AI {tag} raw {raw} = {what}{unit}.",
+   "ref": "farmsim/diagnose.py:572",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "AI {tag} raw {raw} = {what}{unit}."
+  },
+  {
+   "en": "The ground along the main line is dry.",
+   "ref": "farmsim/diagnose.py:583",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tuyo ang lupa sa kahabaan ng main line."
+  },
+  {
+   "en": "Flow {flow} L/h at {press} bar: in line with the beds.",
+   "ref": "farmsim/diagnose.py:594",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Flow {flow} L/h sa {press} bar: tugma sa mga taniman."
+  },
+  {
+   "en": "XV-301 closed and quiet.",
+   "ref": "farmsim/diagnose.py:615",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sarado at tahimik ang XV-301."
+  },
+  {
+   "en": "Return pipe at air temperature, still.",
+   "ref": "farmsim/diagnose.py:626",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kasing-temperatura ng hangin ang return pipe, walang galaw."
+  },
+  {
+   "en": "Clamp-on on the return line: {q} L/h with XV-301 closed.",
+   "ref": "farmsim/diagnose.py:637",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Clamp-on sa return line: {q} L/h habang sarado ang XV-301."
+  },
+  {
+   "en": "DO XV301 {state}.",
+   "ref": "farmsim/diagnose.py:642",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "DO XV301 {state}."
+  },
+  {
+   "en": "Drain gutter clear, sensor clean.",
+   "ref": "farmsim/diagnose.py:714",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Malinis ang drain gutter, malinis ang sensor."
+  },
+  {
+   "en": "{name} {pct} % full.",
+   "ref": "farmsim/diagnose.py:725",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{name}: {pct} % ang laman."
+  },
+  {
+   "en": "Diluted sample of stock A (1:100): {ec} mS/cm; the recipe gives {ref}.",
+   "ref": "farmsim/diagnose.py:739",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Diluted sample ng stock A (1:100): {ec} mS/cm; {ref} ayon sa recipe."
+  },
+  {
+   "en": "Diluted sample of stock B (1:100): {ref} mS/cm, as the recipe gives.",
+   "ref": "farmsim/diagnose.py:744",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Diluted sample ng stock B (1:100): {ref} mS/cm, gaya ng nasa recipe."
+  },
+  {
+   "en": "Dosing A {dose_a} %, B {dose_b} %, acid {dose_acid} %; feedbacks agree.",
+   "ref": "farmsim/diagnose.py:765",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dosing A {dose_a} %, B {dose_b} %, asido {dose_acid} %; magkatugma ang mga feedback."
+  },
+  {
+   "en": "A/B dosing over the last half hour: {a} % / {b} %, against a usual {usual_a} % / {usual_b} % ({dev} %).",
+   "ref": "farmsim/diagnose.py:777",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "A/B dosing sa nakaraang kalahating oras: {a} % / {b} %, laban sa karaniwang {usual_a} % / {usual_b} % ({dev} %)."
+  },
+  {
+   "en": "Analyser display {shown} mS/cm, the same as the HMI.",
+   "ref": "farmsim/diagnose.py:789",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Display ng analyser {shown} mS/cm, kapareho ng HMI."
+  },
+  {
+   "en": "Hand EC pen at a dripper: {pen} mS/cm; AIT-301 says {plc}.",
+   "ref": "farmsim/diagnose.py:800",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hand EC pen sa dripper: {pen} mS/cm; sabi ng AIT-301 {plc}."
+  },
+  {
+   "en": "Both probes wet in the flow cell, cables tidy.",
+   "ref": "farmsim/diagnose.py:810",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Parehong basa ang probe sa flow cell, maayos ang mga cable."
+  },
+  {
+   "en": "pH A {ph_a}, pH B {ph_b}: they agree.",
+   "ref": "farmsim/diagnose.py:832",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "pH A {ph_a}, pH B {ph_b}: magkatugma."
+  },
+  {
+   "en": "Box in the shade, aspiration fan spinning.",
+   "ref": "farmsim/diagnose.py:841",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nasa lilim ang box, umiikot ang aspiration fan."
+  },
+  {
+   "en": "The air feels like the HMI's {plc} °C.",
+   "ref": "farmsim/diagnose.py:852",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pakiramdam ng hangin, gaya ng {plc} °C sa HMI."
+  },
+  {
+   "en": "In the box: {readings}.",
+   "ref": "farmsim/diagnose.py:866",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sa loob ng box: {readings}."
+  },
+  {
+   "en": "TT-501 {t} °C, MT-501 {rh} %; climate {state}.",
+   "ref": "farmsim/diagnose.py:873",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "TT-501 {t} °C, MT-501 {rh} %; climate {state}."
+  },
+  {
+   "en": "TT-501 averaged {t_in} °C over the last half hour; outside {out} °C.",
+   "ref": "farmsim/diagnose.py:885",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "TT-501 average {t_in} °C sa nakaraang kalahating oras; sa labas {out} °C."
+  },
+  {
+   "en": "Analyser display {co2} ppm, matches the HMI.",
+   "ref": "farmsim/diagnose.py:893",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Display ng analyser {co2} ppm, tugma sa HMI."
+  },
+  {
+   "en": "Drive, rack and coupling sound; {label} at {pos} %.",
+   "ref": "farmsim/diagnose.py:905",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Maayos ang drive, rack at coupling; {label} sa {pos} %."
+  },
+  {
+   "en": "{name} stopped at its limit switch.",
+   "ref": "farmsim/diagnose.py:919",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Huminto ang {name} sa limit switch nito."
+  },
+  {
+   "en": "ZT-511 {what}; ZSO511 {state}, ZSC511 {state2}, M511_OK on.",
+   "ref": "farmsim/diagnose.py:944",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "ZT-511 {what}; ZSO511 {state}, ZSC511 {state2}, M511_OK on."
+  },
+  {
+   "en": "ZSO521 {state}, ZSC521 {state2}, M521_OK on.",
+   "ref": "farmsim/diagnose.py:956",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "ZSO521 {state}, ZSC521 {state2}, M521_OK on."
+  },
+  {
+   "en": "Fan stage {stage}; {feedbacks}.",
+   "ref": "farmsim/diagnose.py:993",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Fan stage {stage}; {feedbacks}."
+  },
+  {
+   "en": "wet",
+   "ref": "farmsim/diagnose.py:997",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "basa"
+  },
+  {
+   "en": "dry",
+   "ref": "farmsim/diagnose.py:997",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "tuyo"
+  },
+  {
+   "en": "Sump full, float valve free. Pads {wet}.",
+   "ref": "farmsim/diagnose.py:1001",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Puno ang sump, malaya ang float valve. Mga pad: {wet}."
+  },
+  {
+   "en": "LSL531_OK {state}, P531 {state2}, P531_FB {state3}.",
+   "ref": "farmsim/diagnose.py:1013",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "LSL531_OK {state}, P531 {state2}, P531_FB {state3}."
+  },
+  {
+   "en": "Fine filter clean, nozzles line dry.",
+   "ref": "farmsim/diagnose.py:1023",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Malinis ang fine filter, tuyo ang linya ng nozzles."
+  },
+  {
+   "en": "Inlet pressure 2.6 bar.",
+   "ref": "farmsim/diagnose.py:1039",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Inlet pressure 2.6 bar."
+  },
+  {
+   "en": "P541 {state}, P541_FB {state2}.",
+   "ref": "farmsim/diagnose.py:1045",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "P541 {state}, P541_FB {state2}."
+  },
+  {
+   "en": "rain falling",
+   "ref": "farmsim/diagnose.py:1052",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "umuulan"
+  },
+  {
+   "en": "the sky dry and the rain plate dry",
+   "ref": "farmsim/diagnose.py:1052",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "walang ulan at tuyo ang rain plate"
+  },
+  {
+   "en": "Up the mast: {sky}; anemometer cups turning at about {wind} m/s; pyranometer dome clean.",
+   "ref": "farmsim/diagnose.py:1054",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sa taas ng mast: {sky}; umiikot ang cups ng anemometer sa mga {wind} m/s; malinis ang dome ng pyranometer."
+  },
+  {
+   "en": "RAIN_DRY LED {state}, matching the sky. {vals}.",
+   "ref": "farmsim/diagnose.py:1066",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "RAIN_DRY LED {state}, tugma sa langit. {vals}."
+  },
+  {
+   "en": "E-stops out, -K0 LEDs green, HMI clock {hm} matches your watch.",
+   "ref": "farmsim/diagnose.py:1079",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nakalabas ang mga E-stop, berde ang LED ng -K0, ang orasan ng HMI na {hm} ay tugma sa relo mo."
+  },
+  {
+   "en": "none",
+   "ref": "farmsim/diagnose.py:1086",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "wala",
+   "also": [
+    "farmsim/diagnose.py:1088"
+   ]
+  },
+  {
+   "en": "ESTOP_OK on. Outputs on: {outputs}. Active alarms: {al}.",
+   "ref": "farmsim/diagnose.py:1087",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "ESTOP_OK on. Mga output na on: {outputs}. Aktibong alarm: {al}."
+  },
+  {
+   "en": "Last {n} min: flow, pressure, EC and pH steady; beds against their references {avg} % on average.",
+   "ref": "farmsim/diagnose.py:1102",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Huling {n} min: steady ang flow, pressure, EC at pH; ang mga taniman laban sa reference nila: {avg} % sa average."
+  },
+  {
+   "en": "Last {n} min: flow, pressure, EC and pH steady.",
+   "ref": "farmsim/diagnose.py:1105",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Huling {n} min: steady ang flow, pressure, EC at pH."
+  },
+  {
+   "en": "Started in MAN: every motor ran and gave its feedback.",
+   "ref": "farmsim/diagnose.py:1269",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pinaandar sa MAN: tumakbo ang bawat motor at nagbigay ng feedback."
+  },
+  {
+   "en": "{tag} {ma} mA = {val}{unit}",
+   "ref": "farmsim/diagnose.py:327",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{tag} {ma} mA = {val}{unit}"
+  },
+  {
+   "en": "{q} tripped: 0 A on L1/L2/L3",
+   "ref": "farmsim/diagnose.py:350",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{q} nag-trip: 0 A sa L1/L2/L3"
+  },
+  {
+   "en": "{q} set, {amps} A per phase, balanced",
+   "ref": "farmsim/diagnose.py:352",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{q} naka-set, {amps} A bawat phase, balanse"
+  },
+  {
+   "en": "{q} set, not tripped; 0 A: the pump is not running though",
+   "ref": "farmsim/diagnose.py:354",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{q} naka-set, hindi nag-trip; 0 A: pero hindi umaandar ang bomba"
+  },
+  {
+   "en": "{name} hums steadily (the PLC calls it)",
+   "ref": "farmsim/diagnose.py:361",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Steady ang ugong ng {name} (inuutusan ng PLC)"
+  },
+  {
+   "en": "{name} is silent although the PLC calls it",
+   "ref": "farmsim/diagnose.py:363",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tahimik ang {name} kahit inuutusan ng PLC"
+  },
+  {
+   "en": "The PLC calls the refill valve (DO on) but no water comes in.",
+   "ref": "farmsim/diagnose.py:391",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Inuutusan ng PLC ang refill valve (DO on) pero walang pumapasok na tubig."
+  },
+  {
+   "en": "A click, then water rushing into the tank.",
+   "ref": "farmsim/diagnose.py:399",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Isang click, saka bumubulwak ang tubig papasok sa tangke."
+  },
+  {
+   "en": "24 V reaches the coil when called, but the coil reads open circuit (a good one is about 30 Ω).",
+   "ref": "farmsim/diagnose.py:405",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Umaabot ang 24 V sa coil kapag inuutusan, pero open circuit ang basa ng coil (mga 30 Ω ang maayos)."
+  },
+  {
+   "en": "LSL201_OK LED off (= dry) with {lvl} % in the tank.",
+   "ref": "farmsim/diagnose.py:426",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Off ang LSL201_OK LED (= tuyo) kahit {lvl} % ang laman ng tangke."
+  },
+  {
+   "en": "Contactor pulled in, but the shaft stands still.",
+   "ref": "farmsim/diagnose.py:433",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Humila ang contactor, pero nakatigil ang shaft."
+  },
+  {
+   "en": "Shaft turning, coupling guard warm.",
+   "ref": "farmsim/diagnose.py:435",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Umiikot ang shaft, mainit-init ang coupling guard."
+  },
+  {
+   "en": "Motor hot, discharge pipe still: no water is moving.",
+   "ref": "farmsim/diagnose.py:447",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mainit ang motor, walang galaw ang discharge pipe: walang tubig na dumadaloy."
+  },
+  {
+   "en": "Light vibration, discharge pipe cold and trembling with flow.",
+   "ref": "farmsim/diagnose.py:449",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bahagyang vibration, malamig ang discharge pipe at nanginginig sa flow."
+  },
+  {
+   "en": "P201 feedback discrepancy: commanded, no running feedback (A04).",
+   "ref": "farmsim/diagnose.py:461",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "P201 feedback discrepancy: inutusan, walang running feedback (A04)."
+  },
+  {
+   "en": "Screen caked solid with sand and green algae.",
+   "ref": "farmsim/diagnose.py:469",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nanigas ang screen sa buhangin at berdeng lumot."
+  },
+  {
+   "en": "No flow: the ΔP gauge reads 0. Run the pump, then check again.",
+   "ref": "farmsim/diagnose.py:476",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Walang flow: 0 ang basa ng ΔP gauge. Paandarin ang bomba, saka suriin ulit."
+  },
+  {
+   "en": "ΔP across the strainer 1.4 bar (clean: under 0.3).",
+   "ref": "farmsim/diagnose.py:478",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "ΔP sa strainer 1.4 bar (malinis: wala pang 0.3)."
+  },
+  {
+   "en": "A05 active: PT-201 high ({press} bar) with {flow} L/h.",
+   "ref": "farmsim/diagnose.py:484",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Aktibo ang A05: mataas ang PT-201 ({press} bar) na may {flow} L/h."
+  },
+  {
+   "en": "Test gauge {press} bar; PT-201 sends nothing to compare.",
+   "ref": "farmsim/diagnose.py:499",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Test gauge {press} bar; walang padala ang PT-201 na maikukumpara."
+  },
+  {
+   "en": "Test gauge {press} bar and still moving: check again once the pressure has settled.",
+   "ref": "farmsim/diagnose.py:502",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Test gauge {press} bar at gumagalaw pa: suriin ulit kapag tumigil na ang pressure."
+  },
+  {
+   "en": "The flowmeter's local display is dark.",
+   "ref": "farmsim/diagnose.py:512",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Patay ang lokal na display ng flowmeter."
+  },
+  {
+   "en": "Clamp-on beside FT-201: {true} L/h; FT-201 sends nothing to compare.",
+   "ref": "farmsim/diagnose.py:530",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Clamp-on katabi ng FT-201: {true} L/h; walang padala ang FT-201 na maikukumpara."
+  },
+  {
+   "en": "bed {bed} {dev} %",
+   "ref": "farmsim/diagnose.py:560",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "taniman {bed} {dev} %"
+  },
+  {
+   "en": "{alarm} active: {tag} signal fault (raw {raw}).",
+   "ref": "farmsim/diagnose.py:569",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Aktibo ang {alarm}: signal fault ng {tag} (raw {raw})."
+  },
+  {
+   "en": "A damp, sunken patch along the buried main.",
+   "ref": "farmsim/diagnose.py:582",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Isang basa at lubog na bahagi sa kahabaan ng nakabaong main."
+  },
+  {
+   "en": "No pumping in the last half hour to read.",
+   "ref": "farmsim/diagnose.py:589",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Walang pumping sa nakaraang kalahating oras na mababasa."
+  },
+  {
+   "en": "Flow {flow} L/h at only {press} bar: more than any bed takes.",
+   "ref": "farmsim/diagnose.py:592",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Flow {flow} L/h sa {press} bar lang: higit pa sa kinukuha ng kahit anong taniman."
+  },
+  {
+   "en": "No pressure on the line: start a shot or a test run to listen.",
+   "ref": "farmsim/diagnose.py:610",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Walang pressure sa linya: magsimula ng shot o test run para makinig."
+  },
+  {
+   "en": "Water rushes back to the tank: XV-301 is open on purpose (DO on).",
+   "ref": "farmsim/diagnose.py:612",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bumubulwak pabalik sa tangke ang tubig: sinadyang bukas ang XV-301 (DO on)."
+  },
+  {
+   "en": "A steady hiss through XV-301, though the PLC has it closed.",
+   "ref": "farmsim/diagnose.py:614",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tuloy-tuloy na sitsit sa XV-301, kahit sarado ito sa PLC."
+  },
+  {
+   "en": "The return pipe is still: no pressure on the line.",
+   "ref": "farmsim/diagnose.py:621",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Walang galaw ang return pipe: walang pressure sa linya."
+  },
+  {
+   "en": "Return pipe cold and trembling: XV-301 is open on purpose.",
+   "ref": "farmsim/diagnose.py:623",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Malamig at nanginginig ang return pipe: sinadyang bukas ang XV-301."
+  },
+  {
+   "en": "The return pipe is cold and trembles, as if water passes.",
+   "ref": "farmsim/diagnose.py:625",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Malamig at nanginginig ang return pipe, parang may dumadaang tubig."
+  },
+  {
+   "en": "Clamp-on on the return: nothing to measure without pressure. Run a shot.",
+   "ref": "farmsim/diagnose.py:632",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Clamp-on sa return: walang masusukat kung walang pressure. Magpatakbo ng shot."
+  },
+  {
+   "en": "Clamp-on on the return: {q} L/h, XV-301 open on purpose.",
+   "ref": "farmsim/diagnose.py:635",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Clamp-on sa return: {q} L/h, sinadyang bukas ang XV-301."
+  },
+  {
+   "en": "Drippers dry between shots, laterals all connected.",
+   "ref": "farmsim/diagnose.py:660",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tuyo ang mga dripper sa pagitan ng shot, nakakabit lahat ng lateral."
+  },
+  {
+   "en": "Bucket test on bed {bed}: {q} L/h against its reference {ref} L/h ({dev} %).",
+   "ref": "farmsim/diagnose.py:673",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bucket test sa taniman {bed}: {q} L/h laban sa reference nitong {ref} L/h ({dev} %)."
+  },
+  {
+   "en": "Trend, last bed {bed} shot: FT-201 {ft} L/h against the reference {ref} L/h ({dev} %).",
+   "ref": "farmsim/diagnose.py:689",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Trend, huling shot ng taniman {bed}: FT-201 {ft} L/h laban sa reference na {ref} L/h ({dev} %)."
+  },
+  {
+   "en": "DO {tag} {state}; no flow flag on bed {bed}.",
+   "ref": "farmsim/diagnose.py:705",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "DO {tag} {state}; walang flow flag sa taniman {bed}."
+  },
+  {
+   "en": "The gutter sensor is packed with substrate fines, its cable pulled taut.",
+   "ref": "farmsim/diagnose.py:712",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Siksik sa pinong substrate ang gutter sensor, banat na banat ang cable nito."
+  },
+  {
+   "en": "{name} is empty: the suction lance sucks air.",
+   "ref": "farmsim/diagnose.py:724",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ubos na ang laman ng {name}: hangin ang hinihigop ng suction lance."
+  },
+  {
+   "en": "{tag} LED {state}.",
+   "ref": "farmsim/diagnose.py:731",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{tag} LED {state}."
+  },
+  {
+   "en": "{alarms}: dosing pump commanded with no running feedback.",
+   "ref": "farmsim/diagnose.py:762",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{alarms}: inuutusan ang dosing pump pero walang running feedback."
+  },
+  {
+   "en": "Not enough dosing in the trend to compare with the usual yet.",
+   "ref": "farmsim/diagnose.py:774",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kulang pa ang dosing sa trend para maikumpara sa karaniwan."
+  },
+  {
+   "en": "The analyser's own display reads {shown} mS/cm, but the HMI shows no value.",
+   "ref": "farmsim/diagnose.py:786",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{shown} mS/cm ang basa sa sariling display ng analyser, pero walang value sa HMI."
+  },
+  {
+   "en": "Hand EC pen at a dripper: {pen} mS/cm; AIT-301 sends nothing to compare.",
+   "ref": "farmsim/diagnose.py:796",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hand EC pen sa dripper: {pen} mS/cm; walang padala ang AIT-301 na maikukumpara."
+  },
+  {
+   "en": "Probe A's cable is chafed through where it rubs the frame.",
+   "ref": "farmsim/diagnose.py:807",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Gasgas hanggang tumagos ang cable ng probe A kung saan ito kumikiskis sa frame."
+  },
+  {
+   "en": "Probe B's cable hangs loose from its gland.",
+   "ref": "farmsim/diagnose.py:809",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nakalawit at maluwag ang cable ng probe B mula sa gland nito."
+  },
+  {
+   "en": "Hand pH pen: {pen}; neither probe sends a value.",
+   "ref": "farmsim/diagnose.py:818",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hand pH pen: {pen}; walang value na padala ang alinmang probe."
+  },
+  {
+   "en": "probe {probe} {ph}",
+   "ref": "farmsim/diagnose.py:820",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "probe {probe} {ph}"
+  },
+  {
+   "en": "A09 active: probes disagree (A {ph_a}, B {ph_b}).",
+   "ref": "farmsim/diagnose.py:827",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Aktibo ang A09: hindi magkasundo ang mga probe (A {ph_a}, B {ph_b})."
+  },
+  {
+   "en": "The temperature sensor's cable has pulled out of its gland.",
+   "ref": "farmsim/diagnose.py:838",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Nahugot sa gland ang cable ng temperature sensor."
+  },
+  {
+   "en": "The humidity sensor element is green with mould.",
+   "ref": "farmsim/diagnose.py:840",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Berde na sa amag ang element ng humidity sensor."
+  },
+  {
+   "en": "The air feels about {t} °C; the HMI shows no temperature.",
+   "ref": "farmsim/diagnose.py:847",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pakiramdam ng hangin, mga {t} °C; walang temperatura sa HMI."
+  },
+  {
+   "en": "The air feels hotter than the HMI's {plc} °C.",
+   "ref": "farmsim/diagnose.py:851",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mas mainit ang pakiramdam ng hangin kaysa sa {plc} °C ng HMI."
+  },
+  {
+   "en": "reference thermometer {t} °C, TT-501 {t2} °C",
+   "ref": "farmsim/diagnose.py:859",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "reference thermometer {t} °C, TT-501 {t2} °C"
+  },
+  {
+   "en": "hygrometer {rh} %, MT-501 {h} %",
+   "ref": "farmsim/diagnose.py:862",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "hygrometer {rh} %, MT-501 {h} %"
+  },
+  {
+   "en": "Neither TT-501 nor MT-501 sends a value to compare.",
+   "ref": "farmsim/diagnose.py:865",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Walang value na padala ang TT-501 o ang MT-501 na maikukumpara."
+  },
+  {
+   "en": "Nothing in the trend yet.",
+   "ref": "farmsim/diagnose.py:880",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Wala pang laman ang trend."
+  },
+  {
+   "en": "TT-501 averaged {t_in} °C, below the {out} °C outside, in full sun with no cooling running.",
+   "ref": "farmsim/diagnose.py:882",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "TT-501 average {t_in} °C, mas mababa sa {out} °C sa labas, sa tirik na araw at walang cooling na umaandar."
+  },
+  {
+   "en": "The analyser display is on, but the HMI's CO2 value hasn't moved for ages.",
+   "ref": "farmsim/diagnose.py:891",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bukas ang display ng analyser, pero ilang siglo nang hindi gumagalaw ang CO2 value sa HMI."
+  },
+  {
+   "en": "From the ground you can't see the drive. A ladder gets you up to it. The {label} stands at {pos} %.",
+   "ref": "farmsim/diagnose.py:898",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mula sa lupa, hindi mo makita ang drive. Kailangan ng hagdan. Nasa {pos} % ang {label}."
+  },
+  {
+   "en": "The rack has jumped a tooth and the coupling is sheared.",
+   "ref": "farmsim/diagnose.py:902",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lumaktaw ng isang ngipin ang rack at putol ang coupling."
+  },
+  {
+   "en": "The fabric is snagged on a truss bolt and the pull wire has frayed.",
+   "ref": "farmsim/diagnose.py:903",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sumabit ang tela sa bolt ng truss at nanisnis ang pull wire."
+  },
+  {
+   "en": "{name} quiet: not called.",
+   "ref": "farmsim/diagnose.py:912",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tahimik ang {name}: hindi inuutusan."
+  },
+  {
+   "en": "{name} silent although the PLC calls it.",
+   "ref": "farmsim/diagnose.py:914",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Tahimik ang {name} kahit inuutusan ng PLC."
+  },
+  {
+   "en": "{name} hums and strains, but nothing moves.",
+   "ref": "farmsim/diagnose.py:916",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Umuugong at pumipilit ang {name}, pero walang gumagalaw."
+  },
+  {
+   "en": "{name} runs and the drive ticks over.",
+   "ref": "farmsim/diagnose.py:918",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Umaandar ang {name} at maayos ang ikot ng drive."
+  },
+  {
+   "en": "{q} tripped: 0 A",
+   "ref": "farmsim/diagnose.py:924",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{q} nag-trip: 0 A"
+  },
+  {
+   "en": "{t}; loop at -A1: {lt}",
+   "ref": "farmsim/diagnose.py:933",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{t}; loop sa -A1: {lt}"
+  },
+  {
+   "en": "motor protection tripped",
+   "ref": "farmsim/diagnose.py:938",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "nag-trip ang motor protection",
+   "also": [
+    "farmsim/diagnose.py:951"
+   ]
+  },
+  {
+   "en": "travel fault",
+   "ref": "farmsim/diagnose.py:938",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "travel fault",
+   "also": [
+    "farmsim/diagnose.py:951"
+   ]
+  },
+  {
+   "en": "ZT-511 signal fault",
+   "ref": "farmsim/diagnose.py:938",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "ZT-511 signal fault"
+  },
+  {
+   "en": "M511_OK LED off: motor protection open.",
+   "ref": "farmsim/diagnose.py:942",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Off ang M511_OK LED: bukas ang motor protection."
+  },
+  {
+   "en": "M521_OK LED off: motor protection open.",
+   "ref": "farmsim/diagnose.py:955",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Off ang M521_OK LED: bukas ang motor protection."
+  },
+  {
+   "en": "{alarms}: fan commanded with no running feedback.",
+   "ref": "farmsim/diagnose.py:990",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{alarms}: inuutusan ang fan pero walang running feedback."
+  },
+  {
+   "en": "{fan} FB {state}",
+   "ref": "farmsim/diagnose.py:991",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{fan} FB {state}"
+  },
+  {
+   "en": "The sump is nearly empty and the float valve hangs stuck. Pads {wet}.",
+   "ref": "farmsim/diagnose.py:999",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Halos ubos ang sump at naipit ang float valve. Mga pad: {wet}."
+  },
+  {
+   "en": "pad pump feedback discrepancy",
+   "ref": "farmsim/diagnose.py:1010",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "pad pump feedback discrepancy"
+  },
+  {
+   "en": "pad sump low",
+   "ref": "farmsim/diagnose.py:1010",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "mababa ang pad sump"
+  },
+  {
+   "en": "The fine filter bowl before the pump is brown with silt.",
+   "ref": "farmsim/diagnose.py:1022",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kayumanggi sa banlik ang bowl ng fine filter bago ang bomba."
+  },
+  {
+   "en": "Inlet pressure 0.3 bar (the pump needs over 1.5).",
+   "ref": "farmsim/diagnose.py:1038",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Inlet pressure 0.3 bar (kailangan ng bomba ng lampas 1.5)."
+  },
+  {
+   "en": "A45 active: P-541 commanded with no running feedback.",
+   "ref": "farmsim/diagnose.py:1044",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Aktibo ang A45: inuutusan ang P-541 pero walang running feedback."
+  },
+  {
+   "en": "RAIN_DRY LED off (= rain) while it is dry outside. {vals}.",
+   "ref": "farmsim/diagnose.py:1065",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Off ang RAIN_DRY LED (= ulan) kahit tuyo sa labas. {vals}."
+  },
+  {
+   "en": "The E-stop on the irrigation panel is latched in; -K0 LEDs dark.",
+   "ref": "farmsim/diagnose.py:1074",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Naka-latch ang E-stop sa irrigation panel; patay ang LED ng -K0."
+  },
+  {
+   "en": "HMI clock says {hm}; your watch says {watch}.",
+   "ref": "farmsim/diagnose.py:1078",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sabi ng orasan ng HMI {hm}; sabi ng relo mo {watch}."
+  },
+  {
+   "en": "ESTOP_OK LED off: safety circuit open; every DO off, red lamp lit.",
+   "ref": "farmsim/diagnose.py:1084",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Off ang ESTOP_OK LED: bukas ang safety circuit; off lahat ng DO, nakasindi ang pulang ilaw."
+  },
+  {
+   "en": "The trend has only just started.",
+   "ref": "farmsim/diagnose.py:1094",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Kasisimula pa lang ng trend."
+  },
+  {
+   "en": "CLOCK_MIN flat at {clock} for the last {n} minutes.",
+   "ref": "farmsim/diagnose.py:1097",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Flat ang CLOCK_MIN sa {clock} sa nakaraang {n} minuto."
+  },
+  {
+   "en": "Use Test run: the PLC runs it in MAN for 20 seconds, then back to AUTO.",
+   "ref": "farmsim/diagnose.py:1111",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Gamitin ang Test run: 20 segundo itong patatakbuhin ng PLC sa MAN, saka babalik sa AUTO."
+  },
+  {
+   "en": "The acid tank",
+   "ref": "farmsim/diagnose.py:1136",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Ang tangke ng asido"
+  },
+  {
+   "en": "vent",
+   "ref": "farmsim/diagnose.py:1149",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "vent"
+  },
+  {
+   "en": "net",
+   "ref": "farmsim/diagnose.py:1154",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "net"
+  },
+  {
+   "en": "can't {how} on {asm}",
+   "ref": "farmsim/diagnose.py:1182",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "hindi puwede ang {how} sa {asm}"
+  },
+  {
+   "en": "No response at all: the safety circuit is open.",
+   "ref": "farmsim/diagnose.py:1212",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Walang kahit anong sagot: bukas ang safety circuit."
+  },
+  {
+   "en": "P-201 started at once: {flow} L/h at {press} bar through the return.",
+   "ref": "farmsim/diagnose.py:1216",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Umandar agad ang P-201: {flow} L/h sa {press} bar sa return."
+  },
+  {
+   "en": "XV-201 opened in MAN: {dv} L came in over 20 s.",
+   "ref": "farmsim/diagnose.py:1222",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Binuksan ang XV-201 sa MAN: {dv} L ang pumasok sa loob ng 20 s."
+  },
+  {
+   "en": "P-201 on bed 1 with XV-301 closed: up to {q} L/h still came back through the return line.",
+   "ref": "farmsim/diagnose.py:1228",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "P-201 sa taniman 1 habang sarado ang XV-301: hanggang {q} L/h pa rin ang bumalik sa return line."
+  },
+  {
+   "en": "Pump on bed 1: {flow} L/h at {press} bar: the line holds.",
+   "ref": "farmsim/diagnose.py:1239",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bomba sa taniman 1: {flow} L/h sa {press} bar: kinakaya ng linya."
+  },
+  {
+   "en": "Test shot on bed {bed}: {q} L/h at the drippers against {ref} L/h ({dev} %).",
+   "ref": "farmsim/diagnose.py:1247",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Test shot sa taniman {bed}: {q} L/h sa mga dripper laban sa {ref} L/h ({dev} %)."
+  },
+  {
+   "en": "Dosing in MAN with the pump on: {pumps}.",
+   "ref": "farmsim/diagnose.py:1258",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Dosing sa MAN habang umaandar ang bomba: {pumps}."
+  },
+  {
+   "en": "Driven in MAN for 20 s: it travelled {moved} %.",
+   "ref": "farmsim/diagnose.py:1263",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pinatakbo sa MAN nang 20 s: umusad ito nang {moved} %."
+  },
+  {
+   "en": "Started in MAN: {motors} gave no running feedback.",
+   "ref": "farmsim/diagnose.py:1267",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pinaandar sa MAN: walang running feedback mula sa {motors}."
+  },
+  {
+   "en": "{tag} {ma} mA: open loop (a live loop reads 4-20 mA)",
+   "ref": "farmsim/diagnose.py:325",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{tag} {ma} mA: bukas na loop (4-20 mA ang basa ng buhay na loop)"
+  },
+  {
+   "en": "Water pours into T-201: the refill valve is open, as the PLC asks.",
+   "ref": "farmsim/diagnose.py:389",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bumubuhos ang tubig sa T-201: bukas ang refill valve, gaya ng utos ng PLC."
+  },
+  {
+   "en": "No click from the solenoid when it is called.",
+   "ref": "farmsim/diagnose.py:398",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Walang click mula sa solenoid kapag inuutusan."
+  },
+  {
+   "en": "Water sprays from a split in the main line, the ground around it soaked.",
+   "ref": "farmsim/diagnose.py:580",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Sumisirit ang tubig mula sa biyak ng main line, babad ang lupa sa paligid."
+  },
+  {
+   "en": "White crust on many drippers; some barely wet.",
+   "ref": "farmsim/diagnose.py:655",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Puting crust sa maraming dripper; halos hindi mabasa ang ilan."
+  },
+  {
+   "en": "Faint white deposits on a few drippers; some plants droop at midday.",
+   "ref": "farmsim/diagnose.py:657",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Mahinang puting deposito sa ilang dripper; may mga halamang nakayuko pagtanghali."
+  },
+  {
+   "en": "Every dripper drips evenly.",
+   "ref": "farmsim/diagnose.py:659",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pantay ang tulo ng bawat dripper."
+  },
+  {
+   "en": "Bed {bed} flagged flow {what} (more than 25 % off its reference).",
+   "ref": "farmsim/diagnose.py:703",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "May flag na flow {what} ang taniman {bed} (lampas 25 % ang layo sa reference nito)."
+  },
+  {
+   "en": "{al} active: {tag} signal fault.",
+   "ref": "farmsim/diagnose.py:831",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Aktibo ang {al}: signal fault ng {tag}.",
+   "also": [
+    "farmsim/diagnose.py:872"
+   ]
+  },
+  {
+   "en": "{q} set; the motor draws 2.6 A (stalled, high)",
+   "ref": "farmsim/diagnose.py:926",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{q} naka-set; 2.6 A ang hinihila ng motor (stalled, mataas)"
+  },
+  {
+   "en": "{al} active: {txt}.",
+   "ref": "farmsim/diagnose.py:940",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Aktibo ang {al}: {txt}.",
+   "also": [
+    "farmsim/diagnose.py:953",
+    "farmsim/diagnose.py:1012"
+   ]
+  },
+  {
+   "en": "{n} still though called",
+   "ref": "farmsim/diagnose.py:968",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{n} nakatigil kahit inuutusan"
+  },
+  {
+   "en": "P-201 commanded in MAN for 20 s: no running feedback, shaft still.",
+   "ref": "farmsim/diagnose.py:1215",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Inutusan ang P-201 sa MAN nang 20 s: walang running feedback, nakatigil ang shaft."
+  },
+  {
+   "en": "XV-201 opened in MAN for 20 s: the tank level did not rise.",
+   "ref": "farmsim/diagnose.py:1221",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Binuksan ang XV-201 sa MAN nang 20 s: hindi tumaas ang level ng tangke."
+  },
+  {
+   "en": "P-201 did not start, so the test moved no water.",
+   "ref": "farmsim/diagnose.py:1225",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hindi umandar ang P-201, kaya walang tubig na nailipat ang test."
+  },
+  {
+   "en": "The pump did not start, so the line got no pressure.",
+   "ref": "farmsim/diagnose.py:1233",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Hindi umandar ang bomba, kaya walang pressure ang linya."
+  },
+  {
+   "en": "Pump on bed 1: {flow} L/h at {press} bar, far more than bed 1 takes.",
+   "ref": "farmsim/diagnose.py:1236",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bomba sa taniman 1: {flow} L/h sa {press} bar, higit na higit sa kinukuha ng taniman 1."
+  },
+  {
+   "en": "No water reached bed {bed} in the test.",
+   "ref": "farmsim/diagnose.py:1244",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Walang tubig na umabot sa taniman {bed} sa test."
+  },
+  {
+   "en": "{pump} ran",
+   "ref": "farmsim/diagnose.py:1255",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{pump} umandar"
+  },
+  {
+   "en": "Driven in MAN for 20 s: it moved {moved} %.",
+   "ref": "farmsim/diagnose.py:1262",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pinatakbo sa MAN nang 20 s: gumalaw ito nang {moved} %."
+  },
+  {
+   "en": "Nothing alarms on this one: compare a reading against something you trust.",
+   "ref": "farmsim/diagnose.py:1301",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Walang mag-a-alarm dito: ikumpara ang reading sa bagay na pinagkakatiwalaan mo."
+  },
+  {
+   "en": "It only shows while water is moving: run a shot or a test run first.",
+   "ref": "farmsim/diagnose.py:1312",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Lumalabas lang ito habang may dumadaloy na tubig: magpatakbo muna ng shot o test run."
+  },
+  {
+   "en": "{method} at {part}",
+   "ref": "farmsim/diagnose.py:1342",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{method}: {part}"
+  },
+  {
+   "en": "on",
+   "ref": "farmsim/diagnose.py:412",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "on",
+   "also": [
+    "farmsim/diagnose.py:428",
+    "farmsim/diagnose.py:463",
+    "farmsim/diagnose.py:464",
+    "farmsim/diagnose.py:642",
+    "farmsim/diagnose.py:946",
+    "farmsim/diagnose.py:947",
+    "farmsim/diagnose.py:957",
+    "farmsim/diagnose.py:958",
+    "farmsim/diagnose.py:1014",
+    "farmsim/diagnose.py:1015",
+    "farmsim/diagnose.py:1016",
+    "farmsim/diagnose.py:1046",
+    "farmsim/diagnose.py:1047",
+    "farmsim/diagnose.py:706",
+    "farmsim/diagnose.py:991"
+   ]
+  },
+  {
+   "en": "off",
+   "ref": "farmsim/diagnose.py:412",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "off",
+   "also": [
+    "farmsim/diagnose.py:428",
+    "farmsim/diagnose.py:463",
+    "farmsim/diagnose.py:464",
+    "farmsim/diagnose.py:642",
+    "farmsim/diagnose.py:946",
+    "farmsim/diagnose.py:947",
+    "farmsim/diagnose.py:957",
+    "farmsim/diagnose.py:958",
+    "farmsim/diagnose.py:1014",
+    "farmsim/diagnose.py:1015",
+    "farmsim/diagnose.py:1016",
+    "farmsim/diagnose.py:1046",
+    "farmsim/diagnose.py:1047",
+    "farmsim/diagnose.py:706",
+    "farmsim/diagnose.py:991"
+   ]
+  },
+  {
+   "en": "Clamp-on {q} L/h and still changing: check again once the flow has settled.",
+   "ref": "farmsim/diagnose.py:523",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Clamp-on {q} L/h at nagbabago pa: suriin ulit kapag tumigil na ang flow."
+  },
+  {
+   "en": "A lateral has come off its connector: water gushes out of the open end.",
+   "ref": "farmsim/diagnose.py:652",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Natanggal ang lateral sa connector nito: bumubulwak ang tubig sa bukas na dulo."
+  },
+  {
+   "en": "A lateral has come off its connector: a puddle and soaked soil around it.",
+   "ref": "farmsim/diagnose.py:653",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Natanggal ang lateral sa connector nito: may lusak at babad na lupa sa paligid."
+  },
+  {
+   "en": "{q} set, 1.1 A per phase",
+   "ref": "farmsim/diagnose.py:928",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{q} naka-set, 1.1 A bawat phase"
+  },
+  {
+   "en": "{q} set, 0 A (not moving)",
+   "ref": "farmsim/diagnose.py:930",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{q} naka-set, 0 A (hindi gumagalaw)"
+  },
+  {
+   "en": "{n} spinning",
+   "ref": "farmsim/diagnose.py:971",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{n} umiikot"
+  },
+  {
+   "en": "{n} still (not called)",
+   "ref": "farmsim/diagnose.py:971",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{n} nakatigil (hindi inuutusan)"
+  },
+  {
+   "en": "on (dry)",
+   "ref": "farmsim/diagnose.py:1067",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "on (tuyo)"
+  },
+  {
+   "en": "off (rain)",
+   "ref": "farmsim/diagnose.py:1067",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "off (ulan)"
+  },
+  {
+   "en": "{pump} no feedback",
+   "ref": "farmsim/diagnose.py:1255",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{pump} walang feedback"
+  },
+  {
+   "en": "{pump} not called (interlock)",
+   "ref": "farmsim/diagnose.py:1256",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "{pump} hindi inuutusan (interlock)"
+  },
+  {
+   "en": "on (enough)",
+   "ref": "farmsim/diagnose.py:732",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "on (sapat)"
+  },
+  {
+   "en": "off (low)",
+   "ref": "farmsim/diagnose.py:732",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "off (mababa)"
+  },
+  {
+   "en": "high",
+   "ref": "farmsim/diagnose.py:704",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "mataas"
+  },
+  {
+   "en": "low",
+   "ref": "farmsim/diagnose.py:704",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "mababa"
+  }
+ ]
+}
