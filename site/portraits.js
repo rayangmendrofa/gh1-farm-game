@@ -28,6 +28,7 @@ const Portrait = (() => {
     budi:        {hair: "parted", hairC: "#1c2233", extra: ["blazer", "collar"]},
     aminah:      {hair: "scarf", extra: ["brooch", "wrinkles", "dots"], skirt: true},
     halawa:      {hair: "short", hairC: "#1c2233", extra: ["badge", "collar"]},
+    ahmad:       {hair: "short", hairC: "#3a3d42", extra: ["collar", "stubble", "wrinkles"]},   // Papa, about 55, in from the city
   };
   // how each mood sets the eyes, brows and mouth, plus a little sign beside the head (the farmer's sheets have the same set)
   const MOODS = {

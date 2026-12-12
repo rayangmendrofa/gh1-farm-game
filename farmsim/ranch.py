@@ -9,13 +9,14 @@ from __future__ import annotations
 from dataclasses import asdict, dataclass
 
 # pen: title, animal, capacity, build cost, level, tools, parts, map plot
+# (one new pen every level or two from 4 to 8, so the ranch grows alongside the greenhouses)
 PENS = {
-    "coop": ("Chicken coop", "chicken", 8, 1500, 2, ("wrench",), ("lumber",), "coop"),
-    "pigs": ("Pig sty", "pig", 4, 2000, 2, ("wrench",), ("lumber",), "coop"),
-    "barn": ("Cow barn", "cow", 4, 4000, 3, ("wrench", "ladder"), ("lumber",), "barn"),
-    "pasture": ("Sheep meadow", "sheep", 6, 3000, 3, ("wrench",), ("lumber",), "pasture"),
-    "pond": ("Fish pond", "fish", 30, 2500, 3, ("wrench",), ("pipe_kit",), "pond"),
-    "orchard": ("Mango grove", "tree", 6, 2500, 4, (), ("drippers",), "orchard"),
+    "coop": ("Chicken coop", "chicken", 8, 2000, 4, ("wrench",), ("lumber",), "coop"),
+    "pigs": ("Pig sty", "pig", 4, 4000, 6, ("wrench",), ("lumber",), "coop"),
+    "barn": ("Cow barn", "cow", 4, 8000, 6, ("wrench", "ladder"), ("lumber",), "barn"),
+    "pasture": ("Sheep meadow", "sheep", 6, 7000, 7, ("wrench",), ("lumber",), "pasture"),
+    "pond": ("Fish pond", "fish", 30, 3500, 4, ("wrench",), ("pipe_kit",), "pond"),
+    "orchard": ("Mango grove", "tree", 6, 9000, 8, (), ("drippers",), "orchard"),
 }
 # animal: price each, feed part, medicine part, product, units per animal per simulated hour, coins per unit,
 #         kg per unit, outside temperature above which production halves, manure per hour

@@ -1,7 +1,7 @@
 """Browser demo ranch: pens, feeding, cleaning, sickness, production, compost, the pond (RAN)."""
 import json
 
-from farmsim.progress import PLOTS, Farm
+from farmsim.progress import LEVELS, PLOTS, Farm
 from farmsim.webdemo import TICKS_PER_MIN
 
 
@@ -15,7 +15,7 @@ def hours(f, h, t_out=30.0):
         f.ranch.minute(t_out)
 
 
-def farm(level_xp=5000):
+def farm(level_xp=LEVELS[5]):                           # level 6: the coop, the pond and the barn
     f = Farm("10:00", seed=1)
     f.coins, f.xp = 20000, level_xp
     f.tools = ["wrench", "multimeter", "ladder"]
@@ -28,15 +28,15 @@ def test_ran01_build_and_stock_the_coop():
     f = Farm("10:00", seed=1)
     f.coins, f.xp = 5000, 0
     r = cmd(f, cmd="build", item="land:coop")
-    assert not r["ok"] and "level 2" in r["error"]
-    f.xp = 1500
+    assert not r["ok"] and "level 4" in r["error"]
+    f.xp = LEVELS[3]
     assert "cannot build" in cmd(f, cmd="build", item="pen:coop")["error"], "the west field is not ours yet"
-    assert cmd(f, cmd="build", item="land:coop")["ok"] and "coop" in f.land and f.coins == 4000
+    assert cmd(f, cmd="build", item="land:coop")["ok"] and "coop" in f.land and f.coins == 3500
     assert "Timber" in cmd(f, cmd="build", item="pen:coop")["error"]
     f.parts["lumber"] = 1
     assert cmd(f, cmd="build", item="pen:coop")["ok"] and f.parts["lumber"] == 0
     assert not cmd(f, cmd="animals", action="buy", pen="coop", n=9)["ok"], "the coop holds 8"
-    assert cmd(f, cmd="animals", action="buy", pen="coop", n=6)["ok"] and f.coins == 4000 - 1500 - 900 + 100
+    assert cmd(f, cmd="animals", action="buy", pen="coop", n=6)["ok"] and f.coins == 3500 - 2000 - 900 + 100
     assert json.loads(f.state())["farm"]["ranch"]["coop"]["n"] == 6 and "rancher" in f.ach
 
 
@@ -92,7 +92,7 @@ def test_ran04_heat_halves_production():
 
 
 def test_ran05_the_pond_grows_and_is_harvested():
-    f = farm(level_xp=5000)
+    f = farm()
     cmd(f, cmd="build", item="pen:pond")
     assert cmd(f, cmd="animals", action="buy", pen="pond")["ok"] and f.ranch.pens["pond"].n == 30
     assert not cmd(f, cmd="animals", action="collect", pen="pond")["ok"], "too small yet"
@@ -100,7 +100,7 @@ def test_ran05_the_pond_grows_and_is_harvested():
     hours(f, 0.5)
     xp = f.xp
     r = cmd(f, cmd="animals", action="collect", pen="pond")
-    assert r["ok"] and r["units"] == 30 and f.ranch.pens["pond"].n == 0 and f.xp == xp + 30 * 0.8
+    assert r["ok"] and r["units"] == 30 and f.ranch.pens["pond"].n == 0 and f.xp == xp + 30 * 40, "xp: what the catch is worth"
     assert cmd(f, cmd="sell", product="fish", n="all")["coins"] == 30 * 40, "a 0.8 kg catfish fetches 40 coins"
 
 
@@ -118,7 +118,7 @@ def test_ran06_save_and_load_keep_the_animals():
 
 def test_ran07_the_farm_grows_in_every_direction():
     f = Farm("10:00", seed=1)
-    f.coins, f.xp = 50000, 25000
+    f.coins, f.xp = 50000, LEVELS[7]
     assert sorted(f.land_for_sale()) == ["barn", "coop", "gh2", "gh3", "pond"], "next to the homestead and GH-1"
     assert not cmd(f, cmd="build", item="land:pasture")["ok"], "not next to land we own"
     assert "house:1" not in [i["id"] for i in f.shop()], "GH-2 needs its plot first"

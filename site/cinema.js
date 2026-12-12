@@ -7,7 +7,7 @@ const Cinema = (() => {
   const hash = n => { const x = Math.sin(n * 127.1) * 43758.5453; return x - Math.floor(x); };
 
   // ---------------------------------------------------------------- the painted panels of the intro
-  function sea(t) {                     // the morning flight over the Indian Ocean, the north coast of Nias ahead
+  function sea(t) {                     // the morning flight over the Indian Ocean, the north coast of Hulayo ahead
     const {heavens, poly, ell, palmCrown, trunk} = k();
     heavens(t + 4000, "dawn", 104, false);
     R(0, 104, W, 76, "#2a5f94");
@@ -58,26 +58,28 @@ const Cinema = (() => {
     for (let x = -((t / 6) % 40); x < W; x += 40) R(x, 138, 18, 2, "#f1ecd8");                        // the lane marks rush past
     for (let i = 0; i < 6; i++) { const px = ((i * 70 - t / 9) % (W + 60) + W + 60) % (W + 60) - 30;   // palms on the verge
       trunk(px, 122, px + 4, 92, 3, 2); const c = palmCrown(px, 10); g.drawImage(c, px + 4 - c.width / 2, 84); }
-    const bob = Math.sin(t / 90) > 0.6 ? 1 : 0, cx = 120, cy = 128 + bob;                         // the Kijang
+    const bob = Math.sin(t / 90) > 0.6 ? 1 : 0, cx = 120, cy = 128 + bob;                         // the family car
     R(cx, cy + 4, 60, 14, "#2f6aa2"); R(cx + 10, cy - 6, 36, 11, "#2f6aa2"); R(cx + 13, cy - 4, 14, 8, "#bfe3ff"); R(cx + 29, cy - 4, 14, 8, "#bfe3ff");
     R(cx, cy + 9, 60, 1, "#1f4a78"); R(cx + 57, cy + 6, 3, 3, "#f2c14e");
     for (const wx of [cx + 8, cx + 42]) { R(wx, cy + 15, 11, 8, "#1d1d1d"); R(wx + 4, cy + 18, 3, 3, "#9aa5af"); }
     R(cx + 15, cy - 2, 5, 4, "#d8a070"); R(cx + 15, cy - 3, 5, 1, "#3a2418");                       // you, at the wheel
   }
-  function airport(t) {                 // update 5: Binaka airport, a small hot terminal and the plane lifting off
+  function airport(t) {                 // update 5: Toyawa airport, a small hot terminal and the plane lifting off
     const {heavens} = k();
     heavens(t + 15000, "dusk", 110, false);
     R(0, 110, W, 70, "#6a8a4a"); R(0, 140, W, 16, "#4a4f56"); for (let x = 0; x < W; x += 24) R(x, 147, 12, 2, "#f1ecd8");
     R(24, 84, 120, 28, "#e8dcc0"); R(20, 80, 128, 6, "#c8553d"); for (let x = 30; x < 140; x += 14) R(x, 92, 9, 12, "#8fc4e8");
-    text("BINAKA", 52, 78, "#2a2238", 7);
+    text("TOYAWA", 52, 78, "#2a2238", 7);
     const q = Math.min(1, t / 6000), x = 40 + q * 300, y = 144 - Math.max(0, q - 0.35) * 150;          // the plane takes off
     R(x, y - 4, 40, 6, "#f1ecd8"); R(x + 36, y - 3, 6, 4, "#f1ecd8"); R(x, y - 10, 6, 7, "#e0574b"); R(x + 14, y, 16, 2, "#9aa5af");
     for (let w = 0; w < 8; w++) P(x + 8 + w * 3, y - 2, "#3a78b8");
   }
   const PANELS = {sea, desk, page, road, airport};   // "farm" is the game's own farm scene, at dawn
+  let stillAt = 0;
+  const still = () => PANELS[run.where](stillAt);    // a story moment's painted place (made once, not every frame)
 
   // ---------------------------------------------------------------- the overlay
-  let el = null, cv, face, run = null;
+  let el = null, cv, face, run = null, gap = 0;     // gap: a card fading out, or a scene's "then" about to run
   function build() {
     if (el) return;
     el = document.createElement("div"); el.id = "cine"; el.hidden = true;
@@ -89,7 +91,6 @@ const Cinema = (() => {
     cv = el.querySelector(".cineArt canvas"); face = el.querySelector(".cineCap canvas");
     el.addEventListener("pointerdown", e => { if (e.target.closest(".cineSkip")) return; tap(); });
     el.querySelector(".cineSkip").onclick = () => run && finish();
-    addEventListener("keydown", e => { if (run && !el.hidden && (e.key === " " || e.key === "Enter")) { e.preventDefault(); tap(); } });
   }
   function fit() { const q = Math.max(1, Math.floor(Math.min(innerWidth * 0.94 / W, innerHeight * (run && run.lines ? 0.66 : 0.8) / H))); cv.style.width = W * q + "px"; cv.style.height = H * q + "px"; el.style.setProperty("--cw", W * q + "px"); }
   function tap() {
@@ -109,14 +110,19 @@ const Cinema = (() => {
   function finish() {
     const r = run;
     if (!r) return;
-    if (r.lines && !r.ending) {          // the intro ends on the farm's own title
-      r.ending = true; r.lines = null; r.until = performance.now() + 2400;
+    if (r.lines && !r.ending) {          // the intro ends on the farm's own title; the ending film on its closing card
+      const cd = r.card && r.card.length ? r.card : null;
+      r.ending = true; r.lines = null; r.until = performance.now() + (cd ? 4200 : 2400);
       el.classList.add("card"); el.querySelector(".ctKick").textContent = "";
-      el.querySelector(".ctBig").textContent = "GH-1 FARM"; el.querySelector(".ctSub").textContent = "A farm that runs itself";
+      el.querySelector(".ctBig").textContent = cd ? String(cd[0]).toUpperCase() : "GH-1 FARM";
+      el.querySelector(".ctSub").textContent = cd ? cd.slice(1).join("\n") : "A farm that runs itself";
       el.querySelector(".ctFace").hidden = true; return;
     }
-    run = null; el.classList.add("out");
-    setTimeout(() => { el.hidden = true; el.className = ""; if (r.done) r.done(); }, 380);
+    run = null; el.classList.add("out"); gap++;      // until the scene behind it starts, nothing else may open
+    setTimeout(() => {
+      if (!run) { el.hidden = true; el.className = ""; }   // (a film opened meanwhile keeps its own overlay)
+      try { if (r.done) r.done(); } finally { gap--; }
+    }, 380);
   }
   function loop(now) {
     if (!run) return;
@@ -133,7 +139,8 @@ const Cinema = (() => {
       if (n !== r.shown) { r.shown = n; el.querySelector(".cineText").textContent = line.slice(0, n); el.querySelector(".cineCap .who").textContent = who === "me" ? "YOU" : (FACE_NAME[who] || npcName(who)).toUpperCase(); }
       drawFace(face, who, m, n < line.length && Math.floor(now / 110) % 2, now);
     } else {
-      Scenes.render(cv, r.where, now - r.start + 5000, r.mode, false);
+      if (PANELS[r.where]) { stillAt = now - r.start + 3000; paintOn(cv, still); }   // the road, the airport, Grandpa's desk: a painted still
+      else Scenes.render(cv, r.where, now - r.start + 5000, r.mode, !!r.rain);
       paintOn(cv, () => { g.globalAlpha = 0.45; R(0, 0, W, H, "#04060f"); g.globalAlpha = 1; });
       if (now > r.until) finish();
     }
@@ -151,32 +158,54 @@ const Cinema = (() => {
   }
 
   // ---------------------------------------------------------------- what the game calls
-  // the opening film: one picture per line
-  function intro(lines, isNew, done) {
-    const panels = isNew ? ["sea", "desk", "page", "farm", "farm"] : ["desk", "page", "farm", "farm"];
+  // the opening film: one picture per line (panels: the story's own list, else the old default)
+  function intro(lines, isNew, done, panels) {
+    panels = panels || (isNew ? ["sea", "desk", "page", "farm", "farm"] : ["desk", "page", "farm", "farm"]);
     open({lines, panels, done});
   }
-  // any film of lines and pictures (the ending uses it): one picture per line
-  function film(lines, panels, done) { open({lines, panels, done}); }
-  // a story moment: a title card over a painted place, then letterbox bars while the scene plays in the speech box
+  // any film of lines and pictures (the ending uses it): one picture per line, then its closing card if it has one
+  function film(lines, panels, done, card) { open({lines, panels, done, card}); }
+  // a story moment: a title card over a painted place, then letterbox bars while the scene plays in the speech box.
+  // m: {where, lines, who, kick, big, sub, stage, night, rain, phone, then}; "then" runs once the bars lift (a story choice)
   const waiting = [];
-  function moment(m) {
-    if (run || document.body.classList.contains("cine")) { waiting.push(m); return; }
-    open({where: m.where, mode: Scenes.modeNow(), until: performance.now() + 2600, done: () => scene(m)});
-    el.querySelector(".ctKick").textContent = m.kick; el.querySelector(".ctBig").textContent = m.big; el.querySelector(".ctSub").textContent = m.sub || "";
+  const asking = () => [say.cur, ...say.queue].some(n => n && n.choices);   // a question waits for its answer, even in a hidden box
+  const sceneOn = () => asking() || (!$("guide").classList.contains("min") && ((say.cur && say.cur.scene) || say.queue.some(n => n.scene)));
+  const free = () => !run && !gap && !document.body.classList.contains("cine") && !(window.Stage && Stage.busy()) && !sceneOn();
+  function moment(m, front) {
+    if (!free()) { if (front) waiting.unshift(m); else waiting.push(m); return; }      // never over another scene, nor over lines (or a choice) still in the speech box
+    open({where: m.where, mode: m.night ? "night" : Scenes.modeNow(), rain: !!m.rain, until: performance.now() + 2600, done: () => scene(m)});
+    if (m.phone) el.classList.add("phone");
+    el.querySelector(".ctKick").textContent = m.kick || ""; el.querySelector(".ctBig").textContent = m.big || ""; el.querySelector(".ctSub").textContent = m.sub || "";
     const fc = el.querySelector(".ctFace"); fc.hidden = !m.who; if (m.who) fc.src = Portrait.url(m.who, "happy");
   }
+  const after = m => { if (m.then) { gap++; setTimeout(() => { try { m.then(); } catch (e) { console.warn("cinema then", e); } finally { gap--; } }, 250); } };
+  const nextUp = () => { if (waiting.length && free()) moment(waiting.shift(), true); };   // checked when it runs: the poll may have taken it
   function scene(m) {
+    if (m.stage && window.Stage) { Stage.play(m.stage, () => { after(m); setTimeout(nextUp, 400); }); return; }   // acted out (stage.js)
     document.body.classList.add("cine");
     playScene(m.lines);
     const watch = () => {               // the bars lift when the last line of the scene is read, or the box is closed
       const on = (say.cur && say.cur.scene) || say.queue.some(n => n.scene);
       if (on && !$("guide").classList.contains("min")) { requestAnimationFrame(watch); return; }
       document.body.classList.remove("cine");
-      if (waiting.length) setTimeout(() => moment(waiting.shift()), 400);
+      after(m);
+      setTimeout(nextUp, 400);
     };
     requestAnimationFrame(watch);
   }
+  setInterval(nextUp, 800);             // a moment held back for a choice or a conversation goes on after it
+  addEventListener("keydown", e => {    // the title card and the letterbox own the keys: Space/Enter move on, nothing walks the farmer
+    if (e.ctrlKey || e.metaKey || e.altKey || /^F\d+$/.test(e.key)) return;
+    const card = run && el && !el.hidden, bars = !card && document.body.classList.contains("cine");
+    if (!card && !bars) return;
+    if (e.key === " " || e.key === "Enter") {
+      if (card) tap();
+      else if (say.cur && say.shown < say.cur.text.length) say.t0 = -1e9;   // as the speech box's Next: finish the words first
+      else if (!Talk.waiting()) { if (say.queue.length) nextLine(); else { $("guide").classList.add("min"); $("sayHide").textContent = "Show farmer"; } }
+    } else if (e.key === "Escape") return;   // a window may still close
+    e.preventDefault(); e.stopImmediatePropagation();
+  }, true);
   addEventListener("resize", () => run && fit());
-  return {intro, film, moment, busy: () => !!run};
+  return {intro, film, moment, busy: () => !!run || gap > 0 || waiting.length > 0,
+          kick: nextUp};   // a cutscene ended: next moment
 })();

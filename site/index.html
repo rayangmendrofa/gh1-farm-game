@@ -431,6 +431,11 @@
     body:has(#pop:not(.big):not([hidden])) .guide { right: auto; left: calc(6px + var(--sal)); }
     body:has(#pop.big:not([hidden])) .guide { top: auto; right: auto; }
   }
+  /* a reply to a villager can't be taken back: on phones each one is a full thumb high, with room between */
+  @media (pointer: coarse), (max-height: 520px) and (orientation: landscape) {
+    #sayChoices { gap: 8px !important; } .guide #sayChoices .btn.sm { min-height: 38px; padding: 6px 10px; }
+    body.staging .guide #sayNext { min-height: 36px; padding: 4px 14px; }
+  }
   /* scrollbars in the game's colours, not the browser's white ones */
   html, body, * { scrollbar-color: #4a5290 #0b0d18; }
   .hotbar, #popNav, .road, .lots { scrollbar-width: none; cursor: grab; }
@@ -554,6 +559,7 @@
   body.cine::before { top: 0; } body.cine::after { bottom: 0; }
   @keyframes barIn { from { height: 0; } }
   body.cine header, body.cine .hotbar, body.cine .dock, body.cine .seedinfo, body.cine #pad { visibility: hidden; }
+  body.cine #farm { pointer-events: none; }   /* the farm doesn't take taps while a story scene plays in the speech box */
   @media (max-height: 520px) { #cine { gap: 6px; } #cine .cineCap { padding: 5px; } #cine .cineText { min-height: 2.6em; font-size: 12px; } }
   /* the story: Grandpa's notebook, the villagers' stories, keepsakes, Grandma's letters */
   .page { padding: 12px 14px; margin-bottom: 12px; background: #f1ecd8; color: #2a2238; box-shadow: inset 0 0 0 2px #c9b98f, 0 3px 0 var(--edge);
@@ -574,10 +580,21 @@
   .letters { display: grid; gap: 10px; }
   .letterpaper { padding: 12px 14px; background: #f6efdc; color: #2a2238; box-shadow: inset 0 0 0 2px #d8c8a0, 0 3px 0 var(--edge); transform: rotate(-0.4deg); }
   .letterpaper:nth-child(2n) { transform: rotate(0.5deg); } .letterpaper b { color: #8a3a5a; } .letterpaper p { margin: 6px 0 0; line-height: 1.4; }
+  .letterpaper .from { color: #6a5a40; font-size: 12px; }
+  /* the plot: story buttons on the page, Grandpa's pencil margins, a phone call, the closing card */
+  .page .storyBtns { flex-wrap: wrap; gap: 6px; margin-top: 8px; align-items: center; } .page .storyBtns .btn { white-space: normal; text-align: left; max-width: 100%; }
+  .margins { display: grid; gap: 8px; padding: 10px 12px 10px 28px; background: #f1ecd8; box-shadow: inset 0 0 0 2px #c9b98f, 0 3px 0 var(--edge);
+             background-image: linear-gradient(90deg, transparent 18px, #e0a0a0 18px 20px, transparent 20px), repeating-linear-gradient(#f1ecd8 0 23px, #dcd3b4 23px 24px); }
+  .margins p { margin: 0; min-height: 22px; }
+  .pencil { color: #4a4f63; font-style: italic; line-height: 1.35; letter-spacing: calc(0.2px + var(--wob, 0) * 0.15px); transform: rotate(calc(var(--wob, 0) * 0.15deg)); text-shadow: 0 0 1px rgba(74, 79, 99, 0.35); }
+  .margins .ruled { border-bottom: 1px dashed #c9b98f; opacity: 0.6; }
+  #toast div.pencil { background: #f1ecd8; color: #4a4f63; font-style: italic; box-shadow: inset 0 0 0 3px var(--edge), inset 0 0 0 5px #c9b98f, 0 4px 0 var(--edge); white-space: normal; max-width: min(92vw, 520px); }
+  #cine .ctSub { white-space: pre-line; }
+  #cine.phone .ctFace { border-radius: 8px; box-shadow: 0 0 0 4px #1c1f28, 0 0 0 6px #6a6f7a, 0 0 0 9px var(--edge); }
   @media (max-height: 520px) and (orientation: landscape) {
     .page { padding: 8px 10px; } .page blockquote { font-size: 15px; } .needs { font-size: 12px; } .chap { padding: 5px 8px; font-size: 13px; }
     .letterpaper { padding: 8px 10px; font-size: 13px; }
-    .pop.big .tales .card .desc { display: block; -webkit-line-clamp: unset; overflow: visible; }
+    .pop.big .tales .card .desc, .pop.big .nbcards .card .desc, .card.fulldesc .desc { display: block; -webkit-line-clamp: unset; overflow: visible; }   /* what a stage or a decoration does: read it all before paying */
   }
   @media (prefers-reduced-motion: reduce) { .loadbar i, #toast div { animation: none; } .bar i { transition: none; } }
   .island{position:relative;margin-top:8px;border:2px solid var(--line,#2a3150);border-radius:10px;overflow:hidden;line-height:0}
@@ -614,7 +631,7 @@
       <span class="clock" id="clock">--:--</span>
       <span class="chip" id="day">DAY 1</span>
       <span class="chip" title="Coins"><img id="ico-coin" alt="">&nbsp;<b id="coins">0</b></span>
-      <span class="chip lvl" title="Level: every kg you harvest is 1 xp"><b id="lvl">LV 1</b><span class="bar"><i id="xpbar"></i></span></span>
+      <span class="chip lvl" title="Level: xp comes from what you sell (worth in coins), plus village projects, friends and the notebook"><b id="lvl">LV 1</b><span class="bar"><i id="xpbar"></i></span></span>
       <span id="boosts" class="grp"></span>
       <span class="spacer"></span>
       <span class="grp" id="weather" role="group" aria-label="Weather"></span>
@@ -659,6 +676,10 @@
 </div>
 <div id="toast" aria-live="polite"></div>
 <script src="app.js"></script>
+<script src="decor.js"></script>
+<script src="decor_farmyard.js"></script>
+<script src="decor_water.js"></script>
+<script src="decor_fields.js"></script>
 <script src="village.js"></script>
 <script src="interiors.js"></script>
 <script src="player.js"></script>
@@ -668,5 +689,8 @@
 <script src="cinema.js"></script>
 <script src="games.js"></script>
 <script src="helpgames.js"></script>
+<script src="talk.js"></script>
+<script src="stage.js"></script>
+<script src="fanfare.js"></script>
 </body>
 </html>

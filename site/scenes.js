@@ -1,4 +1,4 @@
-// Illustrated scenes of the farm and of Lotu village for the loading and travel screens: 320 x 180 pixel art, all drawn in code.
+// Illustrated scenes of the farm and of Molaö village for the loading and travel screens: 320 x 180 pixel art, all drawn in code.
 // Each scene is built from cached layers (finished with the same outline and edge light as the game) plus a live layer:
 // clouds, smoke, people, animals, water and lights. The time of day and the rain follow the game.
 const Scenes = (() => {
@@ -292,7 +292,7 @@ const Scenes = (() => {
     };
   }
 
-  // ================================================================ LOTU VILLAGE
+  // ================================================================ MOLAO VILLAGE
   function village() {
     const back = layer(() => {
       // the sea, an island on the horizon, the headland with its lighthouse
@@ -306,7 +306,7 @@ const Scenes = (() => {
       R(0, 108, W, 16, "#e8d4a0"); R(0, 108, W, 3, "#c8b080"); for (let i = 0; i < 160; i++) P(rnd(i + 200) * W, 111 + rnd(i + 201) * 12, i % 3 ? "#d4bc88" : "#f4e4b8");
       R(0, 122, W, H - 122, "#5aa84a"); dith(0, 121, W, 1, "#5aa84a");
       for (let i = 0; i < 600; i++) { const x = rnd(i + 3) * W, y = 124 + rnd(i + 11) * 56; P(x, y, i % 4 ? "#4a9a3e" : "#7cc95a"); }
-      // the road through Lotu: tar, kerbs, a dashed line
+      // the road through Molaö: tar, kerbs, a dashed line
       R(0, 146, W, 12, "#4a4e56"); R(0, 146, W, 1, "#8a8e96"); R(0, 157, W, 1, "#2e3238"); for (let x = 2; x < W; x += 12) R(x, 151, 6, 1, "#e8e4d0");
       for (let i = 0; i < 80; i++) P(rnd(i + 700) * W, 147 + rnd(i + 701) * 10, "#5a5e66");
       R(0, 158, W, 2, "#b8b4a8"); R(0, 144, W, 2, "#b8b4a8");
@@ -340,7 +340,7 @@ const Scenes = (() => {
       R(186, 110, 38, 17, "#c8a060"); for (let x = 187; x < 224; x += 3) R(x, 110, 1, 17, "#a8803a"); R(186, 118, 38, 1, "#8a6a2a");
       R(192, 114, 8, 7, "#3a5a8a"); R(193, 115, 6, 5, "#2a2018"); R(210, 114, 8, 7, "#3a5a8a"); R(211, 115, 6, 5, "#2a2018");
       poly([[182, 111], [228, 111], [216, 96], [194, 96]], "#b5632f"); for (let x = 186; x < 226; x += 4) line(x, 110, x + (205 - x) * 0.25, 97, "#8a4a24"); R(194, 95, 22, 2, "#8a4a24");
-      // Pasar Lotu: three stalls under striped awnings, their tables heaped with fruit, fish and chillies
+      // Pasar Molaö: three stalls under striped awnings, their tables heaped with fruit, fish and chillies
       const stall = (x, a, b, goods) => {
         R(x, 118, 2, 26, "#6b4f2a"); R(x + 22, 118, 2, 26, "#6b4f2a");
         for (let i = 0; i < 6; i++) R(x - 1 + i * 4.3, 112, 4.3, 6, i % 2 ? b : a);
@@ -352,14 +352,14 @@ const Scenes = (() => {
       stall(232, "#c8403a", "#f1ecd8", x => { for (let i = 0; i < 9; i++) ell(x + 4 + (i % 5) * 4, 129 - Math.floor(i / 5) * 2, 1.5, 1.5, i % 2 ? "#e0402a" : "#f2783a"); R(x + 3, 121, 1, 5, "#5b3b26"); for (let k = 0; k < 4; k++) R(x + 1 + k, 124 + k % 2, 2, 4, "#f2d040"); });
       stall(260, "#3f8f5a", "#f1ecd8", x => { for (let i = 0; i < 4; i++) { ell(x + 6 + i * 4, 128, 3, 1, "#b8c8d8"); P(x + 4 + i * 4, 128, "#5a6a7a"); } R(x + 3, 126, 18, 1, "#7a8a9a"); });
       stall(288, "#e8963c", "#f1ecd8", x => { ell(x + 7, 128, 5, 2, "#a8753a"); for (let i = 0; i < 6; i++) P(x + 4 + i, 127, "#e0402a"); ell(x + 17, 128, 4, 2, "#a8753a"); for (let i = 0; i < 5; i++) P(x + 15 + i, 127, "#6cc37a"); });
-      // the hombo batu: the stone-jumping tower, stone on stone with moss in the joints
+      // the Löwatö: river stones stacked, moss in the joints
       poly([[50, 142], [72, 142], [68, 122], [54, 122]], "#9a9a90");
       for (let y = 124; y < 142; y += 4) { line(50 + (142 - y) * 0.18, y, 72 - (142 - y) * 0.18, y, "#6a6a62"); for (let x = 54 + (y % 8 ? 2 : 0); x < 70; x += 5) R(x, y + 1, 1, 3, "#6a6a62"); }
       for (let i = 0; i < 12; i++) P(53 + rnd(i + 800) * 16, 124 + rnd(i + 801) * 18, i % 2 ? "#5aa84a" : "#b8b8ae");
       R(53, 121, 16, 2, "#b8b8ae");
       // a lamp post and the village sign
       R(122, 128, 2, 18, "#3a4466"); R(119, 125, 8, 3, "#1d232a"); R(120, 128, 6, 3, "#e8e4d0");
-      R(18, 160, 2, 14, "#6b4f2a"); R(34, 160, 2, 14, "#6b4f2a"); R(14, 152, 26, 10, "#8a5a2b"); R(15, 153, 24, 8, "#c8955a"); word("LOTU", 19, 155, "#3a2418");
+      R(18, 160, 2, 14, "#6b4f2a"); R(34, 160, 2, 14, "#6b4f2a"); R(14, 152, 26, 10, "#8a5a2b"); R(15, 153, 24, 8, "#c8955a"); word("MOLAO", 17, 155, "#3a2418");
     });
     const front = finished(() => {
       // bougainvillea tumbling over the foreground, and palms framing the village
@@ -379,13 +379,13 @@ const Scenes = (() => {
     const bus = sprite(66, 26, () => {
       R(2, 4, 62, 16, "#f2a03a"); R(2, 4, 62, 2, "#f6c070"); R(2, 13, 62, 3, "#f1ecd8"); R(2, 18, 62, 2, "#c87820");
       for (let x = 6; x < 54; x += 9) { R(x, 7, 7, 5, "#bfe3ff"); P(x + 1, 8, "#ffffff"); } R(55, 7, 7, 8, "#bfe3ff"); R(56, 8, 2, 2, "#ffffff");
-      word("LOTU", 10, 14, "#c8403a"); R(62, 16, 2, 2, "#ffe9a0"); R(2, 16, 2, 2, "#e0402a");
+      word("MOLAO", 10, 14, "#c8403a"); R(62, 16, 2, 2, "#ffe9a0"); R(2, 16, 2, 2, "#e0402a");
       for (const x of [12, 50]) { ell(x, 21, 4, 4, "#1d232a"); ell(x, 21, 2, 2, "#9aa5af"); }
     });
     const windows = [[104, 115, 64, 5], [193, 115, 6, 5], [211, 115, 6, 5], [292, 45, 10, 7]];
     return {
       horizon: 77,
-      title: "LOTU VILLAGE", sub: "The market, the harbour and the stone-jumping tower",
+      title: "MOLAÖ VILLAGE", sub: "The market, the harbour and the Löwatö",
       draw(t, mode, rain, o) {
         paintOn(o, () => {
           g.clearRect(0, 0, W, H);
@@ -404,7 +404,7 @@ const Scenes = (() => {
           g.drawImage(Farmer.sprite("mawar", "down", "idle", 0, ""), 256, 101);
           walker("walker_b", 214 + Math.sin(t / 3000) * 10, 145, Math.cos(t / 3000) > 0 ? "right" : "left", t);
           walker("walker_c", 282 + Math.sin(t / 2600 + 2) * 12, 144, Math.cos(t / 2600 + 2) > 0 ? "right" : "left", t);
-          // the hombo batu: a boy runs, leaps the stone and lands, again and again
+          // a kid hops off the Löwatö step, again and again
           const q = (t % 5200) / 5200, jx = 20 + q * 100, air = jx > 44 && jx < 80, jy = air ? 142 - Math.sin((jx - 44) / 36 * Math.PI) * 30 : 142;
           if (q < 0.95) { g.globalAlpha = 0.3; ell(jx, 142, 5, 1, "#2a1c10"); g.globalAlpha = 1; g.drawImage(Farmer.sprite("rozi", "right", air ? "idle" : "walk", air ? 0 : Math.floor(t / 90) % 4, ""), Math.round(jx - 16), Math.round(jy - 32)); }
           // the bus comes through on its round
@@ -451,5 +451,5 @@ const Scenes = (() => {
     });
     return sc;
   }
-  return {W, H, render, modeNow, kit: {poly, ell, line, heavens, birds, glow, palmCrown, trunk}, info: w => w === "village" ? {title: "LOTU VILLAGE", sub: "The market, the harbour and the stone-jumping tower"} : {title: "GH-1 FARM", sub: "Home: the greenhouse, the PLC and the fields"}};
+  return {W, H, render, modeNow, kit: {poly, ell, line, heavens, birds, glow, palmCrown, trunk}, info: w => w === "village" ? {title: "MOLAÖ VILLAGE", sub: "The market, the harbour and the Löwatö"} : {title: "GH-1 FARM", sub: "Home: the greenhouse, the PLC and the fields"}};
 })();

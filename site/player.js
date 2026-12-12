@@ -74,6 +74,8 @@
              skin: ["#b07a50", "#8f603a"], eyes: true, dots: "#f8e0a0"},
     halawa: {hat: ["#2c4a7a", "#1d3358", "#4a6a9e"], band: "#f2c14e", top: ["#8fb4d8", "#6a90b8"], low: ["#2c4a7a", "#1d3358"], shoe: "#1d212a", kind: "cap",
              skin: ["#a8724a", "#8a5a36"], eyes: true},
+    ahmad: {hat: ["#3a3d42"], band: "#3a3d42", top: ["#dfe6ee", "#aab6c4"], low: ["#3a4150", "#272c38"], shoe: "#2a1c14", kind: "bare",   // Papa: a city shirt, pressed trousers
+            skin: ["#b8805a", "#966040"], eyes: true, hair: "#3a3d42"},
   };
   const SW = 32, SH = 36, OX = 7, OY = 8;           // sprite canvas; the layout's feet (8.5, 24) land on (15.5, 32)
   const SPR = {};
@@ -268,6 +270,7 @@
       add(ox, oy, [{coop: [x0 + 8, y0 + 10, 50, 40], pigs: [x0 + 8, y0 + 10, 46, 34], barn: [x0 + 10, y0 + 10, 96, 58], pasture: [x0 + 10, y0 + 10, 50, 32]}[pid],
                    [x0 + w - 44, y0 + 14, 34, 8]]);
     }
+    if (typeof Decor !== "undefined") out.push(...Decor.solids());   // decorations that stand on the ground (decor.js)
     return out;
   }
   function rebuild() {
@@ -538,7 +541,7 @@
     }
     if (NPC.who) add("npc", [NPC.x - 7, NPC.y - 26, 14, 28], {verb: `Talk to ${npcName(NPC.who)}`, run: () => talkTo(NPC.who)});
     add("sign:village", [4, MAIN_Y - 14, 12, 28], {verb: "Walk to the village", run: () => travel("village")});
-    add("sign:city", [WORLD_W - 16, MAIN_Y - 14, 12, 28], {verb: hasCar() ? "Drive to Gunungsitoli" : "Read the signpost", run: () => hasCar() ? openPop("city") : toast(CITY_SAY)});
+    add("sign:city", [WORLD_W - 16, MAIN_Y - 14, 12, 28], {verb: hasCar() ? "Drive to Gawalo" : "Read the signpost", run: () => hasCar() ? openPop("city") : toast(CITY_SAY)});
     thingCache = out; thingT = now();
     return out;
   }
@@ -666,7 +669,7 @@
   }
   // ------------------------------------------------------------------ going out: the main road in front of the house, west to the village and east to the city
   const EXIT = [14, MAIN_Y], CITY = [WORLD_W - 14, MAIN_Y];
-  const CITY_SAY = "Gunungsitoli, 34 km. The city's a long way on foot: the bus from Lotu goes there, and the buyers' trucks come from there.";
+  const CITY_SAY = "Gawalo, 34 km. The city's a long way on foot: the bus from Molaö goes there, and the buyers' trucks come from there.";
   function travel(to, at) {
     if (P.trip || !S) return;
     const door = to.startsWith("in:") || indoor();   // through a door: just the iris, no painted splash
@@ -685,13 +688,15 @@
       P.free = false; cam.x = cam.tx = clampX(P.x - VW / 2); cam.y = cam.ty = clampY(P.y - VH / 2);
       if (to === "village" && !store.get("gh1-village-tip")) {
         store.set("gh1-village-tip", "1");
-        guide("The village! Lotu is just west of here, with the market and the bus terminal. Lahewa harbour is far west, the paddies are up north. Everyone has a spot they like: walk up and say hello. The road east takes me home.", "wave_hat");
+        guide("The village! Molaö is just west of here, with the market and the bus terminal. Talewu harbour is far west, the paddies are up north. Everyone has a spot they like: walk up and say hello. The road east takes me home.", "wave_hat");
       }
     }, 450);
   }
   function talkTo(who, face) {            // they say their piece in the guide box; "Chat" there opens gifts, favours and outings
+    if (window.Stage && Stage.talk(who, face)) { if (!S.farm.today.talked.includes(who)) send({cmd: "neighbour", action: "talk", who}); return; }   // a cutscene of theirs plays instead
     say2(who, npcSays(who, face), "happy", face);
     storyTalk(who);
+    Talk.offer(who, face);
     $("guide").classList.remove("min");
     if (!S.farm.today.talked.includes(who)) { send({cmd: "neighbour", action: "talk", who}); heart(P.x, P.y - 34); }
   }
@@ -786,7 +791,7 @@
     }
     if (NPC.who && !npcBehind) npcDraw(t, cx, cy);
   }
-  function signpost(cx, cy) {             // green road signs where the main road leaves the farm: Lotu to the west, Gunungsitoli to the east
+  function signpost(cx, cy) {             // green road signs where the main road leaves the farm: Molaö to the west, Gawalo to the east
     const board = (bx, y, lines, arrow) => {                    // bx: the board's left edge
       const w = Math.max(...lines.map(l => l.length)) * 4 + 12, x = arrow < 0 ? bx + 4 : bx + w - 4;
       if (bx > VW + 10 || bx + w < -10 || y < -40 || y > VH + 30) return;
@@ -795,8 +800,8 @@
       lines.forEach((l, i) => text(l, bx + 4 + (arrow < 0 ? 5 : 0), y - 7 - (lines.length - 1 - i) * 7 - 5, "#f4f4f0", 5));
       text(arrow < 0 ? "<" : ">", arrow < 0 ? bx + 2 : bx + w - 7, y - 12 - (lines.length - 1) * 3.5, "#f4f4f0", 5);
     };
-    board(-34 - cx, MAIN_Y - 14 - cy, ["LOTU", "1 km"], -1);                         // just outside the farm, on the north verge
-    board(WORLD_W + 6 - cx, MAIN_Y - 14 - cy, ["GUNUNGSITOLI", "34 km"], 1);
+    board(-34 - cx, MAIN_Y - 14 - cy, ["MOLAO", "1 km"], -1);                         // just outside the farm, on the north verge
+    board(WORLD_W + 6 - cx, MAIN_Y - 14 - cy, ["GAWALO", "34 km"], 1);
   }
   function overlay(t, cx, cy) {
     if (!S || !P.ready) return;
@@ -989,9 +994,9 @@
       if (c.cmd === "water") { toast("Watered by hand"); floaters.push({text: "💧", x: P.x - 4, y: P.y - 30, t0: now()}); }
       else if (c.cmd === "refill") { toast(`Refilled ${{a: "jug A", b: "jug B", acid: "the acid jug"}[c.tank]}`); sfx.collect(); }
       else if (c.cmd === "animals" && c.action === "pet") toast("They loved that (health +10)");
-      else if (c.cmd === "repair" && r.xp) toast(`Clean fix! +${r.xp} xp`);
-      else if (c.cmd === "neighbour" && c.action === "activity") { heart(P.x, P.y - 34); P.act = {pose: "use", tool: "", until: now() + 900, t0: now()}; say2(c.who, NB_TALK[c.who].act, "laugh"); }
-      else if (c.cmd === "neighbour" && c.action === "gift") { const T = NB_TALK[c.who] || {}; say2(c.who, r.liked ? (T.love || "Oh! My favourite! Terima kasih!") : (T.ok || "For me? That's kind of you. Terima kasih."), r.liked ? "starstruck" : "happy"); }
+      else if (c.cmd === "repair" && r.xp) toast(c.clean ? `Clean fix! +${r.xp} xp` : `Repaired · +${r.xp} xp`);
+      else if (c.cmd === "neighbour" && c.action === "activity") { heart(P.x, P.y - 34); P.act = {pose: "use", tool: "", until: now() + 900, t0: now()}; say2(c.who, ((META.talk && META.talk.pools[c.who]) || {}).act || NB_TALK[c.who].act, "laugh"); }
+      else if (c.cmd === "neighbour" && c.action === "gift") say2(c.who, r.declined ? r.line : Talk.gift(c.who, r.liked, r.disliked), r.declined ? "thinking" : r.liked ? "starstruck" : r.disliked ? "confused" : "happy");   // declined: kept, and today's present still free
       else if (c.cmd === "neighbour" && c.action === "ride") { const s = Village.STOPS[c.stop]; if (s) { sfx2.yawn(); travel("village", s.at); } }
     },
     notes(h) {                           // the diagnosis panel lists what the meter found on site

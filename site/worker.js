@@ -27,8 +27,8 @@ function newFarm(save) {
   py.globals.set("save_json", save || "");
   try {
     py.runPython("farm = Farm('07:00', save=json.loads(save_json) if save_json else None)");
-  } catch (err) {                                       // a broken or old save: start fresh
-    postMessage({status: "Save could not be read, starting a new farm."});
+  } catch (err) {                                       // a broken or old save: start fresh, but keep the old one aside
+    postMessage({status: "Save could not be read, starting a new farm.", broken: save, why: String(err)});
     py.runPython("farm = Farm('07:00')");
   }
   farm = py.globals.get("farm");
@@ -36,8 +36,12 @@ function newFarm(save) {
 
 function loop() {
   const t0 = performance.now();
-  if (speed === "max") { while (performance.now() - t0 < 40) farm.run(20); }
-  else if (speed > 0) farm.run(speed);                 // `speed` scans of 50 ms per 50 ms of wall time
+  try {
+    if (speed === "max") { while (performance.now() - t0 < 40) farm.run(20); }
+    else if (speed > 0) farm.run(speed);               // `speed` scans of 50 ms per 50 ms of wall time
+  } catch (err) {                                       // one bad tick must not stop the clock (or the saves) for good
+    postMessage({status: "Sim error: " + String(err).slice(-200)});
+  }
   const now = performance.now();
   if (now - lastPost > 100) {
     lastPost = now;

@@ -10,6 +10,7 @@ greenhouses, upgrades, items, achievements, problems and roadblocks.
 from __future__ import annotations
 
 import json
+import math
 import random
 
 from . import tags
@@ -17,41 +18,53 @@ from .crops import CROPS, ZONE_M2
 from .plant import PlantConfig
 from .mushroom import BUILD_COST as SHROOM_COST, BUILD_LEVEL as SHROOM_LEVEL, SPECIES, UPGRADES as SHROOM_UPS, Kumbung
 from .ranch import ANIMALS, FISH_GROW_H, MANURE_PER_TEA, PENS, Ranch
+from .decor import DECOR, meta as decor_meta
 from .endeavours import (ANGLER_FEE, ANGLER_SEASON, ANGLERS, CALF_K, DIRTY_BELOW, ENDEAVOURS, FISH_CATCH, PARTNER,
-                         PARTNER_SHARE, SCHOOL_DAY, SCHOOL_FEE, SCHOOL_KIDS, WEATHER_K, WEEKEND, WEEKEND_K, ZOO_FEE, ZOO_VISITORS)
+                         PARTNER_SHARE, SCHOOL_DAY, SCHOOL_FEE, SCHOOL_KIDS, STORY_INCOME, WEATHER_K, WEEKEND, WEEKEND_K,
+                         ZOO_FEE, ZOO_VISITORS)
 from .vehicles import (BIKE_K, CITY_MARKET_K, NENEK_GIFT, NENEK_XP, VEHICLES, WEEK_DAYS, WHOLESALE_K, WHOLESALE_PACK)
-from .machines import (AREAS, CLEAN_BELOW, FEED_BELOW, KEEP, LOW_TANK, MACHINES, RESERVE, SELL_HOUR, SHROOM_SWEEP_BELOW,
-                       STAFF)
-from .story import CHAINS, CHAPTERS, INTRO, INTRO_OLD, KEEPSAKES, LETTERS, STORY_ACTIVITY, STORY_FOLK
+from .machines import (AREAS, CLEAN_BELOW, FEED_BELOW, GIFT_KEEP, KEEP, LOW_TANK, MACHINES, RESERVE, SELL_HOUR,
+                       SHROOM_SWEEP_BELOW, STAFF)
+from .projects import HARBOUR_FISH_K, PROJECT_PTS, PROJECT_XP_K, PROJECTS
+from .story import (BEATS, CARD, CHAINS, CHAPTERS, CHOICE_LABEL, DAY_KEYS, DECLINE, FLAG_LABEL, FUNDS, H1, H1_BITS, INTRO,
+                    INTRO_OLD, INTRO_PANELS, INTRO_TOAST, KEEPSAKES, LETTER_RULES, LETTERS, NENEK_LETTERS, NENEK_VISITS, NOTE_EVENTS,
+                    NOTES, SECOND_NOTEBOOK, STORY_ACTIVITY, STORY_FOLK)
+from .story import CHOICES as STORY_CHOICES      # not dialogue.CHOICES: the story's own decisions
+from .dialogue import DISLIKES, Talk
+from .dialogue import meta as talk_meta
 from .webdemo import TICKS_PER_MIN, WEB_FAULTS, Demo
 
-PRICE = {"kangkung": 0.6, "lettuce": 0.8, "tomato": 1.5, "chili": 4.0, "cucumber": 1.0, "strawberry": 4.0,
-         "melon": 2.5, "amaranth": 0.7, "pakchoi": 1.0, "longbean": 1.4, "eggplant": 1.3, "shallot": 3.0,
-         "paprika": 5.0, "rice": 10.0, "corn": 4.5, "ginger": 6.0, "cassava": 5.0, "sugarcane": 3.0,
-         "okra": 2.0, "bittergourd": 2.0, "pumpkin": 1.6, "watermelon": 1.2, "sweetpotato": 4.0, "patchouli": 20.0, "pineapple": 4.5,
-         "lemongrass": 2.6, "torchginger": 7.0, "papaya": 1.6, "banana": 2.4, "dragonfruit": 4.0,
-         "red_rice": 16.0, "coffee": 30.0, "cocoa": 22.0, "vanilla": 250.0, "durian": 18.0}   # coins per kg
+# coins per kg, set so a bed earns 15 x (1 + 0.1 x (tier - 1)) coins per growing day (x1.15 for an heirloom), where the
+# tier is the highest of the crop's level, its parents' levels and the level of the upgrade it needs: crops further up the
+# tree pay more per day, from 15 for kangkung to about 31 for the heirlooms. Two significant figures under 10.
+PRICE = {"kangkung": 0.6, "lettuce": 1.1, "tomato": 1.8, "chili": 3.5, "cucumber": 0.65, "strawberry": 2.9,
+         "melon": 2.1, "amaranth": 0.75, "pakchoi": 0.72, "longbean": 1.7, "eggplant": 1.6, "shallot": 2.8,
+         "paprika": 2.2, "rice": 14.0, "corn": 6.4, "ginger": 7.7, "cassava": 6.1, "sugarcane": 3.8,
+         "okra": 2.6, "bittergourd": 2.4, "pumpkin": 2.7, "watermelon": 1.6, "sweetpotato": 3.8, "patchouli": 22.0, "pineapple": 6.0,
+         "lemongrass": 3.7, "torchginger": 12.0, "papaya": 2.3, "banana": 4.3, "dragonfruit": 5.4,
+         "red_rice": 22.0, "coffee": 34.0, "cocoa": 28.0, "vanilla": 248.0, "durian": 18.0}
 # heat-tolerant crops first: lettuce and strawberry need a cool house, which a tropical one is not
 # crop tree: crop -> (level, parent crop to harvest first, upgrade it needs, row, column in the tree view)
+# a few new crops at each level, 2 to 9, so the tree opens at the pace the farm grows (kangkung alone on day one)
 CROP_TREE = {
     "kangkung": (1, None, None, 0, 2),
-    "amaranth": (1, "kangkung", None, 1, 0), "chili": (1, "kangkung", None, 1, 1),
-    "cucumber": (2, "kangkung", "solar", 1, 3), "lettuce": (3, "kangkung", "cool", 1, 4),
-    "pakchoi": (2, "amaranth", None, 2, 0), "tomato": (2, "chili", None, 2, 1), "longbean": (2, "chili", None, 2, 2),
-    "melon": (3, "cucumber", None, 2, 3), "strawberry": (4, "lettuce", "fog", 2, 4),
-    "shallot": (3, "pakchoi", None, 3, 0), "eggplant": (3, "tomato", None, 3, 1), "paprika": (4, "tomato", "cool", 3, 2),
-    "rice": (4, "shallot", None, 4, 0), "corn": (3, "eggplant", None, 4, 1), "ginger": (5, "paprika", None, 4, 2),
-    "cassava": (4, "melon", None, 3, 3), "sugarcane": (5, "strawberry", None, 3, 4),
-    "sweetpotato": (4, "cassava", None, 4, 3), "pineapple": (6, "sugarcane", "fog", 4, 4),
-    "patchouli": (6, "rice", None, 5, 0), "okra": (5, "corn", None, 5, 1), "bittergourd": (5, "ginger", None, 5, 2),
-    "watermelon": (5, "sweetpotato", "solar", 5, 3), "pumpkin": (7, "pineapple", None, 5, 4),
-    "red_rice": (4, "rice", None, 6, 0), "lemongrass": (4, "ginger", None, 6, 1), "torchginger": (5, "ginger", None, 6, 2),
-    "papaya": (5, "watermelon", None, 6, 3), "dragonfruit": (7, "pumpkin", None, 6, 4),
-    "coffee": (6, "lemongrass", None, 7, 1), "cocoa": (6, "torchginger", None, 7, 2), "banana": (6, "papaya", None, 7, 3),
-    "durian": (8, "dragonfruit", None, 7, 4), "vanilla": (8, "cocoa", None, 8, 2),
+    "amaranth": (2, "kangkung", None, 1, 0), "chili": (2, "kangkung", None, 1, 1),
+    "cucumber": (3, "kangkung", "solar", 1, 3), "lettuce": (6, "kangkung", "cool", 1, 4),
+    "pakchoi": (3, "amaranth", None, 2, 0), "tomato": (4, "chili", None, 2, 1), "longbean": (4, "chili", None, 2, 2),
+    "melon": (5, "cucumber", None, 2, 3), "strawberry": (7, "lettuce", "fog", 2, 4),
+    "shallot": (5, "pakchoi", None, 3, 0), "eggplant": (6, "tomato", None, 3, 1), "paprika": (7, "tomato", "cool", 3, 2),
+    "rice": (6, "shallot", None, 4, 0), "corn": (6, "eggplant", None, 4, 1), "ginger": (7, "paprika", None, 4, 2),
+    "cassava": (6, "melon", None, 3, 3), "sugarcane": (8, "strawberry", None, 3, 4),
+    "sweetpotato": (7, "cassava", None, 4, 3), "pineapple": (9, "sugarcane", "fog", 4, 4),
+    "patchouli": (9, "rice", None, 5, 0), "okra": (7, "corn", None, 5, 1), "bittergourd": (8, "ginger", None, 5, 2),
+    "watermelon": (8, "sweetpotato", "solar", 5, 3), "pumpkin": (9, "pineapple", None, 5, 4),
+    "red_rice": (7, "rice", None, 6, 0), "lemongrass": (8, "ginger", None, 6, 1), "torchginger": (8, "ginger", None, 6, 2),
+    "papaya": (8, "watermelon", None, 6, 3), "dragonfruit": (9, "pumpkin", None, 6, 4),
+    "coffee": (9, "lemongrass", None, 7, 1), "cocoa": (9, "torchginger", None, 7, 2), "banana": (9, "papaya", None, 7, 3),
+    "durian": (9, "dragonfruit", None, 7, 4), "vanilla": (9, "cocoa", None, 8, 2),
 }
 # heirloom seed: crop -> (the keepsake that opens it, whose story gives it)
-# Cheats, typed in the More menu's cheat box, are named after Nias dishes. Each is
+# Cheats, typed in the More menu's cheat box, are named after island dishes. Each is
 # key -> (what it does, the dish's full name, the hint shown in the cheat list).
 # Typing the full name works too ("gowi nifufu 5", "kofo-kofo", "ni'owuru").
 CHEATS = {
@@ -69,7 +82,7 @@ CHEATS = {
     "help": ("help", "Help", "help: list the cheats"),
 }
 HEIRLOOM = {"red_rice": ("red_rice", "Bu Sari"), "coffee": ("seed_counter", "Koh Hendra"), "cocoa": ("seed_counter", "Koh Hendra"),
-            "vanilla": ("seed_tip", "Ina Mawar"), "durian": ("blessing", "Ama Faogoli")}
+            "vanilla": ("seed_tip", "Ina Mawar"), "durian": ("blessing", "Ama Faogöli")}
 # seed packets: one packet plants one bed
 SEED_SHARE = 0.08                                       # a packet costs about this share of what one bed of the crop sells for
 SEED_HOT, SEED_GLUT = 1.4, 0.6                          # a crop in demand has dear seed, one in glut cheap seed
@@ -87,7 +100,26 @@ SPRINKLE_K = 1.25
 def seed_base(crop: str) -> int:
     v = CROPS[crop]["variants"][0]
     return max(10, round(v[2] * ZONE_M2 * PRICE[crop] * SEED_SHARE / 5) * 5)
-LEVELS = (0, 1200, 4000, 10000, 20000, 35000, 55000, 80000, 115000, 160000)   # xp (= kg harvested) for level 1..10
+LEVELS = (0, 2600, 20000, 42000, 90000, 270000, 570000, 1050000, 1800000, 2900000)   # xp for level 1..10
+OLD_LEVELS = (0, 1200, 4000, 10000, 20000, 35000, 55000, 80000, 115000, 160000)       # when xp was kg harvested ("xpv" 1)
+
+
+def migrate_xp(old_xp: float) -> float:
+    """An xp of the old kind (kg) in the new kind: the same level, and the same share of the way to the next one."""
+    lv = sum(1 for t in OLD_LEVELS if old_xp >= t)
+    if lv >= len(OLD_LEVELS):
+        return LEVELS[-1] + (old_xp - OLD_LEVELS[-1]) * LEVELS[-1] / OLD_LEVELS[-1]
+    frac = (old_xp - OLD_LEVELS[lv - 1]) / (OLD_LEVELS[lv] - OLD_LEVELS[lv - 1])
+    return LEVELS[lv - 1] + frac * (LEVELS[lv] - LEVELS[lv - 1])
+
+
+# xp: what the farm makes, at base prices (a crop's coins, an egg's, a guest's fee), plus these for the rest of farm life
+FIRST_CROP_K = 1.0                                      # the first harvest of a crop pays its xp twice: a discovery
+STEP_XP = (800, 2500, 6000, 10000)                      # finishing step 1, 2, 3, 4 of a villager's story (4th: pacing to tune)
+HEART_XP = 150                                          # each time a friendship gains a heart
+ORDER_XP, FAVOUR_XP, FESTIVAL_XP = 1000, 500, 2000      # a buyer's order filled, a neighbour's favour done, a festival day
+REPAIR_XP = 500                                         # a fault repaired with your own tools (the technician earns you none)
+FISH_XP = FISH_CATCH * ANIMALS["fish"]["sell"] * ANIMALS["fish"]["kg"]   # your daily cast from the jetty: what it's worth
 # the farmhouse grows with every level (title, what changes)
 HOUSE_STAGES = (
     ("Bamboo hut", "A gubuk of bamboo walls under a palm-thatch roof."),
@@ -105,10 +137,10 @@ LEVEL_REWARDS = {2: "decor:flowers", 3: "path:brick", 4: "paint:green", 5: "deco
                  7: "decor:bunting", 8: "outfit:mechanic", 9: "decor:fountain", 10: "decor:windmill"}
 HOUSE_NAMES = ("GH-1", "GH-2", "GH-3")
 START_BEDS = 2
-BED_COST = {2: 800, 3: 2000}                            # bed 3 and bed 4, times the greenhouse number
+BED_COST = {2: 800, 3: 2000}                            # bed 3 and bed 4, times the greenhouse number squared
 BED_LEVEL = {2: 1, 3: 2}
-HOUSE_COST = {1: 6000, 2: 15000}
-HOUSE_LEVEL = {1: 3, 2: 4}
+HOUSE_COST = {1: 12000, 2: 45000}                       # each greenhouse pays back in a day or two of that stage's income
+HOUSE_LEVEL = {1: 5, 2: 7}
 ROADBLOCKS = {                                          # build id -> (house, fault, what the farmer says)
     "bed:0:3": (0, "p201_trip", "The irrigation pump in GH-1 keeps stopping. Bed 4 would need it even more."),
     "house:1": (0, "stock_a_empty", "The crops in GH-1 look hungry. Fix the feed before we copy this house."),
@@ -116,16 +148,17 @@ ROADBLOCKS = {                                          # build id -> (house, fa
 }
 
 # id, title, what it does, cost, level, set points parked while it is NOT installed
+# (one or two a level from 3 to 7, so the first hour isn't a shopping list)
 UPGRADES = (
     ("solar", "Light-sum watering", "A sun sensor: water when the light has added up, not on a timer.", 400, 1,
      {"SP_RAD_SUM": 300}),
-    ("net", "Shade net", "A net rolls over the roof in strong sun.", 900, 1, {"SP_SCREEN_RAD": 1000}),
-    ("film", "Clear cover film", "More light through the roof: crops grow faster.", 1500, 2, {}),
-    ("cool", "Pad-and-fan cooling", "Wet pads and exhaust fans cool the air on hot afternoons.", 2500, 2,
+    ("net", "Shade net", "A net rolls over the roof in strong sun.", 900, 3, {"SP_SCREEN_RAD": 1000}),
+    ("film", "Clear cover film", "More light through the roof: crops grow faster.", 2500, 5, {}),
+    ("cool", "Pad-and-fan cooling", "Wet pads and exhaust fans cool the air on hot afternoons.", 4000, 4,
      {"SP_COOL_T": 40}),
-    ("fog", "Fogging", "A fine mist raises the humidity when the air is dry.", 2000, 3, {"SP_VPD_FOG": 2.5}),
-    ("robot", "Harvest robot", "Harvests ripe beds on its own.", 3000, 3, {}),
-    ("cold", "Cold room", "Produce keeps fresh and sells for 20 % more.", 4000, 3, {}),
+    ("fog", "Fogging", "A fine mist raises the humidity when the air is dry.", 6000, 6, {"SP_VPD_FOG": 2.5}),
+    ("robot", "Harvest robot", "Harvests ripe beds on its own.", 8000, 6, {}),
+    ("cold", "Cold room", "Produce keeps fresh and sells for 20 % more.", 12000, 7, {}),
 )
 UP = {u[0]: u for u in UPGRADES}
 # upgrade tree: what must be owned (a tool) or installed (an upgrade) first; tools are the roots
@@ -163,7 +196,7 @@ PROBLEM_CHANCE = 0.3                                    # per simulated daylight
 PROBLEM_REWARD = 150                                    # paid when you repair it yourself
 PET_HEALTH = 10.0                                       # a scratch from the farmer, once a day per pen
 CALLOUT_FEE = 100                                       # a wrong diagnosis: the technician comes and fixes it
-CLEAN_FIX_XP = 20                                       # a repair mini-game won cleanly (no slips, quick)
+CLEAN_FIX_XP = 300                                      # on top of REPAIR_XP: the repair mini-game won cleanly (no slips, quick)
 TECH_FEE = 250                                          # or hire the technician to repair a fault you found
 
 # market: tools are bought once, parts are used up by a repair or a build
@@ -205,14 +238,15 @@ NEEDS = {                                               # what a build takes bes
 }
 # the farm map, 3 x 3 plots: plot -> (column, row, title, land price, level); you buy plots next to ones you own
 PLOTS = {
-    "pasture": (0, 0, "North-west meadow", 3000, 3), "barn": (1, 0, "North field", 2500, 3), "gh2": (2, 0, "North-east plot", 4000, 3),
-    "coop": (0, 1, "West field", 1000, 2), "home": (1, 1, "Homestead", 0, 1), "gh1": (2, 1, "East plot", 0, 1),
-    "orchard": (0, 2, "South-west grove", 3500, 4), "pond": (1, 2, "South field", 2000, 3), "gh3": (2, 2, "South-east plot", 9000, 4),
+    "pasture": (0, 0, "North-west meadow", 6000, 7), "barn": (1, 0, "North field", 5000, 6), "gh2": (2, 0, "North-east plot", 5000, 5),
+    "coop": (0, 1, "West field", 1500, 4), "home": (1, 1, "Homestead", 0, 1), "gh1": (2, 1, "East plot", 0, 1),
+    "orchard": (0, 2, "South-west grove", 8000, 8), "pond": (1, 2, "South field", 3000, 4), "gh3": (2, 2, "South-east plot", 20000, 7),
 }
 START_LAND = ("home", "gh1")
 HOUSE_PLOT = {1: "gh2", 2: "gh3"}
 
-STARTER = (("wrench",), {"drippers": 1, "fertilizer": 1})
+STARTER = (("wrench", "multimeter"), {"drippers": 1, "fertilizer": 1, "cable": 1})   # the sun sensor's tool and cable too
+START_MAX_INT = 45                                      # minutes: a new farm's watering timer until the sun sensor is in
 # id, slot, title, cost: outfit, paint and path are worn one at a time; decor can be switched on and off
 COSMETICS = (
     ("outfit:farmer", "outfit", "Farmer outfit", 0), ("outfit:mechanic", "outfit", "Mechanic overalls", 600),
@@ -229,11 +263,14 @@ COSMETICS = (
     ("decor:fountain", "decor", "Fountain", 700), ("decor:ducks", "decor", "Ducks on the pond", 400),
     ("decor:bunting", "decor", "Festival bunting", 300),
     ("outfit:batik", "outfit", "Batik shirt and peci", 700), ("outfit:raincoat", "outfit", "Raincoat and caping", 500),
-    ("outfit:warrior", "outfit", "Nias warrior costume", 1500),
+    ("outfit:warrior", "outfit", "Löwatö festival costume", 1500),
     ("paint:teal", "paint", "Lagoon teal frame", 550), ("paint:orange", "paint", "Papaya orange frame", 550),
-    ("decor:hombo", "decor", "Hombo batu, a jumping stone", 1200), ("decor:lights", "decor", "Garden lights", 400),
+    ("decor:hombo", "decor", "A promise stone, a little Löwatö for the yard", 1200), ("decor:lights", "decor", "Garden lights", 400),
 )
-GIFT_ONLY = {"outfit:warrior": "Ama Faogoli's story"}     # cosmetics you're given, not sold
+COSMETICS += tuple((d[0], "decor", d[2], d[3]) for d in DECOR)   # decorations for the pens, pond, greenhouses, meadow and grove
+COSMETICS += (("decor:door_names", "decor", "The GH-1 door, with everyone's names", 0),)   # the story's gotong royong ending
+GIFT_ONLY = {"outfit:warrior": "Ama Faogöli's story",     # cosmetics you're given, not sold
+             "decor:door_names": "Molaö's gotong royong"}
 CO = {c[0]: c for c in COSMETICS}
 
 # the farmhouse inside: furniture you buy once and place on a grid of floor tiles (or on the back wall)
@@ -254,7 +291,7 @@ FURNITURE = (
     ("gong", "Gong", 800, 1, 1, "floor"),
     ("mat", "Sleeping mat", 80, 2, 3, "rug"), ("rug_red", "Red rug", 150, 3, 2, "rug"),
     ("rug_blue", "Blue rug", 150, 3, 2, "rug"), ("rug_green", "Woven pandan mat", 120, 3, 2, "rug"),
-    ("window", "Window", 0, 2, 1, "wall"), ("picture_sea", "Painting: Lahewa bay", 200, 1, 1, "wall"),
+    ("window", "Window", 0, 2, 1, "wall"), ("picture_sea", "Painting: Talewu bay", 200, 1, 1, "wall"),
     ("picture_farm", "Painting: the farm", 200, 1, 1, "wall"), ("clock", "Wall clock", 150, 1, 1, "wall"),
     ("shelfwall", "Wall shelf", 120, 2, 1, "wall"), ("calendar", "Calendar", 40, 1, 1, "wall"),
     ("mirror", "Mirror", 180, 1, 1, "wall"), ("fish", "Mounted fish", 260, 1, 1, "wall"),
@@ -295,11 +332,11 @@ SEASONS = (
 YEAR_DAYS = SEASON_DAYS * len(SEASONS)
 HEATWAVE_C = 4.0                                         # degC added outside on a heatwave day
 FESTIVALS = {                                            # day of the year (0-based) -> id, title, what it does
-    6: ("harvest", "Harvest festival", "Crops sell for 50 % more today."),
-    13: ("kites", "Kite day", "Windy fun: the village pays 300 coins to every farm with a scarecrow or a flag up."),
-    20: ("planting", "Planting day", "Every crop grows 30 % faster today."),
-    24: ("fair", "Village fair", "Eggs, milk, wool, truffles, fish and mangoes sell for double today."),
-    27: ("lantern", "Lantern night", "The village gives every farm a 300-coin gift for the new year."),
+    6: ("harvest", "Hari Sowaya", "Full-basket day at Pasar Molaö: crops sell for 50 % more today."),
+    13: ("kites", "Hari Ulayang", "Kites over the Löwatö: the village pays 300 coins to every farm flying a scarecrow or a flag."),
+    20: ("planting", "Hari Sowuli", "The island plants together: every crop grows 30 % faster today."),
+    24: ("fair", "Pekan Talewu", "The harbour fair at Talewu: eggs, milk, wool, truffles, fish and mangoes sell for double today."),
+    27: ("lantern", "Malam Sinaru", "Lamps for the ones away: the village gives every farm a 300-coin gift for the new year."),
 }
 FESTIVAL_GIFT = 300
 DROUGHT_CHANCE, DROUGHT_REFILL = 0.3, 0.4                # dry season: chance per day, the well's refill rate left
@@ -308,6 +345,7 @@ MERCHANT_CHANCE, MERCHANT_DISCOUNT = 0.25, 0.6
 MERCHANT_SEEDS = 0.4                                    # of the merchant's days, the share he sells seed instead
 RAID_CHANCE = 0.15                                       # a monitor lizard at the coop, once a night
 MARKET_UP, MARKET_DOWN = 1.8, 0.6                       # today's price for the crop in demand / in glut
+HOT_BEDS = 2                                            # ...in demand for the first this many beds a day, then the buyers have enough
 ORDER_CHANCE, ORDER_DAYS = 0.5, 3
 PEST_CHANCE, BIRD_CHANCE = 0.12, 0.35                   # per simulated daylight hour
 BIRD_BITE = 15.0                                        # health a flock takes from a ripe fruit bed
@@ -324,35 +362,35 @@ NEIGHBOURS = (
         (2, "wildflowers", "Wildflower strip", "Wildflowers along the yard for his bees, and yours.", ("item", "bees", 1)),
         (5, "hives", "Bee boxes", "Three bee boxes at the edge of the yard.", ("part", "fertilizer", 3)),
         (8, "shade_trees", "Shade trees", "A row of young trees along the road.", ("part", "lumber", 4)))),
-    ("yuni", "Mbak Yuni", "Electrician from town who wires half the village.", ("truffle", "wool"), (
+    ("yuni", "Kak Yuni", "Electrician from town who wires half the village.", ("truffle", "wool"), (
         (2, "lamp", "Street lamp", "A lamp post at the gate that lights up at dusk.", ("part", "cable", 2)),
         (5, "solar_pole", "Solar light", "A little solar panel and light on the yard.", ("part", "cal_kit", 1)),
         (8, "weather_mast", "Weather mast", "A village weather mast with a wind vane, on your land.", ("coins", 800)))),
 )
-# the people of the village (Lotu, Lahewa harbour, Tuhemberua): same layout, but their milestones are presents, not buildings
+# the people of the village (Molaö, Talewu harbour, Fanuwö): same layout, but their milestones are presents, not buildings
 TOWNSFOLK = (
-    ("faogoli", "Ama Faogöli", "The salawa, Lotu's village elder. He keeps the old stories and the stone-jumping tower.", ("truffle", "mango"), (
+    ("faogoli", "Ama Faogöli", "The Sotali, Molaö's elder. He keeps the village cord, the old stories and the Löwatö.", ("truffle", "mango"), (
         (3, "welcome", "Village welcome", "The elder welcomes you to the village with a purse of coins.", ("coins", 300)),
         (6, "blessing", "Market blessing", "A blessing for your next market day.", ("item", "market", 1)))),
     ("yasokhi", "Ama & Ina Yasokhi", "An old couple in the cottage by the river. Their grandkids Rozi and Lina are visiting.", ("egg", "mango"), (
         (3, "ginger_tea", "Grandma's ginger tea", "Two jars of Ina Yasokhi's tea, good for tired crops.", ("item", "tea", 2)),
         (6, "compost", "Grandpa's compost", "Three sacks of the compost Ama Yasokhi swears by.", ("part", "fertilizer", 3)))),
-    ("dodo", "Ama Dodo", "Fisherman at Lahewa harbour. His son Dodo wants to be a captain.", ("egg", "mango"), (
+    ("dodo", "Ama Dodo", "Fisherman at Talewu harbour. His son Dodo wants to be a captain.", ("egg", "mango"), (
         (3, "driftwood", "Driftwood planks", "Planks he pulled from the sea after a storm.", ("part", "lumber", 2)),
         (6, "good_catch", "A share of a good catch", "A record catch, and your share of the money.", ("coins", 500)))),
-    ("zebua", "The Zebua family", "Ranchers south of Lotu with pigs, cows and hens. Ita, their daughter, does the milking.", ("fish", "mango"), (
+    ("zebua", "The Zebua family", "Ranchers south of Molaö with pigs, cows and hens. Ita, their daughter, does the milking.", ("fish", "mango"), (
         (3, "hay_bales", "Hay bales", "Three bales from their barn.", ("part", "hay", 3)),
         (6, "vet_box", "Ranch medicine box", "Two vet kits from their own cupboard.", ("part", "vet_kit", 2)))),
-    ("hendra", "Koh Hendra", "Merchant from the city with a trading post in Lotu. Buys low, sells high, smiles always.", ("truffle", "wool"), (
+    ("hendra", "Koh Hendra", "Merchant from the city with a trading post in Molaö. Buys low, sells high, smiles always.", ("truffle", "wool"), (
         (3, "discount", "Regular's purse", "A thank-you for a good customer.", ("coins", 300)),
         (6, "stall_pass", "Market stall pass", "A pass for a busy market day.", ("item", "market", 1)))),
-    ("mawar", "Ina Mawar", "Runs the busiest stall at Pasar Lotu, the local market. Knows every price and every rumour.", ("egg", "milk"), (
+    ("mawar", "Ina Mawar", "Runs the busiest stall at Pasar Molaö, the local market. Knows every price and every rumour.", ("egg", "oyster"), (
         (3, "market_day", "Market day", "She saves you a spot for a busy market day.", ("item", "market", 1)),
         (6, "grain_sacks", "Sacks of grain", "Three sacks of chicken grain from her stall.", ("part", "grain", 3)))),
-    ("jeremy", "Pak Jeremi", "Jeremi Gulö, a retired radio DJ from Medan. He binge-watched Clarkson's Farm, then bought the hill farm and a tractor far too big for it.", ("milk", "truffle"), (
+    ("jeremy", "Pak Jeremi", "Jeremi Gulö, a retired radio DJ from Medan. He bought the hill farm and Si Gajah, a secondhand tractor far too big for it, and adores them both.", ("milk", "wool"), (
         (3, "spare_cable", "A cable he swears he doesn't need", "Spare cable from his shed. He bought far too much.", ("part", "cable", 1)),
-        (6, "farm_shop_cut", "Farm-shop takings", "He insists you take a cut of his farm shop. The best farm shop in the world, he announces, like on the telly.", ("coins", 600)))),
-    ("halawa", "Pak Halawa", "Drives the village bus from the Lotu terminal round the north coast.", ("fish", "egg"), (
+        (6, "farm_shop_cut", "Farm-shop takings", "He insists you take a cut of his farm shop. The best farm shop in the world, he announces, in his old radio voice.", ("coins", 600)))),
+    ("halawa", "Pak Halawa", "Drives the village bus from the Molaö terminal round the north coast.", ("fish", "egg"), (
         (3, "free_bus", "Free bus pass", "Friends ride free on his bus.", ("perk", "free_bus")),
         (6, "bus_tip", "Shortcut gossip", "He shares the market gossip he hears on his route, and a tip.", ("coins", 300)))),
 )
@@ -368,7 +406,7 @@ ACTIVITY = {                                            # something to do with e
     "yasokhi": ("kite", "Fly the kite with Rozi and Lina", ("pts", 2)),
     "dodo": ("fishing", "Go fishing with Ama Dodo", ("produce", "fish", 2)),
     "zebua": ("milking", "Help Ita with the milking", ("produce", "milk", 2)),
-    "jeremy": ("tractor", "Help start the Lambo, his giant tractor", ("pts", 2)),
+    "jeremy": ("tractor", "Help start Si Gajah, his giant tractor", ("pts", 2)),
     "hendra": ("stock", "Sort the new stock with Koh Hendra", ("coins", 80)),
     "mawar": ("stall", "Serve customers at Ina Mawar's stall", ("pts", 2)),
     "halawa": ("route", "Ride along and call the stops", ("pts", 2)),
@@ -377,6 +415,7 @@ ACTIVITY.update(STORY_ACTIVITY)
 BUS_FARE = 15
 FRIEND_PTS = 3                                          # friendship points per heart; 10 hearts at most
 TALK_PTS, GIFT_PTS, LIKED_PTS, FAVOUR_PTS = 1, 1, 2, 3
+ACTIVITY_PTS = 2                                        # an activity whose reward is a thing (fish, tea, coins) is time together too
 VISIT_CHANCE = 0.7                                      # a neighbour drops by most mornings
 FAVOUR_DAYS = 2
 ACHIEVEMENTS = (
@@ -441,6 +480,24 @@ ACHIEVEMENTS = (
 )
 ACH_IDS = [a[0] for a in ACHIEVEMENTS]
 
+# the plot between the chapters (story.py): beats, Nenek's visits in Gawalo and the second notebook's pages, by id
+BEAT = {b["id"]: b for b in BEATS}
+VISIT = {v["id"]: v for v in NENEK_VISITS}
+PAGE = {p["id"]: p for p in SECOND_NOTEBOOK}
+STORM_CH = next(i for i, c in enumerate(CHAPTERS) if c.get("turn") == "storm")   # the page that turns after the storm
+LADU_CH = next(i for i, c in enumerate(CHAPTERS) if c.get("manual"))             # the page Molaö decides at the Ladunö
+MAX_DOOR_NAMES, DOOR_NAME_LEN = 24, 30               # the names painted on the GH-1 door (gotong royong)
+DOOR_HEARTS = 4                                      # ...everyone at this many hearts when you ask Molaö for help
+STORY_WALK_H = 48                                    # the plot's clock catches up at most this many hours at once
+POST_AWAY = "Klaten"                                 # where an away villager is (Pak Budi, after the Ladunö on the beach path)
+
+
+def new_plot() -> dict:
+    """The plot's state: what has happened between the chapters. Its flags live in talk["flags"] (Farm.flag)."""
+    return {"beats": [], "notes": [], "funds": [], "door_names": [], "days": {}, "choice": None, "storm_day": -1,
+            "returns": 0, "opened": 0, "clock": -1, "slot_done": -1, "visits": [], "pages": [], "week_kg": 0.0,
+            "vent_min": -1, "posted": []}
+
 
 def level_of(xp: float) -> int:
     return sum(1 for t in LEVELS if xp >= t)
@@ -455,7 +512,7 @@ def sp_default(name: str) -> float:
     return raw / scale
 
 
-class Farm:
+class Farm(Talk):
     def __init__(self, clock="07:00", save: dict | None = None, seed=None):
         self.seed = seed
         self.rng = random.Random(seed)
@@ -470,11 +527,11 @@ class Farm:
         self.problems_on = True
         self.tools: list[str] = list(STARTER[0])
         self.parts = {k: STARTER[1].get(k, 0) for k in PT}
-        self.owned = [c[0] for c in COSMETICS if c[3] == 0]
+        self.owned = [c[0] for c in COSMETICS if c[3] == 0 and c[0] not in GIFT_ONLY]
         self.style = {"outfit": "farmer", "paint": "white", "path": "gravel", "decor": []}
         self.home = new_home()
         self.repairs: list[dict] = []                    # faults found but not fixed yet
-        self.today = {"weather": "clear", "heat": False, "hot": None, "glut": None, "festival": None,
+        self.today = {"weather": "clear", "heat": False, "hot": None, "hot_left": HOT_BEDS, "glut": None, "festival": None,
                       "drought": False, "flood": False, "merchant": None}
         self.forecast: list[dict] = []                   # the next three days' weather
         self.order = None                                # a buyer's order: crop, kg, got, due day, bonus
@@ -490,6 +547,9 @@ class Farm:
         self.favour = None                               # a neighbour's request: crop kg or basket items, by a day
         self.chapter = 0                                 # notebook chapters finished
         self.chains = {n: 0 for n in CHAINS}             # steps of each villager's story finished
+        self.plot = new_plot()                           # the plot between the chapters: beats, notes, funds, choices
+        self._plot_migrate = False                       # a save from before the plot: fill in what already happened
+        self._talk_init()                                # what they remember of your conversations
         self.keeps: list[str] = []                       # keepsakes
         self.letters: list[str] = []                     # Grandma's letters
         self.seeds = dict(START_SEEDS)                   # seed packets in the shed: crop -> packets
@@ -504,9 +564,10 @@ class Farm:
         self.ventures: list[str] = []                    # endeavours built: the jetty, the fishing hut, the petting zoo
         self.guests = {"anglers": 0, "visitors": 0, "school": 0, "earned": 0}   # all time
         self.vehicles: list[str] = []
-        self.city = {"day": -1, "done": [], "nenek_season": -1}   # today's stops in Gunungsitoli
+        self.city = {"day": -1, "done": [], "nenek_season": -1}   # today's stops in Gawalo
         self.ended = False                               # you drove to the airport: the farm runs on, you visit
         self.week_from = 0.0                             # coins at the start of the week, for Pak Halawa's report
+        self.projects: dict[str, int] = {}               # village projects: id -> stages funded
         if save:
             self._load(save)
         else:
@@ -515,12 +576,15 @@ class Farm:
         for h in self.houses:
             self._hardware(h)
             self._sky(h)
+            if "solar" not in self.upgrades:              # on a timer alone, 120 minutes dries the first beds out by noon
+                h.b.setpoint("SP_MAX_INT", START_MAX_INT)
         self._lost_seen = self._lost_total()
         self._open = set(self.crops_open())
         self._day = self.houses[0].b.plant.day
         self.forecast = [self._roll(self._day + k) for k in (1, 2, 3)]
         self._apply_day()
         self._hour = self.houses[0].b.plant.clock_min // 60
+        self._plot_after_load()                          # the day is known now: the storm, the clock, an old save's plot
         if "visitor" not in self.today:
             self._neighbour_day(first=not save)
 
@@ -578,6 +642,11 @@ class Farm:
                         if bed.stage == "ripe":
                             r = self._harvest(hi, z)
                             self.events.append({"type": "auto_harvest", "house": hi, "zone": z, **r})
+                            if self.ended:                             # for Pak Halawa's Monday report
+                                self.plot["week_kg"] += r.get("kg", 0)
+            p0 = self.houses[0].b.plant
+            if self.ended and self.plot["vent_min"] < 0 and p0.clock_min >= 5 * 60 and p0.vent_pos > 25:
+                self.plot["vent_min"] = p0.clock_min                    # GH-1's vents first opened today
         day = self.houses[0].b.plant.day
         if day != self._day:                                            # a new day: weather, market, buyers
             self._day = day
@@ -588,7 +657,7 @@ class Farm:
             self._maybe_problem()
             self._maybe_critters()
             self._automate(hour)
-            self._turn_page()
+            self._story_tick()                                          # every hour since the last: notes, beats, pages
 
     @staticmethod
     def season_of(day: int):
@@ -629,6 +698,8 @@ class Farm:
         opens = self.crops_open()
         hot = r.choice(opens)
         glut = r.choice([c for c in opens if c != hot]) if len(opens) > 1 else None
+        if len(opens) < 3:                               # with one or two crops open, the market news would be the same every day
+            hot = glut = None
         merchant = None
         offer = [c for c in COSMETICS if c[3] > 0 and c[0] not in self.owned and c[0] not in GIFT_ONLY]
         seedy = r.random() < MERCHANT_SEEDS                 # the merchant's other trade: rare packets
@@ -640,7 +711,7 @@ class Farm:
             else:
                 c = r.choice(offer)
                 merchant = {"id": c[0], "title": c[2], "price": round(c[3] * MERCHANT_DISCOUNT, -1)}
-        self.today = {**wx, "hot": hot, "glut": glut, "festival": fest[0] if fest else None,
+        self.today = {**wx, "hot": hot, "hot_left": HOT_BEDS, "glut": glut, "festival": fest[0] if fest else None,
                       "drought": sid == "dry" and r.random() < DROUGHT_CHANCE,
                       "flood": sid in ("wet", "to_wet") and wx["weather"] == "storm", "merchant": merchant}
         self._apply_day()
@@ -690,9 +761,17 @@ class Farm:
                 self.paid.append(sid)
             else:
                 self.events.append({"type": "staff_unpaid", "who": sid, "wage": wage})
+        pl = self.plot
         if self.ended and self._day % WEEK_DAYS == 0:     # Pak Halawa's weekly report, once you've gone home
-            self.events.append({"type": "weekly", "earned": round(self.coins - self.week_from), "coins": round(self.coins)})
+            n, vm = self._day // WEEK_DAYS, pl["vent_min"]
+            self.events.append({"type": "weekly", "earned": round(self.coins - self.week_from), "coins": round(self.coins),
+                                "n": n, "kg": round(pl["week_kg"]), "hh_mm": f"{vm // 60:02d}:{vm % 60:02d}" if vm >= 0 else "06:30",
+                                "bit": H1_BITS[n % len(H1_BITS)]})
             self.week_from = self.coins
+            pl["week_kg"] = 0.0
+        pl["vent_min"] = -1
+        if self.ended and self.today.get("festival"):    # a feast day after the ending: you came home for it
+            pl["returns"] += 1
         if (not any(self.seeds.values()) and not any(b.crop for h in self.houses for b in h.beds)
                 and self.coins < self.seed_price("kangkung")):        # no seed, nothing growing and no money: never stuck
             self.seeds["kangkung"] = SEED_GIFT
@@ -700,6 +779,8 @@ class Farm:
         self.events.append({"type": "new_day", **self.calendar(), **self.today, "order": new_order,
                             "season_title": self.season_of(self._day)[1],
                             "festival_title": fest[1] if fest else None, "festival_desc": fest[2] if fest else None})
+        if fest:
+            self.gain_xp(FESTIVAL_XP)
 
     def _night_raid(self):
         coop = self.ranch.pens.get("coop")
@@ -770,6 +851,16 @@ class Farm:
     def level(self) -> int:
         return level_of(self.xp)
 
+    def gain_xp(self, n: float):
+        """The one way xp comes in: a level gained here grows the farmhouse and opens what it opens."""
+        if n <= 0:
+            return
+        before = self.level
+        self.xp += n
+        if self.level > before:
+            self._levelled(before)
+            self._check_unlocks()
+
     def _award(self, ach: str):
         if ach not in self.ach:
             self.ach.append(ach)
@@ -777,7 +868,8 @@ class Farm:
             self.events.append({"type": "achievement", "id": ach})
 
     def price_mult(self, crop=None) -> float:
-        news = MARKET_UP if crop and crop == self.today["hot"] else MARKET_DOWN if crop and crop == self.today["glut"] else 1.0
+        hot = crop and crop == self.today["hot"] and self.today.get("hot_left", HOT_BEDS) > 0
+        news = MARKET_UP if hot else MARKET_DOWN if crop and crop == self.today["glut"] else 1.0
         fest = self.today.get("festival")
         fest_k = 1.5 if fest == "harvest" and crop else 2.0 if fest == "fair" and crop is None else 1.0
         return (1.2 if "cold" in self.upgrades else 1.0) * (1.5 if "market" in self.boosts else 1.0) * news * fest_k
@@ -823,7 +915,9 @@ class Farm:
             return {"kg": 0}
         kg *= 1.25 if "bees" in self.boosts else 1.0
         coins = kg * PRICE[crop] * self.price_mult(crop) * (DRY_K if crop in DRIED and "dryer" in self.tools else 1.0)
-        self._gain(kg, coins, crop, health, look)
+        if crop == self.today["hot"]:
+            self.today["hot_left"] = max(0, self.today.get("hot_left", HOT_BEDS) - 1)
+        xp = self._gain(kg, coins, crop, health, look)
         if self.today.get("drought"):
             self._award("dry_spell")
         o = self.order
@@ -833,21 +927,22 @@ class Farm:
                 self.coins += o["bonus"]
                 self.order = None
                 self.events.append({"type": "order_done", **o})
+                self.gain_xp(ORDER_XP)
                 self._award("trader")
         fv = self.favour
         if fv and fv.get("crop") == crop:                 # a neighbour's request counts harvests too
             fv["got"] = round(fv["got"] + kg)
             if fv["got"] >= fv["n"]:
                 self._favour_done()
-        return {"kg": round(kg), "coins": round(coins), "crop": crop}
+        return {"kg": round(kg), "coins": round(coins), "crop": crop, "xp": round(xp)}
 
-    def _gain(self, kg, coins, crop, health, look):
-        before = self.level
+    def _gain(self, kg, coins, crop, health, look) -> float:
+        """A harvest: kg, coins, achievements, and xp worth its base price (twice for a crop's first harvest)."""
+        first = crop not in self.crops_done
         self.kg += kg
-        self.xp += kg
         self.coins += coins
         self.harvests += 1
-        if crop not in self.crops_done:
+        if first:
             self.crops_done.append(crop)
         self._award("first_harvest")
         for n, a in ((self.harvests >= 10, "regular"), (self.kg >= 1000, "tonne"), (self.kg >= 10000, "ten_tonnes"),
@@ -855,8 +950,10 @@ class Farm:
                      (look in ("rain", "storm"), "weathered"), (crop in HEIRLOOM, "heirloom")):
             if n:
                 self._award(a)
-        self._levelled(before)
+        xp = kg * PRICE[crop] * (1 + (FIRST_CROP_K if first else 0))
+        self.gain_xp(xp)
         self._check_unlocks()
+        return xp
 
     def _levelled(self, before: int):
         """Every level gained: the farmhouse grows a stage, and a cosmetic arrives as a gift."""
@@ -881,7 +978,7 @@ class Farm:
             return f"harvest {CROPS[parent]['name'].lower()} first"
         if up and up not in self.upgrades:
             return f"needs {UP[up][1].lower()}"
-        if self.level < lv:
+        if self.level < lv and crop not in self.crops_done:     # a crop grown before it moved up a level stays open
             return f"needs level {lv}"
         return ""
 
@@ -902,7 +999,7 @@ class Farm:
         for h, n in enumerate(self.open_beds):
             if n < 4:
                 items.append({"id": f"bed:{h}:{n}", "title": f"{HOUSE_NAMES[h]} bed {n + 1}",
-                              "cost": BED_COST[n] * (h + 1), "level": BED_LEVEL[n]})
+                              "cost": BED_COST[n] * (h + 1) ** 2, "level": BED_LEVEL[n]})
         n = len(self.houses)
         if n < len(HOUSE_NAMES) and HOUSE_PLOT[n] in self.land:
             items.append({"id": f"house:{n}", "title": f"Greenhouse {HOUSE_NAMES[n]}",
@@ -998,6 +1095,8 @@ class Farm:
             self.upgrades.append(rest[0])
             for h in self.houses:
                 self._hardware(h)
+                if rest[0] == "solar" and h.b.vm["SP_MAX_INT"] == round(START_MAX_INT * tags.SP["SP_MAX_INT"][2]):
+                    h.b.setpoint("SP_MAX_INT", sp_default("SP_MAX_INT"))   # the sensor takes over: an untouched timer goes back
             if len(self.upgrades) == len(UPGRADES):
                 self._award("engineer")
             self._check_unlocks()
@@ -1152,8 +1251,6 @@ class Farm:
             self._award("handy")
             if rep["kind"] == "problem":
                 self.coins += PROBLEM_REWARD
-            if clean:
-                self.xp += CLEAN_FIX_XP
         self.repairs.remove(rep)
         self.houses[hi].b.fault(fault, False)
         self.events.append({"type": "repaired", "house": hi, "fault": fault, "hired": hire, "kind": rep["kind"]})
@@ -1162,7 +1259,11 @@ class Farm:
             it = next((i for i in self.shop() if i["id"] == rep["item"]), None)
             if it and it["ok"]:
                 self._finish(it)
-        return {"xp": CLEAN_FIX_XP if clean and not hire else 0}
+        xp = 0 if hire else REPAIR_XP + (CLEAN_FIX_XP if clean else 0)
+        self.gain_xp(xp)
+        if not hire:
+            self._story_event("repair")                  # Grandpa's margin note about faults
+        return {"xp": xp}
 
     def animals(self, action: str, pid: str, n: int = 1):
         """Look after a pen: buy animals, feed, clean, treat, collect what they made."""
@@ -1214,7 +1315,6 @@ class Farm:
             else:
                 units = int(p.stock)
                 p.stock -= units
-            kg = units * a["kg"]
             self.produce[a["product"]] += units
             self.ranch.collected[a["product"]] += units
             if pid == "pond":
@@ -1228,15 +1328,12 @@ class Farm:
             tea = int(p.manure // MANURE_PER_TEA)
             p.manure -= tea * MANURE_PER_TEA
             self.items["tea"] += tea
-            before = self.level
-            self.xp += kg
             if self.ranch.collected["egg"] >= 50:
                 self._award("egg_basket")
-            if self.level > before:
-                self._levelled(before)
-                self._check_unlocks()
+            xp = units * a["sell"] * (a["kg"] if a["product"] == "fish" else 1)     # at the base price, like a harvest
+            self.gain_xp(xp)
             return {"units": units, "product": a["product"], "value": round(units * self.unit_price(a["product"])),
-                    "tea": tea}
+                    "tea": tea, "xp": round(xp)}
         else:
             raise ValueError(f"unknown action {action!r}")
         return None
@@ -1280,22 +1377,27 @@ class Farm:
                                     "who": who, "id": pid, "title": title, "desc": desc, "gift": gift})
         if self.hearts(who) > before:
             self.events.append({"type": "friendship", "who": who, "hearts": self.hearts(who)})
+            self.gain_xp(HEART_XP)
             if self.hearts(who) >= 10:
                 self._award("best_friend")
             k = self.chains.get(who, 99)
-            if k < len(CHAINS[who]) and before < CHAINS[who][k]["hearts"] <= self.hearts(who):
-                self.events.append({"type": "story_open", "who": who, "step": k, "title": CHAINS[who][k]["title"]})
+            st = self._step(who, k) if who in CHAINS else None
+            if st and not st.get("post") and before < st["hearts"] <= self.hearts(who):
+                self.events.append({"type": "story_open", "who": who, "step": k, "title": st["title"]})
 
     def _favour_done(self):
         f = self.favour
         self.coins += f["coins"]
         self.favour = None
         self.events.append({"type": "favour_done", **f})
+        self.gain_xp(FAVOUR_XP)
         self._befriend(f["who"], FAVOUR_PTS)
 
     def neighbour(self, action: str, who: str, product=None):
         if who not in NB:
             raise ValueError(f"no neighbour {who!r}")
+        if who in self.away() and action in ("talk", "gift", "activity", "favour"):
+            raise ValueError(f"{NB[who][1]} is away in {POST_AWAY}")
         if action == "favour":                           # hand over basket items for their request
             f = self.favour
             if not f or f["who"] != who or "product" not in f:
@@ -1320,11 +1422,14 @@ class Farm:
                 raise ValueError("one present a day is plenty")
             if self.produce.get(product, 0) < 1:
                 raise ValueError("none of that in the basket")
+            if who in DECLINE and product == "truffle":  # pork-raised: turned down kindly, kept, and today's present unused
+                return {"pts": 0, "declined": True, "line": DECLINE[who], "liked": False, "disliked": True}
             self.produce[product] -= 1
             t["gifted"].append(who)
-            pts = LIKED_PTS if product in NB[who][3] else GIFT_PTS
+            disliked = DISLIKES.get(who) == product      # they'd rather not, and say so kindly: no friendship for it
+            pts = 0 if disliked else LIKED_PTS if product in NB[who][3] else GIFT_PTS
             self._befriend(who, pts)
-            return {"pts": pts, "liked": product in NB[who][3]}
+            return {"pts": pts, "liked": product in NB[who][3], "disliked": disliked}
         if action == "activity":
             if who not in ACTIVITY:
                 raise ValueError("nothing to do together")
@@ -1340,7 +1445,9 @@ class Farm:
                 self.coins += rest[0]
             else:
                 self.items[rest[0]] += rest[1]
-            return {"activity": aid, "reward": [kind, *rest]}
+            if kind != "pts":
+                self._befriend(who, ACTIVITY_PTS)
+            return {"activity": aid, "reward": [kind, *rest], "pts": rest[0] if kind == "pts" else ACTIVITY_PTS}
         if action == "ride":                             # the village bus
             if who != "halawa":
                 raise ValueError("only Pak Halawa drives the bus")
@@ -1411,7 +1518,9 @@ class Farm:
                 self.produce[s2] += packs
             if k.picked >= 100:
                 self._award("forager")
-            return {"got": got}
+            xp = sum(SPECIES[s2]["sell"] * packs for s2, packs in got.items())
+            self.gain_xp(xp)
+            return {"got": got, "xp": round(xp)}
         if action == "clear":
             r = k.clear()
             self.parts["fertilizer"] = self.parts.get("fertilizer", 0) + r["sacks"]
@@ -1428,7 +1537,9 @@ class Farm:
         if product in SPECIES:
             return SPECIES[product]["sell"] * self.price_mult()
         a = next(x for x in ANIMALS.values() if x["product"] == product)
-        return a["sell"] * (a["kg"] if product == "fish" else 1) * self.price_mult()
+        if product == "fish":                            # the harbour's slipway, ice house and breakwater raise the price
+            return a["sell"] * a["kg"] * self.price_mult() * HARBOUR_FISH_K[self.projects.get("harbour", 0)]
+        return a["sell"] * self.price_mult()
 
     def sell(self, product: str, n):
         if product not in self.produce:
@@ -1458,6 +1569,7 @@ class Farm:
             self.coins += o["bonus"]
             self.order = None
             self.events.append({"type": "order_done", **o})
+            self.gain_xp(ORDER_XP)
             self._award("trader")
         return {"delivered": n}
 
@@ -1520,13 +1632,15 @@ class Farm:
                 raise ValueError("you've had your fishing for today")
             self.today["fished"] = True
             self.produce["fish"] += FISH_CATCH
-            self.xp += 2
-            return {"fish": FISH_CATCH}
+            self.gain_xp(FISH_XP)
+            return {"fish": FISH_CATCH, "xp": round(FISH_XP)}
         raise ValueError(f"unknown action {action!r}")
 
     def _guests(self):
-        """The morning's visitors: anglers at the fishing hut, families and school trips at the petting zoo."""
-        if not {"hut", "zoo"} & set(self.ventures):
+        """The morning's visitors: anglers at the fishing hut, families and school trips at the petting zoo, and the
+        story's turtle nights or guesthouse rooms once their fund is paid."""
+        story = [FUNDS[f]["income"] for f in self.plot["funds"] if FUNDS[f].get("income") in STORY_INCOME]
+        if not {"hut", "zoo"} & set(self.ventures) and not story:
             return
         day = self._day % SEASON_DAYS
         wk = WEEKEND_K if day in WEEKEND else 1.0
@@ -1544,7 +1658,13 @@ class Farm:
             n = round(ZOO_VISITORS * wk * max(sky, 0.3) * wobble * fest * k)
             kids = SCHOOL_KIDS if day == SCHOOL_DAY and "drawings" in self.keeps and sky > 0 else 0
             ev.update(visitors=n, school=kids, zoo=n * ZOO_FEE + kids * SCHOOL_FEE)
-        got = ev["hut"] + ev["zoo"]
+        ev.update(turtle=0, rooms=0, story=0)
+        for inc in story:                                # a fixed crowd, doubled on a feast day
+            fee, n = STORY_INCOME[inc]
+            n = round(n * fest)
+            ev["turtle" if inc == "turtle_watch" else "rooms"] = n
+            ev["story"] += n * fee
+        got = ev["hut"] + ev["zoo"] + ev["story"]
         if not got:
             return
         self.coins += got
@@ -1555,8 +1675,9 @@ class Farm:
         if self.guests["visitors"] >= 200:
             self._award("zookeeper")
         self.events.append(ev)
+        self.gain_xp(got)
 
-    # ------------------------------------------------------------------ vehicles and Gunungsitoli
+    # ------------------------------------------------------------------ vehicles and Gawalo
     def vehicle_lock(self, vid: str) -> str:
         _t, _d, _c, lv, keep = VEHICLES[vid]
         if keep and keep not in self.keeps:
@@ -1583,9 +1704,9 @@ class Farm:
         return self.city["done"]
 
     def city_trip(self, action: str, crop=None):
-        """A day trip to Gunungsitoli by car: the big market once a day, Nenek once a season, the wholesaler any time."""
+        """A day trip to Gawalo by car: the big market once a day, Nenek once a season, the wholesaler any time."""
         if "car" not in self.vehicles:
-            raise ValueError("Gunungsitoli is 34 km: you need the car")
+            raise ValueError("Gawalo is 34 km: you need the car")
         done = self.city_stops()
         if action in done:
             raise ValueError("you've been there today")
@@ -1596,8 +1717,20 @@ class Farm:
             self.city["nenek_season"] = season
             for _kind, item, n in NENEK_GIFT:
                 self.items[item] += n
-            self.xp += NENEK_XP
-            return {"gift": [list(x) for x in NENEK_GIFT]}
+            self.gain_xp(NENEK_XP)
+            out = {"gift": [list(x) for x in NENEK_GIFT]}
+            if self.chapter == 5 and "nenek_town" not in self.talk["flags"] and "notebook" in self.keeps:
+                self._story_event("town")                # the visit the notebook asked for: "ask me properly"
+                return {**out, "beat": "ch6_nenek_town"}
+            v = next((v for v in NENEK_VISITS if v["id"] not in self.plot["visits"] and self._met_all(v["gate"])), None)
+            if v:                                        # her seasonal visit: the next one whose time has come
+                prod, n = v.get("bring") or (None, 0)
+                if prod and self.produce.get(prod, 0) >= n:
+                    self.produce[prod] -= n
+                self._settle((), v["reward"])
+                self.plot["visits"].append(v["id"])
+                out["visit"] = v["id"]
+            return out
         if action == "market":
             got = 0.0
             for prod, n in list(self.produce.items()):
@@ -1617,20 +1750,52 @@ class Farm:
             self.seeds[crop] = self.seeds.get(crop, 0) + WHOLESALE_PACK
             self.packets += WHOLESALE_PACK
             return {"crop": crop, "n": WHOLESALE_PACK, "paid": price}
-        raise ValueError(f"no stop {action!r} in Gunungsitoli")
+        raise ValueError(f"no stop {action!r} in Gawalo")
+
+    # ------------------------------------------------------------------ village projects
+    def project_lock(self, pid: str) -> str:
+        """Why the next stage of a village project can't be funded yet ('' when it can, money aside)."""
+        stages = PROJECTS[pid][2]
+        k = self.projects.get(pid, 0)
+        if k >= len(stages):
+            return "finished"
+        lv = stages[k][1]
+        return f"needs level {lv}" if self.level < lv else ""
+
+    def project(self, pid: str):
+        """Fund the next stage: its patrons count it as a friendship, and the farm grows with the village (xp)."""
+        if pid not in PROJECTS:
+            raise ValueError(f"no project {pid!r}")
+        why = self.project_lock(pid)
+        if why:
+            raise ValueError(why)
+        _title, patrons, stages = PROJECTS[pid]
+        k = self.projects.get(pid, 0)
+        cost, _lv, title, desc, thanks = stages[k]
+        self._pay(cost)
+        self.projects[pid] = k + 1
+        for who in patrons:
+            self._befriend(who, PROJECT_PTS * (2 if k == len(stages) - 1 else 1))
+        self.gain_xp(cost * PROJECT_XP_K)
+        self.events.append({"type": "project", "id": pid, "tier": k + 1, "title": title, "desc": desc,
+                            "thanks": list(thanks), "done": k + 1 == len(stages)})
+        return {"project": pid, "tier": k + 1}
 
     def leave(self):
-        """The last page: drive to Binaka airport. The farm runs on; you come back to visit."""
+        """The last page: drive to Toyawa airport. The farm runs on; you come back to visit."""
         if self.chapter != len(CHAPTERS) - 1:
             raise ValueError("not yet: Grandpa's notebook isn't at the last page")
-        ch = CHAPTERS[self.chapter]
+        ch = self._chapter(self.chapter)                 # the gate, the plot's needs and whatever your choices added
         self._settle(ch["needs"], ch["reward"])
         self.chapter += 1
         self.ended = True
         self.week_from = self.coins
+        self.plot["days"]["ended"] = self._day
+        self.plot["opened"] = self._abs()
         self._award("come_back")
         self._story_awards()
-        self.events.append({"type": "chapter_done", "chapter": self.chapter - 1, "title": ch["title"], "reward": ch["reward"], "ending": True})
+        self.events.append({"type": "chapter_done", "chapter": self.chapter - 1, "title": ch["title"], "reward": ch["reward"], "ending": True,
+                            "scene": ch["scene"], "panels": ch["panels"], "card": ch["card"]})
         return {"chapter": self.chapter - 1}
 
     # ------------------------------------------------------------------ cheats
@@ -1865,16 +2030,38 @@ class Farm:
         if self._works("halawa") and hour == 7:
             self._restock()
         if hour == SELL_HOUR and (on("truck") or self._works("halawa")):
-            got = 0.0
+            got, keep = 0.0, self.keep_back()
             for prod, n in list(self.produce.items()):
+                n -= keep.get(prod, 0)
                 if n > 0:
-                    got += self.sell(prod, "all")["coins"]
+                    got += self.sell(prod, n)["coins"]
             if got:
                 self._log(f"{'Pak Halawa' if self._works('halawa') else 'The truck'} sold the basket for {round(got)} coins")
                 self.events.append({"type": "auto_sold", "coins": round(got)})
 
+    def keep_back(self) -> dict:
+        """What the truck and the manager leave in the basket: what open stories, the order and the favour still need,
+        and GIFT_KEEP of everything a villager likes, so there is always a present to hand."""
+        want: dict[str, int] = {}
+        open_needs = [n for who in CHAINS for st in [self._step(who, self.chains[who])] if st for n in st["needs"]]
+        if self.chapter < len(CHAPTERS):                 # and the open page: Nenek's Sowuli meal, the door's favours
+            open_needs += self._chapter(self.chapter)["needs"]
+        if self.ended:                                   # and the second notebook's unwritten pages
+            open_needs += [n for pg in SECOND_NOTEBOOK if pg["id"] not in self.plot["pages"] for n in pg["needs"]]
+        for n in open_needs:
+            if n[0] == "give":
+                want[n[1]] = want.get(n[1], 0) + n[2]
+        for x, key in ((self.order, "kg"), (self.favour, "n")):
+            if x and "product" in x:
+                want[x["product"]] = want.get(x["product"], 0) + x[key] - x.get("got", 0)
+        liked = {p for n in NPCS for p in n[3]}
+        for p in self.produce:
+            if p in liked:
+                want[p] = want.get(p, 0) + GIFT_KEEP
+        return want
+
     def _technician(self):
-        """Mbak Yuni: finds the running fault, then repairs whatever she has the parts for."""
+        """Kak Yuni: finds the running fault, then repairs whatever she has the parts for."""
         tr = self.trouble
         if tr and tr["kind"] == "problem" and self.houses[tr["house"]].challenge:
             hi = tr["house"]
@@ -1887,14 +2074,14 @@ class Farm:
             miss = self.missing(FIX[fault])
             if miss:
                 for x in miss:
-                    self._short_of(x, "Mbak Yuni")
+                    self._short_of(x, "Kak Yuni")
                 continue
             for x in FIX[fault][1]:
                 self.parts[x] -= 1
             self.repairs.remove(rep)
             self.houses[hi].b.fault(fault, False)
             self.events.append({"type": "repaired", "house": hi, "fault": fault, "hired": False, "kind": "problem", "by": "yuni"})
-            self._log(f"Mbak Yuni fixed {HOUSE_NAMES[hi]}: {fault.replace('_', ' ')}")
+            self._log(f"Kak Yuni fixed {HOUSE_NAMES[hi]}: {fault.replace('_', ' ')}")
 
     def _restock(self):
         """Pak Halawa's morning round: bring the shed up to KEEP of everything the farm uses, money allowing."""
@@ -1923,11 +2110,19 @@ class Farm:
                "upgrade": lambda: int(a[0] in self.upgrades), "land": lambda: int(a[0] in self.land),
                "pen": lambda: int(a[0] in self.ranch.pens), "crop": lambda: int(a[0] in self.crops_done),
                "keep": lambda: int(a[0] in self.keeps), "hearts": lambda: self.hearts(a[0]),
-               "friends": lambda: sum(1 for w in NB if self.hearts(w) >= a[1]),
+               "friends": lambda: sum(1 for w in NB if w not in self.away() and self.hearts(w) >= a[1]),
                "give": lambda: self.produce[a[0]], "parts": lambda: self.parts[a[0]], "pay": lambda: int(self.coins),
                "vehicle": lambda: int(a[0] in self.vehicles), "handsoff": lambda: int(all(self.coverage().values())),
-               "soon": lambda: 0}[k]()
-        need = {"hearts": a[-1:], "friends": a[:1], "give": a[1:], "parts": a[1:]}.get(k, a if k in ("level", "harvests", "beds", "houses", "pens", "pay") else (1,))
+               "projects": lambda: sum(self.projects.values()), "project": lambda: self.projects.get(a[0], 0),
+               "soon": lambda: 0,
+               # the plot's own: checked, never handed over
+               "flag": lambda: int(a[0] in self.talk["flags"]),
+               "chose": lambda: int(any(s in self.talk["flags"] for o in STORY_CHOICES[a[0]]["options"] for s in o["sets"])),
+               "fund": lambda: int(a[0] in self.plot["funds"]), "chapter": lambda: self.chapter,
+               "venture": lambda: int(a[0] in self.ventures), "beat": lambda: int(a[0] in self.plot["beats"]),
+               "ended": lambda: int(self.ended)}[k]()
+        need = {"hearts": a[-1:], "friends": a[:1], "give": a[1:], "parts": a[1:], "project": a[1:]}.get(
+            k, a if k in ("level", "harvests", "beds", "houses", "pens", "pay", "projects", "chapter") else (1,))
         return int(has), int(need[0])
 
     def _needs(self, needs) -> list[dict]:
@@ -1937,17 +2132,144 @@ class Farm:
             out.append({"k": n[0], "a": list(n[1:]), "have": have, "need": need})
         return out
 
+    # the plot's resolvers: a chapter or a step as it reads now, for the flags you hold
+    def _abs(self) -> int:
+        """The absolute hour on the farm: the plot's clock."""
+        return self._day * 24 + self._hour
+
+    def _has(self, c: str) -> bool:
+        """A line's condition: a flag (a leading "!" for not), or "pen:<id>" built."""
+        neg = c.startswith("!")
+        c = c[1:] if neg else c
+        ok = c[4:] in self.ranch.pens if c.startswith("pen:") else c in self.talk["flags"]
+        return ok != neg
+
+    def _lines(self, ls) -> list:
+        return [list(ln[:3]) for ln in ls if len(ln) < 4 or self._has(ln[3])]
+
+    def _lines_panels(self, ls, ps):
+        keep = [len(ln) < 4 or self._has(ln[3]) for ln in ls]
+        return [list(ln[:3]) for ln, k in zip(ls, keep) if k], [p for p, k in zip(ps, keep) if k]
+
+    def _met(self, n) -> bool:
+        have, need = self._need(n)
+        return have >= need
+
+    def _met_all(self, needs) -> bool:
+        return all(self._met(n) for n in needs)
+
+    def _chapter(self, i: int) -> dict:
+        """A chapter as it reads now: the gate plus the plot's needs, rewards, goal and lines for the flags you hold."""
+        raw = CHAPTERS[i]
+        on = lambda key: [v for f, v in raw.get(key, {}).items() if self._has(f)]   # noqa: E731
+        ch = dict(raw)
+        ch["gate"] = tuple(raw["needs"])
+        ch["needs"] = tuple(raw["needs"]) + tuple(raw.get("plot", ())) + tuple(n for v in on("plot_if") for n in v)
+        ch["reward"] = tuple(raw["reward"]) + tuple(r for v in on("reward_if") for r in v)
+        ch["goal"] = " ".join([raw["goal"], *on("goal_if")])
+        if "panels" in raw:
+            ch["scene"], ch["panels"] = self._lines_panels(raw["scene"], raw["panels"])
+        else:
+            ch["scene"] = self._lines(raw["scene"])
+        if i == len(CHAPTERS) - 1:                       # the closing card
+            names = ", ".join(self.plot["door_names"])
+            ch["card"] = [CARD[0]] + [t.format(door_names=names) for f, t in CARD[1:] if self._has(f)]
+        return ch
+
+    def _step(self, who: str, k: int):
+        """Step k of a villager's story as it reads now (None past the last): its "if" for your flags, a heart sooner
+        with its "early" flag, and "post" as the letter that finishes it (None when it's told face to face)."""
+        steps = CHAINS[who]
+        if k >= len(steps):
+            return None
+        st = dict(steps[k])
+        for f, over in st.pop("if", {}).items():
+            if self._has(f):
+                st.update(over)
+                break
+        post = st.get("post")
+        st["post"] = next((ltr for f, ltr in post.items() if self._has(f)), None) if isinstance(post, dict) else post
+        if not st["post"] and who in self.away():        # gone before this was told face to face: it comes with his next letter
+            st["post"] = next((sj["post"] for j in range(k + 1, len(steps)) if (sj := self._step(who, j))["post"]), None)
+            if st["post"]:
+                st["scene"] = ()
+        if st.get("early") and self._has(st["early"]):
+            st["hearts"] -= 1
+        st["scene"] = self._lines(st["scene"])
+        return st
+
+    def away(self) -> set:
+        """Villagers who have left the coast: Pak Budi goes home after a Ladunö that keeps the beach."""
+        return {"budi"} if "ladu_beach" in self.talk["flags"] and "ch7_budi_after" in self.plot["beats"] else set()
+
+    def fund_cost(self, fid: str) -> int:
+        f = FUNDS[fid]
+        return next((c for fl, c in f.get("cost_if", {}).items() if self._has(fl)), f["cost"])
+
+    def fund_open(self, fid: str) -> bool:
+        return self._met(FUNDS[fid]["open"])
+
+    def _need_why(self, n) -> str:
+        k = n[0]
+        if k == "friends":
+            return f"needs {n[1]} friends at {n[2]} hearts"
+        if k == "hearts":
+            return f"needs {n[2]} hearts with {NB[n[1]][1]}"
+        if k == "chose":
+            return CHOICE_LABEL.get(n[1], "decide first")
+        if k == "ended":
+            return "after the drive to Toyawa"
+        if k == "flag":
+            return FLAG_LABEL.get(n[1], "not on this path")
+        return "not ready yet"
+
+    def fund_lock(self, fid: str) -> str:
+        """Why a story fund can't be paid yet ('' when it can, money aside)."""
+        if fid in self.plot["funds"]:
+            return "paid"
+        f = FUNDS[fid]
+        if not self.fund_open(fid):
+            return self._need_why(f["open"])
+        for fl, needs in f.get("needs_if", {}).items():
+            if self._has(fl):
+                for n in needs:
+                    if not self._met(n):
+                        return self._need_why(n)
+        return ""
+
     def _story_step(self):
-        """Where the notebook is, and each villager's story: what the next step needs."""
-        ch = CHAPTERS[self.chapter] if self.chapter < len(CHAPTERS) else None
-        chains = {}
-        for who, steps in CHAINS.items():
+        """Where the notebook is, the plot around it, and each villager's story: what the next step needs."""
+        p, i = self.plot, self.chapter
+        ch = self._chapter(i) if i < len(CHAPTERS) else None
+        chains, steps = {}, {}
+        for who in CHAINS:
             k = self.chains[who]
-            st = steps[k] if k < len(steps) else None
-            chains[who] = {"done": k, "open": bool(st) and self.hearts(who) >= st["hearts"],
+            st = self._step(who, k)
+            chains[who] = {"done": k, "open": bool(st) and not st["post"] and self.hearts(who) >= st["hearts"],
                            "needs": self._needs(st["needs"]) if st else []}
-        return {"chapter": self.chapter, "needs": self._needs(ch["needs"]) if ch else [], "chains": chains,
-                "keeps": self.keeps, "letters": self.letters}
+            last = CHAINS[who][k - 1] if k else None
+            if last and ("if" in last or any(len(ln) > 3 for ln in last["scene"])):
+                steps[who] = self._step(who, k - 1)["scene"]          # the last step told, as it was told
+        out = {"chapter": i, "needs": self._needs(ch["needs"]) if ch else [], "chains": chains,
+               "keeps": self.keeps, "letters": self.letters,
+               "goal": ch["goal"] if ch else None, "handover": ch.get("handover") if ch else None,
+               "manual": bool(ch and ch.get("manual")), "turn": ch.get("turn") if ch else None,
+               "waiting": bool(ch) and self._waiting(ch),
+               "beats": p["beats"], "notes": p["notes"], "funds": p["funds"], "choice": p["choice"],
+               "door_names": p["door_names"], "visits": p["visits"], "pages": p["pages"], "away": sorted(self.away()),
+               "posted": p["posted"],
+               "storm_day": p["storm_day"],
+               "fund_cost": {f: self.fund_cost(f) for f in FUNDS}, "fund_open": {f: self.fund_open(f) for f in FUNDS},
+               "fund_locks": {f: self.fund_lock(f) for f in FUNDS},
+               "scenes": {j: self._chapter(j)["scene"] for j in range(min(i, len(CHAPTERS)))
+                          if any(len(ln) > 3 for ln in CHAPTERS[j]["scene"])},
+               "steps": steps}
+        if self.ended:
+            out["page_needs"] = {pid: self._needs(pg["needs"]) for pid, pg in PAGE.items()}
+        if i >= len(CHAPTERS) - 1:
+            e = self._chapter(len(CHAPTERS) - 1)
+            out["ending"] = {"lines": e["scene"], "panels": e["panels"], "card": e["card"]}
+        return out
 
     def _settle(self, needs, reward):
         """Check every need, hand over what's handed over, then the reward."""
@@ -1966,7 +2288,7 @@ class Farm:
             if kind == "coins":
                 self.coins += r[0]
             elif kind == "xp":
-                self.xp += r[0]
+                self.gain_xp(r[0])
             elif kind == "item":
                 self.items[r[0]] += r[1]
             elif kind == "part":
@@ -1975,6 +2297,8 @@ class Farm:
                 self.produce[r[0]] += r[1]
             elif kind == "keep" and r[0] not in self.keeps:
                 self.keeps.append(r[0])
+                if r[0] in DAY_KEYS:                     # a promise: its letter comes some days later
+                    self.plot["days"].setdefault(r[0], self._day)
             elif kind == "letter" and r[0] not in self.letters:
                 self.letters.append(r[0])
             elif kind == "seeds":
@@ -1985,54 +2309,414 @@ class Farm:
 
     def _story_awards(self):
         told = sum(1 for w, k in self.chains.items() if k >= len(CHAINS[w]))
+        if (self.chains["budi"] == len(CHAINS["budi"]) - 1 and "b1_beach" in self.letters
+                and "ladu_beach" in self.talk["flags"]):
+            told += 1                                    # Pak Budi's story ends with a letter from Klaten
         for ach, ok in (("first_page", self.chapter >= 1), ("halfway", self.chapter >= 3),
                         ("good_people", all(k in self.keeps for k in ("promise_yuni", "promise_ita", "promise_halawa"))),
                         ("listener", any(self.chains.values())), ("historian", told >= 5), ("whole_coast", told == len(CHAINS)),
-                        ("keepsakes", len(self.keeps) >= 10), ("pen_pal", len(self.letters) >= 3)):
+                        ("keepsakes", len(self.keeps) >= 10), ("pen_pal", sum(lt in self.letters for lt in NENEK_LETTERS) >= 3)):
             if ok:
                 self._award(ach)
 
-    def _turn_page(self):
-        """A page of the notebook turns by itself once its goal is met (its scene plays in the speech box)."""
-        if "notebook" in self.keeps and self.chapter < len(CHAPTERS) and not CHAPTERS[self.chapter].get("choose") and all(
-                h >= n for h, n in map(self._need, CHAPTERS[self.chapter]["needs"])):
-            self.story("chapter")
+    # ------------------------------------------------------------------ the plot's clock: notes, beats, letters, pages
+    def _story_tick(self):
+        """Once an hour: walk every hour since the last one (a skipped night too), so each hour gets its turn."""
+        p, now = self.plot, self._abs()
+        if "notebook" not in self.keeps or p["clock"] < 0:
+            p["clock"] = now
+            return
+        for h in range(max(p["clock"] + 1, now - STORY_WALK_H), now + 1):
+            self._stamp_days(h // 24)
+            self._notes(h)
+            if h % 24 == 0:
+                self._letters()
+            self._beats(h)
+            self._storm_check()
+            self._turn_page(h)
+            self._post_steps()
+        p["clock"] = now
 
-    def story(self, action: str, who=None):
+    def _stamp_days(self, day=None):
+        """The day each dated thing first happened (a promise, a talk flag): some letters count from it. The story
+        clock passes the hour it is walking (a skipped night walks the evening after _day has moved on)."""
+        d, day = self.plot["days"], self._day if day is None else day
+        for k in DAY_KEYS:
+            if k not in d and (k in self.talk["flags"] or k in self.keeps):
+                d[k] = day
+
+    def _half(self) -> bool:
+        gate = CHAPTERS[self.chapter]["needs"] if self.chapter < len(CHAPTERS) else ()
+        return bool(gate) and 2 * sum(self._met(n) for n in gate) >= len(gate)
+
+    def _ready(self) -> bool:
+        return self.chapter < len(CHAPTERS) and self._met_all(self._chapter(self.chapter)["needs"])
+
+    def _trig(self, t, h: int, event=None) -> bool:
+        """Does a beat's or a note's trigger hold at absolute hour h? A tuple of triggers: any one of them. Triggers
+        with an "event" hold only for that event (_story_event), the rest never do."""
+        if isinstance(t, (tuple, list)):
+            return any(self._trig(x, h, event) for x in t)
+        if t.get("event") != event:
+            return False
+        p, fl, today = self.plot, self.talk["flags"], h // 24 == self._day
+        fest = self.today.get("festival") if today else None
+        checks = {
+            "ch": lambda v: self.chapter == v, "ch_min": lambda v: self.chapter >= v,
+            "slot": lambda v: v is None or h % 24 == v, "open": lambda v: (h - p["opened"] >= 3) == v,
+            "after": lambda v: v in p["beats"], "need": self._met_all,
+            "half": lambda v: self._half() == v, "ready": lambda v: self._ready() == v,
+            "flag": lambda v: v in fl, "noflag": lambda v: v not in fl,
+            "storm": lambda v: (p["storm_day"] >= 0 and h // 24 >= p["storm_day"]) == v,
+            "festival": lambda v: bool(fest) and (v is True or fest == v),
+            "ended": lambda v: self.ended == v, "returns": lambda v: p["returns"] >= v,
+            "fund": lambda v: v in p["funds"], "letter": lambda v: v in self.letters, "beat": lambda v: v in p["beats"],
+            "weather": lambda v: today and self.today["weather"] in v, "event": lambda v: True,
+        }
+        return all(checks[k](v) for k, v in t.items())
+
+    def _notes(self, h: int, event=None):
+        """Grandpa's margin notes: each once, when its moment comes."""
+        for i, (nid, (text, trig)) in enumerate(NOTES.items()):
+            if nid not in self.plot["notes"] and self._trig(trig, h, event):
+                self.plot["notes"].append(nid)
+                self.events.append({"type": "note", "id": nid, "text": text, "n": i})
+
+    def _beats(self, h: int):
+        """The plot between the chapters: at most one beat an hour, the first in order whose moment has come."""
+        p = self.plot
+        if p["slot_done"] == h:
+            return
+        b = next((b for b in BEATS if b["id"] not in p["beats"] and self._trig(self._late(b), h)), None)
+        if b:
+            self._play(b)
+            p["slot_done"] = h
+
+    def _waits(self, ch: dict) -> tuple:
+        """The beats a page waits for (its "wait_beat": one id or a tuple of them)."""
+        w = ch.get("wait_beat") or ()
+        return (w,) if isinstance(w, str) else tuple(w)
+
+    def _waiting(self, ch: dict) -> bool:
+        """Does this page still wait for a beat the coast hasn't played yet?"""
+        return any(b not in self.plot["beats"] for b in self._waits(ch))
+
+    def _late(self, b: dict):
+        """A beat the open page waits for (its "wait_beat") whose page went by before it played: late, never lost."""
+        t, i = b["trigger"], self.chapter
+        if isinstance(t, dict) and t.get("ch", i) < i < len(CHAPTERS) and b["id"] in self._waits(CHAPTERS[i]):
+            return {**t, "ch": i}
+        return t
+
+    def _play(self, b: dict, quiet=False):
+        """A beat happens: its flags, its reward, its choice, and the scene for the page to play (unless quiet)."""
+        p = self.plot
+        p["beats"].append(b["id"])
+        for f in b.get("sets", ()):
+            self.flag(f)
+        if b.get("reward"):
+            self._settle((), b["reward"])
+        opts = STORY_CHOICES[b["choice"]]["options"] if b.get("choice") else ()
+        if quiet:                                        # an old save: a one-way choice was made back then
+            if len(opts) == 1:
+                for f in opts[0]["sets"]:
+                    self.flag(f)
+            return
+        if opts:
+            p["choice"] = b["choice"]
+        self.events.append({"type": "beat", "id": b["id"], "title": b["title"], "where": b["where"],
+                            "phone": bool(b.get("phone")), "night": bool(b.get("night")), "rain": bool(b.get("rain")),
+                            "lines": self._lines(b["lines"]), "choice": b.get("choice")})
+
+    def _story_event(self, name: str):
+        """Something you did (sat at the grave, rode to Gawalo, repaired a fault, stood at the Löwatö): its beats and
+        notes happen now, whatever the hour."""
+        if "notebook" not in self.keeps:
+            return
+        h = self._abs()
+        self._notes(h, name)
+        for b in BEATS:
+            if b["id"] not in self.plot["beats"] and self._trig(b["trigger"], h, name):
+                self._play(b)
+
+    def _storm_ok(self, h: int) -> bool:
+        """The storm page turns at dawn after the storm night, once the kentongan has been rung."""
+        sd = self.plot["storm_day"]
+        return sd >= 0 and "kentongan" in self.talk["flags"] and (h // 24 > sd or (h // 24 == sd and h % 24 >= 6))
+
+    def _storm_check(self):
+        """The storm chapter's needs met and Pak Budi's warning heard: the storm comes tomorrow night."""
+        p = self.plot
+        if (self.chapter == STORM_CH and p["storm_day"] < 0 and "ch5_budi_clock" in p["beats"]
+                and self._met_all(CHAPTERS[STORM_CH]["needs"])):
+            p["storm_day"] = self._day + 1
+            self._force_storm()
+
+    def _force_storm(self):
+        if self.forecast:
+            self.forecast[0] = {"weather": "storm", "heat": False}
+
+    def _post_steps(self):
+        """A villager away from the coast finishes a story step by letter (Pak Budi, home in Klaten)."""
+        for who in CHAINS:
+            k = self.chains[who]
+            st = self._step(who, k)
+            if st and st["post"] and st["post"] in self.letters:
+                self._settle((), st["reward"])
+                self.chains[who] = k + 1
+                scene = [] if "post" in CHAINS[who][k] else list(st["scene"])
+                if not scene:
+                    self.plot["posted"].append(f"{who}:{k}")    # told by letter: no scene to replay
+                self._story_awards()
+                self.events.append({"type": "story_step", "who": who, "step": k, "title": st["title"], "reward": st["reward"],
+                                    "post": True, "scene": scene})
+                self.gain_xp(STEP_XP[min(k, len(STEP_XP) - 1)])
+
+    def _letters(self):
+        """Letters that come by rule, at midnight (Nenek's come with the chapters)."""
+        d, days, fl, had = self._day, self.plot["days"], self.talk["flags"], set(self.letters)
+        monday = d % WEEK_DAYS == 0
+        for lid, (kind, key, *rest) in LETTER_RULES.items():
+            if lid in had:
+                continue
+            ok = ((kind == "monday_after_end" and monday and self.ended and key in fl)
+                  or (kind == "monday_after_letter" and monday and key in had
+                      and (self.hearts(rest[0]) >= rest[1] or rest[0] in self.away()))      # away, his hearts can't grow
+                  or (kind == "days_after" and key in days and d >= days[key] + rest[0])
+                  or (kind == "next_day_flag" and key in days and d > days[key]))
+            if ok:
+                self.letters.append(lid)
+                self.events.append({"type": "letter", "id": lid, "from": LETTERS[lid][2]})
+
+    def _turn_page(self, h=None):
+        """A page of the notebook turns by itself once its goal is met, at its hour, never on the day it opened."""
+        if "notebook" not in self.keeps or self.chapter >= len(CHAPTERS):
+            return
+        h = self._abs() if h is None else h
+        p, i = self.plot, self.chapter
+        ch = self._chapter(i)
+        if ch.get("choose") or ch.get("manual") or ch.get("handover") or not self._met_all(ch["needs"]):
+            return
+        if h // 24 <= p["opened"] // 24 or self._waiting(ch):
+            return
+        if ch.get("turn") == "storm":
+            if not self._storm_ok(h):
+                return
+        elif "at" in ch and h % 24 != ch["at"]:
+            return
+        self._turn(i, ch, h)
+
+    def _turn(self, i: int, ch: dict, h: int, **extra):
+        """Page i is finished: settle it, open the next one, and send its scene to the page."""
+        self._settle(ch["needs"], ch["reward"])
+        self.chapter = i + 1
+        self.plot["opened"] = h
+        self._story_awards()
+        self.events.append({"type": "chapter_done", "chapter": i, "title": ch["title"], "reward": ch["reward"],
+                            "scene": ch["scene"], **extra})
+
+    def story(self, action: str, who=None, m=None):
+        m, p = m or {}, self.plot
         if action == "begin":                            # the opening scene has played
             if "notebook" in self.keeps:
                 return {"scene": None}
             self.keeps.insert(0, "notebook")
             self._award("notebook")
+            p["opened"] = p["clock"] = self._abs()
             return {"scene": "intro"}
         if action == "leave":
             return self.leave()
-        if action == "chapter":
+        if action == "chapter":                          # Hand over / turn the page (the hour and day rules are the auto turn's)
             if self.chapter >= len(CHAPTERS):
                 raise ValueError("the notebook is finished")
-            ch = CHAPTERS[self.chapter]
+            i = self.chapter
+            ch = self._chapter(i)
             if ch.get("choose"):
                 raise ValueError("the last page is yours to turn: drive to the airport from the Story window")
-            self._settle(ch["needs"], ch["reward"])
-            self.chapter += 1
-            self._story_awards()
-            self.events.append({"type": "chapter_done", "chapter": self.chapter - 1, "title": ch["title"], "reward": ch["reward"]})
-            return {"chapter": self.chapter - 1}
+            if ch.get("manual"):
+                raise ValueError("Molaö decides at the Ladunö, one evening soon")
+            if ch.get("turn") == "storm" and self._met_all(ch["needs"]) and not self._storm_ok(self._abs()):
+                raise ValueError("not yet: the wet season is coming, wait for the storm")
+            if ch.get("handover") and self._met_all(ch["needs"]) and self._waiting(ch):
+                raise ValueError("not yet: the coast has more to tell you before the Sowuli")
+            self._turn(i, ch, self._abs())
+            return {"chapter": i}
         if action == "step":
             if who not in CHAINS:
                 raise ValueError(f"no story for {who!r}")
             k = self.chains[who]
-            if k >= len(CHAINS[who]):
+            st = self._step(who, k)
+            if st is None:
                 raise ValueError("their story is told")
-            st = CHAINS[who][k]
+            if st["post"]:                               # still on the coast tonight, or gone already: either way, a letter
+                raise ValueError(f"{NB[who][1]} is away: his news will come by post" if who in self.away()
+                                 else f"{NB[who][1]} will send this part by post, after he has gone home")
             if self.hearts(who) < st["hearts"]:
                 raise ValueError(f"needs {st['hearts']} hearts")
+            if st.get("when") == "festival" and not self.today.get("festival"):
+                raise ValueError("not today: this part is told on a feast day")
             self._settle(st["needs"], st["reward"])
+            for f in st.get("sets", ()):
+                self.flag(f)
             self.chains[who] += 1
             self._story_awards()
-            self.events.append({"type": "story_step", "who": who, "step": k, "title": st["title"], "reward": st["reward"]})
+            self.events.append({"type": "story_step", "who": who, "step": k, "title": st["title"], "reward": st["reward"],
+                                "scene": st["scene"]})
+            self.gain_xp(STEP_XP[min(k, len(STEP_XP) - 1)])
             return {"who": who, "step": k}
+        if action == "choose":                           # a story decision, answered in the speech box
+            cid, pick = m.get("id"), m.get("pick")
+            if cid not in STORY_CHOICES or p["choice"] != cid:
+                raise ValueError("nothing to decide right now")
+            opts = STORY_CHOICES[cid]["options"]
+            if not isinstance(pick, int) or isinstance(pick, bool) or not 0 <= pick < len(opts):
+                raise ValueError("pick one of the answers")
+            if cid == "ladunoe" and (self.chapter != LADU_CH or not self._met_all(self._chapter(LADU_CH)["needs"])):
+                raise ValueError("not ready yet")
+            for f in opts[pick]["sets"]:
+                self.flag(f)
+            p["choice"] = None
+            if cid == "deposit":
+                p["days"]["deposit"] = self._day
+                if "deposit_village" in opts[pick]["sets"]:     # the names for the door: everyone who'd carry it with you
+                    away = self.away()
+                    folk = sorted((w for w in NB if w not in away and self.hearts(w) >= DOOR_HEARTS),
+                                  key=lambda w: (-self.hearts(w), NB[w][1]))
+                    p["door_names"] = [NB[w][1] for w in folk][:MAX_DOOR_NAMES]
+            elif cid == "sit":
+                p["choice"] = "ladunoe"
+            elif cid == "ladunoe":                       # played live in the speech box: the page turns with it
+                p["days"]["ladu"] = self._day
+                if "ladu_beach" in self.talk["flags"] and PARTNER in self.keeps:
+                    self.keeps.remove(PARTNER)           # an old save's partnership: the beach path ends it
+                self._turn(LADU_CH, self._chapter(LADU_CH), self._abs(), played=True)
+            elif cid == "kentongan" and self._hour >= 6:
+                self._turn_page()
+            return {"choice": cid, "pick": pick, "next": p["choice"]}
+        if action == "fund":
+            fid = m.get("id")
+            if fid not in FUNDS:
+                raise ValueError(f"no fund {fid!r}")
+            why = self.fund_lock(fid)
+            if why:
+                raise ValueError("already paid" if why == "paid" else why)
+            cost = self.fund_cost(fid)
+            self._pay(cost)
+            p["funds"].append(fid)
+            self.events.append({"type": "fund", "id": fid, "title": FUNDS[fid]["title"], "cost": cost})
+            return {"fund": fid, "cost": cost}
+        if action == "note":                             # the page saw something the farm can't (the Löwatö)
+            nid = m.get("id")
+            if nid not in NOTE_EVENTS:
+                raise ValueError("no such note")
+            self._story_event(nid)
+            return {"note": nid}
+        if action == "grave":
+            if "notebook" not in self.keeps:
+                raise ValueError("find Grandpa's notebook first")
+            if "ch1_grave" in p["beats"]:
+                raise ValueError("you sat with him already")
+            self._story_event("grave")
+            return {"beat": "ch1_grave"}
+        if action == "town":                             # Pak Halawa's bus to Gawalo, to see Nenek
+            if self.chapter != LADU_CH or "nenek_town" in self.talk["flags"] or "notebook" not in self.keeps:
+                raise ValueError("Nenek isn't expecting you in Gawalo just now")
+            if not 5 <= self._hour < 12:
+                raise ValueError("Pak Halawa's bus leaves in the morning")
+            self._story_event("town")
+            return {"beat": "ch6_nenek_town"}
+        if action == "page":                             # the second notebook, after the ending
+            pid = m.get("id")
+            if not self.ended:
+                raise ValueError("the second notebook starts after the drive to Toyawa")
+            if pid not in PAGE:
+                raise ValueError(f"no page {pid!r}")
+            if pid in p["pages"]:
+                raise ValueError("that page is written")
+            pg = PAGE[pid]
+            self._settle(pg["needs"], pg["reward"])
+            p["pages"].append(pid)
+            self.events.append({"type": "page", "id": pid, "title": pg["title"]})
+            return {"page": pid}
         raise ValueError(f"unknown story action {action!r}")
+
+    # ------------------------------------------------------------------ the plot and old saves
+    def _plot_after_load(self):
+        """In __init__, once the day is known: a storm still coming, the plot's clock, and an old save's plot."""
+        p = self.plot
+        if p["storm_day"] >= 0 and p["storm_day"] == self._day + 1:
+            self._force_storm()                          # the forecast isn't saved: roll the storm back in
+        if self._plot_migrate:
+            self._migrate_plot()
+        if p["clock"] < 0 or self._plot_migrate:
+            p["clock"] = self._abs()
+        self._plot_migrate = False
+
+    def _migrate_plot(self):
+        """A save from before the plot: what already happened has happened, quietly; a step 4 already in reach says so."""
+        p, n = self.plot, len(self.events)
+        p["opened"] = (self._day - 1) * 24
+        for b in BEATS:
+            t = b["trigger"]
+            c = t.get("ch", t.get("ch_min")) if isinstance(t, dict) else None
+            if b["id"] not in ("ch1_grave", "ch7_stone") and c is not None and c < self.chapter:
+                self._play(b, quiet=True)
+        if self.chapter > LADU_CH and not {"ladu_beach", "ladu_budi"} & set(self.talk["flags"]):
+            ladu = "ladu_budi" if PARTNER in self.keeps else "ladu_beach"     # the old story made Pak Budi a partner
+            self.flag(ladu)
+            self.flag("deposit_self")
+            self._settle((), (("keep", "cord_knot"), ("letter", "p1_self"))
+                         + ((("keep", "turtle_watch"),) if ladu == "ladu_beach" else ()))
+            p["days"].setdefault("ladu", self._day)
+            p["days"].setdefault("deposit", self._day)
+            if "tanda_jadi" not in p["funds"]:
+                p["funds"].append("tanda_jadi")
+        self._settle((), tuple(r for j in range(min(self.chapter, len(CHAPTERS)))     # the pages' new keepsakes
+                               for r in self._chapter(j)["reward"] if r[0] == "keep"))
+        h = self._abs()
+        p["notes"] += [nid for nid, (_t, trig) in NOTES.items() if nid not in p["notes"] and self._trig(trig, h)]
+        self._stamp_days()
+        del self.events[n:]                              # no toast flood
+        for who in CHAINS:                               # the fourth step is new: say so once
+            st = self._step(who, 3) if self.chains[who] == 3 else None
+            if st and not st["post"] and self.hearts(who) >= st["hearts"]:
+                self.events.append({"type": "story_open", "who": who, "step": 3, "title": st["title"]})
+
+    def _plot_load(self, sy: dict):
+        """The plot's part of a save: each key only if it makes sense, anything unknown dropped. (Its flags come back
+        with the talk flags.)"""
+        p = self.plot
+
+        def ids(k, ok, cap=999):
+            v = sy.get(k)
+            return [x for x in dict.fromkeys(x for x in (v if isinstance(v, list) else []) if isinstance(x, str)) if ok(x)][:cap]
+
+        def num(k, lo, default, kind=int):
+            v = sy.get(k, default)
+            ok = isinstance(v, (int, float)) and not isinstance(v, bool) and math.isfinite(v)   # a hand-edited Infinity: default
+            return max(lo, kind(v)) if ok else default
+
+        p["beats"] = ids("beats", BEAT.__contains__)
+        p["notes"] = ids("notes", NOTES.__contains__)
+        p["funds"] = ids("funds", FUNDS.__contains__)
+        p["visits"] = ids("visits", VISIT.__contains__)
+        p["pages"] = ids("pages", PAGE.__contains__)
+        p["posted"] = ids("posted", lambda x: x.partition(":")[0] in CHAINS and x.partition(":")[2].isdigit())
+        p["door_names"] = ids("door_names", lambda x: 0 < len(x) <= DOOR_NAME_LEN, MAX_DOOR_NAMES)
+        days = sy.get("days")
+        p["days"] = {k: int(v) for k, v in days.items() if k in DAY_KEYS and isinstance(v, (int, float))
+                     and not isinstance(v, bool) and math.isfinite(v)} if isinstance(days, dict) else {}
+        c = sy.get("choice")
+        fl = self.talk["flags"]
+        p["choice"] = c if isinstance(c, str) and c in STORY_CHOICES and not any(
+            s in fl for o in STORY_CHOICES[c]["options"] for s in o["sets"]) else None
+        p["storm_day"] = num("storm_day", -1, -1)
+        p["returns"] = num("returns", 0, 0)
+        p["slot_done"] = num("slot_done", -1, -1)
+        p["opened"] = num("opened", -10 ** 9, 0)
+        p["clock"] = num("clock", -1, -1)
+        p["week_kg"] = num("week_kg", 0.0, 0.0, float)
+        p["vent_min"] = num("vent_min", -1, -1)         # today's first vent opening, for the weekly report
 
     def command(self, msg: str) -> str:
         m = json.loads(msg)
@@ -2082,7 +2766,9 @@ class Farm:
         if c == "neighbour":
             return self.neighbour(m["action"], m["who"], m.get("product"))
         if c == "story":
-            return self.story(m["action"], m.get("who"))
+            return self.story(m["action"], m.get("who"), m)
+        if c == "talk":
+            return self.talk_cmd(m["action"], m["node"], m.get("pick"))
         if c == "seeds":
             return self.buy_seeds(m["crop"], m.get("n", 1))
         if c == "cheat":
@@ -2091,6 +2777,8 @@ class Farm:
             return self.venture(m["action"], m.get("id"))
         if c == "vehicle":
             return self.buy_vehicle(m["id"])
+        if c == "project":
+            return self.project(m["id"])
         if c == "city":
             return self.city_trip(m["action"], m.get("crop"))
         if c == "machine":
@@ -2199,6 +2887,7 @@ class Farm:
                 "ventures": self.ventures, "guests": self.guests, "venture_cost": {v: self.venture_cost(v) for v in ENDEAVOURS},
                 "venture_locks": {v: self.venture_lock(v) for v in ENDEAVOURS},
                 "vehicles": self.vehicles, "vehicle_locks": {v: self.vehicle_lock(v) for v in VEHICLES}, "ended": self.ended,
+                "projects": self.projects, "project_locks": {p: self.project_lock(p) for p in PROJECTS},
                 "city": {"done": list(self.city_stops()), "nenek": self.city["nenek_season"] == self._day // SEASON_DAYS,
                          "wholesale": {c: round(self.seed_price(c) * WHOLESALE_K) * WHOLESALE_PACK for c in self.crops_open()}},
                 "crops_done": self.crops_done, "today": self.today, "order": self.order,
@@ -2209,7 +2898,7 @@ class Farm:
                 "prices_now": {c: round(PRICE[c] * self.price_mult(c), 2) for c in CROP_TREE},
                 "ach": self.ach, "trouble": self.trouble, "problems_on": self.problems_on,
                 "friends": self.friends, "hearts": {n: self.hearts(n) for n in NB}, "world": self.world, "favour": self.favour,
-                "story": self._story_step(),
+                "story": self._story_step(), "talk": self.talk,
                 "tools": self.tools, "parts": self.parts, "owned": self.owned, "style": self.style,
                 "home": {**self.home, "size": home_size(self.level)},
                 "repairs": [{**r, "tools": FIX[r["fault"]][0], "parts": FIX[r["fault"]][1],
@@ -2223,7 +2912,7 @@ class Farm:
     # ------------------------------------------------------------------ save / load (kept by the page)
     def save(self) -> str:
         return json.dumps({
-            "v": 2, "coins": self.coins, "xp": self.xp, "kg": self.kg, "harvests": self.harvests,
+            "v": 2, "xpv": 2, "coins": self.coins, "xp": self.xp, "kg": self.kg, "harvests": self.harvests,
             "lost": self.lost, "ach": self.ach, "cleared": self.cleared, "crops_done": self.crops_done,
             "upgrades": self.upgrades, "items": self.items, "problems_on": self.problems_on,
             "ranch": self.ranch.save(), "land": self.land, "shroom": self.shroom.save(),
@@ -2231,11 +2920,13 @@ class Farm:
             "repairs": self.repairs, "order": self.order, "today": self.today, "day": self._day,
             "ponds": getattr(self.ranch, "ponds", 0), "produce": self.produce,
             "friends": self.friends, "world": self.world, "favour": self.favour,
-            "story": {"chapter": self.chapter, "chains": self.chains, "keeps": self.keeps, "letters": self.letters},
+            "story": {"chapter": self.chapter, "chains": self.chains, "keeps": self.keeps, "letters": self.letters,
+                      **self.plot},                       # "beats" always: its absence marks an old save
             "seeds": self.seeds, "packets": self.packets, "coated": self.coated,
             "machines": self.machines, "staff": self.staff, "paid": self.paid, "cheated": self.cheated,
             "ventures": self.ventures, "guests": self.guests,
             "vehicles": self.vehicles, "city": self.city, "ended": self.ended, "week_from": self.week_from,
+            "projects": self.projects, "talk": self._talk_save(),
             "clock": self.houses[0].b.plant.clock_min, "open_beds": self.open_beds,
             "beds": [[{"crop": b.crop, "variant": b.variant, "days": b.days, "health": b.health, "pest": b.pest}
                       for b in h.beds] for h in self.houses],
@@ -2245,6 +2936,9 @@ class Farm:
         if d.get("v") not in (1, 2):
             raise ValueError("unknown save version")
         self.coins, self.xp, self.kg = float(d["coins"]), float(d["xp"]), float(d["kg"])
+        xpv = d.get("xpv", 1)
+        if not isinstance(xpv, (int, float)) or isinstance(xpv, bool) or xpv < 2:                          # saved when xp was kg harvested: keep the level and the way to the next
+            self.xp = migrate_xp(self.xp)
         self.harvests, self.lost = int(d["harvests"]), int(d["lost"])
         self.ach = [a for a in d["ach"] if a in ACH_IDS]
         self.cleared = [c for c in d["cleared"] if c in ROADBLOCKS]
@@ -2267,13 +2961,17 @@ class Farm:
             m = t.get("merchant")
             self.today.update({"weather": t["weather"], "heat": bool(t.get("heat")),
                                "hot": t.get("hot") if t.get("hot") in CROPS else None,
+                               "hot_left": max(0, min(HOT_BEDS, int(t.get("hot_left", HOT_BEDS)))),
                                "glut": t.get("glut") if t.get("glut") in CROPS else None,
                                "festival": t.get("festival") if t.get("festival") in [f[0] for f in FESTIVALS.values()] else None,
                                "drought": bool(t.get("drought")), "flood": bool(t.get("flood")),
                                "merchant": m if isinstance(m, dict) and m.get("id") in CO else None})
-            if t.get("visitor") in VISITORS:
-                ls = lambda k: [x for x in t.get(k, []) if x in NB] if isinstance(t.get(k), list) else []   # older saves kept booleans
-                self.today.update({"visitor": t["visitor"], "talked": ls("talked"), "gifted": ls("gifted"), "did": ls("did")})
+            ls = lambda k: [x for x in t.get(k, []) if x in NB] if isinstance(t.get(k), list) else []   # older saves kept booleans
+            self.today.update({"talked": ls("talked"), "gifted": ls("gifted"), "did": ls("did")})   # a reload keeps today's limits
+            if t.get("fished"):
+                self.today["fished"] = True
+            if t.get("visitor") in VISITORS or (t.get("visitor") is None and "visitor" in t):
+                self.today["visitor"] = t["visitor"]
         self.ranch.ponds = int(d.get("ponds", 0))
         self.friends.update({k: max(0, min(10 * FRIEND_PTS, int(v))) for k, v in d.get("friends", {}).items() if k in NB})
         built = {pr[1] for n in NPCS for pr in n[4]}
@@ -2283,12 +2981,15 @@ class Farm:
             self.favour = {k: fv[k] for k in ("who", "crop", "product") if k in fv}
             self.favour.update({k: int(fv[k]) for k in ("n", "got", "due", "coins")})
         self.produce.update({k: max(0, int(v)) for k, v in d.get("produce", {}).items() if k in self.produce})
+        self._talk_load(d.get("talk"))
         sy = d.get("story")
         if isinstance(sy, dict):
             self.chapter = max(0, min(len(CHAPTERS), int(sy.get("chapter", 0))))
             self.chains.update({k: max(0, min(len(CHAINS[k]), int(v))) for k, v in sy.get("chains", {}).items() if k in CHAINS})
             self.keeps = [k for k in dict.fromkeys(sy.get("keeps", [])) if k in KEEPSAKES]
             self.letters = [k for k in dict.fromkeys(sy.get("letters", [])) if k in LETTERS]
+            self._plot_load(sy)
+        self._plot_migrate = isinstance(sy, dict) and "beats" not in sy     # saved before the plot (no story at all: a fresh start)
         if isinstance(d.get("seeds"), dict):
             self.seeds = {k: max(0, min(999, int(v))) for k, v in d["seeds"].items() if k in CROP_TREE}
             self.packets = max(0, int(d.get("packets", 0)))
@@ -2307,6 +3008,10 @@ class Farm:
         self.city = {"day": int(c.get("day", -1)), "done": [x for x in c.get("done", []) if x == "market"],
                      "nenek_season": int(c.get("nenek_season", -1))}
         self.ended = bool(d.get("ended", False)) and self.chapter >= len(CHAPTERS)
+        pj = d.get("projects")
+        self.projects = {k: max(0, min(len(PROJECTS[k][2]), int(v))) for k, v in pj.items()
+                         if k in PROJECTS and isinstance(v, (int, float)) and math.isfinite(v)} \
+            if isinstance(pj, dict) else {}
         self.week_from = float(d.get("week_from", self.coins))
         if "tools" in d:
             self.tools = [t for t in d["tools"] if t in TL]
@@ -2380,12 +3085,16 @@ def meta() -> str:
               "tools": [{"id": t[0], "title": t[1], "desc": t[2], "cost": t[3]} for t in TOOLS],
               "parts": [{"id": t[0], "title": t[1], "desc": t[2], "cost": t[3]} for t in PARTS],
               "cosmetics": [{"id": c[0], "slot": c[1], "title": c[2], "cost": c[3], "gift": GIFT_ONLY.get(c[0])} for c in COSMETICS],
+              **decor_meta(),
               "dried": DRIED, "dry_k": DRY_K,
               "machines": {k: {"area": v[0], "title": v[1], "desc": v[2], "cost": v[3], "level": v[4]} for k, v in MACHINES.items()},
               "staff": {k: {"name": v[0], "job": v[1], "desc": v[2], "wage": v[3], "promise": v[4], "areas": v[5]} for k, v in STAFF.items()},
               "areas": AREAS,
               "ventures": {k: {"area": v[0], "title": v[1], "desc": v[2], "cost": v[3], "level": v[4]} for k, v in ENDEAVOURS.items()},
               "fish_catch": FISH_CATCH, "angler_fee": ANGLER_FEE, "zoo_fee": ZOO_FEE,
+              "projects": [{"id": k, "title": v[0], "patrons": v[1], "stages": [dict(zip(("cost", "level", "title", "desc", "thanks"), s))
+                                                                              for s in v[2]]} for k, v in PROJECTS.items()],
+              "project_pts": PROJECT_PTS, "harbour_fish_k": HARBOUR_FISH_K, "hot_beds": HOT_BEDS,
               "vehicles": {k: {"title": v[0], "desc": v[1], "cost": v[2], "level": v[3], "keep": v[4]} for k, v in VEHICLES.items()},
               "bike_k": BIKE_K, "city_market_k": CITY_MARKET_K, "wholesale_k": WHOLESALE_K, "wholesale_pack": WHOLESALE_PACK, "cheats": {k: v[2] for k, v in CHEATS.items()},
               "furniture": [{"id": f[0], "title": f[1], "cost": f[2], "w": f[3], "h": f[4], "layer": f[5]} for f in FURNITURE],
@@ -2405,6 +3114,17 @@ def meta() -> str:
                               "activity": dict(zip(("id", "label", "reward"), ACTIVITY[n[0]])) if n[0] in ACTIVITY else None,
                               "projects": [{"hearts": h, "id": i, "title": t, "desc": d, "gift": g} for h, i, t, d, g in n[4]]}
                              for n in NPCS],
+              "talk": talk_meta(),
               "story": {"intro": INTRO, "intro_old": INTRO_OLD, "chapters": CHAPTERS, "chains": CHAINS,
-                        "keeps": KEEPSAKES, "letters": LETTERS}})
+                        "keeps": KEEPSAKES, "letters": LETTERS,            # letters: id -> [title, text, from]
+                        "intro_panels": INTRO_PANELS, "intro_toast": INTRO_TOAST, "card": CARD, "h1": H1, "h1_bits": H1_BITS,
+                        "flag_label": FLAG_LABEL, "choice_label": CHOICE_LABEL,
+                        "funds": {k: {"title": v["title"], "where": v["where"]} for k, v in FUNDS.items()},
+                        "notes": {k: v[0] for k, v in NOTES.items()},
+                        "beats": {b["id"]: {"title": b["title"], "where": b["where"], "phone": bool(b.get("phone")),
+                                            "night": bool(b.get("night")), "rain": bool(b.get("rain")), "lines": b["lines"]}
+                                  for b in BEATS},
+                        "choices": STORY_CHOICES,
+                        "visits": {v["id"]: {"title": v["title"], "scene": v["scene"]} for v in NENEK_VISITS},
+                        "pages": [{"id": pg["id"], "title": pg["title"], "page": pg["page"]} for pg in SECOND_NOTEBOOK]}})
     return json.dumps(m)

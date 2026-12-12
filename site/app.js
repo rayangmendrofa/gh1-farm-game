@@ -116,17 +116,40 @@ function gelasPass(c) {
   return c;
 }
 const LAYERS = {};
+// The finish costs a full read and write of each layer's pixels. A layer is kept between frames (it is drawn in its own
+// pixels, so a moving camera only stamps it somewhere else); a slow device repaints each one less often, oldest first,
+// so the camera and the farmer stay smooth. A fast one repaints every layer every frame, as before.
+const layerPace = {every: 0, spent: 0, deferred: false, ema: 16.7};
+function layerFrame(dtMs) {             // once a frame, before the world is drawn: adapt how often a layer may be repainted
+  const P = layerPace;
+  P.ema += (Math.min(200, dtMs) - P.ema) * 0.1;
+  if (P.ema > 22 && (P.deferred || P.spent > 4)) P.every = Math.min(110, P.every + 6);
+  else if (P.ema < 18.5) P.every = Math.max(0, P.every - 2);
+  P.spent = 0; P.deferred = false;
+}
 function gelasDraw(key, w, h, mx, my, fn) {   // draw fn into its own layer (local pixels), finish it, and stamp it where we are
-  let c = LAYERS[key];
-  if (!c || c.width !== w + 2 * mx || c.height !== h + 2 * my) {
-    c = LAYERS[key] = document.createElement("canvas"); c.width = w + 2 * mx; c.height = h + 2 * my;
+  let L = LAYERS[key];
+  if (!L || L.c.width !== w + 2 * mx || L.c.height !== h + 2 * my) {
+    const c = document.createElement("canvas"); c.width = w + 2 * mx; c.height = h + 2 * my;
     c.getContext("2d", {willReadFrequently: true}).imageSmoothingEnabled = false;
+    L = LAYERS[key] = {c, t: -1e9, words: [], fresh: false};
   }
-  c.getContext("2d").clearRect(0, 0, c.width, c.height);
-  const words = textLater = [];
-  try { paintOn(c, () => { g.save(); g.translate(mx, my); try { fn(); } finally { g.restore(); } }); } finally { textLater = null; }
-  g.drawImage(gelasPass(c), -mx, -my);
-  for (const [s, x, y, col, size] of words) text(s, x - mx, y - my, col, size);
+  const P = layerPace, now = performance.now(), age = now - L.t;
+  const due = !L.fresh || (!FROZEN && (age >= P.every && (P.spent < 6 || age > 160)));
+  if (!due) { if (!FROZEN && age >= P.every) P.deferred = true; }
+  else {
+    const dt0 = frameDt;
+    if (!FROZEN && L.fresh) frameDt = Math.min(0.1, age / 1000);   // the herd and the fish step by the time since this layer was last painted
+    L.c.getContext("2d").clearRect(0, 0, L.c.width, L.c.height);
+    const words = textLater = [];
+    try { paintOn(L.c, () => { g.save(); g.translate(mx, my); try { fn(); } finally { g.restore(); } }); }
+    finally { textLater = null; frameDt = dt0; }
+    gelasPass(L.c);
+    L.words = words; L.fresh = true; L.t = FROZEN ? -1e9 : now;   // painted for the map (frozen): repaint it live next frame
+    P.spent += performance.now() - now;
+  }
+  g.drawImage(L.c, -mx, -my);
+  for (const [s, x, y, col, size] of L.words) text(s, x - mx, y - my, col, size);
 }
 function paintOn(c, fn) { const old = g; g = c.getContext("2d"); g.imageSmoothingEnabled = false; try { fn(); } finally { g = old; } return c; }
 function tile(size, base, layers) {    // a seamless texture: base colour plus layers of speckles that wrap at the edges
@@ -290,7 +313,7 @@ function ground(t, cx, cy) {
   blitMirrored(bgc, cx + BGP, cy + BGP, () => {                    // past the cached ground the forest tile simply carries on, lined up with it
     g.save(); g.translate(-Math.round(cx), -Math.round(cy)); g.fillStyle = pat(textures().forest); g.fillRect(Math.round(cx), Math.round(cy), VW, VH); g.restore(); });
 }
-// the main road: the lane in front of the house, tarmac, west to Lotu and east to Gunungsitoli
+// the main road: the lane in front of the house, tarmac, west to Molaö and east to Gawalo
 const MAIN_Y = 2 * (PH + ROAD) + ROAD / 2;          // the lane between the middle and bottom rows
 function mainRoad(x0, x1) {
   const y = MAIN_Y, w = x1 - x0;
@@ -690,6 +713,7 @@ function path() {
     for (let x = 86; x < 292; x += 11) { R(x, PATH_Y - 1 + (x % 3), 8, 6, "#9a9a90"); R(x + 1, PATH_Y - 1 + (x % 3), 6, 1, "#c0c0b8"); }
   } else R(84, PATH_Y - 3, 212, 14, "#7b8288");
 }
+const decorAt = (...a) => typeof Decor !== "undefined" && Decor.draw(...a);   // decorations of the pens, pond, grove and greenhouses (decor.js)
 function decor(t, hi) {                // cosmetics outside the greenhouse
   const d = S.farm.style.decor, m = S.clock_min, night = m >= 18 * 60 + 30 || m < 6 * 60, mc = S.farm.machines || {};
   if ("sprayer" in mc) {                                            // the boom under the ridge, nozzles that mist when it runs
@@ -710,6 +734,11 @@ function decor(t, hi) {                // cosmetics outside the greenhouse
   if (d.includes("decor:flag")) {
     R(72, 18, 1, 24, "#cfd3d6");
     for (let i = 0; i < 6; i++) R(73 + i * 2, 18 + Math.round(Math.sin(t / 200 + i) * S.weather.wind / 12), 2, 6, i < 3 ? "#f2c14e" : "#3ab0a5");
+  }
+  if (hi === 0 && d.includes("decor:door_names")) {                // GH-1's plaque: everyone who carried the door with you
+    R(250, 32, 44, 9, "#5b3b26"); R(251, 33, 42, 7, "#c9a36a");
+    for (let k = 0; k < 6; k++) R(253 + k * 7, 35 + (k % 2) * 2, 5, 1, "#3a2418");
+    R(256, 41, 1, 1, "#5d6672"); R(288, 41, 1, 1, "#5d6672");
   }
   if (d.includes("decor:lanterns")) for (const x of [66, 312]) {
     R(x, 176, 1, 18, "#5d6672"); R(x - 1, 173, 3, 4, night ? "#ffe27a" : "#9aa5af");
@@ -780,7 +809,7 @@ const BEAST = {
   cow: [{b: "#b8743a", l: "#d08a4a", d: "#8a5228", rump: "#f1ecd8", sock: "#f1ecd8", head: "#a8662e", muz: "#3a2a20", horn: "#e8dcc0", ear: "#a8662e"},   // Bali cattle: red-brown, white rump and socks
         {b: "#f4f1e8", l: "#ffffff", d: "#c8c4b8", spot: "#26282c", head: "#26282c", muz: "#e8a8a0", horn: "#d8ccb0", ear: "#26282c"},                         // black and white
         {b: "#f4f1e8", l: "#ffffff", d: "#c8c4b8", spot: "#a8622e", head: "#a8622e", muz: "#e8a8a0", horn: "#d8ccb0", ear: "#a8622e"}],                        // brown and white
-  pig: [{b: "#3a3438", l: "#5a5258", d: "#26222a", snout: "#5a4a50", ear: "#2a2428"},                                                                           // the black pigs of Nias
+  pig: [{b: "#3a3438", l: "#5a5258", d: "#26222a", snout: "#5a4a50", ear: "#2a2428"},                                                                           // the island's black pigs
         {b: "#f2b0a8", l: "#ffd0c8", d: "#d08880", snout: "#e89890", ear: "#e09088"},
         {b: "#f2b0a8", l: "#ffd0c8", d: "#d08880", snout: "#e89890", ear: "#3a3438", spot: "#3a3438"}],
   sheep: [{w: "#f1ecdf", l: "#ffffff", d: "#c8c2b0", face: "#e8d8c0", leg: "#3a3438", eye: "#14141a"},
@@ -1033,8 +1062,10 @@ function penArea(t, pid) {
     if (pid === "barn") dl(Math.floor(pen.stock), i => { R(x0 + 112 + i * 8, y0 + 18, 6, 8, "#c3c9ce"); R(x0 + 113 + i * 8, y0 + 17, 4, 1, "#9aa5af"); });
     if (pid === "pasture") dl(Math.floor(pen.stock), i => disc(x0 + 70 + i * 9, y0 + 24, 3, "#f4f1e8"));
     if (pid === "pigs") dl(Math.floor(pen.stock), i => disc(x0 + 14 + i * 8, y0 + 60, 2, "#5b3f2a"));
+    decorAt(pid, "under", t, x0, y0, w, h, {pid, pen});
     herd(t, pid, pen, {coop: "hen", pigs: "pig", barn: "cow", pasture: "sheep"}[pid], x0, y0, w, h);
     fenceBox(x0, y0, w, h);
+    decorAt(pid, "over", t, x0, y0, w, h, {pid, pen});
   }
   if (hov) { R(x0, y0 - 2, w, 1, "#f2c14e"); R(x0, y0 + h + 1, w, 1, "#f2c14e"); }
   penBubble(t, x0 + w - 12, y0 + 6, pen);
@@ -1047,6 +1078,7 @@ function pond(t, x0, y0, w, h, pen) {
   g.globalAlpha = (100 - pen.clean) / 140; R(x0 + 16, y0 + 22, w - 32, h - 42, "#5a8a3a"); g.globalAlpha = 1;
   R(x0 + 16, y0 + 22, w - 32, 2, "#2a5a8a");
   for (let k = 0; k < 9; k++) { const rx = x0 + 24 + ((k * 37 + t * 0.01) % (w - 60)); R(rx, y0 + 34 + k * 14, 10, 1, mix(water, "#ffffff", 0.35)); }
+  decorAt("pond", "under", t, x0, y0, w, h, {pid: "pond", pen});
   fishSchool(t, x0 + 16, y0 + 22, w - 32, h - 42, pen, [x0 + w - 30, y0 + 26]);
   if (pen.ready && Math.floor(t / 900) % 3 === 0) { const q = (t % 900) / 900; R(x0 + 90 + q * 18, y0 + 90 - Math.sin(q * Math.PI) * 12, 3, 2, "#9aa5af"); }
   for (let k = 0; k < 12; k++) R(x0 + 14 + k * 3, y0 + h - 30 + (k % 2) * 3, 1, 12, "#4f9a3a");                    // reeds
@@ -1057,6 +1089,7 @@ function pond(t, x0, y0, w, h, pen) {
     R(dx - 3, dy - 2, 6, 4, "#f1ecd8"); R(dx + (Math.sin(a) > 0 ? -4 : 2), dy - 4, 3, 3, "#3e8a4a"); R(dx + (Math.sin(a) > 0 ? -5 : 4), dy - 3, 2, 1, "#f2a03a");
   }
   empang(t, x0, y0, w, h);
+  decorAt("pond", "over", t, x0, y0, w, h, {pid: "pond", pen});
 }
 function empang(t, x0, y0, w, h) {     // update 4: the jetty, the fishing hut (a saung on stilts) and its anglers
   const v = S.farm.ventures || [];
@@ -1174,6 +1207,7 @@ function fishSchool(t, X, Y, W, H, pen, feeder) {
 function orchard(t, x0, y0, w, h, pen) {
   R(x0 + 2, y0 + 2, w - 4, h - 4, "#567a3a");
   for (let i = 0; i < (100 - pen.clean) / 3; i++) R(x0 + 6 + hash(i + 5) * (w - 12), y0 + 6 + hash(i + 6) * (h - 12), 2, 3, "#7aa84a");   // weeds
+  decorAt("orchard", "under", t, x0, y0, w, h, {pid: "orchard", pen});
   for (let i = 0; i < 6; i++) {
     const tx = x0 + 40 + (i % 3) * 110, ty = y0 + 50 + Math.floor(i / 3) * 90;
     if (i >= pen.n) { R(tx - 3, ty - 2, 6, 4, "#6b4f2a"); continue; }
@@ -1182,6 +1216,7 @@ function orchard(t, x0, y0, w, h, pen) {
     if (pen.sick) text("~", tx - 3, ty - 18, "#8ad84a", 8);
   }
   fenceBox(x0, y0, w, h);
+  decorAt("orchard", "over", t, x0, y0, w, h, {pid: "orchard", pen});
 }
 function penBubble(t, x, y, pen) {
   const bad = pen.n && (pen.feed < 25 || pen.clean < 30 || pen.sick), ready = pen.ready;
@@ -1485,7 +1520,7 @@ function homeDecor(t) {                // cosmetics at the homestead
     const y = 82 + Math.round(Math.sin((x - 150) / 112 * Math.PI) * 4);
     R(x, y, 3, 3, ["#e0574b", "#f2c14e", "#6cc37a", "#5aa9e6"][(x / 4) % 4 | 0]);
   }
-  if (d.includes("decor:hombo")) {                                  // hombo batu: the stone tower the young men of Nias jump
+  if (d.includes("decor:hombo")) {                                  // a little Löwatö: a promise-stone stack
     const x = 112, y = 96;
     g.globalAlpha = 0.3; R(x - 2, y + 12, 20, 2, "#0b1a10"); g.globalAlpha = 1;
     for (let r = 0; r < 12; r++) { const half = 4 + Math.floor(r * 4 / 11); R(x + 8 - half, y + r, 2 * half, 1, r % 3 ? "#9a9488" : "#7a7468"); R(x + 8 - half, y + r, 1, 1, "#5a5448"); }
@@ -1563,6 +1598,7 @@ function lighting(t, cx, cy) {             // night falls over the farm; lamps, 
       if (Math.sin(t / 250 + f * 3) > 0.3 && (fx2 - ox < 68 || fx2 - ox > 310 || fy > 193)) glow(fx2, oy0 + fy, 2, "#d8ff60", 0.5);
     }
   }
+  if (typeof Decor !== "undefined") Decor.lights(glow, t, cx, cy);   // lamps and glows of the decorations
   const [hx, hy] = plotXY("home");
   for (const [wx, wy] of HOUSE_WIN) glow(hx + wx - cx, hy + wy - cy, 8, "#ffd88a", 0.22);   // lit windows
   g.globalAlpha = 1; g.globalCompositeOperation = "source-over";
@@ -1726,7 +1762,11 @@ function drawLot(t, i) {
     return;
   }
   const h = S.houses[i];
-  windsock(t, h); waterSide(t, h, i); greenhouse(t, h, i); decor(t, i); critters(t, i);
+  windsock(t, h); waterSide(t, h, i);
+  decorAt("gh", "under", t, 0, 0, PW, PH + DY, {hi: i, house: h});
+  greenhouse(t, h, i); decor(t, i);
+  decorAt("gh", "over", t, 0, 0, PW, PH + DY, {hi: i, house: h});
+  critters(t, i);
   for (const a of anims) if (a.kind === "up") upgradeWork(t, a, prog(a, t), i);
   bubbles(t, h, i);
   if (S.farm.trouble && S.farm.trouble.house === i && Math.floor(t / 500) % 2) {
@@ -1741,7 +1781,7 @@ function floatersDraw(t, cx, cy) {
     if (a > 1) { floaters.splice(i, 1); continue; }
     const y = f.y - 22 * a;
     g.fillStyle = "#070914"; g.fillText(f.text, f.x - cx + 1, y - cy + 1);
-    g.fillStyle = "#f2c14e"; g.fillText(f.text, f.x - cx, y - cy);
+    g.fillStyle = f.c || "#f2c14e"; g.fillText(f.text, f.x - cx, y - cy);
   }
 }
 
@@ -1754,15 +1794,25 @@ function camAt(wx, wy, now = false) {
   cam.tx = clampX(wx - VW / 2); cam.ty = clampY(wy - VH / 2 + 20); if (now) { cam.x = cam.tx; cam.y = cam.ty; } }
 function camPlot(id, now) { const [x, y] = plotXY(id); camAt(x + PW / 2, y + PH / 2, now); }
 function camTo(h) { camPlot(HOUSE_PLOTS[h]); }
-let lastT = 0, frameDt = 0.016;
+let lastT = 0, frameDt = 0.016, worldT = 0;
+function worldShown(t) {                // nothing to paint under a staged cutscene or the "turn your phone" screen (both opaque);
+  if (document.body.classList.contains("staging")) return false;   // under a fanfare's dimmed veil, a few times a second
+  const rot = document.getElementById("rotate"), fan = document.getElementById("fanfare");
+  if (rot && !rot.hidden) return false;
+  if (fan && !fan.hidden && t - worldT < 125) return false;
+  frameDt = Math.min(0.1, (t - worldT) / 1000 || 0.016); worldT = t;   // the herd and the fish step by the time since they were last drawn
+  return true;
+}
 function frame(t) {
+  layerFrame(t - lastT);
   frameDt = Math.min(0.1, (t - lastT) / 1000 || 0.016); lastT = t;
   if (S && META) {
     Farmer.update();
     if (!drag) { cam.x += (cam.tx - cam.x) * 0.12; cam.y += (cam.ty - cam.y) * 0.12; }
     const shake = S.weather.look === "storm" && S.weather.wind > 15 && hash(Math.floor(t / 60)) > 0.8 ? 1 : 0;
     const cx = Math.round(cam.x) + shake, cy = Math.round(cam.y);
-    if (scene.startsWith("in:")) {
+    if (!worldShown(t)) ambience(t);    // the sound goes on; the world waits
+    else if (scene.startsWith("in:")) {
       Interior.draw(t, cx, cy); Farmer.draw(t, cx, cy); Interior.front(t, cx, cy);
       lighting(t, cx, cy); floatersDraw(t, cx, cy); Farmer.overlay(t, cx, cy);
       ambience(t);
@@ -2095,7 +2145,8 @@ ICON.story = ["nnnnnn..", "nwwwwn..", "nwddwn.y", "nwwwwn.y", "nwddwn.y", "nwwww
 ICON.coat = ["........", "..wwww..", ".wllllw.", "wllyylw.", "wlyyllw.", ".wllllw.", "..wwww..", "........"];      // a coated seed
 ICON.sprinkler = ["b.b.b.b.", ".b.b.b..", "..bbb...", "...g....", "...g....", "...g....", "..ggg...", "........"];
 ICON.dryer = ["nnnnnnnn", "n.n..n.n", "nrrnorrn", "nnnnnnnn", "n.oo.r.n", "nnnnnnnn", "n......n", "n......n"];   // a rack of beans in the sun
-ICON.hombo = ["........", "..gggg..", ".gdgdgg.", ".gggggg.", "gdgggdgg", "gggggggg", "gdggggdg", "........"];  // a stone to jump
+ICON.door_names = ["........", "nnnnnnnn", "nwwwwwwn", "nwkwkkwn", "nwkkwkwn", "nwwwwwwn", "nnnnnnnn", "..d..d.."];  // the GH-1 door plaque
+ICON.hombo = ["........", "..gggg..", ".gdgdgg.", ".gggggg.", "gdgggdgg", "gggggggg", "gdggggdg", "........"];  // a promise stone
 ICON.lights = ["..y..y..", ".yyyyyy.", "..d..d..", "..d..d..", "..d..d..", "..d..d..", ".ddd.ddd", "........"];
 ICON.seedpack = [".nnnnnn.", ".nwwwwn.", ".nwllwn.", ".nwllwn.", ".nwwwwn.", ".nyyyyn.", ".nnnnnn.", "........"];
 ICON.letter = ["........", "wwwwwwww", "wdwwwwdw", "wwdwwdww", "wwwddwww", "wwwwwwww", "wwwwwwww", "........"];
@@ -2143,7 +2194,7 @@ function iconURL(name) {                // 8x8 art scaled to 16x16 with Scale2x,
   return c.toDataURL();
 }
 const ICO = {};
-const icoSrc = name => ICO[name] || (ICO[name] = iconURL(name));
+const icoSrc = name => ICO[name] || (ICO[name] = iconURL(ICON[name] ? name : "story"));   // an icon not drawn yet: never a broken window
 const ico = name => `<img src="${icoSrc(name)}" alt="">`;
 
 function drawInto(canvas, fn) {     // reuse the farm sprites on a small canvas
@@ -2170,7 +2221,7 @@ function family(id) {                  // the rest of a household, as little por
   const fam = (FAMILY[id] || []).filter(o => Portrait.has(o));
   return fam.length ? `<div class="fam">${fam.map(o => `<figure><img src="${Portrait.url(o)}" alt="">${esc(FACE_NAME[o])}</figure>`).join("")}</div>` : "";
 }
-const FACE_NAME = {ina_yasokhi: "Ina Yasokhi", ita: "Ita", rozi: "Rozi", lina: "Lina", dodo_kid: "Little Dodo", aminah: "Nenek Aminah"};
+const FACE_NAME = {yasokhi: "Ama Yasokhi", ina_yasokhi: "Ina Yasokhi", ita: "Ita", rozi: "Rozi", lina: "Lina", dodo_kid: "Little Dodo", aminah: "Nenek Aminah", ahmad: "Papa"};
 const KID_SAYS = {                    // the people without a story of their own: a few lines each, a new one every time you say hi
   rozi: ["I'm going to drive a tractor when I'm ten. I practise on the goat.", "Did you know chillies are hotter when it's dry? Bu Sari told me.", "Race you to the bridge! ...Tomorrow.",
          "Bu Guru Ernita says a robot can't climb a coconut tree. I said give it time.", "I found a beetle as big as my thumb. I named it Pak Halawa. Don't tell him."],
@@ -2190,18 +2241,18 @@ const kidAsked = {};
 const TOPICS = {
   sari: {
     you: ["My mother planted these same paddies. I still hum her planting song, badly.", "Up at five, water in by six, gossip by seven. That's a rice farmer's morning.", "One day I'll have a tractor. Not like Pak Jeremi's. A sensible one."],
-    news: ["Pak Darto's bees got into Ina Mawar's sugar sacks. She's still chasing them.", "The bus was late again. Pak Halawa says a buffalo had right of way.", "Ama Faogöli says the stone tower will be jumped at the festival. I'm watching, not jumping."],
+    news: ["Pak Darto's bees got into Ina Mawar's sugar sacks. She's still chasing them.", "The bus was late again. Pak Halawa says a buffalo had right of way.", "Ama Faogöli says three of the young ones will carry their stones at Hari Ulayang. I'm watching, not carrying."],
     tip: ["Kangkung grows fast and forgives a lot. Good for your first beds.", "Watch the seasons: crops in their season grow faster. The calendar shows which.", "Birds love ripe beds. A scarecrow from the market keeps them off."]},
   darto: {
     you: ["Bees are honest. They work hard, they don't gossip, and they tell you when you're wrong.", "My mangoes and my bees help each other. I just carry the jars.", "I wear the peci to the hives. The bees respect a well-dressed man."],
-    news: ["Mbak Yuni rewired my honey shed. Now the lights hum louder than the bees.", "Someone left the paddy gate open; Bu Sari's ducks went on a tour.", "Koh Hendra wants to sell my honey in the city. In tiny jars. With ribbons."],
+    news: ["Kak Yuni rewired my honey shed. Now the lights hum louder than the bees.", "Someone left the paddy gate open; Bu Sari's ducks went on a tour.", "Koh Hendra wants to sell my honey in the city. In tiny jars. With ribbons."],
     tip: ["Flowers near the farm feed the bees, and bees help your fruit set. Everyone wins.", "Don't pick in the midday heat. The plants are tired, and so are you.", "Too hot inside? Lower the cooling set point on the climate panel before the crops wilt."]},
   yuni: {
     you: ["I wired my first lamp at twelve. The whole street went dark. Then it came back brighter.", "Half the village calls me when the lights flicker. The other half calls me when they don't.", "The hard hat stays on. Lesson learned from a falling coconut."],
-    news: ["The street lamps by the terminal are new. I picked the warm bulbs; it's cosier.", "Pak Halawa's bus radio only plays one station now. He says it's the best one.", "Lotu is getting a proper fuse box. You're welcome, Lotu."],
+    news: ["The street lamps by the terminal are new. I picked the warm bulbs; it's cosier.", "Pak Halawa's bus radio only plays one station now. He says it's the best one.", "Molaö is getting a proper fuse box. You're welcome, Molaö."],
     tip: ["If a pump stops, check the panel before you blame the pipe. The PLC tells you what it saw.", "An alarm is a friend shouting early. Read it, don't just silence it.", "Solar power is free after you buy it. Then it's just sunshine and maths."]},
   faogoli: {
-    you: ["As salawa, I listen more than I speak. That is the trick of being wise.", "I jumped the stone tower once, long ago. My knees still remember it.", "My father's father kept the old stories. Now I keep them, and now you hear them."],
+    you: ["As Sotali, I hold the cord more than I speak. That is the trick of being wise.", "I carried my stone up the Löwatö in 1966. My knees still remember it.", "My father's father kept the old stories. Now I keep them, and now you hear them."],
     news: ["The village meeting decided the market moves nowhere. It was a short meeting.", "Ama Dodo's boy wants to be a captain. A captain of what, we will see.", "The young ones want a football field. The elders want shade. We'll plant trees round it."],
     tip: ["A farm is like a village: look after it a little every day, not a lot once.", "Rain in the wet season saves water. Dry season, watch the tanks.", "Friends help in ways money doesn't. Visit people, bring presents, keep promises."]},
   yasokhi: {
@@ -2210,7 +2261,7 @@ const TOPICS = {
     tip: ["Old wisdom: compost everything. Yesterday's peel is tomorrow's tomato.", "Animals need feed, a clean pen and a vet when they're sick. Like grandchildren.", "Plant something that likes the season. Don't argue with the weather; you'll lose."]},
   dodo: {
     you: ["The sea pays, but only on its own days. A fisherman learns patience or goes hungry.", "My boat is older than me and in better shape.", "Little Dodo says he'll be a captain. I say first be a good deckhand."],
-    news: ["The catfish are biting near the river mouth. Don't tell anyone. Except you.", "There's a new sail out on the water: yellow. Very fancy, very slow.", "The harbour lamp blinked all night. Mbak Yuni is coming tomorrow."],
+    news: ["The catfish are biting near the river mouth. Don't tell anyone. Except you.", "There's a new sail out on the water: yellow. Very fancy, very slow.", "The harbour lamp blinked all night. Kak Yuni is coming tomorrow."],
     tip: ["Fish from the harbour sell well when the buyer wants protein. Keep an eye on orders.", "A storm closes the vents and keeps the boats home. Don't fight it; wait it out.", "Early is everything: boats out before the sun, crops watered before the heat."]},
   zebua: {
     you: ["Pigs, cows, hens and Ita. Only one of them does the milking without complaining.", "My father ranched here, and his father. The cows think they own it.", "We rise with the rooster. Some days I'd like to have words with that rooster."],
@@ -2221,17 +2272,17 @@ const TOPICS = {
     news: ["Chilli prices are up in the city. Very interesting. Very, very interesting.", "Ina Mawar and I are friendly rivals. She's friendlier, I'm more rival.", "A travelling merchant came through. Overpriced. I'd never."],
     tip: ["Watch the prices: the arrows at the top tell you what's up and what's down.", "Don't sell everything at once when prices are low. Patience pays.", "Fill a buyer's order and they pay a bonus. Bonuses are the best kind of money."]},
   mawar: {
-    you: ["I've sold at Pasar Lotu since I was this tall. I knew every price before I knew my letters.", "My scarf is red so customers can find me. And so I can find them.", "The best part of the market is the talking. The selling is a bonus."],
+    you: ["I've sold at Pasar Molaö since I was this tall. I knew every price before I knew my letters.", "My scarf is red so customers can find me. And so I can find them.", "The best part of the market is the talking. The selling is a bonus."],
     news: ["Bu Sari's rice is the best this year. Don't tell the others I said so.", "Koh Hendra lowered his prices. I lowered mine more. He smiled. I smiled more.", "Ama Faogöli's grandson is sweet on somebody. I'm not saying who. I know who."],
     tip: ["People buy with their eyes first. Fresh greens sell faster than tired ones.", "Variety brings customers. Don't grow only one thing.", "Harvest when it's ripe. A day late and the price drops, or the birds come."]},
   jeremy: {
-    you: ["I used to talk on the radio. Now I talk to vegetables. They argue less.", "The Lambo is the most sensible purchase I've ever made. Please don't check.", "I came for a quiet life. Then I bought the loudest tractor in the hemisphere."],
+    you: ["I used to talk on the radio. Now I talk to vegetables. They argue less.", "Si Gajah is the most sensible purchase I've ever made. Please don't check.", "I came for a quiet life. Then I bought the loudest tractor in the hemisphere."],
     news: ["The tractor did a wheelie. Tractors are not meant to do wheelies. I'm thrilled.", "The Zebuas named a calf after me. Finest honour of my career.", "I tried to plant potatoes. In the wrong season. The potatoes have opinions."],
     tip: ["Speed is fine on a road. On a farm, the crops set the pace. Learn that before I did.", "Upgrades are lovely, but buy the one that fixes your biggest problem first.", "If the engine sounds wrong, it is wrong. Same with pumps. Diagnose before you fix."]},
   halawa: {
     you: ["Thirty years driving this route. I know every pothole by name.", "The cap was my father's. He drove the boats; I drive the bus.", "My passengers are my village. Some days they're also my choir."],
-    news: ["Terminal Lotu got a fresh coat of paint. The bus is jealous.", "Someone brought a goat on the bus. It paid the fare. In goat.", "The north road is smoother now. Tuhemberua folk can sleep on the way."],
-    tip: ["The bus saves your legs: ride it between Lotu, Lahewa and Tuhemberua for a few coins.", "Busy morning? Plan your route. Market first, then visits, then home before dark.", "Night falls fast. The moon button skips to morning if you're done for the day."]},
+    news: ["Terminal Molaö got a fresh coat of paint. The bus is jealous.", "Someone brought a goat on the bus. It paid the fare. In goat.", "The north road is smoother now. Fanuwö folk can sleep on the way."],
+    tip: ["The bus saves your legs: ride it between Molaö, Talewu and Fanuwö for a few coins.", "Busy morning? Plan your route. Market first, then visits, then home before dark.", "Night falls fast. The moon button skips to morning if you're done for the day."]},
 };
 const TOPIC_NAME = {you: ["About you", "happy"], news: ["Village news", "laugh"], tip: ["Farm advice", "thinking"]};
 const topicAsked = {};
@@ -2240,9 +2291,12 @@ let topicNow = null;                    // the last answer, shown in their windo
 function playScene(lines) {             // every line in order in the speech box; tap to go on
   if (!lines || !lines.length) return;
   const items = lines.map(([who, m, text]) => ({text, m, scene: true, who: who === "me" ? null : {id: who, face: who, name: FACE_NAME[who] || npcName(who)}}));
-  say.queue = items.concat(say.queue.filter(n => !n.scene));
+  say.queue = items.concat(keptChoices(), say.queue.filter(n => !n.scene));
   nextLine(); $("guide").classList.remove("min"); $("sayHide").textContent = "Hide";
   if (pop && BIG[pop.type]) closePop();
+}
+function keptChoices() {                // a question still waiting for its answer (current or queued): it survives a new scene
+  return [say.cur, ...say.queue].filter(n => n && n.choices).filter((n, i, a) => a.findIndex(x => x.choices.id === n.choices.id) === i);
 }
 const keepName = k => META.story.keeps[k][0];
 function needText(n) {
@@ -2252,57 +2306,134 @@ function needText(n) {
     land: () => `Buy the ${META.plots[a[0]].title.toLowerCase()}`, pen: () => `Build the ${META.pens[a[0]].title.toLowerCase()}`,
     crop: () => `Harvest ${cropName(a[0]).toLowerCase()}`, keep: () => keepName(a[0]), hearts: () => `${a[1]} heart${a[1] > 1 ? "s" : ""} with ${npcName(a[0])}`,
     friends: () => `${a[0]} people at ${a[1]} hearts`, give: () => `Bring ${a[1]} ${P(a[0])[1]} of ${P(a[0])[0].toLowerCase()}`,
-    parts: () => `Bring ${a[1]} × ${nameOf(a[0]).toLowerCase()}`, pay: () => `Pay ${num(a[0])} coins`, soon: () => "Opens in a coming update"}[n.k]();
+    parts: () => `Bring ${a[1]} × ${nameOf(a[0]).toLowerCase()}`, pay: () => `Pay ${num(a[0])} coins`, soon: () => "Opens in a coming update",
+    vehicle: () => `Buy the ${META.vehicles[a[0]].title.toLowerCase()}`, handsoff: () => "Every area of the farm runs by itself",
+    projects: () => `Fund ${a[0]} stages of village projects`, project: () => `${projTitle(a[0])}: all ${a[1]} stages funded`,
+    flag: () => META.story.flag_label[a[0]] || "Something still to happen", chose: () => META.story.choice_label[a[0]] || "Decide",
+    fund: () => `${META.story.funds[a[0]].title} (${num((S.farm.story.fund_cost || {})[a[0]] || 0)} coins)`,
+    chapter: () => `Finish page ${a[0]} of the notebook`, venture: () => `Build ${META.ventures[a[0]].title.toLowerCase()}`,
+    beat: () => "", ended: () => "After the drive to Toyawa"}[n.k]();
 }
-const needsList2 = needs => needs.length ? `<ul class="needs">${needs.map(n => `<li class="${n.have >= n.need ? "ok" : ""}">${n.have >= n.need ? "✔" : "○"} ${esc(needText(n))}${
+// the plot's lines and steps as they read now (progress.Farm._has / _lines / _step, mirrored): a 4th element is a condition
+function hasF(c) {
+  const neg = c[0] === "!", k = neg ? c.slice(1) : c;
+  const ok = k.startsWith("pen:") ? !!(S.farm.ranch && S.farm.ranch[k.slice(4)]) : S.farm.talk.flags.includes(k);
+  return ok !== neg;
+}
+const linesOf = ls => (ls || []).filter(l => l.length < 4 || hasF(l[3])).map(l => l.slice(0, 3));
+function stepOf(who, k) {                // step k of their story, with its "if" for your flags, "early" and "post" resolved
+  const steps = META.story.chains[who];
+  if (!steps || k >= steps.length) return null;
+  const st = {...steps[k]}, ifs = st.if || {};
+  delete st.if;
+  st.cond = Object.keys(ifs).length > 0 || st.scene.some(l => l.length > 3);
+  for (const [fl, over] of Object.entries(ifs)) if (hasF(fl)) { Object.assign(st, over); break; }
+  const post = st.post;
+  st.post = post && typeof post === "object" ? ((Object.entries(post).find(([fl]) => hasF(fl)) || [])[1] || null) : post || null;
+  if (!st.post && (S.farm.story.away || []).includes(who)) {   // gone before this was told face to face: it comes with his next letter
+    for (let j = k + 1; j < steps.length && !st.post; j++) st.post = stepOf(who, j).post;
+    if (st.post) st.scene = [];
+  }
+  if (st.early && hasF(st.early)) st.hearts -= 1;
+  st.cond = st.cond || st.scene.some(l => l.length > 3);
+  st.scene = linesOf(st.scene);
+  return st;
+}
+const projTitle = id => META.projects.find(p => p.id === id).title;
+const needsList2 = needs => (needs = needs.filter(n => n.k !== "beat")).length ? `<ul class="needs">${needs.map(n => `<li class="${n.have >= n.need ? "ok" : ""}">${n.have >= n.need ? "✔" : "○"} ${esc(needText(n))}${
   n.need > 1 && n.k !== "pay" && n.k !== "level" ? ` <span class="small">${num(Math.min(n.have, n.need))} / ${num(n.need)}</span>` : ""}</li>`).join("")}</ul>` : "";
 const ready = needs => needs.every(n => n.have >= n.need);
 function rewardText(r) {
   return r.map(([k, a, b]) => k === "coins" ? `${num(a)} coins` : k === "xp" ? `${a} xp` : k === "item" ? `${b} × ${META.items.find(i => i.id === a).title.toLowerCase()}` :
     k === "part" ? `${b} × ${nameOf(a).toLowerCase()}` : k === "produce" ? `${b} ${PRODUCT[a][1]} of ${PRODUCT[a][0].toLowerCase()}` :
-    k === "keep" ? `“${keepName(a)}”` : k === "letter" ? "a letter from Nenek" :
+    k === "keep" ? `“${keepName(a)}”` : k === "letter" ? `a letter from ${(META.story.letters[a] || [])[2] || "Nenek"}` :
     k === "seeds" ? `${b} packet${b > 1 ? "s" : ""} of ${cropName(a).toLowerCase()} seed` : k === "cosmetic" ? META.cosmetics.find(c => c.id === a).title.toLowerCase() : "").filter(Boolean).join(", ");
 }
 let storyBegun = false, stab = "notebook";
-function playEnding(done) {             // the last page: the drive to Binaka airport, as a film like the intro
-  const st = META.story.chapters[META.story.chapters.length - 1];
-  Cinema.film(st.scene, ["farm", "farm", "farm", "farm", "road", "road", "airport", "sea", "farm"], done);
+function playEnding(done) {             // the last page: the drive to Toyawa airport, as a film like the intro (lines, pictures and card as the farm resolved them)
+  const e = S.farm.story.ending;
+  if (!e) { if (done) done(); return; }
+  Cinema.film(e.lines, e.panels, done, e.card);
 }
-function storyMoment(who, i) {          // a title card over a painted place, then the scene in the speech box between letterbox bars
-  const M = META.story, ch = who === "ch", st = ch ? M.chapters[i] : M.chains[who][i];
+const faceOk = w => w && w !== "me" && Portrait.has(w) ? w : null;
+const byPost = (who, i) => (S.farm.story.posted || []).includes(`${who}:${i}`)      // a step told by letter: no scene to replay
+  || ("post" in ((META.story.chains[who] || [])[i] || {}) && !!(stepOf(who, i) || {}).post);
+function storyMoment(who, i, lines) {   // a title card over a painted place, then the scene in the speech box between letterbox bars
+  const M = META.story, sy = S.farm.story, ch = who === "ch", st = ch ? M.chapters[i] : stepOf(who, i);
+  if (!st || (!ch && byPost(who, i))) return;
   if (ch && st.choose) return playEnding();
-  const speaker = (st.scene.find(([w]) => w !== "me") || [ch ? null : who])[0];
-  Cinema.moment({where: ch ? "farm" : "village", lines: st.scene, who: speaker,
+  const cond = ch ? st.scene.some(l => l.length > 3) : st.cond;   // Stage.auto reads the raw lines: a scene with conditions plays letterboxed
+  lines = lines || (ch ? (sy.scenes || {})[i] : i === sy.chains[who].done - 1 && (sy.steps || {})[who]) || (ch ? linesOf(st.scene) : st.scene);
+  const speaker = (lines.find(([w]) => w !== "me") || [ch ? null : who])[0];
+  Cinema.moment({where: ch ? "farm" : "village", lines, who: faceOk(speaker),
     kick: ch ? `GRANDPA'S NOTEBOOK · PAGE ${i + 1} OF ${M.chapters.length}` : `${npcName(who).toUpperCase()} · PART ${i + 1} OF ${M.chains[who].length}`,
-    big: st.title.toUpperCase(), sub: ch ? `“${st.page}”` : ""});
+    big: st.title.toUpperCase(), sub: ch ? `“${st.page}”` : "", stage: cond ? null : window.Stage && Stage.auto(who, i)});   // acted out on a stage (stage.js)
+}
+function storyBeat(b) {                 // a plot beat between the pages (an event, or META.story.beats[id] replayed); a choice follows it
+  const lines = b.lines || [];
+  Cinema.moment({where: b.where || "farm", lines, who: faceOk((lines.find(([w]) => w !== "me") || [])[0]),
+    kick: "GRANDPA'S NOTEBOOK", big: (b.title || "").toUpperCase(), phone: b.phone, night: b.night, rain: b.rain, stage: null,
+    then: b.choice ? () => { if (S.farm.story.choice === b.choice) storyChoice(b.choice); } : null});   // answered meanwhile (Decide): don't ask again
+}
+function storyChoiceNode(id) {          // a story decision as a line in the speech box with its answers under it (talk.js answers it)
+  const c = META.story.choices[id], p = c.prompt;
+  return {text: p ? p[2] : "…", m: p ? p[1] : "thinking", scene: true,
+    who: p && p[0] !== "me" ? {id: p[0], face: p[0], name: FACE_NAME[p[0]] || npcName(p[0])} : null,
+    choices: {story: true, id, opts: c.options.map(o => [o.label, o.line, o.after, o.sets])}};
+}
+function reaskChoice(n = 0) {            // a decision left open when the page was closed: asked again once the game is quiet
+  const c = S && S.farm.story.choice;
+  if (!c) return;
+  if ((window.Stage && Stage.busy()) || Cinema.busy() || document.body.classList.contains("cine")) { if (n < 120) setTimeout(() => reaskChoice(n + 1), 1000); return; }
+  storyChoice(c);
+}
+function storyChoice(id) {
+  if (!META.story.choices[id]) return;
+  if (say.cur && say.cur.choices && say.cur.choices.id === id) {   // already the line in the box (perhaps hidden): just show it
+    $("guide").classList.remove("min"); $("sayHide").textContent = "Hide"; Talk.show(say.cur);
+    if (pop && BIG[pop.type]) closePop();
+    return;
+  }
+  say.queue = say.queue.filter(n => !(n.choices && n.choices.id === id));
+  say.queue.unshift(storyChoiceNode(id));
+  nextLine(); $("guide").classList.remove("min"); $("sayHide").textContent = "Hide";
+  if (pop && BIG[pop.type]) closePop();
 }
 function storyStart(s) {                // the opening scene, once per farm: a new farmer, or one who finds the notebook now
   if (storyBegun || s.farm.story.keeps.includes("notebook")) return;
   storyBegun = true;
-  const isNew = tut === 0 && !s.farm.harvests;
-  setTimeout(() => Cinema.intro(isNew ? META.story.intro : META.story.intro_old, isNew, () => { if (tut === 0) startTour(); }), 900);   // after the loading screen fades
+  const isNew = tut === 0 && !s.farm.harvests, M = META.story;
+  setTimeout(() => Cinema.intro(isNew ? M.intro : M.intro_old, isNew, () => { toast(M.intro_toast); if (tut === 0) startTour(); },
+    isNew ? M.intro_panels : undefined), 900);   // after the loading screen fades
   send({cmd: "story", action: "begin"});
 }
+function topicsOf(id) {                 // {key: [label, mood, lines]}
+  const P = META.talk && META.talk.pools[id];
+  if (P && P.topics) return P.topics;
+  return TOPICS[id] ? Object.fromEntries(Object.entries(TOPICS[id]).map(([k, ls]) => [k, [TOPIC_NAME[k][0], TOPIC_NAME[k][1], ls]])) : null;
+}
 function askTopic(id, k) {
-  const list = (TOPICS[id] || {})[k];
+  const tp = (topicsOf(id) || {})[k], list = tp && tp[2];
   if (!list) return;
   const n = topicAsked[id + k] = (topicAsked[id + k] || 0) + 1;
-  topicNow = {id, text: list[(S.farm.calendar.doy + n - 1) % list.length], mood: TOPIC_NAME[k][1], day: S.farm.calendar.doy};
+  topicNow = {id, text: list[(S.farm.calendar.doy + n - 1) % list.length], mood: tp[1], day: S.farm.calendar.doy};
   renderPop();
 }
 function npcSays(id, face) {          // what someone says when you walk up and talk to them
   const f = S.farm, T = NB_TALK[id];
   const own = KID_SAYS[face], n = own ? kidAsked[face] = (kidAsked[face] || 0) + 1 : 0, mine = own && own[(f.calendar.doy + n) % own.length];
-  if (own && face !== "ina_yasokhi" && face !== "ita") return mine;              // the kids only ever say their own thing
+  if (own && face !== "ina_yasokhi" && face !== "ita") return Talk.line(id, face) || mine;   // the kids only ever say their own thing
   if (!T) return mine || "Hello!";
   const fv = f.favour, hv = f.hearts[id] || 0, tier = hv >= 6 ? 2 : hv >= 2 ? 1 : 0;
-  const tale = S.farm.story.chains[id], st = tale && tale.open && META.story.chains[id][tale.done];
-  if (st) return st.ask;
+  const tale = S.farm.story.chains[id], st = tale && tale.open && stepOf(id, tale.done);
+  if (st && storyAsked[id] !== f.calendar.day) { storyAsked[id] = f.calendar.day; return lastSaid[id] = st.ask; }   // their request once a day; then they just talk
+  const P = (META.talk && META.talk.pools[id]) || {};
   if (fv && fv.who === id && fv.got < fv.n)
-    return T.ask.replace("{what}", fv.crop ? `${num(fv.n)} kg of ${cropName(fv.crop).toLowerCase()}` : `${fv.n} ${PRODUCT[fv.product][1]} of ${PRODUCT[fv.product][0].toLowerCase()}`).replace("{day}", fv.due + 1);
-  if (mine) return mine;                                                         // the grown-ups pass on the household's asks, then chat for themselves
-  return `${T.greet[tier]} ${T.chat[(f.calendar.doy + hv) % T.chat.length]}`;
+    return lastSaid[id] = (P.ask || T.ask).replace("{what}", fv.crop ? `${num(fv.n)} kg of ${cropName(fv.crop).toLowerCase()}` : `${fv.n} ${PRODUCT[fv.product][1]} of ${PRODUCT[fv.product][0].toLowerCase()}`).replace("{day}", fv.due + 1);
+  if (own) return Talk.line(id, face) || mine;                                  // the grown-ups pass on the household's asks, then chat for themselves
+  return lastSaid[id] = Talk.line(id) || `${T.greet[tier]} ${T.chat[(f.calendar.doy + hv) % T.chat.length]}`;
 }
+const storyAsked = {}, lastSaid = {};   // whose request you've heard today; the last thing each one said (their window shows it)
 function say2(id, line, m = "happy", face) {                       // a neighbour speaks in the guide box; it closes when you walk away
   const P = Farmer.pos();
   guide(line, m, true, {id, face: face || id, name: FACE_NAME[face] || npcName(id), at: {scene, x: P.x, y: P.y}});
@@ -2310,7 +2441,8 @@ function say2(id, line, m = "happy", face) {                       // a neighbou
 // done: optional check that is true once the problem is sorted; the line then closes by itself (and a queued one is dropped)
 function guide(textLine, m = "happy", urgent = false, who = null, done = null) {
   if (!textLine) return;                // a missing line must never stop the frame loop
-  if (urgent) { say.queue.unshift({text: textLine, m, who, done}); nextLine(); $("guide").classList.remove("min"); $("sayHide").textContent = "Hide"; return; }
+  if (urgent) { if (say.cur && (say.cur.scene || (say.cur.choices && say.cur.choices.story))) { say.queue.unshift(say.cur); }   // a scene line or a choice waits behind the urgent line
+    say.queue.unshift({text: textLine, m, who, done}); nextLine(); $("guide").classList.remove("min"); $("sayHide").textContent = "Hide"; return; }
   while (say.queue.filter(n => !n.scene).length > 3) say.queue.splice(say.queue.findIndex(n => !n.scene), 1);   // tips go stale; keep the newest (a story scene stays whole)
   say.queue.push({text: textLine, m, who, done});
   if (!say.cur) nextLine();
@@ -2324,6 +2456,7 @@ function nextLine() {
     $("sayMore").hidden = !(n.who && META.neighbours.some(x => x.id === n.who.id)); }
   $("sayNext").hidden = !say.queue.length;
   taleBtn();
+  if (typeof Talk !== "undefined") Talk.show(say.cur);
 }
 function stale(n) {                    // a line nobody needs any more: its problem is solved, or its speaker is out of earshot
   try { if (n.done && n.done()) return true; } catch { return true; }
@@ -2416,18 +2549,20 @@ $("landBtn").onclick = async () => { if (!(await goLandscape()) && matchMedia("(
   upright.addEventListener("change", show); phoneQ.addEventListener("change", show); show();
 }
 function storyTalk(id) {               // their open story step: the line is their request; what's still missing, the farmer says next
-  const t = S.farm.story.chains[id], st = t && t.open && META.story.chains[id] && META.story.chains[id][t.done];
+  const t = S.farm.story.chains[id], st = t && t.open && META.story.chains[id] && stepOf(id, t.done);
   if (!st || !say.cur) return;
   say.cur.tale = id;
-  const miss = t.needs.filter(n => n.have < n.need), name = npcName(id);
-  const todo = n => n.k === "hearts" ? `get to ${n.need} hearts with ${npcName(n.a[0])} (${n.have} now)` : needText(n).replace(/^./, c => c.toLowerCase())
-    + (n.need > 1 && !["pay", "level", "hearts"].includes(n.k) ? ` (${n.have} of ${n.need} so far)` : "");
-  if (miss.length) say.queue.unshift({text: `For ${name}: I still need to ${miss.map(todo).join(", and ")}. Then I'll come back.`, m: "thinking", who: null, tale: id});
+  const miss = t.needs.filter(n => n.have < n.need && n.k !== "beat").map(todoText), name = npcName(id);
+  if (st.when === "festival" && !S.farm.today.festival) miss.push("wait for a feast day");
+  say.queue = say.queue.filter(n => !(n.tale === id && !n.who));   // talked to twice: one reminder, not two
+  if (miss.length) say.queue.unshift({text: `For ${name}: I still need to ${miss.join(", and ")}. Then I'll come back.`, m: "thinking", who: null, tale: id});
   $("sayNext").hidden = !say.queue.length; taleBtn();
 }
+const todoText = n => n.k === "hearts" ? `get to ${n.need} hearts with ${npcName(n.a[0])} (${n.have} now)` : needText(n).replace(/^./, c => c.toLowerCase())
+  + (n.need > 1 && !["pay", "level", "hearts", "chapter"].includes(n.k) ? ` (${n.have} of ${n.need} so far)` : "");
 function taleBtn() {                   // the gold button in the speech box: finish their story step, right here in the conversation
-  const c = say.cur, id = c && c.tale, t = id && S.farm.story.chains[id], st = t && t.open && META.story.chains[id][t.done];
-  const on = !!st && ready(t.needs);
+  const c = say.cur, id = c && c.tale, t = id && S.farm.story.chains[id], st = t && t.open && stepOf(id, t.done);
+  const on = !!st && ready(t.needs) && !(st.when === "festival" && !S.farm.today.festival);
   $("sayTale").hidden = !on;
   if (on) $("sayTale").textContent = (t.needs.some(x => ["give", "parts", "pay"].includes(x.k)) ? "Hand it over" : "Listen") + " ▸";
 }
@@ -2435,11 +2570,12 @@ $("sayTale").onclick = () => { const id = say.cur && say.cur.tale; if (id) { $("
 $("sayMore").onclick = () => { const w = say.cur && say.cur.who; if (w) openPop("neighbours", 0, w.id); };
 $("sayNext").onclick = () => {
   if (say.cur && say.shown < say.cur.text.length) say.t0 = -1e9;           // finish typing first
-  else nextLine();
+  else if (!Talk.waiting()) nextLine();
 };
 $("guide").onclick = e => {               // tap the box itself: finish the words, then the next line, then close
   if (e.target.closest("button") || $("guide").classList.contains("min")) return;
   if (say.cur && say.shown < say.cur.text.length) say.t0 = -1e9;
+  else if (Talk.waiting()) return;
   else if (say.queue.length) nextLine();
   else { $("guide").classList.add("min"); $("sayHide").textContent = "Show farmer"; }
 };
@@ -2479,7 +2615,7 @@ const TOUR = [
   {el: '[data-dock="farm"]', m: "proud_basket", text: () => "The farm book: upgrades, records and achievements. Harvests earn the coins that pay for upgrades."},
   {el: '[data-dock="story"]', m: "thinking", text: () => "Grandpa's notebook lives here, with everyone's stories and hearts. To carry a story on, walk up to someone and talk."},
   {el: '[data-dock="market"]', m: "nervous", text: () => "The market sells seed packets, tools and parts. Seed prices move every day. Things break now and then, and the right tool and part fix them."},
-  {m: "proud_basket", text: () => "Lotu village is west along the main road in front of the house. Now let the kangkung grow, then click the ripe bed to harvest it. Have fun!"},
+  {m: "proud_basket", text: () => "Molaö village is west along the main road in front of the house. Now let the kangkung grow, then click the ripe bed to harvest it. Have fun!"},
 ];
 let tour = null;
 function startTour() {
@@ -2571,7 +2707,8 @@ function onEvent(ev) {
       (ev.gift ? ` The village sends a gift: ${META.cosmetics.find(c => c.id === ev.gift).title.toLowerCase()} (in the market's Cosmetics).` : "") +
       (ev.level === 10 ? " This is the top level: the grand joglo homestead!" : ""), "starstruck", true);
     guide(`New branches of the crop and upgrade trees may be open now.` +
-      (ev.level === 2 ? " The west field is for sale now: a chicken coop and a pig sty go there. Open the Map." : ""), "starstruck");
+      (ev.level === 4 ? " The west field (a chicken coop) and the south field (a fish pond) are for sale now. Open the Map." : "") +
+      (ev.level === 5 ? " The village has projects to fund now: the Story book's Village tab." : ""), "starstruck");
   } else if (ev.type === "unlock") {
     toast(`New seed: ${ev.crops.map(cropName).join(", ")}`);
     guide(`New seed unlocked: ${ev.crops.map(cropName).join(" and ")}! The tree button at the top shows what comes after it.`, "starstruck");
@@ -2582,17 +2719,24 @@ function onEvent(ev) {
     guide(`Something's not right in ${hn(ev.house)}. Look around: anything odd? Open the equipment and diagnose it. +${META.problem_reward} coins if you're right.`, "nervous", true, null, () => !S.farm.trouble);
     camTo(ev.house);
   } else if (ev.type === "practice") guide(`Practice: I've hidden a fault in ${hn(ev.house)}. Find it.`, "determined");
-  else if (ev.type === "problem_solved" && ev.by === "yuni") { /* Mbak Yuni found it; her repair line follows */ }
+  else if (ev.type === "problem_solved" && ev.by === "yuni") { /* Kak Yuni found it; her repair line follows */ }
   else if (ev.type.endsWith("_solved")) {
     guide(`Right, it's ${ev.fault}! Now it needs fixing` + (ev.needs.length ? `: we still need ${ev.needs.map(nameOf).join(" and ")} from the market. ` : `, and we have what it takes. `) +
       `Repair it on the same panel${ev.type === "problem_solved" ? ` for +${META.problem_reward} coins` : ""}, or hire the technician.`, ev.needs.length ? "thinking" : "determined", true, null,
       () => !S.farm.repairs.some(r => r.house === ev.house && r.item === ev.item));
   } else if (ev.type === "vehicle") {
     sfx.fanfare();
-    guide(ev.id === "bike" ? "A motorbike! Pak Halawa checked the brakes twice. I'm three times faster outside now."
-      : "The car! Gunungsitoli's 34 km down the road: Nenek, the big market and the seed wholesaler. Drive there from the Farm book or the east signpost.", "starstruck", true);
+    if (ev.id === "bike") guide("A motorbike! Pak Halawa checked the brakes twice. I'm three times faster outside now.", "starstruck", true);
+    else if (!S.farm.story.keeps.includes("notebook"))     // with the notebook, Pak Halawa's driving lesson (a story beat) says it instead
+      guide("The car! Gawalo's 34 km down the road: Nenek, the big market and the seed wholesaler. Drive there from the Farm book or the east signpost.", "starstruck", true);
+    else toast("The car: drive to Gawalo from the Farm book or the east signpost");
+  } else if (ev.type === "project") {
+    const P = META.projects.find(p => p.id === ev.id), [who, line] = ev.thanks;
+    sfx.fanfare(); toast(`${P.title}: ${ev.title}${ev.done ? " · finished!" : ""}`);
+    say2(who, line, "laugh");
   } else if (ev.type === "weekly") {
-    guide(`A message from Pak Halawa: "This week the farm made ${num(ev.earned)} coins. Everything's on time. The calf says hello."`, "happy");
+    guide(ev.n == null || !META.story.h1 ? `A message from Pak Halawa: "This week the farm made ${num(ev.earned)} coins. Everything's on time. The calf says hello."`
+      : `A message from Pak Halawa: "${META.story.h1.replace(/\{(\w+)\}/g, (_, k) => k === "kg" ? num(ev.kg) : ev[k] != null ? ev[k] : "")}" The farm made ${num(ev.earned)} coins this week.`, "happy");
   } else if (ev.type === "venture") {
     guide({jetty: "The pond's twice the size now, with a jetty to fish from. Stock it up, then try a cast!",
       hut: "The fishing hut's open! Anglers will pay to fish here every morning. Keep the pond stocked and the water clean.",
@@ -2600,8 +2744,10 @@ function onEvent(ev) {
       + (ev.partner ? " Pak Budi put up half." : ""), "proud_basket", true);
   } else if (ev.type === "guests") {
     guide([ev.anglers ? `${ev.anglers} anglers came to the empang (+${num(ev.hut)})` : "",
-      ev.visitors || ev.school ? `${ev.visitors} visitors came to the petting zoo${ev.school ? `, and Bu Guru Ernita's class came on their school trip` : ""} (+${num(ev.zoo)})` : ""]
-      .filter(Boolean).join(". ") + ".", "happy");
+      ev.visitors || ev.school ? `${ev.visitors} visitors came to the petting zoo${ev.school ? `, and Bu Guru Ernita's class came on their school trip` : ""} (+${num(ev.zoo)})` : "",
+      ev.turtle ? `${ev.turtle} turtle watchers came to the beach` : "", ev.rooms ? `${ev.rooms} rooms were taken at the guesthouse` : "",
+      ev.story ? `the farm's share of both: +${num(ev.story)}` : ""]
+      .filter(Boolean).join(". ").replace(/^./, c => c.toUpperCase()) + ".", "happy");
   } else if (ev.type === "auto_short") {
     guide(`${ev.who === "seeder" ? "The auto-seeder" : ev.who === "sprayer" ? "The sprayer" : ev.who === "doser" ? "The float valves" : ev.who === "feeder" ? "The auto-feeders" : ev.who}`
       + ` ran out of ${ev.name}. Stock up at the market.`, "confused", true);
@@ -2610,7 +2756,7 @@ function onEvent(ev) {
   } else if (ev.type === "auto_sold") {
     toast(`Sold the basket: +${num(ev.coins)} coins`);
   } else if (ev.type === "repaired" && ev.by === "yuni") {
-    guide(`Mbak Yuni fixed ${hn(ev.house)} before we even noticed.`, "happy", true);
+    guide(`Kak Yuni fixed ${hn(ev.house)} before we even noticed.`, "happy", true);
   } else if (ev.type === "repaired") {
     guide(ev.hired ? "The technician fixed it. Next time, have the tools ready!" :
       `Fixed it with our own tools!${ev.kind === "problem" ? ` +${META.problem_reward} coins.` : ""}${ev.kind === "roadblock" ? " Now we can build." : ""}`, ev.hired ? "happy" : "proud_basket", true);
@@ -2652,7 +2798,7 @@ function onEvent(ev) {
     }
     if (ev.festival) guide(`It's ${ev.festival_title}! ${ev.festival_desc}`, "laugh");
     guide(`Good morning, day ${ev.season_day} of the ${ev.season_title.split(" (")[0].split(":")[0].toLowerCase()}! Forecast: ${wxText}${ev.heat ? ", and a heatwave: watch the temperature" : ""}. ` +
-      `Market: ${cropName(ev.hot)} sells high today${ev.glut ? `, ${cropName(ev.glut).toLowerCase()} is cheap` : ""}.` +
+      (ev.hot ? `Market: ${cropName(ev.hot)} sells high today (the first ${META.hot_beds} beds)${ev.glut ? `, ${cropName(ev.glut).toLowerCase()} is cheap` : ""}.` : "") +
       (ev.drought ? " Drought: the well refills slowly, so watch the tank." : "") +
       (ev.flood ? " The storm flooded the pens: give them a clean." : "") +
       (ev.visitor ? ` ${npcName(ev.visitor)} is coming over to the yard today.` : "") +
@@ -2672,13 +2818,19 @@ function onEvent(ev) {
     sfx.coin(); toast(`${npcName(ev.who)}: ${ev.title}`);
     guide(`${npcName(ev.who)} gave us something: ${ev.title.toLowerCase()}! ${ev.desc}${what ? ` That's ${what}.` : ""}`, "starstruck");
   } else if (ev.type === "chapter_done") {
-    const ch = META.story.chapters[ev.chapter];
-    sfx.fanfare(); toast(`Notebook: “${ch.title}” · ${rewardText(ev.reward)}`);
-    if (!ev.ending) storyMoment("ch", ev.chapter);           // the last page's film has already played
+    const title = ev.title || META.story.chapters[ev.chapter].title, quiet = ev.ending || ev.played;   // the Ladunö was played live; the last page's film has played
+    if (window.Fanfare && !quiet) Fanfare.chapter(ev, () => storyMoment("ch", ev.chapter, ev.scene));   // the notebook's own animation, then the scene
+    else { sfx.fanfare(); toast(`Notebook: “${title}” · ${rewardText(ev.reward)}`); if (!quiet) storyMoment("ch", ev.chapter, ev.scene); }
   } else if (ev.type === "story_step") {
-    sfx.coin(); toast(`${npcName(ev.who)}: “${ev.title}” · ${rewardText(ev.reward)}`);
-    storyMoment(ev.who, ev.step);
-  } else if (ev.type === "story_open") toast(`${npcName(ev.who)} has a story to tell you: “${ev.title}”. Look for the gold !`);
+    if (ev.post) { sfx.coin(); toast(`By post from ${npcName(ev.who)}: “${ev.title}” · ${rewardText(ev.reward)}`); }   // his news came by letter
+    else if (window.Fanfare) Fanfare.step(ev, () => storyMoment(ev.who, ev.step, ev.scene));
+    else { sfx.coin(); toast(`${npcName(ev.who)}: “${ev.title}” · ${rewardText(ev.reward)}`); storyMoment(ev.who, ev.step, ev.scene); }
+  } else if (ev.type === "beat") storyBeat(ev);
+  else if (ev.type === "note") { sfx.click(); toast(`Grandpa's margin: “${ev.text}”`, "pencil"); }
+  else if (ev.type === "letter") { sfx.coin(); toast(`A letter from ${ev.from}: “${(META.story.letters[ev.id] || [""])[0]}” (Story book, Letters)`); }
+  else if (ev.type === "fund") { sfx.fanfare(); toast(`${ev.title} · ${num(ev.cost)} coins`); }
+  else if (ev.type === "page") { sfx.fanfare(); toast(`The second notebook: “${ev.title}”`); }
+  else if (ev.type === "story_open") { if (window.Fanfare) Fanfare.open(ev); else toast(`${npcName(ev.who)} has a story to tell you: “${ev.title}”. Look for the gold !`); }
   else if (ev.type === "friendship") toast(`${"♥".repeat(Math.min(ev.hearts, 10))} ${npcName(ev.who)}: ${ev.hearts} heart${ev.hearts > 1 ? "s" : ""}`);
   else if (ev.type === "favour_done") {
     sfx.coin(); toast(`${npcName(ev.who)} is delighted · +${num(ev.coins)} coins`);
@@ -2727,11 +2879,12 @@ function once1(key, line, m) { if (!tipsSeen.has(key)) { tipsSeen.add(key); guid
 
 // ---------------------------------------------------------------- panels (open by clicking the equipment)
 const kv = (l, k, cls = "") => `<div class="${cls}"><span>${l}</span><b data-k="${k}"></b></div>`;
-function toast(msg) {
+function toast(msg, cls) {
   const d = document.createElement("div"), T = $("toast"), G = $("guide"); d.textContent = msg; d.onclick = () => d.remove(); T.appendChild(d);
+  if (cls) d.className = cls;
   const gb = G.getBoundingClientRect();     // phones: when the speech card is up in the middle, the notice goes just under it
   T.style.top = !G.classList.contains("min") && getComputedStyle(G).position === "fixed" && gb.top < innerHeight / 2 ? `${Math.round(gb.bottom + 4)}px` : "";
-  setTimeout(() => d.remove(), 2600);
+  setTimeout(() => d.remove(), cls === "pencil" ? 5200 : 2600);   // Grandpa's margin notes are longer: time to read them
 }
 const BIG = {farm: ["book", "Farm book"], story: ["story", "Story"], market: ["bag", "Market"], trees: ["tree", "Trees"], shroom: ["oyster_i", "Mushrooms"], map: ["map", "Map"],
              neighbours: ["heart", "Neighbours"], bus: ["bus", "Village bus"], calendar: ["calendar", "Calendar"], order: ["basket", "Orders"], more: ["gear", "More"]};   // menus that fill the window
@@ -2805,7 +2958,7 @@ function vehiclesHtml() {              // the Farm book's vehicles (update 5)
     const own = f.vehicles.includes(id), why = own ? "" : f.vehicle_locks[id] || (f.coins < v.cost ? `Needs ${num(v.cost - f.coins)} more coins` : "");
     return card({pic: pic(icoSrc(id)), title: v.title, desc: esc(v.desc), price: own ? null : v.cost,
       tag: own ? "✔ Yours" : `LV${v.level}`, tagc: own ? "" : v.level > f.level ? "lock" : "lv", cls: own ? "owned" : why ? "locked" : "ready", why,
-      acts: own ? (id === "car" ? `<button class="btn sm go" data-act="open" data-v="city">Drive to Gunungsitoli</button>` : "")
+      acts: own ? (id === "car" ? `<button class="btn sm go" data-act="open" data-v="city">Drive to Gawalo</button>` : "")
         : `<button class="btn sm go" data-act="vehicle" data-v="${id}" ${why ? "disabled" : ""}>Buy</button>`});
   }).join("");
   return `<h3>${ico("car")} VEHICLES</h3><div class="cards">${cards}</div>`;
@@ -2892,13 +3045,13 @@ const NB_TALK = {
                 "Interlocks are there to say no. Listen to them before you blame them.", "A clean cabinet is a happy cabinet. Dust and damp are the real enemies."],
          ask: "Quick favour? A client of mine wants {what} by day {day}. I'll pass on what they pay.", thanks: "Perfect, they'll be thrilled. You're a lifesaver!",
          act: "You hold the ladder while Yuni rewires the street lamp. \"Phase, neutral, earth. Done. Thanks, partner!\""},
-  faogoli: {greet: ["Ya'ahowu! Welcome to Lotu, young farmer. I am Faogöli, the salawa here. Sit, the stones are warm.", "Ya'ahowu! You walk the road more often now. Good. A village is its people.",
+  faogoli: {greet: ["Ya'ahowu! Welcome to Molaö, young farmer. I am Faogöli, the Sotali here. Sit, drink the water first.", "Ya'ahowu! You walk the road more often now. Good. A village is its people.",
                     "Ya'ahowu, child of the village. You are one of us now."],
-            chat: ["Our grandfathers jumped the stone tower to show they were ready for life. Your tower is that greenhouse.", "The omo sebua stands on posts and braces, so the earth can shake and the house dances. Build like that.",
+            chat: ["Every one of us carried a stone up the Löwatö and said a promise out loud. Your stone is that greenhouse.", "The old houses stand on posts and braces, so when the earth shakes the house dances. Build like that.",
                    "The stones in the square remember every feast. Each was raised by someone who gave more than he took.", "Listen to the sea in the morning. If it is loud, the rain is two days away."],
             ask: "The feast needs {what} by day {day}. Can the new farmer help the village?", thanks: "The village will remember this. Ya'ahowu!",
-            act: "Ama Faogöli tells the story of the first stone raised in Lotu, and of the man who carried it up from the river. It takes all afternoon. It is worth it."},
-  yasokhi: {greet: ["Ya'ahowu! Come, come, sit on the porch. Ina is making ginger tea. The grandchildren are here from Gunungsitoli!", "Ah, our farmer friend! Rozi won't stop asking about your tractor. We told him you don't have one.",
+            act: "Ama Faogöli tells the story of Sowaya and the first stone of the Löwatö, and why nobody stands on the top one. It takes all afternoon. It is worth it."},
+  yasokhi: {greet: ["Ya'ahowu! Come, come, sit on the porch. Ina is making ginger tea. The grandchildren are here from Gawalo!", "Ah, our farmer friend! Rozi won't stop asking about your tractor. We told him you don't have one.",
                     "Our favourite visitor! Ina saved you the biggest piece of cake."],
             chat: ["Rozi wants to be a pilot. Lina wants to be a farmer like you. We said both are fine, as long as they visit.", "In my day we read the river: brown water, rain up the hill. Still true.",
                    "Ina says compost is love you can dig. Forty years married, she's never been wrong.", "The kite string is mine from 1978. The kite is new. Well, newer."],
@@ -2906,50 +3059,50 @@ const NB_TALK = {
             act: "Rozi holds the string, Lina runs, and the kite climbs on the sea breeze until it's a red dot over the river. Ina claps from the porch."},
   dodo: {greet: ["Ya'ahowu! Ama Dodo, from the harbour. My boy here is Dodo. Yes, named after me. I'm Dodo's father, so I'm Ama Dodo.", "Ah, the farmer! The fish are biting today. Well, they were. Then Dodo sang.",
                  "My friend! Sit on the jetty, the evening is the best part."],
-         chat: ["Lahewa bay is calm, but past the point it's the open ocean. Respect it.", "Little Dodo can tie six knots already. Captain one day, he says. I believe him.",
+         chat: ["Talewu bay is calm, but past the point it's the open ocean. Respect it.", "Little Dodo can tie six knots already. Captain one day, he says. I believe him.",
                 "Fish keep best with ice and shade. Like farmers.", "When the swell comes from the south-west, stay home and mend the nets."],
          ask: "A boat from the city wants {what} by day {day}. Can you help a fisherman out?", thanks: "Thank you! There's always a fish for you at my stall.",
          act: "You sit on the jetty with Ama Dodo and little Dodo. Two catfish later, Dodo declares himself captain of the jetty."},
   zebua: {greet: ["Ya'ahowu! Pak Zebua. Cows, pigs, hens, and Ita, who runs all of them really.", "Back again! Ita says your hens look healthier than ours. She's competitive.",
                   "Our friend from up the road! The pigs know your footsteps now."],
-          chat: ["A pig is wealth on Nias. A feast without pork is just a meeting.", "Cows like a routine: same time, same place, same song. Ita sings to them.",
+          chat: ["A pig is a savings account with ears. The bank in Gawalo has no ears.", "Cows like a routine: same time, same place, same song. Ita sings to them.",
                  "Clean water every day. Sick animals cost more than clean buckets.", "Hay in the dry season, fresh grass in the wet. Don't let them get fat and lazy. Like me."],
           ask: "We're short for the market: could you bring {what} by day {day}?", thanks: "Ita says you're officially part of the ranch now.",
           act: "Ita shows you how to milk without getting kicked. You only get kicked once. Two litres of fresh milk go in your basket."},
   hendra: {greet: ["Welcome, welcome! Koh Hendra, from the city. Anything you want, I can get. For a price, of course.", "My best customer! I have new paint in, very modern, very city.",
                    "Ah, my friend and partner! For you, the friends' price. Almost."],
            chat: ["In the city they pay double for anything that says 'organic'. You should put a label on everything.", "Buy when everyone is selling, sell when everyone is buying. That's the whole secret.",
-                  "The bus brings customers, the boat brings stock. Lotu is the middle of the world, if you think about it.", "I tell Ina Mawar my prices are fair. She laughs. We're good friends."],
+                  "The bus brings customers, the boat brings stock. Molaö is the middle of the world, if you think about it.", "I tell Ina Mawar my prices are fair. She laughs. We're good friends."],
            ask: "A buyer in the city wants {what} by day {day}. I take a small cut, you take the rest. Deal?", thanks: "Pleasure doing business! Come back soon."},
-  mawar: {greet: ["Ya'ahowu! Ina Mawar, best stall at Pasar Lotu. Don't tell the others.", "There's my farmer! Your chilies sold out before ten yesterday.",
+  mawar: {greet: ["Ya'ahowu! Ina Mawar, best stall at Pasar Molaö. Don't tell the others.", "There's my farmer! Your chilies sold out before ten yesterday.",
                   "Sit down, have a coffee. I've got news, and some of it's even true."],
           chat: ["Koh Hendra buys at my price and sells at his. I let him think I don't notice.", "Market day is gossip day. I heard Pak Jeremi drove his tractor into the river. Again.",
                  "Fresh in the morning, cheaper by afternoon. Come early or come late, never at noon.", "Rice up, chili down, fish steady. That's this week. Ask me again tomorrow."],
           ask: "My regulars want {what} by day {day}. Can you bring it to my stall?", thanks: "You're a treasure! Your spot at the market is always free."},
-  jeremy: {greet: ["Ya'ahowu! Jeremi Gulö. Thirty years on the radio in Medan, now I farm. How hard can it be? Very, it turns out.", "Ah, the farmer with the computer! I've ordered a bigger tractor. Don't tell anyone.",
-                   "My friend! Come and look at the Lambo. It's MAGNIFICENT. It doesn't fit anywhere."],
-           chat: ["I watched every episode of Clarkson's Farm in one week. Then I bought a farm. My wife says the order was wrong.", "On the show he had a Lamborghini tractor. Mine's a copy of a copy. I call her the Lambo anyway.",
-                  "My farm shop is the best farm shop in the world. I announced it on the radio, so it's official.", "The man at the bank says farming loses money. The man at the bank has never driven the Lambo."],
+  jeremy: {greet: ["Ya'ahowu! Jeremi Gulö. Thirty years on the radio in Medan, now I farm. It's going brilliantly, according to me.", "Ah, the farmer with the computer! I've ordered a bigger tractor. Don't tell anyone.",
+                   "My friend! Come and look at Si Gajah. She's MAGNIFICENT. She doesn't fit anywhere."],
+           chat: ["I bought a farm, then I found out what a farm is. My wife says the order was wrong.", "Si Gajah came secondhand from a palm plantation. Fourth owner. The first one who ever loved her.",
+                  "My farm shop is the best farm shop in the world. I announced it on the radio, so it's official.", "The man at the bank says farming loses money. The man at the bank has never driven Si Gajah."],
            ask: "The farm shop needs {what} by day {day}, and I've run out. Again. Help?", thanks: "Brilliant! You're the best neighbour in the world. I'll announce it."},
   ndruru: {greet: ["Ya'ahowu! Pak Ndruru, the post. If it has a stamp, I've carried it.", "A letter for you? Not today. Tomorrow, maybe. Your grandmother writes a lot.",
                    "My friend! I saved you the best gossip. And a stamp."],
-           chat: ["Thirty-one years on the post bike. She coughs, I cough, we get there.", "Your grandmother's handwriting is the neatest on Nias. I can read it from the bike.",
+           chat: ["Thirty-one years on the post bike. She coughs, I cough, we get there.", "Your grandmother's handwriting is the neatest on Hulayo. I can read it from the bike.",
                   "Never deliver to the Zebuas at milking time. Ita throws things.", "I know who writes to whom. I never tell. Well. Rarely."],
-           ask: "My sister in Lahewa wants {what} by day {day}. She'll pay, and stop phoning me.", thanks: "You're faster than the post! Don't tell anyone I said that."},
-  lase: {greet: ["Ya'ahowu! Pendeta Lase, from Gereja Lotu. You're the Mendrofa grandchild? Welcome to Lotu.", "Good morning! The choir is short of tenors, if you can sing.",
+           ask: "My sister in Talewu wants {what} by day {day}. She'll pay, and stop phoning me.", thanks: "You're faster than the post! Don't tell anyone I said that."},
+  lase: {greet: ["Ya'ahowu! Pendeta Lase, from Gereja Molaö. You're the Mendrofa grandchild? Welcome to Molaö.", "Good morning! The choir is short of tenors, if you can sing.",
                  "My friend! Come and sit in the shade of the church a while."],
-         chat: ["The parish book goes back to 1912. Half of Lotu is in it, and the other half is in Pak Imam's.", "On Sunday the singing carries to the harbour, and the call to prayer carries back.",
+         chat: ["The parish book goes back to 1912. Half of Molaö is in it, and the other half is in Pak Imam's.", "On Sunday the singing carries to the harbour, and the call to prayer carries back.",
                 "Your grandfather and I disagreed about God and agreed about pumps. We were good friends.", "Rest is part of work. Even your greenhouse rests at night."],
          ask: "The church kitchen needs {what} by day {day} for the Sunday meal. Can you help?", thanks: "Bless you! The whole congregation will eat well."},
-  zalukhu: {greet: ["Assalamualaikum! Pak Zalukhu, imam at Masjid Lahewa. You're welcome here. Sit, rest out of the sun.", "Good to see you, farmer. The boats are in early today.",
+  zalukhu: {greet: ["Assalamualaikum! Pak Zalukhu, imam at Masjid Talewu. You're welcome here. Sit, rest out of the sun.", "Good to see you, farmer. The boats are in early today.",
                     "My friend! Come, the tea is still hot."],
-            chat: ["On Friday the whole harbour comes. The singing from the church in Lotu, the call from here: that's the north coast.", "Ama Dodo prays here before he takes the boat out. Then he blames the weather anyway.",
+            chat: ["On Friday the whole harbour comes. The singing from the church in Molaö, the call from here: that's the north coast.", "Ama Dodo prays here before he takes the boat out. Then he blames the weather anyway.",
                    "Your grandparents' nikah is in my book. Your grandfather was late: he was mending our pump.",
                    "Patience is a farmer's prayer. You plant, you wait, you thank.", "The harbour has quarrels, like any family. We settle them over food."],
             ask: "The harbour families need {what} by day {day}. Could you share some?", thanks: "Alhamdulillah. The whole harbour thanks you."},
-  ernita: {greet: ["Hello! Bu Ernita, I teach at SD Lotu. The children talk about your greenhouse every day.", "Good morning! Rozi asked if your PLC can do his homework.",
+  ernita: {greet: ["Hello! Bu Ernita, I teach at SD Molaö. The children talk about your greenhouse every day.", "Good morning! Rozi asked if your PLC can do his homework.",
                    "My friend! Come and see the school garden, it's growing."],
-           chat: ["Plants need water, light and food. So do children, and teachers.", "I grew up in Teluk Dalam, in the south. I came here for one year, eleven years ago.",
+           chat: ["Plants need water, light and food. So do children, and teachers.", "I grew up in Tanjung Faya, in the south. We leap, we don't carry. I came here for one year, eleven years ago.",
                   "Lina wants to be a pilot, Rozi a tractor. We're working on Rozi.", "A school garden teaches patience. Mostly to me."],
            ask: "The school lunch needs {what} by day {day}. Could the farm help?", thanks: "Thank you! Twenty children say thank you. Loudly."},
   rina: {greet: ["Hello! I'm dr. Rina, at the Puskesmas. Wear a hat in this sun, please.", "Good morning! Drinking water? Good. Drink more.",
@@ -2962,10 +3115,10 @@ const NB_TALK = {
          chat: ["Sea view, flat land, a road. In Jakarta that's a fortune.", "My company builds resorts. Pools, villas, a golf course. You'd hardly see the farm.",
                 "My father farmed in Java. I swore I'd never get mud on my shoes. Look at my shoes now.", "Everyone has a price. I'm still finding yours."],
          ask: "My office wants {what} by day {day}, for a meeting. Local is fashionable. Help?", thanks: "Excellent. You'd make a fine businessman. Think about it."},
-  halawa: {greet: ["Ya'ahowu! Pak Halawa, bus driver. Lotu, Lahewa, Tuhemberua and your farm road. Hop on!", "Morning! Bus is on time today. Don't get used to it.",
+  halawa: {greet: ["Ya'ahowu! Pak Halawa, bus driver. Molaö, Talewu, Fanuwö and your farm road. Hop on!", "Morning! Bus is on time today. Don't get used to it.",
                    "My friend! Front seat's yours. Best view on the island."],
            chat: ["Thirty years on this road. I know every pothole by name.", "The bus waits for no one. Except Ina Yasokhi. Everyone waits for Ina Yasokhi.",
-                  "Best stretch? Lahewa harbour at sunset. Worst? Behind Pak Jeremi's tractor.", "If you hear a horn three times, it's me saying hello."],
+                  "Best stretch? Talewu harbour at sunset. Worst? Behind Pak Jeremi's tractor.", "If you hear a horn three times, it's me saying hello."],
            ask: "My wife wants {what} by day {day}. Could you help me keep the peace?", thanks: "You've saved my marriage. Ride free any time. Well, almost."},
 };
 Object.assign(NB_TALK.hendra, {act: "You sort the new stock with Koh Hendra: city crates to the left, local to the right. He counts the till twice and pays you anyway."});
@@ -2973,8 +3126,8 @@ Object.assign(NB_TALK.mawar, {act: "You serve the lunchtime rush at Ina Mawar's 
 Object.assign(NB_TALK.halawa, {act: "You ride up front and call every stop. Pak Halawa honks twice at the bridge, for luck."});
 NB_TALK.sari.act = "You wade into the paddy behind Bu Sari, pushing seedlings into the mud in neat rows. Your back aches. Your rows are crooked. She says they're perfect.";
 NB_TALK.darto.act = "Pak Darto lifts a frame of honeycomb in the sun. You taste it straight from the comb. He sends you home with a jar for your tea.";
-NB_TALK.jeremy.act = "You hold the choke while Pak Jeremi turns the key. The Lambo coughs, roars, and drives straight through his own hedge. He calls it a triumph.";
-Object.assign(NB_TALK.ndruru, {act: "You sort the post with Pak Ndruru: Lotu, Lahewa, Tuhemberua, and a parcel for the Mendrofa farm. He winks."});
+NB_TALK.jeremy.act = "You hold the choke while Pak Jeremi turns the key. Si Gajah coughs, roars, and drives straight through his own hedge. He calls it a triumph.";
+Object.assign(NB_TALK.ndruru, {act: "You sort the post with Pak Ndruru: Molaö, Talewu, Fanuwö, and a parcel for the Mendrofa farm. He winks."});
 Object.assign(NB_TALK.lase, {act: "You sing with the choir. Badly, but loudly. Pendeta Lase says that's the right way round."});
 Object.assign(NB_TALK.zalukhu, {act: "You mend nets on the harbour wall with Pak Zalukhu. He sends you home with a fish the fishermen didn't want."});
 Object.assign(NB_TALK.ernita, {act: "You help Bu Ernita with the class: twenty children, one watering can, and a lot of opinions."});
@@ -3051,20 +3204,20 @@ function watchIsland(box) {             // one coast map open at a time: watch o
 }
 function island() {                     // the north coast: the village and, east along the farm road, your farm
   const V = Village, TW = FARM_MAP.right + V.pad, at = ([x, y]) => `left:${(x + V.pad) / TW * 100}%;top:${(y + V.pad) / (V.H + 2 * V.pad) * 100}%`;
-  const seen = new Set(), faces = V.people().filter(p => !seen.has(p.id) && seen.add(p.id) && V.HOME[p.id]);
+  const gone = S.farm.story.away || [], seen = new Set(), faces = V.people().filter(p => !seen.has(p.id) && seen.add(p.id) && V.HOME[p.id] && !gone.includes(p.id));
   const P = Farmer.pos(), inRoom = scene.startsWith("in:"), room = scene.slice(3), door = inRoom && room !== "home" && V.B[room];
   const me = scene === "village" ? [P.x, P.y] : scene === "farm" ? farmOnMap(P.x, P.y) : door ? [door[0] + door[2] / 2, door[1] + door[3]] : farmOnMap(...plotXY("home").map((v, i) => v + (i ? 60 : 160)));
   const plots = Object.keys(META.plots).filter(pid => S.farm.land.includes(pid)).map(pid => { const [px, py] = plotXY(pid); return [farmOnMap(px + PW / 2, py + 14), META.plots[pid].title]; });
   const PRI = {town: 0, farm: 0, place: 1, home: 1, wild: 2, sea: 3}, spot = {};
   const fan = p => { const k = p.day.join(","), i = spot[k] = (spot[k] ?? -1) + 1; return `${at(p.day)};margin-left:${(i % 2 ? 1 : -1) * Math.ceil(i / 2) * 14}px`; };
   return `<h3>${ico("map")} THE NORTH COAST</h3>
-    <div class="small">Your farm sits east of Lotu: the main road runs out of the village, past your front path, and on east to Gunungsitoli. The bus runs between Lotu, Lahewa harbour, Tuhemberua and the farm road.</div>
+    <div class="small">Your farm sits east of Molaö: the main road runs out of the village, past your front path, and on east to Gawalo. The bus runs between Molaö, Talewu harbour, Fanuwö and the farm road.</div>
     <div class="island"><img src="${coastURL()}" alt="Map of the north coast: the village, and your farm to the east">
       ${faces.map(p => `<img class="face" src="${Farmer.portrait(p.o)}" style="${fan(p)}" title="${esc(npcName(p.id))}" alt="${esc(npcName(p.id))}">`).join("")}
       ${V.PLACES.map(([x, y, l, kind]) => `<span class="pin ${kind}" data-pri="${PRI[kind]}" style="${at([x, y])}">${esc(l)}</span>`).join("")}
       ${plots.map(([p, l]) => `<span class="pin home small" data-pri="1" style="${at(p)}">${esc(l)}</span>`).join("")}
       <span class="pin farm" data-pri="0" style="${at(farmOnMap(WORLD_W / 2, -40))}">Your farm</span>
-      <span class="pin wild" data-pri="2" style="${at([FARM_MAP.right - 130, 800])}">Gunungsitoli ›</span>
+      <span class="pin wild" data-pri="2" style="${at([FARM_MAP.right - 130, 800])}">Gawalo ›</span>
       <span class="you" style="${at(me)}"></span></div>
     <div class="row">${scene === "village" ? `<button class="btn sm go" data-act="travel" data-v="farm">${ico("house")} Walk home to the farm</button>`
       : `<button class="btn sm go" data-act="travel" data-v="village">${ico("map")} Walk to the village</button>`}</div>`;
@@ -3220,7 +3373,7 @@ const POPS = {
       }).join("");
     } else if (tab === "sell") {
       const have = Object.entries(f.produce).filter(([, n]) => n > 0);
-      lead = "What your animals made. Prices change with the market: everything sells for double at the village fair.";
+      lead = "What your animals made. Prices change with the market: everything sells for double at Pekan Talewu, the harbour fair.";
       body = have.length ? have.map(([k, n]) => card({pic: ico(k + "_i"), title: PRODUCT[k][0], desc: `${n} ${PRODUCT[k][1]} in the basket · ${num(n * f.produce_price[k])} for all`,
           price: f.produce_price[k], tag: `×${n}`, tagc: "n",
           acts: `<button class="btn sm" data-act="sell" data-v="${k}" data-n="1">Sell 1</button><button class="btn sm go" data-act="sell" data-v="${k}" data-n="all">Sell all</button>`})).join("")
@@ -3243,12 +3396,16 @@ const POPS = {
       body = META.parts.filter(x => RANCH_PARTS.includes(x.id)).map(partCard).join("");
     } else {
       lead = "Make the farm yours. Bought looks stay bought; swap them any time.";
-      body = ["outfit", "paint", "path", "decor"].map(slot => `<h3 class="wide">${{outfit: "FARMER OUTFIT", paint: "GREENHOUSE PAINT", path: "PATH", decor: "DECORATIONS"}[slot]}</h3>` +
-        META.cosmetics.filter(c => c.slot === slot).map(c => {
+      const D = META.decor || {}, built = p => p === "gh" || !!f.ranch[p], PL = Object.fromEntries(META.decor_places || []);   // decorations are grouped by the place they dress
+      body = [["outfit", "FARMER OUTFIT"], ["paint", "GREENHOUSE PAINT"], ["path", "PATH"], ["decor", "FARMYARD DECOR", null],
+              ...(META.decor_places || []).map(([p, name]) => ["decor", name.toUpperCase(), p])].map(([slot, head, place]) => `<h3 class="wide">${head}</h3>` +
+        META.cosmetics.filter(c => c.slot === slot && (slot !== "decor" || (D[c.id] ? D[c.id].place : null) === place)).map(c => {
           const own = f.owned.includes(c.id), on = slot === "decor" ? f.style.decor.includes(c.id) : f.style[slot] === c.id.split(":")[1];
           const label = !own ? (c.gift ? "A gift" : "Buy") : slot === "decor" ? (on ? "Remove" : "Place") : on ? "Wearing" : "Use";
           const id = c.id.split(":")[1], pc = slot === "outfit" ? charPic(id) : ico(slot === "decor" ? id : c.id);
-          return card({pic: pc, title: c.title, desc: !own && c.gift ? `From ${esc(c.gift)}.` : "", price: own || c.gift ? null : c.cost, tag: on ? "✔ On the farm" : own ? "Owned" : "", tagc: on ? "" : "n", cls: on ? "owned" : "",
+          const dd = D[c.id], desc = !own && c.gift ? `From ${esc(c.gift)}.` : !dd ? "" :
+            esc(dd.desc) + (built(dd.place) ? "" : ` <i>Shows once the ${esc(PL[dd.place].toLowerCase())} is built.</i>`);
+          return card({pic: pc, title: c.title, desc, price: own || c.gift ? null : c.cost, tag: on ? "✔ On the farm" : own ? "Owned" : "", tagc: on ? "" : "n", cls: (on ? "owned" : "") + (dd ? " fulldesc" : ""),
             acts: `<button class="btn sm ${own && !on ? "go" : ""}" data-act="cosmetic" data-v="${c.id}" ${(!own && (c.gift || f.coins < c.cost)) || (on && slot !== "decor") ? "disabled" : ""}>${label}</button>`});
         }).join("")).join("");
     }
@@ -3291,7 +3448,7 @@ const POPS = {
   neighbours(h, z) {
     const f = S.farm, here = WHO_NEAR(), fv = f.favour, focus = z || here;
     const isNear = id => scene.startsWith("in:") ? Interior.near(id) : scene === "village" ? Village.near(id) : Farmer.visitor() === id;
-    const whereIs = id => Farmer.visitor() === id ? "is over at your farm today" : !Village.HOME[id] ? "" : scene === "village" && Village.near(id) ? "is right here" : `is at ${Village.WHERE[id]}`;
+    const whereIs = id => (f.story.away || []).includes(id) ? "is away in Klaten" : Farmer.visitor() === id ? "is over at your farm today" : !Village.HOME[id] ? "" : scene === "village" && Village.near(id) ? "is right here" : `is at ${Village.WHERE[id]}`;
     const hearts = id => `<span class="hearts">${Array.from({length: 10}, (_, k) => ico(k < f.hearts[id] ? "heart" : "heart0")).join("")}</span>`;
     const ask = n => !fv || fv.who !== n.id ? "" : `<div class="favour"><b>${ico("basket")} Request · by day ${fv.due + 1}</b>
       ${fv.crop ? `Harvest ${num(fv.n)} kg of ${esc(cropName(fv.crop).toLowerCase())} (harvests count on their own): ${num(fv.got)} / ${num(fv.n)} kg`
@@ -3303,27 +3460,28 @@ const POPS = {
       const steps = META.story.chains[n.id], c = f.story.chains[n.id];
       if (!steps) return "";
       if (c.done >= steps.length) return `<div class="favour tale"><b>${ico("story")} Their story is told</b><span class="small">${steps.map(x => "✔ " + esc(x.title)).join(" · ")}</span></div>`;
-      const st = steps[c.done];
+      const st = stepOf(n.id, c.done), feast = st.when === "festival" && !f.today.festival;
+      if (st.post) return `<div class="favour tale"><b>${ico("letter")} ${esc(st.title)}</b><span class="small">His news will come by post.</span></div>`;
       if (!c.open) return `<div class="favour tale"><b>${ico("story")} Their story</b><span class="small">The next part at ${st.hearts} hearts (now ${f.hearts[n.id]}).</span></div>`;
       return `<div class="favour tale"><b>${ico("story")} ${esc(st.title)}</b><span class="small">“${esc(st.ask)}”</span>${needsList2(c.needs)}
         <span class="small">Reward: ${esc(rewardText(st.reward)) || "their story"}</span>
-        <span class="small">${ready(c.needs) ? `Ready! Walk up and talk to ${esc(n.name)} to go on.` : `Walk up and talk to ${esc(n.name)} when it's done.`}</span></div>`;
+        <span class="small">${feast ? `This part is told on a feast day.` : ready(c.needs) ? `Ready! Walk up and talk to ${esc(n.name)} to go on.` : `Walk up and talk to ${esc(n.name)} when it's done.`}</span></div>`;
     };
     let lead = "";
     const n = META.neighbours.find(x => x.id === focus);
     if (n) {
       const T = NB_TALK[n.id], hv = f.hearts[n.id], tier = hv >= 6 ? 2 : hv >= 2 ? 1 : 0, isHere = isNear(n.id), gave = f.today.gifted.includes(n.id);
       const did = f.today.did.includes(n.id), a = n.activity, rw = a && a.reward;
-      const line = !isHere ? `${n.name} ${whereIs(n.id)}. Go and find them for a chat.` : fv && fv.who === n.id && fv.got < fv.n
+      const line = !isHere ? `${n.name} ${whereIs(n.id)}.${(f.story.away || []).includes(n.id) ? "" : " Go and find them for a chat."}` : fv && fv.who === n.id && fv.got < fv.n
         ? T.ask.replace("{what}", fv.crop ? `${num(fv.n)} kg of ${cropName(fv.crop).toLowerCase()}` : `${fv.n} ${PRODUCT[fv.product][1]} of ${PRODUCT[fv.product][0].toLowerCase()}`).replace("{day}", fv.due + 1)
-        : `${T.greet[tier]} ${T.chat[(f.calendar.doy + f.hearts[n.id]) % T.chat.length]}`;
+        : lastSaid[n.id] || `${T.greet[tier]} ${T.chat[(f.calendar.doy + f.hearts[n.id]) % T.chat.length]}`;
       const have = Object.entries(f.produce).filter(([, k]) => k > 0);
       const tp = isHere && topicNow && topicNow.id === n.id && topicNow.day === f.calendar.doy ? topicNow : null;
       const face = tp ? tp.mood : fv && fv.who === n.id && fv.got < fv.n ? "thinking" : !isHere ? "happy" : hv >= 6 ? "laugh" : "happy";   // they look how they feel about you
       lead = `<div class="talk"><div class="talkside"><img class="portrait" src="${Portrait.has(n.id) ? Portrait.url(n.id, face) : Farmer.portrait(n.id)}" alt="">${family(n.id)}</div>
         <div class="talkbody"><div class="who">${esc(n.name.toUpperCase())} ${hearts(n.id)}</div>
           <div class="speech">${isHere ? "“" + esc(tp ? tp.text : line) + "”" : esc(line)}</div>
-          ${isHere && TOPICS[n.id] ? `<div class="row topics"><span class="small">Ask about:</span>${Object.entries(TOPIC_NAME).map(([k, [label]]) =>
+          ${isHere && topicsOf(n.id) ? `<div class="row topics"><span class="small">Ask about:</span>${Object.entries(topicsOf(n.id)).map(([k, [label]]) =>
             `<button class="btn sm" data-act="topic" data-v="${n.id}" data-a="${k}">${label}</button>`).join("")}</div>` : ""}
           ${isHere ? `<div class="small">Give a present from the basket (one a day; they love ${n.likes.map(k => PRODUCT[k][0].toLowerCase()).join(" and ")}):</div>
           <div class="row">${have.length ? have.map(([k, c]) => `<button class="btn sm ${n.likes.includes(k) ? "go" : ""}" data-act="nb" data-a="gift" data-v="${n.id}" data-p="${k}" ${gave ? "disabled" : ""}>
@@ -3344,44 +3502,100 @@ const POPS = {
               META.neighbours.filter(x => !x.builds));
     return {title: "NEIGHBOURS", html, vals: {}, key: JSON.stringify([focus, here, scene, topicNow, f.friends, f.world, fv, f.today, f.produce, f.story])};
   },
-  story() {                             // Grandpa's notebook, the villagers' stories, keepsakes and Grandma's letters
-    const f = S.farm, sy = f.story, M = META.story, chs = M.chapters, n0 = sy.chapter;
-    const tabs = [["notebook", "story", "Notebook"], ["people", "heart", "People"], ["keeps", "check", "Keepsakes"], ["letters", "letter", "Letters"]];
+  story() {                             // Grandpa's notebook, the villagers' stories, the margins, keepsakes and the letters
+    const f = S.farm, sy = f.story, M = META.story, chs = M.chapters, n0 = sy.chapter, flags = f.talk.flags, hour = Math.floor(S.clock_min / 60);
+    const tabs = [["notebook", "story", "Notebook"], ["people", "heart", "People"], ["village", "house", "Village"], ["margins", "story", "Margins"],
+                  ["keeps", "check", "Keepsakes"], ["letters", "letter", "Letters"]];
+    const fids = Object.keys(M.funds || {});
     let html = `<div class="tabs">${tabs.map(([k, i, l]) => `<button class="btn ${k === stab ? "on" : ""}" data-act="stab" data-v="${k}">${ico(i)}<span>${l}</span></button>`).join("")}</div>`;
     if (stab === "notebook") {
-      const cur = chs[n0];
+      const cur = chs[n0], ok = ready(sy.needs), held = sy.keeps.includes("notebook");
+      const status = sy.manual ? "Molaö decides at the Ladunö, one evening soon." : sy.turn === "storm" && ok ? "The wet season is coming."
+        : sy.handover ? (ok && sy.waiting ? "Nearly: the coast has a few more things to tell you first." : ok ? "Ready: hand it over when you like." : "When it's done, you hand it over yourself.")
+        : ok ? "Done! The page turns by itself in a moment." : "The page turns by itself when this is done.";
+      const btns = [];
+      if (sy.choice) btns.push(`<button class="btn go" data-act="decide">${ico("story")} ${esc(M.choice_label[sy.choice] || "Decide")}</button>`);
+      if (cur && sy.handover && ok && !sy.waiting) btns.push(`<button class="btn go" data-act="handover">${ico("basket")} ${esc(sy.handover)}</button>`);
+      if (cur && cur.manual && held && !flags.includes("nenek_town")) {
+        const bus = hour >= 5 && hour < 12;
+        btns.push(`<button class="btn" data-act="town" ${bus ? "" : "disabled"}>${ico("bus")} Ride to Gawalo with Pak Halawa</button>`
+          + (bus ? "" : `<span class="small">The bus leaves in the morning (05:00 to 11:00).</span>`));
+      }
+      if (held && !sy.beats.includes("ch1_grave")) btns.push(`<button class="btn sm" data-act="grave">Sit by Grandpa's grave, under the jambu</button>`);
       html += cur ? `<div class="page"><div class="small">PAGE ${n0 + 1} OF ${chs.length} · ${esc(cur.title.toUpperCase())}</div>
-          <blockquote>“${esc(cur.page)}”</blockquote><div class="lead">${esc(cur.goal)}</div>${needsList2(sy.needs)}
+          <blockquote>“${esc(cur.page)}”</blockquote><div class="lead">${esc(sy.goal || cur.goal)}</div>${needsList2(sy.needs)}
           ${cur.reward.length ? `<div class="small">Reward: ${esc(rewardText(cur.reward))}</div>` : ""}
-          ${cur.choose ? (ready(sy.needs) ? `<div class="row"><button class="btn go" data-act="leave">${ico("car")} Drive to Binaka airport</button></div>
+          ${cur.choose ? (ok ? `<div class="row"><button class="btn go" data-act="leave">${ico("car")} Drive to Toyawa airport</button></div>
             <div class="small">Whenever you're ready. The farm runs on after you go, and you can keep playing.</div>` : `<div class="small">When it's done, you choose when to go.</div>`)
-          : `<div class="small">${ready(sy.needs) ? "Done! The page turns by itself in a moment." : "The page turns by itself when this is done."}</div>`}</div>`
-        : `<div class="page"><blockquote>The notebook is finished.</blockquote></div>`;
+          : `<div class="small">${status}</div>`}
+          ${btns.length ? `<div class="row storyBtns">${btns.join("")}</div>` : ""}</div>`
+        : `<div class="page"><blockquote>The notebook is finished.</blockquote>${btns.length ? `<div class="row storyBtns">${btns.join("")}</div>` : ""}</div>`;
+      const open = fids.filter(k => sy.fund_open[k] || sy.funds.includes(k));
+      if (open.length) html += `<h3>${ico("coin")} STORY FUNDS</h3><div class="cards nbcards">${open.map(k => {
+        const paid = sy.funds.includes(k), cost = sy.fund_cost[k] || 0, lock = sy.fund_locks[k];
+        const why = paid ? "" : lock && lock !== "paid" ? lock : f.coins < cost ? `Needs ${num(cost - f.coins)} more coins` : "";
+        return card({pic: pic(icoSrc("coin")), title: M.funds[k].title, desc: `<span class="small">At ${esc(M.funds[k].where)}</span>`, price: paid ? null : cost,
+          tag: paid ? "✔ Paid" : "", cls: paid ? "owned" : "", why: esc(why),
+          acts: paid ? "" : `<button class="btn sm go" data-act="sfund" data-v="${k}" ${why ? "disabled" : ""}>Pay it</button>`});
+      }).join("")}</div>`;
+      if (f.ended && (M.pages || []).length) html += `<h3>${ico("story")} THE SECOND NOTEBOOK</h3><div class="chapters">${M.pages.map(pg => {
+        const done = sy.pages.includes(pg.id), nd = (sy.page_needs || {})[pg.id] || [];
+        return `<div class="chap ${done ? "done" : "cur"}"><b>${done ? "✔" : "○"} ${esc(pg.title)}</b><span class="small">“${esc(pg.page)}”</span>
+          ${done ? "" : `${needsList2(nd)}<button class="btn sm go" data-act="spage" data-v="${pg.id}" ${ready(nd) ? "" : "disabled"}>Write it</button>`}</div>`;
+      }).join("")}</div>`;
       html += `<h3>${ico("story")} GRANDPA'S NOTEBOOK</h3><div class="lead">Alidar Mendrofa wired this farm's first PLC. His last page: “A farm that runs itself, kept by good people, so the family can come home to rest, not to work.”</div>
         <div class="chapters"><div class="chap done"><b>✔ The notebook</b><span class="small">How it started</span><button class="btn sm" data-act="replay" data-v="intro">Replay</button></div>
         ${chs.map((c, i) => `<div class="chap ${i < n0 ? "done" : i === n0 ? "cur" : ""}"><b>${i < n0 ? "✔" : i + 1 + "."} ${i <= n0 ? esc(c.title) : "· · ·"}</b>
           <span class="small">${i <= n0 ? "“" + esc(c.page) + "”" : "A page you haven't reached"}</span>
           ${i < n0 && c.scene.length ? `<button class="btn sm" data-act="replay" data-v="${i}">Replay</button>` : ""}</div>`).join("")}</div>`;
+      const seen = sy.beats.filter(b => M.beats[b] && M.beats[b].lines.length);
+      if (seen.length) html += `<h3>${ico("story")} MOMENTS</h3><div class="chapters">${seen.map(b => `<div class="chap done"><b>${esc(M.beats[b].title)}</b>
+          <button class="btn sm" data-act="replay" data-z="beat" data-v="${b}">Replay</button></div>`).join("")}</div>`;
     } else if (stab === "people") {
-      html += `<div class="lead">Everyone on the coast has a story. Make friends and, at 2, 5 and 8 hearts, they'll tell you the next part and ask for your help. A gold ! over someone's head means they're ready.</div>
+      html += `<div class="lead">Everyone on the coast has a story. Make friends and, at 2, 5, 8 and 10 hearts, they'll tell you the next part and ask for your help. A gold ! over someone's head means they're ready.</div>
         <div class="cards tales">${Object.entries(M.chains).map(([id, steps]) => {
-          const c = sy.chains[id], st = steps[c.done], hv = f.hearts[id];
+          const c = sy.chains[id], st = stepOf(id, c.done), hv = f.hearts[id], away = (sy.away || []).includes(id);
+          const title = i => esc((stepOf(id, i) || steps[i]).title);
           return card({pic: `<img src="${Farmer.portrait(id)}" alt="">`, title: npcName(id),
-            desc: `${steps.map((x, i) => `<span class="${i < c.done ? "built" : ""}">${i < c.done ? "✔ " + esc(x.title) : i === c.done ? (c.open ? "<b>! " + esc(x.title) + "</b>" : `${x.hearts}♥ · · ·`) : `${x.hearts}♥ · · ·`}</span>`).join("")}`,
-            tag: !st ? "Story told" : c.open ? (ready(c.needs) ? "Ready" : "In progress") : `${hv} / ${st.hearts}♥`, cls: c.open ? "owned" : "",
-            acts: `<button class="btn sm" data-act="open" data-v="neighbours" data-z="${id}">${c.open ? "Find them" : "About"}</button>
-              ${c.done ? `<button class="btn sm" data-act="replay" data-z="${id}" data-v="${c.done - 1}">Replay</button>` : ""}`});
+            desc: `${steps.map((x, i) => `<span class="${i < c.done ? "built" : ""}">${i < c.done ? "✔ " + title(i) : i === c.done ? (c.open ? "<b>! " + title(i) + "</b>" : st.post ? "✉ " + title(i) : `${st.hearts}♥ · · ·`) : `${x.hearts}♥ · · ·`}</span>`).join("")}`,
+            tag: away ? "Away in Klaten" : !st ? "Story told" : st.post ? "By post" : c.open ? (ready(c.needs) ? "Ready" : "In progress") : `${hv} / ${st.hearts}♥`,
+            tagc: away ? "n" : "", cls: c.open ? "owned" : "",
+            acts: `${away ? "" : `<button class="btn sm" data-act="open" data-v="neighbours" data-z="${id}">${c.open ? "Find them" : "About"}</button>`}
+              ${c.done && !byPost(id, c.done - 1) ? `<button class="btn sm" data-act="replay" data-z="${id}" data-v="${c.done - 1}">Replay</button>` : ""}`});
         }).join("")}</div>`;
+    } else if (stab === "village") {
+      html += `<div class="lead">What the farm's money builds for Molaö and the coast. Each project goes up in three stages; every stage counts as a friendship
+        with its patrons (a heart each, two for the last stage), and the farm grows with the village (xp). Grandpa's last pages ask for some of them.
+        Funded so far: ${Object.values(f.projects).reduce((a, b) => a + b, 0)} of ${META.projects.reduce((a, p) => a + p.stages.length, 0)} stages.</div>
+        <div class="cards nbcards">${META.projects.map(p => {
+          const k = f.projects[p.id] || 0, nx = p.stages[k], lock = f.project_locks[p.id];
+          const why = !nx ? "" : lock || (f.coins < nx.cost ? `Needs ${num(nx.cost - f.coins)} more coins` : "");
+          return card({pic: `<img src="${Farmer.portrait(p.patrons[0])}" alt="">`, title: p.title,
+            desc: `<div class="fam">${p.patrons.map(w => `<figure><img src="${Farmer.portrait(w)}" alt="">${esc(npcName(w))} ${f.hearts[w]}♥</figure>`).join("")}</div>
+              <span class="projects">${p.stages.map((s, i) => `<span class="${i < k ? "built" : ""}">${i < k ? "✔" : i === k ? "<b>" + (i + 1) + ".</b>" : i + 1 + "."} ${
+                i <= k ? esc(s.title) : "· · ·"}${i < k || i > k ? "" : ` · LV${s.level}`}</span>`).join("")}</span>
+              ${nx ? `<span class="small">${esc(nx.desc)}</span>` : `<span class="small">${esc(p.stages[p.stages.length - 1].desc)}</span>`}`,
+            price: nx ? nx.cost : null, tag: !nx ? "✔ Finished" : lock ? `LV${nx.level}` : `Stage ${k + 1} of ${p.stages.length}`, tagc: !nx ? "" : lock ? "lock" : "lv",
+            cls: !nx ? "owned" : "", why,
+            acts: nx ? `<button class="btn sm go" data-act="project" data-v="${p.id}" ${why ? "disabled" : ""}>Fund it</button>` : ""});
+        }).join("")}</div>`;
+    } else if (stab === "margins") {
+      const ids = Object.keys(M.notes || {});
+      html += `<div class="lead">Grandpa wrote in the margins of the notebook, in pencil, when something on the farm reminded him. Found: ${sy.notes.length} of ${ids.length}.</div>
+        <div class="margins">${ids.map((id, i) => sy.notes.includes(id) ? `<p class="pencil" style="--wob:${(i * 7) % 5 - 2}">${esc(M.notes[id])}</p>`
+          : `<p class="ruled" aria-label="A margin note not found yet"></p>`).join("")}</div>`;
     } else if (stab === "keeps") {
       const ks = Object.keys(M.keeps);
       html += `<div class="lead">Things people gave you along the way: ${sy.keeps.length} of ${ks.length}. Some of them will matter later.</div>
         <div class="cards">${ks.map(k => sy.keeps.includes(k) ? card({pic: pic(icoSrc("check")), title: M.keeps[k][0], desc: esc(M.keeps[k][1])})
           : card({pic: pic(icoSrc("lock")), title: "· · ·", desc: "Not yet."})).join("")}</div>`;
     } else {
-      html += sy.letters.length ? `<div class="letters">${sy.letters.slice().reverse().map(k => `<div class="letterpaper"><b>${esc(M.letters[k][0])}</b><p>${esc(M.letters[k][1])}</p></div>`).join("")}</div>`
-        : `<div class="lead">No letters yet. Grandma writes from Gunungsitoli after every page of the notebook you finish.</div>`;
+      html += sy.letters.length ? `<div class="letters">${sy.letters.slice().reverse().map(k => `<div class="letterpaper"><b>${esc(M.letters[k][0])}</b>${
+          M.letters[k][2] ? ` <span class="from">from ${esc(M.letters[k][2])}</span>` : ""}<p>${esc(M.letters[k][1])}</p></div>`).join("")}</div>`
+        : `<div class="lead">No letters yet. Letters come from Gawalo, and from further away.</div>`;
     }
-    return {title: "STORY", html, vals: {}, key: JSON.stringify([stab, sy, f.hearts])};
+    return {title: "STORY", html, vals: {}, key: JSON.stringify([stab, sy, f.hearts, stab === "village" ? [f.projects, f.project_locks, f.coins] : 0,
+      stab === "notebook" ? [fids.map(k => f.coins >= (sy.fund_cost[k] || 0)), hour >= 5 && hour < 12, f.ended, flags.length] : 0, stab === "people" ? [flags.length, f.today.festival] : 0])};
   },
   shroom() {                            // the kumbung: racks of baglogs, the air inside, what to buy
     const f = S.farm, k = f.shroom, M = META, lv = f.level, b = M.shroom_build;
@@ -3440,8 +3654,8 @@ const POPS = {
   },
   bus(h, at) {                          // the village bus: Pak Halawa drives you round the north coast
     const f = S.farm, free = f.world.includes("free_bus"), fare = free ? 0 : META.bus_fare, stops = Village.STOPS;
-    const where = {lotu: "Lotu: the market, Toko Hendra, Bengkel Yuni and the stone square.", lahewa: "Lahewa harbour: Ama Dodo's jetty and boats, and the lighthouse.",
-                   tuhemberua: "Tuhemberua: Bu Sari's rice paddies on the north-east coast.", farmroad: "The farm road: a short walk east to your own gate."};
+    const where = {lotu: "Molaö: the market, Toko Hendra, Bengkel Yuni and the stone square.", lahewa: "Talewu harbour: Ama Dodo's jetty and boats, and the lighthouse.",
+                   tuhemberua: "Fanuwö: Bu Sari's rice paddies on the north-east coast.", farmroad: "The farm road: a short walk east to your own gate."};
     const html = `<div class="talk"><img class="portrait" src="${Farmer.portrait("halawa")}" alt=""><div class="talkbody"><div class="who">PAK HALAWA</div>
         <div class="speech">“${free ? "Friends ride free! Where to?" : `Where to? It's ${fare} coins anywhere on the line.`}”</div></div></div>
       <div class="cards">${Object.entries(stops).filter(([id]) => id !== at).map(([id, st]) => card({pic: pic(icoSrc("bus")), title: st.title, desc: where[id],
@@ -3515,7 +3729,7 @@ const POPS = {
       html: `<div class="note">Wild land. Once it is yours, it has room for ${what}.</div>` +
         (it ? `<div class="shop" style="margin-top:6px">${shopRow(it)}</div>` : `<div class="small" style="margin-top:6px">Buy the land next to it first.</div>`)};
   },
-  city() {                              // update 5: a day trip to Gunungsitoli by car
+  city() {                              // update 5: a day trip to Gawalo by car
     const f = S.farm, c = f.city, basket = Object.entries(f.produce).filter(([, n]) => n > 0);
     const worth = Math.round(basket.reduce((a, [p, n]) => a + n * f.produce_price[p], 0) * META.city_market_k);
     const crops = f.crops.filter(k => c.wholesale[k] != null);
@@ -3524,14 +3738,14 @@ const POPS = {
         ${card({pic: `<img src="${Portrait.url("aminah", "happy")}" alt="">`, title: "Nenek Aminah's house", desc: "Lunch, twice. She sends you home with ginger tea and seed coating.",
           tag: c.nenek ? "Visited" : "", why: c.nenek ? "You've been this season" : "",
           acts: `<button class="btn sm go" data-act="city" data-v="nenek" ${c.nenek ? "disabled" : ""}>Visit</button>`})}
-        ${card({pic: pic(icoSrc("market")), title: "Pasar Gunungsitoli", desc: `The big market pays ${Math.round((META.city_market_k - 1) * 100)} % more for the whole basket.`,
+        ${card({pic: pic(icoSrc("market")), title: "Pasar Gawalo", desc: `The big market pays ${Math.round((META.city_market_k - 1) * 100)} % more for the whole basket.`,
           price: worth || null, why: c.done.includes("market") ? "Sold here today" : basket.length ? "" : "The basket is empty",
           acts: `<button class="btn sm go" data-act="city" data-v="market" ${c.done.includes("market") || !basket.length ? "disabled" : ""}>Sell the basket</button>`})}
       </div>
       <h3>${ico("seedpack")} THE SEED WHOLESALER</h3>
       <div class="cards">${crops.map(k => card({pic: `<img src="${cropIconURL(k)}" alt="">`, title: cropName(k), desc: `${f.seeds[k] || 0} packets in the shed`,
         price: c.wholesale[k], acts: `<button class="btn sm" data-act="city" data-v="seeds" data-z="${k}" ${f.coins < c.wholesale[k] ? "disabled" : ""}>Buy ${META.wholesale_pack}</button>`})).join("")}</div>`;
-    return {title: "GUNUNGSITOLI", html, vals: {}, key: JSON.stringify([c, f.produce, f.seeds, Math.floor(f.coins / 50)])};
+    return {title: "GAWALO", html, vals: {}, key: JSON.stringify([c, f.produce, f.seeds, Math.floor(f.coins / 50)])};
   },
   more() {
     const sp = [[0, "pause", "Pause"], [1, "play", "1×"], [5, "ff", "5×"], [20, "fff", "20×"], ["max", "max", "Max"]];
@@ -3751,6 +3965,7 @@ $("pop").addEventListener("click", e => {
     machine: () => send({cmd: "machine", action: d.a, id: d.v}),
     venture: () => send({cmd: "venture", action: "build", id: d.v}),
     vehicle: () => send({cmd: "vehicle", id: d.v}),
+    project: () => send({cmd: "project", id: d.v}),
     city: () => send({cmd: "city", action: d.v, crop: d.z}),
     leave: () => { closePop(); playEnding(() => send({cmd: "story", action: "leave"})); },
     gofish: () => { closePop(); Games.solo("fishing", `+${META.fish_catch} catfish into the basket.`, () => send({cmd: "venture", action: "fish"})); },
@@ -3759,7 +3974,18 @@ $("pop").addEventListener("click", e => {
     node: () => treeClick(d.v),
     open: () => { if (d.tab) mtab = d.tab; openPop(d.v, 0, d.z || 0); },
     stab: () => { stab = d.v; renderPop(); },
-    replay: () => { closePop(); if (d.v === "intro") Cinema.intro(META.story.intro, true); else storyMoment(d.z || "ch", +d.v); },
+    replay: () => {
+      closePop(); const M = META.story;
+      if (d.v === "intro") Cinema.intro(M.intro, true, null, M.intro_panels);
+      else if (d.z === "beat") { const b = M.beats[d.v]; if (b) storyBeat({...b, lines: linesOf(b.lines)}); }   // a replay asks nothing
+      else storyMoment(d.z || "ch", +d.v);
+    },
+    decide: () => { const c = S.farm.story.choice; if (c) { closePop(); storyChoice(c); } },
+    handover: () => send({cmd: "story", action: "chapter"}),
+    town: () => { closePop(); send({cmd: "story", action: "town"}); },
+    grave: () => { closePop(); send({cmd: "story", action: "grave"}); },
+    sfund: () => send({cmd: "story", action: "fund", id: d.v}),
+    spage: () => send({cmd: "story", action: "page", id: d.v}),
     topic: () => askTopic(d.v, d.a),
     nb: () => {                         // an outing is a mini-game when one is made for them; winning it counts as the outing
       const kind = d.a === "activity" && window.Games && Games.helpKind && Games.helpKind[d.v];
@@ -3810,7 +4036,7 @@ function renderTop() {
     $("boosts").innerHTML = Object.entries(f.boosts).map(([k, v]) => `<span class="chip boost" title="${esc(META.items.find(i => i.id === k).title)}">${ico(k)} ${Math.ceil(v / 60)}h</span>`).join("");
   const td = f.today, o = f.order, wxIco = {clear: "sun", cloudy: "cloud", rain: "rain", storm: "storm"}[td.weather];
   const news = `<span class="chip" title="Today's forecast">${ico(wxIco)}${td.heat ? " Heatwave" : ""}</span>` +
-    (td.hot ? `<span class="chip" title="Sells high today">▲ ${esc(shortName(td.hot))} ×1.8</span>` : "") +
+    (td.hot && td.hot_left > 0 ? `<span class="chip" title="Sells high today: ${td.hot_left} more bed${td.hot_left > 1 ? "s" : ""}">▲ ${esc(shortName(td.hot))} ×1.8</span>` : "") +
     (td.glut ? `<span class="chip" title="Cheap today">▼ ${esc(shortName(td.glut))} ×0.6</span>` : "") +
     (o ? `<button class="btn sm" id="orderChip" title="The buyer's order">${ico("basket")} ${num(o.got)}/${num(o.kg)} ${orderUnit(o)} ${esc(orderName(o))}</button>` : "");
   if (changed($("news"), news)) { $("news").innerHTML = news; if ($("orderChip")) $("orderChip").onclick = () => { camPlot("home"); openPop("order"); }; }
@@ -3990,10 +4216,12 @@ worker.onmessage = e => {
   if (m.status) scr().status(m.status);
   if (m.error) $("loadmsg").textContent = "Could not start: " + m.error;
   if (m.meta) { META = m.meta; buildStatic(); }
+  if (m.broken) store.set("gh1-farm-broken", m.broken);   // never lose the unreadable save
+  if (m.broken) toast("Your save could not be read: it is kept aside as gh1-farm-broken, and a new farm has started.");
   if (m.save) store.set("gh1-farm", m.save);
   if (m.state) {
     const first = !S; S = m.state;
-    if (first) { scr().done(); fit(); camPlot("gh1", true); }
+    if (first) { scr().done(); fit(); camPlot("gh1", true); setTimeout(reaskChoice, 1500); }
     renderTop(); renderBar(); taleBtn();
     S.farm.events.forEach(onEvent);
     storyStart(S); tutorial(S); tips(S); renderPop();
@@ -4006,12 +4234,17 @@ worker.onmessage = e => {
       sfx.harvest(); setTimeout(sfx.coin, 150);
       const [bx, by] = bedXY(c.house, c.zone);
       floaters.push({text: `+${m.reply.coins}`, x: bx - 30, y: by - 2, t0: performance.now()});
+      if (m.reply.xp) floaters.push({text: `+${num(m.reply.xp)} xp`, x: bx - 30, y: by + 10, t0: performance.now() + 250, c: "#9ad8ff"});
       burst(bx, by, [META.crops[m.reply.crop].colour, LEAF[m.reply.crop], "#f2c14e"]);
       toast(`Harvested ${num(m.reply.kg)} kg · +${num(m.reply.coins)} coins`);
     } else if (c.cmd === "plant") sfx.plant(), toast(`Planted ${cropName(c.crop)} in ${META.house_names[c.house]} bed ${c.zone + 1}`);
     else if (c.cmd === "city") { const r = m.reply;
       if (c.action === "market") { sfx.coin(); toast(`The big market paid ${num(r.coins)} coins for the basket`); }
-      else if (c.action === "nenek") guide("Nenek fed me twice, sent me home with her ginger tea and a bag of seed coating, and told me I look thin.", "happy");
+      else if (c.action === "nenek") {
+        guide("Nenek fed me twice, sent me home with her ginger tea and a bag of seed coating, and told me I look thin.", "happy");
+        const v = r.visit && META.story.visits && META.story.visits[r.visit];   // her seasonal visit (r.beat comes as a beat event)
+        if (v) Cinema.moment({where: "road", lines: linesOf(v.scene), who: "aminah", big: v.title.toUpperCase(), kick: "GAWALO", stage: null});
+      }
       else if (c.action === "seeds") toast(`${r.n} packets of ${cropName(r.crop).toLowerCase()} seed · ${num(r.paid)} coins`); }
     else if (c.cmd === "cheat") toast(c.text.trim().split(/\s+/)[0].toLowerCase() === "help" ? "Cheats: " + Object.keys(META.cheats).join(", ") : `${m.reply.dish}! (${c.text.trim()})`);
     else if (c.cmd === "buy") toast(`Bought ${(META.items.find(i => i.id === c.item) || {title: nameOf(c.item)}).title}`);
@@ -4034,6 +4267,7 @@ worker.onmessage = e => {
       sfx.collect();
       const r = m.reply, [px, py] = penCenter(c.pen);
       floaters.push({text: `+${r.units} ${PRODUCT[r.product][1]}`, x: px - 16, y: py - 20, t0: performance.now()});
+      if (r.xp) floaters.push({text: `+${num(r.xp)} xp`, x: px - 16, y: py - 8, t0: performance.now() + 250, c: "#9ad8ff"});
       toast(`${r.units} ${PRODUCT[r.product][1]} of ${PRODUCT[r.product][0].toLowerCase()} into the basket (worth ${num(r.value)})${r.tea ? ` · +${r.tea} compost tea` : ""}`);
     }
   }

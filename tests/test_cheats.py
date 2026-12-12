@@ -1,4 +1,4 @@
-"""Cheats: Nias dishes typed in the More menu (or cheat("...") in the browser console) for testing and for fun (CHT)."""
+"""Cheats: island dishes typed in the More menu (or cheat("...") in the browser console) for testing and for fun (CHT)."""
 import json
 
 from farmsim.progress import CHEATS, FRIEND_PTS, LEVELS, Farm, meta
@@ -50,7 +50,7 @@ def test_cht04_bad_input_and_save():
     assert "unknown cheat" in cheat(f, "warp 9")["error"] and not f.cheated
     assert "not a number" in cheat(f, "harinake lots")["error"]
     assert set(cheat(f, "help")["cheats"]) == set(CHEATS) and not f.cheated, "asking for help isn't cheating"
-    assert "unknown" in cheat(f, "coins 5")["error"], "the cheats are Nias dishes now"
+    assert "unknown" in cheat(f, "coins 5")["error"], "the cheats are island dishes now"
     assert cheat(f, "gowi 3")["ok"] and cheat(f, "Gowi Nifufu 3")["ok"], "short or full name"
     cheat(f, "kofo-kofo")
     assert Farm(save=json.loads(f.save())).cheated and json.loads(f.state())["farm"]["cheated"]

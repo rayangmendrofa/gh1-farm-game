@@ -1,6 +1,6 @@
-// The village round the farm: a stretch of north Nias, after the Nias Utara infrastructure map.
-// The sea is to the north and west; Lahewa harbour sits in a western bay, Lotu (the district town) in the middle,
-// Tuhemberua by the rice paddies on the north-east coast. The main road runs east to the farm.
+// The village round the farm: a stretch of Hulayo's north coast (an invented island).
+// The sea is to the north and west; Talewu harbour sits in a western bay, Molaö (the district town) in the middle,
+// Fanuwö by the rice paddies on the north-east coast. The main road runs east to the farm.
 // Everything here is original pixel art drawn in code. Shared helpers (g, R, disc, mix, hash, text, pat, textures,
 // treeSprite, canvas2, paintOn, herd, S, META, send, openPop, toast, guide) come from app.js.
 (() => {
@@ -30,16 +30,16 @@
   const RIVER = [[825, 790], [805, 700], [770, 620], [790, 540], [745, 470], [725, 390], [700, 300], [690, 230], [680, 168]];
   const ROADS = [
     {w: 18, kind: "tar", pts: [[W + BGM, 830], [1470, 830], [1360, 800], [1250, 770], [1150, 745], [1060, 728], [960, 722], [860, 712], [760, 712], [640, 706], [520, 702], [420, 702], [368, 706]]},
-    {w: 14, kind: "tar", pts: [[1250, 770], [1252, 660], [1260, 560], [1268, 460], [1278, 360], [1290, 258]]},     // north to Tuhemberua, east of the terminal
-    {w: 12, kind: "dirt", pts: [[1066, 735], [1066, 830], [1058, 920], [1044, 1000], [1034, H + BGM]]},          // south to Afulu, between the market and the toko
+    {w: 14, kind: "tar", pts: [[1250, 770], [1252, 660], [1260, 560], [1268, 460], [1278, 360], [1290, 258]]},     // north to Fanuwö, east of the terminal
+    {w: 12, kind: "dirt", pts: [[1066, 735], [1066, 830], [1058, 920], [1044, 1000], [1034, H + BGM]]},          // south to Oyalu, between the market and the toko
     {w: 10, kind: "dirt", pts: [[580, 705], [582, 620], [600, 540], [630, 476]]},                                 // up to the Yasokhi cottage
     {w: 9, kind: "dirt", pts: [[586, 600], [548, 520], [510, 450], [494, 402]]},                                  // and on to Pak Darto's hut
     {w: 10, kind: "dirt", pts: [[560, 704], [560, 800], [560, 880]]},                                             // down to Pak Jeremi's
     {w: 9, kind: "dirt", pts: [[1266, 480], [1232, 478], [1216, 470]]},                                           // Bu Sari's gate
-    {w: 9, kind: "dirt", pts: [[1288, 262], [1252, 252], [1240, 244]]},                                           // Tuhemberua lane
+    {w: 9, kind: "dirt", pts: [[1288, 262], [1252, 252], [1240, 244]]},                                           // Fanuwö lane
     {w: 8, kind: "dirt", pts: [[1120, 644], [1118, 560], [1090, 486], [1068, 472]]},                              // up to the church
     {w: 9, kind: "dirt", pts: [[872, 712], [872, 600], [880, 536]]},                                              // to the school and the pitch
-    {w: 8, kind: "dirt", pts: [[372, 706], [352, 790], [340, 880], [340, 960]]},                                  // the new Lahewa houses
+    {w: 8, kind: "dirt", pts: [[372, 706], [352, 790], [340, 880], [340, 960]]},                                  // the new Talewu houses
     {w: 8, kind: "dirt", pts: [[560, 880], [548, 940], [404, 944]]},                                              // round to Pak Jeremi's greenhouse
   ];
   const FOREST = [
@@ -63,10 +63,10 @@
     // the newer village: church, school, warung, clinic, more houses, Pak Jeremi's greenhouse, Bu Sari's rice barn, a gazebo by the lighthouse
     church: [1036, 396, 64, 70], school: [836, 404, 80, 42], warung: [1296, 728, 50, 34], clinic: [1496, 870, 60, 40],
     lahewa3: [232, 858, 40, 32], lahewa4: [284, 900, 40, 32], lahewa5: [236, 952, 44, 34], tuhe3: [1150, 214, 38, 30], tuhe4: [1196, 290, 40, 30],
-    mosque: [486, 566, 52, 52],                     // Masjid Lahewa, above the harbour
+    mosque: [486, 566, 52, 52],                     // Masjid Talewu, above the harbour
     minaret: [540, 604, 9, 10],
     lotu4: [1496, 930, 40, 32], lotu5: [1360, 1010, 40, 32], jgreen: [368, 884, 72, 44], lumbung: [1146, 432, 34, 34], gazebo: [236, 320, 26, 20],
-    // Taman Lotu, the park: the monument, the fountain, swings, a slide, the banyan and the bakso cart
+    // Taman Molaö, the park: the monument, the fountain, swings, a slide, the banyan and the bakso cart
     tugu: [1392, 884, 16, 26], fountain: [1340, 934, 30, 18], swings: [1438, 870, 30, 16], slide: [1438, 940, 24, 14], banyan: [1454, 958, 12, 10], cart: [1328, 880, 24, 16],
   };
   const PARK = [1320, 856, 160, 128], PITCH = [840, 468, 112, 66];
@@ -74,14 +74,14 @@
   const GROVE = [[436, 284], [604, 270], [448, 330], [620, 330], [530, 262], [580, 350]];
   const LAMPS = [[956, 712], [1146, 712], [856, 742], [1274, 748], [430, 696], [1300, 270], [1076, 744], [586, 696], [1334, 902], [1426, 962], [1376, 872]];
   const STOPS = {                                   // bus stops: where you stand, and where the bus drops you
-    lotu: {title: "Lotu terminal", sign: [1150, 733], at: [1200, 752]},
-    lahewa: {title: "Lahewa harbour", sign: [432, 684], at: [440, 712]},
-    tuhemberua: {title: "Tuhemberua", sign: [1292, 248], at: [1278, 272]},
+    lotu: {title: "Molaö terminal", sign: [1150, 733], at: [1200, 752]},
+    lahewa: {title: "Talewu harbour", sign: [432, 684], at: [440, 712]},
+    tuhemberua: {title: "Fanuwö", sign: [1292, 248], at: [1278, 272]},
     farmroad: {title: "Farm road", sign: [1556, 812], at: [1540, 832]},
   };
   const SIGNS = [
     {key: "sign:farm", at: [1586, 810], lines: ["YOUR", "FARM >"], verb: "Walk home to the farm", run: () => Farmer.travel("farm")},
-    {key: "sign:south", at: [1054, 1094], lines: ["AFULU", "v"], verb: "Read the sign: Afulu", run: () => toast("The road south runs on to Afulu and the city. It's a long way: the village bus only goes round the north.")},
+    {key: "sign:south", at: [1054, 1094], lines: ["OYALU", "v"], verb: "Read the sign: Oyalu", run: () => toast("The road south runs through Oyalu to Gawalo. Pak Halawa's bus makes the trip on Mondays.")},
   ];
   const FENCE = (() => {                            // the Zebua pasture fence, with a gate on the west side
     const [x, y, w, h] = PASTURE;
@@ -116,12 +116,12 @@
   const HOME = {faogoli: "elder", yasokhi: "cottage", dodo: "dodo", zebua: "ranch", hendra: "toko", mawar: "market", jeremy: "jeremy",
                 halawa: "terminal", sari: "sari", darto: "hut", yuni: "bengkel", ndruru: "lahewa3", lase: "church", zalukhu: "mosque",
                 ernita: "school", rina: "clinic", budi: "warung"};
-  const WHERE = {faogoli: "Lotu, the stone-jumping square", yasokhi: "the cottage by the river", dodo: "Lahewa harbour",
-                 zebua: "the ranch south of Lotu", hendra: "his trading post in Lotu", mawar: "Pasar Lotu, the market",
-                 jeremy: "the hill farm south-west", halawa: "the Lotu bus terminal", sari: "the paddies at Tuhemberua",
-                 darto: "the grove up the hill", yuni: "her workshop in Lotu", ndruru: "the Lotu bus terminal, waiting for the post",
-                 lase: "Gereja Lotu, the church", zalukhu: "Masjid Lahewa, above the harbour", ernita: "SD Lotu, the school",
-                 rina: "Puskesmas Lotu, the clinic", budi: "the warung kopi in Lotu"};
+  const WHERE = {faogoli: "Molaö, the Löwatö square", yasokhi: "the cottage by the river", dodo: "Talewu harbour",
+                 zebua: "the ranch south of Molaö", hendra: "his trading post in Molaö", mawar: "Pasar Molaö, the market",
+                 jeremy: "the hill farm south-west", halawa: "the Molaö bus terminal", sari: "the paddies at Fanuwö",
+                 darto: "the grove up the hill", yuni: "her workshop in Molaö", ndruru: "the Molaö bus terminal, waiting for the post",
+                 lase: "Gereja Molaö, the church", zalukhu: "Masjid Talewu, above the harbour", ernita: "SD Molaö, the school",
+                 rina: "Puskesmas Molaö, the clinic", budi: "the warung kopi in Molaö"};
   const st = PEOPLE.map(p => ({...p, x: p.day[0], y: p.day[1], tx: p.day[0], ty: p.day[1], dir: "down", dist: 0, moving: false, next: 0, shown: true}));
 
   // ------------------------------------------------------------------ geometry helpers
@@ -250,7 +250,7 @@
         if (!inPoly(LAND, x, y)) continue;
         g.globalAlpha = 0.1; disc(x, y, 10 + Math.round(hash(i) * 18), G[1]); g.globalAlpha = 1;
       }
-      // rice paddies at Tuhemberua, Pak Jeremi's field, the Zebua pasture, the paved squares
+      // rice paddies at Fanuwö, Pak Jeremi's field, the Zebua pasture, the paved squares
       const st = stage();                                              // the neighbours' crops grow through the season, like yours
       { const [x, y, w, h] = PADDY; R(x, y, w, h, "#8a7a4a");
         const rice = ["#7cc242", "#6ab83a", "#5aa83a", "#8ab83a", "#c9b84a", "#e6c45a"][st], hi = ["#9ad862", "#86c862", "#7cc242", "#a8c84a", "#e6d06a", "#f2dc7a"][st];
@@ -271,7 +271,7 @@
         g.globalAlpha = 0.85; R(x + 3, y + 3, w - 6, 1, "#f1ecd8"); R(x + 3, y + h - 4, w - 6, 1, "#f1ecd8"); R(x + 3, y + 3, 1, h - 6, "#f1ecd8"); R(x + w - 4, y + 3, 1, h - 6, "#f1ecd8"); R(x + w / 2, y + 3, 1, h - 6, "#f1ecd8");
         g.lineWidth = 1; g.strokeStyle = "#f1ecd8"; g.beginPath(); g.arc(x + w / 2 + 0.5, y + h / 2, 9, 0, 7); g.stroke(); g.globalAlpha = 1;
         for (const gx of [x + 1, x + w - 4]) { R(gx, y + h / 2 - 9, 3, 1, "#f1ecd8"); R(gx, y + h / 2 + 8, 3, 1, "#f1ecd8"); R(gx + (gx === x + 1 ? 0 : 2), y + h / 2 - 9, 1, 18, "#f1ecd8"); } }
-      { const [x, y, w, h] = PARK; g.globalAlpha = 0.55; R(x, y, w, h, G[2]); g.globalAlpha = 1;                     // Taman Lotu: lawns, paved paths, flower beds
+      { const [x, y, w, h] = PARK; g.globalAlpha = 0.55; R(x, y, w, h, G[2]); g.globalAlpha = 1;                     // Taman Molaö: lawns, paved paths, flower beds
         const path = (pts, ww) => { stroke(pts, ww + 2, "#8a7e68"); stroke(pts, ww, "#c9bc9a"); };
         path([[x + w / 2, y - 26], [x + 80, y + 40], [x + 80, y + h]], 8); path([[x, y + 70], [x + w, y + 70]], 7); path([[x + 20, y + 20], [x + 80, y + 40], [x + 140, y + 20]], 5);
         disc(x + 80, y + 40, 18, "#8a7e68"); disc(x + 80, y + 40, 17, "#c9bc9a"); for (let k = 0; k < 12; k++) R(x + 80 + Math.cos(k / 6 * Math.PI) * 13, y + 40 + Math.sin(k / 6 * Math.PI) * 13, 2, 2, "#b0a284");
@@ -353,7 +353,7 @@
 
   // ------------------------------------------------------------------ buildings (all original pixel art)
   const shadow = (x, y, w, h) => { g.globalAlpha = 0.28; R(x + 3, y + 4, w, h, "#0b1a10"); g.globalAlpha = 1; };
-  function omoHada([x, y, w, h], big) {            // a north-Nias house on posts with diagonal braces and a tall thatched roof
+  function omoHada([x, y, w, h], big) {            // a north-Hulayo house on posts with diagonal braces and a tall thatched roof
     const ph = Math.round(h * 0.26), bh = Math.round(h * 0.24), by = y + h - ph - bh;
     shadow(x, y + h - ph, w, ph);
     for (let px = x + 2; px < x + w - 2; px += big ? 6 : 8) R(px, y + h - ph, 3, ph, "#5b3b26");
@@ -369,7 +369,7 @@
       R(cxm - half, top + i, 2, 1, "#8a7048");
     }
     R(x + w / 2 - 6, top - 3, 12, 3, "#3a2a18");
-    R(x + w / 2 - 7, top + rh * 0.45, 14, 8, "#8a5a2b"); R(x + w / 2 - 5, top + rh * 0.45 + 2, 10, 4, "#2a1a10");   // the lawa-lawa window
+    R(x + w / 2 - 7, top + rh * 0.45, 14, 8, "#8a5a2b"); R(x + w / 2 - 5, top + rh * 0.45 + 2, 10, 4, "#2a1a10");   // the carved window
     R(x + w / 2 - 4, y + h - ph - 1, 8, ph + 1, "#6b4f2a"); for (let k = 0; k < ph; k += 3) R(x + w / 2 - 4, y + h - ph + k, 8, 1, "#a8865a");   // steps up
   }
   function house([x, y, w, h], wall, roof) {        // a village house: rendered walls and a zinc roof
@@ -390,7 +390,7 @@
       for (let i = 0; i < sw; i += 5) R(sx + i, y, 5, 12, cols[(i / 5) % 2]);
       for (let i = 0; i < sw; i += 5) R(sx + i + 1, y + 12, 3, 2, cols[(i / 5) % 2]);
     }
-    sign(x + w / 2 - 22, y - 9, "PASAR LOTU", "#2a1c00", "#f2c14e", 44);
+    sign(x + w / 2 - 22, y - 9, "PASAR MOLAO", "#2a1c00", "#f2c14e", 44);
   }
   function sign(x, y, s, fg, bg, w) {      // a shop board; it grows about its middle if the name is longer than the board
     const need = s.length * 4 + 5; if (need > w) { x -= Math.ceil((need - w) / 2); w = need; }
@@ -420,14 +420,14 @@
     R(x, y, w, 10, "#3e8f5a"); for (let k = x; k < x + w; k += 4) R(k, y, 1, 10, "#2c6a42"); R(x, y + 10, w, 2, "#2c6a42");
     for (const k of [x + 2, x + w - 5]) R(k, y + 12, 3, 8, "#9aa5af");
     R(x + 8, y + 16, 26, 3, "#8a5a2b");
-    sign(x + w / 2 - 24, y + 1, "TERMINAL LOTU", "#f1ecd8", "#2c6a42", 48);
+    sign(x + w / 2 - 24, y + 1, "TERMINAL MOLAO", "#f1ecd8", "#2c6a42", 48);
     R(x + 6, y + 40, w - 12, 2, "#e8e4d0");                                // the bus bay, painted on the tar
   }
   function bus(x, y) {
     shadow(x, y + 4, 66, 14);
     R(x, y, 66, 18, "#e8963c"); R(x, y, 66, 2, "#f2c14e"); R(x, y + 11, 66, 3, "#3e8f5a");
     for (let k = x + 4; k < x + 60; k += 9) R(k, y + 3, 7, 6, "#bfe3ff");
-    R(x + 60, y + 3, 5, 7, "#8fc4ec"); text("NIAS UTARA", x + 10, y + 17, "#2a1c00", 5);
+    R(x + 60, y + 3, 5, 7, "#8fc4ec"); text("HULAYO UTARA", x + 10, y + 17, "#2a1c00", 5);
     for (const k of [x + 8, x + 50]) { R(k, y + 16, 8, 5, "#1d232a"); R(k + 3, y + 18, 2, 1, "#9aa5af"); }
   }
   function busEnd(x, y, front) {                   // the bus seen end-on, heading down the screen (front) or up it (back): its roof, then that end
@@ -496,7 +496,7 @@
     for (let k = 0; k < 30; k++) R(x + 2 + k * 0.05, y + h - 4 - k, w - 4 - k * 0.1, 1, Math.floor(k / 6) % 2 ? "#e0574b" : "#f1ecd8");
     R(x + 1, y + h - 38, w - 2, 6, "#3a3d42"); R(x + 3, y + h - 37, w - 6, 4, "#ffe9a0"); R(x + 2, y + h - 40, w - 4, 2, "#8a2a22");
   }
-  function hombo([x, y, w, h]) {                    // the stone-jumping tower: a tall wall of cut stone, with a step in front
+  function hombo([x, y, w, h]) {                    // the Löwatö, the promise stack: river stones piled high, with a step in front
     shadow(x, y + h - 6, w, 6);
     for (let r = 0; r < 10; r++) {
       const ry = y + h - 4 - r * 3, inset = r * 0.6;
@@ -505,7 +505,7 @@
     }
     R(x + w / 2 - 4, y + h + 1, 8, 3, "#8a8a80"); R(x + w / 2 - 4, y + h + 1, 8, 1, "#b8b8b0");
   }
-  function stones([x, y, w, h]) {                   // megaliths: standing stones and a stone seat
+  function stones([x, y, w, h]) {                   // old name-stones and a stone seat
     for (const [dx, sh] of [[2, 16], [9, 22], [16, 12]]) { shadow(x + dx, y + h - 3, 5, 3); R(x + dx, y + h - sh, 5, sh, "#8a8a80"); R(x + dx, y + h - sh, 2, sh, "#a8a89e"); R(x + dx, y + h - sh, 5, 1, "#c0c0b8"); }
     R(x + 22, y + h - 5, 8, 4, "#8a8a80"); R(x + 22, y + h - 5, 8, 1, "#b8b8b0");
   }
@@ -521,7 +521,7 @@
     for (let i = 0; i < w; i += 5) R(x + i, y, 5, 10, (i / 5) % 2 ? "#5aa9e6" : "#f1ecd8");
   }
   // ---- the newer buildings
-  function church([x, y, w, h]) {                  // Gereja Lotu: white walls, a red roof, a bell tower with a cross
+  function church([x, y, w, h]) {                  // Gereja Molaö: white walls, a red roof, a bell tower with a cross
     const by = y + 30; shadow(x, by, w, h - 30);
     R(x, by + 10, w, h - 40, "#f4f1e8"); R(x, by + 10, w, 2, "#ffffff"); R(x, y + h - 4, w, 4, "#c9c4b8");
     for (let i = 0; i < 16; i++) R(x - 4 + i * 0.5, by - 6 + i, w + 8 - i, 1, i % 2 ? "#b5402f" : "#c8553d");                    // the roof
@@ -533,12 +533,12 @@
     R(x + w / 2 - 6, y + h - 22, 12, 18, "#6b4a2e"); disc(x + w / 2, y + h - 22, 6, "#6b4a2e"); R(x + w / 2, y + h - 26, 1, 22, "#4a2e18");
     R(x + w / 2 - 9, y + h - 4, 18, 4, "#b8b4a8");
   }
-  function school([x, y, w, h]) {                  // SD Lotu: a long classroom block, green doors, the flag in front
+  function school([x, y, w, h]) {                  // SD Molaö: a long classroom block, green doors, the flag in front
     shadow(x, y + 8, w, h - 8);
     R(x, y + 14, w, h - 14, "#f4f1e8"); R(x, y + h - 10, w, 10, "#6aa858"); R(x, y + h - 10, w, 1, "#4a8a3a");
     for (let i = 0; i < 12; i++) R(x - 3 + i * 0.4, y + i + 2, w + 6 - i * 0.8, 1, i % 2 ? "#b5402f" : "#c8553d");
     for (let k = 0; k < 3; k++) { const cx = x + 6 + k * 26; R(cx, y + 20, 10, 8, "#3a5a7a"); R(cx, y + 20, 10, 1, "#bfe3ff"); R(cx + 12, y + h - 20, 7, 16, "#3e8f5a"); R(cx + 17, y + h - 13, 1, 2, "#f2c14e"); }
-    sign(x + w / 2 - 18, y + 4, "SD LOTU", "#f1ecd8", "#2c6a42", 36);
+    sign(x + w / 2 - 18, y + 4, "SD MOLAO", "#f1ecd8", "#2c6a42", 36);
     R(x + w + 6, y - 12, 1, h + 10, "#9aa5af"); R(x + w + 7, y - 11, 9, 3, "#d8302a"); R(x + w + 7, y - 8, 9, 3, "#f4f4f0"); R(x + w + 4, y + h - 2, 5, 2, "#9aa5af");
   }
   function warung([x, y, w, h]) {                  // Warung Kopi: a timber front, a striped awning, a bench and a coffee sign
@@ -582,7 +582,7 @@
     for (const px of [x + 1, x + w - 3]) R(px, y + 6, 2, h - 10, "#5b3b26");
     for (let i = 0; i < 9; i++) R(x - 3 + i * 1.6, y + i - 2, w + 6 - i * 3.2, 1, i % 2 ? "#8a7048" : "#6b5434");
   }
-  function tugu([x, y, w, h]) {                    // the monument: a stone jumper caught mid-leap over a little stone tower
+  function tugu([x, y, w, h]) {                    // the monument: a kid caught mid-hop off a little stone stack
     shadow(x, y + h - 6, w, 6);
     R(x, y + h - 8, w, 8, "#8a8a80"); R(x, y + h - 8, w, 1, "#b8b8b0"); R(x + 2, y + h - 12, w - 4, 4, "#9a9a90");
     text("1959", x + 1, y + h - 2, "#3a3a32", 5);
@@ -597,7 +597,7 @@
     R(x + w - 8, y - 2, 7, 6, "#9aa5af"); R(x + w - 8, y - 3, 7, 1, "#c9c6b8"); disc(x + 5, y + h - 3, 3, "#1d232a"); disc(x + w - 6, y + h - 3, 3, "#1d232a"); R(x - 4, y + 6, 4, 1, "#7a5530");
     text("BAKSO", x + 2, y + h - 6, "#f1ecd8", 4);
   }
-  function mosque([x, y, w, h]) {                  // Masjid Lahewa: white walls, arched windows, a green dome and a slim minaret
+  function mosque([x, y, w, h]) {                  // Masjid Talewu: white walls, arched windows, a green dome and a slim minaret
     shadow(x, y + 16, w, h - 16);
     R(x, y + 20, w, h - 20, "#f4f1e8"); R(x, y + 20, w, 2, "#ffffff"); R(x, y + h - 5, w, 5, "#c9c4b8"); R(x, y + h - 14, w, 2, "#3e8f5a");
     for (let i = 0; i < 6; i++) R(x - 3 + i, y + 14 + i, w + 6 - 2 * i, 1, i % 2 ? "#2c6a42" : "#3e8f5a");                     // the eaves
@@ -631,7 +631,7 @@
     for (const s of Object.values(STOPS)) stopSign(s.sign[0], s.sign[1]);
     for (const s of SIGNS) signPost(s.at[0], s.at[1], s.lines);
     R(1456, 300, 2, 14, "#7a5530"); R(1452, 304, 10, 2, "#7a5530"); R(1453, 294, 6, 6, "#e6b43c"); R(1452, 299, 8, 2, "#c8403a");   // a scarecrow in the paddies
-    text("LOTU", 1000, 560, "#f1ecd8", 8); text("LAHEWA", 372, 618, "#f1ecd8", 8); text("TUHEMBERUA", 1150, 170, "#f1ecd8", 7);
+    text("MOLAO", 1000, 560, "#f1ecd8", 8); text("TALEWU", 372, 618, "#f1ecd8", 8); text("FANUWO", 1150, 170, "#f1ecd8", 7);
     text("SAMUDERA HINDIA", 560, 60, "#bfe3ff", 9);
   }
 
@@ -665,7 +665,7 @@
     const dt = frameDt, n = night() || raining();                     // rain sends everyone indoors (or under the terminal roof)
     for (const p of st) {
       const spot = n ? p.night : p.day;
-      p.shown = !!spot && !visiting(p.id) && !Interior.holds(p);
+      p.shown = !!spot && !visiting(p.id) && !Interior.holds(p) && !(S.farm.story.away && S.farm.story.away.includes(p.id));   // away: Pak Budi went home to Klaten
       if (!p.shown) continue;
       if (p.spot !== spot) { p.spot = spot; p.x = p.tx = spot[0]; p.y = p.ty = spot[1]; }
       const P = Farmer.pos(), near = Math.hypot(P.x - p.x, P.y - p.y) < 36;
@@ -677,6 +677,7 @@
         p.dir = Math.abs(dx) > Math.abs(dy) ? (dx > 0 ? "right" : "left") : (dy > 0 ? "down" : "up"); }
       else if (performance.now() > p.next - 1200) p.dir = "down";
     }
+    if (typeof Talk !== "undefined") Talk.overhear(st.filter(p => p.shown && !p.kid), "village", Farmer.pos());   // two neighbours chatting as you pass
   }
   function drawPerson(p, t, cx, cy) {
     const f = p.moving ? Math.floor(p.dist / 5) % 4 : 0, spr = Farmer.sprite(p.o, p.dir, p.moving ? "walk" : "idle", f);
@@ -768,7 +769,7 @@
     if (flip) { const m = canvas2(w, h), x = m.getContext("2d"); x.scale(-1, 1); x.drawImage(c, -w, 0); c = m; }
     return sprites[k] = c;
   }
-  // the bus keeps its timetable: Lotu terminal, Lahewa, back, Tuhemberua, back, the farm road, back; at night it sleeps in its bay
+  // the bus keeps its timetable: Molaö terminal, Talewu, back, Fanuwö, back, the farm road, back; at night it sleeps in its bay
   const BAY = [1203, 724], TSTOP = [1200, 757];
   const LEG = {
     west: [BAY, TSTOP, [1150, 745], [1060, 728], [960, 722], [860, 712], [760, 712], [640, 706], [520, 702], [446, 702]],
@@ -991,17 +992,18 @@
       {verb: p.kid ? `Say hi to ${({rozi: "Rozi", lina: "Lina", dodo_kid: "little Dodo"})[p.o]}` : p.o === "ina_yasokhi" ? "Talk to Ina Yasokhi" : p.o === "ita" ? "Talk to Ita" : `Talk to ${npcName(p.id)}`, run: talk(p.id, p.o)});
     const go = k => () => Interior.enter(k), knock = k => () => Interior.knock(k);
     add("b:elder", B.elder, {verb: "Go into the elder's house", run: go("elder")});
-    add("b:hombo", B.hombo, {verb: "Try the stone jump", pose: "lift", ms: 900, run: () => { Farmer.hop(); guide("Hombo batu: young men of Nias leap this two-metre stone tower to show they are ready. I cleared... most of it.", "laugh"); }});
-    add("b:stones", B.stones, {verb: "Look at the old stones", run: lore("Megaliths: standing stones and a stone seat, raised for feasts of merit long ago. Ama Faogöli knows whose each one is.")});
-    add("b:market", B.market, {verb: "Go into Pasar Lotu", run: go("market")});
+    add("b:hombo", B.hombo, {verb: "Hop off the Löwatö step", pose: "lift", ms: 900, run: () => { Farmer.hop(); guide("The Löwatö: every stone is somebody's promise. The kids hop off the bottom step. So did I. Twice.", "laugh");
+      const sy = S.farm.story; if (sy.keeps.includes("notebook") && !sy.notes.includes("mn_stone")) send({cmd: "story", action: "note", id: "lowato"}); }});   // Grandpa's margin about his own stone
+    add("b:stones", B.stones, {verb: "Look at the old stones", run: lore("Old name-stones and a stone seat, where Sowahau hosts once sat to watch their village eat. Ama Faogöli knows whose each one is.")});
+    add("b:market", B.market, {verb: "Go into Pasar Molaö", run: go("market")});
     add("b:toko", B.toko, {verb: "Go into Toko Hendra", run: go("toko")});
     add("b:bengkel", B.bengkel, {verb: "Go into Bengkel Yuni", run: go("bengkel")});
     add("b:barn", B.barn, {verb: "Go into the Zebua barn", run: go("barn")});
     add("b:ranch", B.ranch, {verb: "Knock at the Zebua house", run: knock("ranch")});
-    add("b:sty", B.sty, {verb: "Look at the pigs", run: lore("The Zebuas' pigs. On Nias a feast isn't a feast without pork: pigs are wealth here.")});
+    add("b:sty", B.sty, {verb: "Look at the pigs", run: lore("The Zebuas' pigs. Pak Zebua calls them his savings account. They don't pay interest, but they come when called.")});
     add("b:stall", B.stall, {verb: "Ama Dodo's fish stall", run: talk("dodo")});
     add("b:dodo", B.dodo, {verb: "Knock at Ama Dodo's house", run: knock("dodo")});
-    add("b:jetty", [JETTY[0], JETTY[1], 14, JETTY[3]], {verb: "Look out over the bay", run: lore("Lahewa bay. Past the point it's the open Indian Ocean, all the way to Africa.")});
+    add("b:jetty", [JETTY[0], JETTY[1], 14, JETTY[3]], {verb: "Look out over the bay", run: lore("Talewu bay. Past the point it's the open Indian Ocean, all the way to Africa.")});
     add("b:cottage", B.cottage, {verb: "Knock at the Yasokhi cottage", run: knock("cottage")});
     add("b:hut", B.hut, {verb: "Knock at Pak Darto's hut", run: knock("hut")});
     HIVES.forEach(([x, y], i) => add(`b:hive${i}`, [x, y, 10, 8], {verb: "Watch the bees", run: lore("Pak Darto's bees. They work the wildflowers, the mango blossom and, he says, your farm.")}));
@@ -1011,7 +1013,7 @@
     add("b:sari", B.sari, {verb: "Knock at Bu Sari's house", run: knock("sari")});
     add("b:paddy", [PADDY[0], PADDY[1] + PADDY[3] - 8, PADDY[2], 8], {verb: "Look over the paddies", run: lore("Bu Sari's rice. Two harvests a year if the rains are kind. The ducks do the weeding.")});
     add("b:bengkelpole", [B.bengkel[0] + B.bengkel[2] + 2, B.bengkel[1] - 10, 9, 10], {verb: "Check the transformer", tool: "meter", pose: "use", ms: 600, run: lore("230 V on every phase. Yuni keeps the village supply in good shape.")});
-    add("b:lighthouse", B.lighthouse, {verb: "Climb the lighthouse", run: lore("From the top you can see the whole north coast: Lahewa, Lotu and the paddies at Tuhemberua.")});
+    add("b:lighthouse", B.lighthouse, {verb: "Climb the lighthouse", run: lore("From the top you can see the whole north coast: Talewu, Molaö and the paddies at Fanuwö.")});
     for (const k of Interior.generic) add(`b:${k}`, B[k], {verb: "Knock on the door", run: knock(k)});
     add("b:church", B.church, {verb: "Go into the church", run: go("church")});
     add("b:mosque", [B.mosque[0], B.mosque[1], B.mosque[2] + 12, B.mosque[3]], {verb: "Go into the mosque", run: go("mosque")});
@@ -1021,7 +1023,7 @@
     add("b:jgreen", B.jgreen, {verb: "Go into Pak Jeremi's greenhouse", run: go("jgreen")});
     add("b:lumbung", B.lumbung, {verb: "Go into Bu Sari's rice barn", run: go("lumbung")});
     add("b:gazebo", B.gazebo, {verb: "Sit in the gazebo", pose: "crouch", ms: 2400, run: lore("A breeze off the Indian Ocean, the lighthouse, and nothing on my to-do list for one whole minute.")});
-    add("b:tugu", B.tugu, {verb: "Read the monument", run: lore("Tugu Lompat Batu: a bronze jumper clearing the stone. The plaque thanks everyone who built Taman Lotu, the village park.")});
+    add("b:tugu", B.tugu, {verb: "Read the monument", run: lore("Tugu Anak Molaö: a bronze kid hopping off a little stone stack, like the Löwatö step. The plaque thanks everyone who built Taman Molaö, the village park.")});
     add("b:fountain", B.fountain, {verb: "Make a wish at the fountain", run: () => { tone({f: 1400, f2: 900, type: "sine", dur: 0.25, vol: 0.05}); guide(pick2(["I wish for rain on Tuesdays and sun on market days.", "I wish the PLC never needs a reset. Ever."]), "happy"); }});
     add("b:swings", B.swings, {verb: "Have a go on the swings", pose: "crouch", ms: 1400, run: () => { Farmer.hop(); toast("Wheee! Nobody saw that. Probably."); }});
     add("b:slide", B.slide, {verb: "Go down the slide", pose: "lift", ms: 600, run: () => { Farmer.hop(); tone({f: 900, f2: 300, type: "triangle", dur: 0.4, vol: 0.05}); }});
@@ -1111,15 +1113,21 @@
     return mapCache;
   }
   const PLACES = [                                  // labels on the island map: [x, y, label, kind]
-    [1040, 600, "Lotu", "town"], [400, 640, "Lahewa harbour", "town"], [1250, 205, "Tuhemberua", "town"], [1430, 396, "Rice paddies", "place"],
+    [1040, 600, "Molaö", "town"], [400, 640, "Talewu harbour", "town"], [1250, 205, "Fanuwö", "town"], [1430, 396, "Rice paddies", "place"],
     [536, 244, "Pak Darto's grove", "home"], [640, 404, "Yasokhi cottage", "home"], [470, 846, "Pak Jeremi's farm", "home"],
-    [1176, 1062, "Zebua ranch", "home"], [1200, 666, "Bus terminal", "place"], [994, 860, "Pasar Lotu", "place"], [212, 300, "Lighthouse", "place"],
-    [1068, 386, "Gereja Lotu", "place"], [512, 556, "Masjid Lahewa", "place"], [876, 396, "SD Lotu", "place"], [1400, 852, "Taman Lotu", "place"], [1526, 862, "Puskesmas", "place"],
+    [1176, 1062, "Zebua ranch", "home"], [1200, 666, "Bus terminal", "place"], [994, 860, "Pasar Molaö", "place"], [212, 300, "Lighthouse", "place"],
+    [1068, 386, "Gereja Molaö", "place"], [512, 556, "Masjid Talewu", "place"], [876, 396, "SD Molaö", "place"], [1400, 852, "Taman Molaö", "place"], [1526, 862, "Puskesmas", "place"],
     [1320, 722, "Warung Kopi", "place"],
-    [760, 950, "Protected forest", "wild"], [1460, 610, "Protected forest", "wild"], [600, 90, "Samudera Hindia", "sea"], [160, 760, "Lahewa bay", "sea"],
+    [760, 950, "Protected forest", "wild"], [1460, 610, "Protected forest", "wild"], [600, 90, "Samudera Hindia", "sea"], [160, 760, "Talewu bay", "sea"],
   ];
 
   window.Village = {W, H, B, busAt: t => busAt(t), mapCanvas: () => { mapURL(); return mapCv; }, wilds, draw, front, solids, blocked, mask, things, near, exitAt, lights, mapURL, PLACES, STOPS, HOME, WHERE,
                     pad: 60, spawn: [1580, 830], people: () => st, surf: () => { const P = Farmer.pos(); let d = 1e9; for (const [x, y] of COAST) d = Math.min(d, Math.hypot(P.x - x, P.y - y)); return Math.max(0, 1 - d / 260); },
                     penCentre: pid => ({v_cows: [1160, 990], v_pigs: [1268, 880], v_hens: [1113, 910], v_hens2: [625, 491]})[pid] || [0, 0]};
+  // the village without its people (stage.js acts its cutscenes over this): the land, the sea, the boats, the animals
+  window.Village.backdrop = (t, cx, cy) => {
+    blitMirrored(ground(), cx + BGM, cy + BGM);
+    foam(t, cx, cy); flow(t, cx, cy); boats(t, cx, cy); sails(t, cx, cy); animals(t, cx, cy); palms(t, cx, cy); critters(t, cx, cy); smoke(t, cx, cy);
+    life(t, cx, cy);
+  };
 })();

@@ -30,7 +30,7 @@ def test_mch02_machines_are_bought_once_by_level_and_switched_off_and_on():
     f.coins = 100000
     r = cmd(f, cmd="machine", action="buy", id="sprayer")
     assert not r["ok"] and "level" in r["error"]
-    f.xp = LEVELS[2]
+    f.xp = LEVELS[MACHINES["sprayer"][4] - 1]
     assert cmd(f, cmd="machine", action="buy", id="sprayer")["ok"] and f.machines == {"sprayer": True}
     assert "first_machine" in f.ach and f.coins == 100000 - MACHINES["sprayer"][3] + ACH_BONUS
     assert not cmd(f, cmd="machine", action="buy", id="sprayer")["ok"], "only one"
@@ -129,7 +129,7 @@ def test_mch09_pak_halawa_stocks_the_shed_and_sells_the_basket():
     f.produce["egg"] = 10
     c = f.coins
     f._automate(SELL_HOUR)
-    assert f.produce["egg"] == 0 and f.coins > c
+    assert f.produce["egg"] == f.keep_back()["egg"] > 0 and f.coins > c, "sold, all but a present and what stories need"
     f.coins = RESERVE
     f.parts["neem"] = 0
     f._automate(7)

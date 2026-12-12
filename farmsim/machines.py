@@ -6,23 +6,24 @@ shed; each hired hand covers a whole area for a daily wage. When every area runs
 from __future__ import annotations
 
 # machine: area, title, what it does, cost, level, what must come first (an upgrade, a machine, a pen or the mushroom house)
+# levels 6-9: the chores come off your hands one by one in the late game, and the seeder and truck are the last steps to hands off
 MACHINES = {
-    "sprayer": ("greenhouse", "Pest boom sprayer", "Sprays a pest outbreak the hour it starts, with neem oil from the shed.", 1800, 3, ()),
+    "sprayer": ("greenhouse", "Pest boom sprayer", "Sprays a pest outbreak the hour it starts, with neem oil from the shed.", 3500, 6, ()),
     "doser": ("greenhouse", "Float valves on the stock tanks",
-              "Tops up stock tanks A and B from the shed's fertiliser sacks, and the acid jug from its cans, when they run low.", 2200, 4, ()),
-    "seeder": ("greenhouse", "Auto-seeder", "Replants a harvested bed with the same crop, from the shed's seed packets.", 3500, 5, ("robot",)),
-    "feeder": ("ranch", "Auto-feeders", "Tops up every pen from the shed's grain, hay, pellets and fertiliser.", 2000, 3, ("pen",)),
-    "collector": ("ranch", "Egg belt and milking machine", "Collects eggs, milk, wool, truffles and mangoes into the basket every hour.", 3000, 4, ("pen",)),
-    "scraper": ("ranch", "Manure scraper and pond filter", "Cleans each pen when it gets dirty.", 2500, 4, ("pen",)),
-    "picker": ("mushroom", "Harvest trolley", "Picks ready mushrooms, takes out spent bags and sweeps the floor.", 2000, 4, ("kumbung",)),
-    "truck": ("market", "Pickup truck and a market stall", "Sells the whole basket at the market every evening.", 5000, 6, ()),
+              "Tops up stock tanks A and B from the shed's fertiliser sacks, and the acid jug from its cans, when they run low.", 4500, 7, ()),
+    "seeder": ("greenhouse", "Auto-seeder", "Replants a harvested bed with the same crop, from the shed's seed packets.", 8000, 9, ("robot",)),
+    "feeder": ("ranch", "Auto-feeders", "Tops up every pen from the shed's grain, hay, pellets and fertiliser.", 4000, 7, ("pen",)),
+    "collector": ("ranch", "Egg belt and milking machine", "Collects eggs, milk, wool, truffles and mangoes into the basket every hour.", 6000, 8, ("pen",)),
+    "scraper": ("ranch", "Manure scraper and pond filter", "Cleans each pen when it gets dirty.", 5000, 8, ("pen",)),
+    "picker": ("mushroom", "Harvest trolley", "Picks ready mushrooms, takes out spent bags and sweeps the floor.", 4000, 8, ("kumbung",)),
+    "truck": ("market", "Pickup truck and a market stall", "Sells the whole basket at the market every evening.", 12000, 9, ()),
 }
 AREAS = {"greenhouse": "Greenhouses", "ranch": "Ranch", "mushroom": "Mushroom house", "market": "Selling and the shed",
          "repairs": "Repairs"}
 
 # hired hand: name, job, what they do, daily wage, the keepsake (their promise) that lets you hire them, areas they cover
 STAFF = {
-    "yuni": ("Mbak Yuni", "Technician", "Finds and fixes a greenhouse fault within the hour, with tools and parts from the shed.",
+    "yuni": ("Kak Yuni", "Technician", "Finds and fixes a greenhouse fault within the hour, with tools and parts from the shed.",
              120, "promise_yuni", ("repairs",)),
     "ita": ("Ita", "Ranch hand", "Feeds, cleans, pets and treats every pen, and collects what they make.", 90, "promise_ita", ("ranch",)),
     "halawa": ("Pak Halawa", "Farm manager", "Keeps the shed stocked with seed, feed, sacks and neem, and sells the basket every evening.",
@@ -35,3 +36,4 @@ FEED_BELOW, CLEAN_BELOW = 40.0, 40.0
 SHROOM_SWEEP_BELOW = 50.0
 RESERVE = 300                    # the manager won't spend the farm below this many coins
 KEEP = 3                         # ...and keeps this many of each supply the farm uses
+GIFT_KEEP = 2                    # the truck and the manager leave this many of each product a villager likes, for presents

@@ -20,7 +20,7 @@ CROPS = {
                   comfort=(15, 22, 30, 37, 1.8, 3.0),
                   variants=[("Cayenne", 80, 1.5, 0.0), ("Bird's eye", 95, 1.2, 2.0)]),
     "lettuce": dict(name="Lettuce", colour="#7cc242", recipe=(1.4, 6.0, 25, 24.0, 27.0, 85.0),
-                    comfort=(5, 16, 24, 30, 0.9, 2.0),
+                    comfort=(5, 18, 27, 34, 0.9, 2.0),         # grows in a house the pads and fans keep cool, not in an open one
                     variants=[("Butterhead", 35, 3.0, 0.0), ("Romaine", 45, 3.5, 1.0)]),
     "cucumber": dict(name="Cucumber", colour="#3f8f3a", recipe=(2.2, 5.8, 70, 27.0, 31.0, 88.0),
                      comfort=(12, 22, 30, 36, 1.6, 2.8),
@@ -32,7 +32,7 @@ CROPS = {
                      comfort=(18, 26, 34, 40, 1.0, 2.4),
                      variants=[("Kangkung", 25, 2.5, 0.0)]),
     "strawberry": dict(name="Strawberry", colour="#e0405e", recipe=(1.5, 5.8, 30, 22.0, 26.0, 80.0),
-                       comfort=(5, 15, 24, 30, 1.0, 2.0),
+                       comfort=(5, 18, 27, 34, 1.0, 2.0),      # survives a cooled house, like lettuce
                        variants=[("Day-neutral", 60, 2.0, 0.0)]),
     "amaranth": dict(name="Amaranth", colour="#c43a6a", recipe=(1.8, 6.2, 35, 30.0, 34.0, 90.0),
                      comfort=(18, 25, 34, 40, 1.2, 2.6),
@@ -50,7 +50,7 @@ CROPS = {
                     comfort=(15, 24, 33, 38, 1.4, 2.8),
                     variants=[("Brebes", 60, 1.8, 1.0)]),
     "paprika": dict(name="Bell pepper", colour="#e0402e", recipe=(2.6, 6.0, 50, 25.0, 28.0, 85.0),
-                    comfort=(12, 20, 27, 32, 2.0, 3.2),
+                    comfort=(12, 20, 29, 35, 2.0, 3.2),        # a cooled house is enough, even in a heatwave
                     variants=[("Red", 90, 4.0, 0.0), ("Yellow", 95, 3.8, 0.0)]),
     # long crops: weeks of care, a bigger harvest per day of growing
     "rice": dict(name="Rice", colour="#e8c35a", recipe=(1.6, 6.0, 60, 30.0, 34.0, 90.0),   # aerobic rice on drip lines
@@ -108,7 +108,7 @@ CROPS = {
                         variants=[("Buah naga merah", 150, 3.0, 1.0)]),
     "red_rice": dict(name="Red rice", colour="#a8402a", recipe=(1.6, 6.0, 60, 30.0, 34.0, 90.0),
                      comfort=(20, 26, 35, 40, 1.0, 2.2),
-                     variants=[("Padi merah Nias", 120, 0.6, 1.0)]),
+                     variants=[("Padi merah Hulayo", 120, 0.6, 1.0)]),
     "coffee": dict(name="Coffee", colour="#8a2a2a", recipe=(1.8, 5.8, 45, 27.0, 31.0, 85.0),
                    comfort=(15, 20, 29, 34, 1.2, 2.4),
                    variants=[("Robusta", 220, 0.8, 1.0)]),
@@ -120,7 +120,7 @@ CROPS = {
                     variants=[("Vanili", 300, 0.15, 0.0)]),
     "durian": dict(name="Durian", colour="#9aa83a", recipe=(2.2, 6.0, 70, 30.0, 34.0, 88.0),
                    comfort=(20, 25, 34, 38, 1.6, 2.8),
-                   variants=[("Durian Nias", 360, 2.5, 0.0)]),
+                   variants=[("Durian Hulayo", 360, 2.5, 0.0)]),
 }
 ZONE_M2 = 250.0
 STAGES = ("seedling", "growing", "flowering", "ripe")

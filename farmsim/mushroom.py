@@ -20,27 +20,28 @@ from dataclasses import asdict, dataclass
 
 # species: name, baglog price, pack price, flushes, packs per flush (mean), spawn-run hours, fruiting hours,
 #          temperature band (C), lowest humidity for pins (%), how it is unlocked
+# a pack sells for about a kilo of crops at that tier: picking, misting and sweeping are work, and should pay like it
 SPECIES = {
-    "oyster": dict(name="Oyster mushroom", local="Jamur tiram", bag=25, sell=8, flushes=4, packs=1.5,
+    "oyster": dict(name="Oyster mushroom", local="Jamur tiram", bag=50, sell=64, flushes=4, packs=1.5,
                    spawn_h=8.0, fruit_h=3.0, t=(22.0, 30.0), rh=80.0, unlock=("build", None)),
-    "woodear": dict(name="Wood ear", local="Jamur kuping", bag=30, sell=10, flushes=5, packs=1.2,
-                    spawn_h=10.0, fruit_h=3.0, t=(24.0, 32.0), rh=82.0, unlock=("level", 3)),
-    "straw": dict(name="Straw mushroom", local="Jamur merang", bag=40, sell=14, flushes=2, packs=2.0,
+    "woodear": dict(name="Wood ear", local="Jamur kuping", bag=60, sell=80, flushes=5, packs=1.2,
+                    spawn_h=10.0, fruit_h=3.0, t=(24.0, 32.0), rh=82.0, unlock=("level", 7)),
+    "straw": dict(name="Straw mushroom", local="Jamur merang", bag=80, sell=112, flushes=2, packs=2.0,
                   spawn_h=5.0, fruit_h=2.0, t=(28.0, 35.0), rh=85.0, unlock=("crop", "rice")),
-    "shiitake": dict(name="Shiitake", local="Jamur shiitake", bag=70, sell=28, flushes=3, packs=1.3,
+    "shiitake": dict(name="Shiitake", local="Jamur shiitake", bag=140, sell=224, flushes=3, packs=1.3,
                      spawn_h=14.0, fruit_h=4.0, t=(16.0, 24.0), rh=80.0, unlock=("upgrade", "cooler")),
-    "lionsmane": dict(name="Lion's mane", local="Jamur pom-pom", bag=100, sell=45, flushes=2, packs=1.5,
-                      spawn_h=12.0, fruit_h=4.0, t=(18.0, 25.0), rh=88.0, unlock=("level", 6)),
+    "lionsmane": dict(name="Lion's mane", local="Jamur pom-pom", bag=200, sell=360, flushes=2, packs=1.5,
+                      spawn_h=12.0, fruit_h=4.0, t=(18.0, 25.0), rh=88.0, unlock=("level", 9)),
 }
 # upgrade: title, what it does, coins, farm level
 UPGRADES = {
-    "rack2": ("Second rack", "Room for 12 more baglogs.", 1500, 2),
-    "rack3": ("Third rack", "Room for 12 more baglogs.", 2500, 4),
-    "humidistat": ("Humidistat and misters", "A humidity switch runs the misting nozzles whenever the air drops below 86 %.", 3000, 3),
-    "fan": ("Fresh-air fan", "A timer airs the house every couple of hours, so CO2 never builds up.", 2000, 3),
-    "cooler": ("Evaporative cooler", "A wet pad and a fan take five degrees off the air. Shiitake needs it.", 4000, 5),
+    "rack2": ("Second rack", "Room for 12 more baglogs.", 3000, 7),
+    "rack3": ("Third rack", "Room for 12 more baglogs.", 5000, 9),
+    "humidistat": ("Humidistat and misters", "A humidity switch runs the misting nozzles whenever the air drops below 86 %.", 4000, 8),
+    "fan": ("Fresh-air fan", "A timer airs the house every couple of hours, so CO2 never builds up.", 3000, 8),
+    "cooler": ("Evaporative cooler", "A wet pad and a fan take five degrees off the air. Shiitake needs it.", 6000, 9),
 }
-BUILD_COST, BUILD_LEVEL = 2500, 2
+BUILD_COST, BUILD_LEVEL = 4000, 5
 RACK = 12                        # baglogs per rack
 SHADE_C, COOLER_C = 3.0, 5.0     # degrees taken off the outside air
 MIST_RH, MIST_MAX = 25.0, 40.0   # one misting adds this much humidity, up to this much over the outside air

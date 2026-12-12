@@ -7,11 +7,11 @@ const Screens = (() => {
     "Crops in their season grow faster. The calendar shows which.",
     "An alarm is the PLC shouting early. Read it before you silence it.",
     "Neem oil sends the bugs packing. A scarecrow keeps the birds off.",
-    "Walk west along the main road in front of your house to reach Lotu village.",
+    "Walk west along the main road in front of your house to reach Molaö village.",
     "Bring the neighbours presents: at 3, 5 and 8 hearts they build for the farm.",
     "Mist the mushroom house and keep it clean, or green mould moves in.",
     "The moon button skips to morning when you're done for the day.",
-    "Ride Pak Halawa's bus between Lotu, Lahewa and Tuhemberua.",
+    "Ride Pak Halawa's bus between Molaö, Talewu and Fanuwö.",
   ];
   // the boot steps the worker reports, and how far along each one is
   const STEPS = [[/Pyodide/, 12, 58], [/PLC program/, 62, 78], [/Compiling/, 80, 94]];

@@ -1,7 +1,8 @@
 """Browser demo progress layer: coins, levels, building, upgrades, market, problems and repairs, save (PRG)."""
 import json
 
-from farmsim.progress import CLEAN_FIX_XP, FIX, GROUPS, Farm, meta
+from farmsim.progress import CLEAN_FIX_XP, FIX, GROUPS, LEVELS, REPAIR_XP, Farm, meta
+from farmsim.decor import DECOR
 from farmsim.webdemo import TICKS_PER_MIN, WEB_FAULTS
 
 
@@ -26,7 +27,8 @@ def test_prg01_new_farm_starts_simple():
     assert [z["locked"] for z in h["zones"]] == [False, False, True, True]
     assert h["zones"][0]["crop"] == "kangkung" and s["farm"]["level"] == 1
     assert s["farm"]["crops"] == ["kangkung"] and s["farm"]["crop_locks"]["chili"] == "harvest water spinach first"
-    assert s["farm"]["tools"] == ["wrench"] and s["farm"]["parts"]["drippers"] == 1, "starter kit"
+    assert s["farm"]["tools"] == ["wrench", "multimeter"] and s["farm"]["parts"]["drippers"] == 1, "starter kit"
+    assert s["farm"]["parts"]["fertilizer"] == 1 and s["farm"]["parts"]["cable"] == 1
     assert not cmd(f, cmd="plant", house=0, zone=2, crop="kangkung")["ok"], "bed 3 is not built"
     assert not cmd(f, cmd="plant", house=0, zone=1, crop="chili")["ok"], "chili comes after a kangkung harvest"
     assert cmd(f, cmd="plant", house=0, zone=1, crop="kangkung")["ok"]
@@ -37,7 +39,7 @@ def test_prg01_new_farm_starts_simple():
     assert sorted(GROUPS["water"] + GROUPS["beds"] + GROUPS["feed"] + GROUPS["climate"]) == sorted(WEB_FAULTS)
     assert sorted(FIX) == sorted(WEB_FAULTS), "every fault has a repair"
     m = json.loads(meta())
-    assert len(m["achievements"]) == 57 and len(m["upgrades"]) == 7 and len(m["cosmetics"]) == 29
+    assert len(m["achievements"]) == 57 and len(m["upgrades"]) == 7 and len(m["cosmetics"]) == 30 + len(DECOR)   # 30: with the GH-1 door's names
 
 
 def test_prg02_harvest_pays_and_unlocks():
@@ -45,25 +47,28 @@ def test_prg02_harvest_pays_and_unlocks():
     ripen(f, 0, 0)
     r = cmd(f, cmd="harvest", house=0, zone=0)
     assert r["kg"] > 0 and r["coins"] == round(r["kg"] * 0.6)
+    assert r["xp"] == round(r["kg"] * 0.6 * 2), "xp is what the harvest is worth, double for a crop's first harvest"
     s = json.loads(f.state())["farm"]
     assert s["harvests"] == 1 and "first_harvest" in s["ach"]
-    assert {"type": "unlock", "crops": ["amaranth", "chili"]} in s["events"], "the first harvest opens the next crops"
+    assert not any(e["type"] == "unlock" for e in s["events"]), "amaranth and chili wait for level 2"
     assert json.loads(f.state())["farm"]["events"] == [], "events are sent once"
-    f.xp = 1199
+    f.xp = LEVELS[1] - 1
     cmd(f, cmd="plant", house=0, zone=0, crop="kangkung")
     ripen(f, 0, 0)
     cmd(f, cmd="harvest", house=0, zone=0)
     ev = json.loads(f.state())["farm"]["events"]
     assert any(e["type"] == "level" and e["level"] == 2 and e["house"] == "Hut with a porch" for e in ev)
+    assert {"type": "unlock", "crops": ["amaranth", "chili"]} in ev, "level 2 opens the next crops"
 
 
 def test_prg03_builds_need_parts_and_a_roadblock_needs_a_repair():
     f = Farm("10:30", seed=1)
+    f.tools = ["wrench"]                                 # leave the starter multimeter at home: the repair needs it
     assert not cmd(f, cmd="build", item="bed:0:2")["ok"], "no coins yet"
     f.coins = 5000
     assert cmd(f, cmd="build", item="bed:0:2")["built"] == "bed:0:2" and f.coins == 4200
     assert f.parts["drippers"] == 0, "the bed used the dripper kit"
-    f.xp = 1500
+    f.xp = LEVELS[1]
     r = cmd(f, cmd="build", item="bed:0:3")
     assert not r["ok"] and "Dripper kit" in r["error"]
     assert cmd(f, cmd="buy", item="drippers")["ok"] and f.coins == 4120
@@ -90,7 +95,7 @@ def test_prg03_builds_need_parts_and_a_roadblock_needs_a_repair():
 
 def test_prg04_second_greenhouse_runs_the_same_program():
     f = Farm("10:30", seed=1)
-    f.coins, f.xp, f.cleared = 10000, 5000, ["house:1"]
+    f.coins, f.xp, f.cleared = 20000, LEVELS[4], ["house:1"]
     f.land.append("gh2")                                 # GH-2 stands on its own plot
     assert "Ladder" in cmd(f, cmd="build", item="house:1")["error"]
     stock_up(f)
@@ -108,7 +113,7 @@ def test_prg04_second_greenhouse_runs_the_same_program():
 
 def test_prg05_upgrades_unpark_the_plc_functions():
     f = Farm("10:30", seed=1)
-    f.coins, f.xp = 20000, 5000
+    f.coins, f.xp = 20000, LEVELS[4]
     assert "Ladder" in cmd(f, cmd="build", item="up:net")["error"]
     stock_up(f, 1)
     for u in ("solar", "net", "film", "cool"):
@@ -188,7 +193,7 @@ def test_prg08_cosmetics():
 
 def test_prg09_save_and_load():
     f = Farm("10:30", seed=1)
-    f.coins, f.xp, f.ach, f.upgrades, f.items["bees"] = 1234, 2000, ["tuner"], ["net"], 2
+    f.coins, f.xp, f.ach, f.upgrades, f.items["bees"] = 1234, LEVELS[1], ["tuner"], ["net"], 2
     f.tools, f.parts["cable"] = ["wrench", "ladder"], 3
     f.owned.append("outfit:pajama")
     f.style["outfit"] = "pajama"
@@ -210,13 +215,19 @@ def test_prg13_ten_levels_grow_the_farmhouse_and_bring_gifts():
     assert len(LEVELS) == len(HOUSE_STAGES) == 10 and list(LEVELS) == sorted(LEVELS)
     f = Farm("10:30", seed=1)
     f.owned.append("decor:flag")                         # already bought: the level 5 gift is skipped, not doubled
-    f.xp = 159500
+    f.xp = LEVELS[8] - 1
+    f.houses[0].beds[0].plant("vanilla")
     ripen(f, 0, 0)
-    cmd(f, cmd="harvest", house=0, zone=0)               # 625 kg: from level 9 to 10 in one go
+    cmd(f, cmd="harvest", house=0, zone=0)               # a first vanilla harvest: from level 8 to 9 in one go
+    assert f.level == 9
+    f.xp = LEVELS[9] - 1
+    f.houses[0].beds[0].plant("kangkung")
+    ripen(f, 0, 0)
+    cmd(f, cmd="harvest", house=0, zone=0)
     assert f.level == 10 and "grand_home" in f.ach
     f2 = Farm("10:30", seed=1)
     f2.owned.append("decor:flag")
-    f2.xp = 160000
+    f2.xp = LEVELS[-1]
     f2._levelled(1)
     ev = [e for e in json.loads(f2.state())["farm"]["events"] if e["type"] == "level"]
     assert [e["level"] for e in ev] == list(range(2, 11)) and ev[-1]["house"] == "Grand joglo homestead"
@@ -225,7 +236,8 @@ def test_prg13_ten_levels_grow_the_farmhouse_and_bring_gifts():
     s = json.loads(f2.state())["farm"]
     assert s["level"] == 10 and s["level_to"] is None
     old = json.loads(Farm("10:30", seed=1).save())
-    old["xp"] = 4000                                     # an older save at level 3, from before the gifts
+    old["xp"] = 4000                                     # an older save at level 3, from before the gifts (and the new xp)
+    del old["xpv"]
     g = Farm(save=old)
     assert {"decor:flowers", "path:brick"} <= set(g.owned) and "paint:green" not in g.owned
 
@@ -237,14 +249,14 @@ def test_prg12_long_crops_pay_more_per_day():
     assert all(CROPS[c]["variants"][0][1] >= 85 for c in ("rice", "corn", "ginger", "cassava", "sugarcane"))
     assert per_day("sugarcane") > per_day("ginger") > per_day("tomato"), "patience pays"
     f = Farm("10:30", seed=1)
-    f.xp, f.crops_done = 25000, ["kangkung", "amaranth", "pakchoi", "shallot"]
+    f.xp, f.crops_done = LEVELS[5], ["kangkung", "amaranth", "pakchoi", "shallot"]
     f._check_unlocks()
     assert "rice" in f.crops_open() and f.crop_lock("sugarcane") == "harvest strawberry first"
 
 
 def test_prg10_crop_tree_and_upgrade_tree():
     f = Farm("10:30", seed=1)
-    f.coins, f.xp, f.crops_done = 50000, 25000, ["kangkung", "chili"]
+    f.coins, f.xp, f.crops_done = 50000, LEVELS[5], ["kangkung", "chili"]
     f._check_unlocks()
     f.state()                                            # send the events so far
     assert f.crops_open() == ["kangkung", "amaranth", "chili", "tomato", "longbean"], "level alone is not enough"
@@ -272,7 +284,7 @@ def test_prg11_dynamic_days_market_orders_pests_and_birds():
     f.run(20)                                            # the farm notices the new day
     ev = [e for e in json.loads(f.state())["farm"]["events"] if e["type"] == "new_day"][0]
     assert ev["weather"] == "clear" and ev["heat"] and f.houses[0].b.plant.weather.heat == 4.0, "a heatwave"
-    assert ev["hot"] == "kangkung" and f.price_mult("kangkung") == 1.8
+    assert ev["hot"] is None and f.price_mult("kangkung") == 1.0, "a lone crop never swings in price"
     o = f.order
     assert o and o["crop"] == "kangkung" and o["kg"] >= 600 and o["due"] == f._day + 3
     f.houses[0].b.plant.set_clock("10:59")
@@ -315,7 +327,7 @@ def test_prg14_refills_take_a_sack_and_watering_needs_a_built_bed():
 def test_prg15_a_clean_fix_in_the_repair_game_earns_xp():
     f = Farm("10:30", seed=2)
     stock_up(f)
-    for fault, clean, hire, gain in (("burst_pipe", True, False, CLEAN_FIX_XP), ("p201_trip", False, False, 0),
+    for fault, clean, hire, gain in (("burst_pipe", True, False, REPAIR_XP + CLEAN_FIX_XP), ("p201_trip", False, False, REPAIR_XP),
                                      ("acid_empty", True, True, 0)):
         f.start_trouble(0, fault, "practice")
         assert cmd(f, cmd="challenge", action="answer", fault=fault)["result"]["correct"]
@@ -399,13 +411,13 @@ def test_prg19_the_mushroom_house_grows_flushes_and_moulds():
     import random
     from farmsim.mushroom import Kumbung
     f = Farm("09:00", seed=6)
-    assert not cmd(f, cmd="shroom", action="build")["ok"], "level 2 first"
-    f.xp, f.coins = 5000, 10000
+    assert not cmd(f, cmd="shroom", action="build")["ok"], "level 5 first"
+    f.xp, f.coins = LEVELS[4], 10000
     assert cmd(f, cmd="shroom", action="build")["ok"] and "mycelium" in f.ach
     assert not cmd(f, cmd="shroom", action="buy", sp="shiitake", n=2)["ok"], "shiitake needs the cooler"
     assert not cmd(f, cmd="shroom", action="buy", sp="oyster", n=13)["ok"], "one rack holds 12"
     c0 = f.coins
-    assert cmd(f, cmd="shroom", action="buy", sp="oyster", n=12)["ok"] and f.coins == c0 - 12 * 25
+    assert cmd(f, cmd="shroom", action="buy", sp="oyster", n=12)["ok"] and f.coins == c0 - 12 * 50
     assert not cmd(f, cmd="shroom", action="harvest")["ok"], "nothing ready yet"
     g = Farm(save=json.loads(f.save()))
     assert g.shroom.built and len(g.shroom.bags) == 12 and json.loads(g.state())["farm"]["shroom"]["cap"] == 12
@@ -472,3 +484,19 @@ def test_prg_home_furnish_place_move_and_save():
     g._load(json.loads(f.save()))
     assert g.home["floor"] == "tiles" and g.home["box"] == {"sofa": 1} and g.home["items"] == f.home["items"]
     assert {x["id"] for x in json.loads(meta())["furniture"]} >= {"bed", "sofa", "window", "rug_red"}
+
+
+def test_prg_decor_places():
+    """Decorations for the pens, pond, greenhouses, meadow and grove: sold as decor, listed by place, toggled like the rest."""
+    from farmsim.decor import PLACES
+    m = json.loads(meta())
+    assert [p for p, _ in m["decor_places"]] == list(PLACES) and len(m["decor"]) == len(DECOR)
+    shop = {c["id"]: c for c in m["cosmetics"]}
+    for did, place, title, cost, desc in DECOR:
+        assert shop[did]["slot"] == "decor" and shop[did]["cost"] == cost and m["decor"][did] == {"place": place, "desc": desc}
+        assert 800 <= cost <= 25000 and desc.endswith(".")
+    f = Farm("10:30", seed=1)
+    f.coins = 2000
+    assert cmd(f, cmd="cosmetic", id="decor:coop_dustbath")["ok"] and "decor:coop_dustbath" in f.style["decor"]
+    assert cmd(f, cmd="cosmetic", id="decor:coop_dustbath")["ok"] and "decor:coop_dustbath" not in f.style["decor"]
+    assert not cmd(f, cmd="cosmetic", id="decor:grove_hut")["ok"], "too dear"

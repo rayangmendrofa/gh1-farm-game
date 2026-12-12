@@ -513,7 +513,7 @@
     }
     noise(10, 0, 56, W, 56);
     for (let i = 0; i < 40; i++) R(rn() * W, 58 + rn() * 54, 1, 1, "#6a9a4a");
-    for (let row = 0; row < 8; row++) {          // the stone-jumping tower
+    for (let row = 0; row < 8; row++) {          // the Löwatö, stone on stone
       const y = 30 + row * 4, a0 = 14 - row * 0.8, a1 = 44 + row * 0.8;
       let a = a0 + (row % 2) * 3; R(a0, y, a1 - a0, 4, "#6a665c");
       while (a < a1) { const bw = Math.min(a1 - a, 5 + rn() * 4), c = mix("#aaa496", "#8a867c", rn()); R(a, y, bw - 1, 3, c); R(a, y, bw - 1, 1, L(c, 0.3)); R(a + bw - 2, y + 1, 1, 2, D(c, 0.25)); a += bw; }
@@ -1057,7 +1057,7 @@
     },
   };
 
-  // ================================================================== 10. stall: Ina Mawar's stall at Pasar Lotu
+  // ================================================================== 10. stall: Ina Mawar's stall at Pasar Molaö
   const GOODS = ["mango", "chilli", "banana", "egg", "fish", "coconut"];
   const GWANT = {mango: "mangoes", chilli: "chillies", banana: "bananas", egg: "eggs", fish: "fish", coconut: "a coconut"};
   const CUST = ["yuni", "darto", "faogoli", "halawa", "jeremy", "hendra", "ina_yasokhi", "sari", "ita", "lina", "rozi", "zebua", "dodo", "yasokhi"];
@@ -1120,7 +1120,7 @@
         const sc = Math.round(Math.abs(Math.sin((a - 36) / 8 * Math.PI)) * 2 + Math.sin(t / 300 + a / 10) * 0.6); r(a, 16 + sag, 1, sc, c);
       }
       alpha(0.25, () => r(36, 20, 156, 4, "#000000"));
-      box(84, 0, 60, 9, "#c8403a"); txt("PASAR LOTU", 114 - tw("PASAR LOTU") / 2, 2, "#fff4c0", "#6a1a12");
+      box(84, 0, 60, 9, "#c8403a"); txt("PASAR MOLAO", 114 - tw("PASAR MOLAO") / 2, 2, "#fff4c0", "#6a1a12");
       // the table and the trays of produce
       shadow(117, 96, 74, 4, 0.35);
       for (const lx of [50, 182]) box(lx, 80, 4, 14, "#6a4a2a");
@@ -1152,8 +1152,8 @@
     },
   };
 
-  // ================================================================== 11. route: stop the NIAS UTARA bus right at each sign
-  const STOPS = ["Sawö", "Tuhemberua", "Lotu", "Lahewa"];
+  // ================================================================== 11. route: stop the HULAYO UTARA bus right at each sign
+  const STOPS = ["Sinalu", "Fanuwö", "Molaö", "Talewu"];
   const RIDERS = ["ita", "faogoli", "lina", "rozi", "darto", "mawar", "yuni", "zebua", "sari", "ina_yasokhi", "jeremy", "dodo"];
   const paintCoast = ({R, E, grad, noise, cloud, rn}) => {
     grad(0, 44, "#4a9ee6", "#f2e6cc"); E(156, 16, 14, 14, "#fff2c0", 0.3); E(156, 16, 6, 6, "#fff8e0");
@@ -1240,7 +1240,7 @@
       this.pane(103, 58, 8, "halawa");
       r(112, 56, 2, 16, "#cfe6f2"); r(113, 56, 1, 16, "#ffffff");
       r(22, 70, 92, 3, "#f4ead2"); r(22, 70, 92, 1, "#ffffff");
-      txt("NIAS UTARA", 28, 77, "#fff4e0", D(org, 0.5));
+      txt("HULAYO UTARA", 28, 77, "#fff4e0", D(org, 0.5));
       if (dwell) { r(92, 57, 10, 32, "#2a1a10"); r(93, 84, 8, 4, "#5a4a3a"); r(92, 57, 2, 32, "#9ad0e8"); r(100, 57, 2, 32, "#9ad0e8"); }
       else { box(91, 57, 12, 32, D(org, 0.25)); r(93, 59, 4, 27, "#9ad0e8"); r(98, 59, 4, 27, "#9ad0e8"); alpha(0.5, () => { r(93, 63, 1, 10, "#ffffff"); r(98, 63, 1, 10, "#ffffff"); }); r(97, 59, 1, 27, D(org, 0.4)); }
       r(19, 88, 97, 3, "#9aa5af"); r(19, 88, 97, 1, "#d7dde2");

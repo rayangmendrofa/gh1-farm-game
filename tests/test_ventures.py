@@ -1,7 +1,7 @@
 """Endeavours: the empang (a bigger pond, a jetty, a fishing hut) and the petting zoo (VEN)."""
 import json
 
-from farmsim.endeavours import ANGLER_FEE, ENDEAVOURS, FISH_CATCH, SCHOOL_DAY, SCHOOL_FEE, SCHOOL_KIDS
+from farmsim.endeavours import ANGLER_FEE, ENDEAVOURS, FISH_CATCH, SCHOOL_DAY, SCHOOL_FEE, SCHOOL_KIDS, ZOO_FEE
 from farmsim.progress import ACH_BONUS, LEVELS, SEASON_DAYS, Farm, meta
 
 
@@ -50,6 +50,7 @@ def test_ven02_the_jetty_doubles_the_pond_and_you_can_fish_once_a_day():
     assert "today" in cmd(f, cmd="venture", action="fish")["error"]
     g = Farm(save=json.loads(f.save()))
     assert g.ranch.pens["pond"].n == 60 and g.ventures == ["jetty"], "a saved big pond keeps all its fish"
+    assert "today" in cmd(g, cmd="venture", action="fish")["error"], "a reload keeps today's cast used"
 
 
 def test_ven03_anglers_pay_by_season_weekend_and_weather():
@@ -73,7 +74,7 @@ def test_ven04_the_petting_zoo_school_trips_and_a_dirty_barn():
     assert a["visitors"] > 0 and a["school"] == 0
     f.keeps.append("drawings")
     s = morning(f, SCHOOL_DAY)
-    assert s["school"] == SCHOOL_KIDS and s["zoo"] == s["visitors"] * 15 + SCHOOL_KIDS * SCHOOL_FEE
+    assert s["school"] == SCHOOL_KIDS and s["zoo"] == s["visitors"] * ZOO_FEE + SCHOOL_KIDS * SCHOOL_FEE
     f.ranch.pens["barn"].clean = 10
     assert morning(f, 0)["visitors"] < a["visitors"], "a dirty barn keeps people away"
     f.ranch.pens["barn"].clean = 100
