@@ -7,7 +7,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 FILES = ["farmsim/__init__.py", "farmsim/stvm.py", "farmsim/tags.py", "farmsim/weather.py", "farmsim/plant.py",
-         "farmsim/bench.py", "farmsim/faults.py", "farmsim/crops.py", "farmsim/webdemo.py", "farmsim/progress.py", "farmsim/decor.py", "farmsim/ranch.py",
+         "farmsim/bench.py", "farmsim/faults.py", "farmsim/diagnose.py", "farmsim/crops.py", "farmsim/webdemo.py", "farmsim/progress.py", "farmsim/decor.py", "farmsim/ranch.py",
          "farmsim/mushroom.py", "farmsim/story.py", "farmsim/machines.py", "farmsim/endeavours.py", "farmsim/vehicles.py", "farmsim/projects.py", "farmsim/dialogue.py", "farmsim/talkdata.py", "farmsim/talk_neighbours.py", "farmsim/talk_elders.py", "farmsim/talk_market.py", "farmsim/talk_road.py", "farmsim/talk_faith.py", "farmsim/talk_outsiders.py", "farmsim/cutscenes.py",
          "plc/greenhouse.st"]
 FILES[-1:-1] = sorted(p.relative_to(ROOT).as_posix() for p in (ROOT / "farmsim").glob("cuts_*.py"))   # the cutscene writers' modules

@@ -53,10 +53,10 @@ def test_web04_commands_and_challenge():
     assert cmd(d, cmd="challenge", action="start")["ok"]
     hidden = d.challenge["fault"]
     s = json.loads(d.state())
-    assert s["faults"] == [] and s["challenge"]["truth"] is None
+    assert s["faults"] == [] and s["challenge"]["clues"] == [] and "truth" not in s["challenge"]
     assert not cmd(d, cmd="fault", name="p201_trip", on=True)["ok"], "locked during the challenge"
     cmd(d, cmd="challenge", action="hint")
-    assert json.loads(d.state())["challenge"]["field"] is not None
+    assert json.loads(d.state())["challenge"]["rung"] == 1, "Kak Yuni's first hint"
     r = cmd(d, cmd="challenge", action="answer", fault=hidden)["result"]
     assert r["correct"] and hidden not in d.b.plant.faults
     cmd(d, cmd="challenge", action="start")

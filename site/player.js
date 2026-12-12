@@ -391,6 +391,8 @@
                bed0: ["bed 1", "bed"], bed1: ["bed 2", "bed"], bed2: ["bed 3", "bed"], bed3: ["bed 4", "bed"], thermo: ["the thermometer", "climate"],
                sensors: ["the weather sensors", "climate"], vent: ["the roof vent", "climate"], fans: ["the fans", "climate"], pad: ["the pad wall", "climate"]};
   const notes = {};                      // what the multimeter found, per greenhouse, while a fault is being hunted
+  const ASM_OF = {tank: "t201", jugA: "tka", jugB: "tkb", jugC: "tkac", pump: "p201", pipe: "main", strainer: "strainer", valve: "xv301",
+                  bed0: "z1", bed1: "z2", bed2: "z3", bed3: "z4", thermo: "sbox", sensors: "wx", vent: "vent", fans: "fans", pad: "pad"};   // its part in the scene window
   const panel = (dev, i) => () => DEV[dev][1] === "bed" ? openPop("bed", i, +dev.slice(3)) : openPop(DEV[dev][1], i);
   function readings(i, dev) {           // [text, ok] rows: what you see on site next to what the PLC says
     const hs = S.houses[i], fd = hs.field, m = fd.meter, p = hs.plc, ck = fd.checks;
@@ -427,7 +429,8 @@
     if (rep) return rep.missing.length
       ? {verb: `Needs ${rep.missing.map(nameOf).join(", ")}`, run: panel(dev, i)}
       : {verb: `Repair: ${FT[rep.fault].title}`, tool: "wrench", pose: "use", ms: 600, spark: true, run: () => Games.play(rep.fault, i)};
-    if (f.trouble && f.trouble.house === i) return {verb: `Inspect ${DEV[dev][0]}`, tool: "meter", pose: "use", ms: 800, run: () => inspect(i, dev, x, y)};
+    if (f.trouble && f.trouble.house === i) return {verb: `Inspect ${DEV[dev][0]}`, tool: "meter", pose: "use", ms: 800,
+      run: () => window.Diagnose ? Diagnose.open(i, ASM_OF[dev]) : inspect(i, dev, x, y)};
     return normal;
   }
   const check = (i, dev, x, y, extra) => () => { card(x, y, DEV[dev][0].toUpperCase(), readings(i, dev)); panel(dev, i)(); if (extra) extra(); };

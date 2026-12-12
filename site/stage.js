@@ -426,7 +426,7 @@ const Stage = (() => {
   const seen = id => ((S.farm.talk && S.farm.talk.seen) || []).includes(id);
   function idle() {
     return !!(S && META && META.talk && !run && !queue.length && !pop && !Cinema.busy() && !document.body.classList.contains("cine")
-      && !(window.Games && Games.open()) && !(window.Fanfare && Fanfare.busy()) && !(typeof tour !== "undefined" && tour)
+      && !(window.Games && Games.open()) && !(window.Fanfare && Fanfare.busy()) && !(typeof tour !== "undefined" && tour) && !(window.Diagnose && Diagnose.isOpen())
       && S.farm.story.keeps.includes("notebook") && !(say.cur && say.cur.choices) && absMin() - lastCut >= GAP);
   }
   const markSeen = id => { const t = S.farm.talk = S.farm.talk || {}; t.seen = t.seen || []; if (!t.seen.includes(id)) t.seen.push(id); };

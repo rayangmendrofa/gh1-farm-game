@@ -1,7 +1,7 @@
 // The story's big beats, animated: a villager's story step (their portrait on a ribbon, the step stamped in, the pips,
 // the rewards flying to the Story button), a notebook page done (the book opens, the ticks, a red DONE, the page turns
 // and the next one is written in), a small tick when one need of an open goal is met, and a gold "!" when someone has a
-// new story for you. Each plays before its scene, one at a time; a tap skips. Pixel art drawn in code, sounds synthesised.
+// new story for you (its notice card is Notify's). Each plays before its scene, one at a time; a tap skips. Pixel art drawn in code, sounds synthesised.
 // Shared helpers (g, R, disc, paintOn, wordImage, S, META, scene, cam, VW, Portrait, Village, needText, rewardText,
 // npcName, icoSrc, tone, hiss, sfx, toast, Cinema, Stage, Games) come from the other scripts.
 const Fanfare = (() => {
@@ -34,16 +34,7 @@ const Fanfare = (() => {
       #fanfare.out{animation:fanOut .35s steps(5) forwards} @keyframes fanOut{to{opacity:0}}
       #fanfare canvas{image-rendering:pixelated} .fanIco{position:fixed;z-index:48;width:32px;height:32px;image-rendering:pixelated;pointer-events:none;filter:drop-shadow(2px 2px 0 #070914)}
       .fanPulse{animation:fanPulse .6s steps(4)} @keyframes fanPulse{30%{transform:scale(1.25);filter:brightness(1.6)}}
-      #fanOpen{position:fixed;left:50%;top:calc(var(--hud,64px) + 8px);z-index:42;display:flex;align-items:center;gap:10px;padding:8px 16px 8px 8px;transform:translate(-50%,-140%);
-        background:var(--win);box-shadow:0 0 0 3px var(--edge),0 0 0 5px var(--gold),0 6px 0 5px rgba(0,0,0,.35);pointer-events:auto;cursor:pointer;max-width:92vw}
-      #fanOpen.in{animation:fanDown .45s steps(5) forwards} #fanOpen.up{animation:fanUp .4s steps(4) forwards}
-      @keyframes fanDown{to{transform:translate(-50%,0)}} @keyframes fanUp{from{transform:translate(-50%,0)}to{transform:translate(-50%,calc(-100% - var(--hud,64px) - 24px));visibility:hidden}}
-      #fanOpen img{width:48px;height:54px;image-rendering:pixelated;background:radial-gradient(circle at 50% 40%,#5a8fd0,#2a3a6a 75%);box-shadow:0 0 0 2px var(--edge)}
-      #fanOpen .bang{font-size:34px;color:var(--gold);text-shadow:3px 3px 0 var(--edge);animation:fanBang .7s steps(6) 2;margin:0 2px}
-      @keyframes fanBang{0%{transform:scale(.2)}40%{transform:scale(1.5) rotate(-8deg)}70%{transform:scale(.9)}100%{transform:scale(1)}}
-      #fanOpen b{display:block;color:var(--gold);letter-spacing:1px;font-size:13px} #fanOpen span{font-size:14px}
-      .fanBang{position:fixed;z-index:3;pointer-events:none;image-rendering:pixelated;transform:translate(-50%,-100%)}
-      body.staging #fanOpen,body.cine #fanOpen{visibility:hidden}`;
+      .fanBang{position:fixed;z-index:3;pointer-events:none;image-rendering:pixelated;transform:translate(-50%,-100%)}`;
     document.head.append(css);
     el = document.createElement("div"); el.id = "fanfare"; el.hidden = true;
     el.innerHTML = `<canvas width="${W}" height="${H}"></canvas>`;
@@ -239,48 +230,40 @@ const Fanfare = (() => {
     setTimeout(() => { if (!run) { el.hidden = true; el.className = ""; } }, 360);
     if (r.then) { handing++; setTimeout(() => { try { r.then(); } catch (e) { console.warn(e); } finally { handing--; } }, 120); }
   }
-  const quiet = () => !(window.Stage && Stage.busy()) && !Cinema.busy() && !document.body.classList.contains("cine") && !(window.Games && Games.open());
+  const quiet = () => !(window.Stage && Stage.busy()) && !Cinema.busy() && !document.body.classList.contains("cine") && !(window.Games && Games.open())
+    && !(window.Diagnose && Diagnose.isOpen());   // never over the troubleshooting window: it waits until that closes
   setInterval(() => {                   // the next one starts once everything else has been quiet for a moment
     if (run || !queue.length) { if (!run && !queue.length) idleSince = 0; return; }
     if (!quiet()) { idleSince = 0; return; }
     if (!idleSince) { idleSince = performance.now(); return; }
     if (performance.now() - idleSince < 450) return;
-    const it = queue.shift();
-    if (it.kind === "open") showOpen(it.ev); else start(it);
+    start(queue.shift());
   }, 120);
 
-  // ---------------------------------------------------------------- (d) a new story: a gold "!" over them and a banner
-  let banner = null;
-  function showOpen(ev) {
-    build(); play("open");
-    if (!banner) { banner = document.createElement("div"); banner.id = "fanOpen"; document.body.appendChild(banner); banner.onclick = () => banner.classList.replace("in", "up"); }
-    const pic = Portrait.has(ev.who) ? Portrait.url(ev.who, "happy") : Farmer.portrait(ev.who);
-    banner.innerHTML = `<img src="${pic}" alt=""><div class="bang">!</div><div><b>${esc(npcName(ev.who).toUpperCase())} HAS A STORY FOR YOU</b><span>“${esc(ev.title)}”</span></div>`;
-    banner.className = ""; void banner.offsetWidth; banner.className = "in";
-    setTimeout(() => banner.classList.contains("in") && banner.classList.replace("in", "up"), 3400);
-    bangOver(ev.who);
-  }
+  // ---------------------------------------------------------------- (d) a new story: a gold "!" hops over them (the notice itself is Notify's card)
   function bangOver(who) {              // over their head in the village, if you can see them
-    if (scene !== "village" || !window.Village) return;
+    if (scene !== "village" || !window.Village) return false;
     const p = Village.people().find(q => q.id === who && q.shown !== false);
-    if (!p) return;
+    if (!p) return false;
     const c = canvas2(9, 13), x = c.getContext("2d");
     x.fillStyle = "#070914"; x.fillRect(0, 0, 9, 13); x.fillStyle = "#f2c14e"; x.fillRect(1, 1, 7, 11); x.fillStyle = "#5a3a10"; x.fillRect(3, 2, 3, 6); x.fillRect(3, 9, 3, 2);
     const im = document.createElement("img"); im.src = c.toDataURL(); im.className = "fanBang"; document.body.appendChild(im);
-    const t0 = performance.now();
+    const t0 = performance.now(), st = im.style;
     const step = now => {
       const a = (now - t0) / 2400, b = $("farm").getBoundingClientRect(), k = b.width / VW;
       if (a >= 1 || !b.width) { im.remove(); return; }
       const hop = Math.abs(Math.sin(a * Math.PI * 4)) * 10 * (1 - a), s = k * (a < 0.08 ? a / 0.08 * 2 : 2 - Math.min(1, (a - 0.08) * 5) * 0.6);
-      Object.assign(im.style, {left: b.left + (p.x - cam.x) * k + "px", top: b.top + (p.y - cam.y - 40) * k - hop * k + "px", width: 9 * s + "px", height: 13 * s + "px", opacity: a > 0.85 ? (1 - a) / 0.15 : 1});
+      st.left = b.left + (p.x - cam.x) * k + "px"; st.top = b.top + (p.y - cam.y - 40) * k - hop * k + "px";
+      st.width = 9 * s + "px"; st.height = 13 * s + "px"; st.opacity = a > 0.85 ? (1 - a) / 0.15 : 1;
       requestAnimationFrame(step);
     };
     requestAnimationFrame(step);
+    return true;
   }
 
   // ---------------------------------------------------------------- (c) one need met: a tick, a chime, the Story button nods
   let prev = null, lastTick = 0;
-  const fired = new Set(), pending = [];
+  const fired = new Set();
   const met = n => n.have >= n.need;
   function needLabel(n) { try { return needText(n); } catch { return "a goal"; } }
   function watch() {
@@ -289,24 +272,26 @@ const Fanfare = (() => {
     for (const [w, c] of Object.entries(sy.chains || {})) snap.chains[w] = {done: c.done, open: c.open, ok: (c.needs || []).map(met)};
     if (prev) {
       if (snap.ch === prev.ch) snap.needs.forEach((ok, j) => { const key = `ch${snap.ch}:${j}`;
-        if (ok && prev.needs[j] === false && !fired.has(key)) { fired.add(key); pending.push(`Notebook: ${needLabel(sy.needs[j])}`); } });
+        if (ok && prev.needs[j] === false && !fired.has(key)) { fired.add(key); goal(key, 0, `Notebook · ${needLabel(sy.needs[j])}`); } });
       for (const [w, c] of Object.entries(snap.chains)) {
         const p = prev.chains[w];
         if (!p || p.done !== c.done || !c.open || !p.open) continue;
         c.ok.forEach((ok, j) => { const key = `${w}${c.done}:${j}`;
-          if (ok && p.ok[j] === false && !fired.has(key)) { fired.add(key); pending.push(`${npcName(w)}'s story: ${needLabel(sy.chains[w].needs[j])}`); } });
+          if (ok && p.ok[j] === false && !fired.has(key)) { fired.add(key); goal(key, w, `${npcName(w)} · ${needLabel(sy.chains[w].needs[j])}`); } });
       }
     }
     prev = snap;
+  }
+  function goal(key, who, title) {      // a chime and a nod now; the card waits its turn in Notify's queue
     const now = performance.now();
-    if (pending.length && now - lastTick > 2600 && !run && quiet() && !document.body.classList.contains("staging")) {
-      lastTick = now;
-      const msg = pending.length > 2 ? `✔ ${pending[0]} (+${pending.length - 1} more)` : `✔ ${pending[0]}`;
-      pending.splice(0, pending.length > 2 ? pending.length : 1);
-      play("chime"); toast(msg);
+    if (now - lastTick > 1200) {
+      lastTick = now; play("chime");
       const [btn] = target();
       if (btn) { btn.classList.remove("fanPulse"); void btn.offsetWidth; btn.classList.add("fanPulse"); }
     }
+    if (window.Notify) Notify.push({kind: "need", key: "need:" + key, who: who || "", title,
+      tap: who ? {pop: "story", tab: "people", who} : {pop: "story", tab: "notebook"}});
+    else toast("✔ " + title);
   }
   setInterval(() => { try { watch(); } catch (e) { console.warn("fanfare watch", e); } }, 300);
 
@@ -315,8 +300,11 @@ const Fanfare = (() => {
     chapter: (ev, then) => { const chs = META.story.chapters, m = Math.min(6, (chs[ev.chapter].needs || []).length), nx = chs[ev.chapter + 1];
       const chars = nx ? pageText(nx, ev.chapter).join("").length + 12 : 0;
       queue.push({kind: "chapter", ev, then, dur: chapterT1(m) + (nx ? 850 + chars * 22 + 800 : 1400)}); },
-    open: ev => queue.push({kind: "open", ev}),
-    busy: () => !!run || handing > 0 || queue.some(q => q.kind !== "open"),
+    open: ev => {                       // kept for old callers: the card goes through Notify, the "!" hops here
+      if (window.Notify) Notify.push({kind: "open", key: `open:${ev.who}:${ev.step}`, who: ev.who, title: ev.title, tap: {pop: "story", tab: "people", who: ev.who}});
+      bangOver(ev.who); },
+    point: who => bangOver(who),
+    busy: () => !!run || handing > 0 || queue.length > 0,
   };
 })();
 window.Fanfare = Fanfare;               // the other scripts look for it as window.Fanfare

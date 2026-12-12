@@ -170,7 +170,8 @@ const Cinema = (() => {
   const waiting = [];
   const asking = () => [say.cur, ...say.queue].some(n => n && n.choices);   // a question waits for its answer, even in a hidden box
   const sceneOn = () => asking() || (!$("guide").classList.contains("min") && ((say.cur && say.cur.scene) || say.queue.some(n => n.scene)));
-  const free = () => !run && !gap && !document.body.classList.contains("cine") && !(window.Stage && Stage.busy()) && !sceneOn();
+  const free = () => !run && !gap && !document.body.classList.contains("cine") && !(window.Stage && Stage.busy()) && !sceneOn()
+    && !(window.Diagnose && Diagnose.isOpen());   // its lines would sit hidden under the troubleshooting window
   function moment(m, front) {
     if (!free()) { if (front) waiting.unshift(m); else waiting.push(m); return; }      // never over another scene, nor over lines (or a choice) still in the speech box
     open({where: m.where, mode: m.night ? "night" : Scenes.modeNow(), rain: !!m.rain, until: performance.now() + 2600, done: () => scene(m)});

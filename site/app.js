@@ -1797,8 +1797,8 @@ function camTo(h) { camPlot(HOUSE_PLOTS[h]); }
 let lastT = 0, frameDt = 0.016, worldT = 0;
 function worldShown(t) {                // nothing to paint under a staged cutscene or the "turn your phone" screen (both opaque);
   if (document.body.classList.contains("staging")) return false;   // under a fanfare's dimmed veil, a few times a second
-  const rot = document.getElementById("rotate"), fan = document.getElementById("fanfare");
-  if (rot && !rot.hidden) return false;
+  const rot = document.getElementById("rotate"), fan = document.getElementById("fanfare"), dg = document.getElementById("dg");
+  if ((rot && !rot.hidden) || (dg && !dg.hidden)) return false;   // the troubleshooting window is opaque too
   if (fan && !fan.hidden && t - worldT < 125) return false;
   frameDt = Math.min(0.1, (t - worldT) / 1000 || 0.016); worldT = t;   // the herd and the fish step by the time since they were last drawn
   return true;
@@ -2349,7 +2349,7 @@ function rewardText(r) {
     k === "keep" ? `“${keepName(a)}”` : k === "letter" ? `a letter from ${(META.story.letters[a] || [])[2] || "Nenek"}` :
     k === "seeds" ? `${b} packet${b > 1 ? "s" : ""} of ${cropName(a).toLowerCase()} seed` : k === "cosmetic" ? META.cosmetics.find(c => c.id === a).title.toLowerCase() : "").filter(Boolean).join(", ");
 }
-let storyBegun = false, stab = "notebook";
+let storyBegun = false, stab = "notebook", storyFresh = null;   // storyFresh: people whose story was new when the Story window opened
 function playEnding(done) {             // the last page: the drive to Toyawa airport, as a film like the intro (lines, pictures and card as the farm resolved them)
   const e = S.farm.story.ending;
   if (!e) { if (done) done(); return; }
@@ -2426,7 +2426,7 @@ function npcSays(id, face) {          // what someone says when you walk up and 
   if (!T) return mine || "Hello!";
   const fv = f.favour, hv = f.hearts[id] || 0, tier = hv >= 6 ? 2 : hv >= 2 ? 1 : 0;
   const tale = S.farm.story.chains[id], st = tale && tale.open && stepOf(id, tale.done);
-  if (st && storyAsked[id] !== f.calendar.day) { storyAsked[id] = f.calendar.day; return lastSaid[id] = st.ask; }   // their request once a day; then they just talk
+  if (st && storyAsked[id] !== f.calendar.day) { storyAsked[id] = f.calendar.day; if (window.Notify) Notify.seen("open:" + id + ":"); return lastSaid[id] = st.ask; }   // their request once a day; then they just talk
   const P = (META.talk && META.talk.pools[id]) || {};
   if (fv && fv.who === id && fv.got < fv.n)
     return lastSaid[id] = (P.ask || T.ask).replace("{what}", fv.crop ? `${num(fv.n)} kg of ${cropName(fv.crop).toLowerCase()}` : `${fv.n} ${PRODUCT[fv.product][1]} of ${PRODUCT[fv.product][0].toLowerCase()}`).replace("{day}", fv.due + 1);
@@ -2439,12 +2439,12 @@ function say2(id, line, m = "happy", face) {                       // a neighbou
   guide(line, m, true, {id, face: face || id, name: FACE_NAME[face] || npcName(id), at: {scene, x: P.x, y: P.y}});
 }
 // done: optional check that is true once the problem is sorted; the line then closes by itself (and a queued one is dropped)
-function guide(textLine, m = "happy", urgent = false, who = null, done = null) {
+function guide(textLine, m = "happy", urgent = false, who = null, done = null, act = null) {   // act: {label, run}, a button on the line
   if (!textLine) return;                // a missing line must never stop the frame loop
   if (urgent) { if (say.cur && (say.cur.scene || (say.cur.choices && say.cur.choices.story))) { say.queue.unshift(say.cur); }   // a scene line or a choice waits behind the urgent line
-    say.queue.unshift({text: textLine, m, who, done}); nextLine(); $("guide").classList.remove("min"); $("sayHide").textContent = "Hide"; return; }
+    say.queue.unshift({text: textLine, m, who, done, act}); nextLine(); $("guide").classList.remove("min"); $("sayHide").textContent = "Hide"; return; }
   while (say.queue.filter(n => !n.scene).length > 3) say.queue.splice(say.queue.findIndex(n => !n.scene), 1);   // tips go stale; keep the newest (a story scene stays whole)
-  say.queue.push({text: textLine, m, who, done});
+  say.queue.push({text: textLine, m, who, done, act});
   if (!say.cur) nextLine();
   else $("sayNext").hidden = false;
 }
@@ -2453,7 +2453,8 @@ function nextLine() {
   if (n) { say.cur = n; mood = n.m; say.t0 = performance.now(); say.shown = -1;
     $("guide").querySelector(".who").textContent = n.who ? n.who.name.toUpperCase() : "FARMER";
     $("guide").classList.toggle("npc", !!n.who);
-    $("sayMore").hidden = !(n.who && META.neighbours.some(x => x.id === n.who.id)); }
+    $("sayMore").hidden = !(n.who && META.neighbours.some(x => x.id === n.who.id));
+    const sa = $("sayAct"); if (sa) { sa.hidden = !n.act; if (n.act) sa.textContent = n.act.label; } }
   $("sayNext").hidden = !say.queue.length;
   taleBtn();
   if (typeof Talk !== "undefined") Talk.show(say.cur);
@@ -2568,6 +2569,7 @@ function taleBtn() {                   // the gold button in the speech box: fin
 }
 $("sayTale").onclick = () => { const id = say.cur && say.cur.tale; if (id) { $("sayTale").hidden = true; send({cmd: "story", action: "step", who: id}); } };
 $("sayMore").onclick = () => { const w = say.cur && say.cur.who; if (w) openPop("neighbours", 0, w.id); };
+if ($("sayAct")) $("sayAct").onclick = () => { const a = say.cur && say.cur.act; if (a) a.run(); };
 $("sayNext").onclick = () => {
   if (say.cur && say.shown < say.cur.text.length) say.t0 = -1e9;           // finish typing first
   else if (!Talk.waiting()) nextLine();
@@ -2713,16 +2715,16 @@ function onEvent(ev) {
     toast(`New seed: ${ev.crops.map(cropName).join(", ")}`);
     guide(`New seed unlocked: ${ev.crops.map(cropName).join(" and ")}! The tree button at the top shows what comes after it.`, "starstruck");
   } else if (ev.type === "roadblock") {
-    guide(`Wait! ${ev.why} Look around ${hn(ev.house)}, open the equipment that looks wrong and diagnose it. ${ev.title} gets built when you find it.`, "nervous", true, null, () => !S.farm.trouble);
+    guide(`Wait! ${ev.why} Look around ${hn(ev.house)}, check the equipment that looks wrong and diagnose it. ${ev.title} gets built when you find it.`, "nervous", true, null, () => !S.farm.trouble, investigate(ev.house));
     camTo(ev.house); closePop();
   } else if (ev.type === "problem") {
-    guide(`Something's not right in ${hn(ev.house)}. Look around: anything odd? Open the equipment and diagnose it. +${META.problem_reward} coins if you're right.`, "nervous", true, null, () => !S.farm.trouble);
+    guide(`Something's not right in ${hn(ev.house)}. Look around: anything odd? Investigate: check the parts, then name what failed. +${META.problem_reward} coins when it's repaired, and a bonus for a sharp diagnosis.`, "nervous", true, null, () => !S.farm.trouble, investigate(ev.house));
     camTo(ev.house);
-  } else if (ev.type === "practice") guide(`Practice: I've hidden a fault in ${hn(ev.house)}. Find it.`, "determined");
+  } else if (ev.type === "practice") guide(`Practice: I've hidden a fault in ${hn(ev.house)}. Find it.`, "determined", false, null, () => !S.farm.trouble, investigate(ev.house));
   else if (ev.type === "problem_solved" && ev.by === "yuni") { /* Kak Yuni found it; her repair line follows */ }
   else if (ev.type.endsWith("_solved")) {
     guide(`Right, it's ${ev.fault}! Now it needs fixing` + (ev.needs.length ? `: we still need ${ev.needs.map(nameOf).join(" and ")} from the market. ` : `, and we have what it takes. `) +
-      `Repair it on the same panel${ev.type === "problem_solved" ? ` for +${META.problem_reward} coins` : ""}, or hire the technician.`, ev.needs.length ? "thinking" : "determined", true, null,
+      `Repair it from the problem window or the equipment panel${ev.type === "problem_solved" ? ` for +${META.problem_reward} coins` : ""}, or hire the technician.`, ev.needs.length ? "thinking" : "determined", true, null,
       () => !S.farm.repairs.some(r => r.house === ev.house && r.item === ev.item));
   } else if (ev.type === "vehicle") {
     sfx.fanfare();
@@ -2820,17 +2822,29 @@ function onEvent(ev) {
   } else if (ev.type === "chapter_done") {
     const title = ev.title || META.story.chapters[ev.chapter].title, quiet = ev.ending || ev.played;   // the Ladunö was played live; the last page's film has played
     if (window.Fanfare && !quiet) Fanfare.chapter(ev, () => storyMoment("ch", ev.chapter, ev.scene));   // the notebook's own animation, then the scene
-    else { sfx.fanfare(); toast(`Notebook: “${title}” · ${rewardText(ev.reward)}`); if (!quiet) storyMoment("ch", ev.chapter, ev.scene); }
+    else { notify({kind: "page", key: `page:ch${ev.chapter}`, kicker: `NOTEBOOK · PAGE ${ev.chapter + 1} DONE`, title, tap: {pop: "story", tab: "notebook"}},
+                  () => { sfx.fanfare(); toast(`Notebook: “${title}” · ${rewardText(ev.reward)}`); }); if (!quiet) storyMoment("ch", ev.chapter, ev.scene); }
   } else if (ev.type === "story_step") {
-    if (ev.post) { sfx.coin(); toast(`By post from ${npcName(ev.who)}: “${ev.title}” · ${rewardText(ev.reward)}`); }   // his news came by letter
+    if (window.Notify) Notify.drop("need:" + ev.who);              // its "goal met" notes are moot now
+    if (ev.post) notify({kind: "post", key: `post:${ev.who}:${ev.step}`, who: ev.who, title: ev.title, tap: {pop: "story", tab: "people", who: ev.who}},
+                        () => { sfx.coin(); toast(`By post from ${npcName(ev.who)}: “${ev.title}” · ${rewardText(ev.reward)}`); });   // his news came by letter
     else if (window.Fanfare) Fanfare.step(ev, () => storyMoment(ev.who, ev.step, ev.scene));
     else { sfx.coin(); toast(`${npcName(ev.who)}: “${ev.title}” · ${rewardText(ev.reward)}`); storyMoment(ev.who, ev.step, ev.scene); }
+    const c2 = S.farm.story.chains[ev.who], st2 = c2 && c2.open && !(S.farm.story.away || []).includes(ev.who) && stepOf(ev.who, c2.done);
+    if (st2 && !S.farm.events.some(e => e.type === "story_open" && e.who === ev.who))   // hearts already past the next step: it opens now, with no event of its own
+      onEvent({type: "story_open", who: ev.who, step: c2.done, title: st2.title});
   } else if (ev.type === "beat") storyBeat(ev);
-  else if (ev.type === "note") { sfx.click(); toast(`Grandpa's margin: “${ev.text}”`, "pencil"); }
-  else if (ev.type === "letter") { sfx.coin(); toast(`A letter from ${ev.from}: “${(META.story.letters[ev.id] || [""])[0]}” (Story book, Letters)`); }
-  else if (ev.type === "fund") { sfx.fanfare(); toast(`${ev.title} · ${num(ev.cost)} coins`); }
-  else if (ev.type === "page") { sfx.fanfare(); toast(`The second notebook: “${ev.title}”`); }
-  else if (ev.type === "story_open") { if (window.Fanfare) Fanfare.open(ev); else toast(`${npcName(ev.who)} has a story to tell you: “${ev.title}”. Look for the gold !`); }
+  else if (ev.type === "note") notify({kind: "note", key: "note:" + ev.id, title: `“${ev.text}”`, tap: {pop: "story", tab: "margins"}},
+                                      () => { sfx.click(); toast(`Grandpa's margin: “${ev.text}”`, "pencil"); });
+  else if (ev.type === "letter") { const lt = (META.story.letters[ev.id] || [""])[0];
+    notify({kind: "letter", key: "letter:" + ev.id, from: ev.from, title: lt, tap: {pop: "story", tab: "letters"}}, () => { sfx.coin(); toast(`A letter from ${ev.from}: “${lt}”`); }); }
+  else if (ev.type === "fund") notify({kind: "fund", key: "fund:" + ev.id, title: `${ev.title} · ${num(ev.cost)} coins`, tap: {pop: "story", tab: "notebook"}},
+                                      () => { sfx.fanfare(); toast(`${ev.title} · ${num(ev.cost)} coins`); });
+  else if (ev.type === "page") notify({kind: "page", key: "page:" + ev.id, kicker: "SECOND NOTEBOOK", title: ev.title, tap: {pop: "story", tab: "notebook"}},
+                                      () => { sfx.fanfare(); toast(`The second notebook: “${ev.title}”`); });
+  else if (ev.type === "story_open") { notify({kind: "open", key: `open:${ev.who}:${ev.step}`, who: ev.who, title: ev.title, tap: {pop: "story", tab: "people", who: ev.who}},
+                                              () => toast(`${npcName(ev.who)} has a story for you: “${ev.title}”`));
+    if (window.Fanfare && Fanfare.point) Fanfare.point(ev.who); }
   else if (ev.type === "friendship") toast(`${"♥".repeat(Math.min(ev.hearts, 10))} ${npcName(ev.who)}: ${ev.hearts} heart${ev.hearts > 1 ? "s" : ""}`);
   else if (ev.type === "favour_done") {
     sfx.coin(); toast(`${npcName(ev.who)} is delighted · +${num(ev.coins)} coins`);
@@ -2879,22 +2893,26 @@ function once1(key, line, m) { if (!tipsSeen.has(key)) { tipsSeen.add(key); guid
 
 // ---------------------------------------------------------------- panels (open by clicking the equipment)
 const kv = (l, k, cls = "") => `<div class="${cls}"><span>${l}</span><b data-k="${k}"></b></div>`;
+const notify = (it, fallback) => window.Notify ? Notify.push(it) : fallback();   // story news: one card at a time (notify.js)
 function toast(msg, cls) {
   const d = document.createElement("div"), T = $("toast"), G = $("guide"); d.textContent = msg; d.onclick = () => d.remove(); T.appendChild(d);
+  while (T.children.length > 2) T.firstElementChild.remove();   // two at most: a burst never covers the farm
   if (cls) d.className = cls;
   const gb = G.getBoundingClientRect();     // phones: when the speech card is up in the middle, the notice goes just under it
   T.style.top = !G.classList.contains("min") && getComputedStyle(G).position === "fixed" && gb.top < innerHeight / 2 ? `${Math.round(gb.bottom + 4)}px` : "";
+  if (window.Notify) Notify.place();        // a story card up: it moves clear of the notice
   setTimeout(() => d.remove(), cls === "pencil" ? 5200 : 2600);   // Grandpa's margin notes are longer: time to read them
 }
 const BIG = {farm: ["book", "Farm book"], story: ["story", "Story"], market: ["bag", "Market"], trees: ["tree", "Trees"], shroom: ["oyster_i", "Mushrooms"], map: ["map", "Map"],
              neighbours: ["heart", "Neighbours"], bus: ["bus", "Village bus"], calendar: ["calendar", "Calendar"], order: ["basket", "Orders"], more: ["gear", "More"]};   // menus that fill the window
 function openPop(type, h = 0, z = 0) {
-  pop = {type, h, z}; const big = type in BIG;
+  pop = {type, h, z}; storyFresh = null; const big = type in BIG;
   $("pop").classList.toggle("big", big); $("popShade").hidden = !big; $("pop").hidden = false; $("pop").dataset.key = "";
   if (big) $("pop").scrollTop = 0;
   renderPop();
+  if (window.Notify) Notify.refresh();
 }
-function closePop() { pop = null; $("pop").hidden = true; $("popShade").hidden = true; }
+function closePop() { pop = null; storyFresh = null; $("pop").hidden = true; $("popShade").hidden = true; if (window.Notify) Notify.refresh(); }
 $("popShade").onclick = () => closePop();
 
 function spRow(h, name, label) {
@@ -2906,22 +2924,19 @@ function spRow(h, name, label) {
   return `<label>${esc(label)}<b data-k="sp:${name}"></b>
     <input type="range" data-sp="${name}" data-h="${h}" min="${m.lo}" max="${m.hi}" step="${1 / m.scale}" aria-label="${esc(label)}"></label>`;
 }
+const DIAG_ASM = {water: "p201", feed: "tka", climate: "vent", beds: null};    // the part a panel's Investigate opens on
+const investigate = h => ({label: "Investigate ▸", run: () => window.Diagnose && Diagnose.open(h)});
 function diag(h, group) {
   const tr = S.farm.trouble;
   if (!tr || tr.house !== h) return {html: "", key: ""};
   const c = S.houses[h].challenge, kind = {roadblock: "ROADBLOCK", problem: "PROBLEM", practice: "PRACTICE"}[tr.kind];
+  const asm = group === "beds" && pop ? `z${pop.z + 1}` : group ? DIAG_ASM[group] : "cab";
   let html = `<div class="diag"><h3>${kind} IN ${META.house_names[h]}</h3>`;
   if (tr.kind === "roadblock") html += `<div class="note">${esc(tr.title)} gets built when you find it.</div>`;
-  html += `<div class="note">Is it this equipment? Inspect, compare the readings, then name the fault.</div>
-    <div class="row"><button class="btn sm" data-act="inspect" ${c.hints ? "disabled" : ""}>Inspect on site</button></div>`;
-  if (c.truth) html += `<div class="result small">Reference meters: ${fx(c.truth.t_in)} °C · EC ${fx(c.truth.ec, 2)} · pH ${fx(c.truth.ph, 2)} · ${fx(c.truth.flow, 0)} L/h · vent ${fx(c.truth.vent, 0)} %
-      ${Object.entries(c.field).map(([k, ok]) => `<div>${ok ? "✔" : "<b style='color:var(--red)'>✘</b>"} ${esc(k)}</div>`).join("")}</div>`;
-  html += Farmer.notes(h);
-  const opts = (group ? META.groups[group] : META.faults.map(f => f.id)).map(id => `<option value="${id}">${esc(FT[id].title)}</option>`).join("");
-  html += `<div class="row"><select id="dpick" aria-label="Your diagnosis"><option value="">What's wrong?</option>${opts}</select>
-    <button class="btn sm go" data-act="answer">Diagnose</button></div>
-    <div class="row"><button class="btn sm bad" data-act="quit">${tr.kind === "problem" ? `Call the technician (−${META.callout_fee})` : "Give up"}</button></div></div>`;
-  return {html, key: JSON.stringify([tr, c.hints, Farmer.notesKey(h)])};
+  html += `<div class="note">Open the greenhouse scene: check the parts the way a technician would (look, listen, meter, test run…), then name the part and how it failed.${c.n ? ` Notebook: ${c.n} check${c.n > 1 ? "s" : ""}.` : ""}</div>
+    <div class="row"><button class="btn sm go" data-act="investigate" data-v="${asm || ""}">Investigate ▸</button>
+    <button class="btn sm bad" data-act="quit">${tr.kind === "problem" ? `Call the technician (−${META.callout_fee})` : "Give up"}</button></div></div>`;
+  return {html, key: JSON.stringify([tr, c.n, asm])};
 }
 let FT = {};
 const need = (id, have) => `<span class="badge ${have ? "ok" : "bad"}">${have ? "✔" : "✘"} ${esc(nameOf(id))}</span>`;
@@ -2943,8 +2958,8 @@ function repairs(h, group) {
 const pic = src => `<img src="${src}" alt="">`;
 const charPic = (outfit, m = "happy") => SHEETS.includes(outfit) ? `<span class="char" style="background-image:url(img/${outfit}/${m}.png)"></span>`
   : `<img src="${Farmer.sprite(outfit, "down", "idle", 0, "").toDataURL()}" alt="" style="image-rendering:pixelated">`;   // no portrait drawn yet: the walking sprite
-function card({pic: pc = "", title, desc = "", price = null, tag = "", tagc = "", cls = "", why = "", acts = ""}) {
-  return `<div class="card ${cls}">${tag ? `<span class="tag ${tagc}">${tag}</span>` : ""}<div class="pic">${pc}</div><b>${esc(title)}</b>
+function card({pic: pc = "", title, desc = "", price = null, tag = "", tagc = "", cls = "", why = "", acts = "", attrs = ""}) {
+  return `<div class="card ${cls}" ${attrs}>${tag ? `<span class="tag ${tagc}">${tag}</span>` : ""}<div class="pic">${pc}</div><b>${esc(title)}</b>
     ${desc ? `<span class="desc">${desc}</span>` : ""}${price != null ? `<span class="price">${ico("coin")} ${num(price)}</span>` : ""}
     ${why ? `<span class="why">${why}</span>` : ""}${acts ? `<div class="acts">${acts}</div>` : ""}</div>`;
 }
@@ -3502,12 +3517,15 @@ const POPS = {
               META.neighbours.filter(x => !x.builds));
     return {title: "NEIGHBOURS", html, vals: {}, key: JSON.stringify([focus, here, scene, topicNow, f.friends, f.world, fv, f.today, f.produce, f.story])};
   },
-  story() {                             // Grandpa's notebook, the villagers' stories, the margins, keepsakes and the letters
+  story(h, z) {                         // Grandpa's notebook, the villagers' stories, the margins, keepsakes and the letters (z: a person to show)
     const f = S.farm, sy = f.story, M = META.story, chs = M.chapters, n0 = sy.chapter, flags = f.talk.flags, hour = Math.floor(S.clock_min / 60);
+    if (z && !pop.shown) stab = "people";   // opened at a person: their tab, once (the tabs still switch after)
+    const N = window.Notify;
+    if (N) { storyFresh = storyFresh || new Set(); for (const w in sy.chains) if (N.isNew(`open:${w}:${sy.chains[w].done}`)) storyFresh.add(w); }   // "New" stays while the window is open
     const tabs = [["notebook", "story", "Notebook"], ["people", "heart", "People"], ["village", "house", "Village"], ["margins", "story", "Margins"],
                   ["keeps", "check", "Keepsakes"], ["letters", "letter", "Letters"]];
     const fids = Object.keys(M.funds || {});
-    let html = `<div class="tabs">${tabs.map(([k, i, l]) => `<button class="btn ${k === stab ? "on" : ""}" data-act="stab" data-v="${k}">${ico(i)}<span>${l}</span></button>`).join("")}</div>`;
+    let html = `<div class="tabs">${tabs.map(([k, i, l]) => `<button class="btn ${k === stab ? "on" : N && N.tabHas(k) ? "hasNew" : ""}" data-act="stab" data-v="${k}">${ico(i)}<span>${l}</span></button>`).join("")}</div>`;
     if (stab === "notebook") {
       const cur = chs[n0], ok = ready(sy.needs), held = sy.keeps.includes("notebook");
       const status = sy.manual ? "Molaö decides at the Ladunö, one evening soon." : sy.turn === "storm" && ok ? "The wet season is coming."
@@ -3558,8 +3576,8 @@ const POPS = {
           const title = i => esc((stepOf(id, i) || steps[i]).title);
           return card({pic: `<img src="${Farmer.portrait(id)}" alt="">`, title: npcName(id),
             desc: `${steps.map((x, i) => `<span class="${i < c.done ? "built" : ""}">${i < c.done ? "✔ " + title(i) : i === c.done ? (c.open ? "<b>! " + title(i) + "</b>" : st.post ? "✉ " + title(i) : `${st.hearts}♥ · · ·`) : `${x.hearts}♥ · · ·`}</span>`).join("")}`,
-            tag: away ? "Away in Klaten" : !st ? "Story told" : st.post ? "By post" : c.open ? (ready(c.needs) ? "Ready" : "In progress") : `${hv} / ${st.hearts}♥`,
-            tagc: away ? "n" : "", cls: c.open ? "owned" : "",
+            tag: away ? "Away in Klaten" : !st ? "Story told" : st.post ? "By post" : c.open ? (storyFresh && storyFresh.has(id) ? "New" : ready(c.needs) ? "Ready" : "In progress") : `${hv} / ${st.hearts}♥`,
+            tagc: away ? "n" : c.open && storyFresh && storyFresh.has(id) ? "new" : "", cls: c.open ? "owned" : "", attrs: `data-who="${id}"`,
             acts: `${away ? "" : `<button class="btn sm" data-act="open" data-v="neighbours" data-z="${id}">${c.open ? "Find them" : "About"}</button>`}
               ${c.done && !byPost(id, c.done - 1) ? `<button class="btn sm" data-act="replay" data-z="${id}" data-v="${c.done - 1}">Replay</button>` : ""}`});
         }).join("")}</div>`;
@@ -3594,7 +3612,7 @@ const POPS = {
           M.letters[k][2] ? ` <span class="from">from ${esc(M.letters[k][2])}</span>` : ""}<p>${esc(M.letters[k][1])}</p></div>`).join("")}</div>`
         : `<div class="lead">No letters yet. Letters come from Gawalo, and from further away.</div>`;
     }
-    return {title: "STORY", html, vals: {}, key: JSON.stringify([stab, sy, f.hearts, stab === "village" ? [f.projects, f.project_locks, f.coins] : 0,
+    return {title: "STORY", html, vals: {}, key: JSON.stringify([stab, sy, f.hearts, storyFresh ? [...storyFresh] : 0, stab === "village" ? [f.projects, f.project_locks, f.coins] : 0,
       stab === "notebook" ? [fids.map(k => f.coins >= (sy.fund_cost[k] || 0)), hour >= 5 && hour < 12, f.ended, flags.length] : 0, stab === "people" ? [flags.length, f.today.festival] : 0])};
   },
   shroom() {                            // the kumbung: racks of baglogs, the air inside, what to buy
@@ -3916,6 +3934,12 @@ function renderPop() {
     $("pop").scrollTop = top;
     const road = body.querySelector(".road"), cur = road && road.querySelector(".cur");
     if (cur) road.scrollLeft = cur.offsetLeft - road.offsetLeft - road.clientWidth / 2 + cur.offsetWidth / 2;
+    if (pop.type === "story") {
+      const who = !pop.shown && pop.z, c = who && body.querySelector(`[data-who="${who}"]`);
+      if (c) { c.scrollIntoView({block: "center"}); c.classList.add("flash"); }
+      pop.shown = true;                   // later re-renders keep the scroll where the player put it
+      if (window.Notify) Notify.viewed(stab);   // the People tab lists every open story, all tagged New: all of them are read
+    }
   }
   for (const el of body.querySelectorAll("[data-k]")) {
     const k = el.dataset.k;
@@ -3995,8 +4019,7 @@ $("pop").addEventListener("click", e => {
     sh: () => send({cmd: "shroom", action: d.a, sp: d.v, n: +d.n || 1, id: d.id}),
     ride: () => { closePop(); send({cmd: "neighbour", action: "ride", who: "halawa", stop: d.v}); },
     travel: () => { closePop(); Farmer.travel(d.v); },
-    inspect: () => send({cmd: "challenge", action: "hint"}),
-    answer: () => $("dpick").value ? send({cmd: "challenge", action: "answer", fault: $("dpick").value}) : toast("Pick what you think is wrong"),
+    investigate: () => window.Diagnose && Diagnose.open(h, d.v || null),
     quit: () => send({cmd: "challenge", action: "quit"}),
     practice: () => send({cmd: "challenge", action: "start", house: h}),
     problems: () => send({cmd: "problems", on: d.v === "on"}),
@@ -4006,7 +4029,7 @@ $("pop").addEventListener("click", e => {
     cheat: () => runCheat(),
     newfarm: () => {
       if (!confirm("Start a new farm? Coins, buildings, upgrades and achievements in this browser are reset.")) return;
-      store.set("gh1-farm", null); store.set("gh1-tut2", null); tut = 0; storyBegun = false; tipsSeen.clear();
+      store.set("gh1-farm", null); store.set("gh1-tut2", null); store.set("gh1-seen", null); if (window.Notify) Notify.reset(); tut = 0; storyBegun = false; tipsSeen.clear();
       sel = {h: 0, z: 0}; armed = null; closePop(); camPlot("gh1"); Farmer.reset(); send({cmd: "new_farm"});
     },
   }[d.act];
@@ -4021,6 +4044,101 @@ addEventListener("keydown", e => { if (e.key === "Escape" && pop) closePop(); })
 
 // ---------------------------------------------------------------- HUD, lots, seed and item bar
 const changed = (el, key) => { if (el.dataset.key === key) return false; el.dataset.key = key; return true; };
+// ---------------------------------------------------------------- the goals block on the HUD (#qt): what to do next, ticked off as it happens
+// Rows come from the state (no sim fields of its own); the list is rebuilt only when its text changes, never from the frame loop.
+const qtT = (s, v) => window.Notify ? Notify.t(s, v) : s;                  // through the i18n helper, once there is one
+const needCount = n => n.need > 1 && n.k !== "pay" && n.k !== "level" ? `${num(Math.min(n.have, n.need))}/${num(n.need)}` : "";
+const qtSide = matchMedia("(max-height: 520px) and (orientation: landscape)");
+let qtPrev = {}, qtMin = store.get("gh1-qt") === "min";
+function questRows() {
+  const f = S.farm, sy = f.story, M = META.story, rows = [], cur = M.chapters[sy.chapter], away = sy.away || [];
+  const needRows = (needs, pre) => needs.forEach((n, j) => { if (n.k !== "beat") rows.push({q: "nb", key: pre + j, ok: n.have >= n.need, mark: n.have >= n.need ? "✔" : "○", label: needText(n), n: needCount(n)}); });
+  let page = null;
+  if (cur) {
+    const needs = sy.needs || [];
+    page = {n: sy.chapter + 1, met: needs.filter(n => n.k !== "beat" && n.have >= n.need).length, all: needs.filter(n => n.k !== "beat").length};
+    rows.push({q: "nb", sec: true, label: qtT("PAGE {n} · {t}", {n: page.n, t: cur.title.toUpperCase()})});
+    needRows(needs, `ch${sy.chapter}:`);
+    if (ready(needs) && !cur.choose) rows.push({q: "nb", rdy: true, mark: "▸", label: sy.choice ? (M.choice_label[sy.choice] || qtT("Decide"))
+      : sy.manual ? qtT("Molaö decides at the Ladunö") : sy.handover && !sy.waiting ? sy.handover : sy.handover ? qtT("Nearly: a few more things first") : sy.turn === "storm" ? qtT("The wet season is coming.") : qtT("Done! The page turns soon")});
+  } else if (f.ended) {
+    const pg = (M.pages || []).find(x => !sy.pages.includes(x.id));
+    if (pg) { rows.push({q: "nb", sec: true, label: qtT("SECOND NOTEBOOK · {t}", {t: pg.title.toUpperCase()})}); needRows((sy.page_needs || {})[pg.id] || [], `pg${pg.id}:`); }
+  }
+  const tales = Object.entries(sy.chains).filter(([id, c]) => c.open && !away.includes(id)).map(([id, c]) => ({id, c, st: stepOf(id, c.done)}))
+    .filter(x => x.st && !x.st.post).map(x => ({...x, miss: (x.c.needs || []).filter(n => n.k !== "beat" && n.have < n.need)}));
+  tales.sort((a, b) => (a.miss.length === 0 ? 0 : 1) - (b.miss.length === 0 ? 0 : 1));
+  for (const {id, c, st, miss} of tales) {
+    const m = miss[0], wait = !m && st.when === "festival" && !f.today.festival;
+    rows.push({q: "who", who: id, key: `${id}${c.done}`, met: (c.needs || []).length - miss.length, bang: true, rdy: !m, mark: "!",
+      label: `${npcName(id)}: ${m ? needText(m) : st.title}`, n: m ? needCount(m) : wait ? qtT("feast day") : qtT("Ready"), go: true});
+  }
+  for (const k of Object.keys(M.funds || {})) if (sy.fund_open[k] && !sy.funds.includes(k)) {
+    const cost = sy.fund_cost[k] || 0, lock = sy.fund_locks[k];
+    rows.push({q: "nb", mark: "✦", label: M.funds[k].title, n: lock && lock !== "paid" ? "🔒" : `${num(Math.min(f.coins, cost))}/${num(cost)}`, ok: !lock && f.coins >= cost, tip: lock || ""});
+  }
+  const pn = (sy.needs || []).find(n => n.have < n.need && (n.k === "project" || n.k === "projects")), nextOf = p => p.stages[f.projects[p.id] || 0];
+  let pr = null;
+  if (pn && pn.k === "project") pr = META.projects.find(p => p.id === pn.a[0]);
+  else { const c = META.projects.filter(p => nextOf(p) && !f.project_locks[p.id]).sort((a, b) => nextOf(a).cost - nextOf(b).cost)[0]; if (c && (pn || f.coins >= nextOf(c).cost)) pr = c; }
+  if (pr && nextOf(pr)) { const k = f.projects[pr.id] || 0, cost = nextOf(pr).cost;
+    rows.push({q: "vil", mark: "⌂", label: qtT("{t} · stage {k}/{n}", {t: pr.title, k: k + 1, n: pr.stages.length}), n: `${num(Math.min(f.coins, cost))}/${num(cost)}`, ok: f.coins >= cost && !f.project_locks[pr.id]}); }
+  const o = f.order, fv = f.favour;
+  if (o && o.got < o.kg) rows.push({q: "order", mark: "◷", label: qtT("Order: {what}", {what: orderName(o)}), n: `${num(o.got)}/${num(o.kg)} ${orderUnit(o)}`});
+  if (fv && fv.got < fv.n) rows.push({q: "fav", who: fv.who, mark: "♥", label: `${npcName(fv.who)}: ${fv.crop ? cropName(fv.crop) : PRODUCT[fv.product][0]}`,
+    n: `${num(fv.got)}/${num(fv.n)} · ${qtT("day {d}", {d: fv.due + 1})}`});
+  return {rows, page, open: tales.length};
+}
+function renderQuest() {
+  const el = $("qt");
+  if (!el || !S || !META || !S.farm.story) return;
+  const {rows, page, open} = questRows(), side = qtSide.matches, cap = side ? 3 : 5;
+  const body = rows.filter(r => !(r.sec && side)), shown = [];
+  let n = 0;
+  for (const r of body) { if (!r.sec && ++n > cap) break; shown.push(r); }
+  const more = body.filter(r => !r.sec).length - Math.min(n, cap);
+  const sum = page ? `📖 ${qtT("Page {n}", {n: page.n})} · ${page.met}/${page.all}` : open ? qtT("{n} stories", {n: open}) : qtT("✔ All caught up");
+  const key = JSON.stringify([shown, more, sum, open, qtMin]);
+  if (el.hidden) el.hidden = false;
+  if (!changed(el, key)) return;
+  const prev = qtPrev; qtPrev = {};
+  for (const r of rows) if (r.key) { const v = r.met != null ? r.met : r.ok ? 1 : 0; qtPrev[r.key] = v; r.just = r.key in prev && v > prev[r.key]; }
+  $("qtSum").innerHTML = esc(sum) + (open ? ' <span class="bang">!</span>' : "");
+  el.classList.toggle("min", qtMin); el.classList.toggle("calm", !page && !open);
+  $("qtHead").setAttribute("aria-expanded", String(!qtMin)); el.querySelector(".qtArr").textContent = qtMin ? "▸" : "▾";
+  $("qtBody").innerHTML = shown.map((r, i) => r.sec ? `<li class="sec" data-i="${i}">${esc(r.label)}</li>`
+    : `<li class="${r.ok ? "ok " : ""}${r.bang ? "bang " : ""}${r.rdy ? "rdy " : ""}${r.just ? "just" : ""}" data-i="${i}" role="button" tabindex="0" title="${esc(r.tip || r.label)}">`
+      + `<span class="m">${r.mark || ""}</span><span class="l">${esc(r.label)}</span>${r.n ? `<span class="n">${esc(r.n)}</span>` : ""}`
+      + `${r.go ? `<button class="btn sm go" data-go="${r.who}" aria-label="${esc(qtT("Go to {who}", {who: npcName(r.who)}))}">▸</button>` : ""}</li>`).join("")
+    + (more > 0 ? `<li class="more" data-i="more" role="button" tabindex="0">${esc(qtT("+{n} more", {n: more}))} ▸</li>` : "");
+  $("qtBody")._rows = shown; $("qtBody")._more = (body.filter(r => !r.sec)[cap] || {}).q;
+}
+$("qtHead").onclick = () => { qtMin = !qtMin; store.set("gh1-qt", qtMin ? "min" : null); if (S) renderQuest(); };
+function qtTap(e) {
+  const g = e.target.closest("[data-go]");
+  if (g) {                               // walk to the village, or, there, the gold "!" hops over them
+    const who = g.dataset.go;
+    if (scene !== "village") Farmer.travel("village");
+    else if (!(window.Fanfare && Fanfare.point && Fanfare.point(who))) {                                    // not in sight: say where they are
+      const at = Farmer.visitor() === who ? "is over at your farm today" : Village.WHERE && Village.WHERE[who] ? `is at ${Village.WHERE[who]}` : "";
+      if (at) toast(`${npcName(who)} ${at}.`);
+    }
+    return;
+  }
+  const li = e.target.closest("li[data-i]");
+  if (!li) return;
+  const r = li.dataset.i === "more" ? {q: "more"} : ($("qtBody")._rows || [])[+li.dataset.i];
+  if (!r) return;
+  const q = r.q === "more" ? $("qtBody")._more || "nb" : r.q;
+  if (q === "nb") { stab = "notebook"; openPop("story"); }
+  else if (q === "who") { stab = "people"; openPop("story", 0, r.who); }
+  else if (q === "vil") { stab = "village"; openPop("story"); }
+  else if (r.q === "order") { camPlot("home"); openPop("order"); }
+  else if (r.q === "fav") openPop("neighbours", 0, r.who);
+}
+$("qtBody").addEventListener("click", qtTap);
+$("qtBody").addEventListener("keydown", e => { if ((e.key === "Enter" || e.key === " ") && e.target.matches("li[role=button]")) { e.preventDefault(); qtTap(e); } });
+qtSide.addEventListener("change", () => S && renderQuest());
 function renderTop() {
   const f = S.farm;
   const cal = f.calendar, calIco = {clear: "sun", cloudy: "cloud", rain: "rain", storm: "storm"}[f.today.weather];
@@ -4222,13 +4340,16 @@ worker.onmessage = e => {
   if (m.state) {
     const first = !S; S = m.state;
     if (first) { scr().done(); fit(); camPlot("gh1", true); setTimeout(reaskChoice, 1500); }
-    renderTop(); renderBar(); taleBtn();
+    renderTop(); renderBar(); taleBtn(); renderQuest();
     S.farm.events.forEach(onEvent);
+    if (window.Notify) Notify.refresh();
     storyStart(S); tutorial(S); tips(S); renderPop();
+    if (window.Diagnose) Diagnose.onState();
   }
   if (m.reply) {
     const c = m.cmd;
     Farmer.reply(c, m.reply);
+    if (window.Diagnose) Diagnose.reply(c, m.reply);
     if (!m.reply.ok) toast(m.reply.error);
     else if (c.cmd === "harvest" && m.reply.kg > 0) {
       sfx.harvest(); setTimeout(sfx.coin, 150);

@@ -39,7 +39,7 @@ def test_prg01_new_farm_starts_simple():
     assert sorted(GROUPS["water"] + GROUPS["beds"] + GROUPS["feed"] + GROUPS["climate"]) == sorted(WEB_FAULTS)
     assert sorted(FIX) == sorted(WEB_FAULTS), "every fault has a repair"
     m = json.loads(meta())
-    assert len(m["achievements"]) == 57 and len(m["upgrades"]) == 7 and len(m["cosmetics"]) == 30 + len(DECOR)   # 30: with the GH-1 door's names
+    assert len(m["achievements"]) == 58 and len(m["upgrades"]) == 7 and len(m["cosmetics"]) == 30 + len(DECOR)   # 30: with the GH-1 door's names
 
 
 def test_prg02_harvest_pays_and_unlocks():

@@ -32,6 +32,7 @@ from .story import (BEATS, CARD, CHAINS, CHAPTERS, CHOICE_LABEL, DAY_KEYS, DECLI
 from .story import CHOICES as STORY_CHOICES      # not dialogue.CHOICES: the story's own decisions
 from .dialogue import DISLIKES, Talk
 from .dialogue import meta as talk_meta
+from . import diagnose as dg
 from .webdemo import TICKS_PER_MIN, WEB_FAULTS, Demo
 
 # coins per kg, set so a bed earns 15 x (1 + 0.1 x (tier - 1)) coins per growing day (x1.15 for an heirloom), where the
@@ -196,6 +197,8 @@ PROBLEM_CHANCE = 0.3                                    # per simulated daylight
 PROBLEM_REWARD = 150                                    # paid when you repair it yourself
 PET_HEALTH = 10.0                                       # a scratch from the farmer, once a day per pen
 CALLOUT_FEE = 100                                       # a wrong diagnosis: the technician comes and fixes it
+SLEUTH_BONUS = 60                                       # a problem diagnosed in the scene window: up to this, by check efficiency
+SLEUTH_XP = 25                                          # practice and roadblocks: xp per star instead
 CLEAN_FIX_XP = 300                                      # on top of REPAIR_XP: the repair mini-game won cleanly (no slips, quick)
 TECH_FEE = 250                                          # or hire the technician to repair a fault you found
 
@@ -203,6 +206,7 @@ TECH_FEE = 250                                          # or hire the technician
 TOOLS = (("wrench", "Pipe wrench", "Pipes, valves and the vent drive.", 300),
          ("multimeter", "Multimeter", "Motors, sensors and cables.", 500),
          ("ladder", "Ladder", "Anything on the roof.", 400),
+         ("hand_meters", "Hand meters", "Test gauge, EC and pH pens, reference thermometer, clamp-on flowmeter.", 350),
          ("dryer", "Drying rack", "Dries coffee, cocoa and vanilla in the sun: they sell for 50 % more.", 1500))
 PARTS = (("pipe_kit", "Pipe kit", "Fittings, seals and a strainer screen.", 120),
          ("drippers", "Dripper kit", "New drippers for one bed.", 80),
@@ -431,7 +435,8 @@ ACHIEVEMENTS = (
     ("estate", "Estate", "Run three greenhouses."),
     ("engineer", "Engineer", "Install every upgrade."),
     ("detective", "Detective", "Diagnose a fault correctly."),
-    ("sharp_eye", "Sharp eye", "Diagnose a fault without inspecting."),
+    ("sharp_eye", "Sharp eye", "Diagnose a fault in no more checks than a pro would."),
+    ("by_the_book", "By the book", "Prove a no-alarm fault with a reference instrument."),
     ("tuner", "Tuner", "Change a set point yourself."),
     ("night_shift", "Night shift", "Skip a night."),
     ("lesson", "Lesson learned", "Lose a crop. It happens."),
@@ -842,10 +847,11 @@ class Farm(Talk):
         if pool:
             self.start_trouble(hi, self.rng.choice(pool), "problem")
 
-    def start_trouble(self, hi: int, fault: str, kind: str, item=None, title=None):
+    def start_trouble(self, hi: int, fault: str, kind: str, item=None, title=None, quiet=False):
         self.houses[hi]._challenge("start", fault)
         self.trouble = {"house": hi, "kind": kind, "item": item, "title": title}
-        self.events.append({"type": kind, "house": hi, "item": item, "title": title})
+        if not quiet:
+            self.events.append({"type": kind, "house": hi, "item": item, "title": title})
 
     @property
     def level(self) -> int:
@@ -2840,22 +2846,49 @@ class Farm(Talk):
         if not self.trouble:
             raise ValueError("nothing to diagnose right now")
         tr = self.trouble
-        r = self._call(self.houses[tr["house"]], {**m, "house": tr["house"]})
+        h = self.houses[tr["house"]]
+        if a == "inspect":                               # the tools a check needs: the ladder only changes what you see
+            need = dg.TOOL_OF.get(m.get("how"))
+            lent = False
+            if need and need not in self.tools:
+                if need == "hand_meters" and h.challenge and h.challenge.get("lend"):
+                    lent = True                          # Kak Yuni's hand meters, for this one reading
+                else:
+                    raise ValueError(f"needs the {TL[need][1].lower()} (market)")
+            m = {**m, "ladder": "ladder" in self.tools}
+            r = self._call(h, {**m, "house": tr["house"]})
+            if lent and h.challenge:                     # used up only by a reading that went through
+                h.challenge["lend"] = False
+        else:
+            r = self._call(h, {**m, "house": tr["house"]})
         if "result" not in r:
             return r
         self.trouble = None
         res = r["result"]
+        sc = res.get("score")
         if res["correct"]:
             self._award("detective")
-            if not res["hints"]:
+            if (sc["stars"] if sc else 3 if not res["hints"] else 0) == 3:
                 self._award("sharp_eye")
-        fault = self.houses[tr["house"]].challenge_fault
+            if sc and res["level"] == 3 and any(c["how"] in ("gauge", "bucket") and c["id"] in sc["your_clues"]
+                                                for c in res["clues"]):
+                self._award("by_the_book")
+        fault = h.challenge_fault
         ev = {"type": tr["kind"] + ("_solved" if res["correct"] else "_failed"), "house": tr["house"],
               "item": tr["item"], "title": tr["title"], "fault": res["title"]}
         if res["correct"]:                               # found it: it stays broken until it is repaired
-            self.houses[tr["house"]].b.fault(fault, True)
+            h.b.fault(fault, True)
             self.repairs.append({"house": tr["house"], "fault": fault, "kind": tr["kind"], "item": tr["item"]})
             ev["needs"] = self.missing(FIX[fault])
+            if sc:                                       # found in the scene window: the sleuth bonus
+                ev["stars"] = sc["stars"]
+                if tr["kind"] == "problem":
+                    bonus = min(SLEUTH_BONUS, round(SLEUTH_BONUS * sc["k"]))
+                    self.coins += bonus
+                    ev["bonus"] = res["bonus"] = bonus
+                else:
+                    self.gain_xp(SLEUTH_XP * sc["stars"])
+                    ev["xp"] = res["xp"] = SLEUTH_XP * sc["stars"]
         elif tr["kind"] == "problem":
             self.coins = max(0.0, self.coins - CALLOUT_FEE)
         self.events.append(ev)
@@ -2918,6 +2951,7 @@ class Farm(Talk):
             "ranch": self.ranch.save(), "land": self.land, "shroom": self.shroom.save(),
             "tools": self.tools, "parts": self.parts, "owned": self.owned, "style": self.style, "home": self.home,
             "repairs": self.repairs, "order": self.order, "today": self.today, "day": self._day,
+            "trouble": self._trouble_save(),
             "ponds": getattr(self.ranch, "ponds", 0), "produce": self.produce,
             "friends": self.friends, "world": self.world, "favour": self.favour,
             "story": {"chapter": self.chapter, "chains": self.chains, "keeps": self.keeps, "letters": self.letters,
@@ -2928,9 +2962,39 @@ class Farm(Talk):
             "vehicles": self.vehicles, "city": self.city, "ended": self.ended, "week_from": self.week_from,
             "projects": self.projects, "talk": self._talk_save(),
             "clock": self.houses[0].b.plant.clock_min, "open_beds": self.open_beds,
+            "usual": [list(h.usual) for h in self.houses],
             "beds": [[{"crop": b.crop, "variant": b.variant, "days": b.days, "health": b.health, "pest": b.pest}
                       for b in h.beds] for h in self.houses],
         })
+
+    def _trouble_save(self):
+        """A running problem and the clues found so far (the test run is not kept: AUTO comes back on load)."""
+        tr = self.trouble
+        ch = tr and self.houses[tr["house"]].challenge
+        if not ch:
+            return None
+        return {**tr, "fault": ch["fault"], "clues": ch["clues"], "rung": ch["hints"], "attempts": ch["attempts"],
+                "lend": ch["lend"]}
+
+    def _load_trouble(self, t):
+        if not isinstance(t, dict) or t.get("fault") not in WEB_FAULTS or t.get("kind") not in ("problem", "roadblock", "practice"):
+            return
+        hi = t.get("house")
+        if not isinstance(hi, int) or not 0 <= hi < len(self.houses):
+            return
+        if t["kind"] == "roadblock" and t.get("item") not in ROADBLOCKS:
+            return
+        self.start_trouble(hi, t["fault"], t["kind"], t.get("item"), t.get("title"), quiet=True)
+        ch = self.houses[hi].challenge
+        clues = [c for c in t.get("clues") or [] if isinstance(c, dict) and c.get("asm") in dg.ASSEMBLIES
+                 and c.get("how") in dg.METHODS and isinstance(c.get("text"), str)]
+        ch["clues"] = [{"id": f"{c['asm']}.{c['how']}", "asm": c["asm"], "how": c["how"], "k": str(c.get("k", "")),
+                        "v": c.get("v") if isinstance(c.get("v"), dict) else {}, "text": c["text"][:300],
+                        "flag": c.get("flag") if c.get("flag") in dg.RANK else dg.OK, "pending": bool(c.get("pending")),
+                        "t": int(c.get("t", 0))} for c in clues][-dg.MAX_CLUES:]
+        ch["hints"] = max(0, min(3, int(t.get("rung", 0))))
+        ch["attempts"] = 1 if t.get("attempts") else 0
+        ch["lend"] = bool(t.get("lend"))
 
     def _load(self, d: dict):
         if d.get("v") not in (1, 2):
@@ -3058,8 +3122,15 @@ class Farm(Talk):
                     bed.pest = bool(sb.get("pest", False))
             self.houses.append(h)
         day = max(0, int(d.get("day", 0)))                 # the calendar carries on where it was
+        for h, u in zip(self.houses, d.get("usual") or []):   # the usual dosing, learnt before any problem
+            if isinstance(u, list) and len(u) == 4:
+                try:
+                    h.usual = [float(u[0]), float(u[1]), float(u[2]), max(0, int(u[3]))]
+                except (TypeError, ValueError):
+                    pass
         for h in self.houses:
             h.b.plant.day = day
+        self._load_trouble(d.get("trouble"))           # first: starting it clears that house's faults
         for r in d.get("repairs", []):                   # a found fault is still broken after a reload
             if r.get("fault") in FIX and 0 <= int(r.get("house", -1)) < n:
                 self.repairs.append({"house": int(r["house"]), "fault": r["fault"],
@@ -3081,7 +3152,7 @@ def meta() -> str:
                             "parks": sorted(u[5])} for u in UPGRADES],
               "items": [{"id": i[0], "title": i[1], "desc": i[2], "cost": i[3], "minutes": i[4]} for i in ITEMS],
               "groups": GROUPS, "ach_bonus": ACH_BONUS, "problem_reward": PROBLEM_REWARD,
-              "callout_fee": CALLOUT_FEE, "tech_fee": TECH_FEE, "clean_fix_xp": CLEAN_FIX_XP, "fix": FIX,
+              "callout_fee": CALLOUT_FEE, "sleuth_bonus": SLEUTH_BONUS, "tech_fee": TECH_FEE, "clean_fix_xp": CLEAN_FIX_XP, "fix": FIX,
               "tools": [{"id": t[0], "title": t[1], "desc": t[2], "cost": t[3]} for t in TOOLS],
               "parts": [{"id": t[0], "title": t[1], "desc": t[2], "cost": t[3]} for t in PARTS],
               "cosmetics": [{"id": c[0], "slot": c[1], "title": c[2], "cost": c[3], "gift": GIFT_ONLY.get(c[0])} for c in COSMETICS],
