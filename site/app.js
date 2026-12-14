@@ -1839,15 +1839,18 @@ function camAt(wx, wy, now = false) {
 function camPlot(id, now) { const [x, y] = plotXY(id); camAt(x + PW / 2, y + PH / 2, now); }
 function camTo(h) { camPlot(HOUSE_PLOTS[h]); }
 let lastT = 0, frameDt = 0.016, worldT = 0;
-function worldShown(t) {                // nothing to paint under a staged cutscene or the "turn your phone" screen (both opaque);
+function worldShown(t) {                // nothing to paint under a staged cutscene (opaque);
   if (document.body.classList.contains("staging")) return false;   // under a fanfare's dimmed veil, a few times a second
-  const rot = document.getElementById("rotate"), fan = document.getElementById("fanfare"), dg = document.getElementById("dg");
-  if ((rot && !rot.hidden) || (dg && !dg.hidden)) return false;   // the troubleshooting window is opaque too
+  const fan = document.getElementById("fanfare"), dg = document.getElementById("dg");
+  if (dg && !dg.hidden) return false;    // the troubleshooting window is opaque too
   if (fan && !fan.hidden && t - worldT < 125) return false;
   frameDt = Math.min(0.1, (t - worldT) / 1000 || 0.016); worldT = t;   // the herd and the fish step by the time since they were last drawn
   return true;
 }
+let indoorSeen = null;
 function frame(t) {
+  const inside = scene.startsWith("in:");
+  if (inside !== indoorSeen && window.UI) { indoorSeen = inside; UI.state("indoors", inside); }
   layerFrame(t - lastT);
   frameDt = Math.min(0.1, (t - lastT) / 1000 || 0.016); lastT = t;
   if (S && META) {
@@ -1895,19 +1898,23 @@ function drawPlot(t, pid) {
 }
 requestAnimationFrame(frame);
 
-// the canvas fills the screen at a whole-pixel scale; a bigger screen shows more of the farm
+// the canvas fills the screen; each art pixel is a whole number of DEVICE pixels (no shimmer at dpr 1.25, 1.5, 2.625...),
+// the scale is the same upright or sideways, and a bigger screen shows more of the farm
 function fit() {
   const W = innerWidth, H = innerHeight;
   if (!(W > 0 && H > 0)) return;
-  const k = scene.startsWith("in:") ? Math.max(1, Math.min(6, Math.floor(Math.min(W / (Interior.W() + 40), H / (Interior.H() + 44))) + zoomStep))   // a room fills the screen
-                          : Math.max(1, Math.min(6, Math.floor(Math.min(W / 400, H / 300)) + zoomStep));
-  VW = Math.ceil(W / k); VH = Math.ceil(H / k);
+  const dpr = Math.max(1, window.devicePixelRatio || 1), Wd = W * dpr, Hd = H * dpr;
+  const Sd = Math.min(Wd, Hd), Ld = Math.max(Wd, Hd);
+  let kd = scene.startsWith("in:") ? Math.floor(Math.min(Wd / (Interior.W() + 40), Hd / (Interior.H() + 44)))   // a room fills the screen
+                                   : Math.floor(Math.min(Sd / 300, Ld / 400));
+  kd = Math.max(1, Math.min(8 * Math.ceil(dpr), kd + zoomStep));        // a zoom step is one device pixel per art pixel
+  VW = Math.ceil(Wd / kd); VH = Math.ceil(Hd / kd);
   if (cv.width !== VW || cv.height !== VH) { cv.width = VW; cv.height = VH; g.imageSmoothingEnabled = false; }
-  cv.style.width = VW * k + "px"; cv.style.height = VH * k + "px";
+  cv.style.width = VW * kd / dpr + "px"; cv.style.height = VH * kd / dpr + "px";
   cam.tx = clampX(cam.tx); cam.ty = clampY(cam.ty); cam.x = clampX(cam.x); cam.y = clampY(cam.y);
 }
 function zoom(d) { zoomStep = Math.max(-3, Math.min(3, zoomStep + d)); const mx = cam.x + VW / 2, my = cam.y + VH / 2; fit(); camAt(mx, my - 20, true); }
-addEventListener("resize", fit); fit();
+addEventListener("resize", fit); if (window.UI) UI.on("layout", fit); fit();
 
 // ---------------------------------------------------------------- looking around and clicking
 function toWorld(e) {
@@ -2008,11 +2015,14 @@ function audio() {
     if (!C) return null;
     SND.ctx = new C(); SND.out = SND.ctx.createGain(); SND.out.gain.value = SND.on ? 0.55 : 0; SND.out.connect(SND.ctx.destination);
   }
-  if (SND.ctx.state === "suspended") SND.ctx.resume();
+  if (SND.ctx.state !== "running" && SND.ctx.state !== "closed") SND.ctx.resume().catch(() => {});   // iOS also has "interrupted"
+  if (navigator.audioSession) try { navigator.audioSession.type = SND.on ? "playback" : "ambient"; } catch { /* not settable */ }
   return SND.ctx;
 }
 addEventListener("pointerdown", () => audio(), {capture: true});
 addEventListener("keydown", () => audio(), {capture: true});
+document.addEventListener("visibilitychange", () => { if (!document.hidden && SND.ctx) audio(); });   // back from a call or another app
+addEventListener("pageshow", () => { if (SND.ctx) audio(); });
 let noiseBuf = null;
 function noise() {
   if (!noiseBuf) { const c = SND.ctx, b = c.createBuffer(1, c.sampleRate * 2, c.sampleRate), d = b.getChannelData(0); let last = 0;
@@ -2111,26 +2121,47 @@ function musicTrack() {
   const m = S.clock_min;
   return m >= 18 * 60 + 30 || m < 6 * 60 ? "night" : "day";
 }
-function musicTick() {
-  const c = SND.ctx; if (!c || c.state !== "running" || !S || !S.farm) return;
+const MUS_TRACKS = ["day", "night", "story_good", "story_sad"];
+function musicBus() {
+  const c = SND.ctx; if (!c) return null;
   if (!MUS.bus) {
     MUS.bus = c.createGain(); MUS.bus.gain.value = MUS.vol / 100; MUS.bus.connect(SND.out);
     MUS.ext = new Audio().canPlayType('audio/ogg; codecs="opus"') ? "ogg" : "m4a";   // Safari before 18.4 has no Ogg Opus
   }
-  const want = MUS.vol > 0 && !document.hidden ? musicTrack() : null;   // quiet in a background tab
-  if (want === MUS.cur) return;
-  if (want && !MUS.el[want]) {
-    const a = new Audio(`music/${want}.${MUS.ext}`); a.loop = true; a.preload = "auto";
+  return MUS.bus;
+}
+function musicEl(k) {
+  if (!MUS.el[k]) {
+    const c = SND.ctx, a = new Audio(`music/${k}.${MUS.ext}`); a.loop = true; a.preload = "auto";
     const g = c.createGain(); g.gain.value = 0; c.createMediaElementSource(a).connect(g); g.connect(MUS.bus);
-    MUS.el[want] = a; MUS.gn[want] = g;
+    MUS.el[k] = a; MUS.gn[k] = g;
   }
+  return MUS.el[k];
+}
+MUS.unlocked = {};
+addEventListener("pointerdown", () => {   // iOS lets an <audio> play later only if it was started inside a tap: start the track wanted now, silent, then stop
+  if (!audio() || !musicBus() || !SND.on || !(MUS.vol > 0) || !S || !S.farm) return;   // music off: nothing is downloaded
+  const k = musicTrack();
+  if (MUS.unlocked[k]) return;
+  MUS.unlocked[k] = true;                 // one track per tap, only when it is the one playing: no 5 MB burst on mobile data
+  const a = musicEl(k);
+  if (k !== MUS.cur && k !== MUS.want) a.play().then(() => { if (MUS.cur !== k && MUS.want !== k) a.pause(); }).catch(() => { MUS.unlocked[k] = false; });
+}, {capture: true, passive: true});
+function musicTick() {
+  const c = SND.ctx; if (!c || c.state !== "running" || !S || !S.farm) return;
+  musicBus();
+  const want = MUS.vol > 0 && !document.hidden ? musicTrack() : null;   // quiet in a background tab
+  if (want === MUS.cur || (want && want === MUS.want)) return;      // playing, or its play() has not answered yet
+  if (want) musicEl(want);
   const now = c.currentTime;
+  MUS.want = want;
   for (const k in MUS.gn) {
     MUS.gn[k].gain.setTargetAtTime(k === want ? 1 : 0, now, 0.9);              // about a 3 s crossfade
-    if (k === want) MUS.el[k].play().catch(() => {});
-    else { const a = MUS.el[k]; setTimeout(() => { if (MUS.cur !== k) a.pause(); }, 4000); }
+    if (k === want) MUS.el[k].play().then(() => { if (MUS.want === k) MUS.cur = k; })
+      .catch(() => { if (MUS.want === k) MUS.want = null; });                   // refused (no tap yet): the next tick tries again
+    else { const a = MUS.el[k]; setTimeout(() => { if (MUS.cur !== k && MUS.want !== k) a.pause(); }, 4000); }
   }
-  MUS.cur = want;
+  if (!want) MUS.cur = null;
 }
 function setMusicVol(v) {
   MUS.vol = v;
@@ -2227,6 +2258,11 @@ const ICON = {
   "path:brick": ["rrrnrrrn", "nnnnnnnn", "rnrrrnrr", "nnnnnnnn", "rrrnrrrn", "nnnnnnnn", "rnrrrnrr", "nnnnnnnn"],
   "path:planks": ["nnnknnnk", "nnnknnnk", "nnnknnnk", "kkkknnnk", "nnnknnnk", "nnnkkkkk", "nnnknnnk", "nnnknnnk"],
   "path:stone": ["llllllll", "lggglggl", "lggglggl", "llllllll", "ggllgggl", "ggllgggl", "llllllll", "lgglgggl"],
+  zoomin: ["..www...", ".w...w..", "w..y..w.", "w.yyy.w.", "w..y..w.", ".w...wn.", "..www.nn", "......nn"],    // More: zoom in / out
+  zoomout: ["..www...", ".w...w..", "w.....w.", "w.yyy.w.", "w.....w.", ".w...wn.", "..www.nn", "......nn"],
+  info: ["..bbbb..", ".bbwwbb.", "bbbbbbbb", "bbbwwbbb", "bbbwwbbb", "bbbwwbbb", ".bbwwbb.", "..bbbb.."],          // About
+  phone: [".gggggg.", ".gbbbbg.", ".gbbbbg.", ".gbbbbg.", ".gbbbbg.", ".gbbbbg.", ".ggwwgg.", ".gggggg."],        // Install app
+  rotate: ["..yyy.y.", ".y...yy.", "y...yyy.", "y.......", "y......y", "y......y", ".y....y.", "..yyyy.."],      // play in landscape
 };
 ICON.globe = ["..bbbb..", ".blbbbb.", "bllbbllb", "bbllblbb", "bbblbbbb", "bblllbbb", ".bbllbb.", "..bbbb.."];   // the language picker (no flags)
 ICON.story = ["nnnnnn..", "nwwwwn..", "nwddwn.y", "nwwwwn.y", "nwddwn.y", "nwwwwn.o", "nnnnnn.d", "........"];   // Grandpa's notebook and a pencil
@@ -2605,40 +2641,24 @@ function slider(el) {
   new ResizeObserver(edges).observe(el); new MutationObserver(edges).observe(el, {childList: true});
   edges();
 }
-[$("hotbar"), $("popNav"), document.querySelector(".lots")].forEach(slider);
-new MutationObserver(() => document.querySelectorAll("#popBody .road").forEach(slider)).observe($("popBody"), {childList: true, subtree: true});
+[$("hotbar"), $("popNav"), document.querySelector(".lots"), $("lots")].forEach(slider);
+function placeWeather() {               // a phone held upright: the season chip rides in the places row, where there is room for its words
+  const w = $("weather"), row = $("lots").parentElement, hud = document.querySelector("header.top .hud"), cp = !!(window.UI && UI.is("cp"));
+  if (cp && w.parentElement !== row) row.append(w);
+  else if (!cp && w.parentElement !== hud) hud.insertBefore(w, $("speeds"));
+}
+if (window.UI) UI.on("layout", placeWeather); placeWeather();
+new MutationObserver(() => document.querySelectorAll("#popBody .road, #popBody .treewrap").forEach(slider)).observe($("popBody"), {childList: true, subtree: true});
 async function goLandscape() {          // full screen and locked sideways where the phone allows it (Android); iPhones are turned by hand
   try { if (!document.fullscreenElement) await document.documentElement.requestFullscreen({navigationUI: "hide"}); await screen.orientation.lock("landscape"); return true; }
   catch { return false; }
 }
+$("landBtn").innerHTML = ico("rotate");
 $("landBtn").onclick = async () => { if (!(await goLandscape()) && matchMedia("(orientation: portrait)").matches) toast(t("Turn your phone on its side: the farm fills the screen in landscape.")); };
-{
-  const canFull = !!document.documentElement.requestFullscreen, app = matchMedia("(display-mode: standalone), (display-mode: fullscreen)");
-  const showLand = () => { $("landBtn").hidden = !canFull || app.matches || !!document.fullscreenElement; };
-  document.addEventListener("fullscreenchange", showLand); app.addEventListener("change", showLand); showLand();
-  const upright = matchMedia("(orientation: portrait) and (pointer: coarse)"), phoneQ = matchMedia("(max-width: 600px)");
-  const stay = () => { try { return !phoneQ.matches && localStorage.getItem("gh1-upright") === "1"; } catch { return false; } };
-  const rot = $("rotate"), art = $("rotArt").getContext("2d");
-  let spin = null;
-  const phone = (side) => {               // a little pixel phone, upright or turned, with an arrow round it
-    art.clearRect(0, 0, 64, 48); art.fillStyle = "#f2c14e";
-    for (let a = 0.6; a < 2.7; a += 0.12) art.fillRect(32 + Math.cos(a) * 26 - 1, 24 - Math.sin(a) * 20 - 1, 2, 2);
-    art.fillRect(5, 12, 4, 2); art.fillRect(7, 10, 2, 6);
-    const [w, h] = side ? [30, 18] : [18, 30], x = 32 - w / 2, y = 26 - h / 2;
-    art.fillStyle = "#070914"; art.fillRect(x - 1, y - 1, w + 2, h + 2); art.fillStyle = "#d7dde2"; art.fillRect(x, y, w, h);
-    art.fillStyle = side ? "#6cc37a" : "#5aa9e6"; art.fillRect(x + 2, y + 2, w - 4, h - 4);
-  };
-  const show = () => {
-    const on = upright.matches && !stay();                            // phones play sideways only; tablets may stay upright
-    $("rotStay").hidden = phoneQ.matches;
-    rot.hidden = !on;
-    if (on && !spin) { let k = 0; phone(0); spin = setInterval(() => phone(++k % 2), 800); }
-    if (!on && spin) { clearInterval(spin); spin = null; }
-  };
-  $("rotGo").onclick = async () => { if (!(await goLandscape())) toast(t("Turn your phone on its side to play.")); };
-  $("rotStay").onclick = () => { try { localStorage.setItem("gh1-upright", "1"); } catch {} show(); };
-  upright.addEventListener("change", show); phoneQ.addEventListener("change", show); show();
+function showLand() {                   // only where a lock can work: a phone, touch, in the browser, not already full screen
+  $("landBtn").hidden = !(window.UI && UI.canLock && UI.isPhone && UI.touch && !UI.standalone && !document.fullscreenElement);
 }
+document.addEventListener("fullscreenchange", showLand); if (window.UI) UI.on("layout", showLand); showLand();
 function storyTalk(id) {               // their open story step: the line is their request; what's still missing, the farmer says next
   const t = S.farm.story.chains[id], st = t && t.open && META.story.chains[id] && stepOf(id, t.done);
   if (!st || !say.cur) return;
@@ -3000,16 +3020,29 @@ function toast(msg, cls) {
   if (window.Notify) Notify.place();        // a story card up: it moves clear of the notice
   setTimeout(() => d.remove(), cls === "pencil" ? 5200 : 2600);   // Grandpa's margin notes are longer: time to read them
 }
-const BIG = {farm: ["book", t("Farm book")], story: ["story", t("Story")], market: ["bag", t("Market")], trees: ["tree", t("Trees")], shroom: ["oyster_i", t("Mushrooms")], map: ["map", t("Map")],
-             neighbours: ["heart", t("Neighbours")], bus: ["bus", t("Village bus")], calendar: ["calendar", t("Calendar")], order: ["basket", t("Orders")], more: ["gear", t("More")]};   // menus that fill the window
+// menus that fill the window, in the one order the menu strip and the dock share (the dock shows farm, story, market, map, trees, more)
+const BIG = {farm: ["book", t("Farm book")], story: ["story", t("Story")], market: ["bag", t("Market")], map: ["map", t("Map")], trees: ["tree", t("Trees")],
+             neighbours: ["heart", t("Neighbours")], shroom: ["oyster_i", t("Mushrooms")], calendar: ["calendar", t("Calendar")], order: ["basket", t("Orders")], more: ["gear", t("More")],
+             bus: ["bus", t("Village bus")]};
+const WIDE = {home: 1, city: 1, seeds: 1, about: 1, install: 1};   // centred windows with no menu strip
 function openPop(type, h = 0, z = 0) {
-  pop = {type, h, z}; storyFresh = null; const big = type in BIG;
-  $("pop").classList.toggle("big", big); $("popShade").hidden = !big; $("pop").hidden = false; $("pop").dataset.key = "";
-  if (big) $("pop").scrollTop = 0;
+  const el = $("pop"), was = el.hidden ? null : pop && pop.type;
+  pop = {type, h, z}; storyFresh = null; const big = type in BIG, wide = type in WIDE;
+  el.classList.toggle("big", big || wide); el.classList.toggle("wide", wide);
+  $("popShade").classList.toggle("clear", !big && !wide); $("popShade").hidden = false;   // a tap outside closes every window
+  el.hidden = false; el.dataset.key = "";
+  if (was !== type) $("popBody").scrollTop = 0;
   renderPop();
+  // a big or wide window is modal; a side window keeps the clear shade (a tap outside closes it) but leaves the farm and the HUD alive
+  const modal = big || wide;
+  if (window.UI && (!UI.layer.has("pop") || el.dataset.modal !== String(modal))) { el.dataset.modal = String(modal); UI.layer.push("pop", {el, close: closePop, inert: modal ? "auto" : false}); }
   if (window.Notify) Notify.refresh();
 }
-function closePop() { pop = null; storyFresh = null; $("pop").hidden = true; $("popShade").hidden = true; if (window.Notify) Notify.refresh(); }
+function closePop() {
+  pop = null; storyFresh = null; $("pop").hidden = true; $("popShade").hidden = true;
+  if (window.UI) { UI.state("indoors", scene.startsWith("in:")); UI.layer.pop("pop"); }   // the state call re-syncs the body classes first,
+  if (window.Notify) Notify.refresh();                                                     // so the opener (a dock button) is shown again when focus goes back
+}
 $("popShade").onclick = () => closePop();
 
 function spRow(h, name, label) {
@@ -3300,7 +3333,12 @@ function declutterMap(box) {           // labels on the coast map: nudge overlap
   if (!B.width) return;
   for (const p of pins) {
     p.style.marginTop = "0px"; p.hidden = false;
-    const r = p.getBoundingClientRect(), h = r.height + 2;
+    if (p.dataset.ml === undefined) p.dataset.ml = p.style.marginLeft || "0px";
+    p.style.marginLeft = p.dataset.ml;
+    const r0 = p.getBoundingClientRect();     // a label past the island's edge slides back inside it (narrow phones)
+    const dx = r0.left < B.left + 2 ? B.left + 2 - r0.left : r0.right > B.right - 2 ? Math.max(B.left + 2 - r0.left, B.right - 2 - r0.right) : 0;
+    if (dx) p.style.marginLeft = `calc(${p.dataset.ml} + ${Math.round(dx)}px)`;
+    const r = dx ? p.getBoundingClientRect() : r0, h = r.height + 2;
     const free = dy => r.left >= B.left - 2 && r.right <= B.right + 2 && r.top + dy >= B.top && r.bottom + dy <= B.bottom &&
       !placed.some(q => r.left < q.right && r.right > q.left && r.top + dy < q.bottom && r.bottom + dy > q.top);
     const dy = [0, h, -h, 2 * h, -2 * h].find(free);
@@ -3376,7 +3414,7 @@ const POPS = {
   feed(h) {
     const hs = S.houses[h], p = hs.plc;
     const html = `<div class="kv">${kv(t("EC now"), "ec")}${kv(t("EC set"), "ecsp")}${kv(t("pH now"), "ph")}${kv(t("pH set"), "phsp")}${kv(t("Tank T-201"), "lvl")}${kv(t("Dosing A · B · acid"), "dose")}</div>
-      <h3>${esc(t("FEED SET POINTS"))} <button class="btn sm" data-act="recipe" data-h="${h}" style="float:right">${esc(t("Crop recipe"))}</button></h3>
+      <h3 style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">${esc(t("FEED SET POINTS"))}<button class="btn sm" data-act="recipe" data-h="${h}" style="margin-left:auto">${esc(t("Crop recipe"))}</button></h3>
       <div class="sp">${spRow(h, "SP_EC", "EC (mS/cm)")}${spRow(h, "SP_PH", "pH")}</div>
       <div class="note">${esc(t("One dosing line feeds all four beds, so planting sets the mean of the crops' needs."))}</div>`;
     const d = diag(h, "feed"), rp = repairs(h, "feed");
@@ -3701,12 +3739,12 @@ const POPS = {
     } else if (stab === "margins") {
       const ids = Object.keys(M.notes || {});
       html += `<div class="lead">${esc(t("Grandpa wrote in the margins of the notebook, in pencil, when something on the farm reminded him. Found: {n} of {total}.", {n: num(sy.notes.length), total: num(ids.length)}))}</div>
-        <div class="margins">${ids.map((id, i) => sy.notes.includes(id) ? `<p class="pencil" style="--wob:${(i * 7) % 5 - 2}">${esc(M.notes[id])}</p>`
-          : `<p class="ruled" aria-label="${esc(t("A margin note not found yet"))}"></p>`).join("")}</div>`;
+        ${sy.notes.length ? `<div class="margins">${ids.map((id, i) => sy.notes.includes(id) ? `<p class="pencil" style="--wob:${(i * 7) % 5 - 2}">${esc(M.notes[id])}</p>`
+          : `<p class="ruled" aria-label="${esc(t("A margin note not found yet"))}"></p>`).join("")}</div>` : `<div class="empty">${esc(t("Nothing written here yet."))}</div>`}`;
     } else if (stab === "keeps") {
       const ks = Object.keys(M.keeps);
       html += `<div class="lead">${esc(t("Things people gave you along the way: {n} of {total}. Some of them will matter later.", {n: num(sy.keeps.length), total: num(ks.length)}))}</div>
-        <div class="cards">${ks.map(k => sy.keeps.includes(k) ? card({pic: pic(icoSrc("check")), title: M.keeps[k][0], desc: esc(M.keeps[k][1])})
+        <div class="cards keeps">${ks.map(k => sy.keeps.includes(k) ? card({pic: pic(icoSrc("check")), title: M.keeps[k][0], desc: esc(M.keeps[k][1])})
           : card({pic: pic(icoSrc("lock")), title: "· · ·", desc: esc(t("Not yet."))})).join("")}</div>`;
     } else {
       html += sy.letters.length ? `<div class="letters">${sy.letters.slice().reverse().map(k => `<div class="letterpaper"><b>${esc(M.letters[k][0])}</b>${
@@ -3875,9 +3913,9 @@ const POPS = {
         <button class="btn" data-act="open" data-v="order">${ico("basket")} ${esc(t("Orders"))}</button>
         <button class="btn" data-act="guide">${ico("tea")} ${esc($("guide").classList.contains("min") ? t("Show farmer") : t("Hide farmer"))}</button>
         <button class="btn" data-act="problems" data-v="${S.farm.problems_on ? "off" : "on"}">${ico("wrench")} ${esc(S.farm.problems_on ? t("Problems: on") : t("Problems: off"))}</button>
-        <button class="btn ${installEvt ? "go" : ""}" data-act="open" data-v="install">${ico("house")} ${esc(t("Install app"))}</button>
-        <button class="btn" data-act="open" data-v="about">${ico("book")} ${esc(t("About"))}</button>
-        <button class="btn" data-act="zoom" data-v="1">${ico("map")} ${esc(t("Zoom in"))}</button><button class="btn" data-act="zoom" data-v="-1">${ico("map")} ${esc(t("Zoom out"))}</button>
+        <button class="btn ${installEvt ? "go" : ""}" data-act="open" data-v="install">${ico("phone")} ${esc(t("Install app"))}</button>
+        <button class="btn" data-act="open" data-v="about">${ico("info")} ${esc(t("About"))}</button>
+        <button class="btn" data-act="zoom" data-v="1">${ico("zoomin")} ${esc(t("Zoom in"))}</button><button class="btn" data-act="zoom" data-v="-1">${ico("zoomout")} ${esc(t("Zoom out"))}</button>
         <button class="btn" data-act="sound">${ico(SND.on ? "sound" : "mute")} ${esc(SND.on ? t("Sound: on") : t("Sound: off"))}</button>
         <label id="musicLbl" class="small" for="musicVol" style="grid-column:1/-1">${esc(t("Music: {v}%", {v: num(MUS.vol)}))}</label>
         <input id="musicVol" type="range" min="0" max="100" step="5" value="${MUS.vol}" aria-label="${esc(t("Music volume"))}">
@@ -3887,14 +3925,14 @@ const POPS = {
         <button class="btn" data-act="cheat">${esc(t("Run"))}</button></div>
       ${S.farm.cheated ? `<div class="small" style="margin-top:6px">${esc(t("This farm has used cheats."))}</div>` : ""}
       <div class="note" style="margin-top:8px">${esc(standalone() ? t("Running as an app.") : t("Install it to play full screen from your home screen."))}
-        ${esc(t("The PLC program is real; the farm around it is a game."))} <a href="https://github.com/rayangmendrofa/horticulture-farm-plc" target="_blank" rel="noopener">${esc(t("How it works"))}</a></div>`;
+        ${esc(t("The PLC program is real; the farm around it is a game."))} <a class="tapLink" href="https://github.com/rayangmendrofa/horticulture-farm-plc" target="_blank" rel="noopener">${esc(t("How it works"))}</a></div>`;
     return {title: t("MORE"), html, vals: {}, key: JSON.stringify([speed, S.weather.look, S.farm.problems_on, !!installEvt, $("guide").classList.contains("min"), S.farm.cheated])};
   },
   order() {
     const f = S.farm, o = f.order;
     const rows = Object.entries(f.prices_now).filter(([c]) => f.crops.includes(c)).map(([c, v]) =>
       `<div><span><img src="${cropIconURL(c)}" alt=""> ${esc(cropName(c))}${c === f.today.hot ? " ▲" : c === f.today.glut ? " ▼" : ""}</span><b>${esc(t("{v} /kg", {v: perKg(v)}))}</b></div>`).join("");
-    const html = (o ? `<div class="small">${t("The buyer wants {what} by day {n}.", {what: `<b style="color:var(--ink)">${esc(t("{n} {unit} of {product}", {n: num(o.kg), unit: orderUnit(o), product: orderName(o).toLowerCase()}))}</b>`, n: num(o.due + 1)})}
+    const html = (o ? `<div class="small">${t("The buyer wants {what} by day {n}.", {what: `<b style="color:var(--ink)">${esc(t("{n} {unit} of {product}", {n: num(o.kg), unit: orderUnit(o), product: (o.crop ? cropName(o.crop) : orderName(o)).toLowerCase()}))}</b>`, n: num(o.due + 1)})}
         ${esc(o.crop ? t("Harvests of it count automatically.") : t("Collect it from your animals, then deliver it from the basket (you have {n}).", {n: num(f.produce[o.product])}))}
         ${t("Bonus when it's full: {coin} {n}.", {coin: ico("coin"), n: num(o.bonus)})}</div>
         <div class="bar"><i style="width:calc(${Math.min(100, 100 * o.got / o.kg)}% - 4px)"></i></div><div class="small">${num(o.got)} / ${num(o.kg)} ${orderUnit(o)}</div>
@@ -3924,7 +3962,7 @@ const POPS = {
 // ---------------------------------------------------------------- crop tree and upgrade tree (SVG)
 let CT = {};
 const lockWhy = k => (S && S.farm.crop_locks[k]) || "";
-const NODE_W = 132, NODE_H = 74, COL_W = 148, ROW_H = 100;
+const NODE_W = 156, NODE_H = 86, COL_W = 172, ROW_H = 110;
 function wrap(s, n = 17) {
   const out = [""];
   if (/[\u0E00-\u0E7F]/.test(s)) {    // Thai: dictionary words; the spaces stay as tokens and only line ends are trimmed (as I18N.wrap)
@@ -3939,6 +3977,7 @@ function wrap(s, n = 17) {
     if ((out[out.length - 1] + " " + w).trim().length > n && out.length < 2) out.push(w);
     else out[out.length - 1] = (out[out.length - 1] + " " + w).trim();
   }
+  if (out.length > 1 && out[1].length > n + 2) out[1] = out[1].slice(0, n + 1).trimEnd() + "…";   // two lines at most: the full text is in the label
   return out;
 }
 function treeSVG(nodes, edges) {
@@ -3952,23 +3991,23 @@ function treeSVG(nodes, edges) {
     return `<path d="M${cx1} ${y1 + NODE_H}V${my}H${cx2}V${y2}" fill="none" stroke="${col[st]}" stroke-width="4" stroke-dasharray="${st === "locked" ? "4 3" : "none"}"/>`;
   }).join("");
   const boxes = nodes.map(n => {
-    const [x, y] = pos(n), c = col[n.state], [l1, l2 = ""] = wrap(n.sub, 22), [t1, t2 = ""] = wrap(n.title, 10), lk = n.state === "locked";
-    const font = `font-family="${I18N.svgFont}"`;
-    return `<g class="node ${n.state}" data-act="node" data-v="${n.id}" style="cursor:pointer" role="button" tabindex="0" aria-label="${esc(n.title)}: ${esc(n.sub)}">
+    const [x, y] = pos(n), c = col[n.state], [l1, l2 = ""] = wrap(n.sub, 20), [t1, t2 = ""] = wrap(n.title, 12), lk = n.state === "locked";
+    const font = `font-family="${I18N.svgFont}"`, full = n.full || n.title;
+    return `<g class="node ${n.state}" data-act="node" data-v="${n.id}" style="cursor:pointer" role="button" tabindex="0" aria-label="${esc(full)}: ${esc(n.sub)}"><title>${esc(full)}: ${esc(n.sub)}</title>
       <rect x="${x + 2}" y="${y + 4}" width="${NODE_W}" height="${NODE_H}" fill="#070914"/>
       <rect class="frame" x="${x}" y="${y}" width="${NODE_W}" height="${NODE_H}" fill="${lk ? "#161a33" : "#262c52"}" stroke="${c}" stroke-width="3"/>
       <rect x="${x + 5}" y="${y + 5}" width="38" height="38" fill="${lk ? "#0f1222" : "#1a1f3d"}" stroke="#070914" stroke-width="2"/>
       <image href="${n.icon}" x="${x + 8}" y="${y + 8}" width="32" height="32" style="image-rendering:pixelated" opacity="${lk ? 0.4 : 1}"/>
       ${lk ? `<image href="${icoSrc("lock")}" x="${x + 30}" y="${y + 30}" width="16" height="16" style="image-rendering:pixelated"/>` : ""}
-      ${n.state === "done" ? `<image href="${icoSrc("check")}" x="${x + NODE_W - 20}" y="${y + 4}" width="16" height="16" style="image-rendering:pixelated"/>` : ""}
-      <text x="${x + 49}" y="${y + 20}" fill="${lk ? "#9aa0c4" : "#f1ecd8"}" font-size="13" ${font}>${esc(t1)}</text>
-      <text x="${x + 49}" y="${y + 35}" fill="${lk ? "#9aa0c4" : "#f1ecd8"}" font-size="13" ${font}>${esc(t2)}</text>
-      <rect x="${x + 3}" y="${y + 48}" width="${NODE_W - 6}" height="${NODE_H - 51}" fill="${lk ? "#12152a" : "#1c2140"}"/>
-      <text x="${x + 7}" y="${y + 59}" fill="${c}" font-size="9.5" ${font}>${esc(l1)}</text>
-      <text x="${x + 7}" y="${y + 69}" fill="${c}" font-size="9.5" ${font}>${esc(l2)}</text></g>`;
+      ${n.state === "done" ? `<image href="${icoSrc("check")}" x="${x + 2}" y="${y + 2}" width="16" height="16" style="image-rendering:pixelated"/>` : ""}
+      <text x="${x + 49}" y="${y + 21}" fill="${lk ? "#9aa0c4" : "#f1ecd8"}" font-size="14" ${font}>${esc(t1)}</text>
+      <text x="${x + 49}" y="${y + 38}" fill="${lk ? "#9aa0c4" : "#f1ecd8"}" font-size="14" ${font}>${esc(t2)}</text>
+      <rect x="${x + 3}" y="${y + NODE_H - 35}" width="${NODE_W - 6}" height="32" fill="${lk ? "#12152a" : "#1c2140"}"/>
+      <text x="${x + 7}" y="${y + NODE_H - 22}" fill="${c}" font-size="12" ${font}>${esc(l1)}</text>
+      <text x="${x + 7}" y="${y + NODE_H - 8}" fill="${c}" font-size="12" ${font}>${esc(l2)}</text></g>`;
   }).join("");
   const cols = Math.max(...nodes.map(n => n.col)) + 1;
-  return `<div class="treewrap"><svg viewBox="0 0 ${COL_W * cols + 6} ${rows * ROW_H + 8}" style="display:block;width:${COL_W * cols + 6}px;max-width:none">${lines}${boxes}</svg></div>`;
+  return `<div class="treewrap"><svg viewBox="0 0 ${COL_W * cols + 6} ${rows * ROW_H + 8}" style="display:block;margin:0 auto;width:${COL_W * cols + 6}px;max-width:none">${lines}${boxes}</svg></div>`;
 }
 const CROP_ICONS = {};
 function cropIconURL(c) {
@@ -3979,7 +4018,7 @@ function cropTree() {
   const f = S.farm;
   const nodes = META.crop_tree.map(n => {
     const done = f.crops_done.includes(n.id), open = f.crops.includes(n.id);
-    return {...n, title: META.crops[n.id].short || cropName(n.id), icon: cropIconURL(n.id),   // the sim's short name (crops.py), never a split
+    return {...n, title: cropName(n.id), icon: cropIconURL(n.id),   // one crop name everywhere: the full one
       state: done ? "done" : open ? "open" : "locked",
       sub: done ? t("✔ harvested · {v}/kg", {v: perKg(META.prices[n.id])}) : open ? t("Plant it · LV{n}", {n: n.level}) : lockWhy(n.id)};
   });
@@ -3990,13 +4029,13 @@ function upTree() {
   const nodes = META.up_tree.map(n => {
     if (n.tool) {
       const tl = META.tools.find(x => x.id === n.id), own = f.tools.includes(n.id);
-      return {...n, title: TOOL_SHORT[n.id], icon: icoSrc(n.id), state: own ? "done" : "open", sub: own ? t("✔ in the toolbox") : t("Buy · {n} coins", {n: tl.cost})};
+      return {...n, title: TOOL_SHORT[n.id], full: tl.title || TOOL_SHORT[n.id], icon: icoSrc(n.id), state: own ? "done" : "open", sub: own ? t("✔ in the toolbox") : t("Buy · {n} coins", {n: tl.cost})};
     }
     const u = META.upgrades.find(x => x.id === n.id), it = f.shop.find(x => x.id === "up:" + n.id);
     const done = f.upgrades.includes(n.id), locked = !done && it && (it.locked_by.length || it.missing.some(m => META.tools.some(x => x.id === m)));
     const sub = done ? t("✔ installed") : locked ? t("after {list}", {list: [...it.locked_by.map(upTitle), ...it.missing.filter(m => META.tools.some(x => x.id === m)).map(nameOf)].join(", ")})
       : t("{n} coins · LV{lv}", {n: num(u.cost), lv: u.level});
-    return {...n, title: UP_SHORT[n.id], icon: icoSrc(n.id === "solar" ? "sun" : n.id === "fog" ? "cloud" : n.id),
+    return {...n, title: UP_SHORT[n.id], full: u.title || UP_SHORT[n.id], icon: icoSrc(n.id === "solar" ? "sun" : n.id === "fog" ? "cloud" : n.id),
       state: done ? "done" : locked ? "locked" : "open", sub};
   });
   return treeSVG(nodes, META.up_tree.flatMap(n => n.after.map(a => [a, n.id])));
@@ -4036,15 +4075,24 @@ function renderPop() {
   if (!["farm", "story", "market", "lot", "trees", "order", "neighbours", "pen", "more", "map", "land", "install", "about", "calendar", "merchant", "seeds", "home"].includes(pop.type) && pop.h >= S.houses.length) { closePop(); return; }
   const o = POPS[pop.type](pop.h, pop.z), body = $("popBody"), key = pop.type + pop.h + pop.z + o.key;
   if ($("pop").dataset.key !== key) {
-    const keep = $("dpick") && $("dpick").value, top = $("pop").scrollTop;
+    const keep = $("dpick") && $("dpick").value, top = body.scrollTop;
     const big = BIG[pop.type];
     $("popTitle").innerHTML = (big ? ico(big[0]) : "") + esc(o.title); body.innerHTML = o.html; $("pop").dataset.key = key; body.querySelectorAll(".island").forEach(watchIsland);
     $("popNav").innerHTML = big ? Object.entries(BIG).filter(([k]) => k !== "bus").map(([k, [i, l]]) =>
       `<button class="btn ${k === pop.type ? "on" : ""}" data-act="open" data-v="${k}">${ico(i)}<span>${l}</span></button>`).join("") : "";
     if (keep && $("dpick")) $("dpick").value = keep;
-    $("pop").scrollTop = top;
+    const onTab = $("popNav").querySelector(".btn.on");   // the open menu's name stays in sight in a strip that scrolls
+    if (onTab) requestAnimationFrame(() => { const n = $("popNav"), a = onTab.getBoundingClientRect(), b = n.getBoundingClientRect();
+      if (a.right > b.right - 28) n.scrollLeft += a.right - b.right + 28; else if (a.left < b.left + 28) n.scrollLeft -= b.left + 28 - a.left; });
+    body.scrollTop = top;
     const road = body.querySelector(".road"), cur = road && road.querySelector(".cur");
     if (cur) road.scrollLeft = cur.offsetLeft - road.offsetLeft - road.clientWidth / 2 + cur.offsetWidth / 2;
+    const tw = body.querySelector(".treewrap");
+    if (tw && pop.treeAt !== ttab) {      // a tree wider than the window opens on the first node you can take next, not on an empty corner
+      pop.treeAt = ttab;
+      const nd = tw.querySelector("g.node.open") || tw.querySelector("g.node");
+      if (nd) { const a = nd.getBoundingClientRect(), b = tw.getBoundingClientRect(); tw.scrollLeft += a.left - b.left - (b.width - a.width) / 2; }
+    }
     if (pop.type === "story") {
       const who = !pop.shown && pop.z, c = who && body.querySelector(`[data-who="${who}"]`);
       if (c) { c.scrollIntoView({block: "center"}); c.classList.add("flash"); }
@@ -4152,15 +4200,14 @@ $("pop").addEventListener("change", e => {
   const r = e.target;
   if (r.dataset.sp) { send({cmd: "setpoint", house: +r.dataset.h, name: r.dataset.sp, value: +r.value}); dragging = null; }
 });
-addEventListener("keydown", e => { if (e.key === "Escape" && pop) closePop(); });
 
 // ---------------------------------------------------------------- HUD, lots, seed and item bar
 const changed = (el, key) => { if (el.dataset.key === key) return false; el.dataset.key = key; return true; };
 // ---------------------------------------------------------------- the goals block on the HUD (#qt): what to do next, ticked off as it happens
 // Rows come from the state (no sim fields of its own); the list is rebuilt only when its text changes, never from the frame loop.
 const needCount = n => n.need > 1 && n.k !== "pay" && n.k !== "level" ? `${num(Math.min(n.have, n.need))}/${num(n.need)}` : "";
-const qtSide = matchMedia("(max-height: 520px) and (orientation: landscape)");
-let qtPrev = {}, qtMin = store.get("gh1-qt") === "min";
+const qtSide = () => !!(window.UI && UI.is("cl"));
+let qtPrev = {}, qtMin = store.get("gh1-qt") == null ? !!(window.UI && UI.is("cp")) : store.get("gh1-qt") === "min";   // upright phone: a chip until opened
 function questRows() {
   const f = S.farm, sy = f.story, M = META.story, rows = [], cur = M.chapters[sy.chapter], away = sy.away || [];
   const needRows = (needs, pre) => needs.forEach((n, j) => { if (n.k !== "beat") rows.push({q: "nb", key: pre + j, ok: n.have >= n.need, mark: n.have >= n.need ? "✔" : "○", label: needText(n), n: needCount(n)}); });
@@ -4203,7 +4250,7 @@ function questRows() {
 function renderQuest() {
   const el = $("qt");
   if (!el || !S || !META || !S.farm.story) return;
-  const {rows, page, open} = questRows(), side = qtSide.matches, cap = side ? 3 : 5;
+  const {rows, page, open} = questRows(), side = qtSide(), cap = side ? 3 : 5;
   const body = rows.filter(r => !(r.sec && side)), shown = [];
   let n = 0;
   for (const r of body) { if (!r.sec && ++n > cap) break; shown.push(r); }
@@ -4224,7 +4271,7 @@ function renderQuest() {
     + (more > 0 ? `<li class="more" data-i="more" role="button" tabindex="0">${esc(t("+{n} more", {n: more}))} ▸</li>` : "");
   $("qtBody")._rows = shown; $("qtBody")._more = (body.filter(r => !r.sec)[cap] || {}).q;
 }
-$("qtHead").onclick = () => { qtMin = !qtMin; store.set("gh1-qt", qtMin ? "min" : null); if (S) renderQuest(); };
+$("qtHead").onclick = () => { qtMin = !qtMin; store.set("gh1-qt", qtMin ? "min" : "open"); if (S) renderQuest(); };
 function qtTap(e) {
   const g = e.target.closest("[data-go]");
   if (g) {                               // walk to the village, or, there, the gold "!" hops over them
@@ -4249,14 +4296,15 @@ function qtTap(e) {
 }
 $("qtBody").addEventListener("click", qtTap);
 $("qtBody").addEventListener("keydown", e => { if ((e.key === "Enter" || e.key === " ") && e.target.matches("li[role=button]")) { e.preventDefault(); qtTap(e); } });
-qtSide.addEventListener("change", () => S && renderQuest());
+{ let qtMode = window.UI && UI.mode; if (window.UI) UI.on("layout", () => { if (UI.mode !== qtMode) { qtMode = UI.mode; if (S) renderQuest(); } }); }
 const PLACE_LABEL = {map: esc(t("Map")), home: esc(t("Home")), coop: esc(t("Coop")), barn: esc(t("Barn")), pasture: esc(t("Meadow")), pond: esc(t("Pond")), orchard: esc(t("Grove"))};   // the place buttons under the HUD
 function renderTop() {
   const f = S.farm;
   const cal = f.calendar, calIco = {clear: "sun", cloudy: "cloud", rain: "rain", storm: "storm"}[f.today.weather];
   $("clock").textContent = S.clock; $("day").textContent = t("YEAR {y} · DAY {d}", {y: num(cal.year), d: num(cal.doy + 1)});
-  const calHtml = `${ico(calIco)} ${SEASON_SHORT[cal.season]} ${cal.season_day}/${META.season_days}${f.today.festival ? " ★" : ""}`;
-  if ($("calChip") && $("calChip").innerHTML !== calHtml) $("calChip").innerHTML = calHtml;
+  const calTxt = `${SEASON_SHORT[cal.season]} ${cal.season_day}/${META.season_days}${f.today.festival ? " ★" : ""}`;
+  const calHtml = `${ico(calIco)} <span class="calTxt">${calTxt}</span>`;          // narrow HUDs show the icon alone: the words stay in the label
+  if ($("calChip") && $("calChip").innerHTML !== calHtml) { $("calChip").innerHTML = calHtml; $("calChip").setAttribute("aria-label", `${t("Calendar")}: ${calTxt}`); }
   $("coins").textContent = num(f.coins);
   const pct = f.level_to ? 100 * (f.xp - f.level_from) / (f.level_to - f.level_from) : 100;
   $("lvl").textContent = `LV ${f.level}`; $("xpbar").style.width = `calc(${Math.min(100, pct)}% - 4px)`;
@@ -4266,9 +4314,9 @@ function renderTop() {
     $("boosts").innerHTML = Object.entries(f.boosts).map(([k, v]) => `<span class="chip boost" title="${esc(META.items.find(i => i.id === k).title)}">${ico(k)} ${esc(t("{n}h", {n: num(Math.ceil(v / 60))}))}</span>`).join("");
   const td = f.today, o = f.order, wxIco = {clear: "sun", cloudy: "cloud", rain: "rain", storm: "storm"}[td.weather];
   const news = `<span class="chip" title="${esc(t("Today's forecast"))}">${ico(wxIco)}${td.heat ? " " + esc(t("Heatwave")) : ""}</span>` +
-    (td.hot && td.hot_left > 0 ? `<span class="chip" title="${esc(tn("Sells high today: {n} more bed", "Sells high today: {n} more beds", td.hot_left, {n: num(td.hot_left)}))}">▲ ${esc(shortName(td.hot))} ×1.8</span>` : "") +
-    (td.glut ? `<span class="chip" title="${esc(t("Cheap today"))}">▼ ${esc(shortName(td.glut))} ×0.6</span>` : "") +
-    (o ? `<button class="btn sm" id="orderChip" title="${esc(t("The buyer's order"))}">${ico("basket")} ${num(o.got)}/${num(o.kg)} ${orderUnit(o)} ${esc(orderName(o))}</button>` : "");
+    (td.hot && td.hot_left > 0 ? `<span class="chip" title="${esc(cropName(td.hot))}: ${esc(tn("Sells high today: {n} more bed", "Sells high today: {n} more beds", td.hot_left, {n: num(td.hot_left)}))}">▲ ${esc(shortName(td.hot))} ×1.8</span>` : "") +
+    (td.glut ? `<span class="chip" title="${esc(cropName(td.glut))}: ${esc(t("Cheap today"))}">▼ ${esc(shortName(td.glut))} ×0.6</span>` : "") +
+    (o ? `<button class="btn sm" id="orderChip" title="${esc(t("The buyer's order"))}: ${esc(o.crop ? cropName(o.crop) : orderName(o))}">${ico("basket")} ${num(o.got)}/${num(o.kg)} ${orderUnit(o)} ${esc(orderName(o))}</button>` : "");
   if (changed($("news"), news)) { $("news").innerHTML = news; if ($("orderChip")) $("orderChip").onclick = () => { camPlot("home"); openPop("order"); }; }
   const lots = META.house_names.map((n, i) => {
     const h = S.houses[i];
@@ -4312,12 +4360,12 @@ function slotHtml(id, attr) {          // one box: a seed or an item
   const open = S ? S.farm.crops : ["kangkung"], items = S ? S.farm.items : {};
   if (id.startsWith("item:")) {
     const i = META.items.find(x => "item:" + x.id === id);
-    return `<button class="slot" ${attr}="${id}" title="${esc(i.title)}: ${esc(i.desc)}"><img src="${icoSrc(i.id)}" alt="" style="width:32px;height:32px;image-rendering:pixelated">
+    return `<button class="slot" ${attr}="${id}" title="${esc(i.title)}: ${esc(i.desc)}" aria-label="${esc(i.title)} (${num(items[i.id] || 0)})"><img src="${icoSrc(i.id)}" alt="" style="width:32px;height:32px;image-rendering:pixelated">
       <span class="count">${items[i.id] || 0}</span><span>${esc(i.short || i.title)}</span></button>`;
   }
   const c = META.crops[id], locked = !open.includes(id), label = esc(c.short || c.name);   // the sim's short names (progress.py / crops.py), never a split
   return `<button class="slot ${armed && armed.crop === id ? "on" : ""} ${locked ? "locked" : ""}" ${attr}="${id}" data-seed="${id}"
-    title="${esc(c.name)}${locked ? " · " + esc(t("locked: {why}", {why: lockWhy(id)})) : ""}" ${locked ? 'aria-disabled="true"' : ""}>
+    title="${esc(c.name)}${locked ? " · " + esc(t("locked: {why}", {why: lockWhy(id)})) : ""}" aria-label="${esc(c.name)}${locked ? " · " + esc(t("locked: {why}", {why: lockWhy(id)})) : ` (${num((S && S.farm.seeds[id]) || 0)})`}" ${locked ? 'aria-disabled="true"' : ""}>
     ${locked ? `<span class="lock">T${CT[id].row + 1}</span>` : `<span class="count">${(S && S.farm.seeds[id]) || 0}</span>`}<canvas width="16" height="16"></canvas><span>${label}</span></button>`;
 }
 function pickThing(id, fromWindow) {   // a box was clicked, on the bar or in the window
@@ -4339,7 +4387,7 @@ function renderBar() {
   const basket = S ? Object.values(S.farm.produce).reduce((a, n) => a + n, 0) : 0, list = barList();
   if (!changed($("hotbar"), JSON.stringify([open, items, armed, S && S.farm.crop_locks, basket, list, S && S.farm.seeds]))) return;
   $("hotbar").innerHTML = list.map((id, n) => slotHtml(id, "data-bar").replace("<button ", `<button data-key="${n + 1}" `)).join("") +
-    Array.from({length: BAR_N - list.length}, (_, n) => `<button class="slot empty" data-key="${list.length + n + 1}" data-allseeds title="${esc(t("An empty box: pick something from All"))}"></button>`).join("") +
+    Array.from({length: BAR_N - list.length}, (_, n) => `<button class="slot empty" data-key="${list.length + n + 1}" data-allseeds title="${esc(t("An empty box: pick something from All"))}" aria-label="${esc(t("Empty slot"))}"></button>`).join("") +
     `<button class="slot all" data-allseeds title="${esc(t("Every seed, item and the basket"))}"><img src="${icoSrc("bag")}" alt="" style="width:32px;height:32px;image-rendering:pixelated">
      ${basket ? `<span class="count">${basket}</span>` : ""}<span>${esc(t("All ▸"))}</span></button>`;
   $("hotbar").querySelectorAll("canvas").forEach(cv => cropIcon(cv, cv.closest("[data-seed]").dataset.seed));
@@ -4373,19 +4421,31 @@ function runCheat(text) {              // the More menu's cheat box; also cheat(
 }
 window.cheat = runCheat;
 addEventListener("keydown", e => { if (e.key === "Enter" && e.target.id === "cheatIn") runCheat(); });
+document.addEventListener("focusin", e => {   // the on-screen keyboard shrinks the view: keep the box in sight
+  if (e.target.id !== "cheatIn") return;
+  const el = e.target, go = () => { if (el.isConnected && document.activeElement === el) el.scrollIntoView({block: "center"}); };
+  if (window.visualViewport) visualViewport.addEventListener("resize", go, {once: true});
+  setTimeout(go, 400);
+});
 addEventListener("keydown", e => {     // 1 to 8 pick the boxes on the bar
   if (!/^[1-8]$/.test(e.key) || e.ctrlKey || e.metaKey || e.altKey || !S || (e.target.closest && e.target.closest("input, textarea, select"))) return;
   const b = $("hotbar").querySelector(`[data-key="${e.key}"]`); if (b) b.click();
 });
 function renderSeedInfo() {
   $("seedinfo").classList.toggle("hint", !armed);
-  if (!armed) { $("seedinfo").textContent = t("Pick a seed, then click an empty bed. Click a ripe bed to harvest. Drag the farm to look around."); return; }
+  if (!armed) {
+    const planted = S && (S.farm.harvests > 0 || S.houses.reduce((n, h) => n + h.zones.filter(z => z.crop).length, 0) > 1);   // bed 1 comes planted: after the first own planting the hint steps aside
+    $("seedinfo").textContent = planted ? "" : window.UI && UI.touch ? t("Pick a seed, then tap an empty bed. Tap a ripe bed to harvest. Drag the farm to look around.")
+      : t("Pick a seed, then click an empty bed. Click a ripe bed to harvest. Drag the farm to look around.");
+    return;
+  }
   const c = META.crops[armed.crop], r = c.recipe;
   $("seedinfo").innerHTML = `<b style="color:var(--ink)">${esc(c.name)}</b> · ${esc(t("{n} packets ({price} each) · {kg} coins/kg · likes {lo}–{hi} °C · EC {ec}", {n: num(S.farm.seeds[armed.crop] || 0), price: S.farm.seed_price[armed.crop], kg: perKg(META.prices[armed.crop]), lo: c.comfort[1], hi: c.comfort[2], ec: r[0]}))}<br>` +
     c.variants.map((v, i) => `<button class="btn sm ${i === armed.variant ? "on" : ""}" data-var="${i}">${esc(v.name)} · ${esc(t("{n} d · {kg} kg/m²", {n: v.days, kg: v.kg_m2}))}</button>`).join("");
   document.querySelectorAll("[data-var]").forEach(b => b.onclick = () => { armed.variant = +b.dataset.var; renderSeedInfo(); });
 }
 
+if (window.UI) { let touchSeen = UI.touch; UI.on("layout", () => { if (UI.touch !== touchSeen) { touchSeen = UI.touch; if (S && META) renderSeedInfo(); } }); }
 function buildStatic() {
   drawLogo();
   FT = Object.fromEntries(META.faults.map(f => [f.id, f]));

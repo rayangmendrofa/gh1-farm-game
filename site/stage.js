@@ -15,43 +15,51 @@ const Stage = (() => {
   // ---------------------------------------------------------------- the overlay
   let el = null, cv, bg, run = null;
   const queue = [];
+  // the look: the shared letterbox (index.html) with the speech box centred under the art in the UI pane, for the
+  // staged play and for a story scene read between the bars (body.cine) alike
+  const css = document.createElement("style");
+  css.textContent = `.btn.skipBtn{min-height:var(--tap);padding:6px 14px;font-size:var(--fs-sm)}
+    #stage{z-index:var(--z-stage);cursor:pointer;touch-action:none}
+    #stage .stArt{position:relative} #stage .lbCap{flex:none;width:1px}
+    #stage.in{animation:transIn .4s steps(6) both} #stage.out{animation:transOut .38s steps(6) both}
+    #stage .stTitle{position:absolute;inset:0;display:none;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:0 8%;background:#04060f99}
+    #stage.titled .stTitle{display:flex;animation:ctIn .9s steps(8) both}
+    #stage .ctKick{color:var(--ink);letter-spacing:2px;font-size:max(12px,calc(var(--cw,640px)*.026));text-shadow:2px 2px 0 var(--edge)}
+    #stage .ctBig{color:var(--gold);font-size:max(16px,calc(var(--cw,640px)*.058));letter-spacing:3px;text-shadow:3px 3px 0 var(--edge),-1px -1px 0 var(--gold-d);margin:4px 0}
+    body.staging .bottom{z-index:var(--z-stage-guide);background:none} body.cine .bottom{z-index:var(--z-guide-over);background:none}
+    body.staging header,body.staging .hotbar,body.staging .dock,body.staging .seedinfo,body.staging #pad,body.staging #toast{visibility:hidden}
+    body.staging #sayMore,body.staging #sayTale,body.staging #sayHide,body.staging #sayChoices{display:none!important}
+    body.staging .guide,body.cine .guide:not(.min){position:fixed!important;left:calc(var(--ui-l,0px) + var(--ui-w,100vw) / 2)!important;right:auto!important;top:auto!important;
+      bottom:calc(8px + var(--sab))!important;transform:translateX(-50%)!important;margin:0!important;z-index:1;
+      width:min(calc(var(--ui-w,100vw) - 16px),max(560px,var(--st-cw,620px)))!important;max-height:calc(var(--vh) - var(--sat) - var(--sab) - 16px)!important}
+    body.cine .guide:not(.min){width:min(calc(var(--ui-w,100vw) - 16px),620px)!important;max-height:calc(var(--vh) * .89 - var(--sab) - 16px)!important}
+    body.staging.st-gt .guide{top:var(--st-gt)!important;bottom:auto!important;max-height:calc(var(--vh) - var(--st-gt) - var(--sab) - 8px)!important}
+    body.staging .guide.min{display:none}`;
+  document.head.append(css);
   function build() {
     if (el) return;
-    const css = document.createElement("style");
-    css.textContent = `#stage{position:fixed;inset:0;z-index:44;background:#04060f;display:flex;justify-content:center;align-items:flex-start;cursor:pointer;touch-action:none}
-      #stage .stArt{position:relative} #stage canvas{display:block;image-rendering:pixelated;box-shadow:0 0 0 3px var(--edge),0 0 0 5px var(--gold-d)}
-      #stage .stSkip{position:absolute;right:calc(12px + var(--sar,0px));top:calc(10px + var(--sat,0px));z-index:2}
-      @media (pointer:coarse),(max-height:520px) and (orientation:landscape){#stage .stSkip{min-height:42px;min-width:84px;padding:8px 14px}}
-      #stage.in{animation:transIn .4s steps(6) both} #stage.out{animation:transOut .38s steps(6) both}
-      #stage .stTitle{position:absolute;inset:0;display:none;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:0 8%;background:#04060f99}
-      #stage.titled .stTitle{display:flex;animation:ctIn .9s steps(8) both}
-      #stage .ctKick{color:var(--ink);letter-spacing:2px;font-size:max(10px,calc(var(--cw,640px)*.026));text-shadow:2px 2px 0 var(--edge)}
-      #stage .ctBig{color:var(--gold);font-size:max(16px,calc(var(--cw,640px)*.058));letter-spacing:3px;text-shadow:3px 3px 0 var(--edge),-1px -1px 0 var(--gold-d);margin:4px 0}
-      body.staging .bottom{z-index:45} body.staging header,body.staging .hotbar,body.staging .dock,body.staging .seedinfo,body.staging #pad,body.staging #toast{visibility:hidden}
-      body.staging #sayMore,body.staging #sayTale,body.staging #sayHide,body.staging #sayChoices{display:none!important}
-      body.staging .guide{position:fixed!important;left:50%!important;right:auto!important;top:auto!important;bottom:calc(8px + var(--sab,0px))!important;
-        transform:translateX(-50%)!important;width:min(620px,calc(100vw - 24px))!important;margin:0!important;z-index:45}
-      body.staging .guide.min{display:none}`;
-    document.head.append(css);
-    el = document.createElement("div"); el.id = "stage"; el.hidden = true;
-    el.innerHTML = `<div class="stArt"><canvas width="${W}" height="${H}"></canvas><div class="stTitle"><div class="ctKick"></div><div class="ctBig"></div></div></div>
-      <button class="btn sm stSkip">${esc(t("Skip ▸▸"))}</button>`;
+    el = document.createElement("div"); el.id = "stage"; el.hidden = true; el.className = "letterbox";
+    el.innerHTML = `<div class="lbBar"><button class="btn skipBtn stSkip">${esc(t("Skip ▸▸"))}</button></div>
+      <div class="stArt lbArt"><canvas width="${W}" height="${H}"></canvas><div class="stTitle"><div class="ctKick"></div><div class="ctBig"></div></div></div>
+      <div class="lbCap"></div>`;
     ($("app") || document.body).appendChild(el);    // inside the game's layer, so the speech box can sit over it
     cv = el.querySelector("canvas"); bg = canvas2(W, H);
     el.querySelector(".stSkip").onclick = e => { e.stopPropagation(); if (run) finish(); };
     el.addEventListener("pointerdown", e => { if (!e.target.closest(".stSkip")) tap(); });
+    if (window.ResizeObserver) new ResizeObserver(() => run && requestAnimationFrame(fit)).observe($("guide"));
   }
-  function fit() {                        // the stage as big as fits above the speech box: whole pixels when it can, phones too
-    if (!el || el.hidden) return;
-    const gb = $("guide").getBoundingClientRect(), foot = Math.max(84, Math.min(170, gb.height || 96)) + 18;
-    const vh = window.visualViewport ? visualViewport.height : innerHeight, aw = innerWidth * 0.98, ah = vh - foot - 8;
-    let k = Math.min(aw / W, ah / H);
-    k = k >= 2 ? Math.floor(k) : Math.max(0.6, k);
-    cv.style.width = Math.round(W * k) + "px"; cv.style.height = Math.round(H * k) + "px";
-    el.style.setProperty("--cw", Math.round(W * k) + "px");
-    el.querySelector(".stArt").style.marginTop = Math.max(6, (ah - H * k) / 2) + "px";
+  function fit() {                        // Cinema's rule: the same art size as a film on this screen, the speech box just under it
+    if (!el || el.hidden || !run) return;
+    const g0 = $("guide"), gh = g0.classList.contains("min") ? 0 : g0.getBoundingClientRect().height;
+    run.capH = Math.max(run.capH || Cinema.capMin(), Math.ceil(gh));
+    const f = Cinema.artFit(run.capH), b = document.body;
+    cv.style.width = f.w + "px"; cv.style.height = f.h + "px";
+    el.style.setProperty("--cw", f.w + "px"); b.style.setProperty("--st-cw", f.w + "px");
+    const cap = el.querySelector(".lbCap"); cap.style.height = Math.round(Math.min(run.capH, Math.max(0, innerHeight * 0.4))) + "px";
+    b.style.setProperty("--st-gt", Math.round(cap.getBoundingClientRect().top) + "px"); b.classList.add("st-gt");
   }
   addEventListener("resize", () => run && fit());
+  UI.on("layout", () => run && fit());
 
   // ---------------------------------------------------------------- the speech box: our lines, and the taps that move them on
   function tap() {
@@ -202,9 +210,11 @@ const Stage = (() => {
   }
 
   // ---------------------------------------------------------------- playing a script
+  let pend = 0;                        // a play waiting for the boot screen, the language question or the landscape tip
   function play(cut, done, opts = {}) {
     if (!cut || !cut.script) { if (done) done(); return; }
-    if (run) { queue.push([cut, done, opts]); return; }
+    if (run || pend) { queue.push([cut, done, opts]); return; }
+    if (!UI.canShowModal()) { pend++; UI.whenFree(() => { pend--; play(cut, done, opts); }); return; }
     build();
     const where = cut.where || "village", now = performance.now();
     run = {cut, done, where, script: cut.script, i: 0, block: null, actors: {}, props: {}, emotes: [], jump: opts.jump || 0,
@@ -216,15 +226,18 @@ const Stage = (() => {
     if (speed !== 0 && !opts.keepClock) setSpeed(0);
     try { lastCut = absMin(); } catch { /* no farm yet (the preview) */ }       // story moments start the quiet gap too
     if (pop && typeof closePop === "function") closePop();
-    el.hidden = false; el.className = ""; void el.offsetWidth; el.classList.add("in");
+    el.hidden = false; el.className = "letterbox"; void el.offsetWidth; el.classList.add("in");
     $("guide").classList.add("min");               // the box comes back with the first line
     document.body.classList.add("staging");
+    UI.layer.push("stage", {el, close: () => run && finish(), modal: false, inert: false});   // Escape / back = Skip
+    if (Cinema.capReset) Cinema.capReset();      // each cutscene starts from the screen's own caption band
     fit(); steps(); requestAnimationFrame(loop);
   }
   function finish() {
     const r = run;
     if (!r) return;
     run = null;
+    UI.layer.pop("stage");
     say.queue = r.stash.concat(say.queue.filter(n => !n.stage && !r.stash.includes(n)));
     if (say.cur && (say.cur.stage || r.stash.includes(say.cur))) { if (say.queue.length) nextLine(); else say.cur = null; }
     if (!r.guideOpen || !say.cur) { $("guide").classList.add("min"); $("guide").classList.remove("npc"); $("sayHide").textContent = t("Show farmer"); }
@@ -234,9 +247,9 @@ const Stage = (() => {
     el.classList.add("out");
     setTimeout(() => {
       if (run) return;
-      el.hidden = true; el.className = ""; document.body.classList.remove("staging");
+      el.hidden = true; el.className = "letterbox"; document.body.classList.remove("staging", "st-gt");
       if (r.done) try { r.done(); } catch (e) { console.warn(e); }
-      if (!run && queue.length) setTimeout(() => !run && queue.length && play(...queue.shift()), 300);
+      if (!run && queue.length) setTimeout(() => !run && !pend && queue.length && play(...queue.shift()), 300);
       else if (!run && Cinema.kick) setTimeout(() => !run && Cinema.kick(), 300);          // a story moment that waited for us
     }, 380);
   }
@@ -425,7 +438,7 @@ const Stage = (() => {
   const absMin = () => S.farm.calendar.day * 1440 + S.clock_min;
   const seen = id => ((S.farm.talk && S.farm.talk.seen) || []).includes(id);
   function idle() {
-    return !!(S && META && META.talk && !run && !queue.length && !pop && !Cinema.busy() && !document.body.classList.contains("cine")
+    return !!(S && META && META.talk && !run && !pend && !queue.length && !pop && !Cinema.busy() && !document.body.classList.contains("cine")
       && !(window.Games && Games.open()) && !(window.Fanfare && Fanfare.busy()) && !(typeof tour !== "undefined" && tour) && !(window.Diagnose && Diagnose.isOpen())
       && S.farm.story.keeps.includes("notebook") && !(say.cur && say.cur.choices) && absMin() - lastCut >= GAP);
   }
@@ -462,6 +475,6 @@ const Stage = (() => {
     if (face && face !== who) return false;
     return idle() && tryTrigger("talk:" + who);
   }
-  return {play, auto, talk, busy: () => !!run || queue.length > 0, skip: () => run && finish(), cuts, run: () => run};   // run: for the browser checks
+  return {play, auto, talk, busy: () => !!run || pend > 0 || queue.length > 0, skip: () => run && finish(), cuts, run: () => run};   // run: for the browser checks
 })();
 window.Stage = Stage;                   // the other scripts look for it as window.Stage

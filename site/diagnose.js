@@ -53,58 +53,78 @@ const Diagnose = (() => {
     A29: "wx", A30: "wx", A31: "wx", A32: "sbox", A33: "sbox", A34: "at502", A35: "vent", A36: "vent", A37: "net", A38: "vent",
     A39: "net", A40: "fans", A41: "fans", A42: "fans", A43: "pad", A44: "pad", A45: "fog"};
   const FLAGC = {ok: "#6cc37a", odd: "#f2c14e", bad: "#e0574b"};
-  const MICON = {look: "👁", listen: "👂", feel: "✋", meter: "⚡", gauge: "🎯", bucket: "🪣", test: "▶", plc: "▦", trend: "📈"};
+  // the checking methods as pixel icons (no emoji: they differ, or are missing, from phone to phone)
+  Object.assign(ICON, {
+    eye: ["........", "..wwww..", ".wwbbww.", "wwbkkbww", "wwbkkbww", ".wwbbww.", "..wwww..", "........"],
+    ear: ["..nnnn..", ".nwwwwn.", "nwwnnwwn", "nwn..nwn", ".n..nwn.", "...nwn..", "..nwn...", "..nn...."],
+    hand: ["...w....", ".w.w.w..", ".w.w.w.w", ".wwwww.w", ".wwwwwww", ".wwwwww.", "..wwww..", "..wwww.."],
+    gauge: ["..dddd..", ".dwwwwd.", "dwlwwrwd", "dwwwrwwd", "dwwkwwwd", "dwwwwwwd", ".dddddd.", "........"],
+    bucket: ["..dddd..", ".d....d.", "gggggggg", ".gbbbbg.", ".gbbbbg.", ".gbbbbg.", "..gggg..", "........"],
+    trend: ["w.......", "w.....l.", "w....l..", "w.l.l...", "wl.l....", "w.......", "wwwwwwww", "........"],
+    plc: ["dddddddd", "dkkkkkkd", "dklklkld", "dkkkkkkd", "dkykykyd", "dkkkkkkd", "dddddddd", "........"],
+    warn: ["...yy...", "...yy...", "..ykky..", "..ykky..", ".yykkyy.", ".yyyyyy.", "yyykkyyy", "yyyyyyyy"],
+  });
+  const MICON = {look: "eye", listen: "ear", feel: "hand", meter: "multimeter", gauge: "gauge", bucket: "bucket", test: "play", plc: "plc", trend: "trend"};
+  const micon = how => MICON[how] ? ico(MICON[how]) : "";
   const UPNAME = {net: L("Shade net"), cool: L("Pad-and-fan cooling"), fog: L("Fogging")};
   const PARK = {net: "SP_SCREEN_RAD", cool: "SP_COOL_T", fog: "SP_VPD_FOG"};
 
-  const css = `#dg{position:fixed;inset:0;z-index:20;background:#05060df2;display:flex;align-items:stretch;justify-content:center}#dg[hidden]{display:none}
-    #dg .dgwin{display:grid;width:100%;max-width:1180px;height:100%;padding:calc(4px + var(--sat,0px)) calc(6px + var(--sar,0px)) calc(4px + var(--sab,0px)) calc(6px + var(--sal,0px));gap:4px 8px;box-sizing:border-box;
-      grid-template:"head head" auto "scene side" 1fr / auto 1fr;min-height:0}
-    #dg.port .dgwin{grid-template:"head" auto "scene" auto "side" 1fr / 1fr}
-    #dg .dghead{grid-area:head;display:flex;align-items:center;gap:6px;min-height:36px;min-width:0}
-    #dg .dghead b{color:var(--gold);font-size:16px;white-space:nowrap}#dg .dgstrip{flex:1;min-width:0;font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#ff9f93}
-    #dg .dgstrip.calm{color:var(--muted)}#dg .dgn{font-size:13px;white-space:nowrap}
-    #dg .dgx{min-width:40px;min-height:40px;padding:0;font-size:18px}
-    #dg .dgscene{grid-area:scene;display:flex;align-items:flex-start;justify-content:center;min-height:0}
-    #dg canvas{display:block;touch-action:none;cursor:pointer;box-shadow:0 0 0 3px var(--edge),0 0 0 5px var(--hi);background:#0b0d18}
-    #dg canvas:focus-visible{outline:3px solid var(--gold)}
-    #dg .dgside{grid-area:side;display:flex;flex-direction:column;min-height:0;min-width:0;gap:4px}
-    #dg .dgchips{display:flex;gap:4px;overflow-x:auto;flex:none;padding-bottom:2px;scrollbar-width:thin}
-    #dg .dgchips button{flex:none;min-height:38px;min-width:40px;font-size:13px;padding:2px 8px}
-    #dg .dgchips button[aria-pressed=true]{background:var(--gold-d)}#dg .dgchips button.lock{opacity:.5}
-    #dg .dgchips button i{display:inline-block;width:8px;height:8px;margin-left:4px;vertical-align:middle;box-shadow:0 0 0 1px var(--edge)}
-    #dg .dgpanel{flex:1;overflow:auto;min-height:0;background:var(--win);box-shadow:inset 0 0 0 2px var(--edge);padding:6px 8px;font-size:14px;line-height:1.3}
-    #dg .dgpanel h4{margin:2px 0 4px;color:var(--gold);font-size:15px;display:flex;align-items:center;gap:6px;justify-content:space-between}
-    #dg .dgpanel .btn{min-height:40px}#dg .dgpanel h4 .btn{min-height:36px;padding:2px 8px}
-    #dg .dgbtns{display:flex;gap:6px;flex:none}#dg .dgbtns .btn{flex:1;min-height:42px;font-size:14px;padding:4px 6px;white-space:nowrap}
-    #dg .dgbtns .btn small{font-size:10px}#dg .quit{margin-top:14px;justify-content:flex-end}
-    body:has(#dg:not([hidden])) #toast{z-index:21}
-    #dg .meth{display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:5px;margin:4px 0}
-    #dg .meth .btn{min-height:44px;font-size:13px;padding:2px 4px;text-align:left;display:flex;align-items:center;gap:4px;position:relative}
-    #dg .meth .btn small{display:block;font-size:11px;color:var(--muted)}#dg .meth .btn em{position:absolute;right:4px;top:4px;width:8px;height:8px}
-    #dg .live{font-size:13px;color:var(--muted);margin-bottom:2px}
-    #dg .clue{display:flex;gap:6px;align-items:flex-start;padding:4px 2px;border-bottom:1px solid #ffffff14;cursor:pointer;min-height:36px}
+  // one window like every other (.win + .winHead), placed in the UI pane and the safe area; sizes from the shared tokens
+  const css = `#dg{position:fixed;inset:0;z-index:var(--z-game);background:var(--shade)}#dg[hidden]{display:none}
+    #dg .dgwin{position:absolute;display:flex;flex-direction:column;overflow:hidden;box-sizing:border-box;
+      width:min(calc(var(--win-dg) * var(--ui)), calc(var(--ui-w) - 8px));height:min(var(--vh), calc(var(--ui-h) - 8px));
+      top:calc(var(--ui-t) + (var(--ui-h) - min(var(--vh), calc(var(--ui-h) - 8px))) / 2);
+      left:calc(var(--ui-l) + (var(--ui-w) - min(calc(var(--win-dg) * var(--ui)), calc(var(--ui-w) - 8px))) / 2)}
+    #dg .dghead{min-width:0}#dg .dghead .winTitle{flex:0 1 auto}#dg .dghead .winMeta{margin-left:0}
+    #dg .dgstrip{flex:1 1 0;min-width:0;font-size:var(--fs-sm);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#ff9f93}
+    #dg .dgstrip.calm{color:var(--muted)}#dg .dgn{font-size:var(--fs-sm);white-space:nowrap}
+    #dg .dghead .winX{margin-left:auto}#dg .dgn:empty{display:none}
+    #dg.port .dghead{flex-wrap:wrap;row-gap:4px}#dg.port .dgstrip{order:5;flex-basis:100%}
+    #dg .dgmain{flex:1 1 auto;min-height:0;display:grid;gap:8px 10px;padding:8px 12px 12px;grid-template:"scene side" minmax(0,1fr) / auto minmax(0,1fr)}
+    #dg.port .dgmain{grid-template:"scene" auto "side" minmax(0,1fr) / minmax(0,1fr)}#dg.port .dgscene{align-items:flex-start}
+    #dg .dgscene{grid-area:scene;display:flex;align-items:center;justify-content:center;min-height:0;min-width:0}
+    #dg canvas{display:block;touch-action:none;cursor:pointer;box-shadow:0 0 0 3px var(--edge),0 0 0 5px var(--hi);background:#0b0d18;margin:5px}
+    #dg canvas:focus-visible{outline:3px solid var(--gold);outline-offset:5px}
+    #dg .dgside{grid-area:side;display:flex;flex-direction:column;min-height:0;min-width:0;gap:6px}
+    #dg .dgchips{display:flex;flex-wrap:nowrap;gap:4px;overflow-x:auto;min-width:0;flex:none;padding:2px 2px 5px;scrollbar-width:none;touch-action:pan-x}
+    #dg .dgchips::-webkit-scrollbar{display:none}
+    #dg .dgchips .btn{flex:none;min-width:40px;padding:2px 8px}
+    #dg .dgchips .btn[aria-pressed=true]{background:var(--gold-d)}#dg .dgchips .btn.lock{opacity:.5}
+    #dg .dgchips .btn i{display:inline-block;width:8px;height:8px;margin-left:4px;vertical-align:middle;box-shadow:0 0 0 1px var(--edge)}
+    #dg .dgpanel{flex:1 1 auto;overflow:auto;overscroll-behavior:contain;min-height:0;background:var(--win2);box-shadow:var(--frame-inset);padding:6px 8px;font-size:var(--fs-sm);line-height:1.3}
+    #dg .dgpanel h4{margin:2px 0 4px;color:var(--gold);font-size:var(--fs-md);display:flex;align-items:center;gap:6px;justify-content:space-between}
+    #dg .dgpanel .btn{min-height:var(--tap)}#dg .dgpanel h4 .btn,#dg .dgpanel .btn.sm{min-height:var(--tap-sm);padding:2px 8px}#dg .dgpanel h4 .btn{min-width:var(--tap-sm);justify-content:center;flex:none}
+    #dg .dgpanel img{width:16px;height:16px;image-rendering:pixelated;vertical-align:-3px;flex:none}
+    #dg .dgbtns{display:flex;gap:6px;flex:none}#dg .dgbtns .btn{flex:1 1 0;min-width:0;min-height:var(--tap);font-size:var(--fs-sm);padding:4px 6px;justify-content:center;text-align:center;flex-direction:column;gap:0;line-height:1.15;overflow-wrap:anywhere}
+    #dg small,#dg .dgbtns .btn small{font-size:var(--fs-xs)}#dg .quit{margin-top:14px;justify-content:flex-end}
+    #dg .meth{display:grid;grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:5px;margin:4px 0}
+    #dg .meth .btn{min-height:max(44px, var(--tap));font-size:var(--fs-sm);padding:2px 4px;text-align:left;display:flex;align-items:center;gap:4px;position:relative}
+    #dg .meth .btn small{display:block;font-size:var(--fs-xs);color:var(--muted)}#dg .meth .btn em{position:absolute;right:4px;top:4px;width:8px;height:8px}
+    #dg .live{font-size:var(--fs-sm);color:var(--muted);margin-bottom:2px}
+    #dg .clue{display:flex;gap:6px;align-items:flex-start;padding:4px 2px;border-bottom:1px solid #ffffff14;cursor:pointer;min-height:max(36px, var(--tap-sm))}
     #dg .clue.new{animation:dgNew 1.2s steps(6)}@keyframes dgNew{0%{background:#f2c14e55}100%{background:none}}
     #dg .clue i{flex:none;width:10px;height:10px;margin-top:4px;box-shadow:0 0 0 2px var(--edge)}#dg .clue.pend i{background:transparent!important;box-shadow:inset 0 0 0 2px var(--muted)}
-    #dg .clue b{color:var(--gold);font-weight:400}#dg .clue span{flex:1}
-    #dg .res{margin:6px 0;padding:6px;background:var(--win2);box-shadow:inset 0 0 0 2px var(--edge)}
-    #dg .yuni{display:flex;gap:6px;align-items:flex-start;background:#2d3566;padding:6px;margin-bottom:6px;box-shadow:inset 0 0 0 2px var(--edge)}
+    #dg .clue b{color:var(--gold);font-weight:400}#dg .clue span{flex:1;min-width:0}
+    #dg .res{margin:6px 0;padding:6px;background:var(--win);box-shadow:var(--frame-inset)}
+    #dg .yuni{display:flex;gap:6px;align-items:flex-start;background:#2d3566;padding:6px;margin-bottom:6px;box-shadow:var(--frame-inset)}
     #dg .yuni img{width:36px;height:36px;image-rendering:pixelated;flex:none}
-    #dg .pick{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:5px}#dg .pick .btn{min-height:44px;font-size:13px;text-align:left}
-    #dg .pick .btn.on{background:var(--gold-d)}#dg .pick .btn i{display:inline-block;width:8px;height:8px;margin-right:3px}
-    #dg .chain{display:grid;grid-template-columns:1fr auto 1fr auto 1fr;gap:3px;align-items:center;font-size:12px;margin:6px 0}
-    #dg .chain div{background:var(--win2);padding:4px;box-shadow:inset 0 0 0 2px var(--edge);min-height:44px}#dg .chain span{color:var(--gold)}
-    #dg .stars{color:var(--gold);font-size:20px;letter-spacing:2px}#dg .small{font-size:12px;color:var(--muted)}
-    #dg.port .chain{grid-template-columns:1fr;}#dg.port .chain span{text-align:center}
-    @media (max-height:420px){#dg .dghead b{font-size:14px}#dg .dgpanel{font-size:13px}}`;
+    #dg .pick{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:5px}#dg .pick .btn{min-height:max(44px, var(--tap));font-size:var(--fs-sm);text-align:left}
+    #dg .pick .btn.on{background:var(--gold-d)}#dg .pick .btn i{display:inline-block;width:8px;height:8px;margin-right:3px;flex:none}
+    #dg .chain{display:grid;grid-template-columns:1fr auto 1fr auto 1fr;gap:3px;align-items:center;font-size:var(--fs-xs);margin:6px 0}
+    #dg .chain div{background:var(--win);padding:4px;box-shadow:var(--frame-inset);min-height:44px}#dg .chain span{color:var(--gold)}
+    #dg .stars{color:var(--gold);font-size:var(--fs-xl);letter-spacing:2px}#dg .small{font-size:var(--fs-xs);color:var(--muted)}
+    #dg.port .chain{grid-template-columns:1fr}#dg.port .chain span{text-align:center}
+    html[data-mode=cl] #dg,html[data-mode=cp] #dg{--fs-title:16px}
+    html[data-mode=cl] #dg .dgmain{padding:6px 10px 10px;gap:6px 8px}
+    html[data-mode=cl] #dg .dgpanel{font-size:var(--fs-xs)}html[data-mode=cl] #dg .dgpanel h4{font-size:var(--fs-sm)}`;
   document.head.insertAdjacentHTML("beforeend", `<style>${css}</style>`);
-  document.body.insertAdjacentHTML("beforeend", `<div id="dg" hidden role="dialog" aria-modal="true" aria-labelledby="dgTitle"><div class="dgwin">
-    <div class="dghead"><b id="dgTitle">${esc(L("PROBLEM"))}</b><span class="dgn chip" id="dgN"></span><span class="dgstrip calm" id="dgStrip" aria-live="polite"></span>
-      <button class="btn dgx" id="dgX" aria-label="${esc(L("Close"))}">✕</button></div>
-    <div class="dgscene"><canvas id="dgCv" tabindex="0" aria-label="${esc(L("The greenhouse: tap a part to inspect it"))}"></canvas></div>
+  document.body.insertAdjacentHTML("beforeend", `<div id="dg" hidden role="dialog" aria-modal="true" aria-labelledby="dgTitle" tabindex="-1"><div class="win dgwin">
+    <div class="winHead dghead"><b id="dgTitle" class="winTitle">${esc(L("PROBLEM"))}</b><span class="dgn chip winMeta" id="dgN"></span><span class="dgstrip calm" id="dgStrip" aria-live="polite"></span>
+      <button class="btn icon winX" id="dgX" aria-label="${esc(L("Close"))}">✕</button></div>
+    <div class="dgmain"><div class="dgscene"><canvas id="dgCv" tabindex="0" aria-label="${esc(L("The greenhouse: tap a part to inspect it"))}"></canvas></div>
     <div class="dgside"><div class="dgchips" id="dgChips" role="toolbar" aria-label="${esc(L("Parts"))}"></div>
       <div class="dgpanel" id="dgPanel"></div>
-      <div class="dgbtns"><button class="btn" id="dgYuni">${esc(L("Ask Kak Yuni"))}</button><button class="btn" id="dgNotes">${esc(L("Notebook"))}</button><button class="btn go" id="dgGo">${esc(L("Diagnose ▸"))}</button></div></div>
+      <div class="dgbtns"><button class="btn" id="dgYuni">${esc(L("Ask Kak Yuni"))}</button><button class="btn" id="dgNotes">${esc(L("Notebook"))}</button><button class="btn go" id="dgGo">${esc(L("Diagnose ▸")).replace(/ ▸/, "\u00a0▸")}</button></div></div></div>
   </div></div>`);
   const box = $("dg"), cv = $("dgCv"), x = cv.getContext("2d");
   const stat = document.createElement("canvas"), sx = stat.getContext("2d");
@@ -131,24 +151,33 @@ const Diagnose = (() => {
   // ---------------------------------------------------------------- layout and the static layer
   function fit() {
     if (!open) return;
-    const vw = innerWidth, vh = window.visualViewport ? visualViewport.height : innerHeight;
-    const port = vh > vw * 1.1;
+    const pane = UI.pane("ui");                   // a dual-screen phone: the window lives in one pane
+    const port = UI.is("cp") || pane.h > pane.w * 1.25;
     box.classList.toggle("port", port);
     lay = port ? PORT : LAND;
-    const win = box.querySelector(".dgwin"), head = box.querySelector(".dghead");
-    const padX = 16, headH = head.offsetHeight + 8;
-    let s;
-    if (port) s = Math.min((vw - padX) / lay.W, (vh * 0.6 - headH) / lay.H);
-    else {
-      const side = Math.max(vw < 700 ? 200 : 230, Math.min(360, vw * 0.34));
-      s = Math.min((vw - side - padX - 10) / lay.W, (vh - headH - 12) / lay.H);
-      win.style.gridTemplateColumns = `auto minmax(${Math.round(side)}px,1fr)`;
+    const main = box.querySelector(".dgmain"), cs = getComputedStyle(main), n = v => parseFloat(v) || 0;
+    const win = box.querySelector(".dgwin"), headH = box.querySelector(".dghead").offsetHeight, padV = n(cs.paddingTop) + n(cs.paddingBottom);
+    const iw = main.clientWidth - n(cs.paddingLeft) - n(cs.paddingRight) - 10;      // 10: the canvas frame (5 px each side)
+    const ih = pane.h - 8 - headH - padV - 10;                                        // from the full pane: the window may be shorter now
+    const gap = n(cs.rowGap) || 8, cgap = n(cs.columnGap) || 8;
+    let f;
+    if (port) {                                   // the picture on top, as big as leaves room for the chips, the buttons and 3 lines
+      const tapSm = n(getComputedStyle(document.documentElement).getPropertyValue("--tap-sm")) || 28;
+      const chipsH = Math.max($("dgChips").offsetHeight, tapSm + 7), btnsH = Math.max(box.querySelector(".dgbtns").offsetHeight, tapSm + 4);
+      const P = getComputedStyle($("dgPanel")), lh = n(P.lineHeight) || n(P.fontSize) * 1.3 || 18;
+      const minPanel = chipsH + btnsH + lh * 4 + n(P.paddingTop) + n(P.paddingBottom) + 12;   // the notebook gets what it needs, the picture the rest
+      f = UI.pixelFit(lay.W, lay.H, iw, ih - minPanel - gap);
+      main.style.gridTemplateColumns = "";
+    } else {                                      // the picture on the left, the notebook column beside it
+      const side = Math.max(220, Math.min(300, iw * 0.28));          // the notebook column's least width; it gets what the picture leaves
+      f = UI.pixelFit(lay.W, lay.H, iw - side - cgap, ih);
+      main.style.gridTemplateColumns = `${f.w + 10}px minmax(${Math.round(side)}px,1fr)`;
     }
-    if (port) win.style.gridTemplateColumns = "";
-    s = s >= 2 ? Math.floor(s * 4) / 4 : Math.max(1, Math.floor(s * 16) / 16);
-    dpr = Math.min(2, window.devicePixelRatio || 1);
+    if (!(f.k > 0)) f = {k: 1, w: lay.W, h: lay.H};
+    const s = f.k;
+    dpr = Math.min(3, window.devicePixelRatio || 1);
     k = s;
-    cv.style.width = Math.round(lay.W * s) + "px"; cv.style.height = Math.round(lay.H * s) + "px";
+    cv.style.width = f.w + "px"; cv.style.height = f.h + "px";
     const bw = Math.round(lay.W * s * dpr), bh = Math.round(lay.H * s * dpr);
     if (cv.width !== bw || cv.height !== bh) { cv.width = bw; cv.height = bh; stat.width = bw; stat.height = bh; statKey = ""; }
     const pad = 40 / s;
@@ -190,10 +219,17 @@ const Diagnose = (() => {
       const [rx, ry, rw, rh] = R[a];
       if (LOCK[a]) {                                                              // not bought: a ghost with a lock
         c.setLineDash([2, 2]); c.strokeStyle = "#6a6f90"; c.lineWidth = 0.6; c.strokeRect(rx + 0.5, ry + 0.5, rw - 1, rh - 1); c.setLineDash(DASH0);
-        label(c, "🔒", rx + rw / 2, ry + rh / 2 - 2.5, "#9aa0c4", 4.5); continue;
+        lockGlyph(c, rx + rw / 2, ry + rh / 2); continue;
       }
       body(c, a, rx, ry, rw, rh);
     }
+  }
+  function lockGlyph(c, cx, cy) {                // a small pixel padlock, the same size on every phone
+    const u = Math.max(0.5, 1.5 / k);
+    c.fillStyle = "#070914"; c.fillRect(cx - 3.5 * u, cy - 1.5 * u, 7 * u, 6 * u); c.fillRect(cx - 2.5 * u, cy - 5 * u, 5 * u, 4 * u);
+    c.fillStyle = "#9aa0c4"; c.fillRect(cx - 3 * u, cy - u, 6 * u, 5 * u);
+    c.fillRect(cx - 2 * u, cy - 4.5 * u, u, 3.5 * u); c.fillRect(cx + u, cy - 4.5 * u, u, 3.5 * u); c.fillRect(cx - 2 * u, cy - 4.5 * u, 4 * u, u);
+    c.fillStyle = "#070914"; c.fillRect(cx - 0.5 * u, cy + 0.5 * u, u, 2 * u);
   }
   function body(c, a, rx, ry, rw, rh) {                                          // each part's look, drawn once
     const z = a[0] === "z" && a.length === 2;
@@ -319,7 +355,7 @@ const Diagnose = (() => {
     if (al.length) { const a = al[Math.floor(performance.now() / 2500) % al.length]; s = `${a.tag} ${a.text}`; }
     else s = `${hs().plc.step_name} · ${hs().plc.clim} · ${L("no active alarm")}`;
     if (s !== stripKey) { stripKey = s; const el = $("dgStrip"); el.textContent = s; el.classList.toggle("calm", !al.length); }
-    const c = ch(), n = c && c.active ? L("Checks {n}", {n: I18N.num(c.n)}) + (C.test ? ` · ▶ ${C.testLeft}s` : "") : "";
+    const c = ch(), n = c && c.active ? L("Checks {n}", {n: I18N.num(c.n)}) + (C.test ? ` · ▸ ${C.testLeft}s` : "") : "";
     if (n !== nKey) { nKey = n; $("dgN").textContent = n; $("dgN").hidden = !n; }
   }
 
@@ -363,7 +399,8 @@ const Diagnose = (() => {
     chips();
     const c = ch(), tr = S.farm.trouble, live = c.active && tr && tr.house === H;
     const rung = c.rung || 0;
-    $("dgYuni").innerHTML = `Kak Yuni <small>${"●".repeat(rung)}${"○".repeat(3 - rung)}</small>`;
+    const yh = `Kak Yuni <small>${"●".repeat(rung)}${"○".repeat(3 - rung)}</small>`;
+    if ($("dgYuni").innerHTML !== yh) $("dgYuni").innerHTML = yh;
     $("dgYuni").disabled = !live; $("dgGo").disabled = !live || !(c.options || []).length; $("dgNotes").disabled = view === "notes" && !result;
     $("dgGo").title = $("dgGo").disabled && live ? L("Check a part first: Diagnose names a part a check or an alarm points at.") : "";
     $("dgNotes").textContent = c.clues && c.clues.length ? L("Notebook ({n})", {n: I18N.num(c.n)}) : L("Notebook");
@@ -388,7 +425,7 @@ const Diagnose = (() => {
       return `<h4>${esc(L("Nothing to find here"))}</h4><div class="small">${esc(L("No problem is running in this greenhouse. The scene still shows it live: watch the water move."))}</div>`;
     }
     const rows = (c.clues || []).slice().reverse().map(q => `<div class="clue ${q.pending ? "pend" : ""} ${q.id === freshId ? "new" : ""}" data-clue="${q.asm}">${dot(q.flag)}
-      <span><b>${esc(MICON[q.how] || "")} ${esc(META.diag.asm[q.asm].name)} · ${esc(META.diag.methods[q.how])}</b><br>${esc(clueText(q))}</span></div>`).join("");
+      <span><b>${micon(q.how)} ${esc(META.diag.asm[q.asm].name)} · ${esc(META.diag.methods[q.how])}</b><br>${esc(clueText(q))}</span></div>`).join("");
     const kind = S.farm.trouble.kind;
     return `${yuniBox()}<h4>${esc(L("NOTEBOOK"))}<span class="small">${esc(L("{n} checks", {n: I18N.num(c.n)}))}</span></h4>${rows ||
       `<div class="small">${esc(L("Tap a part in the picture (or a button above) and check it. Red outlines are where the PLC's alarms point. What you find is written here. Once a check or an alarm points at a part, Diagnose ▸ lets you name it."))}</div>`}
@@ -412,7 +449,7 @@ const Diagnose = (() => {
   }
   function sheetHtml(a, live) {
     const D = META.diag, A = D.asm[a], c = ch();
-    if (LOCK[a]) return `<h4>${esc(A.name)}<button class="btn sm" data-dg="back">◂</button></h4><div class="small">🔒 ${esc(L("Not installed: {u} in the Farm book.", {u: UPNAME[A.needs] || A.needs}))}</div>`;
+    if (LOCK[a]) return `<h4>${esc(A.name)}<button class="btn sm" data-dg="back">◂</button></h4><div class="small">${ico("lock")} ${esc(L("Not installed: {u} in the Farm book.", {u: UPNAME[A.needs] || A.needs}))}</div>`;
     const mine = {};
     for (const q of c.clues || []) if (q.asm === a) mine[q.how] = q;
     const tools = S.farm.tools;
@@ -420,9 +457,9 @@ const Diagnose = (() => {
       const need = D.tools[how], ladder = how === "look" && D.ladder.includes(a) && !tools.includes("ladder");
       const lent = need === "hand_meters" && c.lend && !tools.includes(need);
       const locked = need && !tools.includes(need) && !lent;
-      const sub = how === "test" ? (c.testing === a ? `${c.test_left}s…` : L("20 s in MAN")) : locked ? `🔒 ${nameOf(need) === D.methods[how] ? L("at the market") : nameOf(need)}` : lent ? L("Kak Yuni's") : ladder ? L("from the ground") : "";
+      const sub = how === "test" ? (c.testing === a ? `${c.test_left}s…` : L("20 s in MAN")) : locked ? (nameOf(need) === D.methods[how] ? L("at the market") : nameOf(need)) : lent ? L("Kak Yuni's") : ladder ? L("from the ground") : "";
       const q = mine[how];
-      return `<button class="btn" data-how="${how}" ${!live || locked || (how === "test" && c.testing) ? "disabled" : ""}>${esc(MICON[how])} <span>${esc(D.methods[how])}${sub ? `<small>${esc(sub)}</small>` : ""}</span>${q ? `<em style="background:${q.pending ? "#9aa0c4" : FLAGC[q.flag]}"></em>` : ""}</button>`;
+      return `<button class="btn" data-how="${how}" ${!live || locked || (how === "test" && c.testing) ? "disabled" : ""}>${micon(how)} <span>${esc(D.methods[how])}${sub ? `<small>${locked ? ico("lock") + " " : ""}${esc(sub)}</small>` : ""}</span>${q ? `<em style="background:${q.pending ? "#9aa0c4" : FLAGC[q.flag]}"></em>` : ""}</button>`;
     };
     const found = A.methods.filter(m => mine[m]).map(m => `<div class="clue ${mine[m].pending ? "pend" : ""} ${mine[m].id === freshId ? "new" : ""}">${dot(mine[m].flag)}<span><b>${esc(D.methods[m])}</b> ${esc(clueText(mine[m]))}</span></div>`).join("");
     return `${yuniBox()}<h4>${esc(A.name)}<button class="btn sm" data-dg="back" aria-label="${esc(L("Back to the notebook"))}">◂ ${esc(L("Notebook"))}</button></h4>
@@ -433,7 +470,7 @@ const Diagnose = (() => {
     const bestFlag = a => { let f = ""; for (const q of c.clues) if (q.asm === a && !q.pending && (!f || q.flag === "bad" || (q.flag === "odd" && f === "ok"))) f = q.flag; return f; };
     if (P.step === 1) return `<h4>${esc(L("Which part failed?"))}<button class="btn sm" data-dg="back">◂</button></h4>
       <div class="small">${esc(L("Only parts your checks or an alarm point at."))}</div>
-      <div class="pick">${opts.map(o => `<button class="btn" data-pick="${o.asm}">${bestFlag(o.asm) ? dot(bestFlag(o.asm)) : o.alarm ? "⚠ " : ""}${esc(o.name)}</button>`).join("")}</div>`;
+      <div class="pick">${opts.map(o => `<button class="btn" data-pick="${o.asm}">${bestFlag(o.asm) ? dot(bestFlag(o.asm)) : o.alarm ? ico("warn") + " " : ""}${esc(o.name)}</button>`).join("")}</div>`;
     const o = opts.find(q => q.asm === P.asm);
     if (!o) { pick = {step: 1}; return pickHtml(); }
     if (P.step === 2) return `<h4>${esc(L("{part}: what failed?", {part: o.name}))}<button class="btn sm" data-dg="pickback">◂</button></h4>
@@ -451,8 +488,8 @@ const Diagnose = (() => {
     const acts = `<div class="row" style="margin:6px 0">${ok && rep ? (rep.missing.length ? `<button class="btn" data-dg="market">${esc(L("Get {x} at the market", {x: rep.missing.map(nameOf).join(", ")}))}</button>`
         : `<button class="btn go" data-dg="repair">${esc(L("Repair now"))}</button>`) : ""}<button class="btn" data-dg="close">${esc(L("Close"))}</button></div>`;
     const gave = r.answered === "(gave up)";
-    const head = ok ? `✔ ${esc(r.asm_name)}: ${esc(r.mode)}` : `${gave ? "" : "✘ "}${esc(gave ? L("Called off.") : L("Not it."))} ${esc(L("It was {part}: {mode}", {part: r.asm_name, mode: r.mode}))}`;
-    return `<h4>${head}</h4>${sc && ok ? `<div class="stars" aria-label="${esc(L("{n} stars", {n: I18N.num(sc.stars)}))}">${"★".repeat(sc.stars)}${"☆".repeat(3 - sc.stars)}</div>` : ""}
+    const head = ok ? `${ico("check")} ${esc(r.asm_name)}: ${esc(r.mode)}` : `${gave ? "" : "✘ "}${esc(gave ? L("Called off.") : L("Not it."))} ${esc(L("It was {part}: {mode}", {part: r.asm_name, mode: r.mode}))}`;
+    return `<h4><span>${head}</span></h4>${sc && ok ? `<div class="stars" aria-label="${esc(L("{n} stars", {n: I18N.num(sc.stars)}))}">${"★".repeat(sc.stars)}${"☆".repeat(3 - sc.stars)}</div>` : ""}
       ${r.bonus ? `<div>${esc(L("+{n} coins sleuth bonus", {n: I18N.num(r.bonus)}))}</div>` : r.xp ? `<div>+${r.xp} xp</div>` : ""}
       ${!ok && r.kind === "problem" ? `<div class="small">${esc(L("The technician came and fixed it (−{n}).", {n: I18N.num(META.callout_fee)}))}</div>` : ""}
       ${acts}
@@ -512,10 +549,15 @@ const Diagnose = (() => {
   $("dgNotes").onclick = () => { view = "notes"; sel = null; pick = null; result = null; render(); };
   $("dgGo").onclick = () => { view = "pick"; pick = {step: 1}; render(); };
   $("dgX").onclick = () => close();
-  addEventListener("resize", () => { if (open) { fit(); render(); } });
+  box.addEventListener("click", e => { if (e.target === box) close(); });    // a tap on the dim round the window
+  const relayout = () => { if (open) fit(); };   // the panel keeps its scroll and its focus
+  addEventListener("resize", relayout);
+  UI.on("layout", relayout);
+  slider($("dgChips"));                             // drag, wheel and edge fades, as on the other strips (app.js)
+  const back = () => { if (result || view === "notes") close(); else { view = "notes"; sel = null; pick = null; render(); } };   // Escape / Android back: one step
   addEventListener("keydown", e => {                // while the window is open its keys stay here, not with the farmer
     if (!open) return;
-    if (e.key === "Escape") { if (result || view === "notes") close(); else { view = "notes"; sel = null; pick = null; render(); } }
+    if (e.key === "Escape") back();                 // (the window stack in ui.js normally gets Escape first and calls back())
     else if (e.key === "ArrowRight" || e.key === "ArrowLeft") {
       const i = ORDER.indexOf(sel), n = (i + (e.key === "ArrowRight" ? 1 : -1) + ORDER.length) % ORDER.length;
       choose(ORDER[i < 0 ? 0 : n]); const b = $("dgChips").querySelector(`[data-asm="${ORDER[i < 0 ? 0 : n]}"]`); if (b) b.scrollIntoView({block: "nearest", inline: "nearest"});
@@ -555,11 +597,14 @@ const Diagnose = (() => {
     if (typeof closePop === "function") closePop();
     fit(); onState();
     if (asm) choose(asm); else render();
+    fit();                                          // again, now the chips and the buttons have their real height
     cancelAnimationFrame(raf); raf = requestAnimationFrame(frame);
+    UI.layer.push("dg", {el: box, close: back, focus: cv});
     cv.focus({preventScroll: true});
   }
   function close() {
     open = false; box.hidden = true; cancelAnimationFrame(raf); result = null; view = "notes"; sel = null; pick = null; pulse = null;
+    UI.layer.pop("dg");
     if (window.Notify) Notify.refresh();
   }
   const api = {

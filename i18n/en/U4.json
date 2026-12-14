@@ -2,7 +2,7 @@
  "_meta": {
   "chunk": "U4",
   "lang": "en",
-  "source_rev": "1c03b37"
+  "source_rev": "b39ac5f"
  },
  "entries": [
   {
@@ -15,18 +15,18 @@
   },
   {
    "en": "Skip ▸▸",
-   "ref": "site/cinema.js:90",
+   "ref": "site/cinema.js:87",
    "who": null,
    "mood": null,
    "max": null,
    "tr": "",
    "also": [
-    "site/stage.js:38"
+    "site/stage.js:42"
    ]
   },
   {
    "en": "A farm that runs itself",
-   "ref": "site/cinema.js:119",
+   "ref": "site/cinema.js:140",
    "who": null,
    "mood": null,
    "max": null,
@@ -34,7 +34,7 @@
   },
   {
    "en": "YOU",
-   "ref": "site/cinema.js:150",
+   "ref": "site/cinema.js:172",
    "who": null,
    "mood": null,
    "max": null,
@@ -186,7 +186,7 @@
   },
   {
    "en": "Pad-and-fan cooling",
-   "ref": "site/diagnose.js:57",
+   "ref": "site/diagnose.js:69",
    "who": null,
    "mood": null,
    "max": 20,
@@ -195,19 +195,21 @@
   },
   {
    "en": "Close",
-   "ref": "site/diagnose.js:103",
+   "ref": "site/diagnose.js:123",
    "who": null,
    "mood": null,
    "max": null,
    "tr": "",
    "also": [
-    "site/diagnose.js:452",
-    "site/index.html:733"
+    "site/diagnose.js:490",
+    "site/games.js:60",
+    "site/i18n.js:133",
+    "site/index.html:878"
    ]
   },
   {
    "en": "The greenhouse: tap a part to inspect it",
-   "ref": "site/diagnose.js:104",
+   "ref": "site/diagnose.js:124",
    "who": null,
    "mood": null,
    "max": null,
@@ -215,7 +217,7 @@
   },
   {
    "en": "Parts",
-   "ref": "site/diagnose.js:105",
+   "ref": "site/diagnose.js:125",
    "who": null,
    "mood": null,
    "max": null,
@@ -223,7 +225,7 @@
   },
   {
    "en": "Ask Kak Yuni",
-   "ref": "site/diagnose.js:107",
+   "ref": "site/diagnose.js:127",
    "who": null,
    "mood": null,
    "max": null,
@@ -231,7 +233,7 @@
   },
   {
    "en": "Diagnose ▸",
-   "ref": "site/diagnose.js:107",
+   "ref": "site/diagnose.js:127",
    "who": null,
    "mood": null,
    "max": null,
@@ -239,7 +241,7 @@
   },
   {
    "en": "no active alarm",
-   "ref": "site/diagnose.js:320",
+   "ref": "site/diagnose.js:358",
    "who": null,
    "mood": null,
    "max": null,
@@ -247,7 +249,7 @@
   },
   {
    "en": "Checks {n}",
-   "ref": "site/diagnose.js:322",
+   "ref": "site/diagnose.js:360",
    "who": null,
    "mood": null,
    "max": null,
@@ -255,7 +257,7 @@
   },
   {
    "en": "Check a part first: Diagnose names a part a check or an alarm points at.",
-   "ref": "site/diagnose.js:368",
+   "ref": "site/diagnose.js:406",
    "who": null,
    "mood": null,
    "max": null,
@@ -263,7 +265,7 @@
   },
   {
    "en": "Notebook ({n})",
-   "ref": "site/diagnose.js:369",
+   "ref": "site/diagnose.js:407",
    "who": null,
    "mood": null,
    "max": null,
@@ -271,7 +273,7 @@
   },
   {
    "en": "TO REPAIR · {h}",
-   "ref": "site/diagnose.js:370",
+   "ref": "site/diagnose.js:408",
    "who": null,
    "mood": null,
    "max": null,
@@ -279,7 +281,7 @@
   },
   {
    "en": "ALL QUIET IN {h}",
-   "ref": "site/diagnose.js:370",
+   "ref": "site/diagnose.js:408",
    "who": null,
    "mood": null,
    "max": null,
@@ -287,7 +289,7 @@
   },
   {
    "en": "Found: still to repair",
-   "ref": "site/diagnose.js:385",
+   "ref": "site/diagnose.js:423",
    "who": null,
    "mood": null,
    "max": null,
@@ -295,29 +297,29 @@
   },
   {
    "en": "Get {x} at the market",
-   "ref": "site/diagnose.js:386",
+   "ref": "site/diagnose.js:424",
    "who": null,
    "mood": null,
    "max": null,
    "tr": "",
    "also": [
-    "site/diagnose.js:451"
+    "site/diagnose.js:489"
    ]
   },
   {
    "en": "Repair now",
-   "ref": "site/diagnose.js:387",
+   "ref": "site/diagnose.js:425",
    "who": null,
    "mood": null,
    "max": null,
    "tr": "",
    "also": [
-    "site/diagnose.js:452"
+    "site/diagnose.js:490"
    ]
   },
   {
    "en": "Nothing to find here",
-   "ref": "site/diagnose.js:388",
+   "ref": "site/diagnose.js:426",
    "who": null,
    "mood": null,
    "max": null,
@@ -325,7 +327,7 @@
   },
   {
    "en": "No problem is running in this greenhouse. The scene still shows it live: watch the water move.",
-   "ref": "site/diagnose.js:388",
+   "ref": "site/diagnose.js:426",
    "who": null,
    "mood": null,
    "max": null,
@@ -333,7 +335,7 @@
   },
   {
    "en": "NOTEBOOK",
-   "ref": "site/diagnose.js:393",
+   "ref": "site/diagnose.js:431",
    "who": null,
    "mood": null,
    "max": 22,
@@ -345,7 +347,7 @@
   },
   {
    "en": "{n} checks",
-   "ref": "site/diagnose.js:393",
+   "ref": "site/diagnose.js:431",
    "who": null,
    "mood": null,
    "max": null,
@@ -353,7 +355,7 @@
   },
   {
    "en": "Tap a part in the picture (or a button above) and check it. Red outlines are where the PLC's alarms point. What you find is written here. Once a check or an alarm points at a part, Diagnose ▸ lets you name it.",
-   "ref": "site/diagnose.js:394",
+   "ref": "site/diagnose.js:432",
    "who": null,
    "mood": null,
    "max": null,
@@ -361,7 +363,7 @@
   },
   {
    "en": "on",
-   "ref": "site/diagnose.js:399",
+   "ref": "site/diagnose.js:437",
    "who": null,
    "mood": null,
    "max": null,
@@ -369,7 +371,7 @@
   },
   {
    "en": "off",
-   "ref": "site/diagnose.js:399",
+   "ref": "site/diagnose.js:437",
    "who": null,
    "mood": null,
    "max": null,
@@ -377,7 +379,7 @@
   },
   {
    "en": "level {v} %",
-   "ref": "site/diagnose.js:400",
+   "ref": "site/diagnose.js:438",
    "who": null,
    "mood": null,
    "max": null,
@@ -385,132 +387,17 @@
   },
   {
    "en": "ref {v} L/h",
-   "ref": "site/diagnose.js:404",
-   "who": null,
-   "mood": null,
-   "max": null,
-   "tr": "",
-   "also": [
-    "site/diagnose.js:405"
-   ]
-  },
-  {
-   "en": "drain today {v} L",
-   "ref": "site/diagnose.js:406",
-   "who": null,
-   "mood": null,
-   "max": null,
-   "tr": ""
-  },
-  {
-   "en": "acid {v} %",
-   "ref": "site/diagnose.js:407",
-   "who": null,
-   "mood": null,
-   "max": null,
-   "tr": ""
-  },
-  {
-   "en": "set {v}",
-   "ref": "site/diagnose.js:407",
-   "who": null,
-   "mood": null,
-   "max": null,
-   "tr": "",
-   "also": [
-    "site/diagnose.js:408"
-   ]
-  },
-  {
-   "en": "Not installed: {u} in the Farm book.",
-   "ref": "site/diagnose.js:415",
-   "who": null,
-   "mood": null,
-   "max": null,
-   "tr": ""
-  },
-  {
-   "en": "20 s in MAN",
-   "ref": "site/diagnose.js:423",
-   "who": null,
-   "mood": null,
-   "max": null,
-   "tr": ""
-  },
-  {
-   "en": "at the market",
-   "ref": "site/diagnose.js:423",
-   "who": null,
-   "mood": null,
-   "max": null,
-   "tr": ""
-  },
-  {
-   "en": "Kak Yuni's",
-   "ref": "site/diagnose.js:423",
-   "who": null,
-   "mood": null,
-   "max": null,
-   "tr": ""
-  },
-  {
-   "en": "from the ground",
-   "ref": "site/diagnose.js:423",
-   "who": null,
-   "mood": null,
-   "max": null,
-   "tr": ""
-  },
-  {
-   "en": "Back to the notebook",
-   "ref": "site/diagnose.js:428",
-   "who": null,
-   "mood": null,
-   "max": null,
-   "tr": ""
-  },
-  {
-   "en": "Which part failed?",
-   "ref": "site/diagnose.js:434",
-   "who": null,
-   "mood": null,
-   "max": null,
-   "tr": ""
-  },
-  {
-   "en": "Only parts your checks or an alarm point at.",
-   "ref": "site/diagnose.js:435",
-   "who": null,
-   "mood": null,
-   "max": null,
-   "tr": ""
-  },
-  {
-   "en": "{part}: what failed?",
-   "ref": "site/diagnose.js:439",
-   "who": null,
-   "mood": null,
-   "max": null,
-   "tr": ""
-  },
-  {
-   "en": "Which clues prove it?",
    "ref": "site/diagnose.js:442",
    "who": null,
    "mood": null,
    "max": null,
-   "tr": ""
+   "tr": "",
+   "also": [
+    "site/diagnose.js:443"
+   ]
   },
   {
-   "en": "Tick up to three (optional): the right evidence earns a little more.",
-   "ref": "site/diagnose.js:443",
-   "who": null,
-   "mood": null,
-   "max": null,
-   "tr": ""
-  },
-  {
-   "en": "No checks yet.",
+   "en": "drain today {v} L",
    "ref": "site/diagnose.js:444",
    "who": null,
    "mood": null,
@@ -518,7 +405,7 @@
    "tr": ""
   },
   {
-   "en": "That's it: diagnose",
+   "en": "acid {v} %",
    "ref": "site/diagnose.js:445",
    "who": null,
    "mood": null,
@@ -526,79 +413,26 @@
    "tr": ""
   },
   {
-   "en": "Called off.",
-   "ref": "site/diagnose.js:454",
+   "en": "set {v}",
+   "ref": "site/diagnose.js:445",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "site/diagnose.js:446"
+   ]
+  },
+  {
+   "en": "Not installed: {u} in the Farm book.",
+   "ref": "site/diagnose.js:453",
    "who": null,
    "mood": null,
    "max": null,
    "tr": ""
   },
   {
-   "en": "Not it.",
-   "ref": "site/diagnose.js:454",
-   "who": null,
-   "mood": null,
-   "max": null,
-   "tr": ""
-  },
-  {
-   "en": "It was {part}: {mode}",
-   "ref": "site/diagnose.js:454",
-   "who": null,
-   "mood": null,
-   "max": null,
-   "tr": ""
-  },
-  {
-   "en": "{n} stars",
-   "ref": "site/diagnose.js:455",
-   "who": null,
-   "mood": null,
-   "max": null,
-   "tr": ""
-  },
-  {
-   "en": "+{n} coins sleuth bonus",
-   "ref": "site/diagnose.js:456",
-   "who": null,
-   "mood": null,
-   "max": null,
-   "tr": ""
-  },
-  {
-   "en": "The technician came and fixed it (−{n}).",
-   "ref": "site/diagnose.js:457",
-   "who": null,
-   "mood": null,
-   "max": null,
-   "tr": ""
-  },
-  {
-   "en": "Mechanism",
-   "ref": "site/diagnose.js:459",
-   "who": null,
-   "mood": null,
-   "max": null,
-   "tr": ""
-  },
-  {
-   "en": "Symptom",
-   "ref": "site/diagnose.js:459",
-   "who": null,
-   "mood": null,
-   "max": null,
-   "tr": ""
-  },
-  {
-   "en": "Your clues that proved it",
-   "ref": "site/diagnose.js:460",
-   "who": null,
-   "mood": null,
-   "max": null,
-   "tr": ""
-  },
-  {
-   "en": "Other checks that would have shown it:",
+   "en": "20 s in MAN",
    "ref": "site/diagnose.js:461",
    "who": null,
    "mood": null,
@@ -606,31 +440,175 @@
    "tr": ""
   },
   {
+   "en": "at the market",
+   "ref": "site/diagnose.js:461",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Kak Yuni's",
+   "ref": "site/diagnose.js:461",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "from the ground",
+   "ref": "site/diagnose.js:461",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Back to the notebook",
+   "ref": "site/diagnose.js:466",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Which part failed?",
+   "ref": "site/diagnose.js:472",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Only parts your checks or an alarm point at.",
+   "ref": "site/diagnose.js:473",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "{part}: what failed?",
+   "ref": "site/diagnose.js:477",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Which clues prove it?",
+   "ref": "site/diagnose.js:480",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Tick up to three (optional): the right evidence earns a little more.",
+   "ref": "site/diagnose.js:481",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "No checks yet.",
+   "ref": "site/diagnose.js:482",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "That's it: diagnose",
+   "ref": "site/diagnose.js:483",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Called off.",
+   "ref": "site/diagnose.js:492",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Not it.",
+   "ref": "site/diagnose.js:492",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "It was {part}: {mode}",
+   "ref": "site/diagnose.js:492",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "{n} stars",
+   "ref": "site/diagnose.js:493",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "+{n} coins sleuth bonus",
+   "ref": "site/diagnose.js:494",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The technician came and fixed it (−{n}).",
+   "ref": "site/diagnose.js:495",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Mechanism",
+   "ref": "site/diagnose.js:497",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Symptom",
+   "ref": "site/diagnose.js:497",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Your clues that proved it",
+   "ref": "site/diagnose.js:498",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Other checks that would have shown it:",
+   "ref": "site/diagnose.js:499",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
    "en": "Checks {n} · a pro needs {p}",
-   "ref": "site/diagnose.js:462",
-   "who": null,
-   "mood": null,
-   "max": null,
-   "tr": ""
-  },
-  {
-   "en": "hints {n}",
-   "ref": "site/diagnose.js:462",
-   "who": null,
-   "mood": null,
-   "max": null,
-   "tr": ""
-  },
-  {
-   "en": "{n}: not installed yet",
-   "ref": "site/diagnose.js:469",
-   "who": null,
-   "mood": null,
-   "max": null,
-   "tr": ""
-  },
-  {
-   "en": "Call the technician? It costs {n} coins and you learn what it was.",
    "ref": "site/diagnose.js:500",
    "who": null,
    "mood": null,
@@ -638,8 +616,32 @@
    "tr": ""
   },
   {
+   "en": "hints {n}",
+   "ref": "site/diagnose.js:500",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "{n}: not installed yet",
+   "ref": "site/diagnose.js:507",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Call the technician? It costs {n} coins and you learn what it was.",
+   "ref": "site/diagnose.js:538",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
    "en": "That's all I can tell you. If you're stuck, I can come and fix it, but it costs the call-out.",
-   "ref": "site/diagnose.js:509",
+   "ref": "site/diagnose.js:547",
    "who": null,
    "mood": null,
    "max": null,
@@ -647,7 +649,7 @@
   },
   {
    "en": "Right part. Look again at how it failed: the second try counts a bit less.",
-   "ref": "site/diagnose.js:543",
+   "ref": "site/diagnose.js:586",
    "who": null,
    "mood": null,
    "max": null,
@@ -655,7 +657,7 @@
   },
   {
    "en": "{name}'s story · part {k} of {n}",
-   "ref": "site/fanfare.js:163",
+   "ref": "site/fanfare.js:164",
    "who": null,
    "mood": null,
    "max": null,
@@ -663,7 +665,7 @@
   },
   {
    "en": "page {n} · {title}",
-   "ref": "site/fanfare.js:205",
+   "ref": "site/fanfare.js:206",
    "who": null,
    "mood": null,
    "max": null,
@@ -671,7 +673,7 @@
   },
   {
    "en": "DONE",
-   "ref": "site/fanfare.js:251",
+   "ref": "site/fanfare.js:252",
    "who": null,
    "mood": null,
    "max": 6,
@@ -680,7 +682,7 @@
   },
   {
    "en": "page {n}",
-   "ref": "site/fanfare.js:252",
+   "ref": "site/fanfare.js:253",
    "who": null,
    "mood": null,
    "max": 22,
@@ -689,7 +691,7 @@
   },
   {
    "en": "a goal",
-   "ref": "site/fanfare.js:318",
+   "ref": "site/fanfare.js:321",
    "who": null,
    "mood": null,
    "max": null,
@@ -697,7 +699,7 @@
   },
   {
    "en": "Notebook · {goal}",
-   "ref": "site/fanfare.js:325",
+   "ref": "site/fanfare.js:328",
    "who": null,
    "mood": null,
    "max": null,
@@ -930,7 +932,7 @@
    "max": null,
    "tr": "",
    "also": [
-    "site/games.js:308"
+    "site/games.js:323"
    ]
   },
   {
@@ -999,7 +1001,7 @@
   },
   {
    "en": "The puddle spread too far. The water got the better of you this time.",
-   "ref": "site/games.js:174",
+   "ref": "site/games.js:189",
    "who": null,
    "mood": null,
    "max": null,
@@ -1007,7 +1009,7 @@
   },
   {
    "en": "Clamp turns <b>{n} / {of}</b> · puddle {p} %",
-   "ref": "site/games.js:177",
+   "ref": "site/games.js:192",
    "who": null,
    "mood": null,
    "max": null,
@@ -1015,7 +1017,7 @@
   },
   {
    "en": "Too much pressure: it sprayed you!",
-   "ref": "site/games.js:181",
+   "ref": "site/games.js:196",
    "who": null,
    "mood": null,
    "max": null,
@@ -1023,7 +1025,7 @@
   },
   {
    "en": "A plant wilted. Clear the blocked drippers sooner next time.",
-   "ref": "site/games.js:241",
+   "ref": "site/games.js:256",
    "who": null,
    "mood": null,
    "max": null,
@@ -1031,7 +1033,7 @@
   },
   {
    "en": "Blocked: <b>{n}</b>",
-   "ref": "site/games.js:244",
+   "ref": "site/games.js:259",
    "who": null,
    "mood": null,
    "max": null,
@@ -1039,7 +1041,7 @@
   },
   {
    "en": "more may block",
-   "ref": "site/games.js:244",
+   "ref": "site/games.js:259",
    "who": null,
    "mood": null,
    "max": null,
@@ -1047,7 +1049,7 @@
   },
   {
    "en": "That bit was already clean.",
-   "ref": "site/games.js:248",
+   "ref": "site/games.js:263",
    "who": null,
    "mood": null,
    "max": null,
@@ -1055,7 +1057,7 @@
   },
   {
    "en": "That one was dripping fine: now it's squirting!",
-   "ref": "site/games.js:248",
+   "ref": "site/games.js:263",
    "who": null,
    "mood": null,
    "max": null,
@@ -1063,30 +1065,6 @@
   },
   {
    "en": "Isolate",
-   "ref": "site/games.js:308",
-   "who": null,
-   "mood": null,
-   "max": null,
-   "tr": ""
-  },
-  {
-   "en": "Reset overload",
-   "ref": "site/games.js:308",
-   "who": null,
-   "mood": null,
-   "max": null,
-   "tr": ""
-  },
-  {
-   "en": "Probe the phases first: which one is drawing too much?",
-   "ref": "site/games.js:311",
-   "who": null,
-   "mood": null,
-   "max": null,
-   "tr": ""
-  },
-  {
-   "en": "That terminal is tight already.",
    "ref": "site/games.js:323",
    "who": null,
    "mood": null,
@@ -1094,8 +1072,32 @@
    "tr": ""
   },
   {
+   "en": "Reset overload",
+   "ref": "site/games.js:323",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Probe the phases first: which one is drawing too much?",
+   "ref": "site/games.js:326",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "That terminal is tight already.",
+   "ref": "site/games.js:338",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
    "en": "That's done. Carry on with the buttons.",
-   "ref": "site/games.js:324",
+   "ref": "site/games.js:339",
    "who": null,
    "mood": null,
    "max": null,
@@ -1103,7 +1105,7 @@
   },
   {
    "en": "Phase {phase}: {amps}",
-   "ref": "site/games.js:330",
+   "ref": "site/games.js:345",
    "who": null,
    "mood": null,
    "max": null,
@@ -1111,7 +1113,7 @@
   },
   {
    "en": "{v} A",
-   "ref": "site/games.js:330",
+   "ref": "site/games.js:345",
    "who": null,
    "mood": null,
    "max": null,
@@ -1119,7 +1121,7 @@
   },
   {
    "en": "Next: {step}",
-   "ref": "site/games.js:330",
+   "ref": "site/games.js:345",
    "who": null,
    "mood": null,
    "max": null,
@@ -1127,7 +1129,7 @@
   },
   {
    "en": "That's {colour}: it goes with the {colour} core.",
-   "ref": "site/games.js:390",
+   "ref": "site/games.js:405",
    "who": null,
    "mood": null,
    "max": null,
@@ -1135,7 +1137,7 @@
   },
   {
    "en": "Joined <b>{n} / {of}</b> cores of the {what} cable",
-   "ref": "site/games.js:406",
+   "ref": "site/games.js:421",
    "who": null,
    "mood": null,
    "max": null,
@@ -1143,7 +1145,7 @@
   },
   {
    "en": "holding the <b>{colour}</b> core",
-   "ref": "site/games.js:406",
+   "ref": "site/games.js:421",
    "who": null,
    "mood": null,
    "max": null,
@@ -1151,7 +1153,7 @@
   },
   {
    "en": "{what}: reference <b>{ref}</b> · PLC reads {plc}",
-   "ref": "site/games.js:439",
+   "ref": "site/games.js:454",
    "who": null,
    "mood": null,
    "max": null,
@@ -1159,7 +1161,7 @@
   },
   {
    "en": "hold it…",
-   "ref": "site/games.js:439",
+   "ref": "site/games.js:454",
    "who": null,
    "mood": null,
    "max": null,
@@ -1167,7 +1169,7 @@
   },
   {
    "en": "Too strong again. Mix it fresh and try once more.",
-   "ref": "site/games.js:487",
+   "ref": "site/games.js:502",
    "who": null,
    "mood": null,
    "max": null,
@@ -1175,7 +1177,7 @@
   },
   {
    "en": "Too strong! You topped it up with water: try again, gently.",
-   "ref": "site/games.js:488",
+   "ref": "site/games.js:503",
    "who": null,
    "mood": null,
    "max": null,
@@ -1183,7 +1185,7 @@
   },
   {
    "en": "{n} %",
-   "ref": "site/games.js:493",
+   "ref": "site/games.js:508",
    "who": null,
    "mood": null,
    "max": null,
@@ -1194,7 +1196,7 @@
   },
   {
    "en": "Acid strength {v} · aim for {lo}–{hi} %",
-   "ref": "site/games.js:494",
+   "ref": "site/games.js:509",
    "who": null,
    "mood": null,
    "max": null,
@@ -1202,7 +1204,7 @@
   },
   {
    "en": "Stock A strength {v} · aim for {lo}–{hi} %",
-   "ref": "site/games.js:494",
+   "ref": "site/games.js:509",
    "who": null,
    "mood": null,
    "max": null,
@@ -1210,7 +1212,7 @@
   },
   {
    "en": "Same way twice: it jammed. Back and forth!",
-   "ref": "site/games.js:535",
+   "ref": "site/games.js:550",
    "who": null,
    "mood": null,
    "max": null,
@@ -1218,7 +1220,7 @@
   },
   {
    "en": "stiff bit, keep going!",
-   "ref": "site/games.js:544",
+   "ref": "site/games.js:559",
    "who": null,
    "mood": null,
    "max": null,
@@ -1226,7 +1228,7 @@
   },
   {
    "en": "slips {n}",
-   "ref": "site/games.js:602",
+   "ref": "site/games.js:617",
    "who": null,
    "mood": null,
    "max": null,
@@ -1234,18 +1236,18 @@
   },
   {
    "en": "Done in {s} s!",
-   "ref": "site/games.js:615",
+   "ref": "site/games.js:630",
    "who": null,
    "mood": null,
    "max": null,
    "tr": "",
    "also": [
-    "site/games.js:621"
+    "site/games.js:636"
    ]
   },
   {
    "en": "{name} is delighted.",
-   "ref": "site/games.js:621",
+   "ref": "site/games.js:636",
    "who": null,
    "mood": null,
    "max": null,
@@ -1253,7 +1255,7 @@
   },
   {
    "en": "Fixed in {s} s!",
-   "ref": "site/games.js:626",
+   "ref": "site/games.js:641",
    "who": null,
    "mood": null,
    "max": null,
@@ -1261,7 +1263,7 @@
   },
   {
    "en": "Clean work.",
-   "ref": "site/games.js:626",
+   "ref": "site/games.js:641",
    "who": null,
    "mood": null,
    "max": null,
@@ -1269,7 +1271,7 @@
   },
   {
    "en": "Clean work: +{xp} xp.",
-   "ref": "site/games.js:626",
+   "ref": "site/games.js:641",
    "who": null,
    "mood": null,
    "max": null,
@@ -1277,7 +1279,7 @@
   },
   {
    "en": "{n} slips: no bonus this time.",
-   "ref": "site/games.js:627",
+   "ref": "site/games.js:642",
    "who": null,
    "mood": null,
    "max": null,
@@ -1286,7 +1288,7 @@
   },
   {
    "en": "A bit slow: no bonus this time.",
-   "ref": "site/games.js:627",
+   "ref": "site/games.js:642",
    "who": null,
    "mood": null,
    "max": null,
@@ -1294,7 +1296,7 @@
   },
   {
    "en": "Have another go.",
-   "ref": "site/games.js:634",
+   "ref": "site/games.js:649",
    "who": null,
    "mood": null,
    "max": null,
@@ -1302,7 +1304,7 @@
   },
   {
    "en": "Nothing was used up.",
-   "ref": "site/games.js:634",
+   "ref": "site/games.js:649",
    "who": null,
    "mood": null,
    "max": null,
@@ -1310,7 +1312,7 @@
   },
   {
    "en": "Try again",
-   "ref": "site/games.js:636",
+   "ref": "site/games.js:651",
    "who": null,
    "mood": null,
    "max": null,
@@ -1318,7 +1320,26 @@
   },
   {
    "en": "Leave it",
-   "ref": "site/games.js:636",
+   "ref": "site/games.js:651",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "site/games.js:661"
+   ]
+  },
+  {
+   "en": "Leave the job?",
+   "ref": "site/games.js:661",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Keep going",
+   "ref": "site/games.js:661",
    "who": null,
    "mood": null,
    "max": null,
@@ -1326,7 +1347,7 @@
   },
   {
    "en": "practice",
-   "ref": "site/games.js:642",
+   "ref": "site/games.js:687",
    "who": null,
    "mood": null,
    "max": null,
@@ -1334,15 +1355,7 @@
   },
   {
    "en": "with {name}",
-   "ref": "site/games.js:642",
-   "who": null,
-   "mood": null,
-   "max": null,
-   "tr": ""
-  },
-  {
-   "en": "Out of time.",
-   "ref": "site/games.js:665",
+   "ref": "site/games.js:687",
    "who": null,
    "mood": null,
    "max": null,
@@ -1350,7 +1363,18 @@
   },
   {
    "en": "{n} s",
-   "ref": "site/games.js:667",
+   "ref": "site/games.js:689",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "site/games.js:728"
+   ]
+  },
+  {
+   "en": "Out of time.",
+   "ref": "site/games.js:726",
    "who": null,
    "mood": null,
    "max": null,
@@ -2958,7 +2982,7 @@
   },
   {
    "en": "Switch to {lang}? The game restarts; your farm is kept.",
-   "ref": "site/i18n.js:152",
+   "ref": "site/i18n.js:163",
    "who": null,
    "mood": null,
    "max": 110,
@@ -2967,7 +2991,7 @@
   },
   {
    "en": "Switch",
-   "ref": "site/i18n.js:152",
+   "ref": "site/i18n.js:163",
    "who": null,
    "mood": null,
    "max": 12,
@@ -3054,7 +3078,7 @@
   },
   {
    "en": "{n} new in the story",
-   "ref": "site/notify.js:232",
+   "ref": "site/notify.js:248",
    "who": null,
    "mood": null,
    "max": null,
@@ -3189,12 +3213,12 @@
    "max": null,
    "tr": "",
    "also": [
-    "site/index.html:758"
+    "site/index.html:903"
    ]
   },
   {
    "en": "Tip: {tip}",
-   "ref": "site/screens.js:55",
+   "ref": "site/screens.js:56",
    "who": null,
    "mood": null,
    "max": null,
@@ -4014,7 +4038,7 @@
   },
   {
    "en": "The farm seen from above. Drag or use the arrow keys to move around. Tap a bed, the tank, the pump, the roof, the PLC cabinet, a pen or a plot for sale to open its panel.",
-   "ref": "site/index.html:703",
+   "ref": "site/index.html:847",
    "who": null,
    "mood": null,
    "max": null,
@@ -4022,7 +4046,7 @@
   },
   {
    "en": "Coins",
-   "ref": "site/index.html:711",
+   "ref": "site/index.html:855",
    "who": null,
    "mood": null,
    "max": null,
@@ -4030,7 +4054,7 @@
   },
   {
    "en": "Level: xp comes from what you sell (worth in coins), plus village projects, friends and the notebook",
-   "ref": "site/index.html:712",
+   "ref": "site/index.html:856",
    "who": null,
    "mood": null,
    "max": null,
@@ -4038,7 +4062,7 @@
   },
   {
    "en": "Weather",
-   "ref": "site/index.html:715",
+   "ref": "site/index.html:859",
    "who": null,
    "mood": null,
    "max": null,
@@ -4046,18 +4070,18 @@
   },
   {
    "en": "Speed",
-   "ref": "site/index.html:716",
+   "ref": "site/index.html:860",
    "who": null,
    "mood": null,
    "max": null,
    "tr": "",
    "also": [
-    "site/index.html:717"
+    "site/index.html:861"
    ]
   },
   {
    "en": "Sound",
-   "ref": "site/index.html:718",
+   "ref": "site/index.html:862",
    "who": null,
    "mood": null,
    "max": null,
@@ -4065,18 +4089,19 @@
   },
   {
    "en": "Play in landscape",
-   "ref": "site/index.html:719",
+   "ref": "site/index.html:863",
    "who": null,
    "mood": null,
    "max": null,
    "tr": "",
    "also": [
-    "site/index.html:755"
+    "site/index.html:900",
+    "site/index.html:911"
    ]
   },
   {
    "en": "Go to a place on the farm",
-   "ref": "site/index.html:721",
+   "ref": "site/index.html:865",
    "who": null,
    "mood": null,
    "max": null,
@@ -4084,7 +4109,7 @@
   },
   {
    "en": "harvests",
-   "ref": "site/index.html:723",
+   "ref": "site/index.html:867",
    "who": null,
    "mood": null,
    "max": null,
@@ -4092,7 +4117,7 @@
   },
   {
    "en": "lost",
-   "ref": "site/index.html:723",
+   "ref": "site/index.html:867",
    "who": null,
    "mood": null,
    "max": null,
@@ -4100,7 +4125,7 @@
   },
   {
    "en": "Goals",
-   "ref": "site/index.html:726",
+   "ref": "site/index.html:870",
    "who": null,
    "mood": null,
    "max": null,
@@ -4108,7 +4133,7 @@
   },
   {
    "en": "Menus",
-   "ref": "site/index.html:734",
+   "ref": "site/index.html:879",
    "who": null,
    "mood": null,
    "max": null,
@@ -4116,7 +4141,7 @@
   },
   {
    "en": "Chat ▸",
-   "ref": "site/index.html:744",
+   "ref": "site/index.html:889",
    "who": null,
    "mood": null,
    "max": 10,
@@ -4124,7 +4149,7 @@
   },
   {
    "en": "Seeds and items",
-   "ref": "site/index.html:748",
+   "ref": "site/index.html:893",
    "who": null,
    "mood": null,
    "max": null,
@@ -4132,7 +4157,7 @@
   },
   {
    "en": "Game menu",
-   "ref": "site/index.html:749",
+   "ref": "site/index.html:894",
    "who": null,
    "mood": null,
    "max": null,
@@ -4140,7 +4165,7 @@
   },
   {
    "en": "USE",
-   "ref": "site/index.html:751",
+   "ref": "site/index.html:896",
    "who": null,
    "mood": null,
    "max": null,
@@ -4148,15 +4173,18 @@
   },
   {
    "en": "Turn your phone sideways",
-   "ref": "site/index.html:753",
+   "ref": "site/index.html:898",
    "who": null,
    "mood": null,
    "max": null,
-   "tr": ""
+   "tr": "",
+   "also": [
+    "site/index.html:908"
+   ]
   },
   {
    "en": "GH-1 Farm is made for landscape: the farm fills the screen, and your thumbs reach the stick and the buttons.",
-   "ref": "site/index.html:754",
+   "ref": "site/index.html:899",
    "who": null,
    "mood": null,
    "max": null,
@@ -4164,15 +4192,26 @@
   },
   {
    "en": "Keep playing upright",
-   "ref": "site/index.html:755",
+   "ref": "site/index.html:900",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "",
+   "also": [
+    "site/index.html:911"
+   ]
+  },
+  {
+   "en": "Starting the PLC…",
+   "ref": "site/index.html:902",
    "who": null,
    "mood": null,
    "max": null,
    "tr": ""
   },
   {
-   "en": "Starting the PLC…",
-   "ref": "site/index.html:757",
+   "en": "You can play upright too. On its side, you see more of the farm.",
+   "ref": "site/index.html:909",
    "who": null,
    "mood": null,
    "max": null,

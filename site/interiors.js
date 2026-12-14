@@ -942,21 +942,42 @@
   function startDecor(kind) {
     if (rid() !== "home") return;
     dec.on = true; dec.pick = kind ? {kind, i: null} : null; dec.at = null; stat = null; closePop(); bar(); Farmer.state();
+    // a non-modal layer: Escape / Android back first drops the piece in hand, then ends decorating (bar() shows the bar first, so the layer is not auto-popped)
+    if (window.UI && UI.layer) UI.layer.push("decor", {el: barEl, modal: false, inert: false, focus: false, close: escDecor});
   }
-  function stopDecor() { dec.on = false; dec.pick = null; dec.at = null; stat = null; bar(); Farmer.state(); }
+  function stopDecor() { dec.on = false; dec.pick = null; dec.at = null; stat = null; bar(); Farmer.state(); if (window.UI && UI.layer) UI.layer.pop("decor"); }
+  function escDecor() { if (!dec.on) return; if (dec.pick) { dec.pick = null; dec.at = null; stat = null; bar(); Farmer.state(); } else stopDecor(); }
   const barEl = document.createElement("div");
-  barEl.id = "decoBar"; barEl.hidden = true;
+  barEl.id = "decoBar"; barEl.className = "win"; barEl.hidden = true;
+  barEl.setAttribute("role", "toolbar"); barEl.setAttribute("aria-label", t("Decorate"));
   document.body.appendChild(barEl);
   const btnEl = document.createElement("button");
-  btnEl.id = "decoBtn"; btnEl.className = "btn sm go"; btnEl.hidden = true; btnEl.innerHTML = "🛠 " + esc(t("Decorate"));
+  btnEl.id = "decoBtn"; btnEl.className = "btn sm go"; btnEl.hidden = true; btnEl.innerHTML = ico("wrench") + " " + esc(t("Decorate"));
   btnEl.onclick = () => openPop("home");
-  document.body.appendChild(btnEl);
+  {                                                  // a normal button in the HUD's places row, before the lot buttons (app.js rewrites #lots, not its row)
+    const lots = $("lots"), row = lots && lots.parentElement;
+    if (row) row.insertBefore(btnEl, lots); else document.body.appendChild(btnEl);   // first in the row: never scrolled out of sight
+  }
+  function lift() {                                  // the bar sits above the foot (CSS); an open speech box in its way pushes it up above that box
+    if (barEl.hidden) return;
+    barEl.style.bottom = "";
+    const gd = $("guide");
+    if (!gd || gd.hidden || gd.classList.contains("min")) return;
+    const r = barEl.getBoundingClientRect(), q = gd.getBoundingClientRect();
+    if (!q.width || !(r.left < q.right && q.left < r.right && r.top < q.bottom && q.top < r.bottom)) return;
+    const up = innerHeight - q.top + 8;
+    if (q.top - r.height - 8 >= ((window.UI && UI.insets) ? UI.insets().t : 0) + 8) barEl.style.bottom = up + "px";
+  }
+  if (typeof ResizeObserver === "function") { const gd = $("guide"); if (gd) new ResizeObserver(lift).observe(gd); }
+  if (window.UI && UI.on) UI.on("layout", lift);
+  setInterval(() => { if (dec.on) lift(); }, 400);          // the speech box also moves without resizing (tour steps, metrics)
   function bar() {
     barEl.hidden = !dec.on; btnEl.hidden = rid() !== "home" || dec.on || !inside();
     if (!dec.on) return;
     const p = dec.pick, name = p ? ((furn(p.kind) || {}).title || p.kind) : "";
-    barEl.innerHTML = p ? `<span>${t("<b>{item}</b>: tap where it goes", {item: esc(name)})}</span>${p.i != null ? `<button class="btn sm warn" data-deco="take">${esc(t("Put in the box"))}</button>` : ""}<button class="btn sm" data-deco="drop">${esc(t("Cancel"))}</button>`
-                        : `<span>${esc(t("Tap a piece to move it"))}</span><button class="btn sm" data-deco="box">${esc(t("Open the box"))}</button><button class="btn sm go" data-deco="done">${esc(t("Done"))}</button>`;
+    barEl.innerHTML = p ? `<span>${ico("wrench")} ${t("<b>{item}</b>: tap where it goes", {item: esc(name)})}</span>${p.i != null ? `<button class="btn sm warn" data-deco="take">${esc(t("Put in the box"))}</button>` : ""}<button class="btn sm" data-deco="drop">${esc(t("Cancel"))}</button>`
+                        : `<span>${ico("wrench")} ${esc(t("Tap a piece to move it"))}</span><button class="btn sm" data-deco="box">${esc(t("Open the box"))}</button><button class="btn sm go" data-deco="done">${esc(t("Done"))}</button>`;
+    lift();
   }
   barEl.addEventListener("click", e => {
     const b = e.target.closest("[data-deco]");
@@ -967,7 +988,7 @@
     else if (a === "box") openPop("home");
     else if (a === "done") stopDecor();
   });
-  addEventListener("keydown", e => { if (e.key === "Escape" && dec.on) { if (dec.pick) { dec.pick = null; stat = null; bar(); } else stopDecor(); } });
+  addEventListener("keydown", e => { if (e.key === "Escape" && dec.on && !(window.UI && UI.layer)) escDecor(); });   // ui.js handles Escape through the layer
 
   // the window: the box (what you own and haven't placed), the catalogue, the walls and the floor
   let htab = "box";
@@ -992,7 +1013,7 @@
           acts: `<button class="btn sm ${own && !on ? "go" : ""}" data-home="look" data-v="${l.id}" ${on || (!own && coins < l.cost) ? "disabled" : ""}>${esc(own ? t("Use") : t("Buy"))}</button>`});
       }).join("")).join("");
     }
-    const lead = rid() === "home" ? `<div class="row"><button class="btn sm go" data-home="decor">🛠 ${esc(t("Move things around"))}</button></div>` : `<div class="note">${esc(t("Go inside your farmhouse to place things."))}</div>`;
+    const lead = rid() === "home" ? `<div class="row"><button class="btn sm go" data-home="decor">${ico("wrench")} ${esc(t("Move things around"))}</button></div>` : `<div class="note">${esc(t("Go inside your farmhouse to place things."))}</div>`;
     return {title: t("DECORATE YOUR HOUSE"), html: `<div class="tabs">${tabs}</div>${lead}<div class="cards">${body}</div>`, vals: {}, key: JSON.stringify([htab, h, Math.floor(coins / 10), rid()])};
   };
   $("popBody").addEventListener("click", e => {

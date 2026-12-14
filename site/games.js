@@ -33,18 +33,33 @@
   const SLIP_WHY = {isolate: t("Isolate it first: never work on it live."), tighten: t("Tighten the loose terminal first (tap it)."),
                     reset: t("Reset the overload first."), restore: t("Restore power first."), start: t("Not yet.")};
   const FREE_WORD = {vent: n => t("Vent opening: <b>{n} %</b>", {n}), valve: n => t("Valve seated: <b>{n} %</b>", {n}), float: n => t("Float valve freed: <b>{n} %</b>", {n})};
-  const css = `#mg{position:fixed;inset:0;z-index:20;display:grid;place-items:center;background:#05060dcc}#mg[hidden]{display:none}
-    #mg .mgwin{width:min(620px,96vw);max-height:96vh;overflow:auto}#mg .mghead{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:18px;color:var(--gold)}
-    #mg canvas{display:block;width:100%;aspect-ratio:${W}/${H};image-rendering:pixelated;margin:8px auto;touch-action:none;background:#0b0d18;box-shadow:0 0 0 3px var(--edge)}
-    #mg .mgbar{height:10px;background:var(--win2);box-shadow:inset 0 0 0 2px var(--edge);margin-top:6px}#mg .mgbar i{display:block;height:100%;background:var(--gold)}
-    #mg #mgMsg{font-size:16px;min-height:22px}#mg .ok{color:#a7e8b0}#mg .bad{color:#ff9f93}#mg #mgHow{font-size:14px}
-    @media (max-width:520px){#mg .mgwin{width:100vw;padding-left:6px;padding-right:6px}}
-    @media (max-height:500px){#mg .mgwin{max-height:100dvh;padding-top:6px;padding-bottom:6px}#mg #mgHow{font-size:12px;line-height:1.25}#mg canvas{margin:4px auto}#mg .mghead{font-size:15px}}`;
+  // the job window: the shared chrome (.win + .winHead with the timer and ✕, .winBody, .winFoot), placed in the UI pane;
+  // no breakpoints of its own (html[data-mode] from ui.js), sizes from the tokens
+  const css = `#mg{position:fixed;inset:0;z-index:var(--z-game);background:var(--shade)}#mg[hidden]{display:none}
+    #mg .mgpane{position:absolute;left:var(--ui-l);top:var(--ui-t);width:var(--ui-w);height:var(--ui-h);display:flex;align-items:center;justify-content:center;pointer-events:none}
+    #mg .mgwin{pointer-events:auto;display:flex;flex-direction:column;overflow:hidden;box-sizing:border-box;
+      width:min(calc(var(--win-game) * var(--ui)), calc(var(--ui-w) - 16px));max-height:min(calc(var(--vh) - var(--sat) - var(--sab) - 16px), calc(var(--ui-h) - 16px))}
+    #mg .winTitle{white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;line-height:1.15}
+    #mg .winMeta{min-width:4.5em;justify-content:center;font-variant-numeric:tabular-nums}
+    #mg .mgbody{flex:1 1 auto;display:flex;flex-direction:column;gap:6px}
+    #mg #mgHow{font-size:var(--fs-sm);line-height:1.3;margin:0}
+    #mg .mgbar{height:10px;flex:none;background:var(--win2);box-shadow:var(--frame-inset)}#mg .mgbar i{display:block;height:100%;background:var(--gold)}
+    #mg canvas{display:block;flex:none;align-self:center;margin:3px;image-rendering:pixelated;touch-action:none;background:#0b0d18;box-shadow:0 0 0 3px var(--edge)}
+    #mg canvas:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+    #mg #mgMsg{font-size:var(--fs-md);min-height:22px;line-height:1.3}#mg .ok{color:#a7e8b0}#mg .bad{color:#ff9f93}
+    #mg .mgbtns{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}
+    #mg .mgask{display:flex;gap:8px;flex-wrap:wrap;align-items:center;justify-content:flex-end;width:100%}#mg .mgask b{margin-right:auto;color:var(--gold);font-weight:400}
+    #mg .winFoot .btn{min-height:var(--tap)}
+    html[data-mode=cl] #mg,html[data-mode=cp] #mg{--fs-title:16px}
+    html[data-mode=cl] #mg .mgwin{width:calc(var(--ui-w) - 16px)}
+    html[data-mode=cl] #mg .mgbody{display:grid;grid-template-columns:auto minmax(0,1fr);grid-template-rows:auto auto 1fr;grid-template-areas:"cv how" "cv bar" "cv msg";align-content:start;gap:6px 12px;padding:8px 12px 10px}
+    html[data-mode=cl] #mg canvas{grid-area:cv;align-self:start}html[data-mode=cl] #mg #mgHow{grid-area:how}html[data-mode=cl] #mg .mgbar{grid-area:bar;align-self:start}html[data-mode=cl] #mg #mgMsg{grid-area:msg}
+    html[data-mode=cl] #mg .winFoot{padding:6px 12px 8px}`;
   document.head.insertAdjacentHTML("beforeend", `<style>${css}</style>`);
-  document.body.insertAdjacentHTML("beforeend", `<div id="mg" hidden role="dialog" aria-labelledby="mgTitle"><div class="win mgwin">
-    <div class="mghead"><b id="mgTitle"></b><span id="mgClock"></span></div><div class="mgbar"><i id="mgTime"></i></div>
-    <div class="note" id="mgHow"></div><canvas id="mgCv" width="${W}" height="${H}"></canvas><div id="mgMsg" aria-live="polite"></div>
-    <div class="row" id="mgBtns"></div></div></div>`);
+  document.body.insertAdjacentHTML("beforeend", `<div id="mg" hidden role="dialog" aria-modal="true" aria-labelledby="mgTitle"><div class="mgpane"><div class="win mgwin">
+    <div class="winHead"><b id="mgTitle" class="winTitle"></b><span class="chip winMeta" id="mgClock"></span><button class="btn icon winX" id="mgX" aria-label="${esc(t("Close"))}">✕</button></div>
+    <div class="winBody mgbody"><div class="note" id="mgHow"></div><div class="mgbar"><i id="mgTime"></i></div><canvas id="mgCv" width="${W}" height="${H}" tabindex="0"></canvas><div id="mgMsg" aria-live="polite"></div></div>
+    <div class="winFoot" id="mgFoot" hidden><div class="mgask" id="mgAsk" hidden></div><div class="mgbtns" id="mgBtns"></div></div></div></div></div>`);
   const mgBox = $("mg"), mcv = $("mgCv"), x = mcv.getContext("2d");
   const r = (a, b, w, h, c) => { x.fillStyle = c; x.fillRect(Math.round(a), Math.round(b), Math.round(w), Math.round(h)); };
   const rnd = n => Math.floor(Math.random() * n);
@@ -602,9 +617,9 @@
   function status(html) { if (run && run.live) $("mgMsg").innerHTML = html + (run.slips ? ` · <span class="bad">${t("slips {n}", {n: run.slips})}</span>` : ""); }
   function mistake(msg) { if (!run) return; run.slips++; S2.bad(); run.note = msg; run.noteT = performance.now(); }
   function btns(list, fn) {
-    $("mgBtns").innerHTML = list.map(([label, v], i) => `<button class="btn sm ${i === 0 ? "go" : ""}" data-v="${v}">${esc(label)}</button>`).join("");
+    $("mgBtns").innerHTML = list.map(([label, v], i) => `<button class="btn ${i === 0 ? "go" : ""}" data-v="${v}">${esc(label)}</button>`).join("");
     $("mgBtns").onclick = e => { const b = e.target.closest("button"); if (b) fn(b.dataset.v); };
-    fit();
+    foot(); fit();
   }
   function win() {
     if (!run || !run.live) return;
@@ -635,31 +650,83 @@
     const {fault, h, practice, help, solo} = run;
     btns([[t("Try again"), "again"], [t("Leave it"), "leave"]], v => v === "again" ? start(fault, h, practice, help, solo) : close());
   }
-  function close() { run = null; mgBox.hidden = true; cancelAnimationFrame(raf); }
+  function close() { run = null; asking = false; $("mgAsk").hidden = true; mgBox.hidden = true; cancelAnimationFrame(raf); UI.layer.pop("mg"); }
+  // ✕, Escape, Android back and a tap on the dim: a practice or a game of your own just closes; a real job (a repair, a
+  // neighbour's) pauses the clock and asks first
+  let asking = false;
+  function foot() { $("mgBtns").hidden = asking; $("mgFoot").hidden = !asking && !$("mgBtns").children.length; }
+  function ask() {
+    if (!run || asking) return;
+    asking = true; run.paused = performance.now();
+    $("mgAsk").innerHTML = `<b>${esc(t("Leave the job?"))}</b><button class="btn" data-ask="leave">${esc(t("Leave it"))}</button><button class="btn go" data-ask="stay" data-autofocus>${esc(t("Keep going"))}</button>`;
+    $("mgAsk").hidden = false; foot(); fit();
+    $("mgAsk").querySelector("[data-ask=stay]").focus({preventScroll: true});
+  }
+  function resume() {
+    if (!run || !asking) return;
+    const now = performance.now();
+    if (run.paused) { run.t0 += now - run.paused; run.paused = 0; }
+    run.last = now; asking = false; $("mgAsk").hidden = true; foot(); fit();
+    mcv.focus({preventScroll: true});
+  }
+  function leave() {
+    if (!run) return close();
+    if (asking) return resume();                    // asked already: Escape / back means "keep going"
+    if (run.live && !run.practice && !run.solo) return ask();
+    close();
+  }
+  $("mgX").onclick = () => leave();
+  $("mgAsk").onclick = e => { const b = e.target.closest("[data-ask]"); if (b) (b.dataset.ask === "leave" ? close() : resume()); };
+  mgBox.addEventListener("click", e => {          // the dim round the window (and the empty pane round it)
+    if (e.target !== mgBox && !e.target.classList.contains("mgpane")) return;
+    leave();                                      // the same rule as ✕, Escape and back: only a real job asks first
+  });
   function start(fault, h, practice, help, solo) {
     const [kind, o] = solo || help ? [fault, {who: help}] : KIND[fault], G = GAMES[kind];
     run = {fault, h, practice, help, solo, kind, G, s: G.init(o, h), t0: performance.now(), last: performance.now(), slips: 0, live: true, note: "", noteT: 0};
     $("mgTitle").textContent = INFO[kind][0] + (practice ? " · " + t("practice") : "") + (help ? " · " + t("with {name}", {name: npcName(help)}) : "");
     $("mgHow").textContent = INFO[kind][1];
+    $("mgClock").textContent = I18N.t("{n} s", {n: INFO[kind][2]});
+    mcv.setAttribute("aria-label", INFO[kind][0]);
+    asking = false; $("mgAsk").hidden = true;
     $("mgBtns").innerHTML = ""; $("mgBtns").onclick = null;
     if (G.buttons) G.buttons(run.s);
-    mgBox.hidden = false; closePop(); fit();
+    mgBox.hidden = false; closePop(); foot(); fit();
     cancelAnimationFrame(raf); raf = requestAnimationFrame(loop);
+    UI.layer.push("mg", {el: mgBox, close: leave, focus: mcv});
+    mcv.focus({preventScroll: true});              // into the window now (spec 6.3), and again once whatever opened it has settled
+    setTimeout(() => { if (run && !mgBox.contains(document.activeElement)) mcv.focus({preventScroll: true}); }, 60);
   }
-  function fit() {                              // the picture as big as fits both ways: phones in landscape are short
+  function fit() {                              // the picture as big as fits both ways (phones in landscape are short), crisp where it can be
     if (mgBox.hidden) return;
-    const win = mgBox.querySelector(".mgwin"), cs = getComputedStyle(win);
-    mcv.style.width = "";
-    const inner = win.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
-    const room = (window.visualViewport ? visualViewport.height : innerHeight) * 0.96 - (win.scrollHeight - mcv.offsetHeight) - 22;   // 22: a status line that wraps
-    mcv.style.width = Math.floor(Math.max(W, Math.min(inner, room * W / H))) + "px";
+    const win = mgBox.querySelector(".mgwin"), body = win.querySelector(".mgbody"), cs = getComputedStyle(body), n = v => parseFloat(v) || 0;
+    const maxH = n(getComputedStyle(win).maxHeight) || UI.vh() - 16;
+    const bw = body.clientWidth - n(cs.paddingLeft) - n(cs.paddingRight) - 6;            // 6: the canvas margin
+    // every game on this screen gets the same picture: the head and a foot row are always reserved (from the tokens,
+    // not from this game's words or buttons), so a repair and a neighbour's game are the same size
+    const rs = getComputedStyle(document.documentElement), tap = n(rs.getPropertyValue("--tap")) || 34;
+    const headH = win.querySelector(".winHead").offsetHeight, footH = tap + 18, padV = n(cs.paddingTop) + n(cs.paddingBottom);
+    const fs = n(getComputedStyle($("mgHow")).fontSize) || 14, msgFs = n(getComputedStyle($("mgMsg")).fontSize) || 16;
+    let boxW, boxH;
+    if (UI.is("cl")) {                            // side by side: the words in a column right of the picture
+      boxW = bw - Math.max(180, Math.min(320, bw * 0.38)) - (n(cs.columnGap) || 12);
+      boxH = maxH - headH - footH - padV - 6;
+    } else {
+      const rest = Math.ceil(fs * 1.3 * 3 + 10 + msgFs * 1.3 * 2) + 3 * (n(cs.rowGap) || 6);   // three lines of how-to, the bar, two of status
+      boxW = bw; boxH = maxH - headH - footH - padV - rest - 6;
+    }
+    let f = UI.pixelFit(W, H, boxW, boxH);
+    if (!(f.w >= W)) f = {w: W, h: H};
+    mcv.style.width = f.w + "px"; mcv.style.height = f.h + "px";
   }
   addEventListener("resize", fit);
+  UI.on("layout", fit);
   function loop(t) {
     if (!run) return;
     const dt = Math.min(0.05, (t - run.last) / 1000); run.last = t;
     const left = INFO[run.kind][2] - (t - run.t0) / 1000;
-    if (run.live) {
+    if (run.paused) run.last = t;                  // asked whether to leave: the clock and the game stand still
+    else if (run.live) {
       run.G.update(run.s, dt, t);
       if (run.live && run.note && t - run.noteT < 1800) $("mgMsg").innerHTML += ` · <span class="bad">${esc(run.note)}</span>`;
       if (run.live && left <= 0) lose(I18N.t("Out of time."));
@@ -671,15 +738,16 @@
     raf = requestAnimationFrame(loop);
   }
   const at = e => { const b = mcv.getBoundingClientRect(); return [(e.clientX - b.left) * W / b.width, (e.clientY - b.top) * H / b.height]; };
-  mcv.addEventListener("pointerdown", e => { if (!run || !run.live) return; mcv.setPointerCapture(e.pointerId); const [px, py] = at(e); run.G.down && run.G.down(run.s, px, py, performance.now()); });
-  mcv.addEventListener("pointermove", e => { if (run && run.live && run.G.move) { const [px, py] = at(e); run.G.move(run.s, px, py); } });
+  mcv.addEventListener("pointerdown", e => { if (!run || !run.live || run.paused) return; mcv.setPointerCapture(e.pointerId); const [px, py] = at(e); run.G.down && run.G.down(run.s, px, py, performance.now()); });
+  mcv.addEventListener("pointermove", e => { if (run && run.live && !run.paused && run.G.move) { const [px, py] = at(e); run.G.move(run.s, px, py); } });
   const up = () => { if (run && run.live && run.G.up) run.G.up(run.s); };
   mcv.addEventListener("pointerup", up); mcv.addEventListener("pointercancel", up);
   addEventListener("keydown", e => {                // while a job is open its keys go to the game, not the farmer
     if (!run) return;
+    if (e.key === "Tab") return;                    // Tab moves the focus (canvas, ✕, the buttons)
     if (e.target.closest && e.target.closest("button") && (e.key === " " || e.key === "Enter")) return;
-    if (e.key === "Escape") { close(); e.stopImmediatePropagation(); return; }
-    if (run.live && !e.repeat && run.G.key) run.G.key(run.s, e.key.length === 1 ? e.key.toLowerCase() : e.key, performance.now());
+    if (e.key === "Escape") { leave(); e.preventDefault(); e.stopImmediatePropagation(); return; }   // (ui.js usually gets it first and calls leave())
+    if (run.live && !run.paused && !e.repeat && run.G.key) run.G.key(run.s, e.key.length === 1 ? e.key.toLowerCase() : e.key, performance.now());
     e.preventDefault(); e.stopImmediatePropagation();
   }, true);
   addEventListener("keyup", e => { if (!run) return; if (run.live && run.G.keyup) run.G.keyup(run.s, e.key.length === 1 ? e.key.toLowerCase() : e.key); }, true);   // still reaches the farmer, so his keys let go

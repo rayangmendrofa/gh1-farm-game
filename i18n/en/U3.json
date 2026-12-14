@@ -2,7 +2,7 @@
  "_meta": {
   "chunk": "U3",
   "lang": "en",
-  "source_rev": "1c03b37"
+  "source_rev": "b39ac5f"
  },
  "entries": [
   {
@@ -1458,7 +1458,7 @@
    "max": null,
    "tr": "",
    "also": [
-    "site/interiors.js:1011"
+    "site/interiors.js:1032"
    ]
   },
   {
@@ -2760,7 +2760,7 @@
    "max": null,
    "tr": "",
    "also": [
-    "site/player.js:395"
+    "site/player.js:406"
    ]
   },
   {
@@ -3292,7 +3292,7 @@
    "tr": "",
    "also": [
     "site/interiors.js:871",
-    "site/player.js:549",
+    "site/player.js:560",
     "site/village.js:993"
    ]
   },
@@ -3346,15 +3346,18 @@
   },
   {
    "en": "Decorate",
-   "ref": "site/interiors.js:951",
+   "ref": "site/interiors.js:952",
    "who": null,
    "mood": null,
    "max": null,
-   "tr": ""
+   "tr": "",
+   "also": [
+    "site/interiors.js:955"
+   ]
   },
   {
    "en": "<b>{item}</b>: tap where it goes",
-   "ref": "site/interiors.js:958",
+   "ref": "site/interiors.js:978",
    "who": null,
    "mood": null,
    "max": null,
@@ -3362,7 +3365,7 @@
   },
   {
    "en": "Put in the box",
-   "ref": "site/interiors.js:958",
+   "ref": "site/interiors.js:978",
    "who": null,
    "mood": null,
    "max": null,
@@ -3370,18 +3373,18 @@
   },
   {
    "en": "Cancel",
-   "ref": "site/interiors.js:958",
+   "ref": "site/interiors.js:978",
    "who": null,
    "mood": null,
    "max": 12,
    "tr": "",
    "also": [
-    "site/i18n.js:152"
+    "site/i18n.js:163"
    ]
   },
   {
    "en": "Tap a piece to move it",
-   "ref": "site/interiors.js:959",
+   "ref": "site/interiors.js:979",
    "who": null,
    "mood": null,
    "max": null,
@@ -3389,7 +3392,7 @@
   },
   {
    "en": "Open the box",
-   "ref": "site/interiors.js:959",
+   "ref": "site/interiors.js:979",
    "who": null,
    "mood": null,
    "max": null,
@@ -3397,20 +3400,20 @@
   },
   {
    "en": "Done",
-   "ref": "site/interiors.js:959",
+   "ref": "site/interiors.js:979",
    "who": null,
    "mood": null,
    "max": null,
    "tr": "",
    "also": [
-    "site/games.js:617",
-    "site/games.js:623",
-    "site/games.js:629"
+    "site/games.js:632",
+    "site/games.js:638",
+    "site/games.js:644"
    ]
   },
   {
    "en": "In the box",
-   "ref": "site/interiors.js:977",
+   "ref": "site/interiors.js:998",
    "who": null,
    "mood": null,
    "max": null,
@@ -3418,7 +3421,7 @@
   },
   {
    "en": "Buy furniture",
-   "ref": "site/interiors.js:977",
+   "ref": "site/interiors.js:998",
    "who": null,
    "mood": null,
    "max": null,
@@ -3426,7 +3429,7 @@
   },
   {
    "en": "Walls & floor",
-   "ref": "site/interiors.js:977",
+   "ref": "site/interiors.js:998",
    "who": null,
    "mood": null,
    "max": null,
@@ -3434,7 +3437,7 @@
   },
   {
    "en": "Place it",
-   "ref": "site/interiors.js:981",
+   "ref": "site/interiors.js:1002",
    "who": null,
    "mood": null,
    "max": null,
@@ -3442,7 +3445,7 @@
   },
   {
    "en": "The box is empty. Buy something, or tap Decorate and pick up a piece to put it away.",
-   "ref": "site/interiors.js:982",
+   "ref": "site/interiors.js:1003",
    "who": null,
    "mood": null,
    "max": null,
@@ -3450,7 +3453,7 @@
   },
   {
    "en": "FURNITURE",
-   "ref": "site/interiors.js:984",
+   "ref": "site/interiors.js:1005",
    "who": null,
    "mood": null,
    "max": null,
@@ -3458,7 +3461,7 @@
   },
   {
    "en": "RUGS AND MATS",
-   "ref": "site/interiors.js:984",
+   "ref": "site/interiors.js:1005",
    "who": null,
    "mood": null,
    "max": null,
@@ -3466,7 +3469,7 @@
   },
   {
    "en": "ON THE WALL",
-   "ref": "site/interiors.js:984",
+   "ref": "site/interiors.js:1005",
    "who": null,
    "mood": null,
    "max": null,
@@ -3474,7 +3477,7 @@
   },
   {
    "en": "You have {n}",
-   "ref": "site/interiors.js:985",
+   "ref": "site/interiors.js:1006",
    "who": null,
    "mood": null,
    "max": null,
@@ -3482,7 +3485,7 @@
   },
   {
    "en": "WALLS",
-   "ref": "site/interiors.js:988",
+   "ref": "site/interiors.js:1009",
    "who": null,
    "mood": null,
    "max": null,
@@ -3490,7 +3493,7 @@
   },
   {
    "en": "FLOOR",
-   "ref": "site/interiors.js:988",
+   "ref": "site/interiors.js:1009",
    "who": null,
    "mood": null,
    "max": null,
@@ -3498,7 +3501,7 @@
   },
   {
    "en": "In the house",
-   "ref": "site/interiors.js:991",
+   "ref": "site/interiors.js:1012",
    "who": null,
    "mood": null,
    "max": null,
@@ -3506,7 +3509,7 @@
   },
   {
    "en": "Move things around",
-   "ref": "site/interiors.js:995",
+   "ref": "site/interiors.js:1016",
    "who": null,
    "mood": null,
    "max": null,
@@ -3514,7 +3517,7 @@
   },
   {
    "en": "Go inside your farmhouse to place things.",
-   "ref": "site/interiors.js:995",
+   "ref": "site/interiors.js:1016",
    "who": null,
    "mood": null,
    "max": null,
@@ -3522,7 +3525,7 @@
   },
   {
    "en": "DECORATE YOUR HOUSE",
-   "ref": "site/interiors.js:996",
+   "ref": "site/interiors.js:1017",
    "who": null,
    "mood": null,
    "max": null,
@@ -3530,7 +3533,7 @@
   },
   {
    "en": "Go inside your farmhouse first",
-   "ref": "site/interiors.js:1004",
+   "ref": "site/interiors.js:1025",
    "who": null,
    "mood": null,
    "max": null,
@@ -3538,7 +3541,7 @@
   },
   {
    "en": "Tap the floor (or the wall) where it goes",
-   "ref": "site/interiors.js:1004",
+   "ref": "site/interiors.js:1025",
    "who": null,
    "mood": null,
    "max": null,
@@ -3546,7 +3549,7 @@
   },
   {
    "en": "P-201 shaft turning when its contactor is in",
-   "ref": "site/player.js:380",
+   "ref": "site/player.js:391",
    "who": null,
    "mood": null,
    "max": null,
@@ -3554,7 +3557,7 @@
   },
   {
    "en": "Stock tank A at normal strength",
-   "ref": "site/player.js:380",
+   "ref": "site/player.js:391",
    "who": null,
    "mood": null,
    "max": null,
@@ -3562,7 +3565,7 @@
   },
   {
    "en": "Zone 2 drippers all dripping evenly",
-   "ref": "site/player.js:380",
+   "ref": "site/player.js:391",
    "who": null,
    "mood": null,
    "max": null,
@@ -3570,7 +3573,7 @@
   },
   {
    "en": "Zone 3 drippers all dripping evenly",
-   "ref": "site/player.js:381",
+   "ref": "site/player.js:392",
    "who": null,
    "mood": null,
    "max": null,
@@ -3578,7 +3581,7 @@
   },
   {
    "en": "Zone 4 laterals intact (no wet patch)",
-   "ref": "site/player.js:381",
+   "ref": "site/player.js:392",
    "who": null,
    "mood": null,
    "max": null,
@@ -3586,7 +3589,7 @@
   },
   {
    "en": "Main line dry outside (no burst)",
-   "ref": "site/player.js:381",
+   "ref": "site/player.js:392",
    "who": null,
    "mood": null,
    "max": null,
@@ -3594,7 +3597,7 @@
   },
   {
    "en": "Vent moves when its motor runs",
-   "ref": "site/player.js:382",
+   "ref": "site/player.js:393",
    "who": null,
    "mood": null,
    "max": null,
@@ -3602,7 +3605,7 @@
   },
   {
    "en": "Shade net moves when its motor runs",
-   "ref": "site/player.js:382",
+   "ref": "site/player.js:393",
    "who": null,
    "mood": null,
    "max": null,
@@ -3610,7 +3613,7 @@
   },
   {
    "en": "Fog pump inlet pressure normal",
-   "ref": "site/player.js:382",
+   "ref": "site/player.js:393",
    "who": null,
    "mood": null,
    "max": null,
@@ -3618,7 +3621,7 @@
   },
   {
    "en": "Refill valve passes water when open",
-   "ref": "site/player.js:383",
+   "ref": "site/player.js:394",
    "who": null,
    "mood": null,
    "max": null,
@@ -3626,7 +3629,7 @@
   },
   {
    "en": "Rain sensor dry and its wiring intact",
-   "ref": "site/player.js:383",
+   "ref": "site/player.js:394",
    "who": null,
    "mood": null,
    "max": null,
@@ -3634,7 +3637,7 @@
   },
   {
    "en": "Strainer before the zone header clean",
-   "ref": "site/player.js:383",
+   "ref": "site/player.js:394",
    "who": null,
    "mood": null,
    "max": null,
@@ -3642,7 +3645,7 @@
   },
   {
    "en": "Return line quiet with XV-301 closed",
-   "ref": "site/player.js:384",
+   "ref": "site/player.js:395",
    "who": null,
    "mood": null,
    "max": null,
@@ -3650,7 +3653,7 @@
   },
   {
    "en": "tank T-201",
-   "ref": "site/player.js:389",
+   "ref": "site/player.js:400",
    "who": null,
    "mood": null,
    "max": null,
@@ -3658,7 +3661,7 @@
   },
   {
    "en": "stock jug A",
-   "ref": "site/player.js:389",
+   "ref": "site/player.js:400",
    "who": null,
    "mood": null,
    "max": null,
@@ -3666,7 +3669,7 @@
   },
   {
    "en": "stock jug B",
-   "ref": "site/player.js:389",
+   "ref": "site/player.js:400",
    "who": null,
    "mood": null,
    "max": null,
@@ -3674,18 +3677,18 @@
   },
   {
    "en": "the acid jug",
-   "ref": "site/player.js:389",
+   "ref": "site/player.js:400",
    "who": null,
    "mood": null,
    "max": null,
    "tr": "",
    "also": [
-    "site/player.js:393"
+    "site/player.js:404"
    ]
   },
   {
    "en": "pump P-201",
-   "ref": "site/player.js:390",
+   "ref": "site/player.js:401",
    "who": null,
    "mood": null,
    "max": null,
@@ -3693,7 +3696,7 @@
   },
   {
    "en": "the main line",
-   "ref": "site/player.js:390",
+   "ref": "site/player.js:401",
    "who": null,
    "mood": null,
    "max": null,
@@ -3701,7 +3704,7 @@
   },
   {
    "en": "the strainer",
-   "ref": "site/player.js:390",
+   "ref": "site/player.js:401",
    "who": null,
    "mood": null,
    "max": null,
@@ -3709,7 +3712,7 @@
   },
   {
    "en": "valve XV-301",
-   "ref": "site/player.js:390",
+   "ref": "site/player.js:401",
    "who": null,
    "mood": null,
    "max": null,
@@ -3717,7 +3720,7 @@
   },
   {
    "en": "bed 1",
-   "ref": "site/player.js:391",
+   "ref": "site/player.js:402",
    "who": null,
    "mood": null,
    "max": null,
@@ -3725,7 +3728,7 @@
   },
   {
    "en": "bed 2",
-   "ref": "site/player.js:391",
+   "ref": "site/player.js:402",
    "who": null,
    "mood": null,
    "max": null,
@@ -3733,7 +3736,7 @@
   },
   {
    "en": "bed 3",
-   "ref": "site/player.js:391",
+   "ref": "site/player.js:402",
    "who": null,
    "mood": null,
    "max": null,
@@ -3741,7 +3744,7 @@
   },
   {
    "en": "bed 4",
-   "ref": "site/player.js:391",
+   "ref": "site/player.js:402",
    "who": null,
    "mood": null,
    "max": null,
@@ -3749,7 +3752,7 @@
   },
   {
    "en": "the thermometer",
-   "ref": "site/player.js:391",
+   "ref": "site/player.js:402",
    "who": null,
    "mood": null,
    "max": null,
@@ -3757,142 +3760,6 @@
   },
   {
    "en": "the weather sensors",
-   "ref": "site/player.js:392",
-   "who": null,
-   "mood": null,
-   "max": null,
-   "tr": ""
-  },
-  {
-   "en": "the roof vent",
-   "ref": "site/player.js:392",
-   "who": null,
-   "mood": null,
-   "max": null,
-   "tr": ""
-  },
-  {
-   "en": "the fans",
-   "ref": "site/player.js:392",
-   "who": null,
-   "mood": null,
-   "max": null,
-   "tr": ""
-  },
-  {
-   "en": "the pad wall",
-   "ref": "site/player.js:392",
-   "who": null,
-   "mood": null,
-   "max": null,
-   "tr": ""
-  },
-  {
-   "en": "jug A",
-   "ref": "site/player.js:393",
-   "who": null,
-   "mood": null,
-   "max": null,
-   "tr": ""
-  },
-  {
-   "en": "jug B",
-   "ref": "site/player.js:393",
-   "who": null,
-   "mood": null,
-   "max": null,
-   "tr": ""
-  },
-  {
-   "en": "Let the hen sleep",
-   "ref": "site/player.js:394",
-   "who": null,
-   "mood": null,
-   "max": null,
-   "tr": ""
-  },
-  {
-   "en": "Pet the hen",
-   "ref": "site/player.js:394",
-   "who": null,
-   "mood": null,
-   "max": null,
-   "tr": ""
-  },
-  {
-   "en": "Say hello to the hen",
-   "ref": "site/player.js:394",
-   "who": null,
-   "mood": null,
-   "max": null,
-   "tr": ""
-  },
-  {
-   "en": "Let the pig sleep",
-   "ref": "site/player.js:394",
-   "who": null,
-   "mood": null,
-   "max": null,
-   "tr": ""
-  },
-  {
-   "en": "Pet the pig",
-   "ref": "site/player.js:394",
-   "who": null,
-   "mood": null,
-   "max": null,
-   "tr": ""
-  },
-  {
-   "en": "Say hello to the pig",
-   "ref": "site/player.js:394",
-   "who": null,
-   "mood": null,
-   "max": null,
-   "tr": ""
-  },
-  {
-   "en": "Let the cow sleep",
-   "ref": "site/player.js:395",
-   "who": null,
-   "mood": null,
-   "max": null,
-   "tr": ""
-  },
-  {
-   "en": "Say hello to the cow",
-   "ref": "site/player.js:395",
-   "who": null,
-   "mood": null,
-   "max": null,
-   "tr": ""
-  },
-  {
-   "en": "Let the sheep sleep",
-   "ref": "site/player.js:395",
-   "who": null,
-   "mood": null,
-   "max": null,
-   "tr": ""
-  },
-  {
-   "en": "Pet the sheep",
-   "ref": "site/player.js:395",
-   "who": null,
-   "mood": null,
-   "max": null,
-   "tr": ""
-  },
-  {
-   "en": "Say hello to the sheep",
-   "ref": "site/player.js:395",
-   "who": null,
-   "mood": null,
-   "max": null,
-   "tr": ""
-  },
-  {
-   "en": "{label}: meter {a}{unit} · PLC {b}{unit}",
    "ref": "site/player.js:403",
    "who": null,
    "mood": null,
@@ -3900,7 +3767,31 @@
    "tr": ""
   },
   {
-   "en": "{jug}: {pct} % full",
+   "en": "the roof vent",
+   "ref": "site/player.js:403",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "the fans",
+   "ref": "site/player.js:403",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "the pad wall",
+   "ref": "site/player.js:403",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "jug A",
    "ref": "site/player.js:404",
    "who": null,
    "mood": null,
@@ -3908,7 +3799,15 @@
    "tr": ""
   },
   {
-   "en": "Level",
+   "en": "jug B",
+   "ref": "site/player.js:404",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Let the hen sleep",
    "ref": "site/player.js:405",
    "who": null,
    "mood": null,
@@ -3916,39 +3815,87 @@
    "tr": ""
   },
   {
-   "en": "Jug A",
-   "ref": "site/player.js:407",
+   "en": "Pet the hen",
+   "ref": "site/player.js:405",
    "who": null,
    "mood": null,
    "max": null,
    "tr": ""
   },
   {
-   "en": "Jug B",
-   "ref": "site/player.js:408",
+   "en": "Say hello to the hen",
+   "ref": "site/player.js:405",
    "who": null,
    "mood": null,
    "max": null,
    "tr": ""
   },
   {
-   "en": "Acid jug",
-   "ref": "site/player.js:409",
+   "en": "Let the pig sleep",
+   "ref": "site/player.js:405",
    "who": null,
    "mood": null,
    "max": null,
    "tr": ""
   },
   {
-   "en": "Drip line: {v} L/h",
-   "ref": "site/player.js:410",
+   "en": "Pet the pig",
+   "ref": "site/player.js:405",
    "who": null,
    "mood": null,
    "max": null,
    "tr": ""
   },
   {
-   "en": "Air",
+   "en": "Say hello to the pig",
+   "ref": "site/player.js:405",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Let the cow sleep",
+   "ref": "site/player.js:406",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Say hello to the cow",
+   "ref": "site/player.js:406",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Let the sheep sleep",
+   "ref": "site/player.js:406",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pet the sheep",
+   "ref": "site/player.js:406",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Say hello to the sheep",
+   "ref": "site/player.js:406",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "{label}: meter {a}{unit} · PLC {b}{unit}",
    "ref": "site/player.js:414",
    "who": null,
    "mood": null,
@@ -3956,15 +3903,7 @@
    "tr": ""
   },
   {
-   "en": "Sensor cable intact",
-   "ref": "site/player.js:414",
-   "who": null,
-   "mood": null,
-   "max": null,
-   "tr": ""
-  },
-  {
-   "en": "Wind sensor cable intact",
+   "en": "{jug}: {pct} % full",
    "ref": "site/player.js:415",
    "who": null,
    "mood": null,
@@ -3972,15 +3911,15 @@
    "tr": ""
   },
   {
-   "en": "Every fan runs when it is called",
-   "ref": "site/player.js:417",
+   "en": "Level",
+   "ref": "site/player.js:416",
    "who": null,
    "mood": null,
    "max": null,
    "tr": ""
   },
   {
-   "en": "Pad wall wet while cooling",
+   "en": "Jug A",
    "ref": "site/player.js:418",
    "who": null,
    "mood": null,
@@ -3988,8 +3927,72 @@
    "tr": ""
   },
   {
+   "en": "Jug B",
+   "ref": "site/player.js:419",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Acid jug",
+   "ref": "site/player.js:420",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Drip line: {v} L/h",
+   "ref": "site/player.js:421",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Air",
+   "ref": "site/player.js:425",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Sensor cable intact",
+   "ref": "site/player.js:425",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Wind sensor cable intact",
+   "ref": "site/player.js:426",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Every fan runs when it is called",
+   "ref": "site/player.js:428",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pad wall wet while cooling",
+   "ref": "site/player.js:429",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
    "en": "Needs {items}",
-   "ref": "site/player.js:434",
+   "ref": "site/player.js:445",
    "who": null,
    "mood": null,
    "max": null,
@@ -3997,7 +4000,7 @@
   },
   {
    "en": "Repair: {fault}",
-   "ref": "site/player.js:435",
+   "ref": "site/player.js:446",
    "who": null,
    "mood": null,
    "max": null,
@@ -4005,7 +4008,7 @@
   },
   {
    "en": "Inspect {device}",
-   "ref": "site/player.js:436",
+   "ref": "site/player.js:447",
    "who": null,
    "mood": null,
    "max": null,
@@ -4013,62 +4016,6 @@
   },
   {
    "en": "Check {device}",
-   "ref": "site/player.js:451",
-   "who": null,
-   "mood": null,
-   "max": null,
-   "tr": ""
-  },
-  {
-   "en": "Build this bed",
-   "ref": "site/player.js:455",
-   "who": null,
-   "mood": null,
-   "max": null,
-   "tr": ""
-  },
-  {
-   "en": "Pests! Needs neem oil",
-   "ref": "site/player.js:458",
-   "who": null,
-   "mood": null,
-   "max": null,
-   "tr": ""
-  },
-  {
-   "en": "Clear the dead crop",
-   "ref": "site/player.js:459",
-   "who": null,
-   "mood": null,
-   "max": null,
-   "tr": ""
-  },
-  {
-   "en": "Plant {crop}",
-   "ref": "site/player.js:460",
-   "who": null,
-   "mood": null,
-   "max": null,
-   "tr": ""
-  },
-  {
-   "en": "Pick a seed first",
-   "ref": "site/player.js:461",
-   "who": null,
-   "mood": null,
-   "max": null,
-   "tr": ""
-  },
-  {
-   "en": "Pick a seed in the bar below, then plant it",
-   "ref": "site/player.js:461",
-   "who": null,
-   "mood": null,
-   "max": null,
-   "tr": ""
-  },
-  {
-   "en": "Water by hand",
    "ref": "site/player.js:462",
    "who": null,
    "mood": null,
@@ -4076,15 +4023,7 @@
    "tr": ""
   },
   {
-   "en": "Check the {crop}",
-   "ref": "site/player.js:463",
-   "who": null,
-   "mood": null,
-   "max": null,
-   "tr": ""
-  },
-  {
-   "en": "Read the sight glass",
+   "en": "Build this bed",
    "ref": "site/player.js:466",
    "who": null,
    "mood": null,
@@ -4092,7 +4031,15 @@
    "tr": ""
   },
   {
-   "en": "Refill {jug}",
+   "en": "Pests! Needs neem oil",
+   "ref": "site/player.js:469",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Clear the dead crop",
    "ref": "site/player.js:470",
    "who": null,
    "mood": null,
@@ -4100,7 +4047,7 @@
    "tr": ""
   },
   {
-   "en": "Refill {jug}: needs {item}",
+   "en": "Plant {crop}",
    "ref": "site/player.js:471",
    "who": null,
    "mood": null,
@@ -4108,8 +4055,64 @@
    "tr": ""
   },
   {
+   "en": "Pick a seed first",
+   "ref": "site/player.js:472",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pick a seed in the bar below, then plant it",
+   "ref": "site/player.js:472",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Water by hand",
+   "ref": "site/player.js:473",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Check the {crop}",
+   "ref": "site/player.js:474",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Read the sight glass",
+   "ref": "site/player.js:477",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Refill {jug}",
+   "ref": "site/player.js:481",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Refill {jug}: needs {item}",
+   "ref": "site/player.js:482",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
    "en": "Open the PLC cabinet",
-   "ref": "site/player.js:478",
+   "ref": "site/player.js:489",
    "who": null,
    "mood": null,
    "max": null,
@@ -4117,7 +4120,7 @@
   },
   {
    "en": "Look at this lot",
-   "ref": "site/player.js:488",
+   "ref": "site/player.js:499",
    "who": null,
    "mood": null,
    "max": null,
@@ -4125,102 +4128,6 @@
   },
   {
    "en": "Go inside (time for bed)",
-   "ref": "site/player.js:492",
-   "who": null,
-   "mood": null,
-   "max": null,
-   "tr": ""
-  },
-  {
-   "en": "Go inside",
-   "ref": "site/player.js:492",
-   "who": null,
-   "mood": null,
-   "max": null,
-   "tr": ""
-  },
-  {
-   "en": "Market stall",
-   "ref": "site/player.js:493",
-   "who": null,
-   "mood": null,
-   "max": null,
-   "tr": ""
-  },
-  {
-   "en": "Pick the mushrooms",
-   "ref": "site/player.js:495",
-   "who": null,
-   "mood": null,
-   "max": null,
-   "tr": ""
-  },
-  {
-   "en": "Mushroom house",
-   "ref": "site/player.js:495",
-   "who": null,
-   "mood": null,
-   "max": null,
-   "tr": ""
-  },
-  {
-   "en": "Build a mushroom house",
-   "ref": "site/player.js:495",
-   "who": null,
-   "mood": null,
-   "max": null,
-   "tr": ""
-  },
-  {
-   "en": "Drink from the well",
-   "ref": "site/player.js:496",
-   "who": null,
-   "mood": null,
-   "max": null,
-   "tr": ""
-  },
-  {
-   "en": "THE WELL",
-   "ref": "site/player.js:496",
-   "who": null,
-   "mood": null,
-   "max": null,
-   "tr": ""
-  },
-  {
-   "en": "Cool, clean water. Ahh!",
-   "ref": "site/player.js:496",
-   "who": null,
-   "mood": null,
-   "max": null,
-   "tr": ""
-  },
-  {
-   "en": "Talk to the merchant",
-   "ref": "site/player.js:497",
-   "who": null,
-   "mood": null,
-   "max": null,
-   "tr": ""
-  },
-  {
-   "en": "Deliver {product}",
-   "ref": "site/player.js:500",
-   "who": null,
-   "mood": null,
-   "max": null,
-   "tr": ""
-  },
-  {
-   "en": "Read the buyer's order",
-   "ref": "site/player.js:501",
-   "who": null,
-   "mood": null,
-   "max": null,
-   "tr": ""
-  },
-  {
-   "en": "Pat the dog",
    "ref": "site/player.js:503",
    "who": null,
    "mood": null,
@@ -4228,8 +4135,104 @@
    "tr": ""
   },
   {
+   "en": "Go inside",
+   "ref": "site/player.js:503",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Market stall",
+   "ref": "site/player.js:504",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pick the mushrooms",
+   "ref": "site/player.js:506",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Mushroom house",
+   "ref": "site/player.js:506",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Build a mushroom house",
+   "ref": "site/player.js:506",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Drink from the well",
+   "ref": "site/player.js:507",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "THE WELL",
+   "ref": "site/player.js:507",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Cool, clean water. Ahh!",
+   "ref": "site/player.js:507",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Talk to the merchant",
+   "ref": "site/player.js:508",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Deliver {product}",
+   "ref": "site/player.js:511",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Read the buyer's order",
+   "ref": "site/player.js:512",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pat the dog",
+   "ref": "site/player.js:514",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
    "en": "Check the {pen}",
-   "ref": "site/player.js:509",
+   "ref": "site/player.js:520",
    "who": null,
    "mood": null,
    "max": null,
@@ -4237,46 +4240,6 @@
   },
   {
    "en": "{action}: needs {item}",
-   "ref": "site/player.js:513",
-   "who": null,
-   "mood": null,
-   "max": null,
-   "tr": ""
-  },
-  {
-   "en": "feed",
-   "ref": "site/player.js:513",
-   "who": null,
-   "mood": null,
-   "max": null,
-   "tr": ""
-  },
-  {
-   "en": "Feed the catfish",
-   "ref": "site/player.js:516",
-   "who": null,
-   "mood": null,
-   "max": null,
-   "tr": ""
-  },
-  {
-   "en": "Net the catfish",
-   "ref": "site/player.js:517",
-   "who": null,
-   "mood": null,
-   "max": null,
-   "tr": ""
-  },
-  {
-   "en": "Clean the pond",
-   "ref": "site/player.js:518",
-   "who": null,
-   "mood": null,
-   "max": null,
-   "tr": ""
-  },
-  {
-   "en": "Plant a mango tree",
    "ref": "site/player.js:524",
    "who": null,
    "mood": null,
@@ -4284,55 +4247,39 @@
    "tr": ""
   },
   {
-   "en": "Pick mangoes",
-   "ref": "site/player.js:525",
+   "en": "feed",
+   "ref": "site/player.js:524",
    "who": null,
    "mood": null,
    "max": null,
    "tr": ""
   },
   {
-   "en": "Fertilise the trees",
-   "ref": "site/player.js:526",
+   "en": "Feed the catfish",
+   "ref": "site/player.js:527",
    "who": null,
    "mood": null,
    "max": null,
    "tr": ""
   },
   {
-   "en": "Pull the weeds",
-   "ref": "site/player.js:526",
+   "en": "Net the catfish",
+   "ref": "site/player.js:528",
    "who": null,
    "mood": null,
    "max": null,
    "tr": ""
   },
   {
-   "en": "Fill the feeder",
-   "ref": "site/player.js:530",
+   "en": "Clean the pond",
+   "ref": "site/player.js:529",
    "who": null,
    "mood": null,
    "max": null,
    "tr": ""
   },
   {
-   "en": "Collect {product}",
-   "ref": "site/player.js:532",
-   "who": null,
-   "mood": null,
-   "max": null,
-   "tr": ""
-  },
-  {
-   "en": "Treat the sick ones",
-   "ref": "site/player.js:534",
-   "who": null,
-   "mood": null,
-   "max": null,
-   "tr": ""
-  },
-  {
-   "en": "Muck out",
+   "en": "Plant a mango tree",
    "ref": "site/player.js:535",
    "who": null,
    "mood": null,
@@ -4340,8 +4287,64 @@
    "tr": ""
   },
   {
+   "en": "Pick mangoes",
+   "ref": "site/player.js:536",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Fertilise the trees",
+   "ref": "site/player.js:537",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Pull the weeds",
+   "ref": "site/player.js:537",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Fill the feeder",
+   "ref": "site/player.js:541",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Collect {product}",
+   "ref": "site/player.js:543",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Treat the sick ones",
+   "ref": "site/player.js:545",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Muck out",
+   "ref": "site/player.js:546",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
    "en": "Land for sale: {cost}",
-   "ref": "site/player.js:547",
+   "ref": "site/player.js:558",
    "who": null,
    "mood": null,
    "max": null,
@@ -4349,7 +4352,7 @@
   },
   {
    "en": "Read the signpost",
-   "ref": "site/player.js:551",
+   "ref": "site/player.js:562",
    "who": null,
    "mood": null,
    "max": null,
@@ -4357,7 +4360,7 @@
   },
   {
    "en": "I can't get there",
-   "ref": "site/player.js:595",
+   "ref": "site/player.js:606",
    "who": null,
    "mood": null,
    "max": null,
@@ -4365,7 +4368,7 @@
   },
   {
    "en": "That's me on the farm! Walk with the stick at the bottom left, or tap where you want me to go. Tap a thing to walk over and use it, or press the big button when I'm next to it.",
-   "ref": "site/player.js:669",
+   "ref": "site/player.js:687",
    "who": null,
    "mood": null,
    "max": null,
@@ -4373,7 +4376,7 @@
   },
   {
    "en": "That's me on the farm! Walk with WASD or the arrow keys (hold Shift to run), or click where you want me to go. Press E or Space to use what's in front of me. Clicking a thing walks me over and uses it.",
-   "ref": "site/player.js:670",
+   "ref": "site/player.js:688",
    "who": null,
    "mood": null,
    "max": null,
@@ -4381,7 +4384,7 @@
   },
   {
    "en": "Gawalo, 34 km. The city's a long way on foot: the bus from Molaö goes there, and the buyers' trucks come from there.",
-   "ref": "site/player.js:679",
+   "ref": "site/player.js:697",
    "who": null,
    "mood": null,
    "max": null,
@@ -4389,7 +4392,7 @@
   },
   {
    "en": "The village! Molaö is just west of here, with the market and the bus terminal. Talewu harbour is far west, the paddies are up north. Everyone has a spot they like: walk up and say hello. The road east takes me home.",
-   "ref": "site/player.js:698",
+   "ref": "site/player.js:716",
    "who": null,
    "mood": null,
    "max": null,
@@ -4397,7 +4400,7 @@
   },
   {
    "en": "Waiting. A cycle starts when enough sunlight has fallen since the last one (rad_sum ≥ SP_RAD_SUM), or the longest gap runs out.",
-   "ref": "site/player.js:933",
+   "ref": "site/player.js:958",
    "who": null,
    "mood": null,
    "max": null,
@@ -4405,150 +4408,6 @@
   },
   {
    "en": "Pump P-201 circulates through return valve XV-301 while the dosing pumps bring EC and pH into their bands.",
-   "ref": "site/player.js:934",
-   "who": null,
-   "mood": null,
-   "max": null,
-   "tr": ""
-  },
-  {
-   "en": "A bed's valve is open and flow meter FT-201 counts the shot into it, bed after bed.",
-   "ref": "site/player.js:935",
-   "who": null,
-   "mood": null,
-   "max": null,
-   "tr": ""
-  },
-  {
-   "en": "EC or pH drifted out of band, so the water goes back round the tank. The shot so far is kept.",
-   "ref": "site/player.js:936",
-   "who": null,
-   "mood": null,
-   "max": null,
-   "tr": ""
-  },
-  {
-   "en": "Dosing stops, the bed valve closes at 2 s and the pump stops at 5 s.",
-   "ref": "site/player.js:937",
-   "who": null,
-   "mood": null,
-   "max": null,
-   "tr": ""
-  },
-  {
-   "en": "Paused by STOP. START carries on, Abort drops the cycle.",
-   "ref": "site/player.js:938",
-   "who": null,
-   "mood": null,
-   "max": null,
-   "tr": ""
-  },
-  {
-   "en": "A trip stopped irrigation. Fix the cause, then RESET.",
-   "ref": "site/player.js:939",
-   "who": null,
-   "mood": null,
-   "max": null,
-   "tr": ""
-  },
-  {
-   "en": "Refill XV-201",
-   "ref": "site/player.js:940",
-   "who": null,
-   "mood": null,
-   "max": null,
-   "tr": ""
-  },
-  {
-   "en": "Pump P-201",
-   "ref": "site/player.js:940",
-   "who": null,
-   "mood": null,
-   "max": null,
-   "tr": ""
-  },
-  {
-   "en": "Return XV-301",
-   "ref": "site/player.js:940",
-   "who": null,
-   "mood": null,
-   "max": null,
-   "tr": ""
-  },
-  {
-   "en": "Bed 1 XV-401",
-   "ref": "site/player.js:941",
-   "who": null,
-   "mood": null,
-   "max": null,
-   "tr": ""
-  },
-  {
-   "en": "Bed 2 XV-402",
-   "ref": "site/player.js:941",
-   "who": null,
-   "mood": null,
-   "max": null,
-   "tr": ""
-  },
-  {
-   "en": "Bed 3 XV-403",
-   "ref": "site/player.js:941",
-   "who": null,
-   "mood": null,
-   "max": null,
-   "tr": ""
-  },
-  {
-   "en": "Bed 4 XV-404",
-   "ref": "site/player.js:941",
-   "who": null,
-   "mood": null,
-   "max": null,
-   "tr": ""
-  },
-  {
-   "en": "Mode",
-   "ref": "site/player.js:948",
-   "who": null,
-   "mood": null,
-   "max": null,
-   "tr": ""
-  },
-  {
-   "en": "PUSHBUTTONS",
-   "ref": "site/player.js:950",
-   "who": null,
-   "mood": null,
-   "max": null,
-   "tr": ""
-  },
-  {
-   "en": "Abort",
-   "ref": "site/player.js:952",
-   "who": null,
-   "mood": null,
-   "max": null,
-   "tr": ""
-  },
-  {
-   "en": "IRRIGATION MODE",
-   "ref": "site/player.js:954",
-   "who": null,
-   "mood": null,
-   "max": null,
-   "tr": ""
-  },
-  {
-   "en": "You drive the outputs now. The PLC still checks every interlock before it lets one run.",
-   "ref": "site/player.js:957",
-   "who": null,
-   "mood": null,
-   "max": null,
-   "tr": ""
-  },
-  {
-   "en": "Blocked ({group}): {list}",
    "ref": "site/player.js:959",
    "who": null,
    "mood": null,
@@ -4556,7 +4415,7 @@
    "tr": ""
   },
   {
-   "en": "MAN hands the pump and valves to you. Try it: open the return valve, then start the pump.",
+   "en": "A bed's valve is open and flow meter FT-201 counts the shot into it, bed after bed.",
    "ref": "site/player.js:960",
    "who": null,
    "mood": null,
@@ -4564,7 +4423,7 @@
    "tr": ""
   },
   {
-   "en": "The PLC only hands over when irrigation is IDLE or in FAULT. Press STOP, then Abort, then MAN.",
+   "en": "EC or pH drifted out of band, so the water goes back round the tank. The shot so far is kept.",
    "ref": "site/player.js:961",
    "who": null,
    "mood": null,
@@ -4572,7 +4431,7 @@
    "tr": ""
   },
   {
-   "en": "INPUTS",
+   "en": "Dosing stops, the bed valve closes at 2 s and the pump stops at 5 s.",
    "ref": "site/player.js:962",
    "who": null,
    "mood": null,
@@ -4580,7 +4439,7 @@
    "tr": ""
   },
   {
-   "en": "OUTPUTS",
+   "en": "Paused by STOP. START carries on, Abort drops the cycle.",
    "ref": "site/player.js:963",
    "who": null,
    "mood": null,
@@ -4588,7 +4447,7 @@
    "tr": ""
   },
   {
-   "en": "LIVE LOGIC · greenhouse.st",
+   "en": "A trip stopped irrigation. Fix the cause, then RESET.",
    "ref": "site/player.js:964",
    "who": null,
    "mood": null,
@@ -4596,7 +4455,7 @@
    "tr": ""
   },
   {
-   "en": "Loading the program…",
+   "en": "Refill XV-201",
    "ref": "site/player.js:965",
    "who": null,
    "mood": null,
@@ -4604,7 +4463,23 @@
    "tr": ""
   },
   {
-   "en": "This is the code the PLC is running right now, step {step} of the irrigation sequence.",
+   "en": "Pump P-201",
+   "ref": "site/player.js:965",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Return XV-301",
+   "ref": "site/player.js:965",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Bed 1 XV-401",
    "ref": "site/player.js:966",
    "who": null,
    "mood": null,
@@ -4612,8 +4487,136 @@
    "tr": ""
   },
   {
+   "en": "Bed 2 XV-402",
+   "ref": "site/player.js:966",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Bed 3 XV-403",
+   "ref": "site/player.js:966",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Bed 4 XV-404",
+   "ref": "site/player.js:966",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Mode",
+   "ref": "site/player.js:973",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "PUSHBUTTONS",
+   "ref": "site/player.js:975",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Abort",
+   "ref": "site/player.js:977",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "IRRIGATION MODE",
+   "ref": "site/player.js:979",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "You drive the outputs now. The PLC still checks every interlock before it lets one run.",
+   "ref": "site/player.js:982",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Blocked ({group}): {list}",
+   "ref": "site/player.js:984",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "MAN hands the pump and valves to you. Try it: open the return valve, then start the pump.",
+   "ref": "site/player.js:985",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "The PLC only hands over when irrigation is IDLE or in FAULT. Press STOP, then Abort, then MAN.",
+   "ref": "site/player.js:986",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "INPUTS",
+   "ref": "site/player.js:987",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "OUTPUTS",
+   "ref": "site/player.js:988",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "LIVE LOGIC · greenhouse.st",
+   "ref": "site/player.js:989",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "Loading the program…",
+   "ref": "site/player.js:990",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
+   "en": "This is the code the PLC is running right now, step {step} of the irrigation sequence.",
+   "ref": "site/player.js:991",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": ""
+  },
+  {
    "en": "Alarms, diagnosis and practice",
-   "ref": "site/player.js:967",
+   "ref": "site/player.js:992",
    "who": null,
    "mood": null,
    "max": null,
@@ -4621,7 +4624,7 @@
   },
   {
    "en": "Watered by hand",
-   "ref": "site/player.js:1001",
+   "ref": "site/player.js:1026",
    "who": null,
    "mood": null,
    "max": null,
@@ -4629,7 +4632,7 @@
   },
   {
    "en": "Refilled {jug}",
-   "ref": "site/player.js:1002",
+   "ref": "site/player.js:1027",
    "who": null,
    "mood": null,
    "max": null,
@@ -4637,7 +4640,7 @@
   },
   {
    "en": "They loved that (health +10)",
-   "ref": "site/player.js:1003",
+   "ref": "site/player.js:1028",
    "who": null,
    "mood": null,
    "max": null,
@@ -4645,7 +4648,7 @@
   },
   {
    "en": "Clean fix! +{xp} xp",
-   "ref": "site/player.js:1004",
+   "ref": "site/player.js:1029",
    "who": null,
    "mood": null,
    "max": null,
@@ -4653,7 +4656,7 @@
   },
   {
    "en": "Repaired · +{xp} xp",
-   "ref": "site/player.js:1004",
+   "ref": "site/player.js:1029",
    "who": null,
    "mood": null,
    "max": null,
@@ -4661,7 +4664,7 @@
   },
   {
    "en": "Walk round with the multimeter: use the tank, jugs, pump, valves, beds and sensors (E or tap) to compare what's really there with what the PLC reads.",
-   "ref": "site/player.js:1012",
+   "ref": "site/player.js:1037",
    "who": null,
    "mood": null,
    "max": null,
@@ -4669,7 +4672,7 @@
   },
   {
    "en": "FIELD NOTES",
-   "ref": "site/player.js:1013",
+   "ref": "site/player.js:1038",
    "who": null,
    "mood": null,
    "max": null,

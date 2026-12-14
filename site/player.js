@@ -8,7 +8,18 @@
   const keys = new Set(), stick = {x: 0, y: 0, on: false};
   let floating = null;
   const cards = [], hearts = [], drops = [];
-  const touch = matchMedia("(pointer: coarse)").matches;
+  const hasUI = typeof UI !== "undefined" && !!UI;
+  let touch = hasUI ? UI.touch : matchMedia("(pointer: coarse)").matches;   // live: ui.js follows the pointer (a mouse on a tablet, a pen...)
+  const safe = () => {                  // the screen minus the notch, the rounded corners and the home bar (CSS px)
+    const s = hasUI ? UI.insets() : {t: 0, r: 0, b: 0, l: 0};
+    return {l: s.l, t: s.t, r: innerWidth - s.r, b: innerHeight - s.b};
+  };
+  let aim = null, aimT = 0;             // where on screen the camera keeps him: ui.js's farm centre (clear of the HUD, the bar, the hinge)
+  const aimAt = () => {
+    const n = performance.now();
+    if (!aim || n - aimT > 250) { aimT = n; aim = hasUI ? UI.farmCentre() : null; }
+    return aim;
+  };
   const REACH = 10, WALK = 54, RUN = 94;
   const now = () => performance.now();
 
@@ -639,10 +650,17 @@
     else if (!P.trip && P.moving && (village() ? Village.exitAt(P.x, P.y) : P.x < 10 && Math.abs(P.y - EXIT[1]) < 14)) travel(village() ? "farm" : "village");
     else if (!P.trip && P.moving && scene === "farm" && P.x > WORLD_W - 10 && Math.abs(P.y - CITY[1]) < 14) { P.x = WORLD_W - 22; P.path = null; P.goal = null; keys.clear(); if (hasCar()) openPop("city"); else toast(CITY_SAY); }
     if (!P.free) {                       // the camera keeps him in the middle of the farm you can see
-      const r = cv.getBoundingClientRect(), k = r.height ? VH / r.height : 1;
-      const top = ($("app").querySelector(".top").offsetHeight || 0) * k, bot = ($("app").querySelector(".bottom").offsetHeight || 0) * k;
-      const sy = Math.max(VH * 0.3, Math.min(VH * 0.6, (top + VH - bot) / 2));
-      cam.tx = clampX(P.x - VW / 2); cam.ty = clampY(P.y - 12 - sy);
+      const r = cv.getBoundingClientRect(), k = r.width ? VW / r.width : 1, c = aimAt();
+      let sx = VW / 2, sy;
+      if (c && r.width && r.height) {      // the farm pane's centre, between the HUD and the bar (and on the farm side of a hinge)
+        sx = Math.max(VW * 0.1, Math.min(VW * 0.9, (c.x - r.left) * k));
+        sy = Math.max(VH * 0.25, Math.min(VH * 0.7, (c.y - r.top) * k));
+      } else {
+        const kh = r.height ? VH / r.height : 1;
+        const top = ($("app").querySelector(".top").offsetHeight || 0) * kh, bot = ($("app").querySelector(".bottom").offsetHeight || 0) * kh;
+        sy = Math.max(VH * 0.3, Math.min(VH * 0.6, (top + VH - bot) / 2));
+      }
+      cam.tx = clampX(P.x - sx); cam.ty = clampY(P.y - 12 - sy);
     }
     if (Math.floor(now() / 1500) !== P.saveTick) {
       P.saveTick = Math.floor(now() / 1500);
@@ -830,7 +848,11 @@
     const r = cv.getBoundingClientRect(), k = r.width / VW, sx = wx => r.left + (wx - cx) * k, sy = wy => r.top + (wy - cy) * k;
     const lab = th && !touch ? th.verb : "";                     // what he would do: a crisp HTML label, like the toasts
     if (promptEl.dataset.v !== lab) { promptEl.dataset.v = lab; promptEl.hidden = !lab; promptEl.lastChild.textContent = lab; }
-    if (lab) promptEl.style.cssText = `left:${sx(P.x)}px;top:${sy(P.y - 36)}px`;
+    const sf = safe();
+    if (lab) {                                                    // kept inside the safe area (notch, rounded corners)
+      const pw = promptEl.offsetWidth / 2, ph = promptEl.offsetHeight;
+      promptEl.style.cssText = `left:${Math.round(Math.max(sf.l + pw + 4, Math.min(sf.r - pw - 4, sx(P.x))))}px;top:${Math.round(Math.max(sf.t + ph + 4, Math.min(sf.b - 4, sy(P.y - 36))))}px`;
+    }
     for (let j = cards.length - 1; j >= 0; j--) { const c = cards[j]; if ((n - c.t0) / 1000 > 6 || Math.hypot(P.x - c.x, P.y - c.y) > 70) cards.splice(j, 1); }
     const sig = cards.map(c => c.t0).join();                       // meter cards, also in HTML so they read clearly
     if (cardBox.dataset.v !== sig) {
@@ -840,7 +862,7 @@
     let top = sy(P.y - 36) - (lab ? promptEl.offsetHeight + 6 : 0);  // stacked above his head and the label, newest lowest
     for (let j = cards.length - 1; j >= 0; j--) {
       const el = cardBox.children[j], w = el.offsetWidth / 2, a = (n - cards[j].t0) / 1000;
-      el.style.cssText = `left:${Math.max(w + 4, Math.min(innerWidth - w - 4, sx(P.x)))}px;top:${Math.max(el.offsetHeight + 4, top)}px;opacity:${Math.min(1, (6 - a) * 2)}`;
+      el.style.cssText = `left:${Math.round(Math.max(sf.l + w + 4, Math.min(sf.r - w - 4, sx(P.x))))}px;top:${Math.round(Math.max(sf.t + el.offsetHeight + 4, top))}px;opacity:${Math.min(1, (6 - a) * 2)}`;
       top -= el.offsetHeight + 6;
     }
     if (P.trip) {                                                  // a walk between the farm and the village: a quick fade
@@ -897,11 +919,14 @@
       end() { origin = null; end(); st.classList.remove("float"); st.style.left = st.style.top = ""; },
     };
     $("actBtn").addEventListener("click", () => { buzz(12); use(target()); });
-    $("pad").hidden = !touch;
-    const foot = () => document.documentElement.style.setProperty("--foot", $("app").querySelector(".bottom").offsetHeight + "px");
-    new ResizeObserver(foot).observe($("app").querySelector(".bottom")); foot();
-    const hud = () => document.documentElement.style.setProperty("--hud", $("app").querySelector(".top").offsetHeight - 10 + "px");   // where a phone's speech box goes when a menu sheet is up
-    new ResizeObserver(hud).observe($("app").querySelector(".top")); hud();
+    $("pad").hidden = !touch;            // (the HUD and foot heights are measured by ui.js: --hud-h, --foot-h)
+    if (hasUI) UI.on("layout", () => {   // a mouse plugged into a tablet, or a touch on a laptop: the stick follows, live
+      aim = null;
+      if (UI.touch === touch) return;
+      touch = UI.touch; $("pad").hidden = !touch;
+      if (!touch) { end(); if (floating) floating.end(); }
+      $("actBtn").dataset.v = "";
+    });
   }
   function tap(w) {                      // a click or tap on the farm: walk there, and use what was tapped
     if (!S || !P.ready) return;

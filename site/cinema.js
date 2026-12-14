@@ -83,17 +83,39 @@ const Cinema = (() => {
   let el = null, cv, face, run = null, gap = 0;     // gap: a card fading out, or a scene's "then" about to run
   function build() {
     if (el) return;
-    el = document.createElement("div"); el.id = "cine"; el.hidden = true;
-    el.innerHTML = `<div class="cineArt"><canvas width="${W}" height="${H}"></canvas>
+    el = document.createElement("div"); el.id = "cine"; el.hidden = true; el.className = "letterbox";
+    el.innerHTML = `<div class="lbBar"><button class="btn skipBtn cineSkip">${esc(t("Skip ▸▸"))}</button></div>
+      <div class="cineArt lbArt"><canvas width="${W}" height="${H}"></canvas>
         <div class="cineTitle"><div class="ctKick"></div><div class="ctBig"></div><div class="ctSub"></div></div><img class="ctFace" alt=""></div>
-      <div class="cineCap"><canvas width="56" height="54"></canvas><div><div class="who"></div><div class="cineText"></div></div></div>
-      <button class="btn sm cineSkip">${esc(t("Skip ▸▸"))}</button>`;
+      <div class="cineCap"><canvas width="56" height="54"></canvas><div><div class="who"></div><div class="cineText"></div></div></div>`;
     document.body.appendChild(el);
     cv = el.querySelector(".cineArt canvas"); face = el.querySelector(".cineCap canvas");
     el.addEventListener("pointerdown", e => { if (e.target.closest(".cineSkip")) return; tap(); });
     el.querySelector(".cineSkip").onclick = () => run && finish();
   }
-  function fit() { const q = Math.max(1, Math.floor(Math.min(innerWidth * 0.94 / W, innerHeight * (run && run.lines ? 0.66 : 0.8) / H))); cv.style.width = W * q + "px"; cv.style.height = H * q + "px"; el.style.setProperty("--cw", W * q + "px"); }
+  // the art box of a letterbox (this one and the stage's): the UI pane less the Skip bar above and the words below.
+  // Both reserve at least the same caption band, so a film and a staged play are the same size on the same screen.
+  // (the band only grows, per layout mode: the tallest caption either has needed on this screen sets it for both)
+  const capSeen = {};
+  const capMin = () => Math.max(UI.is("cl") ? 104 : 120, capSeen[UI.mode] || 0);
+  const capReset = () => { for (const m in capSeen) delete capSeen[m]; };
+  function artFit(capH) {
+    const p = UI.pane("ui"), ins = UI.insets(), rs = getComputedStyle(document.documentElement);
+    const tap = parseFloat(rs.getPropertyValue("--tap")) || 34, h = Math.min(p.h, UI.vh() - ins.t - ins.b);
+    if (capH) capSeen[UI.mode] = Math.min(Math.max(capSeen[UI.mode] || 0, Math.ceil(capH)), Math.floor(h * 0.4));
+    capH = capH ? Math.min(Math.max(capH, capMin()), h * 0.4) : 0;
+    return UI.pixelFit(W, H, p.w - 32, h - (tap + 12) - capH - 24);
+  }
+  function size(f) { cv.style.width = f.w + "px"; cv.style.height = f.h + "px"; el.style.setProperty("--cw", f.w + "px"); }
+  function fit() {
+    if (!el || !cv) return;
+    const film = !!(run && run.lines), cap = el.querySelector(".cineCap");
+    let f = artFit(capMin()); size(f);    // a title card keeps the same caption band as a film and the stage: one art size per screen
+    if (film) {                         // the caption wraps to the art's width: measure it there, then fit once more
+      const ch = cap.getBoundingClientRect().height;
+      if (ch > capMin()) { f = artFit(ch); size(f); }
+    }
+  }
   function tap() {
     if (!run) return;
     if (run.lines) {
@@ -114,14 +136,15 @@ const Cinema = (() => {
     if (r.lines && !r.ending) {          // the intro ends on the farm's own title; the ending film on its closing card
       const cd = r.card && r.card.length ? r.card : null;
       r.ending = true; r.lines = null; r.until = performance.now() + (cd ? 4200 : 2400);
-      el.classList.add("card"); el.querySelector(".ctKick").textContent = "";
+      el.classList.add("titlecard"); el.querySelector(".ctKick").textContent = "";
       el.querySelector(".ctBig").textContent = cd ? String(cd[0]).toUpperCase() : "GH-1 FARM";
       el.querySelector(".ctSub").textContent = cd ? cd.slice(1).join("\n") : t("A farm that runs itself");
       el.querySelector(".ctFace").hidden = true; return;
     }
     run = null; el.classList.add("out"); gap++;      // until the scene behind it starts, nothing else may open
+    UI.layer.pop("cine");
     setTimeout(() => {
-      if (!run) { el.hidden = true; el.className = ""; }   // (a film opened meanwhile keeps its own overlay)
+      if (!run) { el.hidden = true; el.className = "letterbox"; }   // (a film opened meanwhile keeps its own overlay)
       try { if (r.done) r.done(); } finally { gap--; }
     }, 380);
   }
@@ -155,24 +178,29 @@ const Cinema = (() => {
   }
   function open(r) {
     build(); run = {...r, start: performance.now(), t0: performance.now(), i: 0, shown: -1};
-    el.hidden = false; el.className = r.lines ? "film" : "card"; void el.offsetWidth; el.classList.add("in");
+    capReset();                         // the caption band starts from the screen's own size for each cutscene
+    el.hidden = false; el.className = "letterbox " + (r.lines ? "film" : "titlecard"); void el.offsetWidth; el.classList.add("in");
     fit(); requestAnimationFrame(loop);
+    UI.layer.push("cine", {el, close: () => run && finish(), modal: false, inert: false});   // Escape / back = Skip
   }
+  // nothing starts over the boot screen, the language question or the landscape tip (it waits for them)
+  let pend = 0;
+  const gated = fn => (...a) => { pend++; UI.whenFree(() => { pend--; fn(...a); }); };
 
   // ---------------------------------------------------------------- what the game calls
   // the opening film: one picture per line (panels: the story's own list, else the old default)
-  function intro(lines, isNew, done, panels) {
+  const intro = gated((lines, isNew, done, panels) => {
     panels = panels || (isNew ? ["sea", "desk", "page", "farm", "farm"] : ["desk", "page", "farm", "farm"]);
     open({lines, panels, done});
-  }
+  });
   // any film of lines and pictures (the ending uses it): one picture per line, then its closing card if it has one
-  function film(lines, panels, done, card) { open({lines, panels, done, card}); }
+  const film = gated((lines, panels, done, card) => open({lines, panels, done, card}));
   // a story moment: a title card over a painted place, then letterbox bars while the scene plays in the speech box.
   // m: {where, lines, who, kick, big, sub, stage, night, rain, phone, then}; "then" runs once the bars lift (a story choice)
   const waiting = [];
   const asking = () => [say.cur, ...say.queue].some(n => n && n.choices);   // a question waits for its answer, even in a hidden box
   const sceneOn = () => asking() || (!$("guide").classList.contains("min") && ((say.cur && say.cur.scene) || say.queue.some(n => n.scene)));
-  const free = () => !run && !gap && !document.body.classList.contains("cine") && !(window.Stage && Stage.busy()) && !sceneOn()
+  const free = () => UI.canShowModal() && !run && !gap && !pend && !document.body.classList.contains("cine") && !(window.Stage && Stage.busy()) && !sceneOn()
     && !(window.Diagnose && Diagnose.isOpen());   // its lines would sit hidden under the troubleshooting window
   function moment(m, front) {
     if (!free()) { if (front) waiting.unshift(m); else waiting.push(m); return; }      // never over another scene, nor over lines (or a choice) still in the speech box
@@ -180,22 +208,26 @@ const Cinema = (() => {
     if (m.phone) el.classList.add("phone");
     el.querySelector(".ctKick").textContent = m.kick || ""; el.querySelector(".ctBig").textContent = m.big || ""; el.querySelector(".ctSub").textContent = m.sub || "";
     const fc = el.querySelector(".ctFace"); fc.hidden = !m.who; if (m.who) fc.src = Portrait.url(m.who, "happy");
+    el.classList.toggle("hasFace", !!m.who);
   }
   const after = m => { if (m.then) { gap++; setTimeout(() => { try { m.then(); } catch (e) { console.warn("cinema then", e); } finally { gap--; } }, 250); } };
   const nextUp = () => { if (waiting.length && free()) moment(waiting.shift(), true); };   // checked when it runs: the poll may have taken it
   function scene(m) {
     if (m.stage && window.Stage) { Stage.play(m.stage, () => { after(m); setTimeout(nextUp, 400); }); return; }   // acted out (stage.js)
     document.body.classList.add("cine");
+    UI.layer.push("cineBars", {close: hideBox, modal: false, inert: false, focus: false});   // Escape / back: the box closes, the bars lift
     playScene(m.lines);
     const watch = () => {               // the bars lift when the last line of the scene is read, or the box is closed
       const on = (say.cur && say.cur.scene) || say.queue.some(n => n.scene);
       if (on && !$("guide").classList.contains("min")) { requestAnimationFrame(watch); return; }
       document.body.classList.remove("cine");
+      UI.layer.pop("cineBars");
       after(m);
       setTimeout(nextUp, 400);
     };
     requestAnimationFrame(watch);
   }
+  function hideBox() { if (window.Talk && Talk.waiting()) return; $("guide").classList.add("min"); $("sayHide").textContent = t("Show farmer"); }
   setInterval(nextUp, 800);             // a moment held back for a choice or a conversation goes on after it
   addEventListener("keydown", e => {    // the title card and the letterbox own the keys: Space/Enter move on, nothing walks the farmer
     if (e.ctrlKey || e.metaKey || e.altKey || /^F\d+$/.test(e.key)) return;
@@ -204,11 +236,12 @@ const Cinema = (() => {
     if (e.key === " " || e.key === "Enter") {
       if (card) tap();
       else if (say.cur && say.shown < say.cur.text.length) say.t0 = -1e9;   // as the speech box's Next: finish the words first
-      else if (!Talk.waiting()) { if (say.queue.length) nextLine(); else { $("guide").classList.add("min"); $("sayHide").textContent = t("Show farmer"); } }
+      else if (!Talk.waiting()) { if (say.queue.length) nextLine(); else hideBox(); }
     } else if (e.key === "Escape") return;   // a window may still close
     e.preventDefault(); e.stopImmediatePropagation();
   }, true);
   addEventListener("resize", () => run && fit());
-  return {intro, film, moment, busy: () => !!run || gap > 0 || waiting.length > 0,
+  UI.on("layout", () => run && fit());
+  return {intro, film, moment, busy: () => !!run || gap > 0 || pend > 0 || waiting.length > 0, artFit, capMin, capReset,
           kick: nextUp};   // a cutscene ended: next moment
 })();

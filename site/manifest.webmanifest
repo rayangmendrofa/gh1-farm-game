@@ -5,9 +5,9 @@
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "orientation": "landscape",
+  "orientation": "any",
   "background_color": "#0f1222",
-  "theme_color": "#1c2140",
+  "theme_color": "#0f1222",
   "categories": ["games", "education"],
   "icons": [
     {"src": "img/icon-192.png", "sizes": "192x192", "type": "image/png"},

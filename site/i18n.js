@@ -123,20 +123,31 @@ const I18N = (() => {
     const row = document.getElementById("langPick");
     if (row) row.remove();
   }
-  function ask(text, yes, no) {          // a small sheet over everything: yes or no
+  function ask(text, yes, no) {          // a small window over everything: yes or no (the ✕, tap-out, Escape and Android back all mean no)
     return new Promise(done => {
       const d = document.createElement("div");
       d.id = "langAsk"; d.setAttribute("role", "dialog"); d.setAttribute("aria-modal", "true");
-      d.innerHTML = `<div class="win"><p></p><div class="row"><button class="btn go" data-a="1"></button><button class="btn" data-a="0"></button></div></div>`;
+      d.setAttribute("aria-labelledby", "langAskT"); d.setAttribute("aria-describedby", "langAskP");
+      d.innerHTML = `<div class="win"><div class="winHead"><b class="winTitle" id="langAskT">${HEAD}</b><button class="btn icon winX" data-a="0" style="min-width:var(--tap)">✕</button></div>`
+        + `<div class="winBody"><p id="langAskP"></p></div><div class="winFoot"><button class="btn go" data-a="1"></button><button class="btn" data-a="0"></button></div></div>`;
+      d.querySelector(".winX").setAttribute("aria-label", t("Close"));
       d.querySelector("p").textContent = text;
-      d.querySelector('[data-a="1"]').textContent = yes;
-      d.querySelector('[data-a="0"]').textContent = no;
-      const end = ok => { d.remove(); removeEventListener("keydown", key, true); done(ok); };
-      const key = e => { if (e.key === "Escape") { e.preventDefault(); e.stopImmediatePropagation(); end(false); } };
+      d.querySelector('.winFoot [data-a="1"]').textContent = yes;
+      d.querySelector('.winFoot [data-a="0"]').textContent = no;
+      const L = self.UI && UI.layer;
+      let over = false;
+      const end = ok => {
+        if (over) return; over = true;
+        d.remove(); removeEventListener("keydown", key, true);
+        if (L) L.pop("langAsk");
+        done(ok);
+      };
+      const key = e => { if (e.key === "Escape" && !L) { e.preventDefault(); e.stopImmediatePropagation(); end(false); } };   // without ui.js only
       d.addEventListener("click", e => { const b = e.target.closest("[data-a]"); if (b) end(b.dataset.a === "1"); else if (e.target === d) end(false); });
       addEventListener("keydown", key, true);
       document.body.appendChild(d);
-      d.querySelector('[data-a="1"]').focus();
+      if (L) L.push("langAsk", {el: d, close: () => end(false), focus: '.winFoot [data-a="1"]'});
+      else d.querySelector('.winFoot [data-a="1"]').focus();
     });
   }
   let switching = false;

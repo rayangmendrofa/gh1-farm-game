@@ -1,6 +1,6 @@
 // Story notices: one queue, one small card at a time, and a badge on the Story button that survives a reload.
 // A card waits while something else has the screen (a fanfare, a film, a stage scene, a mini-game, the tour, the
-// rotate screen, a full-screen window); when the Story window itself is open, nothing pops up: the news is already
+// landscape tip, a full-screen window); when the Story window itself is open, nothing pops up: the news is already
 // there, marked "New". Tapping a card opens the Story window at that person. Unread comes from the farm's state
 // (open stories, letters, margin notes, a page to hand over) minus what you've seen, kept as "gh1-seen".
 // Shared helpers ($, S, META, store, pop, openPop, stab, BIG, npcName, Portrait, Farmer, icoSrc, esc, sfx, tone, ready)
@@ -21,7 +21,7 @@ const Notify = (() => {
     if (el) return;
     el = document.createElement("div"); el.id = "note"; el.hidden = true; el.setAttribute("role", "status");
     el.innerHTML = `<img class="npic" alt=""><div class="ntxt"><b class="nk"></b><span class="nl"></span></div><i class="nmore"></i>
-      <button class="btn icon sm nx" aria-label="${esc(L("Dismiss"))}">✕</button><i class="ncaret"></i>`;
+      <button class="btn icon winX nx" aria-label="${esc(L("Dismiss"))}">✕</button><i class="ncaret"></i>`;
     document.body.appendChild(el);
     el.addEventListener("click", e => {
       const it = cur;
@@ -70,45 +70,59 @@ const Notify = (() => {
   }
 
   // ---------------------------------------------------------------- where it sits: next to the Story button, never on the speech box or a window
-  const sideQ = matchMedia("(max-height: 520px) and (orientation: landscape)"), phoneQ = matchMedia("(max-width: 700px)");
+  // The layout mode, the safe area and (on a two-screen phone) the UI pane all come from ui.js; the card is always
+  // clamped inside the pane, clear of the notch and the rounded corners.
   const hit = (a, b) => a && b && a.left < b.right && a.right > b.left && a.top < b.bottom && a.bottom > b.top;
   const box = (x, y, w, h) => ({left: x, top: y, right: x + w, bottom: y + h});
   function vis(e) { return e && !e.hidden && e.getClientRects().length && getComputedStyle(e).visibility !== "hidden" ? e.getBoundingClientRect() : null; }
+  const hasUI = () => typeof UI !== "undefined" && UI && UI.pane;
   function place() {
     if (!el || el.hidden) return;
-    const W = innerWidth, H = innerHeight, hud = parseFloat(document.documentElement.style.getPropertyValue("--hud")) || 64;
+    const root = document.documentElement;
+    const pn = hasUI() ? UI.pane("ui") : {x: 0, y: 0, w: innerWidth, h: innerHeight};
+    const mode = hasUI() ? UI.mode : innerHeight <= 540 && innerWidth > innerHeight ? "cl" : innerWidth <= 600 ? "cp" : "xl";
+    const L0 = pn.x + 8, R0 = pn.x + pn.w - 8, B0 = pn.y + pn.h - 4, W = pn.w;
+    const hudH = parseFloat(getComputedStyle(root).getPropertyValue("--hud-h")) || 64;
+    const hud = root.classList.contains("dual") ? pn.y : Math.max(pn.y, hudH);   // spanned: the HUD stays on the farm screen
     const gd = $("guide"), gv = vis(gd), pv = vis($("pop")), sb = vis(document.querySelector('[data-dock="story"]'));
     const tt = $("toast"), tv = tt && tt.children.length ? vis(tt) : null;   // a notice on screen is never covered either
-    let x, y, w, caret = "", c = 0;
-    const size = ww => { w = Math.max(160, Math.round(ww)); el.style.width = w + "px"; return el.offsetHeight; };
-    if (sideQ.matches) {                                          // phones sideways: left of the Story button on the rail
+    let x, y, w, caret = "";
+    const size = ww => { w = Math.max(160, Math.min(R0 - L0, Math.round(ww))); el.style.width = w + "px"; return el.offsetHeight; };
+    if (mode === "cl") {                                          // phones sideways: left of the Story button on the rail
       const h = size(Math.min(280, W * 0.36));
-      x = (sb ? sb.left : W - 70) - 10 - w; y = sb ? sb.top + sb.height / 2 - h / 2 : hud + 6;
-      y = Math.max(hud + 4, Math.min(H - h - 4, y));
+      x = (sb ? sb.left : R0 - 62) - 10 - w; y = sb ? sb.top + sb.height / 2 - h / 2 : hud + 6;
+      y = Math.max(hud + 4, Math.min(B0 - h, y));
       if (hit(box(x, y, w, h), gv)) y = gv.bottom + 6;
-      if (hit(box(x, y, w, h), pv)) { const h2 = size(Math.min(280, pv.left - 24)); x = 8; y = hud + 6; if (hit(box(x, y, w, h2), gv)) y = gv.bottom + 6; }
-      else if (sb) { c = sb.top + sb.height / 2 - y; if (c > 10 && c < h - 10) caret = "r"; }
+      if (hit(box(x, y, w, h), pv)) { const h2 = size(Math.min(280, pv.left - 24 - L0)); x = L0; y = hud + 6; if (hit(box(x, y, w, h2), gv)) y = gv.bottom + 6; }
+      else if (sb) caret = "r";
       if (hit(box(x, y, w, el.offsetHeight), tv)) { y = tv.bottom + 6; caret = ""; }
-    } else if (phoneQ.matches) {                                  // phones upright: above the stick and the bar, pointing down at the Story button
+    } else if (mode === "cp") {                                   // phones upright: above the stick and the bar, pointing down at the Story button
       const h = size(Math.min(460, W - 16));
-      x = Math.round((W - w) / 2);
-      let floor = H - 4;
-      for (const id of ["hotbar", "dock", "stick", "actBtn"]) { const r = vis($(id)); if (r && r.top < floor && r.top > H / 2) floor = r.top; }
+      x = Math.round(pn.x + (pn.w - w) / 2);
+      let floor = B0;
+      for (const id of ["hotbar", "dock", "stick", "actBtn"]) { const r = vis($(id)); if (r && r.top < floor && r.top > pn.y + pn.h / 2) floor = r.top; }
       y = floor - 10 - h;
-      if (sb && !hit(sb, pv)) { c = sb.left + sb.width / 2 - x; if (c > 14 && c < w - 14) caret = "d"; }
+      if (sb && !hit(sb, pv)) caret = "d";
       if (hit(box(x, y, w, h), pv)) { y = hud + 6; caret = ""; if (hit(box(x, y, w, h), gv)) y = gv.bottom + 6; }
       else if (hit(box(x, y, w, h), gv)) { y = gv.bottom + 6; caret = ""; }
       if (hit(box(x, y, w, h), tv)) { y = tv.bottom + 6; caret = ""; }
-    } else {                                                      // wide screens: top right, under the bar
-      const h = size(320);
-      x = W - 12 - w; y = hud + 6;
-      if (hit(box(x, y, w, h), pv)) x = Math.max(8, pv.left - 8 - w);
+    } else {                                                      // tablets and wide screens: top right, under the bar
+      const h = size(320 * (parseFloat(getComputedStyle(root).getPropertyValue("--ui")) || 1));   // big screens: as the other windows
+      x = R0 - 4 - w; y = hud + 6;
+      if (hit(box(x, y, w, h), pv)) x = pv.left - 8 - w;
       if (hit(box(x, y, w, h), gv)) y = gv.bottom + 6;
     }
+    const h = el.offsetHeight;                                    // every branch: inside the safe area (and the UI pane)
+    x = Math.max(L0, Math.min(R0 - w, x));
+    y = Math.max(Math.min(hud + 4, B0 - h), Math.min(B0 - h, y));
+    let c = 0;
+    if (caret === "r") { c = sb.top + sb.height / 2 - y; if (!(c > 10 && c < h - 10) || sb.left - (x + w) > 16) caret = ""; }
+    else if (caret === "d") { c = sb.left + sb.width / 2 - x; if (!(c > 14 && c < w - 14) || sb.top < y + h) caret = ""; }
     el.style.left = Math.round(x) + "px"; el.style.top = Math.round(y) + "px";
     el.dataset.caret = caret; el.style.setProperty("--c", Math.round(c) + "px");
   }
   addEventListener("resize", () => place());
+  if (typeof UI !== "undefined" && UI && UI.on) UI.on("layout", () => place());
 
   // ---------------------------------------------------------------- the gate: wait while something else has the screen
   function storyOpen() { return typeof pop !== "undefined" && pop && pop.type === "story"; }
@@ -120,8 +134,10 @@ const Notify = (() => {
     if (window.Stage && Stage.busy()) return true;
     if (window.Games && Games.open()) return true;
     if (window.Diagnose && Diagnose.isOpen()) return true;
-    const r = $("rotate"), c = $("coach"), ld = $("loading"), mg = $("mg");
+    const r = $("rotTip"), c = $("coach"), ld = $("loading"), mg = $("mg");
     if ((r && !r.hidden) || (c && !c.hidden) || (mg && !mg.hidden) || (ld && ld.offsetParent)) return true;
+    const p = $("pop");                                            // a full-screen or wide window (.big, also .wide)
+    if (p && !p.hidden && (p.classList.contains("big") || p.classList.contains("wide"))) return true;
     return typeof pop !== "undefined" && !!pop && pop.type in BIG;
   }
   setInterval(() => {

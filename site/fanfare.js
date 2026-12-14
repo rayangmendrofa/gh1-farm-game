@@ -30,11 +30,11 @@ const Fanfare = (() => {
   function build() {
     if (el) return;
     const css = document.createElement("style");
-    css.textContent = `#fanfare{position:fixed;inset:0;z-index:43;display:grid;place-items:center;background:radial-gradient(ellipse at 50% 45%,#0b0d18a0,#05060ee0);cursor:pointer}
+    css.textContent = `#fanfare{position:fixed;inset:0;z-index:var(--z-fanfare);display:grid;place-items:center;padding:calc(var(--sat) + 8px) calc(var(--sar) + 8px) calc(var(--sab) + 8px) calc(var(--sal) + 8px);background:radial-gradient(ellipse at 50% 45%,#0b0d18a0,#05060ee0);cursor:pointer}
       #fanfare.out{animation:fanOut .35s steps(5) forwards} @keyframes fanOut{to{opacity:0}}
-      #fanfare canvas{image-rendering:pixelated} .fanIco{position:fixed;z-index:48;width:32px;height:32px;image-rendering:pixelated;pointer-events:none;filter:drop-shadow(2px 2px 0 #070914)}
+      #fanfare canvas{image-rendering:pixelated} .fanIco{position:fixed;z-index:var(--z-fanico);width:32px;height:32px;image-rendering:pixelated;pointer-events:none;filter:drop-shadow(2px 2px 0 #070914)}
       .fanPulse{animation:fanPulse .6s steps(4)} @keyframes fanPulse{30%{transform:scale(1.25);filter:brightness(1.6)}}
-      .fanBang{position:fixed;z-index:3;pointer-events:none;image-rendering:pixelated;transform:translate(-50%,-100%)}
+      .fanBang{position:fixed;z-index:var(--z-pad);pointer-events:none;image-rendering:pixelated;transform:translate(-50%,-100%)}
       .fanLbl{position:fixed;left:0;top:0;white-space:nowrap;pointer-events:none;line-height:1.3;letter-spacing:0}`;
     document.head.append(css);
     el = document.createElement("div"); el.id = "fanfare"; el.hidden = true;
@@ -47,11 +47,12 @@ const Fanfare = (() => {
   let scale = 3;
   function fit() {
     if (!el || el.hidden) return;
-    const k = Math.min(innerWidth * 0.96 / W, innerHeight * 0.9 / H);
-    scale = k >= 2 ? Math.floor(k) : Math.max(0.6, k);
-    cv.style.width = Math.round(W * scale) + "px"; cv.style.height = Math.round(H * scale) + "px";
+    const p = UI.pane("ui"), f = UI.pixelFit(W, H, p.w * 0.96, Math.min(p.h, UI.vh()) * 0.9);   // whole device pixels when it can
+    scale = f.k; box = null;
+    cv.style.width = f.w + "px"; cv.style.height = f.h + "px";
   }
   addEventListener("resize", fit);
+  UI.on("layout", fit);
   // Thai on this little canvas would be about 8 px on a phone: those words are HTML labels over it instead, from a pool
   // made once (only text and transform change per frame), at the Thai font stack, never smaller than 13 px
   const THAI = /[\u0E00-\u0E7F]/, lbls = [], LW = new Map();
@@ -267,6 +268,7 @@ const Fanfare = (() => {
     build();
     run = {...item, t0: performance.now(), pip: {}, tk: {}};
     el.hidden = false; el.className = ""; fit();
+    UI.layer.push("fanfare", {el, close: end, modal: false, inert: false, focus: false});   // Escape / back = skip
     play(item.kind === "step" ? "whoosh" : "jingle");
     if (item.kind === "chapter") setTimeout(() => run && run.ev === item.ev && play("open"), 380);
     requestAnimationFrame(frame);
@@ -275,12 +277,13 @@ const Fanfare = (() => {
     const r = run;
     if (!r) return;
     run = null; idleSince = performance.now();
+    UI.layer.pop("fanfare");
     labelsDone();
     el.classList.add("out");
     setTimeout(() => { if (!run) { el.hidden = true; el.className = ""; } }, 360);
     if (r.then) { handing++; setTimeout(() => { try { r.then(); } catch (e) { console.warn(e); } finally { handing--; } }, 120); }
   }
-  const quiet = () => !(window.Stage && Stage.busy()) && !Cinema.busy() && !document.body.classList.contains("cine") && !(window.Games && Games.open())
+  const quiet = () => UI.canShowModal() && !(window.Stage && Stage.busy()) && !Cinema.busy() && !document.body.classList.contains("cine") && !(window.Games && Games.open())
     && !(window.Diagnose && Diagnose.isOpen());   // never over the troubleshooting window: it waits until that closes
   setInterval(() => {                   // the next one starts once everything else has been quiet for a moment
     if (run || !queue.length) { if (!run && !queue.length) idleSince = 0; return; }

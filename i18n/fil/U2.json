@@ -2,12 +2,12 @@
  "_meta": {
   "chunk": "U2",
   "lang": "fil",
-  "source_rev": "1c03b37"
+  "source_rev": "b39ac5f"
  },
  "entries": [
   {
    "en": "Oh, the new farmer with the computer greenhouse! I'm Sari, I grow rice past the road.",
-   "ref": "site/app.js:3145",
+   "ref": "site/app.js:3168",
    "who": null,
    "mood": null,
    "max": null,
@@ -15,7 +15,7 @@
   },
   {
    "en": "Good morning! Your kangkung looks greener than mine this week.",
-   "ref": "site/app.js:3145",
+   "ref": "site/app.js:3168",
    "who": null,
    "mood": null,
    "max": null,
@@ -23,7 +23,7 @@
   },
   {
    "en": "There you are, my friend! I came for coffee and brought advice.",
-   "ref": "site/app.js:3146",
+   "ref": "site/app.js:3169",
    "who": null,
    "mood": null,
    "max": null,
@@ -31,7 +31,7 @@
   },
   {
    "en": "Water early, before the sun gets proud. Plants drink better in the cool.",
-   "ref": "site/app.js:3147",
+   "ref": "site/app.js:3170",
    "who": null,
    "mood": null,
    "max": null,
@@ -39,7 +39,7 @@
   },
   {
    "en": "When the wet season comes, keep the drains clear or the beds go sour.",
-   "ref": "site/app.js:3147",
+   "ref": "site/app.js:3170",
    "who": null,
    "mood": null,
    "max": null,
@@ -47,7 +47,7 @@
   },
   {
    "en": "My grandmother read the rain from the ants. You have a PLC. Both work, mostly.",
-   "ref": "site/app.js:3148",
+   "ref": "site/app.js:3171",
    "who": null,
    "mood": null,
    "max": null,
@@ -55,7 +55,7 @@
   },
   {
    "en": "Pests love tired plants. Keep them fed and they fight back.",
-   "ref": "site/app.js:3148",
+   "ref": "site/app.js:3171",
    "who": null,
    "mood": null,
    "max": null,
@@ -63,7 +63,7 @@
   },
   {
    "en": "Could you help me? I need {what} by day {day}. I'll pay you fairly.",
-   "ref": "site/app.js:3149",
+   "ref": "site/app.js:3172",
    "who": null,
    "mood": null,
    "max": null,
@@ -71,7 +71,7 @@
   },
   {
    "en": "You saved my week! Come by the paddies for rice any time.",
-   "ref": "site/app.js:3149",
+   "ref": "site/app.js:3172",
    "who": null,
    "mood": null,
    "max": null,
@@ -79,7 +79,7 @@
   },
   {
    "en": "Pak Darto, from the grove up the hill. Mind the bees, they're friendlier than they look.",
-   "ref": "site/app.js:3150",
+   "ref": "site/app.js:3173",
    "who": null,
    "mood": null,
    "max": null,
@@ -87,7 +87,7 @@
   },
   {
    "en": "Ah, good. Your flowers kept my bees busy all morning.",
-   "ref": "site/app.js:3150",
+   "ref": "site/app.js:3173",
    "who": null,
    "mood": null,
    "max": null,
@@ -95,7 +95,7 @@
   },
   {
    "en": "My favourite neighbour! The bees say hello too.",
-   "ref": "site/app.js:3151",
+   "ref": "site/app.js:3174",
    "who": null,
    "mood": null,
    "max": null,
@@ -103,7 +103,7 @@
   },
   {
    "en": "Bees work harder when something flowers in every season.",
-   "ref": "site/app.js:3152",
+   "ref": "site/app.js:3175",
    "who": null,
    "mood": null,
    "max": null,
@@ -111,7 +111,7 @@
   },
   {
    "en": "A strong colony sets more fruit. Your tomatoes will thank them.",
-   "ref": "site/app.js:3152",
+   "ref": "site/app.js:3175",
    "who": null,
    "mood": null,
    "max": null,
@@ -119,7 +119,7 @@
   },
   {
    "en": "Mangoes like a dry spell before they flower. Patience pays.",
-   "ref": "site/app.js:3153",
+   "ref": "site/app.js:3176",
    "who": null,
    "mood": null,
    "max": null,
@@ -127,7 +127,7 @@
   },
   {
    "en": "Never open a hive in a storm. Or a fuse box, Yuni says.",
-   "ref": "site/app.js:3153",
+   "ref": "site/app.js:3176",
    "who": null,
    "mood": null,
    "max": null,
@@ -135,7 +135,7 @@
   },
   {
    "en": "My customers want more than I have. Could you find {what} for me by day {day}?",
-   "ref": "site/app.js:3154",
+   "ref": "site/app.js:3177",
    "who": null,
    "mood": null,
    "max": null,
@@ -143,7 +143,7 @@
   },
   {
    "en": "Wonderful! The bees and I are in your debt.",
-   "ref": "site/app.js:3154",
+   "ref": "site/app.js:3177",
    "who": null,
    "mood": null,
    "max": null,
@@ -151,7 +151,7 @@
   },
   {
    "en": "Yuni, electrician. I heard your greenhouse runs on a real PLC. Can I peek in the cabinet?",
-   "ref": "site/app.js:3155",
+   "ref": "site/app.js:3178",
    "who": null,
    "mood": null,
    "max": null,
@@ -159,7 +159,7 @@
   },
   {
    "en": "Hi again! Any trips on that pump today?",
-   "ref": "site/app.js:3155",
+   "ref": "site/app.js:3178",
    "who": null,
    "mood": null,
    "max": null,
@@ -167,7 +167,7 @@
   },
   {
    "en": "My favourite control panel and my favourite farmer, in one place.",
-   "ref": "site/app.js:3156",
+   "ref": "site/app.js:3179",
    "who": null,
    "mood": null,
    "max": null,
@@ -175,7 +175,7 @@
   },
   {
    "en": "If a motor trips, measure all three phases. One loose terminal cooks the rest.",
-   "ref": "site/app.js:3157",
+   "ref": "site/app.js:3180",
    "who": null,
    "mood": null,
    "max": null,
@@ -183,7 +183,7 @@
   },
   {
    "en": "Calibrate against a reference, never against a guess.",
-   "ref": "site/app.js:3157",
+   "ref": "site/app.js:3180",
    "who": null,
    "mood": null,
    "max": null,
@@ -191,7 +191,7 @@
   },
   {
    "en": "Interlocks are there to say no. Listen to them before you blame them.",
-   "ref": "site/app.js:3158",
+   "ref": "site/app.js:3181",
    "who": null,
    "mood": null,
    "max": null,
@@ -199,7 +199,7 @@
   },
   {
    "en": "A clean cabinet is a happy cabinet. Dust and damp are the real enemies.",
-   "ref": "site/app.js:3158",
+   "ref": "site/app.js:3181",
    "who": null,
    "mood": null,
    "max": null,
@@ -207,7 +207,7 @@
   },
   {
    "en": "Quick favour? A client of mine wants {what} by day {day}. I'll pass on what they pay.",
-   "ref": "site/app.js:3159",
+   "ref": "site/app.js:3182",
    "who": null,
    "mood": null,
    "max": null,
@@ -215,7 +215,7 @@
   },
   {
    "en": "Perfect, they'll be thrilled. You're a lifesaver!",
-   "ref": "site/app.js:3159",
+   "ref": "site/app.js:3182",
    "who": null,
    "mood": null,
    "max": null,
@@ -223,7 +223,7 @@
   },
   {
    "en": "You hold the ladder while Yuni rewires the street lamp. \"Phase, neutral, earth. Done. Thanks, partner!\"",
-   "ref": "site/app.js:3160",
+   "ref": "site/app.js:3183",
    "who": null,
    "mood": null,
    "max": null,
@@ -231,7 +231,7 @@
   },
   {
    "en": "Ya'ahowu! Welcome to Molaö, young farmer. I am Faogöli, the Sotali here. Sit, drink the water first.",
-   "ref": "site/app.js:3161",
+   "ref": "site/app.js:3184",
    "who": null,
    "mood": null,
    "max": null,
@@ -239,7 +239,7 @@
   },
   {
    "en": "Ya'ahowu! You walk the road more often now. Good. A village is its people.",
-   "ref": "site/app.js:3161",
+   "ref": "site/app.js:3184",
    "who": null,
    "mood": null,
    "max": null,
@@ -247,7 +247,7 @@
   },
   {
    "en": "Ya'ahowu, child of the village. You are one of us now.",
-   "ref": "site/app.js:3162",
+   "ref": "site/app.js:3185",
    "who": null,
    "mood": null,
    "max": null,
@@ -255,7 +255,7 @@
   },
   {
    "en": "Every one of us carried a stone up the Löwatö and said a promise out loud. Your stone is that greenhouse.",
-   "ref": "site/app.js:3163",
+   "ref": "site/app.js:3186",
    "who": null,
    "mood": null,
    "max": null,
@@ -263,7 +263,7 @@
   },
   {
    "en": "The old houses stand on posts and braces, so when the earth shakes the house dances. Build like that.",
-   "ref": "site/app.js:3163",
+   "ref": "site/app.js:3186",
    "who": null,
    "mood": null,
    "max": null,
@@ -271,7 +271,7 @@
   },
   {
    "en": "The stones in the square remember every feast. Each was raised by someone who gave more than he took.",
-   "ref": "site/app.js:3164",
+   "ref": "site/app.js:3187",
    "who": null,
    "mood": null,
    "max": null,
@@ -279,7 +279,7 @@
   },
   {
    "en": "Listen to the sea in the morning. If it is loud, the rain is two days away.",
-   "ref": "site/app.js:3164",
+   "ref": "site/app.js:3187",
    "who": null,
    "mood": null,
    "max": null,
@@ -287,7 +287,7 @@
   },
   {
    "en": "The feast needs {what} by day {day}. Can the new farmer help the village?",
-   "ref": "site/app.js:3165",
+   "ref": "site/app.js:3188",
    "who": null,
    "mood": null,
    "max": null,
@@ -295,7 +295,7 @@
   },
   {
    "en": "The village will remember this. Ya'ahowu!",
-   "ref": "site/app.js:3165",
+   "ref": "site/app.js:3188",
    "who": null,
    "mood": null,
    "max": null,
@@ -303,7 +303,7 @@
   },
   {
    "en": "Ama Faogöli tells the story of Sowaya and the first stone of the Löwatö, and why nobody stands on the top one. It takes all afternoon. It is worth it.",
-   "ref": "site/app.js:3166",
+   "ref": "site/app.js:3189",
    "who": null,
    "mood": null,
    "max": null,
@@ -311,7 +311,7 @@
   },
   {
    "en": "Ya'ahowu! Come, come, sit on the porch. Ina is making ginger tea. The grandchildren are here from Gawalo!",
-   "ref": "site/app.js:3167",
+   "ref": "site/app.js:3190",
    "who": null,
    "mood": null,
    "max": null,
@@ -319,7 +319,7 @@
   },
   {
    "en": "Ah, our farmer friend! Rozi won't stop asking about your tractor. We told him you don't have one.",
-   "ref": "site/app.js:3167",
+   "ref": "site/app.js:3190",
    "who": null,
    "mood": null,
    "max": null,
@@ -327,7 +327,7 @@
   },
   {
    "en": "Our favourite visitor! Ina saved you the biggest piece of cake.",
-   "ref": "site/app.js:3168",
+   "ref": "site/app.js:3191",
    "who": null,
    "mood": null,
    "max": null,
@@ -335,7 +335,7 @@
   },
   {
    "en": "Rozi wants to be a pilot. Lina wants to be a farmer like you. We said both are fine, as long as they visit.",
-   "ref": "site/app.js:3169",
+   "ref": "site/app.js:3192",
    "who": null,
    "mood": null,
    "max": null,
@@ -343,7 +343,7 @@
   },
   {
    "en": "In my day we read the river: brown water, rain up the hill. Still true.",
-   "ref": "site/app.js:3169",
+   "ref": "site/app.js:3192",
    "who": null,
    "mood": null,
    "max": null,
@@ -351,7 +351,7 @@
   },
   {
    "en": "Ina says compost is love you can dig. Forty years married, she's never been wrong.",
-   "ref": "site/app.js:3170",
+   "ref": "site/app.js:3193",
    "who": null,
    "mood": null,
    "max": null,
@@ -359,7 +359,7 @@
   },
   {
    "en": "The kite string is mine from 1978. The kite is new. Well, newer.",
-   "ref": "site/app.js:3170",
+   "ref": "site/app.js:3193",
    "who": null,
    "mood": null,
    "max": null,
@@ -367,7 +367,7 @@
   },
   {
    "en": "Ina wants to cook for the grandchildren: could you bring {what} by day {day}?",
-   "ref": "site/app.js:3171",
+   "ref": "site/app.js:3194",
    "who": null,
    "mood": null,
    "max": null,
@@ -375,7 +375,7 @@
   },
   {
    "en": "Bless you! Rozi, Lina, say thank you to the farmer!",
-   "ref": "site/app.js:3171",
+   "ref": "site/app.js:3194",
    "who": null,
    "mood": null,
    "max": null,
@@ -383,7 +383,7 @@
   },
   {
    "en": "Rozi holds the string, Lina runs, and the kite climbs on the sea breeze until it's a red dot over the river. Ina claps from the porch.",
-   "ref": "site/app.js:3172",
+   "ref": "site/app.js:3195",
    "who": null,
    "mood": null,
    "max": null,
@@ -391,7 +391,7 @@
   },
   {
    "en": "Ya'ahowu! Ama Dodo, from the harbour. My boy here is Dodo. Yes, named after me. I'm Dodo's father, so I'm Ama Dodo.",
-   "ref": "site/app.js:3173",
+   "ref": "site/app.js:3196",
    "who": null,
    "mood": null,
    "max": null,
@@ -399,7 +399,7 @@
   },
   {
    "en": "Ah, the farmer! The fish are biting today. Well, they were. Then Dodo sang.",
-   "ref": "site/app.js:3173",
+   "ref": "site/app.js:3196",
    "who": null,
    "mood": null,
    "max": null,
@@ -407,7 +407,7 @@
   },
   {
    "en": "My friend! Sit on the jetty, the evening is the best part.",
-   "ref": "site/app.js:3174",
+   "ref": "site/app.js:3197",
    "who": null,
    "mood": null,
    "max": null,
@@ -415,7 +415,7 @@
   },
   {
    "en": "Talewu bay is calm, but past the point it's the open ocean. Respect it.",
-   "ref": "site/app.js:3175",
+   "ref": "site/app.js:3198",
    "who": null,
    "mood": null,
    "max": null,
@@ -423,7 +423,7 @@
   },
   {
    "en": "Little Dodo can tie six knots already. Captain one day, he says. I believe him.",
-   "ref": "site/app.js:3175",
+   "ref": "site/app.js:3198",
    "who": null,
    "mood": null,
    "max": null,
@@ -431,7 +431,7 @@
   },
   {
    "en": "Fish keep best with ice and shade. Like farmers.",
-   "ref": "site/app.js:3176",
+   "ref": "site/app.js:3199",
    "who": null,
    "mood": null,
    "max": null,
@@ -439,7 +439,7 @@
   },
   {
    "en": "When the swell comes from the south-west, stay home and mend the nets.",
-   "ref": "site/app.js:3176",
+   "ref": "site/app.js:3199",
    "who": null,
    "mood": null,
    "max": null,
@@ -447,7 +447,7 @@
   },
   {
    "en": "A boat from the city wants {what} by day {day}. Can you help a fisherman out?",
-   "ref": "site/app.js:3177",
+   "ref": "site/app.js:3200",
    "who": null,
    "mood": null,
    "max": null,
@@ -455,7 +455,7 @@
   },
   {
    "en": "Thank you! There's always a fish for you at my stall.",
-   "ref": "site/app.js:3177",
+   "ref": "site/app.js:3200",
    "who": null,
    "mood": null,
    "max": null,
@@ -463,7 +463,7 @@
   },
   {
    "en": "You sit on the jetty with Ama Dodo and little Dodo. Two catfish later, Dodo declares himself captain of the jetty.",
-   "ref": "site/app.js:3178",
+   "ref": "site/app.js:3201",
    "who": null,
    "mood": null,
    "max": null,
@@ -471,7 +471,7 @@
   },
   {
    "en": "Ya'ahowu! Pak Zebua. Cows, pigs, hens, and Ita, who runs all of them really.",
-   "ref": "site/app.js:3179",
+   "ref": "site/app.js:3202",
    "who": null,
    "mood": null,
    "max": null,
@@ -479,7 +479,7 @@
   },
   {
    "en": "Back again! Ita says your hens look healthier than ours. She's competitive.",
-   "ref": "site/app.js:3179",
+   "ref": "site/app.js:3202",
    "who": null,
    "mood": null,
    "max": null,
@@ -487,7 +487,7 @@
   },
   {
    "en": "Our friend from up the road! The pigs know your footsteps now.",
-   "ref": "site/app.js:3180",
+   "ref": "site/app.js:3203",
    "who": null,
    "mood": null,
    "max": null,
@@ -495,7 +495,7 @@
   },
   {
    "en": "A pig is a savings account with ears. The bank in Gawalo has no ears.",
-   "ref": "site/app.js:3181",
+   "ref": "site/app.js:3204",
    "who": null,
    "mood": null,
    "max": null,
@@ -503,7 +503,7 @@
   },
   {
    "en": "Cows like a routine: same time, same place, same song. Ita sings to them.",
-   "ref": "site/app.js:3181",
+   "ref": "site/app.js:3204",
    "who": null,
    "mood": null,
    "max": null,
@@ -511,7 +511,7 @@
   },
   {
    "en": "Clean water every day. Sick animals cost more than clean buckets.",
-   "ref": "site/app.js:3182",
+   "ref": "site/app.js:3205",
    "who": null,
    "mood": null,
    "max": null,
@@ -519,7 +519,7 @@
   },
   {
    "en": "Hay in the dry season, fresh grass in the wet. Don't let them get fat and lazy. Like me.",
-   "ref": "site/app.js:3182",
+   "ref": "site/app.js:3205",
    "who": null,
    "mood": null,
    "max": null,
@@ -527,7 +527,7 @@
   },
   {
    "en": "We're short for the market: could you bring {what} by day {day}?",
-   "ref": "site/app.js:3183",
+   "ref": "site/app.js:3206",
    "who": null,
    "mood": null,
    "max": null,
@@ -535,7 +535,7 @@
   },
   {
    "en": "Ita says you're officially part of the ranch now.",
-   "ref": "site/app.js:3183",
+   "ref": "site/app.js:3206",
    "who": null,
    "mood": null,
    "max": null,
@@ -543,7 +543,7 @@
   },
   {
    "en": "Ita shows you how to milk without getting kicked. You only get kicked once. Two litres of fresh milk go in your basket.",
-   "ref": "site/app.js:3184",
+   "ref": "site/app.js:3207",
    "who": null,
    "mood": null,
    "max": null,
@@ -551,7 +551,7 @@
   },
   {
    "en": "Welcome, welcome! Koh Hendra, from the city. Anything you want, I can get. For a price, of course.",
-   "ref": "site/app.js:3185",
+   "ref": "site/app.js:3208",
    "who": null,
    "mood": null,
    "max": null,
@@ -559,7 +559,7 @@
   },
   {
    "en": "My best customer! I have new paint in, very modern, very city.",
-   "ref": "site/app.js:3185",
+   "ref": "site/app.js:3208",
    "who": null,
    "mood": null,
    "max": null,
@@ -567,7 +567,7 @@
   },
   {
    "en": "Ah, my friend and partner! For you, the friends' price. Almost.",
-   "ref": "site/app.js:3186",
+   "ref": "site/app.js:3209",
    "who": null,
    "mood": null,
    "max": null,
@@ -575,7 +575,7 @@
   },
   {
    "en": "In the city they pay double for anything that says 'organic'. You should put a label on everything.",
-   "ref": "site/app.js:3187",
+   "ref": "site/app.js:3210",
    "who": null,
    "mood": null,
    "max": null,
@@ -583,7 +583,7 @@
   },
   {
    "en": "Buy when everyone is selling, sell when everyone is buying. That's the whole secret.",
-   "ref": "site/app.js:3187",
+   "ref": "site/app.js:3210",
    "who": null,
    "mood": null,
    "max": null,
@@ -591,7 +591,7 @@
   },
   {
    "en": "The bus brings customers, the boat brings stock. Molaö is the middle of the world, if you think about it.",
-   "ref": "site/app.js:3188",
+   "ref": "site/app.js:3211",
    "who": null,
    "mood": null,
    "max": null,
@@ -599,7 +599,7 @@
   },
   {
    "en": "I tell Ina Mawar my prices are fair. She laughs. We're good friends.",
-   "ref": "site/app.js:3188",
+   "ref": "site/app.js:3211",
    "who": null,
    "mood": null,
    "max": null,
@@ -607,7 +607,7 @@
   },
   {
    "en": "A buyer in the city wants {what} by day {day}. I take a small cut, you take the rest. Deal?",
-   "ref": "site/app.js:3189",
+   "ref": "site/app.js:3212",
    "who": null,
    "mood": null,
    "max": null,
@@ -615,7 +615,7 @@
   },
   {
    "en": "Pleasure doing business! Come back soon.",
-   "ref": "site/app.js:3189",
+   "ref": "site/app.js:3212",
    "who": null,
    "mood": null,
    "max": null,
@@ -623,7 +623,7 @@
   },
   {
    "en": "Ya'ahowu! Ina Mawar, best stall at Pasar Molaö. Don't tell the others.",
-   "ref": "site/app.js:3190",
+   "ref": "site/app.js:3213",
    "who": null,
    "mood": null,
    "max": null,
@@ -631,7 +631,7 @@
   },
   {
    "en": "There's my farmer! Your chilies sold out before ten yesterday.",
-   "ref": "site/app.js:3190",
+   "ref": "site/app.js:3213",
    "who": null,
    "mood": null,
    "max": null,
@@ -639,7 +639,7 @@
   },
   {
    "en": "Sit down, have a coffee. I've got news, and some of it's even true.",
-   "ref": "site/app.js:3191",
+   "ref": "site/app.js:3214",
    "who": null,
    "mood": null,
    "max": null,
@@ -647,7 +647,7 @@
   },
   {
    "en": "Koh Hendra buys at my price and sells at his. I let him think I don't notice.",
-   "ref": "site/app.js:3192",
+   "ref": "site/app.js:3215",
    "who": null,
    "mood": null,
    "max": null,
@@ -655,7 +655,7 @@
   },
   {
    "en": "Market day is gossip day. I heard Pak Jeremi drove his tractor into the river. Again.",
-   "ref": "site/app.js:3192",
+   "ref": "site/app.js:3215",
    "who": null,
    "mood": null,
    "max": null,
@@ -663,7 +663,7 @@
   },
   {
    "en": "Fresh in the morning, cheaper by afternoon. Come early or come late, never at noon.",
-   "ref": "site/app.js:3193",
+   "ref": "site/app.js:3216",
    "who": null,
    "mood": null,
    "max": null,
@@ -671,7 +671,7 @@
   },
   {
    "en": "Rice up, chili down, fish steady. That's this week. Ask me again tomorrow.",
-   "ref": "site/app.js:3193",
+   "ref": "site/app.js:3216",
    "who": null,
    "mood": null,
    "max": null,
@@ -679,7 +679,7 @@
   },
   {
    "en": "My regulars want {what} by day {day}. Can you bring it to my stall?",
-   "ref": "site/app.js:3194",
+   "ref": "site/app.js:3217",
    "who": null,
    "mood": null,
    "max": null,
@@ -687,7 +687,7 @@
   },
   {
    "en": "You're a treasure! Your spot at the market is always free.",
-   "ref": "site/app.js:3194",
+   "ref": "site/app.js:3217",
    "who": null,
    "mood": null,
    "max": null,
@@ -695,7 +695,7 @@
   },
   {
    "en": "Ya'ahowu! Jeremi Gulö. Thirty years on the radio in Medan, now I farm. It's going brilliantly, according to me.",
-   "ref": "site/app.js:3195",
+   "ref": "site/app.js:3218",
    "who": null,
    "mood": null,
    "max": null,
@@ -703,7 +703,7 @@
   },
   {
    "en": "Ah, the farmer with the computer! I've ordered a bigger tractor. Don't tell anyone.",
-   "ref": "site/app.js:3195",
+   "ref": "site/app.js:3218",
    "who": null,
    "mood": null,
    "max": null,
@@ -711,7 +711,7 @@
   },
   {
    "en": "My friend! Come and look at Si Gajah. She's MAGNIFICENT. She doesn't fit anywhere.",
-   "ref": "site/app.js:3196",
+   "ref": "site/app.js:3219",
    "who": null,
    "mood": null,
    "max": null,
@@ -719,7 +719,7 @@
   },
   {
    "en": "I bought a farm, then I found out what a farm is. My wife says the order was wrong.",
-   "ref": "site/app.js:3197",
+   "ref": "site/app.js:3220",
    "who": null,
    "mood": null,
    "max": null,
@@ -727,7 +727,7 @@
   },
   {
    "en": "Si Gajah came secondhand from a palm plantation. Fourth owner. The first one who ever loved her.",
-   "ref": "site/app.js:3197",
+   "ref": "site/app.js:3220",
    "who": null,
    "mood": null,
    "max": null,
@@ -735,7 +735,7 @@
   },
   {
    "en": "My farm shop is the best farm shop in the world. I announced it on the radio, so it's official.",
-   "ref": "site/app.js:3198",
+   "ref": "site/app.js:3221",
    "who": null,
    "mood": null,
    "max": null,
@@ -743,7 +743,7 @@
   },
   {
    "en": "The man at the bank says farming loses money. The man at the bank has never driven Si Gajah.",
-   "ref": "site/app.js:3198",
+   "ref": "site/app.js:3221",
    "who": null,
    "mood": null,
    "max": null,
@@ -751,7 +751,7 @@
   },
   {
    "en": "The farm shop needs {what} by day {day}, and I've run out. Again. Help?",
-   "ref": "site/app.js:3199",
+   "ref": "site/app.js:3222",
    "who": null,
    "mood": null,
    "max": null,
@@ -759,7 +759,7 @@
   },
   {
    "en": "Brilliant! You're the best neighbour in the world. I'll announce it.",
-   "ref": "site/app.js:3199",
+   "ref": "site/app.js:3222",
    "who": null,
    "mood": null,
    "max": null,
@@ -767,7 +767,7 @@
   },
   {
    "en": "Ya'ahowu! Pak Ndruru, the post. If it has a stamp, I've carried it.",
-   "ref": "site/app.js:3200",
+   "ref": "site/app.js:3223",
    "who": null,
    "mood": null,
    "max": null,
@@ -775,7 +775,7 @@
   },
   {
    "en": "A letter for you? Not today. Tomorrow, maybe. Your grandmother writes a lot.",
-   "ref": "site/app.js:3200",
+   "ref": "site/app.js:3223",
    "who": null,
    "mood": null,
    "max": null,
@@ -783,7 +783,7 @@
   },
   {
    "en": "My friend! I saved you the best gossip. And a stamp.",
-   "ref": "site/app.js:3201",
+   "ref": "site/app.js:3224",
    "who": null,
    "mood": null,
    "max": null,
@@ -791,7 +791,7 @@
   },
   {
    "en": "Thirty-one years on the post bike. She coughs, I cough, we get there.",
-   "ref": "site/app.js:3202",
+   "ref": "site/app.js:3225",
    "who": null,
    "mood": null,
    "max": null,
@@ -799,7 +799,7 @@
   },
   {
    "en": "Your grandmother's handwriting is the neatest on Hulayo. I can read it from the bike.",
-   "ref": "site/app.js:3202",
+   "ref": "site/app.js:3225",
    "who": null,
    "mood": null,
    "max": null,
@@ -807,7 +807,7 @@
   },
   {
    "en": "Never deliver to the Zebuas at milking time. Ita throws things.",
-   "ref": "site/app.js:3203",
+   "ref": "site/app.js:3226",
    "who": null,
    "mood": null,
    "max": null,
@@ -815,7 +815,7 @@
   },
   {
    "en": "I know who writes to whom. I never tell. Well. Rarely.",
-   "ref": "site/app.js:3203",
+   "ref": "site/app.js:3226",
    "who": null,
    "mood": null,
    "max": null,
@@ -823,7 +823,7 @@
   },
   {
    "en": "My sister in Talewu wants {what} by day {day}. She'll pay, and stop phoning me.",
-   "ref": "site/app.js:3204",
+   "ref": "site/app.js:3227",
    "who": null,
    "mood": null,
    "max": null,
@@ -831,7 +831,7 @@
   },
   {
    "en": "You're faster than the post! Don't tell anyone I said that.",
-   "ref": "site/app.js:3204",
+   "ref": "site/app.js:3227",
    "who": null,
    "mood": null,
    "max": null,
@@ -839,7 +839,7 @@
   },
   {
    "en": "Ya'ahowu! Pendeta Lase, from Gereja Molaö. You're the Mendrofa grandchild? Welcome to Molaö.",
-   "ref": "site/app.js:3205",
+   "ref": "site/app.js:3228",
    "who": null,
    "mood": null,
    "max": null,
@@ -847,7 +847,7 @@
   },
   {
    "en": "Good morning! The choir is short of tenors, if you can sing.",
-   "ref": "site/app.js:3205",
+   "ref": "site/app.js:3228",
    "who": null,
    "mood": null,
    "max": null,
@@ -855,7 +855,7 @@
   },
   {
    "en": "My friend! Come and sit in the shade of the church a while.",
-   "ref": "site/app.js:3206",
+   "ref": "site/app.js:3229",
    "who": null,
    "mood": null,
    "max": null,
@@ -863,7 +863,7 @@
   },
   {
    "en": "The parish book goes back to 1912. Half of Molaö is in it, and the other half is in Pak Imam's.",
-   "ref": "site/app.js:3207",
+   "ref": "site/app.js:3230",
    "who": null,
    "mood": null,
    "max": null,
@@ -871,7 +871,7 @@
   },
   {
    "en": "On Sunday the singing carries to the harbour, and the call to prayer carries back.",
-   "ref": "site/app.js:3207",
+   "ref": "site/app.js:3230",
    "who": null,
    "mood": null,
    "max": null,
@@ -879,7 +879,7 @@
   },
   {
    "en": "Your grandfather and I disagreed about God and agreed about pumps. We were good friends.",
-   "ref": "site/app.js:3208",
+   "ref": "site/app.js:3231",
    "who": null,
    "mood": null,
    "max": null,
@@ -887,7 +887,7 @@
   },
   {
    "en": "Rest is part of work. Even your greenhouse rests at night.",
-   "ref": "site/app.js:3208",
+   "ref": "site/app.js:3231",
    "who": null,
    "mood": null,
    "max": null,
@@ -895,7 +895,7 @@
   },
   {
    "en": "The church kitchen needs {what} by day {day} for the Sunday meal. Can you help?",
-   "ref": "site/app.js:3209",
+   "ref": "site/app.js:3232",
    "who": null,
    "mood": null,
    "max": null,
@@ -903,7 +903,7 @@
   },
   {
    "en": "Bless you! The whole congregation will eat well.",
-   "ref": "site/app.js:3209",
+   "ref": "site/app.js:3232",
    "who": null,
    "mood": null,
    "max": null,
@@ -911,7 +911,7 @@
   },
   {
    "en": "Assalamualaikum! Pak Zalukhu, imam at Masjid Talewu. You're welcome here. Sit, rest out of the sun.",
-   "ref": "site/app.js:3210",
+   "ref": "site/app.js:3233",
    "who": null,
    "mood": null,
    "max": null,
@@ -919,7 +919,7 @@
   },
   {
    "en": "Good to see you, farmer. The boats are in early today.",
-   "ref": "site/app.js:3210",
+   "ref": "site/app.js:3233",
    "who": null,
    "mood": null,
    "max": null,
@@ -927,7 +927,7 @@
   },
   {
    "en": "My friend! Come, the tea is still hot.",
-   "ref": "site/app.js:3211",
+   "ref": "site/app.js:3234",
    "who": null,
    "mood": null,
    "max": null,
@@ -935,7 +935,7 @@
   },
   {
    "en": "On Friday the whole harbour comes. The singing from the church in Molaö, the call from here: that's the north coast.",
-   "ref": "site/app.js:3212",
+   "ref": "site/app.js:3235",
    "who": null,
    "mood": null,
    "max": null,
@@ -943,7 +943,7 @@
   },
   {
    "en": "Ama Dodo prays here before he takes the boat out. Then he blames the weather anyway.",
-   "ref": "site/app.js:3212",
+   "ref": "site/app.js:3235",
    "who": null,
    "mood": null,
    "max": null,
@@ -951,7 +951,7 @@
   },
   {
    "en": "Your grandparents' nikah is in my book. Your grandfather was late: he was mending our pump.",
-   "ref": "site/app.js:3213",
+   "ref": "site/app.js:3236",
    "who": null,
    "mood": null,
    "max": null,
@@ -959,7 +959,7 @@
   },
   {
    "en": "Patience is a farmer's prayer. You plant, you wait, you thank.",
-   "ref": "site/app.js:3214",
+   "ref": "site/app.js:3237",
    "who": null,
    "mood": null,
    "max": null,
@@ -967,7 +967,7 @@
   },
   {
    "en": "The harbour has quarrels, like any family. We settle them over food.",
-   "ref": "site/app.js:3214",
+   "ref": "site/app.js:3237",
    "who": null,
    "mood": null,
    "max": null,
@@ -975,7 +975,7 @@
   },
   {
    "en": "The harbour families need {what} by day {day}. Could you share some?",
-   "ref": "site/app.js:3215",
+   "ref": "site/app.js:3238",
    "who": null,
    "mood": null,
    "max": null,
@@ -983,7 +983,7 @@
   },
   {
    "en": "Alhamdulillah. The whole harbour thanks you.",
-   "ref": "site/app.js:3215",
+   "ref": "site/app.js:3238",
    "who": null,
    "mood": null,
    "max": null,
@@ -991,7 +991,7 @@
   },
   {
    "en": "Hello! Bu Ernita, I teach at SD Molaö. The children talk about your greenhouse every day.",
-   "ref": "site/app.js:3216",
+   "ref": "site/app.js:3239",
    "who": null,
    "mood": null,
    "max": null,
@@ -999,7 +999,7 @@
   },
   {
    "en": "Good morning! Rozi asked if your PLC can do his homework.",
-   "ref": "site/app.js:3216",
+   "ref": "site/app.js:3239",
    "who": null,
    "mood": null,
    "max": null,
@@ -1007,7 +1007,7 @@
   },
   {
    "en": "My friend! Come and see the school garden, it's growing.",
-   "ref": "site/app.js:3217",
+   "ref": "site/app.js:3240",
    "who": null,
    "mood": null,
    "max": null,
@@ -1015,7 +1015,7 @@
   },
   {
    "en": "Plants need water, light and food. So do children, and teachers.",
-   "ref": "site/app.js:3218",
+   "ref": "site/app.js:3241",
    "who": null,
    "mood": null,
    "max": null,
@@ -1023,7 +1023,7 @@
   },
   {
    "en": "I grew up in Tanjung Faya, in the south. We leap, we don't carry. I came here for one year, eleven years ago.",
-   "ref": "site/app.js:3218",
+   "ref": "site/app.js:3241",
    "who": null,
    "mood": null,
    "max": null,
@@ -1031,7 +1031,7 @@
   },
   {
    "en": "Lina wants to be a pilot, Rozi a tractor. We're working on Rozi.",
-   "ref": "site/app.js:3219",
+   "ref": "site/app.js:3242",
    "who": null,
    "mood": null,
    "max": null,
@@ -1039,7 +1039,7 @@
   },
   {
    "en": "A school garden teaches patience. Mostly to me.",
-   "ref": "site/app.js:3219",
+   "ref": "site/app.js:3242",
    "who": null,
    "mood": null,
    "max": null,
@@ -1047,7 +1047,7 @@
   },
   {
    "en": "The school lunch needs {what} by day {day}. Could the farm help?",
-   "ref": "site/app.js:3220",
+   "ref": "site/app.js:3243",
    "who": null,
    "mood": null,
    "max": null,
@@ -1055,7 +1055,7 @@
   },
   {
    "en": "Thank you! Twenty children say thank you. Loudly.",
-   "ref": "site/app.js:3220",
+   "ref": "site/app.js:3243",
    "who": null,
    "mood": null,
    "max": null,
@@ -1063,7 +1063,7 @@
   },
   {
    "en": "Hello! I'm dr. Rina, at the Puskesmas. Wear a hat in this sun, please.",
-   "ref": "site/app.js:3221",
+   "ref": "site/app.js:3244",
    "who": null,
    "mood": null,
    "max": null,
@@ -1071,7 +1071,7 @@
   },
   {
    "en": "Good morning! Drinking water? Good. Drink more.",
-   "ref": "site/app.js:3221",
+   "ref": "site/app.js:3244",
    "who": null,
    "mood": null,
    "max": null,
@@ -1079,7 +1079,7 @@
   },
   {
    "en": "My friend! Sit, I'll take your blood pressure. It's a hobby.",
-   "ref": "site/app.js:3222",
+   "ref": "site/app.js:3245",
    "who": null,
    "mood": null,
    "max": null,
@@ -1087,7 +1087,7 @@
   },
   {
    "en": "Sunburn, a cut from a sickle, a cough: that's a normal Tuesday.",
-   "ref": "site/app.js:3223",
+   "ref": "site/app.js:3246",
    "who": null,
    "mood": null,
    "max": null,
@@ -1095,7 +1095,7 @@
   },
   {
    "en": "Drink water out there. Your PLC can't do that for you.",
-   "ref": "site/app.js:3223",
+   "ref": "site/app.js:3246",
    "who": null,
    "mood": null,
    "max": null,
@@ -1103,7 +1103,7 @@
   },
   {
    "en": "In Medan I saw a hundred patients a day. Here I see thirty and know all their grandmothers.",
-   "ref": "site/app.js:3224",
+   "ref": "site/app.js:3247",
    "who": null,
    "mood": null,
    "max": null,
@@ -1111,7 +1111,7 @@
   },
   {
    "en": "Pak Jeremi came in with a tractor bruise. Again.",
-   "ref": "site/app.js:3224",
+   "ref": "site/app.js:3247",
    "who": null,
    "mood": null,
    "max": null,
@@ -1119,7 +1119,7 @@
   },
   {
    "en": "The clinic needs {what} by day {day} for the patients. Can you spare it?",
-   "ref": "site/app.js:3225",
+   "ref": "site/app.js:3248",
    "who": null,
    "mood": null,
    "max": null,
@@ -1127,7 +1127,7 @@
   },
   {
    "en": "Thank you! Doctor's orders: take the afternoon off.",
-   "ref": "site/app.js:3225",
+   "ref": "site/app.js:3248",
    "who": null,
    "mood": null,
    "max": null,
@@ -1135,7 +1135,7 @@
   },
   {
    "en": "Budi Santoso, Santoso Coastal Resorts. Lovely land you have. Very lovely.",
-   "ref": "site/app.js:3226",
+   "ref": "site/app.js:3249",
    "who": null,
    "mood": null,
    "max": null,
@@ -1143,7 +1143,7 @@
   },
   {
    "en": "Ah, the farmer. Still not selling? Kopi?",
-   "ref": "site/app.js:3226",
+   "ref": "site/app.js:3249",
    "who": null,
    "mood": null,
    "max": null,
@@ -1151,7 +1151,7 @@
   },
   {
    "en": "My friend! Sit, sit. The kopi here is better than Jakarta's, don't tell Jakarta.",
-   "ref": "site/app.js:3227",
+   "ref": "site/app.js:3250",
    "who": null,
    "mood": null,
    "max": null,
@@ -1159,7 +1159,7 @@
   },
   {
    "en": "Sea view, flat land, a road. In Jakarta that's a fortune.",
-   "ref": "site/app.js:3228",
+   "ref": "site/app.js:3251",
    "who": null,
    "mood": null,
    "max": null,
@@ -1167,7 +1167,7 @@
   },
   {
    "en": "My company builds resorts. Pools, villas, a golf course. You'd hardly see the farm.",
-   "ref": "site/app.js:3228",
+   "ref": "site/app.js:3251",
    "who": null,
    "mood": null,
    "max": null,
@@ -1175,7 +1175,7 @@
   },
   {
    "en": "My father farmed in Java. I swore I'd never get mud on my shoes. Look at my shoes now.",
-   "ref": "site/app.js:3229",
+   "ref": "site/app.js:3252",
    "who": null,
    "mood": null,
    "max": null,
@@ -1183,7 +1183,7 @@
   },
   {
    "en": "Everyone has a price. I'm still finding yours.",
-   "ref": "site/app.js:3229",
+   "ref": "site/app.js:3252",
    "who": null,
    "mood": null,
    "max": null,
@@ -1191,7 +1191,7 @@
   },
   {
    "en": "My office wants {what} by day {day}, for a meeting. Local is fashionable. Help?",
-   "ref": "site/app.js:3230",
+   "ref": "site/app.js:3253",
    "who": null,
    "mood": null,
    "max": null,
@@ -1199,7 +1199,7 @@
   },
   {
    "en": "Excellent. You'd make a fine businessman. Think about it.",
-   "ref": "site/app.js:3230",
+   "ref": "site/app.js:3253",
    "who": null,
    "mood": null,
    "max": null,
@@ -1207,7 +1207,7 @@
   },
   {
    "en": "Ya'ahowu! Pak Halawa, bus driver. Molaö, Talewu, Fanuwö and your farm road. Hop on!",
-   "ref": "site/app.js:3231",
+   "ref": "site/app.js:3254",
    "who": null,
    "mood": null,
    "max": null,
@@ -1215,7 +1215,7 @@
   },
   {
    "en": "Morning! Bus is on time today. Don't get used to it.",
-   "ref": "site/app.js:3231",
+   "ref": "site/app.js:3254",
    "who": null,
    "mood": null,
    "max": null,
@@ -1223,7 +1223,7 @@
   },
   {
    "en": "My friend! Front seat's yours. Best view on the island.",
-   "ref": "site/app.js:3232",
+   "ref": "site/app.js:3255",
    "who": null,
    "mood": null,
    "max": null,
@@ -1231,7 +1231,7 @@
   },
   {
    "en": "Thirty years on this road. I know every pothole by name.",
-   "ref": "site/app.js:3233",
+   "ref": "site/app.js:3256",
    "who": null,
    "mood": null,
    "max": null,
@@ -1239,7 +1239,7 @@
   },
   {
    "en": "The bus waits for no one. Except Ina Yasokhi. Everyone waits for Ina Yasokhi.",
-   "ref": "site/app.js:3233",
+   "ref": "site/app.js:3256",
    "who": null,
    "mood": null,
    "max": null,
@@ -1247,7 +1247,7 @@
   },
   {
    "en": "Best stretch? Talewu harbour at sunset. Worst? Behind Pak Jeremi's tractor.",
-   "ref": "site/app.js:3234",
+   "ref": "site/app.js:3257",
    "who": null,
    "mood": null,
    "max": null,
@@ -1255,7 +1255,7 @@
   },
   {
    "en": "If you hear a horn three times, it's me saying hello.",
-   "ref": "site/app.js:3234",
+   "ref": "site/app.js:3257",
    "who": null,
    "mood": null,
    "max": null,
@@ -1263,7 +1263,7 @@
   },
   {
    "en": "My wife wants {what} by day {day}. Could you help me keep the peace?",
-   "ref": "site/app.js:3235",
+   "ref": "site/app.js:3258",
    "who": null,
    "mood": null,
    "max": null,
@@ -1271,7 +1271,7 @@
   },
   {
    "en": "You've saved my marriage. Ride free any time. Well, almost.",
-   "ref": "site/app.js:3235",
+   "ref": "site/app.js:3258",
    "who": null,
    "mood": null,
    "max": null,
@@ -1279,7 +1279,7 @@
   },
   {
    "en": "You sort the new stock with Koh Hendra: city crates to the left, local to the right. He counts the till twice and pays you anyway.",
-   "ref": "site/app.js:3237",
+   "ref": "site/app.js:3260",
    "who": null,
    "mood": null,
    "max": null,
@@ -1287,7 +1287,7 @@
   },
   {
    "en": "You serve the lunchtime rush at Ina Mawar's stall. \"Not bad! Come back tomorrow, I'll teach you to haggle.\"",
-   "ref": "site/app.js:3238",
+   "ref": "site/app.js:3261",
    "who": null,
    "mood": null,
    "max": null,
@@ -1295,7 +1295,7 @@
   },
   {
    "en": "You ride up front and call every stop. Pak Halawa honks twice at the bridge, for luck.",
-   "ref": "site/app.js:3239",
+   "ref": "site/app.js:3262",
    "who": null,
    "mood": null,
    "max": null,
@@ -1303,7 +1303,7 @@
   },
   {
    "en": "You wade into the paddy behind Bu Sari, pushing seedlings into the mud in neat rows. Your back aches. Your rows are crooked. She says they're perfect.",
-   "ref": "site/app.js:3240",
+   "ref": "site/app.js:3263",
    "who": null,
    "mood": null,
    "max": null,
@@ -1311,7 +1311,7 @@
   },
   {
    "en": "Pak Darto lifts a frame of honeycomb in the sun. You taste it straight from the comb. He sends you home with a jar for your tea.",
-   "ref": "site/app.js:3241",
+   "ref": "site/app.js:3264",
    "who": null,
    "mood": null,
    "max": null,
@@ -1319,7 +1319,7 @@
   },
   {
    "en": "You hold the choke while Pak Jeremi turns the key. Si Gajah coughs, roars, and drives straight through his own hedge. He calls it a triumph.",
-   "ref": "site/app.js:3242",
+   "ref": "site/app.js:3265",
    "who": null,
    "mood": null,
    "max": null,
@@ -1327,7 +1327,7 @@
   },
   {
    "en": "You sort the post with Pak Ndruru: Molaö, Talewu, Fanuwö, and a parcel for the Mendrofa farm. He winks.",
-   "ref": "site/app.js:3243",
+   "ref": "site/app.js:3266",
    "who": null,
    "mood": null,
    "max": null,
@@ -1335,7 +1335,7 @@
   },
   {
    "en": "You sing with the choir. Badly, but loudly. Pendeta Lase says that's the right way round.",
-   "ref": "site/app.js:3244",
+   "ref": "site/app.js:3267",
    "who": null,
    "mood": null,
    "max": null,
@@ -1343,7 +1343,7 @@
   },
   {
    "en": "You mend nets on the harbour wall with Pak Zalukhu. He sends you home with a fish the fishermen didn't want.",
-   "ref": "site/app.js:3245",
+   "ref": "site/app.js:3268",
    "who": null,
    "mood": null,
    "max": null,
@@ -1351,7 +1351,7 @@
   },
   {
    "en": "You help Bu Ernita with the class: twenty children, one watering can, and a lot of opinions.",
-   "ref": "site/app.js:3246",
+   "ref": "site/app.js:3269",
    "who": null,
    "mood": null,
    "max": null,
@@ -1359,7 +1359,7 @@
   },
   {
    "en": "You hand dr. Rina bandages and keep the queue moving. Nobody faints. A good day.",
-   "ref": "site/app.js:3247",
+   "ref": "site/app.js:3270",
    "who": null,
    "mood": null,
    "max": null,
@@ -1367,7 +1367,7 @@
   },
   {
    "en": "You drink a kopi with Pak Budi. He talks about golf courses. You talk about tomatoes. He pays.",
-   "ref": "site/app.js:3248",
+   "ref": "site/app.js:3271",
    "who": null,
    "mood": null,
    "max": null,
@@ -1375,7 +1375,7 @@
   },
   {
    "en": "THE NORTH COAST",
-   "ref": "site/app.js:3326",
+   "ref": "site/app.js:3349",
    "who": null,
    "mood": null,
    "max": null,
@@ -1383,7 +1383,7 @@
   },
   {
    "en": "Your farm sits east of Molaö: the main road runs out of the village, past your front path, and on east to Gawalo. The bus runs between Molaö, Talewu harbour, Fanuwö and the farm road.",
-   "ref": "site/app.js:3327",
+   "ref": "site/app.js:3350",
    "who": null,
    "mood": null,
    "max": null,
@@ -1391,7 +1391,7 @@
   },
   {
    "en": "Map of the north coast: the village, and your farm to the east",
-   "ref": "site/app.js:3328",
+   "ref": "site/app.js:3351",
    "who": null,
    "mood": null,
    "max": null,
@@ -1399,7 +1399,7 @@
   },
   {
    "en": "Your farm",
-   "ref": "site/app.js:3332",
+   "ref": "site/app.js:3355",
    "who": null,
    "mood": null,
    "max": null,
@@ -1407,7 +1407,7 @@
   },
   {
    "en": "Walk home to the farm",
-   "ref": "site/app.js:3335",
+   "ref": "site/app.js:3358",
    "who": null,
    "mood": null,
    "max": null,
@@ -1418,18 +1418,18 @@
   },
   {
    "en": "Walk to the village",
-   "ref": "site/app.js:3336",
+   "ref": "site/app.js:3359",
    "who": null,
    "mood": null,
    "max": null,
    "tr": "Maglakad sa baryo",
    "also": [
-    "site/player.js:550"
+    "site/player.js:561"
    ]
   },
   {
    "en": "seedling",
-   "ref": "site/app.js:3338",
+   "ref": "site/app.js:3361",
    "who": null,
    "mood": null,
    "max": null,
@@ -1437,7 +1437,7 @@
   },
   {
    "en": "growing",
-   "ref": "site/app.js:3338",
+   "ref": "site/app.js:3361",
    "who": null,
    "mood": null,
    "max": null,
@@ -1445,7 +1445,7 @@
   },
   {
    "en": "flowering",
-   "ref": "site/app.js:3338",
+   "ref": "site/app.js:3361",
    "who": null,
    "mood": null,
    "max": null,
@@ -1453,7 +1453,7 @@
   },
   {
    "en": "ripe",
-   "ref": "site/app.js:3338",
+   "ref": "site/app.js:3361",
    "who": null,
    "mood": null,
    "max": null,
@@ -1461,7 +1461,7 @@
   },
   {
    "en": "heat",
-   "ref": "site/app.js:3339",
+   "ref": "site/app.js:3362",
    "who": null,
    "mood": null,
    "max": null,
@@ -1469,7 +1469,7 @@
   },
   {
    "en": "cold",
-   "ref": "site/app.js:3339",
+   "ref": "site/app.js:3362",
    "who": null,
    "mood": null,
    "max": null,
@@ -1477,7 +1477,7 @@
   },
   {
    "en": "water",
-   "ref": "site/app.js:3339",
+   "ref": "site/app.js:3362",
    "who": null,
    "mood": null,
    "max": null,
@@ -1485,7 +1485,7 @@
   },
   {
    "en": "{house} · BED {n}",
-   "ref": "site/app.js:3343",
+   "ref": "site/app.js:3366",
    "who": null,
    "mood": null,
    "max": null,
@@ -1493,7 +1493,7 @@
   },
   {
    "en": "Build bed {n} first.",
-   "ref": "site/app.js:3348",
+   "ref": "site/app.js:3371",
    "who": null,
    "mood": null,
    "max": null,
@@ -1501,7 +1501,7 @@
   },
   {
    "en": "sells for {n} coins/kg",
-   "ref": "site/app.js:3353",
+   "ref": "site/app.js:3376",
    "who": null,
    "mood": null,
    "max": null,
@@ -1509,7 +1509,7 @@
   },
   {
    "en": "Growth",
-   "ref": "site/app.js:3354",
+   "ref": "site/app.js:3377",
    "who": null,
    "mood": null,
    "max": null,
@@ -1517,18 +1517,18 @@
   },
   {
    "en": "Health",
-   "ref": "site/app.js:3355",
+   "ref": "site/app.js:3378",
    "who": null,
    "mood": null,
    "max": null,
    "tr": "Kalusugan",
    "also": [
-    "site/app.js:3542"
+    "site/app.js:3565"
    ]
   },
   {
    "en": "Likes {tlo}–{thi} °C and EC {eclo}–{echi}. Last water: {last}.",
-   "ref": "site/app.js:3357",
+   "ref": "site/app.js:3380",
    "who": null,
    "mood": null,
    "max": null,
@@ -1536,18 +1536,18 @@
   },
   {
    "en": "Harvest",
-   "ref": "site/app.js:3358",
+   "ref": "site/app.js:3381",
    "who": null,
    "mood": null,
    "max": null,
    "tr": "Ani",
    "also": [
-    "site/player.js:456"
+    "site/player.js:467"
    ]
   },
   {
    "en": "Replant {crop}",
-   "ref": "site/app.js:3360",
+   "ref": "site/app.js:3383",
    "who": null,
    "mood": null,
    "max": null,
@@ -1555,7 +1555,7 @@
   },
   {
    "en": "Stress: {list}",
-   "ref": "site/app.js:3363",
+   "ref": "site/app.js:3386",
    "who": null,
    "mood": null,
    "max": null,
@@ -1563,7 +1563,7 @@
   },
   {
    "en": "Happy",
-   "ref": "site/app.js:3363",
+   "ref": "site/app.js:3386",
    "who": null,
    "mood": null,
    "max": null,
@@ -1571,7 +1571,7 @@
   },
   {
    "en": "none yet",
-   "ref": "site/app.js:3364",
+   "ref": "site/app.js:3387",
    "who": null,
    "mood": null,
    "max": null,
@@ -1579,7 +1579,7 @@
   },
   {
    "en": "Empty bed. Pick a seed below, then click this bed.",
-   "ref": "site/app.js:3366",
+   "ref": "site/app.js:3389",
    "who": null,
    "mood": null,
    "max": null,
@@ -1587,7 +1587,7 @@
   },
   {
    "en": "Plant {crop} here",
-   "ref": "site/app.js:3367",
+   "ref": "site/app.js:3390",
    "who": null,
    "mood": null,
    "max": null,
@@ -1595,7 +1595,7 @@
   },
   {
    "en": "PESTS!",
-   "ref": "site/app.js:3369",
+   "ref": "site/app.js:3392",
    "who": null,
    "mood": null,
    "max": null,
@@ -1603,7 +1603,7 @@
   },
   {
    "en": "Bugs are eating this bed. Neem oil in stock: {n}.",
-   "ref": "site/app.js:3369",
+   "ref": "site/app.js:3392",
    "who": null,
    "mood": null,
    "max": null,
@@ -1611,18 +1611,18 @@
   },
   {
    "en": "Spray neem oil",
-   "ref": "site/app.js:3370",
+   "ref": "site/app.js:3393",
    "who": null,
    "mood": null,
    "max": null,
    "tr": "Mag-spray ng neem oil",
    "also": [
-    "site/player.js:457"
+    "site/player.js:468"
    ]
   },
   {
    "en": "WATERING",
-   "ref": "site/app.js:3372",
+   "ref": "site/app.js:3395",
    "who": null,
    "mood": null,
    "max": null,
@@ -1630,7 +1630,7 @@
   },
   {
    "en": "Shot size for this bed (L)",
-   "ref": "site/app.js:3372",
+   "ref": "site/app.js:3395",
    "who": null,
    "mood": null,
    "max": null,
@@ -1638,7 +1638,7 @@
   },
   {
    "en": "EC now",
-   "ref": "site/app.js:3378",
+   "ref": "site/app.js:3401",
    "who": null,
    "mood": null,
    "max": null,
@@ -1646,7 +1646,7 @@
   },
   {
    "en": "EC set",
-   "ref": "site/app.js:3378",
+   "ref": "site/app.js:3401",
    "who": null,
    "mood": null,
    "max": null,
@@ -1654,7 +1654,7 @@
   },
   {
    "en": "pH now",
-   "ref": "site/app.js:3378",
+   "ref": "site/app.js:3401",
    "who": null,
    "mood": null,
    "max": null,
@@ -1662,7 +1662,7 @@
   },
   {
    "en": "pH set",
-   "ref": "site/app.js:3378",
+   "ref": "site/app.js:3401",
    "who": null,
    "mood": null,
    "max": null,
@@ -1670,7 +1670,7 @@
   },
   {
    "en": "Tank T-201",
-   "ref": "site/app.js:3378",
+   "ref": "site/app.js:3401",
    "who": null,
    "mood": null,
    "max": null,
@@ -1678,7 +1678,7 @@
   },
   {
    "en": "Dosing A · B · acid",
-   "ref": "site/app.js:3378",
+   "ref": "site/app.js:3401",
    "who": null,
    "mood": null,
    "max": null,
@@ -1686,7 +1686,7 @@
   },
   {
    "en": "FEED SET POINTS",
-   "ref": "site/app.js:3379",
+   "ref": "site/app.js:3402",
    "who": null,
    "mood": null,
    "max": null,
@@ -1694,7 +1694,7 @@
   },
   {
    "en": "Crop recipe",
-   "ref": "site/app.js:3379",
+   "ref": "site/app.js:3402",
    "who": null,
    "mood": null,
    "max": null,
@@ -1702,7 +1702,7 @@
   },
   {
    "en": "One dosing line feeds all four beds, so planting sets the mean of the crops' needs.",
-   "ref": "site/app.js:3381",
+   "ref": "site/app.js:3404",
    "who": null,
    "mood": null,
    "max": null,
@@ -1710,7 +1710,7 @@
   },
   {
    "en": "{house} · FEED TANK",
-   "ref": "site/app.js:3384",
+   "ref": "site/app.js:3407",
    "who": null,
    "mood": null,
    "max": null,
@@ -1718,51 +1718,51 @@
   },
   {
    "en": "Irrigation",
-   "ref": "site/app.js:3390",
+   "ref": "site/app.js:3413",
    "who": null,
    "mood": null,
    "max": null,
    "tr": "Irigasyon",
    "also": [
-    "site/player.js:948"
+    "site/player.js:973"
    ]
   },
   {
    "en": "Bed",
-   "ref": "site/app.js:3390",
+   "ref": "site/app.js:3413",
    "who": null,
    "mood": null,
    "max": null,
    "tr": "Taniman",
    "also": [
-    "site/player.js:948"
+    "site/player.js:973"
    ]
   },
   {
    "en": "Flow",
-   "ref": "site/app.js:3390",
+   "ref": "site/app.js:3413",
    "who": null,
    "mood": null,
    "max": null,
    "tr": "Daloy",
    "also": [
-    "site/player.js:406"
+    "site/player.js:417"
    ]
   },
   {
    "en": "Pressure",
-   "ref": "site/app.js:3390",
+   "ref": "site/app.js:3413",
    "who": null,
    "mood": null,
    "max": null,
    "tr": "Presyon",
    "also": [
-    "site/player.js:406"
+    "site/player.js:417"
    ]
   },
   {
    "en": "Light since watering",
-   "ref": "site/app.js:3391",
+   "ref": "site/app.js:3414",
    "who": null,
    "mood": null,
    "max": null,
@@ -1770,7 +1770,7 @@
   },
   {
    "en": "Minutes since",
-   "ref": "site/app.js:3391",
+   "ref": "site/app.js:3414",
    "who": null,
    "mood": null,
    "max": null,
@@ -1778,7 +1778,7 @@
   },
   {
    "en": "Cycles today",
-   "ref": "site/app.js:3391",
+   "ref": "site/app.js:3414",
    "who": null,
    "mood": null,
    "max": null,
@@ -1786,7 +1786,7 @@
   },
   {
    "en": "Water today",
-   "ref": "site/app.js:3391",
+   "ref": "site/app.js:3414",
    "who": null,
    "mood": null,
    "max": null,
@@ -1794,18 +1794,18 @@
   },
   {
    "en": "Irrigate now",
-   "ref": "site/app.js:3392",
+   "ref": "site/app.js:3415",
    "who": null,
    "mood": null,
    "max": null,
    "tr": "Magdilig na",
    "also": [
-    "site/player.js:953"
+    "site/player.js:978"
    ]
   },
   {
    "en": "Stop",
-   "ref": "site/app.js:3393",
+   "ref": "site/app.js:3416",
    "who": null,
    "mood": null,
    "max": null,
@@ -1813,18 +1813,18 @@
   },
   {
    "en": "Start",
-   "ref": "site/app.js:3393",
+   "ref": "site/app.js:3416",
    "who": null,
    "mood": null,
    "max": null,
    "tr": "Simulan",
    "also": [
-    "site/games.js:308"
+    "site/games.js:323"
    ]
   },
   {
    "en": "WHEN TO WATER",
-   "ref": "site/app.js:3394",
+   "ref": "site/app.js:3417",
    "who": null,
    "mood": null,
    "max": null,
@@ -1832,7 +1832,7 @@
   },
   {
    "en": "Sunlight before watering (J/cm²)",
-   "ref": "site/app.js:3395",
+   "ref": "site/app.js:3418",
    "who": null,
    "mood": null,
    "max": null,
@@ -1840,7 +1840,7 @@
   },
   {
    "en": "Water at least every (min)",
-   "ref": "site/app.js:3395",
+   "ref": "site/app.js:3418",
    "who": null,
    "mood": null,
    "max": null,
@@ -1848,7 +1848,7 @@
   },
   {
    "en": "{house} · PUMP P-201",
-   "ref": "site/app.js:3398",
+   "ref": "site/app.js:3421",
    "who": null,
    "mood": null,
    "max": null,
@@ -1856,18 +1856,18 @@
   },
   {
    "en": "{step} (off)",
-   "ref": "site/app.js:3399",
+   "ref": "site/app.js:3422",
    "who": null,
    "mood": null,
    "max": null,
    "tr": "{step} (off)",
    "also": [
-    "site/player.js:970"
+    "site/player.js:995"
    ]
   },
   {
    "en": "Air inside",
-   "ref": "site/app.js:3404",
+   "ref": "site/app.js:3427",
    "who": null,
    "mood": null,
    "max": null,
@@ -1875,7 +1875,7 @@
   },
   {
    "en": "Outside",
-   "ref": "site/app.js:3404",
+   "ref": "site/app.js:3427",
    "who": null,
    "mood": null,
    "max": null,
@@ -1883,7 +1883,7 @@
   },
   {
    "en": "Roof vent",
-   "ref": "site/app.js:3404",
+   "ref": "site/app.js:3427",
    "who": null,
    "mood": null,
    "max": null,
@@ -1891,7 +1891,7 @@
   },
   {
    "en": "Fans",
-   "ref": "site/app.js:3404",
+   "ref": "site/app.js:3427",
    "who": null,
    "mood": null,
    "max": null,
@@ -1902,20 +1902,20 @@
   },
   {
    "en": "Shade net",
-   "ref": "site/app.js:3404",
+   "ref": "site/app.js:3427",
    "who": null,
    "mood": null,
    "max": 20,
    "soft": true,
    "tr": "Shade net",
    "also": [
-    "site/app.js:4004",
-    "site/diagnose.js:57"
+    "site/app.js:4028",
+    "site/diagnose.js:69"
    ]
   },
   {
    "en": "Climate mode",
-   "ref": "site/app.js:3404",
+   "ref": "site/app.js:3427",
    "who": null,
    "mood": null,
    "max": null,
@@ -1923,7 +1923,7 @@
   },
   {
    "en": "CLIMATE SET POINTS",
-   "ref": "site/app.js:3405",
+   "ref": "site/app.js:3428",
    "who": null,
    "mood": null,
    "max": null,
@@ -1931,7 +1931,7 @@
   },
   {
    "en": "Vent opens above (°C)",
-   "ref": "site/app.js:3406",
+   "ref": "site/app.js:3429",
    "who": null,
    "mood": null,
    "max": null,
@@ -1939,7 +1939,7 @@
   },
   {
    "en": "Pad-and-fan above (°C)",
-   "ref": "site/app.js:3406",
+   "ref": "site/app.js:3429",
    "who": null,
    "mood": null,
    "max": null,
@@ -1947,7 +1947,7 @@
   },
   {
    "en": "Humidity limit (%)",
-   "ref": "site/app.js:3407",
+   "ref": "site/app.js:3430",
    "who": null,
    "mood": null,
    "max": null,
@@ -1955,7 +1955,7 @@
   },
   {
    "en": "Shade net above (W/m²)",
-   "ref": "site/app.js:3407",
+   "ref": "site/app.js:3430",
    "who": null,
    "mood": null,
    "max": null,
@@ -1963,7 +1963,7 @@
   },
   {
    "en": "Fog when the air is drier than (kPa)",
-   "ref": "site/app.js:3407",
+   "ref": "site/app.js:3430",
    "who": null,
    "mood": null,
    "max": null,
@@ -1971,7 +1971,7 @@
   },
   {
    "en": "{house} · CLIMATE",
-   "ref": "site/app.js:3410",
+   "ref": "site/app.js:3433",
    "who": null,
    "mood": null,
    "max": null,
@@ -1979,29 +1979,29 @@
   },
   {
    "en": "stage {n}",
-   "ref": "site/app.js:3412",
+   "ref": "site/app.js:3435",
    "who": null,
    "mood": null,
    "max": null,
    "tr": "yugto {n}",
    "also": [
-    "site/diagnose.js:409"
+    "site/diagnose.js:447"
    ]
   },
   {
    "en": "none",
-   "ref": "site/app.js:3412",
+   "ref": "site/app.js:3435",
    "who": null,
    "mood": null,
    "max": null,
    "tr": "wala",
    "also": [
-    "site/app.js:3485"
+    "site/app.js:3508"
    ]
   },
   {
    "en": "(cleared)",
-   "ref": "site/app.js:3417",
+   "ref": "site/app.js:3440",
    "who": null,
    "mood": null,
    "max": null,
@@ -2009,7 +2009,7 @@
   },
   {
    "en": "No alarms. All quiet.",
-   "ref": "site/app.js:3418",
+   "ref": "site/app.js:3441",
    "who": null,
    "mood": null,
    "max": null,
@@ -2017,7 +2017,7 @@
   },
   {
    "en": "Reset alarms",
-   "ref": "site/app.js:3419",
+   "ref": "site/app.js:3442",
    "who": null,
    "mood": null,
    "max": null,
@@ -2025,7 +2025,7 @@
   },
   {
    "en": "Last diagnosis: {mark} {fault}",
-   "ref": "site/app.js:3420",
+   "ref": "site/app.js:3443",
    "who": null,
    "mood": null,
    "max": null,
@@ -2033,7 +2033,7 @@
   },
   {
    "en": "Symptoms",
-   "ref": "site/app.js:3421",
+   "ref": "site/app.js:3444",
    "who": null,
    "mood": null,
    "max": null,
@@ -2041,7 +2041,7 @@
   },
   {
    "en": "Confirm",
-   "ref": "site/app.js:3421",
+   "ref": "site/app.js:3444",
    "who": null,
    "mood": null,
    "max": null,
@@ -2049,18 +2049,18 @@
   },
   {
    "en": "Cause",
-   "ref": "site/app.js:3421",
+   "ref": "site/app.js:3444",
    "who": null,
    "mood": null,
    "max": null,
    "tr": "Sanhi",
    "also": [
-    "site/diagnose.js:459"
+    "site/diagnose.js:497"
    ]
   },
   {
    "en": "Fix",
-   "ref": "site/app.js:3421",
+   "ref": "site/app.js:3444",
    "who": null,
    "mood": null,
    "max": null,
@@ -2068,18 +2068,18 @@
   },
   {
    "en": "PRACTICE",
-   "ref": "site/app.js:3424",
+   "ref": "site/app.js:3447",
    "who": null,
    "mood": null,
    "max": null,
    "tr": "PRAKTIS",
    "also": [
-    "site/diagnose.js:371"
+    "site/diagnose.js:409"
    ]
   },
   {
    "en": "Hide a random fault here",
-   "ref": "site/app.js:3424",
+   "ref": "site/app.js:3447",
    "who": null,
    "mood": null,
    "max": null,
@@ -2087,7 +2087,7 @@
   },
   {
    "en": "Random problems: on",
-   "ref": "site/app.js:3425",
+   "ref": "site/app.js:3448",
    "who": null,
    "mood": null,
    "max": null,
@@ -2095,7 +2095,7 @@
   },
   {
    "en": "Random problems: off",
-   "ref": "site/app.js:3425",
+   "ref": "site/app.js:3448",
    "who": null,
    "mood": null,
    "max": null,
@@ -2103,7 +2103,7 @@
   },
   {
    "en": "REPAIR JOBS",
-   "ref": "site/app.js:3426",
+   "ref": "site/app.js:3449",
    "who": null,
    "mood": null,
    "max": null,
@@ -2111,7 +2111,7 @@
   },
   {
    "en": "Practise the jobs a found fault is fixed with. Nothing is used up.",
-   "ref": "site/app.js:3427",
+   "ref": "site/app.js:3450",
    "who": null,
    "mood": null,
    "max": null,
@@ -2119,7 +2119,7 @@
   },
   {
    "en": "BREAK SOMETHING",
-   "ref": "site/app.js:3428",
+   "ref": "site/app.js:3451",
    "who": null,
    "mood": null,
    "max": null,
@@ -2127,7 +2127,7 @@
   },
   {
    "en": "Fix all",
-   "ref": "site/app.js:3428",
+   "ref": "site/app.js:3451",
    "who": null,
    "mood": null,
    "max": null,
@@ -2135,7 +2135,7 @@
   },
   {
    "en": "· = raises no alarm: find it from the numbers.",
-   "ref": "site/app.js:3430",
+   "ref": "site/app.js:3453",
    "who": null,
    "mood": null,
    "max": null,
@@ -2143,18 +2143,18 @@
   },
   {
    "en": "{house} · PLC CABINET",
-   "ref": "site/app.js:3431",
+   "ref": "site/app.js:3454",
    "who": null,
    "mood": null,
    "max": null,
    "tr": "{house} · PLC CABINET",
    "also": [
-    "site/player.js:968"
+    "site/player.js:993"
    ]
   },
   {
    "en": "Next at level {n}",
-   "ref": "site/app.js:3443",
+   "ref": "site/app.js:3466",
    "who": null,
    "mood": null,
    "max": null,
@@ -2162,7 +2162,7 @@
   },
   {
    "en": "The farm is fully grown.",
-   "ref": "site/app.js:3443",
+   "ref": "site/app.js:3466",
    "who": null,
    "mood": null,
    "max": null,
@@ -2170,7 +2170,7 @@
   },
   {
    "en": "THE FARMHOUSE ROAD",
-   "ref": "site/app.js:3445",
+   "ref": "site/app.js:3468",
    "who": null,
    "mood": null,
    "max": null,
@@ -2178,7 +2178,7 @@
   },
   {
    "en": "start",
-   "ref": "site/app.js:3448",
+   "ref": "site/app.js:3471",
    "who": null,
    "mood": null,
    "max": null,
@@ -2186,7 +2186,7 @@
   },
   {
    "en": "gift",
-   "ref": "site/app.js:3448",
+   "ref": "site/app.js:3471",
    "who": null,
    "mood": null,
    "max": null,
@@ -2194,18 +2194,18 @@
   },
   {
    "en": "UPGRADES",
-   "ref": "site/app.js:3449",
+   "ref": "site/app.js:3472",
    "who": null,
    "mood": null,
    "max": null,
    "tr": "UPGRADES",
    "also": [
-    "site/app.js:3762"
+    "site/app.js:3785"
    ]
   },
   {
    "en": "✔ Installed",
-   "ref": "site/app.js:3451",
+   "ref": "site/app.js:3474",
    "who": null,
    "mood": null,
    "max": null,
@@ -2213,7 +2213,7 @@
   },
   {
    "en": "EXPAND",
-   "ref": "site/app.js:3456",
+   "ref": "site/app.js:3479",
    "who": null,
    "mood": null,
    "max": null,
@@ -2221,7 +2221,7 @@
   },
   {
    "en": "Every bed and greenhouse is built.",
-   "ref": "site/app.js:3457",
+   "ref": "site/app.js:3480",
    "who": null,
    "mood": null,
    "max": null,
@@ -2229,7 +2229,7 @@
   },
   {
    "en": "ACHIEVEMENTS",
-   "ref": "site/app.js:3458",
+   "ref": "site/app.js:3481",
    "who": null,
    "mood": null,
    "max": null,
@@ -2237,7 +2237,7 @@
   },
   {
    "en": "Saved in this browser.",
-   "ref": "site/app.js:3460",
+   "ref": "site/app.js:3483",
    "who": null,
    "mood": null,
    "max": null,
@@ -2245,18 +2245,18 @@
   },
   {
    "en": "New farm",
-   "ref": "site/app.js:3460",
+   "ref": "site/app.js:3483",
    "who": null,
    "mood": null,
    "max": null,
    "tr": "Bagong bukid",
    "also": [
-    "site/app.js:3885"
+    "site/app.js:3908"
    ]
   },
   {
    "en": "FARM BOOK",
-   "ref": "site/app.js:3461",
+   "ref": "site/app.js:3484",
    "who": null,
    "mood": null,
    "max": 18,
@@ -2265,7 +2265,7 @@
   },
   {
    "en": "{xp} / {to} xp to level {n}",
-   "ref": "site/app.js:3461",
+   "ref": "site/app.js:3484",
    "who": null,
    "mood": null,
    "max": null,
@@ -2273,7 +2273,7 @@
   },
   {
    "en": "{xp} xp · max level",
-   "ref": "site/app.js:3461",
+   "ref": "site/app.js:3484",
    "who": null,
    "mood": null,
    "max": null,
@@ -2281,18 +2281,18 @@
   },
   {
    "en": "Seeds",
-   "ref": "site/app.js:3469",
+   "ref": "site/app.js:3492",
    "who": null,
    "mood": null,
    "max": null,
    "tr": "Binhi",
    "also": [
-    "site/app.js:4353"
+    "site/app.js:4382"
    ]
   },
   {
    "en": "Sell",
-   "ref": "site/app.js:3469",
+   "ref": "site/app.js:3492",
    "who": null,
    "mood": null,
    "max": null,
@@ -2300,7 +2300,7 @@
   },
   {
    "en": "Boosts",
-   "ref": "site/app.js:3469",
+   "ref": "site/app.js:3492",
    "who": null,
    "mood": null,
    "max": null,
@@ -2308,7 +2308,7 @@
   },
   {
    "en": "Tools & parts",
-   "ref": "site/app.js:3469",
+   "ref": "site/app.js:3492",
    "who": null,
    "mood": null,
    "max": null,
@@ -2316,7 +2316,7 @@
   },
   {
    "en": "Ranch",
-   "ref": "site/app.js:3469",
+   "ref": "site/app.js:3492",
    "who": null,
    "mood": null,
    "max": null,
@@ -2324,7 +2324,7 @@
   },
   {
    "en": "Cosmetics",
-   "ref": "site/app.js:3469",
+   "ref": "site/app.js:3492",
    "who": null,
    "mood": null,
    "max": null,
@@ -2332,7 +2332,7 @@
   },
   {
    "en": "{n} in stock",
-   "ref": "site/app.js:3472",
+   "ref": "site/app.js:3495",
    "who": null,
    "mood": null,
    "max": null,
@@ -2340,7 +2340,7 @@
   },
   {
    "en": "One packet plants one bed. Seed prices move with the market: dear when a crop is in demand, cheap in a glut. Heirloom seed comes from the villagers' stories.",
-   "ref": "site/app.js:3477",
+   "ref": "site/app.js:3500",
    "who": null,
    "mood": null,
    "max": null,
@@ -2348,7 +2348,7 @@
   },
   {
    "en": "in demand",
-   "ref": "site/app.js:3480",
+   "ref": "site/app.js:3503",
    "who": null,
    "mood": null,
    "max": null,
@@ -2356,7 +2356,7 @@
   },
   {
    "en": "glut",
-   "ref": "site/app.js:3480",
+   "ref": "site/app.js:3503",
    "who": null,
    "mood": null,
    "max": null,
@@ -2364,44 +2364,44 @@
   },
   {
    "en": "heirloom",
-   "ref": "site/app.js:3482",
+   "ref": "site/app.js:3505",
    "who": null,
    "mood": null,
    "max": null,
    "tr": "heirloom",
    "also": [
-    "site/app.js:3484"
+    "site/app.js:3507"
    ]
   },
   {
    "en": "{n} packets in the shed",
-   "ref": "site/app.js:3484",
+   "ref": "site/app.js:3507",
    "who": null,
    "mood": null,
    "max": null,
    "one": "{n} packet in the shed",
    "tr": "{n} pakete sa kamalig",
    "also": [
-    "site/app.js:3863"
+    "site/app.js:3886"
    ]
   },
   {
    "en": "Buy {n}",
-   "ref": "site/app.js:3486",
+   "ref": "site/app.js:3509",
    "who": null,
    "mood": null,
    "max": null,
    "tr": "Bumili ng {n}",
    "also": [
-    "site/app.js:3487",
-    "site/app.js:3760",
-    "site/app.js:3761",
-    "site/app.js:3864"
+    "site/app.js:3510",
+    "site/app.js:3783",
+    "site/app.js:3784",
+    "site/app.js:3887"
    ]
   },
   {
    "en": "What your animals made. Prices change with the market: everything sells for double at Pekan Talewu, the harbour fair.",
-   "ref": "site/app.js:3491",
+   "ref": "site/app.js:3514",
    "who": null,
    "mood": null,
    "max": null,
@@ -2409,7 +2409,7 @@
   },
   {
    "en": "{n} {unit} in the basket · {total} for all",
-   "ref": "site/app.js:3492",
+   "ref": "site/app.js:3515",
    "who": null,
    "mood": null,
    "max": null,
@@ -2417,7 +2417,7 @@
   },
   {
    "en": "Sell 1",
-   "ref": "site/app.js:3494",
+   "ref": "site/app.js:3517",
    "who": null,
    "mood": null,
    "max": null,
@@ -2425,7 +2425,7 @@
   },
   {
    "en": "Sell all",
-   "ref": "site/app.js:3494",
+   "ref": "site/app.js:3517",
    "who": null,
    "mood": null,
    "max": null,
@@ -2433,7 +2433,7 @@
   },
   {
    "en": "The basket is empty. Collect eggs, milk, wool, truffles, fish or mangoes from your pens first.",
-   "ref": "site/app.js:3495",
+   "ref": "site/app.js:3518",
    "who": null,
    "mood": null,
    "max": null,
@@ -2441,7 +2441,7 @@
   },
   {
    "en": "One-day helpers for the whole farm. Buy them now, use them when you need them.",
-   "ref": "site/app.js:3497",
+   "ref": "site/app.js:3520",
    "who": null,
    "mood": null,
    "max": null,
@@ -2449,7 +2449,7 @@
   },
   {
    "en": "active · {n} h",
-   "ref": "site/app.js:3499",
+   "ref": "site/app.js:3522",
    "who": null,
    "mood": null,
    "max": null,
@@ -2457,7 +2457,7 @@
   },
   {
    "en": "{n} owned",
-   "ref": "site/app.js:3499",
+   "ref": "site/app.js:3522",
    "who": null,
    "mood": null,
    "max": null,
@@ -2465,20 +2465,20 @@
   },
   {
    "en": "Use",
-   "ref": "site/app.js:3502",
+   "ref": "site/app.js:3525",
    "who": null,
    "mood": null,
    "max": null,
    "tr": "Gamitin",
    "also": [
-    "site/app.js:3519",
-    "site/interiors.js:992",
-    "site/index.html:751"
+    "site/app.js:3542",
+    "site/interiors.js:1013",
+    "site/index.html:896"
    ]
   },
   {
    "en": "Tools are yours for good. Parts are used up by a repair or a build.",
-   "ref": "site/app.js:3504",
+   "ref": "site/app.js:3527",
    "who": null,
    "mood": null,
    "max": null,
@@ -2486,7 +2486,7 @@
   },
   {
    "en": "✔ Owned",
-   "ref": "site/app.js:3506",
+   "ref": "site/app.js:3529",
    "who": null,
    "mood": null,
    "max": null,
@@ -2494,7 +2494,7 @@
   },
   {
    "en": "tool",
-   "ref": "site/app.js:3506",
+   "ref": "site/app.js:3529",
    "who": null,
    "mood": null,
    "max": null,
@@ -2502,7 +2502,7 @@
   },
   {
    "en": "Feed, medicine and timber for the pens west of the yard.",
-   "ref": "site/app.js:3510",
+   "ref": "site/app.js:3533",
    "who": null,
    "mood": null,
    "max": null,
@@ -2510,7 +2510,7 @@
   },
   {
    "en": "Make the farm yours. Bought looks stay bought; swap them any time.",
-   "ref": "site/app.js:3513",
+   "ref": "site/app.js:3536",
    "who": null,
    "mood": null,
    "max": null,
@@ -2518,7 +2518,7 @@
   },
   {
    "en": "FARMER OUTFIT",
-   "ref": "site/app.js:3515",
+   "ref": "site/app.js:3538",
    "who": null,
    "mood": null,
    "max": null,
@@ -2526,7 +2526,7 @@
   },
   {
    "en": "GREENHOUSE PAINT",
-   "ref": "site/app.js:3515",
+   "ref": "site/app.js:3538",
    "who": null,
    "mood": null,
    "max": null,
@@ -2534,7 +2534,7 @@
   },
   {
    "en": "PATH",
-   "ref": "site/app.js:3515",
+   "ref": "site/app.js:3538",
    "who": null,
    "mood": null,
    "max": null,
@@ -2542,7 +2542,7 @@
   },
   {
    "en": "FARMYARD DECOR",
-   "ref": "site/app.js:3515",
+   "ref": "site/app.js:3538",
    "who": null,
    "mood": null,
    "max": null,
@@ -2550,7 +2550,7 @@
   },
   {
    "en": "A gift",
-   "ref": "site/app.js:3519",
+   "ref": "site/app.js:3542",
    "who": null,
    "mood": null,
    "max": null,
@@ -2558,7 +2558,7 @@
   },
   {
    "en": "Remove",
-   "ref": "site/app.js:3519",
+   "ref": "site/app.js:3542",
    "who": null,
    "mood": null,
    "max": null,
@@ -2566,7 +2566,7 @@
   },
   {
    "en": "Place",
-   "ref": "site/app.js:3519",
+   "ref": "site/app.js:3542",
    "who": null,
    "mood": null,
    "max": null,
@@ -2574,7 +2574,7 @@
   },
   {
    "en": "Wearing",
-   "ref": "site/app.js:3519",
+   "ref": "site/app.js:3542",
    "who": null,
    "mood": null,
    "max": null,
@@ -2582,7 +2582,7 @@
   },
   {
    "en": "From {name}.",
-   "ref": "site/app.js:3521",
+   "ref": "site/app.js:3544",
    "who": null,
    "mood": null,
    "max": null,
@@ -2590,7 +2590,7 @@
   },
   {
    "en": "Shows once the {place} is built.",
-   "ref": "site/app.js:3522",
+   "ref": "site/app.js:3545",
    "who": null,
    "mood": null,
    "max": null,
@@ -2598,7 +2598,7 @@
   },
   {
    "en": "✔ On the farm",
-   "ref": "site/app.js:3523",
+   "ref": "site/app.js:3546",
    "who": null,
    "mood": null,
    "max": null,
@@ -2606,18 +2606,18 @@
   },
   {
    "en": "Owned",
-   "ref": "site/app.js:3523",
+   "ref": "site/app.js:3546",
    "who": null,
    "mood": null,
    "max": null,
    "tr": "Meron na",
    "also": [
-    "site/interiors.js:991"
+    "site/interiors.js:1012"
    ]
   },
   {
    "en": "Hens lay eggs every hour they are fed and clean. Their manure makes compost tea.",
-   "ref": "site/app.js:3535",
+   "ref": "site/app.js:3558",
    "who": null,
    "mood": null,
    "max": null,
@@ -2625,7 +2625,7 @@
   },
   {
    "en": "Goats give milk while fed and clean, and lots of manure for compost.",
-   "ref": "site/app.js:3536",
+   "ref": "site/app.js:3559",
    "who": null,
    "mood": null,
    "max": null,
@@ -2633,7 +2633,7 @@
   },
   {
    "en": "Catfish grow while fed; harvest the whole pond when they are big enough.",
-   "ref": "site/app.js:3537",
+   "ref": "site/app.js:3560",
    "who": null,
    "mood": null,
    "max": null,
@@ -2641,7 +2641,7 @@
   },
   {
    "en": "{n} / {cap} {animal}s",
-   "ref": "site/app.js:3541",
+   "ref": "site/app.js:3564",
    "who": null,
    "mood": null,
    "max": null,
@@ -2650,7 +2650,7 @@
   },
   {
    "en": "Feed",
-   "ref": "site/app.js:3542",
+   "ref": "site/app.js:3565",
    "who": null,
    "mood": null,
    "max": null,
@@ -2658,7 +2658,7 @@
   },
   {
    "en": "Water",
-   "ref": "site/app.js:3542",
+   "ref": "site/app.js:3565",
    "who": null,
    "mood": null,
    "max": null,
@@ -2666,18 +2666,18 @@
   },
   {
    "en": "Clean",
-   "ref": "site/app.js:3542",
+   "ref": "site/app.js:3565",
    "who": null,
    "mood": null,
    "max": null,
    "tr": "Linisin",
    "also": [
-    "site/app.js:3547"
+    "site/app.js:3570"
    ]
   },
   {
    "en": "Harvest the pond",
-   "ref": "site/app.js:3545",
+   "ref": "site/app.js:3568",
    "who": null,
    "mood": null,
    "max": null,
@@ -2685,7 +2685,7 @@
   },
   {
    "en": "Collect",
-   "ref": "site/app.js:3545",
+   "ref": "site/app.js:3568",
    "who": null,
    "mood": null,
    "max": null,
@@ -2693,7 +2693,7 @@
   },
   {
    "en": "Feed ({n})",
-   "ref": "site/app.js:3546",
+   "ref": "site/app.js:3569",
    "who": null,
    "mood": null,
    "max": null,
@@ -2701,7 +2701,7 @@
   },
   {
    "en": "Change water",
-   "ref": "site/app.js:3547",
+   "ref": "site/app.js:3570",
    "who": null,
    "mood": null,
    "max": null,
@@ -2709,7 +2709,7 @@
   },
   {
    "en": "Treat ({n})",
-   "ref": "site/app.js:3548",
+   "ref": "site/app.js:3571",
    "who": null,
    "mood": null,
    "max": null,
@@ -2717,7 +2717,7 @@
   },
   {
    "en": "Stock {n} fingerlings",
-   "ref": "site/app.js:3551",
+   "ref": "site/app.js:3574",
    "who": null,
    "mood": null,
    "max": null,
@@ -2725,7 +2725,7 @@
   },
   {
    "en": "Buy a {animal}",
-   "ref": "site/app.js:3551",
+   "ref": "site/app.js:3574",
    "who": null,
    "mood": null,
    "max": null,
@@ -2733,7 +2733,7 @@
   },
   {
    "en": "Production halves above {temp} °C outside.",
-   "ref": "site/app.js:3554",
+   "ref": "site/app.js:3577",
    "who": null,
    "mood": null,
    "max": null,
@@ -2741,7 +2741,7 @@
   },
   {
    "en": "Production halves above —.",
-   "ref": "site/app.js:3554",
+   "ref": "site/app.js:3577",
    "who": null,
    "mood": null,
    "max": null,
@@ -2749,7 +2749,7 @@
   },
   {
    "en": "Manure turns into compost tea when you collect.",
-   "ref": "site/app.js:3554",
+   "ref": "site/app.js:3577",
    "who": null,
    "mood": null,
    "max": null,
@@ -2757,7 +2757,7 @@
   },
   {
    "en": "Grown: {n} %",
-   "ref": "site/app.js:3555",
+   "ref": "site/app.js:3578",
    "who": null,
    "mood": null,
    "max": null,
@@ -2765,7 +2765,7 @@
   },
   {
    "en": "{n} eggs waiting · {price} coins each",
-   "ref": "site/app.js:3556",
+   "ref": "site/app.js:3579",
    "who": null,
    "mood": null,
    "max": null,
@@ -2773,7 +2773,7 @@
   },
   {
    "en": "{n} L of milk waiting · {price} coins each",
-   "ref": "site/app.js:3556",
+   "ref": "site/app.js:3579",
    "who": null,
    "mood": null,
    "max": null,
@@ -2781,7 +2781,7 @@
   },
   {
    "en": "empty",
-   "ref": "site/app.js:3557",
+   "ref": "site/app.js:3580",
    "who": null,
    "mood": null,
    "max": null,
@@ -2789,7 +2789,7 @@
   },
   {
    "en": "sick!",
-   "ref": "site/app.js:3557",
+   "ref": "site/app.js:3580",
    "who": null,
    "mood": null,
    "max": null,
@@ -2797,7 +2797,7 @@
   },
   {
    "en": "hungry!",
-   "ref": "site/app.js:3557",
+   "ref": "site/app.js:3580",
    "who": null,
    "mood": null,
    "max": null,
@@ -2805,7 +2805,7 @@
   },
   {
    "en": "dirty!",
-   "ref": "site/app.js:3557",
+   "ref": "site/app.js:3580",
    "who": null,
    "mood": null,
    "max": null,
@@ -2813,7 +2813,7 @@
   },
   {
    "en": "too hot: half production",
-   "ref": "site/app.js:3557",
+   "ref": "site/app.js:3580",
    "who": null,
    "mood": null,
    "max": null,
@@ -2821,7 +2821,7 @@
   },
   {
    "en": "happy",
-   "ref": "site/app.js:3557",
+   "ref": "site/app.js:3580",
    "who": null,
    "mood": null,
    "max": null,
@@ -2829,7 +2829,7 @@
   },
   {
    "en": "{name} is away in Klaten.",
-   "ref": "site/app.js:3566",
+   "ref": "site/app.js:3589",
    "who": null,
    "mood": null,
    "max": null,
@@ -2837,18 +2837,18 @@
   },
   {
    "en": "{name} is over at your farm today.",
-   "ref": "site/app.js:3566",
+   "ref": "site/app.js:3589",
    "who": null,
    "mood": null,
    "max": null,
    "tr": "Nasa bukid mo si {name} ngayon.",
    "also": [
-    "site/app.js:4234"
+    "site/app.js:4263"
    ]
   },
   {
    "en": "{name} is right here.",
-   "ref": "site/app.js:3567",
+   "ref": "site/app.js:3590",
    "who": null,
    "mood": null,
    "max": null,
@@ -2856,18 +2856,18 @@
   },
   {
    "en": "{name} is at {place}.",
-   "ref": "site/app.js:3567",
+   "ref": "site/app.js:3590",
    "who": null,
    "mood": null,
    "max": null,
    "tr": "Nasa {place} si {name}.",
    "also": [
-    "site/app.js:4234"
+    "site/app.js:4263"
    ]
   },
   {
    "en": "Request · by day {n}",
-   "ref": "site/app.js:3569",
+   "ref": "site/app.js:3592",
    "who": null,
    "mood": null,
    "max": null,
@@ -2875,7 +2875,7 @@
   },
   {
    "en": "Harvest {n} kg of {crop} (harvests count on their own): {got} / {n} kg",
-   "ref": "site/app.js:3570",
+   "ref": "site/app.js:3593",
    "who": null,
    "mood": null,
    "max": null,
@@ -2883,7 +2883,7 @@
   },
   {
    "en": "{n} {unit} of {product} from the basket: {got} / {n} (you have {have})",
-   "ref": "site/app.js:3571",
+   "ref": "site/app.js:3594",
    "who": null,
    "mood": null,
    "max": null,
@@ -2891,7 +2891,7 @@
   },
   {
    "en": "Pays {coin} {n} and a heart.",
-   "ref": "site/app.js:3573",
+   "ref": "site/app.js:3596",
    "who": null,
    "mood": null,
    "max": null,
@@ -2899,7 +2899,7 @@
   },
   {
    "en": "Pays {coin} {n} and friendship.",
-   "ref": "site/app.js:3573",
+   "ref": "site/app.js:3596",
    "who": null,
    "mood": null,
    "max": null,
@@ -2907,7 +2907,7 @@
   },
   {
    "en": "Give from the basket",
-   "ref": "site/app.js:3574",
+   "ref": "site/app.js:3597",
    "who": null,
    "mood": null,
    "max": null,
@@ -2915,7 +2915,7 @@
   },
   {
    "en": "Their story is told",
-   "ref": "site/app.js:3578",
+   "ref": "site/app.js:3601",
    "who": null,
    "mood": null,
    "max": null,
@@ -2923,7 +2923,7 @@
   },
   {
    "en": "His news will come by post.",
-   "ref": "site/app.js:3580",
+   "ref": "site/app.js:3603",
    "who": null,
    "mood": null,
    "max": null,
@@ -2931,7 +2931,7 @@
   },
   {
    "en": "Their story",
-   "ref": "site/app.js:3581",
+   "ref": "site/app.js:3604",
    "who": null,
    "mood": null,
    "max": null,
@@ -2939,7 +2939,7 @@
   },
   {
    "en": "The next part at {n} hearts (now {now}).",
-   "ref": "site/app.js:3581",
+   "ref": "site/app.js:3604",
    "who": null,
    "mood": null,
    "max": null,
@@ -2947,18 +2947,18 @@
   },
   {
    "en": "Reward: {what}",
-   "ref": "site/app.js:3583",
+   "ref": "site/app.js:3606",
    "who": null,
    "mood": null,
    "max": null,
    "tr": "Gantimpala: {what}",
    "also": [
-    "site/app.js:3647"
+    "site/app.js:3670"
    ]
   },
   {
    "en": "their story",
-   "ref": "site/app.js:3583",
+   "ref": "site/app.js:3606",
    "who": null,
    "mood": null,
    "max": null,
@@ -2966,7 +2966,7 @@
   },
   {
    "en": "This part is told on a feast day.",
-   "ref": "site/app.js:3584",
+   "ref": "site/app.js:3607",
    "who": null,
    "mood": null,
    "max": null,
@@ -2974,7 +2974,7 @@
   },
   {
    "en": "Ready! Walk up and talk to {name} to go on.",
-   "ref": "site/app.js:3584",
+   "ref": "site/app.js:3607",
    "who": null,
    "mood": null,
    "max": null,
@@ -2982,7 +2982,7 @@
   },
   {
    "en": "Walk up and talk to {name} when it's done.",
-   "ref": "site/app.js:3584",
+   "ref": "site/app.js:3607",
    "who": null,
    "mood": null,
    "max": null,
@@ -2990,7 +2990,7 @@
   },
   {
    "en": "Go and find them for a chat.",
-   "ref": "site/app.js:3591",
+   "ref": "site/app.js:3614",
    "who": null,
    "mood": null,
    "max": null,
@@ -2998,7 +2998,7 @@
   },
   {
    "en": "Ask about:",
-   "ref": "site/app.js:3600",
+   "ref": "site/app.js:3623",
    "who": null,
    "mood": null,
    "max": null,
@@ -3006,7 +3006,7 @@
   },
   {
    "en": "Give a present from the basket (one a day; they love {likes}):",
-   "ref": "site/app.js:3602",
+   "ref": "site/app.js:3625",
    "who": null,
    "mood": null,
    "max": null,
@@ -3014,7 +3014,7 @@
   },
   {
    "en": "The basket is empty.",
-   "ref": "site/app.js:3604",
+   "ref": "site/app.js:3627",
    "who": null,
    "mood": null,
    "max": null,
@@ -3022,7 +3022,7 @@
   },
   {
    "en": "Present given today ✔",
-   "ref": "site/app.js:3605",
+   "ref": "site/app.js:3628",
    "who": null,
    "mood": null,
    "max": null,
@@ -3030,7 +3030,7 @@
   },
   {
    "en": "Done today ✔",
-   "ref": "site/app.js:3607",
+   "ref": "site/app.js:3630",
    "who": null,
    "mood": null,
    "max": null,
@@ -3038,7 +3038,7 @@
   },
   {
    "en": "once a day · {reward}",
-   "ref": "site/app.js:3607",
+   "ref": "site/app.js:3630",
    "who": null,
    "mood": null,
    "max": null,
@@ -3046,7 +3046,7 @@
   },
   {
    "en": "+{n} friendship",
-   "ref": "site/app.js:3607",
+   "ref": "site/app.js:3630",
    "who": null,
    "mood": null,
    "max": null,
@@ -3054,7 +3054,7 @@
   },
   {
    "en": "+{n} coins",
-   "ref": "site/app.js:3607",
+   "ref": "site/app.js:3630",
    "who": null,
    "mood": null,
    "max": null,
@@ -3062,7 +3062,7 @@
   },
   {
    "en": "+{n} {unit} of {product}",
-   "ref": "site/app.js:3608",
+   "ref": "site/app.js:3631",
    "who": null,
    "mood": null,
    "max": null,
@@ -3070,7 +3070,7 @@
   },
   {
    "en": "+{n} {item}",
-   "ref": "site/app.js:3608",
+   "ref": "site/app.js:3631",
    "who": null,
    "mood": null,
    "max": null,
@@ -3078,7 +3078,7 @@
   },
   {
    "en": "At your farm today",
-   "ref": "site/app.js:3614",
+   "ref": "site/app.js:3637",
    "who": null,
    "mood": null,
    "max": null,
@@ -3086,7 +3086,7 @@
   },
   {
    "en": "Right here",
-   "ref": "site/app.js:3614",
+   "ref": "site/app.js:3637",
    "who": null,
    "mood": null,
    "max": null,
@@ -3094,7 +3094,7 @@
   },
   {
    "en": "Talk",
-   "ref": "site/app.js:3615",
+   "ref": "site/app.js:3638",
    "who": null,
    "mood": null,
    "max": null,
@@ -3102,19 +3102,19 @@
   },
   {
    "en": "About",
-   "ref": "site/app.js:3615",
+   "ref": "site/app.js:3638",
    "who": null,
    "mood": null,
    "max": null,
    "tr": "Tungkol",
    "also": [
-    "site/app.js:3683",
-    "site/app.js:3879"
+    "site/app.js:3706",
+    "site/app.js:3902"
    ]
   },
   {
    "en": "NEIGHBOURS ON THE FARM ROAD",
-   "ref": "site/app.js:3616",
+   "ref": "site/app.js:3639",
    "who": null,
    "mood": null,
    "max": null,
@@ -3122,7 +3122,7 @@
   },
   {
    "en": "They drop by the farm most mornings. Chat once a day, bring presents and help with their requests. Every 3 points is a heart, and at 2, 5 and 8 hearts they build something for the farm.",
-   "ref": "site/app.js:3616",
+   "ref": "site/app.js:3639",
    "who": null,
    "mood": null,
    "max": null,
@@ -3130,7 +3130,7 @@
   },
   {
    "en": "THE VILLAGE",
-   "ref": "site/app.js:3618",
+   "ref": "site/app.js:3641",
    "who": null,
    "mood": null,
    "max": null,
@@ -3138,7 +3138,7 @@
   },
   {
    "en": "Walk west along the main road in front of your house to reach the village. Everyone has a favourite spot; find them there to chat, give presents and spend time together. At 3 and 6 hearts they give you something special.",
-   "ref": "site/app.js:3618",
+   "ref": "site/app.js:3641",
    "who": null,
    "mood": null,
    "max": null,
@@ -3146,7 +3146,7 @@
   },
   {
    "en": "NEIGHBOURS",
-   "ref": "site/app.js:3620",
+   "ref": "site/app.js:3643",
    "who": null,
    "mood": null,
    "max": 18,
@@ -3155,20 +3155,20 @@
   },
   {
    "en": "Notebook",
-   "ref": "site/app.js:3627",
+   "ref": "site/app.js:3650",
    "who": null,
    "mood": null,
    "max": null,
    "tr": "Kuwaderno",
    "also": [
-    "site/diagnose.js:107",
-    "site/diagnose.js:369",
-    "site/diagnose.js:428"
+    "site/diagnose.js:127",
+    "site/diagnose.js:407",
+    "site/diagnose.js:466"
    ]
   },
   {
    "en": "People",
-   "ref": "site/app.js:3627",
+   "ref": "site/app.js:3650",
    "who": null,
    "mood": null,
    "max": null,
@@ -3176,7 +3176,7 @@
   },
   {
    "en": "Village",
-   "ref": "site/app.js:3627",
+   "ref": "site/app.js:3650",
    "who": null,
    "mood": null,
    "max": null,
@@ -3184,7 +3184,7 @@
   },
   {
    "en": "Margins",
-   "ref": "site/app.js:3627",
+   "ref": "site/app.js:3650",
    "who": null,
    "mood": null,
    "max": null,
@@ -3192,7 +3192,7 @@
   },
   {
    "en": "Keepsakes",
-   "ref": "site/app.js:3628",
+   "ref": "site/app.js:3651",
    "who": null,
    "mood": null,
    "max": null,
@@ -3200,7 +3200,7 @@
   },
   {
    "en": "Letters",
-   "ref": "site/app.js:3628",
+   "ref": "site/app.js:3651",
    "who": null,
    "mood": null,
    "max": null,
@@ -3208,7 +3208,7 @@
   },
   {
    "en": "Molaö decides at the Ladunö, one evening soon.",
-   "ref": "site/app.js:3633",
+   "ref": "site/app.js:3656",
    "who": null,
    "mood": null,
    "max": null,
@@ -3216,18 +3216,18 @@
   },
   {
    "en": "The wet season is coming.",
-   "ref": "site/app.js:3633",
+   "ref": "site/app.js:3656",
    "who": null,
    "mood": null,
    "max": null,
    "tr": "Paparating na ang tag-ulan.",
    "also": [
-    "site/app.js:4174"
+    "site/app.js:4203"
    ]
   },
   {
    "en": "Nearly: the coast has a few more things to tell you first.",
-   "ref": "site/app.js:3634",
+   "ref": "site/app.js:3657",
    "who": null,
    "mood": null,
    "max": null,
@@ -3235,7 +3235,7 @@
   },
   {
    "en": "Ready: hand it over when you like.",
-   "ref": "site/app.js:3634",
+   "ref": "site/app.js:3657",
    "who": null,
    "mood": null,
    "max": null,
@@ -3243,7 +3243,7 @@
   },
   {
    "en": "When it's done, you hand it over yourself.",
-   "ref": "site/app.js:3634",
+   "ref": "site/app.js:3657",
    "who": null,
    "mood": null,
    "max": null,
@@ -3251,7 +3251,7 @@
   },
   {
    "en": "Done! The page turns by itself in a moment.",
-   "ref": "site/app.js:3635",
+   "ref": "site/app.js:3658",
    "who": null,
    "mood": null,
    "max": null,
@@ -3259,7 +3259,7 @@
   },
   {
    "en": "The page turns by itself when this is done.",
-   "ref": "site/app.js:3635",
+   "ref": "site/app.js:3658",
    "who": null,
    "mood": null,
    "max": null,
@@ -3267,7 +3267,7 @@
   },
   {
    "en": "Ride to Gawalo with Pak Halawa",
-   "ref": "site/app.js:3641",
+   "ref": "site/app.js:3664",
    "who": null,
    "mood": null,
    "max": null,
@@ -3275,7 +3275,7 @@
   },
   {
    "en": "The bus leaves in the morning (05:00 to 11:00).",
-   "ref": "site/app.js:3642",
+   "ref": "site/app.js:3665",
    "who": null,
    "mood": null,
    "max": null,
@@ -3283,7 +3283,7 @@
   },
   {
    "en": "Sit by Grandpa's grave, under the jambu",
-   "ref": "site/app.js:3644",
+   "ref": "site/app.js:3667",
    "who": null,
    "mood": null,
    "max": null,
@@ -3291,7 +3291,7 @@
   },
   {
    "en": "PAGE {n} OF {total} · {title}",
-   "ref": "site/app.js:3645",
+   "ref": "site/app.js:3668",
    "who": null,
    "mood": null,
    "max": null,
@@ -3299,7 +3299,7 @@
   },
   {
    "en": "Drive to Toyawa airport",
-   "ref": "site/app.js:3648",
+   "ref": "site/app.js:3671",
    "who": null,
    "mood": null,
    "max": null,
@@ -3307,7 +3307,7 @@
   },
   {
    "en": "Whenever you're ready. The farm runs on after you go, and you can keep playing.",
-   "ref": "site/app.js:3649",
+   "ref": "site/app.js:3672",
    "who": null,
    "mood": null,
    "max": null,
@@ -3315,7 +3315,7 @@
   },
   {
    "en": "When it's done, you choose when to go.",
-   "ref": "site/app.js:3649",
+   "ref": "site/app.js:3672",
    "who": null,
    "mood": null,
    "max": null,
@@ -3323,7 +3323,7 @@
   },
   {
    "en": "The notebook is finished.",
-   "ref": "site/app.js:3652",
+   "ref": "site/app.js:3675",
    "who": null,
    "mood": null,
    "max": null,
@@ -3331,7 +3331,7 @@
   },
   {
    "en": "STORY FUNDS",
-   "ref": "site/app.js:3654",
+   "ref": "site/app.js:3677",
    "who": null,
    "mood": null,
    "max": null,
@@ -3339,7 +3339,7 @@
   },
   {
    "en": "At {place}",
-   "ref": "site/app.js:3657",
+   "ref": "site/app.js:3680",
    "who": null,
    "mood": null,
    "max": null,
@@ -3347,7 +3347,7 @@
   },
   {
    "en": "✔ Paid",
-   "ref": "site/app.js:3658",
+   "ref": "site/app.js:3681",
    "who": null,
    "mood": null,
    "max": null,
@@ -3355,7 +3355,7 @@
   },
   {
    "en": "Pay it",
-   "ref": "site/app.js:3659",
+   "ref": "site/app.js:3682",
    "who": null,
    "mood": null,
    "max": null,
@@ -3363,7 +3363,7 @@
   },
   {
    "en": "THE SECOND NOTEBOOK",
-   "ref": "site/app.js:3661",
+   "ref": "site/app.js:3684",
    "who": null,
    "mood": null,
    "max": null,
@@ -3371,7 +3371,7 @@
   },
   {
    "en": "Write it",
-   "ref": "site/app.js:3664",
+   "ref": "site/app.js:3687",
    "who": null,
    "mood": null,
    "max": null,
@@ -3379,7 +3379,7 @@
   },
   {
    "en": "Alidar Mendrofa wired this farm's first PLC. His last page: “A farm that runs itself, kept by good people, so the family can come home to rest, not to work.”",
-   "ref": "site/app.js:3666",
+   "ref": "site/app.js:3689",
    "who": null,
    "mood": null,
    "max": null,
@@ -3387,7 +3387,7 @@
   },
   {
    "en": "The notebook",
-   "ref": "site/app.js:3667",
+   "ref": "site/app.js:3690",
    "who": null,
    "mood": null,
    "max": null,
@@ -3395,7 +3395,7 @@
   },
   {
    "en": "How it started",
-   "ref": "site/app.js:3667",
+   "ref": "site/app.js:3690",
    "who": null,
    "mood": null,
    "max": null,
@@ -3403,20 +3403,20 @@
   },
   {
    "en": "Replay",
-   "ref": "site/app.js:3667",
+   "ref": "site/app.js:3690",
    "who": null,
    "mood": null,
    "max": null,
    "tr": "Ulitin",
    "also": [
-    "site/app.js:3670",
-    "site/app.js:3673",
-    "site/app.js:3684"
+    "site/app.js:3693",
+    "site/app.js:3696",
+    "site/app.js:3707"
    ]
   },
   {
    "en": "A page you haven't reached",
-   "ref": "site/app.js:3669",
+   "ref": "site/app.js:3692",
    "who": null,
    "mood": null,
    "max": null,
@@ -3424,7 +3424,7 @@
   },
   {
    "en": "MOMENTS",
-   "ref": "site/app.js:3672",
+   "ref": "site/app.js:3695",
    "who": null,
    "mood": null,
    "max": null,
@@ -3432,7 +3432,7 @@
   },
   {
    "en": "Everyone on the coast has a story. Make friends and, at 2, 5, 8 and 10 hearts, they'll tell you the next part and ask for your help. A gold ! over someone's head means they're ready.",
-   "ref": "site/app.js:3675",
+   "ref": "site/app.js:3698",
    "who": null,
    "mood": null,
    "max": null,
@@ -3440,7 +3440,7 @@
   },
   {
    "en": "Away in Klaten",
-   "ref": "site/app.js:3681",
+   "ref": "site/app.js:3704",
    "who": null,
    "mood": null,
    "max": null,
@@ -3448,7 +3448,7 @@
   },
   {
    "en": "Story told",
-   "ref": "site/app.js:3681",
+   "ref": "site/app.js:3704",
    "who": null,
    "mood": null,
    "max": null,
@@ -3456,7 +3456,7 @@
   },
   {
    "en": "By post",
-   "ref": "site/app.js:3681",
+   "ref": "site/app.js:3704",
    "who": null,
    "mood": null,
    "max": null,
@@ -3464,7 +3464,7 @@
   },
   {
    "en": "New",
-   "ref": "site/app.js:3681",
+   "ref": "site/app.js:3704",
    "who": null,
    "mood": null,
    "max": null,
@@ -3472,18 +3472,18 @@
   },
   {
    "en": "Ready",
-   "ref": "site/app.js:3681",
+   "ref": "site/app.js:3704",
    "who": null,
    "mood": null,
    "max": null,
    "tr": "Handa",
    "also": [
-    "site/app.js:4185"
+    "site/app.js:4214"
    ]
   },
   {
    "en": "In progress",
-   "ref": "site/app.js:3681",
+   "ref": "site/app.js:3704",
    "who": null,
    "mood": null,
    "max": null,
@@ -3491,7 +3491,7 @@
   },
   {
    "en": "Find them",
-   "ref": "site/app.js:3683",
+   "ref": "site/app.js:3706",
    "who": null,
    "mood": null,
    "max": null,
@@ -3499,7 +3499,7 @@
   },
   {
    "en": "What the farm's money builds for Molaö and the coast. Each project goes up in three stages; every stage counts as a friendship with its patrons (a heart each, two for the last stage), and the farm grows with the village (xp). Grandpa's last pages ask for some of them. Funded so far: {n} of {total} stages.",
-   "ref": "site/app.js:3687",
+   "ref": "site/app.js:3710",
    "who": null,
    "mood": null,
    "max": null,
@@ -3507,7 +3507,7 @@
   },
   {
    "en": "✔ Finished",
-   "ref": "site/app.js:3697",
+   "ref": "site/app.js:3720",
    "who": null,
    "mood": null,
    "max": null,
@@ -3515,7 +3515,7 @@
   },
   {
    "en": "Stage {k} of {n}",
-   "ref": "site/app.js:3697",
+   "ref": "site/app.js:3720",
    "who": null,
    "mood": null,
    "max": null,
@@ -3523,7 +3523,7 @@
   },
   {
    "en": "Fund it",
-   "ref": "site/app.js:3699",
+   "ref": "site/app.js:3722",
    "who": null,
    "mood": null,
    "max": null,
@@ -3531,7 +3531,7 @@
   },
   {
    "en": "Grandpa wrote in the margins of the notebook, in pencil, when something on the farm reminded him. Found: {n} of {total}.",
-   "ref": "site/app.js:3703",
+   "ref": "site/app.js:3726",
    "who": null,
    "mood": null,
    "max": null,
@@ -3539,15 +3539,23 @@
   },
   {
    "en": "A margin note not found yet",
-   "ref": "site/app.js:3705",
+   "ref": "site/app.js:3728",
    "who": null,
    "mood": null,
    "max": null,
    "tr": "Talang hindi pa nahahanap"
   },
   {
+   "en": "Nothing written here yet.",
+   "ref": "site/app.js:3728",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Wala pang nakasulat dito."
+  },
+  {
    "en": "Things people gave you along the way: {n} of {total}. Some of them will matter later.",
-   "ref": "site/app.js:3708",
+   "ref": "site/app.js:3731",
    "who": null,
    "mood": null,
    "max": null,
@@ -3555,7 +3563,7 @@
   },
   {
    "en": "Not yet.",
-   "ref": "site/app.js:3710",
+   "ref": "site/app.js:3733",
    "who": null,
    "mood": null,
    "max": null,
@@ -3566,7 +3574,7 @@
   },
   {
    "en": "from {name}",
-   "ref": "site/app.js:3713",
+   "ref": "site/app.js:3736",
    "who": null,
    "mood": null,
    "max": null,
@@ -3574,7 +3582,7 @@
   },
   {
    "en": "No letters yet. Letters come from Gawalo, and from further away.",
-   "ref": "site/app.js:3714",
+   "ref": "site/app.js:3737",
    "who": null,
    "mood": null,
    "max": null,
@@ -3582,7 +3590,7 @@
   },
   {
    "en": "STORY",
-   "ref": "site/app.js:3716",
+   "ref": "site/app.js:3739",
    "who": null,
    "mood": null,
    "max": 18,
@@ -3591,7 +3599,7 @@
   },
   {
    "en": "HOW MUSHROOMS GROW",
-   "ref": "site/app.js:3721",
+   "ref": "site/app.js:3744",
    "who": null,
    "mood": null,
    "max": null,
@@ -3599,7 +3607,7 @@
   },
   {
    "en": "A <b>baglog</b> is a bag of sawdust and rice bran, sterilised and seeded with spawn. First the white mycelium <b>runs</b> through the bag in the dark, faster when the air suits the species. Then <b>pins</b> form and swell into mushrooms, but only in <b>humid</b> air: below the species' humidity they dry and shrink back.",
-   "ref": "site/app.js:3721",
+   "ref": "site/app.js:3744",
    "who": null,
    "mood": null,
    "max": null,
@@ -3607,7 +3615,7 @@
   },
   {
    "en": "Pick them when <b>ready</b>, or they drop spores (half the packs) and then rot. After a short <b>rest</b> the bag fruits again, for a few flushes, and then it's <b>spent</b>: take it out for the compost (four bags make a sack of fertilizer).",
-   "ref": "site/app.js:3722",
+   "ref": "site/app.js:3745",
    "who": null,
    "mood": null,
    "max": null,
@@ -3615,7 +3623,7 @@
   },
   {
    "en": "Stale air full of CO₂ grows leggy, light mushrooms, so <b>air the house</b> now and then. Hygiene slips a little every hour; a dirty or soaking-wet house lets <b>green mould</b> in, and a mouldy bag spreads it to its neighbours: take it out fast and <b>sweep</b>.",
-   "ref": "site/app.js:3723",
+   "ref": "site/app.js:3746",
    "who": null,
    "mood": null,
    "max": null,
@@ -3623,7 +3631,7 @@
   },
   {
    "en": "A KUMBUNG FOR MUSHROOMS",
-   "ref": "site/app.js:3726",
+   "ref": "site/app.js:3749",
    "who": null,
    "mood": null,
    "max": null,
@@ -3631,7 +3639,7 @@
   },
   {
    "en": "A bamboo mushroom house with a thick thatch roof, in the shady top corner of the homestead. One rack holds 12 baglogs. Mushrooms grow in hours, not weeks, and sell well at the market.",
-   "ref": "site/app.js:3727",
+   "ref": "site/app.js:3750",
    "who": null,
    "mood": null,
    "max": null,
@@ -3639,7 +3647,7 @@
   },
   {
    "en": "Build it · {n}",
-   "ref": "site/app.js:3728",
+   "ref": "site/app.js:3751",
    "who": null,
    "mood": null,
    "max": null,
@@ -3647,7 +3655,7 @@
   },
   {
    "en": "Reach level {n} first.",
-   "ref": "site/app.js:3729",
+   "ref": "site/app.js:3752",
    "who": null,
    "mood": null,
    "max": null,
@@ -3655,7 +3663,7 @@
   },
   {
    "en": "WHAT YOU CAN GROW",
-   "ref": "site/app.js:3730",
+   "ref": "site/app.js:3753",
    "who": null,
    "mood": null,
    "max": null,
@@ -3663,7 +3671,7 @@
   },
   {
    "en": "{n} flushes · {lo}–{hi} °C, humidity {rh} %+",
-   "ref": "site/app.js:3731",
+   "ref": "site/app.js:3754",
    "who": null,
    "mood": null,
    "max": null,
@@ -3671,19 +3679,19 @@
   },
   {
    "en": "MUSHROOM HOUSE",
-   "ref": "site/app.js:3732",
+   "ref": "site/app.js:3755",
    "who": null,
    "mood": null,
    "max": 18,
    "soft": true,
    "tr": "BAHAY-KABUTE",
    "also": [
-    "site/app.js:3769"
+    "site/app.js:3792"
    ]
   },
   {
    "en": "{n} running",
-   "ref": "site/app.js:3737",
+   "ref": "site/app.js:3760",
    "who": null,
    "mood": null,
    "max": null,
@@ -3691,7 +3699,7 @@
   },
   {
    "en": "{n} pinning",
-   "ref": "site/app.js:3737",
+   "ref": "site/app.js:3760",
    "who": null,
    "mood": null,
    "max": null,
@@ -3699,7 +3707,7 @@
   },
   {
    "en": "{n} ready",
-   "ref": "site/app.js:3737",
+   "ref": "site/app.js:3760",
    "who": null,
    "mood": null,
    "max": null,
@@ -3707,7 +3715,7 @@
   },
   {
    "en": "{n} resting",
-   "ref": "site/app.js:3737",
+   "ref": "site/app.js:3760",
    "who": null,
    "mood": null,
    "max": null,
@@ -3715,7 +3723,7 @@
   },
   {
    "en": "{n} spent",
-   "ref": "site/app.js:3738",
+   "ref": "site/app.js:3761",
    "who": null,
    "mood": null,
    "max": null,
@@ -3723,7 +3731,7 @@
   },
   {
    "en": "{n} mouldy",
-   "ref": "site/app.js:3738",
+   "ref": "site/app.js:3761",
    "who": null,
    "mood": null,
    "max": null,
@@ -3731,7 +3739,7 @@
   },
   {
    "en": "The racks of baglogs",
-   "ref": "site/app.js:3739",
+   "ref": "site/app.js:3762",
    "who": null,
    "mood": null,
    "max": null,
@@ -3739,7 +3747,7 @@
   },
   {
    "en": "Temperature",
-   "ref": "site/app.js:3741",
+   "ref": "site/app.js:3764",
    "who": null,
    "mood": null,
    "max": null,
@@ -3747,7 +3755,7 @@
   },
   {
    "en": "✔ suits them",
-   "ref": "site/app.js:3741",
+   "ref": "site/app.js:3764",
    "who": null,
    "mood": null,
    "max": null,
@@ -3755,7 +3763,7 @@
   },
   {
    "en": "✘ outside their band",
-   "ref": "site/app.js:3741",
+   "ref": "site/app.js:3764",
    "who": null,
    "mood": null,
    "max": null,
@@ -3763,7 +3771,7 @@
   },
   {
    "en": "Humidity",
-   "ref": "site/app.js:3742",
+   "ref": "site/app.js:3765",
    "who": null,
    "mood": null,
    "max": null,
@@ -3771,7 +3779,7 @@
   },
   {
    "en": "✔ pins can grow",
-   "ref": "site/app.js:3742",
+   "ref": "site/app.js:3765",
    "who": null,
    "mood": null,
    "max": null,
@@ -3779,7 +3787,7 @@
   },
   {
    "en": "✘ too dry for pins",
-   "ref": "site/app.js:3742",
+   "ref": "site/app.js:3765",
    "who": null,
    "mood": null,
    "max": null,
@@ -3787,7 +3795,7 @@
   },
   {
    "en": "Stale air (CO₂)",
-   "ref": "site/app.js:3743",
+   "ref": "site/app.js:3766",
    "who": null,
    "mood": null,
    "max": null,
@@ -3795,7 +3803,7 @@
   },
   {
    "en": "✘ leggy mushrooms",
-   "ref": "site/app.js:3743",
+   "ref": "site/app.js:3766",
    "who": null,
    "mood": null,
    "max": null,
@@ -3803,7 +3811,7 @@
   },
   {
    "en": "Hygiene",
-   "ref": "site/app.js:3744",
+   "ref": "site/app.js:3767",
    "who": null,
    "mood": null,
    "max": null,
@@ -3811,7 +3819,7 @@
   },
   {
    "en": "✘ mould risk",
-   "ref": "site/app.js:3744",
+   "ref": "site/app.js:3767",
    "who": null,
    "mood": null,
    "max": null,
@@ -3819,7 +3827,7 @@
   },
   {
    "en": "No baglogs yet: buy some below.",
-   "ref": "site/app.js:3745",
+   "ref": "site/app.js:3768",
    "who": null,
    "mood": null,
    "max": null,
@@ -3827,7 +3835,7 @@
   },
   {
    "en": "Pick {n} packs",
-   "ref": "site/app.js:3748",
+   "ref": "site/app.js:3771",
    "who": null,
    "mood": null,
    "max": null,
@@ -3836,7 +3844,7 @@
   },
   {
    "en": "Mist",
-   "ref": "site/app.js:3749",
+   "ref": "site/app.js:3772",
    "who": null,
    "mood": null,
    "max": null,
@@ -3844,7 +3852,7 @@
   },
   {
    "en": "Air it out",
-   "ref": "site/app.js:3750",
+   "ref": "site/app.js:3773",
    "who": null,
    "mood": null,
    "max": null,
@@ -3852,7 +3860,7 @@
   },
   {
    "en": "Sweep and lime",
-   "ref": "site/app.js:3751",
+   "ref": "site/app.js:3774",
    "who": null,
    "mood": null,
    "max": null,
@@ -3860,7 +3868,7 @@
   },
   {
    "en": "Take out {n} old bags",
-   "ref": "site/app.js:3752",
+   "ref": "site/app.js:3775",
    "who": null,
    "mood": null,
    "max": null,
@@ -3868,7 +3876,7 @@
   },
   {
    "en": "The humidistat mists by itself below 86 %.",
-   "ref": "site/app.js:3754",
+   "ref": "site/app.js:3777",
    "who": null,
    "mood": null,
    "max": null,
@@ -3876,7 +3884,7 @@
   },
   {
    "en": "BUY BAGLOGS",
-   "ref": "site/app.js:3755",
+   "ref": "site/app.js:3778",
    "who": null,
    "mood": null,
    "max": null,
@@ -3884,7 +3892,7 @@
   },
   {
    "en": "room for {n}",
-   "ref": "site/app.js:3755",
+   "ref": "site/app.js:3778",
    "who": null,
    "mood": null,
    "max": null,
@@ -3892,7 +3900,7 @@
   },
   {
    "en": "runs in {spawn} h, fruits in {fruit} h · {n} flushes · {lo}–{hi} °C · humidity {rh} %+ · sells {coin} {price} a pack",
-   "ref": "site/app.js:3758",
+   "ref": "site/app.js:3781",
    "who": null,
    "mood": null,
    "max": null,
@@ -3900,7 +3908,7 @@
   },
   {
    "en": "Level {n}",
-   "ref": "site/app.js:3763",
+   "ref": "site/app.js:3786",
    "who": null,
    "mood": null,
    "max": null,
@@ -3908,7 +3916,7 @@
   },
   {
    "en": "Second rack first",
-   "ref": "site/app.js:3763",
+   "ref": "site/app.js:3786",
    "who": null,
    "mood": null,
    "max": null,
@@ -3916,7 +3924,7 @@
   },
   {
    "en": "Installed",
-   "ref": "site/app.js:3765",
+   "ref": "site/app.js:3788",
    "who": null,
    "mood": null,
    "max": null,
@@ -3924,7 +3932,7 @@
   },
   {
    "en": "Install",
-   "ref": "site/app.js:3766",
+   "ref": "site/app.js:3789",
    "who": null,
    "mood": null,
    "max": null,
@@ -3932,7 +3940,7 @@
   },
   {
    "en": "Molaö: the market, Toko Hendra, Bengkel Yuni and the stone square.",
-   "ref": "site/app.js:3773",
+   "ref": "site/app.js:3796",
    "who": null,
    "mood": null,
    "max": null,
@@ -3940,7 +3948,7 @@
   },
   {
    "en": "Talewu harbour: Ama Dodo's jetty and boats, and the lighthouse.",
-   "ref": "site/app.js:3773",
+   "ref": "site/app.js:3796",
    "who": null,
    "mood": null,
    "max": null,
@@ -3948,7 +3956,7 @@
   },
   {
    "en": "Fanuwö: Bu Sari's rice paddies on the north-east coast.",
-   "ref": "site/app.js:3774",
+   "ref": "site/app.js:3797",
    "who": null,
    "mood": null,
    "max": null,
@@ -3956,7 +3964,7 @@
   },
   {
    "en": "The farm road: a short walk east to your own gate.",
-   "ref": "site/app.js:3774",
+   "ref": "site/app.js:3797",
    "who": null,
    "mood": null,
    "max": null,
@@ -3964,7 +3972,7 @@
   },
   {
    "en": "Friends ride free! Where to?",
-   "ref": "site/app.js:3776",
+   "ref": "site/app.js:3799",
    "who": null,
    "mood": null,
    "max": null,
@@ -3972,7 +3980,7 @@
   },
   {
    "en": "Where to? It's {n} coins anywhere on the line.",
-   "ref": "site/app.js:3776",
+   "ref": "site/app.js:3799",
    "who": null,
    "mood": null,
    "max": null,
@@ -3980,7 +3988,7 @@
   },
   {
    "en": "Free pass",
-   "ref": "site/app.js:3778",
+   "ref": "site/app.js:3801",
    "who": null,
    "mood": null,
    "max": null,
@@ -3988,7 +3996,7 @@
   },
   {
    "en": "Ride",
-   "ref": "site/app.js:3778",
+   "ref": "site/app.js:3801",
    "who": null,
    "mood": null,
    "max": null,
@@ -3996,7 +4004,7 @@
   },
   {
    "en": "VILLAGE BUS",
-   "ref": "site/app.js:3779",
+   "ref": "site/app.js:3802",
    "who": null,
    "mood": null,
    "max": 18,
@@ -4005,7 +4013,7 @@
   },
   {
    "en": "Heatwave: 4 °C hotter outside.",
-   "ref": "site/app.js:3792",
+   "ref": "site/app.js:3815",
    "who": null,
    "mood": null,
    "max": null,
@@ -4013,7 +4021,7 @@
   },
   {
    "en": "Drought: the well refills slowly.",
-   "ref": "site/app.js:3793",
+   "ref": "site/app.js:3816",
    "who": null,
    "mood": null,
    "max": null,
@@ -4021,7 +4029,7 @@
   },
   {
    "en": "Flood: the storm muddied the pens.",
-   "ref": "site/app.js:3793",
+   "ref": "site/app.js:3816",
    "who": null,
    "mood": null,
    "max": null,
@@ -4029,7 +4037,7 @@
   },
   {
    "en": "The travelling merchant is at the house.",
-   "ref": "site/app.js:3793",
+   "ref": "site/app.js:3816",
    "who": null,
    "mood": null,
    "max": null,
@@ -4037,7 +4045,7 @@
   },
   {
    "en": "Year {y}, day {d} of {days}. {season}, day {sd} of {sdays}.",
-   "ref": "site/app.js:3794",
+   "ref": "site/app.js:3817",
    "who": null,
    "mood": null,
    "max": null,
@@ -4045,7 +4053,7 @@
   },
   {
    "en": "Growing faster this season: {crops}.",
-   "ref": "site/app.js:3796",
+   "ref": "site/app.js:3819",
    "who": null,
    "mood": null,
    "max": null,
@@ -4053,7 +4061,7 @@
   },
   {
    "en": "FORECAST",
-   "ref": "site/app.js:3798",
+   "ref": "site/app.js:3821",
    "who": null,
    "mood": null,
    "max": null,
@@ -4061,18 +4069,18 @@
   },
   {
    "en": "Today",
-   "ref": "site/app.js:3798",
+   "ref": "site/app.js:3821",
    "who": null,
    "mood": null,
    "max": null,
    "tr": "Ngayon",
    "also": [
-    "site/index.html:722"
+    "site/index.html:866"
    ]
   },
   {
    "en": "Tomorrow",
-   "ref": "site/app.js:3798",
+   "ref": "site/app.js:3821",
    "who": null,
    "mood": null,
    "max": null,
@@ -4080,7 +4088,7 @@
   },
   {
    "en": "In 2 days",
-   "ref": "site/app.js:3798",
+   "ref": "site/app.js:3821",
    "who": null,
    "mood": null,
    "max": null,
@@ -4088,7 +4096,7 @@
   },
   {
    "en": "In 3 days",
-   "ref": "site/app.js:3798",
+   "ref": "site/app.js:3821",
    "who": null,
    "mood": null,
    "max": null,
@@ -4096,7 +4104,7 @@
   },
   {
    "en": "hot",
-   "ref": "site/app.js:3798",
+   "ref": "site/app.js:3821",
    "who": null,
    "mood": null,
    "max": null,
@@ -4104,7 +4112,7 @@
   },
   {
    "en": "THE FARM YEAR",
-   "ref": "site/app.js:3799",
+   "ref": "site/app.js:3822",
    "who": null,
    "mood": null,
    "max": null,
@@ -4112,7 +4120,7 @@
   },
   {
    "en": "★ festivals: {list}. The weather comes from each season's odds; you can't change it.",
-   "ref": "site/app.js:3800",
+   "ref": "site/app.js:3823",
    "who": null,
    "mood": null,
    "max": null,
@@ -4120,7 +4128,7 @@
   },
   {
    "en": "CALENDAR",
-   "ref": "site/app.js:3801",
+   "ref": "site/app.js:3824",
    "who": null,
    "mood": null,
    "max": 18,
@@ -4129,7 +4137,7 @@
   },
   {
    "en": "TRAVELLING MERCHANT",
-   "ref": "site/app.js:3805",
+   "ref": "site/app.js:3828",
    "who": null,
    "mood": null,
    "max": 25,
@@ -4138,7 +4146,7 @@
   },
   {
    "en": "\"Only today, friend: a {item}, cheaper than in any market.\"",
-   "ref": "site/app.js:3806",
+   "ref": "site/app.js:3829",
    "who": null,
    "mood": null,
    "max": null,
@@ -4146,7 +4154,7 @@
   },
   {
    "en": "(market price {n})",
-   "ref": "site/app.js:3808",
+   "ref": "site/app.js:3831",
    "who": null,
    "mood": null,
    "max": null,
@@ -4154,7 +4162,7 @@
   },
   {
    "en": "The merchant has moved on. Maybe another day.",
-   "ref": "site/app.js:3810",
+   "ref": "site/app.js:3833",
    "who": null,
    "mood": null,
    "max": null,
@@ -4162,7 +4170,7 @@
   },
   {
    "en": "PLAY IT LIKE AN APP",
-   "ref": "site/app.js:3813",
+   "ref": "site/app.js:3836",
    "who": null,
    "mood": null,
    "max": 25,
@@ -4171,7 +4179,7 @@
   },
   {
    "en": "You are playing the installed app. Nice!",
-   "ref": "site/app.js:3814",
+   "ref": "site/app.js:3837",
    "who": null,
    "mood": null,
    "max": null,
@@ -4179,7 +4187,7 @@
   },
   {
    "en": "Add the farm to your home screen: it opens full screen like an app, and after the first visit it plays without a connection.",
-   "ref": "site/app.js:3815",
+   "ref": "site/app.js:3838",
    "who": null,
    "mood": null,
    "max": null,
@@ -4187,7 +4195,7 @@
   },
   {
    "en": "Install the app",
-   "ref": "site/app.js:3816",
+   "ref": "site/app.js:3839",
    "who": null,
    "mood": null,
    "max": null,
@@ -4195,7 +4203,7 @@
   },
   {
    "en": "WHAT IS REAL AND WHAT IS GAME",
-   "ref": "site/app.js:3819",
+   "ref": "site/app.js:3842",
    "who": null,
    "mood": null,
    "max": 35,
@@ -4204,7 +4212,7 @@
   },
   {
    "en": "<b>Real:</b> the PLC program {file} runs unmodified in an IEC 61131-3 interpreter, scan by scan (50 ms), in your browser: one copy for each greenhouse. It is the same file that passes the automated tests and runs on OpenPLC Runtime v4.",
-   "ref": "site/app.js:3820",
+   "ref": "site/app.js:3843",
    "who": null,
    "mood": null,
    "max": null,
@@ -4212,7 +4220,7 @@
   },
   {
    "en": "<b>Model:</b> each greenhouse — weather, air, crop water use, pump and dripper hydraulics, nutrient and pH chemistry — is a physics model. The PLC only sees it through its sensors. The map draws the physical plant; the panels show what the sensors say.",
-   "ref": "site/app.js:3821",
+   "ref": "site/app.js:3844",
    "who": null,
    "mood": null,
    "max": null,
@@ -4220,7 +4228,7 @@
   },
   {
    "en": "<b>Upgrades:</b> the shade net, pad-and-fan cooling, fogging and light-sum watering are functions the PLC always has; until you buy the hardware their set points are parked where they never act.",
-   "ref": "site/app.js:3822",
+   "ref": "site/app.js:3845",
    "who": null,
    "mood": null,
    "max": null,
@@ -4228,7 +4236,7 @@
   },
   {
    "en": "<b>Game:</b> crops, animals, land, coins, levels, items, problems and achievements are added for this page, on an accelerated clock.",
-   "ref": "site/app.js:3823",
+   "ref": "site/app.js:3846",
    "who": null,
    "mood": null,
    "max": null,
@@ -4236,7 +4244,7 @@
   },
   {
    "en": "Animal sprites and the soil texture: supplied by the author. Farmer character: GelasTinta character pack.",
-   "ref": "site/app.js:3824",
+   "ref": "site/app.js:3847",
    "who": null,
    "mood": null,
    "max": null,
@@ -4244,7 +4252,7 @@
   },
   {
    "en": "Project, documents and tests",
-   "ref": "site/app.js:3825",
+   "ref": "site/app.js:3848",
    "who": null,
    "mood": null,
    "max": null,
@@ -4252,7 +4260,7 @@
   },
   {
    "en": "Homestead",
-   "ref": "site/app.js:3830",
+   "ref": "site/app.js:3853",
    "who": null,
    "mood": null,
    "max": null,
@@ -4260,7 +4268,7 @@
   },
   {
    "en": "Coop + sty",
-   "ref": "site/app.js:3830",
+   "ref": "site/app.js:3853",
    "who": null,
    "mood": null,
    "max": null,
@@ -4268,7 +4276,7 @@
   },
   {
    "en": "Cow barn",
-   "ref": "site/app.js:3830",
+   "ref": "site/app.js:3853",
    "who": null,
    "mood": null,
    "max": null,
@@ -4276,7 +4284,7 @@
   },
   {
    "en": "Sheep meadow",
-   "ref": "site/app.js:3830",
+   "ref": "site/app.js:3853",
    "who": null,
    "mood": null,
    "max": null,
@@ -4284,7 +4292,7 @@
   },
   {
    "en": "Fish pond",
-   "ref": "site/app.js:3830",
+   "ref": "site/app.js:3853",
    "who": null,
    "mood": null,
    "max": null,
@@ -4292,7 +4300,7 @@
   },
   {
    "en": "Mango grove",
-   "ref": "site/app.js:3830",
+   "ref": "site/app.js:3853",
    "who": null,
    "mood": null,
    "max": null,
@@ -4300,7 +4308,7 @@
   },
   {
    "en": "The farm is nine plots. Buy the ones next to land you own to grow in any direction.",
-   "ref": "site/app.js:3831",
+   "ref": "site/app.js:3854",
    "who": null,
    "mood": null,
    "max": null,
@@ -4308,7 +4316,7 @@
   },
   {
    "en": "owned",
-   "ref": "site/app.js:3835",
+   "ref": "site/app.js:3858",
    "who": null,
    "mood": null,
    "max": null,
@@ -4316,7 +4324,7 @@
   },
   {
    "en": "beyond reach",
-   "ref": "site/app.js:3835",
+   "ref": "site/app.js:3858",
    "who": null,
    "mood": null,
    "max": null,
@@ -4324,7 +4332,7 @@
   },
   {
    "en": "tap to buy",
-   "ref": "site/app.js:3836",
+   "ref": "site/app.js:3859",
    "who": null,
    "mood": null,
    "max": null,
@@ -4332,29 +4340,29 @@
   },
   {
    "en": "Zoom in",
-   "ref": "site/app.js:3838",
+   "ref": "site/app.js:3861",
    "who": null,
    "mood": null,
    "max": null,
    "tr": "Zoom in",
    "also": [
-    "site/app.js:3880"
+    "site/app.js:3903"
    ]
   },
   {
    "en": "Zoom out",
-   "ref": "site/app.js:3838",
+   "ref": "site/app.js:3861",
    "who": null,
    "mood": null,
    "max": null,
    "tr": "Zoom out",
    "also": [
-    "site/app.js:3880"
+    "site/app.js:3903"
    ]
   },
   {
    "en": "MAP",
-   "ref": "site/app.js:3839",
+   "ref": "site/app.js:3862",
    "who": null,
    "mood": null,
    "max": 18,
@@ -4363,7 +4371,7 @@
   },
   {
    "en": "a second greenhouse with its own PLC",
-   "ref": "site/app.js:3843",
+   "ref": "site/app.js:3866",
    "who": null,
    "mood": null,
    "max": null,
@@ -4371,7 +4379,7 @@
   },
   {
    "en": "a third greenhouse with its own PLC",
-   "ref": "site/app.js:3843",
+   "ref": "site/app.js:3866",
    "who": null,
    "mood": null,
    "max": null,
@@ -4379,7 +4387,7 @@
   },
   {
    "en": "a chicken coop and a pig sty",
-   "ref": "site/app.js:3843",
+   "ref": "site/app.js:3866",
    "who": null,
    "mood": null,
    "max": null,
@@ -4387,7 +4395,7 @@
   },
   {
    "en": "a cow barn",
-   "ref": "site/app.js:3844",
+   "ref": "site/app.js:3867",
    "who": null,
    "mood": null,
    "max": null,
@@ -4395,7 +4403,7 @@
   },
   {
    "en": "a sheep meadow",
-   "ref": "site/app.js:3844",
+   "ref": "site/app.js:3867",
    "who": null,
    "mood": null,
    "max": null,
@@ -4403,7 +4411,7 @@
   },
   {
    "en": "a fish pond",
-   "ref": "site/app.js:3844",
+   "ref": "site/app.js:3867",
    "who": null,
    "mood": null,
    "max": null,
@@ -4411,7 +4419,7 @@
   },
   {
    "en": "a mango grove",
-   "ref": "site/app.js:3844",
+   "ref": "site/app.js:3867",
    "who": null,
    "mood": null,
    "max": null,
@@ -4419,7 +4427,7 @@
   },
   {
    "en": "Wild land. Once it is yours, it has room for {what}.",
-   "ref": "site/app.js:3846",
+   "ref": "site/app.js:3869",
    "who": null,
    "mood": null,
    "max": null,
@@ -4427,7 +4435,7 @@
   },
   {
    "en": "Buy the land next to it first.",
-   "ref": "site/app.js:3847",
+   "ref": "site/app.js:3870",
    "who": null,
    "mood": null,
    "max": null,
@@ -4435,7 +4443,7 @@
   },
   {
    "en": "Thirty-four kilometres down the coast road. The big market buys once a day, Nenek expects you once a season, and the wholesaler sells seed in packs of {n} at {pct} % off.",
-   "ref": "site/app.js:3853",
+   "ref": "site/app.js:3876",
    "who": null,
    "mood": null,
    "max": null,
@@ -4443,7 +4451,7 @@
   },
   {
    "en": "Nenek Aminah's house",
-   "ref": "site/app.js:3855",
+   "ref": "site/app.js:3878",
    "who": null,
    "mood": null,
    "max": 26,
@@ -4452,7 +4460,7 @@
   },
   {
    "en": "Lunch, twice. She sends you home with ginger tea and seed coating.",
-   "ref": "site/app.js:3855",
+   "ref": "site/app.js:3878",
    "who": null,
    "mood": null,
    "max": null,
@@ -4460,7 +4468,7 @@
   },
   {
    "en": "Visited",
-   "ref": "site/app.js:3856",
+   "ref": "site/app.js:3879",
    "who": null,
    "mood": null,
    "max": null,
@@ -4468,7 +4476,7 @@
   },
   {
    "en": "You've been this season",
-   "ref": "site/app.js:3856",
+   "ref": "site/app.js:3879",
    "who": null,
    "mood": null,
    "max": null,
@@ -4476,7 +4484,7 @@
   },
   {
    "en": "Visit",
-   "ref": "site/app.js:3857",
+   "ref": "site/app.js:3880",
    "who": null,
    "mood": null,
    "max": null,
@@ -4484,7 +4492,7 @@
   },
   {
    "en": "The big market pays {pct} % more for the whole basket.",
-   "ref": "site/app.js:3858",
+   "ref": "site/app.js:3881",
    "who": null,
    "mood": null,
    "max": null,
@@ -4492,7 +4500,7 @@
   },
   {
    "en": "Sold here today",
-   "ref": "site/app.js:3859",
+   "ref": "site/app.js:3882",
    "who": null,
    "mood": null,
    "max": null,
@@ -4500,7 +4508,7 @@
   },
   {
    "en": "The basket is empty",
-   "ref": "site/app.js:3859",
+   "ref": "site/app.js:3882",
    "who": null,
    "mood": null,
    "max": null,
@@ -4508,7 +4516,7 @@
   },
   {
    "en": "Sell the basket",
-   "ref": "site/app.js:3860",
+   "ref": "site/app.js:3883",
    "who": null,
    "mood": null,
    "max": null,
@@ -4516,7 +4524,7 @@
   },
   {
    "en": "THE SEED WHOLESALER",
-   "ref": "site/app.js:3862",
+   "ref": "site/app.js:3885",
    "who": null,
    "mood": null,
    "max": null,
@@ -4524,18 +4532,18 @@
   },
   {
    "en": "Pause",
-   "ref": "site/app.js:3868",
+   "ref": "site/app.js:3891",
    "who": null,
    "mood": null,
    "max": null,
    "tr": "Pause",
    "also": [
-    "site/app.js:4394"
+    "site/app.js:4435"
    ]
   },
   {
    "en": "Max",
-   "ref": "site/app.js:3868",
+   "ref": "site/app.js:3891",
    "who": null,
    "mood": null,
    "max": null,
@@ -4543,7 +4551,7 @@
   },
   {
    "en": "SPEED",
-   "ref": "site/app.js:3870",
+   "ref": "site/app.js:3893",
    "who": null,
    "mood": null,
    "max": null,
@@ -4551,7 +4559,7 @@
   },
   {
    "en": "Next morning",
-   "ref": "site/app.js:3871",
+   "ref": "site/app.js:3894",
    "who": null,
    "mood": null,
    "max": null,
@@ -4559,7 +4567,7 @@
   },
   {
    "en": "SEASON",
-   "ref": "site/app.js:3872",
+   "ref": "site/app.js:3895",
    "who": null,
    "mood": null,
    "max": null,
@@ -4567,7 +4575,7 @@
   },
   {
    "en": "FARM",
-   "ref": "site/app.js:3873",
+   "ref": "site/app.js:3896",
    "who": null,
    "mood": null,
    "max": null,
@@ -4575,7 +4583,7 @@
   },
   {
    "en": "Hide farmer",
-   "ref": "site/app.js:3876",
+   "ref": "site/app.js:3899",
    "who": null,
    "mood": null,
    "max": null,
@@ -4583,7 +4591,7 @@
   },
   {
    "en": "Problems: on",
-   "ref": "site/app.js:3877",
+   "ref": "site/app.js:3900",
    "who": null,
    "mood": null,
    "max": null,
@@ -4591,7 +4599,7 @@
   },
   {
    "en": "Problems: off",
-   "ref": "site/app.js:3877",
+   "ref": "site/app.js:3900",
    "who": null,
    "mood": null,
    "max": null,
@@ -4599,7 +4607,7 @@
   },
   {
    "en": "Install app",
-   "ref": "site/app.js:3878",
+   "ref": "site/app.js:3901",
    "who": null,
    "mood": null,
    "max": null,
@@ -4607,7 +4615,7 @@
   },
   {
    "en": "Sound: on",
-   "ref": "site/app.js:3881",
+   "ref": "site/app.js:3904",
    "who": null,
    "mood": null,
    "max": null,
@@ -4615,7 +4623,7 @@
   },
   {
    "en": "Sound: off",
-   "ref": "site/app.js:3881",
+   "ref": "site/app.js:3904",
    "who": null,
    "mood": null,
    "max": null,
@@ -4623,7 +4631,7 @@
   },
   {
    "en": "Music volume",
-   "ref": "site/app.js:3883",
+   "ref": "site/app.js:3906",
    "who": null,
    "mood": null,
    "max": null,
@@ -4631,7 +4639,7 @@
   },
   {
    "en": "Show me around",
-   "ref": "site/app.js:3884",
+   "ref": "site/app.js:3907",
    "who": null,
    "mood": null,
    "max": null,
@@ -4639,7 +4647,7 @@
   },
   {
    "en": "CHEATS",
-   "ref": "site/app.js:3886",
+   "ref": "site/app.js:3909",
    "who": null,
    "mood": null,
    "max": null,
@@ -4647,7 +4655,7 @@
   },
   {
    "en": "What are you cooking?",
-   "ref": "site/app.js:3886",
+   "ref": "site/app.js:3909",
    "who": null,
    "mood": null,
    "max": null,
@@ -4655,7 +4663,7 @@
   },
   {
    "en": "Cheat",
-   "ref": "site/app.js:3886",
+   "ref": "site/app.js:3909",
    "who": null,
    "mood": null,
    "max": null,
@@ -4663,7 +4671,7 @@
   },
   {
    "en": "Run",
-   "ref": "site/app.js:3887",
+   "ref": "site/app.js:3910",
    "who": null,
    "mood": null,
    "max": null,
@@ -4671,7 +4679,7 @@
   },
   {
    "en": "This farm has used cheats.",
-   "ref": "site/app.js:3888",
+   "ref": "site/app.js:3911",
    "who": null,
    "mood": null,
    "max": null,
@@ -4679,7 +4687,7 @@
   },
   {
    "en": "Running as an app.",
-   "ref": "site/app.js:3889",
+   "ref": "site/app.js:3912",
    "who": null,
    "mood": null,
    "max": null,
@@ -4687,7 +4695,7 @@
   },
   {
    "en": "Install it to play full screen from your home screen.",
-   "ref": "site/app.js:3889",
+   "ref": "site/app.js:3912",
    "who": null,
    "mood": null,
    "max": null,
@@ -4695,7 +4703,7 @@
   },
   {
    "en": "The PLC program is real; the farm around it is a game.",
-   "ref": "site/app.js:3890",
+   "ref": "site/app.js:3913",
    "who": null,
    "mood": null,
    "max": null,
@@ -4703,7 +4711,7 @@
   },
   {
    "en": "How it works",
-   "ref": "site/app.js:3890",
+   "ref": "site/app.js:3913",
    "who": null,
    "mood": null,
    "max": null,
@@ -4711,7 +4719,7 @@
   },
   {
    "en": "MORE",
-   "ref": "site/app.js:3891",
+   "ref": "site/app.js:3914",
    "who": null,
    "mood": null,
    "max": 18,
@@ -4719,7 +4727,7 @@
   },
   {
    "en": "{v} /kg",
-   "ref": "site/app.js:3896",
+   "ref": "site/app.js:3919",
    "who": null,
    "mood": null,
    "max": null,
@@ -4727,7 +4735,7 @@
   },
   {
    "en": "The buyer wants {what} by day {n}.",
-   "ref": "site/app.js:3897",
+   "ref": "site/app.js:3920",
    "who": null,
    "mood": null,
    "max": null,
@@ -4735,7 +4743,7 @@
   },
   {
    "en": "Harvests of it count automatically.",
-   "ref": "site/app.js:3898",
+   "ref": "site/app.js:3921",
    "who": null,
    "mood": null,
    "max": null,
@@ -4743,7 +4751,7 @@
   },
   {
    "en": "Collect it from your animals, then deliver it from the basket (you have {n}).",
-   "ref": "site/app.js:3898",
+   "ref": "site/app.js:3921",
    "who": null,
    "mood": null,
    "max": null,
@@ -4751,7 +4759,7 @@
   },
   {
    "en": "Bonus when it's full: {coin} {n}.",
-   "ref": "site/app.js:3899",
+   "ref": "site/app.js:3922",
    "who": null,
    "mood": null,
    "max": null,
@@ -4759,7 +4767,7 @@
   },
   {
    "en": "Deliver from the basket",
-   "ref": "site/app.js:3901",
+   "ref": "site/app.js:3924",
    "who": null,
    "mood": null,
    "max": null,
@@ -4767,7 +4775,7 @@
   },
   {
    "en": "No buyer today. Orders come with the morning.",
-   "ref": "site/app.js:3902",
+   "ref": "site/app.js:3925",
    "who": null,
    "mood": null,
    "max": null,
@@ -4775,7 +4783,7 @@
   },
   {
    "en": "TODAY'S PRICES",
-   "ref": "site/app.js:3903",
+   "ref": "site/app.js:3926",
    "who": null,
    "mood": null,
    "max": null,
@@ -4783,7 +4791,7 @@
   },
   {
    "en": "BUYER'S ORDER",
-   "ref": "site/app.js:3904",
+   "ref": "site/app.js:3927",
    "who": null,
    "mood": null,
    "max": 18,
@@ -4792,7 +4800,7 @@
   },
   {
    "en": "Crop tree",
-   "ref": "site/app.js:3907",
+   "ref": "site/app.js:3930",
    "who": null,
    "mood": null,
    "max": null,
@@ -4800,7 +4808,7 @@
   },
   {
    "en": "Upgrade tree",
-   "ref": "site/app.js:3907",
+   "ref": "site/app.js:3930",
    "who": null,
    "mood": null,
    "max": null,
@@ -4808,7 +4816,7 @@
   },
   {
    "en": "TREES",
-   "ref": "site/app.js:3910",
+   "ref": "site/app.js:3933",
    "who": null,
    "mood": null,
    "max": 18,
@@ -4817,7 +4825,7 @@
   },
   {
    "en": "harvested / owned",
-   "ref": "site/app.js:3911",
+   "ref": "site/app.js:3934",
    "who": null,
    "mood": null,
    "max": null,
@@ -4825,7 +4833,7 @@
   },
   {
    "en": "ready to plant or buy",
-   "ref": "site/app.js:3911",
+   "ref": "site/app.js:3934",
    "who": null,
    "mood": null,
    "max": null,
@@ -4833,7 +4841,7 @@
   },
   {
    "en": "locked",
-   "ref": "site/app.js:3911",
+   "ref": "site/app.js:3934",
    "who": null,
    "mood": null,
    "max": null,
@@ -4841,7 +4849,7 @@
   },
   {
    "en": "Harvest a crop to open the ones below it. Some need an upgrade or a level too.",
-   "ref": "site/app.js:3913",
+   "ref": "site/app.js:3936",
    "who": null,
    "mood": null,
    "max": null,
@@ -4849,7 +4857,7 @@
   },
   {
    "en": "Tools are the roots. Each upgrade needs the one above it. Click a node to buy or build it.",
-   "ref": "site/app.js:3914",
+   "ref": "site/app.js:3937",
    "who": null,
    "mood": null,
    "max": null,
@@ -4857,7 +4865,7 @@
   },
   {
    "en": "An empty lot. A new greenhouse here gets its own PLC running the same program.",
-   "ref": "site/app.js:3919",
+   "ref": "site/app.js:3942",
    "who": null,
    "mood": null,
    "max": null,
@@ -4865,7 +4873,7 @@
   },
   {
    "en": "Build {house} first.",
-   "ref": "site/app.js:3920",
+   "ref": "site/app.js:3943",
    "who": null,
    "mood": null,
    "max": null,
@@ -4873,7 +4881,7 @@
   },
   {
    "en": "LOT {house}",
-   "ref": "site/app.js:3921",
+   "ref": "site/app.js:3944",
    "who": null,
    "mood": null,
    "max": null,
@@ -4881,7 +4889,7 @@
   },
   {
    "en": "✔ harvested · {v}/kg",
-   "ref": "site/app.js:3984",
+   "ref": "site/app.js:4008",
    "who": null,
    "mood": null,
    "max": null,
@@ -4889,7 +4897,7 @@
   },
   {
    "en": "Plant it · LV{n}",
-   "ref": "site/app.js:3984",
+   "ref": "site/app.js:4008",
    "who": null,
    "mood": null,
    "max": null,
@@ -4897,7 +4905,7 @@
   },
   {
    "en": "✔ in the toolbox",
-   "ref": "site/app.js:3993",
+   "ref": "site/app.js:4017",
    "who": null,
    "mood": null,
    "max": null,
@@ -4905,7 +4913,7 @@
   },
   {
    "en": "Buy · {n} coins",
-   "ref": "site/app.js:3993",
+   "ref": "site/app.js:4017",
    "who": null,
    "mood": null,
    "max": null,
@@ -4913,7 +4921,7 @@
   },
   {
    "en": "✔ installed",
-   "ref": "site/app.js:3997",
+   "ref": "site/app.js:4021",
    "who": null,
    "mood": null,
    "max": null,
@@ -4921,7 +4929,7 @@
   },
   {
    "en": "after {list}",
-   "ref": "site/app.js:3997",
+   "ref": "site/app.js:4021",
    "who": null,
    "mood": null,
    "max": null,
@@ -4929,7 +4937,7 @@
   },
   {
    "en": "{n} coins · LV{lv}",
-   "ref": "site/app.js:3998",
+   "ref": "site/app.js:4022",
    "who": null,
    "mood": null,
    "max": null,
@@ -4937,7 +4945,7 @@
   },
   {
    "en": "Sun sensor",
-   "ref": "site/app.js:4004",
+   "ref": "site/app.js:4028",
    "who": null,
    "mood": null,
    "max": null,
@@ -4945,7 +4953,7 @@
   },
   {
    "en": "Clear film",
-   "ref": "site/app.js:4004",
+   "ref": "site/app.js:4028",
    "who": null,
    "mood": null,
    "max": null,
@@ -4953,7 +4961,7 @@
   },
   {
    "en": "Cooling",
-   "ref": "site/app.js:4004",
+   "ref": "site/app.js:4028",
    "who": null,
    "mood": null,
    "max": null,
@@ -4961,19 +4969,19 @@
   },
   {
    "en": "Fogging",
-   "ref": "site/app.js:4004",
+   "ref": "site/app.js:4028",
    "who": null,
    "mood": null,
    "max": 20,
    "soft": true,
    "tr": "Fogging",
    "also": [
-    "site/diagnose.js:57"
+    "site/diagnose.js:69"
    ]
   },
   {
    "en": "Robot",
-   "ref": "site/app.js:4004",
+   "ref": "site/app.js:4028",
    "who": null,
    "mood": null,
    "max": null,
@@ -4981,7 +4989,7 @@
   },
   {
    "en": "Cold room",
-   "ref": "site/app.js:4004",
+   "ref": "site/app.js:4028",
    "who": null,
    "mood": null,
    "max": 20,
@@ -4990,7 +4998,7 @@
   },
   {
    "en": "Wrench",
-   "ref": "site/app.js:4005",
+   "ref": "site/app.js:4029",
    "who": null,
    "mood": null,
    "max": null,
@@ -4998,7 +5006,7 @@
   },
   {
    "en": "Multimeter",
-   "ref": "site/app.js:4005",
+   "ref": "site/app.js:4029",
    "who": null,
    "mood": null,
    "max": null,
@@ -5006,7 +5014,7 @@
   },
   {
    "en": "Ladder",
-   "ref": "site/app.js:4005",
+   "ref": "site/app.js:4029",
    "who": null,
    "mood": null,
    "max": null,
@@ -5014,29 +5022,29 @@
   },
   {
    "en": "{crop} is locked: {why}",
-   "ref": "site/app.js:4010",
+   "ref": "site/app.js:4034",
    "who": null,
    "mood": null,
    "max": null,
    "tr": "naka-lock ang {crop}: {why}",
    "also": [
-    "site/app.js:4330"
+    "site/app.js:4359"
    ]
   },
   {
    "en": "{crop} seed ready: click an empty bed",
-   "ref": "site/app.js:4011",
+   "ref": "site/app.js:4035",
    "who": null,
    "mood": null,
    "max": null,
    "tr": "Handa ang binhi ng {crop}: i-click ang bakanteng taniman",
    "also": [
-    "site/app.js:4332"
+    "site/app.js:4361"
    ]
   },
   {
    "en": "Needs {list}",
-   "ref": "site/app.js:4017",
+   "ref": "site/app.js:4041",
    "who": null,
    "mood": null,
    "max": null,
@@ -5044,7 +5052,7 @@
   },
   {
    "en": "level {n}",
-   "ref": "site/app.js:4029",
+   "ref": "site/app.js:4053",
    "who": null,
    "mood": null,
    "max": null,
@@ -5052,7 +5060,7 @@
   },
   {
    "en": "roadblock ahead",
-   "ref": "site/app.js:4029",
+   "ref": "site/app.js:4053",
    "who": null,
    "mood": null,
    "max": null,
@@ -5060,7 +5068,7 @@
   },
   {
    "en": "Buy the land next to it first",
-   "ref": "site/app.js:4093",
+   "ref": "site/app.js:4123",
    "who": null,
    "mood": null,
    "max": null,
@@ -5068,7 +5076,7 @@
   },
   {
    "en": "+{n} catfish into the basket.",
-   "ref": "site/app.js:4106",
+   "ref": "site/app.js:4136",
    "who": null,
    "mood": null,
    "max": null,
@@ -5076,7 +5084,7 @@
   },
   {
    "en": "Start a new farm? Coins, buildings, upgrades and achievements in this browser are reset.",
-   "ref": "site/app.js:4143",
+   "ref": "site/app.js:4173",
    "who": null,
    "mood": null,
    "max": null,
@@ -5084,7 +5092,7 @@
   },
   {
    "en": "PAGE {n} · {t}",
-   "ref": "site/app.js:4171",
+   "ref": "site/app.js:4200",
    "who": null,
    "mood": null,
    "max": null,
@@ -5092,7 +5100,7 @@
   },
   {
    "en": "Molaö decides at the Ladunö",
-   "ref": "site/app.js:4174",
+   "ref": "site/app.js:4203",
    "who": null,
    "mood": null,
    "max": null,
@@ -5100,7 +5108,7 @@
   },
   {
    "en": "Nearly: a few more things first",
-   "ref": "site/app.js:4174",
+   "ref": "site/app.js:4203",
    "who": null,
    "mood": null,
    "max": null,
@@ -5108,7 +5116,7 @@
   },
   {
    "en": "Done! The page turns soon",
-   "ref": "site/app.js:4174",
+   "ref": "site/app.js:4203",
    "who": null,
    "mood": null,
    "max": null,
@@ -5116,7 +5124,7 @@
   },
   {
    "en": "SECOND NOTEBOOK · {t}",
-   "ref": "site/app.js:4177",
+   "ref": "site/app.js:4206",
    "who": null,
    "mood": null,
    "max": null,
@@ -5124,18 +5132,18 @@
   },
   {
    "en": "{name}: {what}",
-   "ref": "site/app.js:4185",
+   "ref": "site/app.js:4214",
    "who": null,
    "mood": null,
    "max": null,
    "tr": "{name}: {what}",
    "also": [
-    "site/app.js:4199"
+    "site/app.js:4228"
    ]
   },
   {
    "en": "feast day",
-   "ref": "site/app.js:4185",
+   "ref": "site/app.js:4214",
    "who": null,
    "mood": null,
    "max": null,
@@ -5143,7 +5151,7 @@
   },
   {
    "en": "{t} · stage {k}/{n}",
-   "ref": "site/app.js:4196",
+   "ref": "site/app.js:4225",
    "who": null,
    "mood": null,
    "max": null,
@@ -5151,7 +5159,7 @@
   },
   {
    "en": "Order: {what}",
-   "ref": "site/app.js:4198",
+   "ref": "site/app.js:4227",
    "who": null,
    "mood": null,
    "max": null,
@@ -5159,7 +5167,7 @@
   },
   {
    "en": "day {d}",
-   "ref": "site/app.js:4200",
+   "ref": "site/app.js:4229",
    "who": null,
    "mood": null,
    "max": null,
@@ -5167,7 +5175,7 @@
   },
   {
    "en": "Page {n}",
-   "ref": "site/app.js:4211",
+   "ref": "site/app.js:4240",
    "who": null,
    "mood": null,
    "max": null,
@@ -5175,7 +5183,7 @@
   },
   {
    "en": "{n} stories",
-   "ref": "site/app.js:4211",
+   "ref": "site/app.js:4240",
    "who": null,
    "mood": null,
    "max": null,
@@ -5183,7 +5191,7 @@
   },
   {
    "en": "✔ All caught up",
-   "ref": "site/app.js:4211",
+   "ref": "site/app.js:4240",
    "who": null,
    "mood": null,
    "max": null,
@@ -5191,7 +5199,7 @@
   },
   {
    "en": "Go to {who}",
-   "ref": "site/app.js:4223",
+   "ref": "site/app.js:4252",
    "who": null,
    "mood": null,
    "max": null,
@@ -5199,7 +5207,7 @@
   },
   {
    "en": "+{n} more",
-   "ref": "site/app.js:4224",
+   "ref": "site/app.js:4253",
    "who": null,
    "mood": null,
    "max": null,
@@ -5207,7 +5215,7 @@
   },
   {
    "en": "Home",
-   "ref": "site/app.js:4253",
+   "ref": "site/app.js:4282",
    "who": null,
    "mood": null,
    "max": null,
@@ -5215,7 +5223,7 @@
   },
   {
    "en": "Coop",
-   "ref": "site/app.js:4253",
+   "ref": "site/app.js:4282",
    "who": null,
    "mood": null,
    "max": null,
@@ -5223,7 +5231,7 @@
   },
   {
    "en": "Barn",
-   "ref": "site/app.js:4253",
+   "ref": "site/app.js:4282",
    "who": null,
    "mood": null,
    "max": null,
@@ -5231,7 +5239,7 @@
   },
   {
    "en": "Meadow",
-   "ref": "site/app.js:4253",
+   "ref": "site/app.js:4282",
    "who": null,
    "mood": null,
    "max": null,
@@ -5239,7 +5247,7 @@
   },
   {
    "en": "Pond",
-   "ref": "site/app.js:4253",
+   "ref": "site/app.js:4282",
    "who": null,
    "mood": null,
    "max": null,
@@ -5247,7 +5255,7 @@
   },
   {
    "en": "Grove",
-   "ref": "site/app.js:4253",
+   "ref": "site/app.js:4282",
    "who": null,
    "mood": null,
    "max": null,
@@ -5255,7 +5263,7 @@
   },
   {
    "en": "YEAR {y} · DAY {d}",
-   "ref": "site/app.js:4257",
+   "ref": "site/app.js:4286",
    "who": null,
    "mood": null,
    "max": null,
@@ -5263,7 +5271,7 @@
   },
   {
    "en": "{x}× real time · {n} PLCs running",
-   "ref": "site/app.js:4264",
+   "ref": "site/app.js:4293",
    "who": null,
    "mood": null,
    "max": null,
@@ -5272,7 +5280,7 @@
   },
   {
    "en": "{n}h",
-   "ref": "site/app.js:4266",
+   "ref": "site/app.js:4295",
    "who": null,
    "mood": null,
    "max": null,
@@ -5280,7 +5288,7 @@
   },
   {
    "en": "Today's forecast",
-   "ref": "site/app.js:4268",
+   "ref": "site/app.js:4297",
    "who": null,
    "mood": null,
    "max": null,
@@ -5288,7 +5296,7 @@
   },
   {
    "en": "Heatwave",
-   "ref": "site/app.js:4268",
+   "ref": "site/app.js:4297",
    "who": null,
    "mood": null,
    "max": null,
@@ -5296,7 +5304,7 @@
   },
   {
    "en": "Sells high today: {n} more beds",
-   "ref": "site/app.js:4269",
+   "ref": "site/app.js:4298",
    "who": null,
    "mood": null,
    "max": null,
@@ -5305,7 +5313,7 @@
   },
   {
    "en": "Cheap today",
-   "ref": "site/app.js:4270",
+   "ref": "site/app.js:4299",
    "who": null,
    "mood": null,
    "max": null,
@@ -5313,7 +5321,7 @@
   },
   {
    "en": "The buyer's order",
-   "ref": "site/app.js:4271",
+   "ref": "site/app.js:4300",
    "who": null,
    "mood": null,
    "max": null,
@@ -5321,7 +5329,7 @@
   },
   {
    "en": "locked: {why}",
-   "ref": "site/app.js:4320",
+   "ref": "site/app.js:4349",
    "who": null,
    "mood": null,
    "max": null,
@@ -5329,7 +5337,7 @@
   },
   {
    "en": "No {crop} seed left: buy a packet",
-   "ref": "site/app.js:4331",
+   "ref": "site/app.js:4360",
    "who": null,
    "mood": null,
    "max": null,
@@ -5337,15 +5345,23 @@
   },
   {
    "en": "An empty box: pick something from All",
-   "ref": "site/app.js:4342",
+   "ref": "site/app.js:4371",
    "who": null,
    "mood": null,
    "max": null,
    "tr": "Bakanteng kahon: pumili mula sa Lahat"
   },
   {
+   "en": "Empty slot",
+   "ref": "site/app.js:4371",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Bakanteng kahon"
+  },
+  {
    "en": "Every seed, item and the basket",
-   "ref": "site/app.js:4343",
+   "ref": "site/app.js:4372",
    "who": null,
    "mood": null,
    "max": null,
@@ -5353,7 +5369,7 @@
   },
   {
    "en": "All ▸",
-   "ref": "site/app.js:4344",
+   "ref": "site/app.js:4373",
    "who": null,
    "mood": null,
    "max": null,
@@ -5361,7 +5377,7 @@
   },
   {
    "en": "Pick a seed or an item: it goes on your bar and is ready to use. The bar holds {n}; keys 1 to {n} pick them.",
-   "ref": "site/app.js:4352",
+   "ref": "site/app.js:4381",
    "who": null,
    "mood": null,
    "max": null,
@@ -5369,7 +5385,7 @@
   },
   {
    "en": "Items",
-   "ref": "site/app.js:4354",
+   "ref": "site/app.js:4383",
    "who": null,
    "mood": null,
    "max": null,
@@ -5377,7 +5393,7 @@
   },
   {
    "en": "Basket",
-   "ref": "site/app.js:4355",
+   "ref": "site/app.js:4384",
    "who": null,
    "mood": null,
    "max": null,
@@ -5385,7 +5401,7 @@
   },
   {
    "en": "{product}: {n} in the basket. Tap to sell.",
-   "ref": "site/app.js:4356",
+   "ref": "site/app.js:4385",
    "who": null,
    "mood": null,
    "max": null,
@@ -5393,7 +5409,7 @@
   },
   {
    "en": "Empty. Harvest a bed and the crop lands here, ready to sell.",
-   "ref": "site/app.js:4357",
+   "ref": "site/app.js:4386",
    "who": null,
    "mood": null,
    "max": null,
@@ -5401,7 +5417,7 @@
   },
   {
    "en": "SEEDS & ITEMS",
-   "ref": "site/app.js:4358",
+   "ref": "site/app.js:4387",
    "who": null,
    "mood": null,
    "max": 18,
@@ -5409,8 +5425,16 @@
    "tr": "BINHI AT ITEMS"
   },
   {
+   "en": "Pick a seed, then tap an empty bed. Tap a ripe bed to harvest. Drag the farm to look around.",
+   "ref": "site/app.js:4419",
+   "who": null,
+   "mood": null,
+   "max": null,
+   "tr": "Pumili ng binhi, saka i-tap ang bakanteng taniman. I-tap ang hinog na taniman para mag-ani. I-drag ang bukid para tumingin-tingin."
+  },
+  {
    "en": "Pick a seed, then click an empty bed. Click a ripe bed to harvest. Drag the farm to look around.",
-   "ref": "site/app.js:4382",
+   "ref": "site/app.js:4420",
    "who": null,
    "mood": null,
    "max": null,
@@ -5418,7 +5442,7 @@
   },
   {
    "en": "{n} packets ({price} each) · {kg} coins/kg · likes {lo}–{hi} °C · EC {ec}",
-   "ref": "site/app.js:4384",
+   "ref": "site/app.js:4424",
    "who": null,
    "mood": null,
    "max": null,
@@ -5426,7 +5450,7 @@
   },
   {
    "en": "{n} d · {kg} kg/m²",
-   "ref": "site/app.js:4385",
+   "ref": "site/app.js:4425",
    "who": null,
    "mood": null,
    "max": null,
@@ -5434,7 +5458,7 @@
   },
   {
    "en": "1× real time",
-   "ref": "site/app.js:4394",
+   "ref": "site/app.js:4435",
    "who": null,
    "mood": null,
    "max": null,
@@ -5442,7 +5466,7 @@
   },
   {
    "en": "As fast as this device can",
-   "ref": "site/app.js:4394",
+   "ref": "site/app.js:4435",
    "who": null,
    "mood": null,
    "max": null,
@@ -5450,7 +5474,7 @@
   },
   {
    "en": "Skip to the next morning",
-   "ref": "site/app.js:4395",
+   "ref": "site/app.js:4436",
    "who": null,
    "mood": null,
    "max": null,
@@ -5458,7 +5482,7 @@
   },
   {
    "en": "Calendar: seasons, festivals and the forecast",
-   "ref": "site/app.js:4400",
+   "ref": "site/app.js:4441",
    "who": null,
    "mood": null,
    "max": null,
@@ -5466,7 +5490,7 @@
   },
   {
    "en": "Farm",
-   "ref": "site/app.js:4402",
+   "ref": "site/app.js:4443",
    "who": null,
    "mood": null,
    "max": 8,
@@ -5474,7 +5498,7 @@
   },
   {
    "en": "Paused: tap to play",
-   "ref": "site/app.js:4417",
+   "ref": "site/app.js:4458",
    "who": null,
    "mood": null,
    "max": null,
@@ -5482,7 +5506,7 @@
   },
   {
    "en": "Speed {v}: tap to change",
-   "ref": "site/app.js:4417",
+   "ref": "site/app.js:4458",
    "who": null,
    "mood": null,
    "max": null,
@@ -5490,7 +5514,7 @@
   },
   {
    "en": "max",
-   "ref": "site/app.js:4417",
+   "ref": "site/app.js:4458",
    "who": null,
    "mood": null,
    "max": null,
@@ -5498,7 +5522,7 @@
   },
   {
    "en": "Installed: open it from your home screen",
-   "ref": "site/app.js:4425",
+   "ref": "site/app.js:4466",
    "who": null,
    "mood": null,
    "max": null,
@@ -5506,7 +5530,7 @@
   },
   {
    "en": "<b>Android (Chrome):</b> tap {menu} at the top right, then <i>Install app</i> or <i>Add to Home screen</i>, then <i>Install</i>.",
-   "ref": "site/app.js:4435",
+   "ref": "site/app.js:4476",
    "who": null,
    "mood": null,
    "max": null,
@@ -5514,7 +5538,7 @@
   },
   {
    "en": "<b>iPhone and iPad (Safari):</b> tap the Share button {share}, scroll down, tap <i>Add to Home Screen</i>, then <i>Add</i>. In another app's browser, open the page in Safari first.",
-   "ref": "site/app.js:4436",
+   "ref": "site/app.js:4477",
    "who": null,
    "mood": null,
    "max": null,
@@ -5522,7 +5546,7 @@
   },
   {
    "en": "<b>Computer (Chrome or Edge):</b> click the install icon at the right of the address bar, or open the browser menu and choose <i>Install</i>.",
-   "ref": "site/app.js:4437",
+   "ref": "site/app.js:4478",
    "who": null,
    "mood": null,
    "max": null,
@@ -5530,19 +5554,19 @@
   },
   {
    "en": "Loading Python (Pyodide)…",
-   "ref": "site/app.js:4446",
+   "ref": "site/app.js:4487",
    "who": null,
    "mood": null,
    "max": null,
    "tr": "Nilo-load ang Python (Pyodide)…",
    "also": [
     "site/screens.js:43",
-    "site/index.html:757"
+    "site/index.html:902"
    ]
   },
   {
    "en": "Loading the PLC program and the plant model…",
-   "ref": "site/app.js:4446",
+   "ref": "site/app.js:4487",
    "who": null,
    "mood": null,
    "max": null,
@@ -5550,7 +5574,7 @@
   },
   {
    "en": "Compiling greenhouse.st…",
-   "ref": "site/app.js:4447",
+   "ref": "site/app.js:4488",
    "who": null,
    "mood": null,
    "max": null,
@@ -5558,7 +5582,7 @@
   },
   {
    "en": "Save could not be read, starting a new farm.",
-   "ref": "site/app.js:4447",
+   "ref": "site/app.js:4488",
    "who": null,
    "mood": null,
    "max": null,
@@ -5566,7 +5590,7 @@
   },
   {
    "en": "Sim error: {err}",
-   "ref": "site/app.js:4448",
+   "ref": "site/app.js:4489",
    "who": null,
    "mood": null,
    "max": null,
@@ -5574,7 +5598,7 @@
   },
   {
    "en": "Could not start: {err}",
-   "ref": "site/app.js:4461",
+   "ref": "site/app.js:4502",
    "who": null,
    "mood": null,
    "max": null,
@@ -5582,7 +5606,7 @@
   },
   {
    "en": "Your save could not be read: it is kept aside as gh1-farm-broken, and a new farm has started.",
-   "ref": "site/app.js:4464",
+   "ref": "site/app.js:4505",
    "who": null,
    "mood": null,
    "max": null,
@@ -5590,7 +5614,7 @@
   },
   {
    "en": "Offline: the story stays in English until your language can be downloaded.",
-   "ref": "site/app.js:4470",
+   "ref": "site/app.js:4511",
    "who": null,
    "mood": null,
    "max": 120,
@@ -5599,18 +5623,18 @@
   },
   {
    "en": "+{n} xp",
-   "ref": "site/app.js:4486",
+   "ref": "site/app.js:4527",
    "who": null,
    "mood": null,
    "max": null,
    "tr": "+{n} xp",
    "also": [
-    "site/app.js:4519"
+    "site/app.js:4560"
    ]
   },
   {
    "en": "Harvested {kg} kg · +{coins} coins",
-   "ref": "site/app.js:4488",
+   "ref": "site/app.js:4529",
    "who": null,
    "mood": null,
    "max": null,
@@ -5618,7 +5642,7 @@
   },
   {
    "en": "Planted {crop} in {house} bed {n}",
-   "ref": "site/app.js:4489",
+   "ref": "site/app.js:4530",
    "who": null,
    "mood": null,
    "max": null,
@@ -5626,7 +5650,7 @@
   },
   {
    "en": "The big market paid {n} coins for the basket",
-   "ref": "site/app.js:4491",
+   "ref": "site/app.js:4532",
    "who": null,
    "mood": null,
    "max": null,
@@ -5634,7 +5658,7 @@
   },
   {
    "en": "Nenek fed me twice, sent me home with her ginger tea and a bag of seed coating, and told me I look thin.",
-   "ref": "site/app.js:4493",
+   "ref": "site/app.js:4534",
    "who": null,
    "mood": null,
    "max": null,
@@ -5642,7 +5666,7 @@
   },
   {
    "en": "{n} packets of {crop} seed · {coins} coins",
-   "ref": "site/app.js:4497",
+   "ref": "site/app.js:4538",
    "who": null,
    "mood": null,
    "max": null,
@@ -5650,7 +5674,7 @@
   },
   {
    "en": "Bought {item}",
-   "ref": "site/app.js:4499",
+   "ref": "site/app.js:4540",
    "who": null,
    "mood": null,
    "max": null,
@@ -5658,7 +5682,7 @@
   },
   {
    "en": "Sold {n} {unit} · +{coins} coins",
-   "ref": "site/app.js:4501",
+   "ref": "site/app.js:4542",
    "who": null,
    "mood": null,
    "max": null,
@@ -5666,7 +5690,7 @@
   },
   {
    "en": "Our kumbung is up! Buy a few oyster baglogs to start: they're forgiving. Keep the air humid (mist it), air it out now and then, and keep it clean, or green mould moves in.",
-   "ref": "site/app.js:4504",
+   "ref": "site/app.js:4545",
    "who": null,
    "mood": null,
    "max": null,
@@ -5674,7 +5698,7 @@
   },
   {
    "en": "{n} {mushroom} baglogs on the rack",
-   "ref": "site/app.js:4505",
+   "ref": "site/app.js:4546",
    "who": null,
    "mood": null,
    "max": null,
@@ -5683,7 +5707,7 @@
   },
   {
    "en": "Picked {list} · into the basket",
-   "ref": "site/app.js:4506",
+   "ref": "site/app.js:4547",
    "who": null,
    "mood": null,
    "max": null,
@@ -5691,7 +5715,7 @@
   },
   {
    "en": "{n} {product}",
-   "ref": "site/app.js:4506",
+   "ref": "site/app.js:4547",
    "who": null,
    "mood": null,
    "max": null,
@@ -5699,7 +5723,7 @@
   },
   {
    "en": "Misted · humidity {n} %",
-   "ref": "site/app.js:4507",
+   "ref": "site/app.js:4548",
    "who": null,
    "mood": null,
    "max": null,
@@ -5707,7 +5731,7 @@
   },
   {
    "en": "Doors open, fresh air in",
-   "ref": "site/app.js:4508",
+   "ref": "site/app.js:4549",
    "who": null,
    "mood": null,
    "max": null,
@@ -5715,7 +5739,7 @@
   },
   {
    "en": "Swept and limed: spotless",
-   "ref": "site/app.js:4509",
+   "ref": "site/app.js:4550",
    "who": null,
    "mood": null,
    "max": null,
@@ -5723,7 +5747,7 @@
   },
   {
    "en": "Took out {n} bags",
-   "ref": "site/app.js:4510",
+   "ref": "site/app.js:4551",
    "who": null,
    "mood": null,
    "max": null,
@@ -5731,7 +5755,7 @@
   },
   {
    "en": "+{n} fertilizer",
-   "ref": "site/app.js:4510",
+   "ref": "site/app.js:4551",
    "who": null,
    "mood": null,
    "max": null,
@@ -5739,7 +5763,7 @@
   },
   {
    "en": "Installed: {item}",
-   "ref": "site/app.js:4511",
+   "ref": "site/app.js:4552",
    "who": null,
    "mood": null,
    "max": null,
@@ -5747,7 +5771,7 @@
   },
   {
    "en": "Delivered {n} to the buyer",
-   "ref": "site/app.js:4513",
+   "ref": "site/app.js:4554",
    "who": null,
    "mood": null,
    "max": null,
@@ -5755,7 +5779,7 @@
   },
   {
    "en": "Bought from the merchant: find it in the market's Cosmetics tab",
-   "ref": "site/app.js:4514",
+   "ref": "site/app.js:4555",
    "who": null,
    "mood": null,
    "max": null,
@@ -5763,7 +5787,7 @@
   },
   {
    "en": "{n} {unit} of {product} into the basket (worth {value})",
-   "ref": "site/app.js:4520",
+   "ref": "site/app.js:4561",
    "who": null,
    "mood": null,
    "max": null,
@@ -5771,7 +5795,7 @@
   },
   {
    "en": "+{n} compost tea",
-   "ref": "site/app.js:4521",
+   "ref": "site/app.js:4562",
    "who": null,
    "mood": null,
    "max": null,
@@ -5779,6 +5803,126 @@
   }
  ],
  "retired": [
+  {
+   "en": "Ama Faogöli tells the story of Sowaya and the first stone of the Löwatö, and why nobody stands on the top one. It takes all afternoon. It is worth it.",
+   "ref": "site/app.js:3166",
+   "tr": "Ikinukuwento ni Ama Faogöli ang tungkol kay Sowaya at sa unang bato ng Löwatö, at kung bakit walang tumatayo sa pinakaitaas. Inaabot ito ng buong hapon. Sulit."
+  },
+  {
+   "en": "Rozi holds the string, Lina runs, and the kite climbs on the sea breeze until it's a red dot over the river. Ina claps from the porch.",
+   "ref": "site/app.js:3172",
+   "tr": "Hawak ni Rozi ang tali, tumatakbo si Lina, at umaakyat ang saranggola sa simoy ng dagat hanggang maging pulang tuldok sa ibabaw ng ilog. Pumapalakpak si Ina mula sa beranda."
+  },
+  {
+   "en": "A pig is a savings account with ears. The bank in Gawalo has no ears.",
+   "ref": "site/app.js:3181",
+   "tr": "Ang baboy ay savings account na may tainga. Ang bangko sa Gawalo, walang tainga."
+  },
+  {
+   "en": "Tank T-201",
+   "ref": "site/app.js:3378",
+   "tr": "Tangke T-201"
+  },
+  {
+   "en": "Shade net",
+   "ref": "site/app.js:3404",
+   "tr": "Shade net"
+  },
+  {
+   "en": "none",
+   "ref": "site/app.js:3412",
+   "tr": "wala"
+  },
+  {
+   "en": "Ranch",
+   "ref": "site/app.js:3469",
+   "tr": "Rantso"
+  },
+  {
+   "en": "Keepsakes",
+   "ref": "site/app.js:3628",
+   "tr": "Mga alaala"
+  },
+  {
+   "en": "Homestead",
+   "ref": "site/app.js:3830",
+   "tr": "Tahanan"
+  },
+  {
+   "en": "Cow barn",
+   "ref": "site/app.js:3830",
+   "tr": "Kamalig ng baka"
+  },
+  {
+   "en": "Sheep meadow",
+   "ref": "site/app.js:3830",
+   "tr": "Parang ng tupa"
+  },
+  {
+   "en": "Fish pond",
+   "ref": "site/app.js:3830",
+   "tr": "Palaisdaan"
+  },
+  {
+   "en": "Mango grove",
+   "ref": "site/app.js:3830",
+   "tr": "Manggahan"
+  },
+  {
+   "en": "Fogging",
+   "ref": "site/app.js:4004",
+   "tr": "Fogging"
+  },
+  {
+   "en": "Cold room",
+   "ref": "site/app.js:4004",
+   "tr": "Cold room"
+  },
+  {
+   "en": "Multimeter",
+   "ref": "site/app.js:4005",
+   "tr": "Multimeter"
+  },
+  {
+   "en": "Ladder",
+   "ref": "site/app.js:4005",
+   "tr": "Hagdan"
+  },
+  {
+   "en": "{crop} is locked: {why}",
+   "ref": "site/app.js:4010",
+   "tr": "naka-lock ang {crop}: {why}"
+  },
+  {
+   "en": "Home",
+   "ref": "site/app.js:4253",
+   "tr": "Tahanan"
+  },
+  {
+   "en": "Coop",
+   "ref": "site/app.js:4253",
+   "tr": "Manukan"
+  },
+  {
+   "en": "Barn",
+   "ref": "site/app.js:4253",
+   "tr": "Kamalig"
+  },
+  {
+   "en": "Meadow",
+   "ref": "site/app.js:4253",
+   "tr": "Parang"
+  },
+  {
+   "en": "Pond",
+   "ref": "site/app.js:4253",
+   "tr": "Palaisdaan"
+  },
+  {
+   "en": "Grove",
+   "ref": "site/app.js:4253",
+   "tr": "Manggahan"
+  },
   {
    "en": "Ama Faogöli tells the story of Sowaya and the first stone of the Löwatö, and why nobody stands on the top one. It takes all afternoon. It is worth it.",
    "ref": "site/app.js:3123",

@@ -61,10 +61,14 @@ const Talk = (() => {
   box.id = "sayChoices"; box.hidden = true;
   document.querySelector("#guide .say .row").before(box);
   const css = document.createElement("style");
-  css.textContent = `#sayChoices{display:flex;flex-direction:column;gap:4px;margin:6px 0 2px}
-    #sayChoices button{text-align:left;white-space:normal;line-height:1.25}
+  css.textContent = `#sayChoices{display:flex;flex-direction:column;gap:var(--sp-1);margin:6px 0 2px;flex:none}
+    #sayChoices button{text-align:left;white-space:normal;line-height:1.25;min-height:var(--tap-sm);font-size:var(--fs-sm);justify-content:flex-start}
+    html.touch #sayChoices{gap:var(--sp-2)}
     #sayChoices button::before{content:"▸ ";color:var(--gold)}
-    .guide.min #sayChoices{display:none}`;
+    .guide.min #sayChoices{display:none}
+    .guide.asking #sayText{min-height:2.5em}
+    html[data-mode=cl] .guide.asking:not(.min){width:min(560px,calc(100vw - var(--rail) - 24px - var(--sal)))}
+    html[data-mode=cl] .guide.asking #sayChoices{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr))}`;
   document.head.append(css);
   function offer(who, face) {            // after their greeting: their question, with the replies under it
     const c = choice(who);
@@ -77,7 +81,7 @@ const Talk = (() => {
   }
   function show(n) {                     // nextLine calls this with each new line
     const c = n && n.choices;
-    box.hidden = !c;
+    box.hidden = !c; $("guide").classList.toggle("asking", !!c);   // the question keeps two lines above the replies
     box.replaceChildren();
     if (!c) return;
     c.opts.forEach(([label], i) => {
@@ -91,7 +95,7 @@ const Talk = (() => {
   function answer(n, i) {
     if (n.choices && n.choices.story) return storyAnswer(n, i);
     const c = n.choices, [, farmer, reply] = c.opts[i], who = n.who;
-    n.choices = null; box.hidden = true;
+    n.choices = null; box.hidden = true; $("guide").classList.remove("asking");
     if (mem().done.includes(c.id)) { nextLine(); return; }   // a stale copy of a question already answered
     mem().done.push(c.id);
     send({cmd: "talk", action: "choose", node: c.id, pick: i});
@@ -101,7 +105,7 @@ const Talk = (() => {
   }
   function storyAnswer(n, i) {           // a story decision (META.story.choices): the farm settles it, the lines play here
     const c = n.choices, [, line, after] = c.opts[i];
-    n.choices = null; box.hidden = true;
+    n.choices = null; box.hidden = true; $("guide").classList.remove("asking");
     send({cmd: "story", action: "choose", id: c.id, pick: i});
     const sp = w => w === "me" ? null : {id: w, face: w, name: FACE_NAME[w] || npcName(w)};
     const close = c.id === "ladunoe" ? META.story.choices.ladunoe.close || [] : [];

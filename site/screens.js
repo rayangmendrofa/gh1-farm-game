@@ -18,10 +18,10 @@ const Screens = (() => {
   const STEP_OF = {"boot.py": [12, 58], "boot.plc": [62, 78], "boot.st": [80, 94]};          // the worker's status codes
   let boot = null;
 
-  // ---------------------------------------------------------------- the painted scenes on screen, at a whole-number scale so every pixel is square
+  // ---------------------------------------------------------------- the painted scenes on screen: whole device pixels per art pixel when it can (UI.pixelFit), in the UI pane
   function fitArt(cv, wFrac, hFrac) {
-    const k = Math.max(1, Math.floor(Math.min(innerWidth * wFrac / Scenes.W, innerHeight * hFrac / Scenes.H)));
-    cv.style.width = Scenes.W * k + "px"; cv.style.height = Scenes.H * k + "px";
+    const p = UI.pane("ui"), f = UI.pixelFit(Scenes.W, Scenes.H, p.w * wFrac, Math.min(p.h, UI.vh()) * hFrac);
+    cv.style.width = f.w + "px"; cv.style.height = f.h + "px";
   }
   function dissolve(cv, from, t) {      // a dithered pixel wipe from the last picture into the next
     const x = cv.getContext("2d"), q = Math.min(1, t / 700);
@@ -45,7 +45,8 @@ const Screens = (() => {
       <div class="small bootNote">${esc(t("The first visit downloads about 10 MB, then it is cached and works offline."))}</div></div>`;
     const cv = document.getElementById("bootArt");
     const artH = () => I18N.firstRun ? 0.5 : 0.62;                                 // the language row needs a little of the height
-    fitArt(cv, 0.94, artH()); addEventListener("resize", () => boot && !boot.gone && fitArt(cv, 0.94, artH()));
+    const refit = () => boot && !boot.gone && fitArt(cv, 0.94, artH());
+    fitArt(cv, 0.94, artH()); addEventListener("resize", refit); UI.on("layout", refit);
     boot = {cv, t0: performance.now(), pct: 4, goal: [12, 58], tip: Math.floor(Math.random() * TIPS.length), tipT: -1e9, which: "farm", swapT: 0, last: canvas2(Scenes.W, Scenes.H)};
     const tick = now => {
       if (!boot || boot.gone) return;
@@ -123,6 +124,8 @@ const Screens = (() => {
       document.body.appendChild(el);
       el.addEventListener("pointerdown", () => trip && (trip.end = Math.min(trip.end, performance.now())));
       addEventListener("keydown", () => trip && (trip.end = Math.min(trip.end, performance.now() + 120)));
+      const refit = () => trip && fitArt(el.querySelector("canvas"), 0.96, 0.74);
+      addEventListener("resize", refit); UI.on("layout", refit);
     }
     const cv = el.querySelector("canvas"), info = Scenes.info(to);
     fitArt(cv, 0.96, 0.74);
