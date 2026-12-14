@@ -3,9 +3,9 @@ requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "horticulture-farm-plc"
+name = "gh1-farm-game"
 version = "0.1.0"
-description = "IEC 61131-3 greenhouse irrigation, fertigation and climate control: Structured Text PLC program, virtual plant, soft-PLC and web HMI over Modbus TCP"
+description = "GH-1 Farm: a browser farm game whose greenhouse is run by a real IEC 61131-3 Structured Text PLC program, simulated in Python and played in the browser through Pyodide"
 readme = "README.md"
 requires-python = ">=3.10"
 dependencies = []
